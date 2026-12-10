@@ -1,0 +1,169 @@
+{
+  "INPUT": "Ascoltarci nell'acqua del presente è già una forma di cura.",
+  "NORMALIZZATO": "Ascoltarci nell'acqua del presente è già una forma di cura.",
+  "UNITA": [
+    "Ascoltarci nell'acqua del presente è già una forma di cura."
+  ],
+  "TOKEN": [
+    {
+      "surface": "Ascoltarci",
+      "status": "KNOWN",
+      "interpretazioni": [
+        {
+          "lemma": "ascoltare",
+          "pos": "VER",
+          "raw": "VER:inf+pres+ci"
+        }
+      ]
+    },
+    {
+      "surface": "nell'acqua",
+      "status": "KNOWN",
+      "interpretazioni": [
+        {
+          "lemma": "acqua",
+          "pos": "NOUN",
+          "raw": "NOUN-F:s"
+        }
+      ]
+    },
+    {
+      "surface": "del",
+      "status": "AMBIGUOUS",
+      "interpretazioni": [
+        {
+          "lemma": "del",
+          "pos": "DET",
+          "raw": "ART-M:s"
+        },
+        {
+          "lemma": "del",
+          "pos": "DET",
+          "raw": "ARTPRE-M:s"
+        }
+      ]
+    },
+    {
+      "surface": "presente",
+      "status": "AMBIGUOUS",
+      "interpretazioni": [
+        {
+          "lemma": "presente",
+          "pos": "ADJ",
+          "raw": "ADJ:pos+f+s"
+        },
+        {
+          "lemma": "presente",
+          "pos": "ADJ",
+          "raw": "ADJ:pos+m+s"
+        },
+        {
+          "lemma": "presente",
+          "pos": "NOUN",
+          "raw": "NOUN-F:s"
+        },
+        {
+          "lemma": "presente",
+          "pos": "NOUN",
+          "raw": "NOUN-M:s"
+        }
+      ]
+    },
+    {
+      "surface": "è",
+      "status": "AMBIGUOUS",
+      "interpretazioni": [
+        {
+          "lemma": "essere",
+          "pos": "UNK",
+          "raw": "AUX:ind+pres+3+s"
+        },
+        {
+          "lemma": "essere",
+          "pos": "VER",
+          "raw": "VER:ind+pres+3+s"
+        }
+      ]
+    },
+    {
+      "surface": "già",
+      "status": "KNOWN",
+      "interpretazioni": [
+        {
+          "lemma": "già",
+          "pos": "ADV",
+          "raw": "ADV"
+        }
+      ]
+    },
+    {
+      "surface": "una",
+      "status": "AMBIGUOUS",
+      "interpretazioni": [
+        {
+          "lemma": "una",
+          "pos": "DET",
+          "raw": "ART-F:s"
+        },
+        {
+          "lemma": "una",
+          "pos": "PRO",
+          "raw": "PRO-INDEF-F-S"
+        }
+      ]
+    },
+    {
+      "surface": "forma",
+      "status": "AMBIGUOUS",
+      "interpretazioni": [
+        {
+          "lemma": "forma",
+          "pos": "NOUN",
+          "raw": "NOUN-F:s"
+        },
+        {
+          "lemma": "formare",
+          "pos": "VER",
+          "raw": "VER:impr+pres+2+s"
+        },
+        {
+          "lemma": "formare",
+          "pos": "VER",
+          "raw": "VER:ind+pres+3+s"
+        }
+      ]
+    },
+    {
+      "surface": "di",
+      "status": "KNOWN",
+      "interpretazioni": [
+        {
+          "lemma": "di",
+          "pos": "PRE",
+          "raw": "PRE"
+        }
+      ]
+    },
+    {
+      "surface": "cura",
+      "status": "AMBIGUOUS",
+      "interpretazioni": [
+        {
+          "lemma": "cura",
+          "pos": "NOUN",
+          "raw": "NOUN-F:s"
+        },
+        {
+          "lemma": "curare",
+          "pos": "VER",
+          "raw": "VER:impr+pres+2+s"
+        },
+        {
+          "lemma": "curare",
+          "pos": "VER",
+          "raw": "VER:ind+pres+3+s"
+        }
+      ]
+    }
+  ]
+}

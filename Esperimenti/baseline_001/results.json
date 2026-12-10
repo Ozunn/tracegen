@@ -1,0 +1,110 @@
+{
+  "A": {
+    "paths": 65496,
+    "unique_word_sequences": 65496,
+    "missing_reverse": 0,
+    "structural_errors": 0,
+    "lengths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "words_per_page": 4,
+    "semantic_validation": "NOT TESTED",
+    "banks": [
+      [
+        "respira",
+        "rallenta",
+        "riposa",
+        "cammina"
+      ],
+      [
+        "ascolta",
+        "osserva",
+        "rifletti",
+        "medita"
+      ],
+      [
+        "sorridi",
+        "sogna",
+        "spera",
+        "immagina"
+      ],
+      [
+        "perdonati",
+        "accettati",
+        "rispettati",
+        "fidati"
+      ],
+      [
+        "sperimenta",
+        "esplora",
+        "improvvisa",
+        "osa"
+      ],
+      [
+        "ricomincia",
+        "evolvi",
+        "cresci",
+        "riparti"
+      ]
+    ]
+  },
+  "B_even_only": {
+    "paths": 52416,
+    "unique_word_sequences": 52416,
+    "missing_reverse": 0,
+    "structural_errors": 0,
+    "lengths": [
+      2,
+      4,
+      6
+    ],
+    "words_per_page": 4,
+    "semantic_validation": "NOT TESTED",
+    "banks": [
+      [
+        "viviamo",
+        "cambiamo",
+        "cresciamo",
+        "camminiamo"
+      ],
+      [
+        "oggi",
+        "talvolta",
+        "spesso",
+        "raramente"
+      ],
+      [
+        "sbagliamo",
+        "impariamo",
+        "sogniamo",
+        "esitiamo"
+      ],
+      [
+        "insieme",
+        "silenziosamente",
+        "lentamente",
+        "liberamente"
+      ],
+      [
+        "ripartiamo",
+        "ricominciamo",
+        "maturiamo",
+        "resistiamo"
+      ],
+      [
+        "ancora",
+        "finalmente",
+        "comunque",
+        "adesso"
+      ]
+    ]
+  },
+  "B_strict_single_word_counterexample": "oggi",
+  "C_start_center_counterexample": "significa",
+  "scope": "Membership, counts, reversal, and page parity only; lexical types assumed."
+}

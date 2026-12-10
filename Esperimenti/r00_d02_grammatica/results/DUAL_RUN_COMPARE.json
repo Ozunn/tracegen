@@ -1,0 +1,17 @@
+{
+  "identical_bytes": true,
+  "hash_a": "ec804a9bbd243bb68190f8d4e2fe4bbc03d8bec51e974e105e8080e906e1b634",
+  "hash_b": "ec804a9bbd243bb68190f8d4e2fe4bbc03d8bec51e974e105e8080e906e1b634",
+  "rc_a": 0,
+  "rc_b": 0,
+  "stderr_a": "",
+  "stderr_b": "",
+  "label_checks": {
+    "T2_not_italian_auto": true,
+    "T3_mixed": true,
+    "T4_mixed": true,
+    "T5_not_productive": true,
+    "no_all_quarantine_runtime": true
+  },
+  "pass": true
+}

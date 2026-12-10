@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-12-10T01:59:26.376936+00:00",
+  "n_records": 1182,
+  "by_tradition": {
+    "Poesia_filosofica": 353,
+    "Taoismo": 76,
+    "Stoicismo": 156,
+    "Zen": 174,
+    "Buddhismo": 423
+  },
+  "by_language": {
+    "en": 933,
+    "zh": 173,
+    "it-historical": 76
+  },
+  "by_rights": {
+    "ADMISSIBLE": 1182
+  },
+  "by_bucket": {
+    "Multilingue": 1106,
+    "Italiano": 76
+  },
+  "by_collection": {
+    "buddhism_dhp_en_sujato": 423,
+    "epictetus_enchiridion_en": 80,
+    "gibran_prophet_en": 28,
+    "stoicism_epictetus_it": 76,
+    "tagore_stray_birds_en": 325,
+    "tao_legge_en": 76,
+    "zen_faith_in_mind": 1,
+    "zen_gateless_barrier": 63,
+    "zen_wumenguan_zh": 110,
+    "leopardi_pensieri_quarantine": 111
+  },
+  "pending_approval": 1182,
+  "excluded_catalog_rows": 7
+}

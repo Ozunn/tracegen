@@ -1,0 +1,138 @@
+{
+  "iterations": [
+    {
+      "iter": 1,
+      "candidate_pages": [
+        [
+          "il",
+          "ogni",
+          "la"
+        ],
+        [
+          "tempo",
+          "silenzio",
+          "giorno"
+        ],
+        [
+          "cura",
+          "insegna",
+          "apre"
+        ],
+        [
+          "ferite",
+          "verita",
+          "strade"
+        ]
+      ],
+      "candidate_notes": "A_bad | contiene il+ogni sulla stessa pagina iniziale",
+      "constraints": [],
+      "verify_ok": false,
+      "n_ce": 20,
+      "sample_ce": [
+        {
+          "trace": [
+            "il",
+            "ogni",
+            "la"
+          ],
+          "why": "il_ogni_bigram"
+        },
+        {
+          "trace": [
+            "il",
+            "ogni",
+            "tempo"
+          ],
+          "why": "il_ogni_bigram"
+        },
+        {
+          "trace": [
+            "il",
+            "ogni",
+            "silenzio"
+          ],
+          "why": "il_ogni_bigram"
+        },
+        {
+          "trace": [
+            "il",
+            "ogni",
+            "giorno"
+          ],
+          "why": "il_ogni_bigram"
+        },
+        {
+          "trace": [
+            "il",
+            "ogni",
+            "cura"
+          ],
+          "why": "il_ogni_bigram"
+        }
+      ],
+      "sample_pass": [
+        "il tempo silenzio",
+        "il tempo cura",
+        "il tempo insegna",
+        "il tempo apre",
+        "il silenzio cura",
+        "il silenzio insegna",
+        "il silenzio apre",
+        "il giorno silenzio",
+        "il giorno cura",
+        "il giorno insegna"
+      ],
+      "n_pass": 180,
+      "n_traces": 1320
+    },
+    {
+      "iter": 2,
+      "candidate_pages": [
+        [
+          "il",
+          "la",
+          "un"
+        ],
+        [
+          "tempo",
+          "silenzio",
+          "coraggio"
+        ],
+        [
+          "cura",
+          "insegna",
+          "apre"
+        ],
+        [
+          "ferite",
+          "verita",
+          "strade"
+        ]
+      ],
+      "candidate_notes": "C_safe | ogni assente: elimina bigram il ogni",
+      "constraints": [
+        "forbid_il_ogni_same_book"
+      ],
+      "verify_ok": true,
+      "n_ce": 0,
+      "sample_ce": [],
+      "sample_pass": [
+        "il tempo silenzio",
+        "il tempo cura",
+        "il tempo insegna",
+        "il tempo apre",
+        "il silenzio cura",
+        "il silenzio insegna",
+        "il silenzio apre",
+        "il coraggio silenzio",
+        "il coraggio cura",
+        "il coraggio insegna"
+      ],
+      "n_pass": 170,
+      "n_traces": 1320
+    }
+  ],
+  "final_constraints": [
+    "forbid_il_ogni_same_book"
+  ]
+}

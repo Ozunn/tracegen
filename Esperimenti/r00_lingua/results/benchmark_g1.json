@@ -1,0 +1,389 @@
+{
+  "n": 16,
+  "TP": 8,
+  "TN": 8,
+  "FP": 0,
+  "FN": 0,
+  "UNKNOWN": 0,
+  "ce_gpt_ok": true,
+  "rows": [
+    {
+      "id": "CE1",
+      "text": "il ogni tempo cura",
+      "gold": "FAIL",
+      "why": "due determinanti incompatibili",
+      "pred": "FAIL",
+      "outcome": "TN",
+      "detail": {
+        "verdict": "FAIL",
+        "structure": "DET+DET",
+        "reason": "incompatible_determiners",
+        "grammar_version": "g1_seq_v2",
+        "coverage_gap": null,
+        "interpretations": null,
+        "n_analyses": 4,
+        "words": [
+          "il",
+          "ogni",
+          "tempo",
+          "cura"
+        ]
+      }
+    },
+    {
+      "id": "CE2",
+      "text": "il ogni silenzio insegna",
+      "gold": "FAIL",
+      "why": "due determinanti incompatibili",
+      "pred": "FAIL",
+      "outcome": "TN",
+      "detail": {
+        "verdict": "FAIL",
+        "structure": "DET+DET",
+        "reason": "incompatible_determiners",
+        "grammar_version": "g1_seq_v2",
+        "coverage_gap": null,
+        "interpretations": null,
+        "n_analyses": 4,
+        "words": [
+          "il",
+          "ogni",
+          "silenzio",
+          "insegna"
+        ]
+      }
+    },
+    {
+      "id": "CE3",
+      "text": "il ogni ferite cura",
+      "gold": "FAIL",
+      "why": "DET incompatibili / accordo",
+      "pred": "FAIL",
+      "outcome": "TN",
+      "detail": {
+        "verdict": "FAIL",
+        "structure": "DET+DET",
+        "reason": "incompatible_determiners",
+        "grammar_version": "g1_seq_v2",
+        "coverage_gap": null,
+        "interpretations": null,
+        "n_analyses": 4,
+        "words": [
+          "il",
+          "ogni",
+          "ferite",
+          "cura"
+        ]
+      }
+    },
+    {
+      "id": "CE4",
+      "text": "il tempo cura ogni",
+      "gold": "FAIL",
+      "why": "determinante finale senza nome",
+      "pred": "FAIL",
+      "outcome": "TN",
+      "detail": {
+        "verdict": "FAIL",
+        "structure": null,
+        "reason": "trailing_determiner",
+        "grammar_version": "g1_seq_v2",
+        "coverage_gap": null,
+        "interpretations": null,
+        "n_analyses": 4,
+        "words": [
+          "il",
+          "tempo",
+          "cura",
+          "ogni"
+        ]
+      }
+    },
+    {
+      "id": "CE5",
+      "text": "il tempo cura insegna",
+      "gold": "FAIL",
+      "why": "due verbi finiti adiacenti",
+      "pred": "FAIL",
+      "outcome": "TN",
+      "detail": {
+        "verdict": "FAIL",
+        "structure": "VER+VER",
+        "reason": "adjacent_finite_3s_verbs",
+        "grammar_version": "g1_seq_v2",
+        "coverage_gap": null,
+        "interpretations": null,
+        "n_analyses": 4,
+        "words": [
+          "il",
+          "tempo",
+          "cura",
+          "insegna"
+        ]
+      }
+    },
+    {
+      "id": "OK1",
+      "text": "il tempo cura ferite",
+      "gold": "PASS",
+      "why": "DET NOUN VER NOUN",
+      "pred": "PASS",
+      "outcome": "TP",
+      "detail": {
+        "verdict": "PASS",
+        "structure": "DET/NOUN/VER/NOUN",
+        "reason": null,
+        "grammar_version": "g1_seq_v2",
+        "coverage_gap": null,
+        "interpretations": [
+          "DET/NOUN/VER/NOUN"
+        ],
+        "n_analyses": 4,
+        "words": [
+          "il",
+          "tempo",
+          "cura",
+          "ferite"
+        ]
+      }
+    },
+    {
+      "id": "OK2",
+      "text": "ogni giorno conta",
+      "gold": "PASS",
+      "why": "DET NOUN VER",
+      "pred": "PASS",
+      "outcome": "TP",
+      "detail": {
+        "verdict": "PASS",
+        "structure": "DET/NOUN/VER",
+        "reason": null,
+        "grammar_version": "g1_seq_v2",
+        "coverage_gap": null,
+        "interpretations": [
+          "DET/NOUN/VER"
+        ],
+        "n_analyses": 3,
+        "words": [
+          "ogni",
+          "giorno",
+          "conta"
+        ]
+      }
+    },
+    {
+      "id": "OK3",
+      "text": "chi cerca trova",
+      "gold": "PASS",
+      "why": "PRO VER VER proverbiale",
+      "pred": "PASS",
+      "outcome": "TP",
+      "detail": {
+        "verdict": "PASS",
+        "structure": "PRO/VER/VER",
+        "reason": null,
+        "grammar_version": "g1_seq_v2",
+        "coverage_gap": null,
+        "interpretations": [
+          "PRO/VER/VER"
+        ],
+        "n_analyses": 3,
+        "words": [
+          "chi",
+          "cerca",
+          "trova"
+        ]
+      }
+    },
+    {
+      "id": "OK4",
+      "text": "il silenzio insegna verita",
+      "gold": "PASS",
+      "why": "DET NOUN VER NOUN",
+      "pred": "PASS",
+      "outcome": "TP",
+      "detail": {
+        "verdict": "PASS",
+        "structure": "DET/NOUN/VER/NOUN",
+        "reason": null,
+        "grammar_version": "g1_seq_v2",
+        "coverage_gap": null,
+        "interpretations": [
+          "DET/NOUN/VER/NOUN"
+        ],
+        "n_analyses": 4,
+        "words": [
+          "il",
+          "silenzio",
+          "insegna",
+          "verita"
+        ]
+      }
+    },
+    {
+      "id": "OK5",
+      "text": "la pazienza vince tutto",
+      "gold": "PASS",
+      "why": "DET NOUN VER NOUN",
+      "pred": "PASS",
+      "outcome": "TP",
+      "detail": {
+        "verdict": "PASS",
+        "structure": "DET/NOUN/VER/PRO",
+        "reason": null,
+        "grammar_version": "g1_seq_v2",
+        "coverage_gap": null,
+        "interpretations": [
+          "DET/NOUN/VER/PRO"
+        ],
+        "n_analyses": 4,
+        "words": [
+          "la",
+          "pazienza",
+          "vince",
+          "tutto"
+        ]
+      }
+    },
+    {
+      "id": "BAD1",
+      "text": "il tempo",
+      "gold": "FAIL",
+      "why": "clausola incompleta",
+      "pred": "FAIL",
+      "outcome": "TN",
+      "detail": {
+        "verdict": "FAIL",
+        "structure": null,
+        "reason": "incomplete_clause",
+        "grammar_version": "g1_seq_v2",
+        "coverage_gap": null,
+        "interpretations": null,
+        "n_analyses": 2,
+        "words": [
+          "il",
+          "tempo"
+        ]
+      }
+    },
+    {
+      "id": "BAD2",
+      "text": "cura insegna tempo",
+      "gold": "FAIL",
+      "why": "ordine/verbi",
+      "pred": "FAIL",
+      "outcome": "TN",
+      "detail": {
+        "verdict": "FAIL",
+        "structure": "VER+VER",
+        "reason": "adjacent_finite_3s_verbs",
+        "grammar_version": "g1_seq_v2",
+        "coverage_gap": null,
+        "interpretations": null,
+        "n_analyses": 3,
+        "words": [
+          "cura",
+          "insegna",
+          "tempo"
+        ]
+      }
+    },
+    {
+      "id": "BAD3",
+      "text": "le tempo cura ferite",
+      "gold": "FAIL",
+      "why": "accordo DET-NOUN",
+      "pred": "FAIL",
+      "outcome": "TN",
+      "detail": {
+        "verdict": "FAIL",
+        "structure": "DET-NOUN",
+        "reason": "det_noun_agreement",
+        "grammar_version": "g1_seq_v2",
+        "coverage_gap": null,
+        "interpretations": null,
+        "n_analyses": 4,
+        "words": [
+          "le",
+          "tempo",
+          "cura",
+          "ferite"
+        ]
+      }
+    },
+    {
+      "id": "HO1",
+      "text": "ogni male insegna qualcosa",
+      "gold": "PASS",
+      "why": "DET NOUN VER NOUN",
+      "pred": "PASS",
+      "outcome": "TP",
+      "detail": {
+        "verdict": "PASS",
+        "structure": "DET/NOUN/VER/PRO",
+        "reason": null,
+        "grammar_version": "g1_seq_v2",
+        "coverage_gap": null,
+        "interpretations": [
+          "DET/NOUN/VER/PRO"
+        ],
+        "n_analyses": 4,
+        "words": [
+          "ogni",
+          "male",
+          "insegna",
+          "qualcosa"
+        ]
+      }
+    },
+    {
+      "id": "HO2",
+      "text": "chi tace acconsente",
+      "gold": "PASS",
+      "why": "PRO VER VER",
+      "pred": "PASS",
+      "outcome": "TP",
+      "detail": {
+        "verdict": "PASS",
+        "structure": "PRO/VER/VER",
+        "reason": null,
+        "grammar_version": "g1_seq_v2",
+        "coverage_gap": null,
+        "interpretations": [
+          "PRO/VER/VER"
+        ],
+        "n_analyses": 3,
+        "words": [
+          "chi",
+          "tace",
+          "acconsente"
+        ]
+      }
+    },
+    {
+      "id": "HO3",
+      "text": "il coraggio apre strade",
+      "gold": "PASS",
+      "why": "DET NOUN VER NOUN",
+      "pred": "PASS",
+      "outcome": "TP",
+      "detail": {
+        "verdict": "PASS",
+        "structure": "DET/NOUN/VER/NOUN",
+        "reason": null,
+        "grammar_version": "g1_seq_v2",
+        "coverage_gap": null,
+        "interpretations": [
+          "DET/NOUN/VER/NOUN"
+        ],
+        "n_analyses": 4,
+        "words": [
+          "il",
+          "coraggio",
+          "apre",
+          "strade"
+        ]
+      }
+    }
+  ]
+}

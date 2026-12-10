@@ -1,0 +1,87 @@
+[
+  {
+    "n_trees": 1,
+    "status": "PASS",
+    "surfaces": [
+      "Il",
+      "tempo",
+      "cura",
+      "le",
+      "ferite"
+    ],
+    "text": "Il tempo cura le ferite",
+    "tree0": "(S[]\n  (NP[GEN='Masc', NUM='Sg', PER=3]\n    (Det[DEF='Def', GEN='Masc', NUM='Sg'] il)\n    (N[GEN='Masc', NUM='Sg'] tempo))\n  (VP[NUM='Sg', PER=3]\n    (V[NUM='Sg', PER=3, VAL=2] cura)\n    (NP[GEN='Fem', NUM='Pl', PER=3]\n      (Det[DEF='Def', GEN='Fem', NUM='Pl'] le)\n      (N[GEN='Fem', NUM='Pl'] ferite))))",
+    "unanalyzed": []
+  },
+  {
+    "n_trees": 0,
+    "status": "FAIL",
+    "surfaces": [
+      "La",
+      "memoria",
+      "curiamo",
+      "ricordi"
+    ],
+    "text": "La memoria curiamo ricordi",
+    "tree0": null,
+    "unanalyzed": []
+  },
+  {
+    "n_trees": 1,
+    "status": "PASS",
+    "surfaces": [
+      "Il",
+      "tempo",
+      "cura",
+      "ogni",
+      "ferita"
+    ],
+    "text": "Il tempo cura ogni ferita",
+    "tree0": "(S[]\n  (NP[GEN='Masc', NUM='Sg', PER=3]\n    (Det[DEF='Def', GEN='Masc', NUM='Sg'] il)\n    (N[GEN='Masc', NUM='Sg'] tempo))\n  (VP[NUM='Sg', PER=3]\n    (V[NUM='Sg', PER=3, VAL=2] cura)\n    (NP[GEN='Fem', NUM='Sg', PER=3]\n      (Det[DEF='Quant', GEN='Fem', NUM='Sg'] ogni)\n      (N[GEN='Fem', NUM='Sg'] ferita))))",
+    "unanalyzed": []
+  },
+  {
+    "n_trees": 0,
+    "status": "FAIL",
+    "surfaces": [
+      "Il",
+      "tempo",
+      "cura",
+      "le",
+      "ferite",
+      "e"
+    ],
+    "text": "Il tempo cura le ferite e",
+    "tree0": null,
+    "unanalyzed": []
+  },
+  {
+    "n_trees": 0,
+    "status": "FAIL",
+    "surfaces": [
+      "I",
+      "sogni",
+      "apre",
+      "nuove",
+      "strade"
+    ],
+    "text": "I sogni apre nuove strade",
+    "tree0": null,
+    "unanalyzed": []
+  },
+  {
+    "n_trees": null,
+    "status": "OUT_OF_DOMAIN",
+    "surfaces": [
+      "Il",
+      "tempo",
+      "cura",
+      "xyz"
+    ],
+    "text": "Il tempo cura xyz",
+    "tree0": null,
+    "unanalyzed": [
+      "xyz"
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+{"id": "H01", "text": "La quiete non richiede che il mondo smetta di muoversi.", "label": "PASS", "set": "HELD_OUT"}
+{"id": "H02", "text": "Talvolta ciò che difendiamo è proprio ciò che ci imprigiona.", "label": "PASS", "set": "HELD_OUT"}
+{"id": "H03", "text": "Anche il silenzio cambia quando impariamo ad ascoltarlo.", "label": "PASS", "set": "HELD_OUT"}
+{"id": "H04", "text": "Se ascoltiamo il silenzio, possiamo riconoscere le nostre domande.", "label": "PASS", "set": "HELD_OUT"}
+{"id": "H05", "text": "il ogni tempo cura", "label": "FAIL", "set": "HELD_OUT"}
+{"id": "H06", "text": "Il memoria custodisce ricordi.", "label": "FAIL", "set": "HELD_OUT"}
+{"id": "H07", "text": "I sogni apre nuove strade.", "label": "FAIL", "set": "HELD_OUT"}
+{"id": "H08", "text": "il tempo cura insegna", "label": "FAIL", "set": "HELD_OUT"}
+{"id": "H09", "text": "La pace nasce within the heart.", "label": "OUT_OF_DOMAIN", "set": "HELD_OUT"}
+{"id": "H10", "text": "La pace nasce dentro di noi. שלום עולם", "label": "OUT_OF_DOMAIN", "set": "HELD_OUT"}

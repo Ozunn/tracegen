@@ -1,0 +1,38 @@
+{
+  "downloads": [
+    {
+      "url": "https://archive.org/stream/tagoreuccellimigranti/tagoreuccellimigranti_djvu.txt",
+      "path": "Biblioteca\\ITALIAN_LIBRARY\\raw\\tagore_uccelli_migranti_stream.txt",
+      "bytes": 215725,
+      "sha256": "b2decf280d369d02176b315eaaf6675b6ddea2786b0e490e038a8ec956982054"
+    },
+    {
+      "url": "https://archive.org/download/LaoTseRegolaCelesteCastellani/LaoTseRegolaCelesteCastellani_djvu.txt",
+      "path": "Biblioteca\\ITALIAN_LIBRARY\\raw\\castellani_ia_djvu.txt",
+      "bytes": 465859,
+      "sha256": "d30d8292a4890db690308a3e363b40f30d9e70af0edd0bb16419e63fd160b025"
+    },
+    {
+      "url": "https://www.heusos.com/xinxin-ming.html",
+      "path": "Biblioteca\\ITALIAN_LIBRARY\\raw\\heusos_xinxin_ming.html",
+      "bytes": 102253,
+      "sha256": "b1da39696b62910996b9ce98f0b5ae145405520f90891df2419d83a4df4d25af"
+    },
+    {
+      "url": "https://arsvajrae.com/it/sources/books/dhp/",
+      "path": "Biblioteca\\ITALIAN_LIBRARY\\raw\\arsvajrae_dhp_page.html",
+      "bytes": 42309,
+      "sha256": "3363c185dc6918459d9358940703f010204720c00be819ffa61e32a7987d1917"
+    }
+  ],
+  "units_built": {
+    "zappa": 0
+  },
+  "errors": [
+    "castellani_pdf:HTTP Error 404: Not Found",
+    "tagore_uccelli_migranti_djvu.txt:HTTP Error 404: Not Found"
+  ],
+  "notes": [
+    "bilara_zappa_files=0"
+  ]
+}

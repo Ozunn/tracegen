@@ -1,0 +1,55 @@
+{
+  "count": 300,
+  "sources": [
+    {
+      "file": "raccoltadiprove00giusgoog_djvu.txt",
+      "bytes": 1156519,
+      "extracted": 21308,
+      "sha256": "e4c6cda796673de2c2436243b8ce95f046cd15d1bf487370a9a672ddd1a1f8f1",
+      "rights": "Giusti 1853 public domain OCR via Internet Archive"
+    },
+    {
+      "file": "bub_gb_PAOZTLWs1v4C_djvu.txt",
+      "bytes": 577636,
+      "extracted": 11365,
+      "sha256": "031abaaca12e72fc46a7d9c52721d4bc6870a54d0d9de7a378702152e493bc22",
+      "rights": "Giusti 1853 public domain OCR via Internet Archive"
+    }
+  ],
+  "theme_hist": {
+    "generale": 256,
+    "tempo": 22,
+    "parola": 10,
+    "lavoro": 3,
+    "amore": 3,
+    "denaro": 4,
+    "amicizia": 2
+  },
+  "length_hist": {
+    "3": 2,
+    "4": 6,
+    "5": 3,
+    "6": 1,
+    "7": 20,
+    "8": 47,
+    "9": 71,
+    "10": 73,
+    "11": 51,
+    "12": 20,
+    "14": 2,
+    "18": 1,
+    "19": 1,
+    "20": 2
+  },
+  "syntax_hist": {
+    "principale": 96,
+    "coordinazione": 153,
+    "negazione": 37,
+    "condizionale": 10,
+    "comparativa": 2,
+    "relativa_generica": 2
+  },
+  "redistributable_full_ocr": false,
+  "sample_for_review": "sample_review.json",
+  "sha256_jsonl": "73a2d13ecfdb6e2dbe739e5fae26379d8b29d2d5e8efffe2a0d407d125f127b2"
+}

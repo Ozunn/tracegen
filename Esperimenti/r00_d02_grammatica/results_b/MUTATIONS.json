@@ -1,0 +1,153 @@
+{
+  "n": 12,
+  "ok": 12,
+  "by_class": {
+    "VIOLATION": {
+      "n": 7,
+      "ok": 7
+    },
+    "VALID_TRANSFORM": {
+      "n": 4,
+      "ok": 4
+    },
+    "OUT_OF_DOMAIN": {
+      "n": 1,
+      "ok": 1
+    }
+  },
+  "rows": [
+    {
+      "id": "M01",
+      "base": "Il tempo cura le ferite",
+      "mutated": "I tempi cura le ferite",
+      "mutation": "SUBJ_NUM_WITHOUT_VERB",
+      "expected": "FAIL",
+      "class": "VIOLATION",
+      "base_status": "PASS",
+      "mut_status": "FAIL",
+      "match_expected": true
+    },
+    {
+      "id": "M02",
+      "base": "Il tempo cura le ferite",
+      "mutated": "I tempi curano le ferite",
+      "mutation": "SUBJ_AND_VERB_PL",
+      "expected": "PASS",
+      "class": "VALID_TRANSFORM",
+      "base_status": "PASS",
+      "mut_status": "PASS",
+      "match_expected": true
+    },
+    {
+      "id": "M03",
+      "base": "La memoria custodisce ricordi",
+      "mutated": "Il memoria custodisce ricordi",
+      "mutation": "DET_GENDER",
+      "expected": "FAIL",
+      "class": "VIOLATION",
+      "base_status": "PASS",
+      "mut_status": "FAIL",
+      "match_expected": true
+    },
+    {
+      "id": "M04",
+      "base": "La memoria custodisce ricordi",
+      "mutated": "Le memorie custodiscono ricordi",
+      "mutation": "SUBJ_PL_METAMORPHIC",
+      "expected": "PASS",
+      "class": "VALID_TRANSFORM",
+      "base_status": "PASS",
+      "mut_status": "PASS",
+      "match_expected": true
+    },
+    {
+      "id": "M05",
+      "base": "Il tempo cura le ferite",
+      "mutated": "Il tempo curiamo le ferite",
+      "mutation": "VERB_PERSON",
+      "expected": "FAIL",
+      "class": "VIOLATION",
+      "base_status": "PASS",
+      "mut_status": "FAIL",
+      "match_expected": true
+    },
+    {
+      "id": "M06",
+      "base": "Il tempo cura le ferite",
+      "mutated": "Il tempo cura",
+      "mutation": "DROP_OBJ_V2",
+      "expected": "FAIL",
+      "class": "VIOLATION",
+      "base_status": "PASS",
+      "mut_status": "FAIL",
+      "match_expected": true
+    },
+    {
+      "id": "M07",
+      "base": "Il tempo cura le ferite",
+      "mutated": "Il tempo cura le ferite e",
+      "mutation": "TRAILING_CONJ",
+      "expected": "FAIL",
+      "class": "VIOLATION",
+      "base_status": "PASS",
+      "mut_status": "FAIL",
+      "match_expected": true
+    },
+    {
+      "id": "M08",
+      "base": "Il tempo cura le ferite",
+      "mutated": "Il tempo cura le ferite xyz",
+      "mutation": "FOREIGN_TOKEN",
+      "expected": "OUT_OF_DOMAIN",
+      "class": "OUT_OF_DOMAIN",
+      "base_status": "PASS",
+      "mut_status": "OUT_OF_DOMAIN",
+      "match_expected": true
+    },
+    {
+      "id": "M09",
+      "base": "Il silenzio cambia",
+      "mutated": "Il silenzio cambia cambia",
+      "mutation": "DUP_VERB",
+      "expected": "FAIL",
+      "class": "VIOLATION",
+      "base_status": "PASS",
+      "mut_status": "FAIL",
+      "match_expected": true
+    },
+    {
+      "id": "M10",
+      "base": "I sogni aprono nuove strade",
+      "mutated": "I sogni apre nuove strade",
+      "mutation": "VERB_NUM",
+      "expected": "FAIL",
+      "class": "VIOLATION",
+      "base_status": "PASS",
+      "mut_status": "FAIL",
+      "match_expected": true
+    },
+    {
+      "id": "M11",
+      "base": "Il tempo cura ogni ferita",
+      "mutated": "Il tempo cura ogni ferita",
+      "mutation": "IDENTITY",
+      "expected": "PASS",
+      "class": "VALID_TRANSFORM",
+      "base_status": "PASS",
+      "mut_status": "PASS",
+      "match_expected": true
+    },
+    {
+      "id": "M12",
+      "base": "La distanza nasce",
+      "mutated": "Le distanze nascono",
+      "mutation": "METAMORPHIC_PL",
+      "expected": "PASS",
+      "class": "VALID_TRANSFORM",
+      "base_status": "PASS",
+      "mut_status": "PASS",
+      "match_expected": true
+    }
+  ],
+  "label_source": "precondizioni manuali versionate; non etichette da G1"
+}

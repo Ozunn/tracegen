@@ -1,0 +1,22 @@
+# Tracegen local git ignore
+**/venv/
+**/.venv/
+**/__pycache__/
+**/*.pyc
+**/.cache/
+**/node_modules/
+Esperimenti/r00_d02_grammatica/vendor/nltk_pkg/
+Esperimenti/r00_lingua/.cache/
+Esperimenti/r00_lingua/gf/core/
+Esperimenti/**/venv/
+Must review/*.zip
+*.zip
+.env
+*.pem
+*.key
+**/credentials*
+**/.DS_Store
+Thumbs.db
+Esperimenti/_must_review_stage*/
+Esperimenti/_tmp*/
+**/agent-tools/

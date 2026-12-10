@@ -1,0 +1,105 @@
+{
+  "verified_n": 111,
+  "rejected_n": 0,
+  "quarantine_n": 0,
+  "duplicates_n": 0,
+  "sources": {
+    "ws_leopardi_pensieri_1932": 111
+  },
+  "content_types": {
+    "pensiero": 111
+  },
+  "length": {
+    "min": 12,
+    "max": 1049,
+    "median": 122,
+    "p10": 31,
+    "p90": 359,
+    "mean": 170.37
+  },
+  "provenance_coverage_verified": 1.0,
+  "rights_admissible_verified": true,
+  "top_tokens": [
+    [
+      "della",
+      126
+    ],
+    [
+      "sono",
+      118
+    ],
+    [
+      "loro",
+      118
+    ],
+    [
+      "come",
+      113
+    ],
+    [
+      "uomini",
+      98
+    ],
+    [
+      "perché",
+      94
+    ],
+    [
+      "altri",
+      74
+    ],
+    [
+      "mondo",
+      70
+    ],
+    [
+      "cosa",
+      69
+    ],
+    [
+      "cosí",
+      64
+    ],
+    [
+      "delle",
+      59
+    ],
+    [
+      "quale",
+      58
+    ],
+    [
+      "cose",
+      55
+    ],
+    [
+      "anche",
+      54
+    ],
+    [
+      "ogni",
+      51
+    ],
+    [
+      "alla",
+      51
+    ],
+    [
+      "parte",
+      49
+    ],
+    [
+      "questo",
+      48
+    ],
+    [
+      "vita",
+      48
+    ],
+    [
+      "nella",
+      47
+    ]
+  ],
+  "note": "Nessuna struttura sintattica/semantica dichiarata estratta; solo conteggi testuali"
+}

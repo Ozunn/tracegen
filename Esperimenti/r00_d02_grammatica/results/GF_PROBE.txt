@@ -1,0 +1,20 @@
+il tempo cura le ferite
+
+i sogni aprono strade nuove
+
+la memoria custodisce ricordi
+
+il silenzio cambia
+
+ogni distanza nasce
+
+il tempo cura le ferite
+
+UtterS (UseCl (PredNPVP (DetCN theSg_Det (UseN tempo_N)) (ComplV2 curare_V2 (DetCN thePl_Det (UseN ferita_N)))))
+u1
+
+UtterS (UseCl (PredNPVP (DetCN thePl_Det (UseN sogno_N)) (ComplV2 aprire_V2 (DetCN aPl_Det (AdjCN (UseA nuovo_A) (UseN strada_N))))))
+u2
+
+The parser failed at token 2: "ogni"
+The parser failed at token 3: "apre"

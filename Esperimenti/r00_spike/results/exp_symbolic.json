@@ -1,0 +1,82 @@
+{
+  "enum_vs_dfa": {
+    "n": 4,
+    "k": 3,
+    "enum_count": 8,
+    "dfa_count": 8,
+    "equal": true,
+    "expected_formula": 8
+  },
+  "z3_circular_ok": {
+    "z3": "sat",
+    "enum_ok": true,
+    "agree": true,
+    "enum_failures": []
+  },
+  "z3_linear_fixed4": {
+    "z3": "unsat",
+    "enum_ok": false,
+    "agree": true,
+    "enum_failures": [
+      {
+        "start": 0,
+        "dir": -1,
+        "reason": "no_closure"
+      },
+      {
+        "start": 1,
+        "dir": 1,
+        "reason": "no_closure"
+      },
+      {
+        "start": 1,
+        "dir": -1,
+        "reason": "no_closure"
+      },
+      {
+        "start": 2,
+        "dir": 1,
+        "reason": "no_closure"
+      },
+      {
+        "start": 2,
+        "dir": -1,
+        "reason": "no_closure"
+      },
+      {
+        "start": 3,
+        "dir": 1,
+        "reason": "no_closure"
+      }
+    ]
+  },
+  "z3_agreement": {
+    "find_bad_agreement": "sat",
+    "bad_model": {
+      "num0": 1,
+      "numV": 0,
+      "num1": 0
+    },
+    "exists_good": "sat",
+    "note": "Z3 trova sia violazioni sia modelli validi; non e un accettore del generatore."
+  },
+  "tautology_trap": {
+    "generator_accepts": [
+      "aaa",
+      "aba",
+      "bab",
+      "bbb"
+    ],
+    "tautological_rejects": [],
+    "independent_rejects": [
+      "aaa",
+      "bbb"
+    ],
+    "lesson": "Il verificatore tautologico non trova mai errori. Solo un accettore con regola distinta puo falsificare.",
+    "pass_anti_tautology_test": true
+  },
+  "hypothesis_reverse": {
+    "hypothesis_version": "6.131.30",
+    "result": "PASS"
+  }
+}

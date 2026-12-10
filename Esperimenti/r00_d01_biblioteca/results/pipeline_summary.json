@@ -1,0 +1,18 @@
+{
+  "extracted": 111,
+  "verified": 111,
+  "quarantine": 0,
+  "rejected": 0,
+  "duplicates": 0,
+  "commercial_admissible": 111,
+  "blocked": 0,
+  "tokenizer": "whitespace_regex_S_plus",
+  "documental_tokens_sum": 18911,
+  "linguistic_tokens_sum": 18800,
+  "documental_median": 122,
+  "linguistic_median": 121,
+  "headings_removed": 111,
+  "provenance_ok_verified": true,
+  "extraction_stamp_utc": "2026-12-10T01:14:14Z",
+  "note_supervisor_baseline": "Conteggio precedente atteso 18911/18800 e mediane 122/121 sullo stesso tokenizer"
+}

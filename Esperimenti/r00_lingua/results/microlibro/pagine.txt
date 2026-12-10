@@ -1,0 +1,14 @@
+MICRO-LIBRO SAFE (sperimentale, non certificato)
+
+Pagina 0: il  la  un
+Pagina 1: tempo  silenzio  coraggio
+Pagina 2: cura  insegna  apre
+Pagina 3: ferite  verita  strade
+
+Esempi di tracce (G1+G2+G3 PASS nel modello dichiarato):
+- il tempo cura ferite
+- il silenzio insegna verita
+- il coraggio apre strade
+- un tempo cura ferite
+- un silenzio insegna verita
+- un coraggio apre strade

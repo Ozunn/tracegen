@@ -1,0 +1,16 @@
+{
+  "g1_regression": {"tp": 3, "tn": 11, "fp": 0, "fn": 0, "unknown": 0},
+  "g1_held_out": {"tp": 4, "tn": 4, "fp": 0, "fn": 0, "ood_handled": 2},
+  "minimal_pairs_ok": "3/3",
+  "gf_pgf_compile": true,
+  "gf_linearize_u1": "il tempo cura le ferite",
+  "gf_coverage_limit": "aprono vs apriscono (RGL)",
+  "pilot_literary_n": 35,
+  "fixtures_n": 8,
+  "pilot_morph_mean_coverage": 0.938,
+  "constructions_in_library": 5,
+  "morphit_status": "FULL_DICTIONARY",
+  "morphit_sha256": "705da3220c8b7dafa0731f057303da0c474efe248abe6d7ae331d1e470fd55fa",
+  "dual_run_identical": true,
+  "disclaimer": "Metriche di laboratorio nel dominio supportato; non accuratezza universale dell'italiano"
+}

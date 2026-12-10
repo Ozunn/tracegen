@@ -1,0 +1,7 @@
+{
+  "n_total": 30,
+  "n_held_out": 10,
+  "n_dev": 10,
+  "n_val": 10,
+  "note": "Held-out congelato; etichette motivate indipendentemente dal motore GF"
+}

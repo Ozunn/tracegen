@@ -1,0 +1,28 @@
+{
+  "started": "2026-12-09T23:53:36",
+  "runs": [
+    {
+      "script": "exp_structure.py",
+      "returncode": 0,
+      "seconds": 0.083,
+      "stdout": "{\n  \"wrote\": \"D:\\\\Work PERSONAL\\\\PROGETTI\\\\Alter-Eco\\\\LAVORI\\\\2026\\\\COLLANA - LIBRI DA SCRIVERE\\\\La traccia\\\\Tracegen\\\\Piani\\\\Tracegen_Oracolo_delle_tracce\\\\Esperimenti\\\\r00_spike\\\\results\\\\exp_structure.json\",\n  \"A_match\": true,\n  \"dead_end_linear_K4\": true\n}\n",
+      "stderr": ""
+    },
+    {
+      "script": "exp_linguistics.py",
+      "returncode": 0,
+      "seconds": 0.075,
+      "stdout": "{\n  \"wrote\": \"D:\\\\Work PERSONAL\\\\PROGETTI\\\\Alter-Eco\\\\LAVORI\\\\2026\\\\COLLANA - LIBRI DA SCRIVERE\\\\La traccia\\\\Tracegen\\\\Piani\\\\Tracegen_Oracolo_delle_tracce\\\\Esperimenti\\\\r00_spike\\\\results\\\\exp_linguistics.json\",\n  \"pair_full_g1\": false,\n  \"rich_full_g1\": false,\n  \"local_only\": 28,\n  \"linear_missing\": 6\n}\n",
+      "stderr": ""
+    },
+    {
+      "script": "exp_symbolic.py",
+      "returncode": 0,
+      "seconds": 0.796,
+      "stdout": "{\n  \"wrote\": \"D:\\\\Work PERSONAL\\\\PROGETTI\\\\Alter-Eco\\\\LAVORI\\\\2026\\\\COLLANA - LIBRI DA SCRIVERE\\\\La traccia\\\\Tracegen\\\\Piani\\\\Tracegen_Oracolo_delle_tracce\\\\Esperimenti\\\\r00_spike\\\\results\\\\exp_symbolic.json\",\n  \"enum_dfa_equal\": true,\n  \"z3_linear_unsat_expected\": true,\n  \"anti_tautology\": true,\n  \"hypothesis\": \"PASS\"\n}\n",
+      "stderr": ""
+    }
+  ],
+  "finished": "2026-12-09T23:53:37",
+  "all_ok": true
+}

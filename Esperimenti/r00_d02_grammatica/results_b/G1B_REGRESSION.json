@@ -1,0 +1,2566 @@
+{
+  "n": 22,
+  "tp": 5,
+  "tn": 16,
+  "fp": 0,
+  "fn": 0,
+  "unknown": 0,
+  "ood": 1,
+  "g1_invalidated_blacklist": true,
+  "engine": "FeatureEarleyChartParser+Morph-it",
+  "rows": [
+    {
+      "text": "il ogni tempo cura",
+      "expected": "FAIL",
+      "got": "FAIL",
+      "detail": {
+        "text": "il ogni tempo cura",
+        "status": "FAIL",
+        "reason": "FAIL",
+        "language_status": "ITALIAN_COMPATIBLE",
+        "surfaces": [
+          "il",
+          "ogni",
+          "tempo",
+          "cura"
+        ],
+        "unanalyzed_words": [],
+        "articulations": [
+          {
+            "printed_form": "il",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "il"
+              }
+            ]
+          },
+          {
+            "printed_form": "ogni",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "ogni"
+              }
+            ]
+          },
+          {
+            "printed_form": "tempo",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "tempo"
+              }
+            ]
+          },
+          {
+            "printed_form": "cura",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "cura"
+              }
+            ]
+          }
+        ],
+        "fg": {
+          "ok": false,
+          "n_trees": 0,
+          "trees_head": null,
+          "independence": "FG+Morph-it+VALENCY table; non derivata dal PGF GF"
+        },
+        "proof": null,
+        "contract_note": "PASS solo con albero FG completo; FAIL = dominio lessicale coperto ma unificazione/struttura impossibile; nessuna regex su frasi del benchmark."
+      }
+    },
+    {
+      "text": "il ogni silenzio insegna",
+      "expected": "FAIL",
+      "got": "FAIL",
+      "detail": {
+        "text": "il ogni silenzio insegna",
+        "status": "FAIL",
+        "reason": "FAIL",
+        "language_status": "ITALIAN_COMPATIBLE",
+        "surfaces": [
+          "il",
+          "ogni",
+          "silenzio",
+          "insegna"
+        ],
+        "unanalyzed_words": [],
+        "articulations": [
+          {
+            "printed_form": "il",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "il"
+              }
+            ]
+          },
+          {
+            "printed_form": "ogni",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "ogni"
+              }
+            ]
+          },
+          {
+            "printed_form": "silenzio",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "silenzio"
+              }
+            ]
+          },
+          {
+            "printed_form": "insegna",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "insegna"
+              }
+            ]
+          }
+        ],
+        "fg": {
+          "ok": false,
+          "n_trees": 0,
+          "trees_head": null,
+          "independence": "FG+Morph-it+VALENCY table; non derivata dal PGF GF"
+        },
+        "proof": null,
+        "contract_note": "PASS solo con albero FG completo; FAIL = dominio lessicale coperto ma unificazione/struttura impossibile; nessuna regex su frasi del benchmark."
+      }
+    },
+    {
+      "text": "il ogni ferite cura",
+      "expected": "FAIL",
+      "got": "FAIL",
+      "detail": {
+        "text": "il ogni ferite cura",
+        "status": "FAIL",
+        "reason": "FAIL",
+        "language_status": "ITALIAN_COMPATIBLE",
+        "surfaces": [
+          "il",
+          "ogni",
+          "ferite",
+          "cura"
+        ],
+        "unanalyzed_words": [],
+        "articulations": [
+          {
+            "printed_form": "il",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "il"
+              }
+            ]
+          },
+          {
+            "printed_form": "ogni",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "ogni"
+              }
+            ]
+          },
+          {
+            "printed_form": "ferite",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "ferite"
+              }
+            ]
+          },
+          {
+            "printed_form": "cura",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "cura"
+              }
+            ]
+          }
+        ],
+        "fg": {
+          "ok": false,
+          "n_trees": 0,
+          "trees_head": null,
+          "independence": "FG+Morph-it+VALENCY table; non derivata dal PGF GF"
+        },
+        "proof": null,
+        "contract_note": "PASS solo con albero FG completo; FAIL = dominio lessicale coperto ma unificazione/struttura impossibile; nessuna regex su frasi del benchmark."
+      }
+    },
+    {
+      "text": "il tempo cura ogni",
+      "expected": "FAIL",
+      "got": "FAIL",
+      "detail": {
+        "text": "il tempo cura ogni",
+        "status": "FAIL",
+        "reason": "FAIL",
+        "language_status": "ITALIAN_COMPATIBLE",
+        "surfaces": [
+          "il",
+          "tempo",
+          "cura",
+          "ogni"
+        ],
+        "unanalyzed_words": [],
+        "articulations": [
+          {
+            "printed_form": "il",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "il"
+              }
+            ]
+          },
+          {
+            "printed_form": "tempo",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "tempo"
+              }
+            ]
+          },
+          {
+            "printed_form": "cura",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "cura"
+              }
+            ]
+          },
+          {
+            "printed_form": "ogni",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "ogni"
+              }
+            ]
+          }
+        ],
+        "fg": {
+          "ok": false,
+          "n_trees": 0,
+          "trees_head": null,
+          "independence": "FG+Morph-it+VALENCY table; non derivata dal PGF GF"
+        },
+        "proof": null,
+        "contract_note": "PASS solo con albero FG completo; FAIL = dominio lessicale coperto ma unificazione/struttura impossibile; nessuna regex su frasi del benchmark."
+      }
+    },
+    {
+      "text": "il tempo cura insegna",
+      "expected": "PASS",
+      "got": "PASS",
+      "detail": {
+        "text": "il tempo cura insegna",
+        "status": "PASS",
+        "reason": "PASS",
+        "language_status": "ITALIAN_COMPATIBLE",
+        "surfaces": [
+          "il",
+          "tempo",
+          "cura",
+          "insegna"
+        ],
+        "unanalyzed_words": [],
+        "articulations": [
+          {
+            "printed_form": "il",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "il"
+              }
+            ]
+          },
+          {
+            "printed_form": "tempo",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "tempo"
+              }
+            ]
+          },
+          {
+            "printed_form": "cura",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "cura"
+              }
+            ]
+          },
+          {
+            "printed_form": "insegna",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "insegna"
+              }
+            ]
+          }
+        ],
+        "fg": {
+          "ok": true,
+          "n_trees": 1,
+          "trees_head": "(S[]\n  (NP[GEN='Masc', NUM='Sg', PER=3]\n    (Det[DEF='Def', GEN='Masc', NUM='Sg'] il)\n    (N[GEN='Masc', NUM='Sg'] tempo))\n  (VP[NUM='Sg', PER=3]\n    (V[NUM='Sg', PER=3, VAL=2] cura)\n    (NP[GEN='Fem', NUM='Sg', PER=3] (N[GEN='Fem', NUM='Sg'] insegna))))",
+          "independence": "FG+Morph-it+VALENCY table; non derivata dal PGF GF"
+        },
+        "proof": {
+          "surfaces": [
+            "il",
+            "tempo",
+            "cura",
+            "insegna"
+          ],
+          "n_tokens": 4,
+          "coverage": "FULL_SEQUENCE",
+          "trees": [
+            "(S[]\n  (NP[GEN='Masc', NUM='Sg', PER=3]\n    (Det[DEF='Def', GEN='Masc', NUM='Sg'] il)\n    (N[GEN='Masc', NUM='Sg'] tempo))\n  (VP[NUM='Sg', PER=3]\n    (V[NUM='Sg', PER=3, VAL=2] cura)\n    (NP[GEN='Fem', NUM='Sg', PER=3] (N[GEN='Fem', NUM='Sg'] insegna))))"
+          ],
+          "n_analyses": 1,
+          "engine": "nltk.FeatureEarleyChartParser",
+          "rules": [
+            "S -> NP[NUM,PER] VP[NUM,PER]",
+            "VP -> V[VAL=1] | V[VAL=2] NP",
+            "NP -> Det N | Det A N | Det N A | A N | N"
+          ],
+          "constraints_satisfied": [
+            "det_noun_gender_number_unify",
+            "subject_verb_number_person_unify",
+            "valency_in_domain",
+            "no_unconsumed_tokens"
+          ],
+          "alternative_readings": {
+            "il": [
+              {
+                "LEMMA": "il",
+                "GENDER": "Masc",
+                "NUMBER": "Sg",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "Def",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "ART-M:s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "Det"
+              }
+            ],
+            "tempo": [
+              {
+                "LEMMA": "tempo",
+                "GENDER": "Masc",
+                "NUMBER": "Sg",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "NOUN-M:s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "N"
+              }
+            ],
+            "cura": [
+              {
+                "LEMMA": "cura",
+                "GENDER": "Fem",
+                "NUMBER": "Sg",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "NOUN-F:s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "N"
+              },
+              {
+                "LEMMA": "curare",
+                "GENDER": "UNKNOWN",
+                "NUMBER": "Sg",
+                "PERSON": "2",
+                "TENSE": "PRES",
+                "MOOD": "UNKNOWN",
+                "VERB_FORM": "FIN",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "UNKNOWN",
+                "POLARITY": "N/A",
+                "RAW": "VER:impr+pres+2+s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "V"
+              },
+              {
+                "LEMMA": "curare",
+                "GENDER": "UNKNOWN",
+                "NUMBER": "Sg",
+                "PERSON": "3",
+                "TENSE": "PRES",
+                "MOOD": "IND",
+                "VERB_FORM": "FIN",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "UNKNOWN",
+                "POLARITY": "N/A",
+                "RAW": "VER:ind+pres+3+s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "V"
+              }
+            ],
+            "insegna": [
+              {
+                "LEMMA": "insegna",
+                "GENDER": "Fem",
+                "NUMBER": "Sg",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "NOUN-F:s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "N"
+              },
+              {
+                "LEMMA": "insegnare",
+                "GENDER": "UNKNOWN",
+                "NUMBER": "Sg",
+                "PERSON": "2",
+                "TENSE": "PRES",
+                "MOOD": "UNKNOWN",
+                "VERB_FORM": "FIN",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "UNKNOWN",
+                "POLARITY": "N/A",
+                "RAW": "VER:impr+pres+2+s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "V"
+              },
+              {
+                "LEMMA": "insegnare",
+                "GENDER": "UNKNOWN",
+                "NUMBER": "Sg",
+                "PERSON": "3",
+                "TENSE": "PRES",
+                "MOOD": "IND",
+                "VERB_FORM": "FIN",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "UNKNOWN",
+                "POLARITY": "N/A",
+                "RAW": "VER:ind+pres+3+s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "V"
+              }
+            ]
+          },
+          "punct_observed": [],
+          "grammar_version": "TracegenFG_LevelA_v1",
+          "lexicon_version": "morph_it_048+DET_TABLE+VALENCY"
+        },
+        "contract_note": "PASS solo con albero FG completo; FAIL = dominio lessicale coperto ma unificazione/struttura impossibile; nessuna regex su frasi del benchmark."
+      }
+    },
+    {
+      "text": "il tempo curiamo ferite",
+      "expected": "FAIL",
+      "got": "FAIL",
+      "detail": {
+        "text": "il tempo curiamo ferite",
+        "status": "FAIL",
+        "reason": "FAIL",
+        "language_status": "ITALIAN_COMPATIBLE",
+        "surfaces": [
+          "il",
+          "tempo",
+          "curiamo",
+          "ferite"
+        ],
+        "unanalyzed_words": [],
+        "articulations": [
+          {
+            "printed_form": "il",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "il"
+              }
+            ]
+          },
+          {
+            "printed_form": "tempo",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "tempo"
+              }
+            ]
+          },
+          {
+            "printed_form": "curiamo",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "curiamo"
+              }
+            ]
+          },
+          {
+            "printed_form": "ferite",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "ferite"
+              }
+            ]
+          }
+        ],
+        "fg": {
+          "ok": false,
+          "n_trees": 0,
+          "trees_head": null,
+          "independence": "FG+Morph-it+VALENCY table; non derivata dal PGF GF"
+        },
+        "proof": null,
+        "contract_note": "PASS solo con albero FG completo; FAIL = dominio lessicale coperto ma unificazione/struttura impossibile; nessuna regex su frasi del benchmark."
+      }
+    },
+    {
+      "text": "i sogni cura ferite",
+      "expected": "FAIL",
+      "got": "FAIL",
+      "detail": {
+        "text": "i sogni cura ferite",
+        "status": "FAIL",
+        "reason": "FAIL",
+        "language_status": "ITALIAN_COMPATIBLE",
+        "surfaces": [
+          "i",
+          "sogni",
+          "cura",
+          "ferite"
+        ],
+        "unanalyzed_words": [],
+        "articulations": [
+          {
+            "printed_form": "i",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "i"
+              }
+            ]
+          },
+          {
+            "printed_form": "sogni",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "sogni"
+              }
+            ]
+          },
+          {
+            "printed_form": "cura",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "cura"
+              }
+            ]
+          },
+          {
+            "printed_form": "ferite",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "ferite"
+              }
+            ]
+          }
+        ],
+        "fg": {
+          "ok": false,
+          "n_trees": 0,
+          "trees_head": null,
+          "independence": "FG+Morph-it+VALENCY table; non derivata dal PGF GF"
+        },
+        "proof": null,
+        "contract_note": "PASS solo con albero FG completo; FAIL = dominio lessicale coperto ma unificazione/struttura impossibile; nessuna regex su frasi del benchmark."
+      }
+    },
+    {
+      "text": "il tempo silenzio",
+      "expected": "FAIL",
+      "got": "FAIL",
+      "detail": {
+        "text": "il tempo silenzio",
+        "status": "FAIL",
+        "reason": "FAIL",
+        "language_status": "ITALIAN_COMPATIBLE",
+        "surfaces": [
+          "il",
+          "tempo",
+          "silenzio"
+        ],
+        "unanalyzed_words": [],
+        "articulations": [
+          {
+            "printed_form": "il",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "il"
+              }
+            ]
+          },
+          {
+            "printed_form": "tempo",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "tempo"
+              }
+            ]
+          },
+          {
+            "printed_form": "silenzio",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "silenzio"
+              }
+            ]
+          }
+        ],
+        "fg": {
+          "ok": false,
+          "n_trees": 0,
+          "trees_head": null,
+          "independence": "FG+Morph-it+VALENCY table; non derivata dal PGF GF"
+        },
+        "proof": null,
+        "contract_note": "PASS solo con albero FG completo; FAIL = dominio lessicale coperto ma unificazione/struttura impossibile; nessuna regex su frasi del benchmark."
+      }
+    },
+    {
+      "text": "la un",
+      "expected": "FAIL",
+      "got": "FAIL",
+      "detail": {
+        "text": "la un",
+        "status": "FAIL",
+        "reason": "FAIL",
+        "language_status": "ITALIAN_COMPATIBLE",
+        "surfaces": [
+          "la",
+          "un"
+        ],
+        "unanalyzed_words": [],
+        "articulations": [
+          {
+            "printed_form": "la",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "la"
+              }
+            ]
+          },
+          {
+            "printed_form": "un",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "un"
+              }
+            ]
+          }
+        ],
+        "fg": {
+          "ok": false,
+          "n_trees": 0,
+          "trees_head": null,
+          "independence": "FG+Morph-it+VALENCY table; non derivata dal PGF GF"
+        },
+        "proof": null,
+        "contract_note": "PASS solo con albero FG completo; FAIL = dominio lessicale coperto ma unificazione/struttura impossibile; nessuna regex su frasi del benchmark."
+      }
+    },
+    {
+      "text": "Il tempo cura le ferite.",
+      "expected": "PASS",
+      "got": "PASS",
+      "detail": {
+        "text": "Il tempo cura le ferite.",
+        "status": "PASS",
+        "reason": "PASS",
+        "language_status": "ITALIAN_COMPATIBLE",
+        "surfaces": [
+          "Il",
+          "tempo",
+          "cura",
+          "le",
+          "ferite"
+        ],
+        "unanalyzed_words": [],
+        "articulations": [
+          {
+            "printed_form": "Il",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "il"
+              }
+            ]
+          },
+          {
+            "printed_form": "tempo",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "tempo"
+              }
+            ]
+          },
+          {
+            "printed_form": "cura",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "cura"
+              }
+            ]
+          },
+          {
+            "printed_form": "le",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "le"
+              }
+            ]
+          },
+          {
+            "printed_form": "ferite",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "ferite"
+              }
+            ]
+          }
+        ],
+        "fg": {
+          "ok": true,
+          "n_trees": 1,
+          "trees_head": "(S[]\n  (NP[GEN='Masc', NUM='Sg', PER=3]\n    (Det[DEF='Def', GEN='Masc', NUM='Sg'] il)\n    (N[GEN='Masc', NUM='Sg'] tempo))\n  (VP[NUM='Sg', PER=3]\n    (V[NUM='Sg', PER=3, VAL=2] cura)\n    (NP[GEN='Fem', NUM='Pl', PER=3]\n      (Det[DEF='Def', GEN='Fem', NUM='Pl'] le)\n      (N[GEN='Fem', NUM='Pl'] ferite))))",
+          "independence": "FG+Morph-it+VALENCY table; non derivata dal PGF GF"
+        },
+        "proof": {
+          "surfaces": [
+            "Il",
+            "tempo",
+            "cura",
+            "le",
+            "ferite"
+          ],
+          "n_tokens": 5,
+          "coverage": "FULL_SEQUENCE",
+          "trees": [
+            "(S[]\n  (NP[GEN='Masc', NUM='Sg', PER=3]\n    (Det[DEF='Def', GEN='Masc', NUM='Sg'] il)\n    (N[GEN='Masc', NUM='Sg'] tempo))\n  (VP[NUM='Sg', PER=3]\n    (V[NUM='Sg', PER=3, VAL=2] cura)\n    (NP[GEN='Fem', NUM='Pl', PER=3]\n      (Det[DEF='Def', GEN='Fem', NUM='Pl'] le)\n      (N[GEN='Fem', NUM='Pl'] ferite))))"
+          ],
+          "n_analyses": 1,
+          "engine": "nltk.FeatureEarleyChartParser",
+          "rules": [
+            "S -> NP[NUM,PER] VP[NUM,PER]",
+            "VP -> V[VAL=1] | V[VAL=2] NP",
+            "NP -> Det N | Det A N | Det N A | A N | N"
+          ],
+          "constraints_satisfied": [
+            "det_noun_gender_number_unify",
+            "subject_verb_number_person_unify",
+            "valency_in_domain",
+            "no_unconsumed_tokens"
+          ],
+          "alternative_readings": {
+            "Il": [
+              {
+                "LEMMA": "il",
+                "GENDER": "Masc",
+                "NUMBER": "Sg",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "Def",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "ART-M:s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "Det"
+              }
+            ],
+            "tempo": [
+              {
+                "LEMMA": "tempo",
+                "GENDER": "Masc",
+                "NUMBER": "Sg",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "NOUN-M:s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "N"
+              }
+            ],
+            "cura": [
+              {
+                "LEMMA": "cura",
+                "GENDER": "Fem",
+                "NUMBER": "Sg",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "NOUN-F:s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "N"
+              },
+              {
+                "LEMMA": "curare",
+                "GENDER": "UNKNOWN",
+                "NUMBER": "Sg",
+                "PERSON": "2",
+                "TENSE": "PRES",
+                "MOOD": "UNKNOWN",
+                "VERB_FORM": "FIN",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "UNKNOWN",
+                "POLARITY": "N/A",
+                "RAW": "VER:impr+pres+2+s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "V"
+              },
+              {
+                "LEMMA": "curare",
+                "GENDER": "UNKNOWN",
+                "NUMBER": "Sg",
+                "PERSON": "3",
+                "TENSE": "PRES",
+                "MOOD": "IND",
+                "VERB_FORM": "FIN",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "UNKNOWN",
+                "POLARITY": "N/A",
+                "RAW": "VER:ind+pres+3+s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "V"
+              }
+            ],
+            "le": [
+              {
+                "LEMMA": "la",
+                "GENDER": "Fem",
+                "NUMBER": "Pl",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "Def",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "ART-F:p",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "Det"
+              },
+              {
+                "LEMMA": "le",
+                "GENDER": "UNKNOWN",
+                "NUMBER": "UNKNOWN",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "PRO-PERS-CLI-3-F-P",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "Pron"
+              },
+              {
+                "LEMMA": "le",
+                "GENDER": "UNKNOWN",
+                "NUMBER": "UNKNOWN",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "PRO-PERS-CLI-3-F-S",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "Pron"
+              }
+            ],
+            "ferite": [
+              {
+                "LEMMA": "ferire",
+                "GENDER": "UNKNOWN",
+                "NUMBER": "Pl",
+                "PERSON": "2",
+                "TENSE": "PRES",
+                "MOOD": "UNKNOWN",
+                "VERB_FORM": "FIN",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "UNKNOWN",
+                "POLARITY": "N/A",
+                "RAW": "VER:impr+pres+2+p",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "V"
+              },
+              {
+                "LEMMA": "ferire",
+                "GENDER": "UNKNOWN",
+                "NUMBER": "Pl",
+                "PERSON": "2",
+                "TENSE": "PRES",
+                "MOOD": "IND",
+                "VERB_FORM": "FIN",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "UNKNOWN",
+                "POLARITY": "N/A",
+                "RAW": "VER:ind+pres+2+p",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "V"
+              },
+              {
+                "LEMMA": "ferire",
+                "GENDER": "UNKNOWN",
+                "NUMBER": "UNKNOWN",
+                "PERSON": "UNKNOWN",
+                "TENSE": "UNKNOWN",
+                "MOOD": "UNKNOWN",
+                "VERB_FORM": "FIN",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "UNKNOWN",
+                "POLARITY": "N/A",
+                "RAW": "VER:part+past+p+f",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "V"
+              },
+              {
+                "LEMMA": "ferita",
+                "GENDER": "Fem",
+                "NUMBER": "Pl",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "NOUN-F:p",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "N"
+              },
+              {
+                "LEMMA": "ferito",
+                "GENDER": "Fem",
+                "NUMBER": "Pl",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "ADJ:pos+f+p",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "A"
+              }
+            ]
+          },
+          "punct_observed": [
+            "."
+          ],
+          "grammar_version": "TracegenFG_LevelA_v1",
+          "lexicon_version": "morph_it_048+DET_TABLE+VALENCY"
+        },
+        "contract_note": "PASS solo con albero FG completo; FAIL = dominio lessicale coperto ma unificazione/struttura impossibile; nessuna regex su frasi del benchmark."
+      }
+    },
+    {
+      "text": "La memoria custodisce ricordi.",
+      "expected": "PASS",
+      "got": "PASS",
+      "detail": {
+        "text": "La memoria custodisce ricordi.",
+        "status": "PASS",
+        "reason": "PASS",
+        "language_status": "ITALIAN_COMPATIBLE",
+        "surfaces": [
+          "La",
+          "memoria",
+          "custodisce",
+          "ricordi"
+        ],
+        "unanalyzed_words": [],
+        "articulations": [
+          {
+            "printed_form": "La",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "la"
+              }
+            ]
+          },
+          {
+            "printed_form": "memoria",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "memoria"
+              }
+            ]
+          },
+          {
+            "printed_form": "custodisce",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "custodisce"
+              }
+            ]
+          },
+          {
+            "printed_form": "ricordi",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "ricordi"
+              }
+            ]
+          }
+        ],
+        "fg": {
+          "ok": true,
+          "n_trees": 1,
+          "trees_head": "(S[]\n  (NP[GEN='Fem', NUM='Sg', PER=3]\n    (Det[DEF='Def', GEN='Fem', NUM='Sg'] la)\n    (N[GEN='Fem', NUM='Sg'] memoria))\n  (VP[NUM='Sg', PER=3]\n    (V[NUM='Sg', PER=3, VAL=2] custodisce)\n    (NP[GEN='Masc', NUM='Pl', PER=3]\n      (N[GEN='Masc', NUM='Pl'] ricordi))))",
+          "independence": "FG+Morph-it+VALENCY table; non derivata dal PGF GF"
+        },
+        "proof": {
+          "surfaces": [
+            "La",
+            "memoria",
+            "custodisce",
+            "ricordi"
+          ],
+          "n_tokens": 4,
+          "coverage": "FULL_SEQUENCE",
+          "trees": [
+            "(S[]\n  (NP[GEN='Fem', NUM='Sg', PER=3]\n    (Det[DEF='Def', GEN='Fem', NUM='Sg'] la)\n    (N[GEN='Fem', NUM='Sg'] memoria))\n  (VP[NUM='Sg', PER=3]\n    (V[NUM='Sg', PER=3, VAL=2] custodisce)\n    (NP[GEN='Masc', NUM='Pl', PER=3]\n      (N[GEN='Masc', NUM='Pl'] ricordi))))"
+          ],
+          "n_analyses": 1,
+          "engine": "nltk.FeatureEarleyChartParser",
+          "rules": [
+            "S -> NP[NUM,PER] VP[NUM,PER]",
+            "VP -> V[VAL=1] | V[VAL=2] NP",
+            "NP -> Det N | Det A N | Det N A | A N | N"
+          ],
+          "constraints_satisfied": [
+            "det_noun_gender_number_unify",
+            "subject_verb_number_person_unify",
+            "valency_in_domain",
+            "no_unconsumed_tokens"
+          ],
+          "alternative_readings": {
+            "La": [
+              {
+                "LEMMA": "la",
+                "GENDER": "Fem",
+                "NUMBER": "Sg",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "Def",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "ART-F:s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "Det"
+              },
+              {
+                "LEMMA": "la",
+                "GENDER": "UNKNOWN",
+                "NUMBER": "UNKNOWN",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "PRO-PERS-CLI-3-F-S",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "Pron"
+              }
+            ],
+            "memoria": [
+              {
+                "LEMMA": "memoria",
+                "GENDER": "Fem",
+                "NUMBER": "Sg",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "NOUN-F:s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "N"
+              }
+            ],
+            "custodisce": [
+              {
+                "LEMMA": "custodire",
+                "GENDER": "UNKNOWN",
+                "NUMBER": "Sg",
+                "PERSON": "3",
+                "TENSE": "PRES",
+                "MOOD": "IND",
+                "VERB_FORM": "FIN",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "UNKNOWN",
+                "POLARITY": "N/A",
+                "RAW": "VER:ind+pres+3+s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "V"
+              }
+            ],
+            "ricordi": [
+              {
+                "LEMMA": "ricordare",
+                "GENDER": "UNKNOWN",
+                "NUMBER": "Sg",
+                "PERSON": "2",
+                "TENSE": "PRES",
+                "MOOD": "IND",
+                "VERB_FORM": "FIN",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "UNKNOWN",
+                "POLARITY": "N/A",
+                "RAW": "VER:ind+pres+2+s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "V"
+              },
+              {
+                "LEMMA": "ricordare",
+                "GENDER": "UNKNOWN",
+                "NUMBER": "Sg",
+                "PERSON": "1",
+                "TENSE": "PRES",
+                "MOOD": "UNKNOWN",
+                "VERB_FORM": "FIN",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "UNKNOWN",
+                "POLARITY": "N/A",
+                "RAW": "VER:sub+pres+1+s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "V"
+              },
+              {
+                "LEMMA": "ricordare",
+                "GENDER": "UNKNOWN",
+                "NUMBER": "Sg",
+                "PERSON": "2",
+                "TENSE": "PRES",
+                "MOOD": "UNKNOWN",
+                "VERB_FORM": "FIN",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "UNKNOWN",
+                "POLARITY": "N/A",
+                "RAW": "VER:sub+pres+2+s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "V"
+              },
+              {
+                "LEMMA": "ricordare",
+                "GENDER": "UNKNOWN",
+                "NUMBER": "Sg",
+                "PERSON": "3",
+                "TENSE": "PRES",
+                "MOOD": "UNKNOWN",
+                "VERB_FORM": "FIN",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "UNKNOWN",
+                "POLARITY": "N/A",
+                "RAW": "VER:sub+pres+3+s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "V"
+              },
+              {
+                "LEMMA": "ricordo",
+                "GENDER": "Masc",
+                "NUMBER": "Pl",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "NOUN-M:p",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "N"
+              }
+            ]
+          },
+          "punct_observed": [
+            "."
+          ],
+          "grammar_version": "TracegenFG_LevelA_v1",
+          "lexicon_version": "morph_it_048+DET_TABLE+VALENCY"
+        },
+        "contract_note": "PASS solo con albero FG completo; FAIL = dominio lessicale coperto ma unificazione/struttura impossibile; nessuna regex su frasi del benchmark."
+      }
+    },
+    {
+      "text": "I sogni aprono nuove strade.",
+      "expected": "PASS",
+      "got": "PASS",
+      "detail": {
+        "text": "I sogni aprono nuove strade.",
+        "status": "PASS",
+        "reason": "PASS",
+        "language_status": "LANGUAGE_UNKNOWN",
+        "surfaces": [
+          "I",
+          "sogni",
+          "aprono",
+          "nuove",
+          "strade"
+        ],
+        "unanalyzed_words": [],
+        "articulations": [
+          {
+            "printed_form": "I",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "i"
+              }
+            ]
+          },
+          {
+            "printed_form": "sogni",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "sogni"
+              }
+            ]
+          },
+          {
+            "printed_form": "aprono",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "aprono"
+              }
+            ]
+          },
+          {
+            "printed_form": "nuove",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "nuove"
+              }
+            ]
+          },
+          {
+            "printed_form": "strade",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "strade"
+              }
+            ]
+          }
+        ],
+        "fg": {
+          "ok": true,
+          "n_trees": 1,
+          "trees_head": "(S[]\n  (NP[GEN='Masc', NUM='Pl', PER=3]\n    (Det[DEF='Def', GEN='Masc', NUM='Pl'] i)\n    (N[GEN='Masc', NUM='Pl'] sogni))\n  (VP[NUM='Pl', PER=3]\n    (V[NUM='Pl', PER=3, VAL=2] aprono)\n    (NP[GEN='Fem', NUM='Pl', PER=3]\n      (A[GEN='Fem', NUM='Pl'] nuove)\n      (N[GEN='Fem', NUM='Pl'] strade))))",
+          "independence": "FG+Morph-it+VALENCY table; non derivata dal PGF GF"
+        },
+        "proof": {
+          "surfaces": [
+            "I",
+            "sogni",
+            "aprono",
+            "nuove",
+            "strade"
+          ],
+          "n_tokens": 5,
+          "coverage": "FULL_SEQUENCE",
+          "trees": [
+            "(S[]\n  (NP[GEN='Masc', NUM='Pl', PER=3]\n    (Det[DEF='Def', GEN='Masc', NUM='Pl'] i)\n    (N[GEN='Masc', NUM='Pl'] sogni))\n  (VP[NUM='Pl', PER=3]\n    (V[NUM='Pl', PER=3, VAL=2] aprono)\n    (NP[GEN='Fem', NUM='Pl', PER=3]\n      (A[GEN='Fem', NUM='Pl'] nuove)\n      (N[GEN='Fem', NUM='Pl'] strade))))"
+          ],
+          "n_analyses": 1,
+          "engine": "nltk.FeatureEarleyChartParser",
+          "rules": [
+            "S -> NP[NUM,PER] VP[NUM,PER]",
+            "VP -> V[VAL=1] | V[VAL=2] NP",
+            "NP -> Det N | Det A N | Det N A | A N | N"
+          ],
+          "constraints_satisfied": [
+            "det_noun_gender_number_unify",
+            "subject_verb_number_person_unify",
+            "valency_in_domain",
+            "no_unconsumed_tokens"
+          ],
+          "alternative_readings": {
+            "I": [
+              {
+                "LEMMA": "il",
+                "GENDER": "Masc",
+                "NUMBER": "Pl",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "Def",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "ART-M:p",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "Det"
+              }
+            ],
+            "sogni": [
+              {
+                "LEMMA": "sognare",
+                "GENDER": "UNKNOWN",
+                "NUMBER": "Sg",
+                "PERSON": "2",
+                "TENSE": "PRES",
+                "MOOD": "IND",
+                "VERB_FORM": "FIN",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "UNKNOWN",
+                "POLARITY": "N/A",
+                "RAW": "VER:ind+pres+2+s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "V"
+              },
+              {
+                "LEMMA": "sognare",
+                "GENDER": "UNKNOWN",
+                "NUMBER": "Sg",
+                "PERSON": "1",
+                "TENSE": "PRES",
+                "MOOD": "UNKNOWN",
+                "VERB_FORM": "FIN",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "UNKNOWN",
+                "POLARITY": "N/A",
+                "RAW": "VER:sub+pres+1+s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "V"
+              },
+              {
+                "LEMMA": "sognare",
+                "GENDER": "UNKNOWN",
+                "NUMBER": "Sg",
+                "PERSON": "2",
+                "TENSE": "PRES",
+                "MOOD": "UNKNOWN",
+                "VERB_FORM": "FIN",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "UNKNOWN",
+                "POLARITY": "N/A",
+                "RAW": "VER:sub+pres+2+s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "V"
+              },
+              {
+                "LEMMA": "sognare",
+                "GENDER": "UNKNOWN",
+                "NUMBER": "Sg",
+                "PERSON": "3",
+                "TENSE": "PRES",
+                "MOOD": "UNKNOWN",
+                "VERB_FORM": "FIN",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "UNKNOWN",
+                "POLARITY": "N/A",
+                "RAW": "VER:sub+pres+3+s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "V"
+              },
+              {
+                "LEMMA": "sogno",
+                "GENDER": "Masc",
+                "NUMBER": "Pl",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "NOUN-M:p",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "N"
+              }
+            ],
+            "aprono": [
+              {
+                "LEMMA": "aprire",
+                "GENDER": "UNKNOWN",
+                "NUMBER": "Pl",
+                "PERSON": "3",
+                "TENSE": "PRES",
+                "MOOD": "IND",
+                "VERB_FORM": "FIN",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "UNKNOWN",
+                "POLARITY": "N/A",
+                "RAW": "VER:ind+pres+3+p",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "V"
+              }
+            ],
+            "nuove": [
+              {
+                "LEMMA": "nuovo",
+                "GENDER": "Fem",
+                "NUMBER": "Pl",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "ADJ:pos+f+p",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "A"
+              }
+            ],
+            "strade": [
+              {
+                "LEMMA": "strada",
+                "GENDER": "Fem",
+                "NUMBER": "Pl",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "NOUN-F:p",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "N"
+              }
+            ]
+          },
+          "punct_observed": [
+            "."
+          ],
+          "grammar_version": "TracegenFG_LevelA_v1",
+          "lexicon_version": "morph_it_048+DET_TABLE+VALENCY"
+        },
+        "contract_note": "PASS solo con albero FG completo; FAIL = dominio lessicale coperto ma unificazione/struttura impossibile; nessuna regex su frasi del benchmark."
+      }
+    },
+    {
+      "text": "Il memoria custodisce ricordi.",
+      "expected": "FAIL",
+      "got": "FAIL",
+      "detail": {
+        "text": "Il memoria custodisce ricordi.",
+        "status": "FAIL",
+        "reason": "FAIL",
+        "language_status": "ITALIAN_COMPATIBLE",
+        "surfaces": [
+          "Il",
+          "memoria",
+          "custodisce",
+          "ricordi"
+        ],
+        "unanalyzed_words": [],
+        "articulations": [
+          {
+            "printed_form": "Il",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "il"
+              }
+            ]
+          },
+          {
+            "printed_form": "memoria",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "memoria"
+              }
+            ]
+          },
+          {
+            "printed_form": "custodisce",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "custodisce"
+              }
+            ]
+          },
+          {
+            "printed_form": "ricordi",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "ricordi"
+              }
+            ]
+          }
+        ],
+        "fg": {
+          "ok": false,
+          "n_trees": 0,
+          "trees_head": null,
+          "independence": "FG+Morph-it+VALENCY table; non derivata dal PGF GF"
+        },
+        "proof": null,
+        "contract_note": "PASS solo con albero FG completo; FAIL = dominio lessicale coperto ma unificazione/struttura impossibile; nessuna regex su frasi del benchmark."
+      }
+    },
+    {
+      "text": "I sogni apre nuove strade.",
+      "expected": "FAIL",
+      "got": "FAIL",
+      "detail": {
+        "text": "I sogni apre nuove strade.",
+        "status": "FAIL",
+        "reason": "FAIL",
+        "language_status": "LANGUAGE_UNKNOWN",
+        "surfaces": [
+          "I",
+          "sogni",
+          "apre",
+          "nuove",
+          "strade"
+        ],
+        "unanalyzed_words": [],
+        "articulations": [
+          {
+            "printed_form": "I",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "i"
+              }
+            ]
+          },
+          {
+            "printed_form": "sogni",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "sogni"
+              }
+            ]
+          },
+          {
+            "printed_form": "apre",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "apre"
+              }
+            ]
+          },
+          {
+            "printed_form": "nuove",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "nuove"
+              }
+            ]
+          },
+          {
+            "printed_form": "strade",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "strade"
+              }
+            ]
+          }
+        ],
+        "fg": {
+          "ok": false,
+          "n_trees": 0,
+          "trees_head": null,
+          "independence": "FG+Morph-it+VALENCY table; non derivata dal PGF GF"
+        },
+        "proof": null,
+        "contract_note": "PASS solo con albero FG completo; FAIL = dominio lessicale coperto ma unificazione/struttura impossibile; nessuna regex su frasi del benchmark."
+      }
+    },
+    {
+      "text": "La memoria curiamo ricordi",
+      "expected": "FAIL",
+      "got": "FAIL",
+      "detail": {
+        "text": "La memoria curiamo ricordi",
+        "status": "FAIL",
+        "reason": "FAIL",
+        "language_status": "ITALIAN_COMPATIBLE",
+        "surfaces": [
+          "La",
+          "memoria",
+          "curiamo",
+          "ricordi"
+        ],
+        "unanalyzed_words": [],
+        "articulations": [
+          {
+            "printed_form": "La",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "la"
+              }
+            ]
+          },
+          {
+            "printed_form": "memoria",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "memoria"
+              }
+            ]
+          },
+          {
+            "printed_form": "curiamo",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "curiamo"
+              }
+            ]
+          },
+          {
+            "printed_form": "ricordi",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "ricordi"
+              }
+            ]
+          }
+        ],
+        "fg": {
+          "ok": false,
+          "n_trees": 0,
+          "trees_head": null,
+          "independence": "FG+Morph-it+VALENCY table; non derivata dal PGF GF"
+        },
+        "proof": null,
+        "contract_note": "PASS solo con albero FG completo; FAIL = dominio lessicale coperto ma unificazione/struttura impossibile; nessuna regex su frasi del benchmark."
+      }
+    },
+    {
+      "text": "Le strade nasce",
+      "expected": "FAIL",
+      "got": "FAIL",
+      "detail": {
+        "text": "Le strade nasce",
+        "status": "FAIL",
+        "reason": "FAIL",
+        "language_status": "ITALIAN_COMPATIBLE",
+        "surfaces": [
+          "Le",
+          "strade",
+          "nasce"
+        ],
+        "unanalyzed_words": [],
+        "articulations": [
+          {
+            "printed_form": "Le",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "le"
+              }
+            ]
+          },
+          {
+            "printed_form": "strade",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "strade"
+              }
+            ]
+          },
+          {
+            "printed_form": "nasce",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "nasce"
+              }
+            ]
+          }
+        ],
+        "fg": {
+          "ok": false,
+          "n_trees": 0,
+          "trees_head": null,
+          "independence": "FG+Morph-it+VALENCY table; non derivata dal PGF GF"
+        },
+        "proof": null,
+        "contract_note": "PASS solo con albero FG completo; FAIL = dominio lessicale coperto ma unificazione/struttura impossibile; nessuna regex su frasi del benchmark."
+      }
+    },
+    {
+      "text": "Il silenzio cura cura ferite",
+      "expected": "FAIL",
+      "got": "FAIL",
+      "detail": {
+        "text": "Il silenzio cura cura ferite",
+        "status": "FAIL",
+        "reason": "FAIL",
+        "language_status": "ITALIAN_COMPATIBLE",
+        "surfaces": [
+          "Il",
+          "silenzio",
+          "cura",
+          "cura",
+          "ferite"
+        ],
+        "unanalyzed_words": [],
+        "articulations": [
+          {
+            "printed_form": "Il",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "il"
+              }
+            ]
+          },
+          {
+            "printed_form": "silenzio",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "silenzio"
+              }
+            ]
+          },
+          {
+            "printed_form": "cura",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "cura"
+              }
+            ]
+          },
+          {
+            "printed_form": "cura",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "cura"
+              }
+            ]
+          },
+          {
+            "printed_form": "ferite",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "ferite"
+              }
+            ]
+          }
+        ],
+        "fg": {
+          "ok": false,
+          "n_trees": 0,
+          "trees_head": null,
+          "independence": "FG+Morph-it+VALENCY table; non derivata dal PGF GF"
+        },
+        "proof": null,
+        "contract_note": "PASS solo con albero FG completo; FAIL = dominio lessicale coperto ma unificazione/struttura impossibile; nessuna regex su frasi del benchmark."
+      }
+    },
+    {
+      "text": "Il tempo cura xyz",
+      "expected": "OUT_OF_DOMAIN",
+      "got": "OUT_OF_DOMAIN",
+      "detail": {
+        "text": "Il tempo cura xyz",
+        "status": "OUT_OF_DOMAIN",
+        "reason": "OUT_OF_DOMAIN",
+        "language_status": "ITALIAN_COMPATIBLE",
+        "surfaces": [
+          "Il",
+          "tempo",
+          "cura",
+          "xyz"
+        ],
+        "unanalyzed_words": [
+          "xyz"
+        ],
+        "articulations": [
+          {
+            "printed_form": "Il",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "il"
+              }
+            ]
+          },
+          {
+            "printed_form": "tempo",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "tempo"
+              }
+            ]
+          },
+          {
+            "printed_form": "cura",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "cura"
+              }
+            ]
+          },
+          {
+            "printed_form": "xyz",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "xyz"
+              }
+            ]
+          }
+        ],
+        "fg": {
+          "ok": false,
+          "n_trees": null,
+          "trees_head": null,
+          "independence": null
+        },
+        "proof": null,
+        "contract_note": "PASS solo con albero FG completo; FAIL = dominio lessicale coperto ma unificazione/struttura impossibile; nessuna regex su frasi del benchmark."
+      }
+    },
+    {
+      "text": "Il tempo cura le ferite le",
+      "expected": "FAIL",
+      "got": "FAIL",
+      "detail": {
+        "text": "Il tempo cura le ferite le",
+        "status": "FAIL",
+        "reason": "FAIL",
+        "language_status": "ITALIAN_COMPATIBLE",
+        "surfaces": [
+          "Il",
+          "tempo",
+          "cura",
+          "le",
+          "ferite",
+          "le"
+        ],
+        "unanalyzed_words": [],
+        "articulations": [
+          {
+            "printed_form": "Il",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "il"
+              }
+            ]
+          },
+          {
+            "printed_form": "tempo",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "tempo"
+              }
+            ]
+          },
+          {
+            "printed_form": "cura",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "cura"
+              }
+            ]
+          },
+          {
+            "printed_form": "le",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "le"
+              }
+            ]
+          },
+          {
+            "printed_form": "ferite",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "ferite"
+              }
+            ]
+          },
+          {
+            "printed_form": "le",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "le"
+              }
+            ]
+          }
+        ],
+        "fg": {
+          "ok": false,
+          "n_trees": 0,
+          "trees_head": null,
+          "independence": "FG+Morph-it+VALENCY table; non derivata dal PGF GF"
+        },
+        "proof": null,
+        "contract_note": "PASS solo con albero FG completo; FAIL = dominio lessicale coperto ma unificazione/struttura impossibile; nessuna regex su frasi del benchmark."
+      }
+    },
+    {
+      "text": "Il tempo cura le ferite e",
+      "expected": "FAIL",
+      "got": "FAIL",
+      "detail": {
+        "text": "Il tempo cura le ferite e",
+        "status": "FAIL",
+        "reason": "FAIL",
+        "language_status": "ITALIAN_COMPATIBLE",
+        "surfaces": [
+          "Il",
+          "tempo",
+          "cura",
+          "le",
+          "ferite",
+          "e"
+        ],
+        "unanalyzed_words": [],
+        "articulations": [
+          {
+            "printed_form": "Il",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "il"
+              }
+            ]
+          },
+          {
+            "printed_form": "tempo",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "tempo"
+              }
+            ]
+          },
+          {
+            "printed_form": "cura",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "cura"
+              }
+            ]
+          },
+          {
+            "printed_form": "le",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "le"
+              }
+            ]
+          },
+          {
+            "printed_form": "ferite",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "ferite"
+              }
+            ]
+          },
+          {
+            "printed_form": "e",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "e"
+              }
+            ]
+          }
+        ],
+        "fg": {
+          "ok": false,
+          "n_trees": 0,
+          "trees_head": null,
+          "independence": "FG+Morph-it+VALENCY table; non derivata dal PGF GF"
+        },
+        "proof": null,
+        "contract_note": "PASS solo con albero FG completo; FAIL = dominio lessicale coperto ma unificazione/struttura impossibile; nessuna regex su frasi del benchmark."
+      }
+    },
+    {
+      "text": "Il tempo cambia cambia",
+      "expected": "FAIL",
+      "got": "FAIL",
+      "detail": {
+        "text": "Il tempo cambia cambia",
+        "status": "FAIL",
+        "reason": "FAIL",
+        "language_status": "ITALIAN_COMPATIBLE",
+        "surfaces": [
+          "Il",
+          "tempo",
+          "cambia",
+          "cambia"
+        ],
+        "unanalyzed_words": [],
+        "articulations": [
+          {
+            "printed_form": "Il",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "il"
+              }
+            ]
+          },
+          {
+            "printed_form": "tempo",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "tempo"
+              }
+            ]
+          },
+          {
+            "printed_form": "cambia",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "cambia"
+              }
+            ]
+          },
+          {
+            "printed_form": "cambia",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "cambia"
+              }
+            ]
+          }
+        ],
+        "fg": {
+          "ok": false,
+          "n_trees": 0,
+          "trees_head": null,
+          "independence": "FG+Morph-it+VALENCY table; non derivata dal PGF GF"
+        },
+        "proof": null,
+        "contract_note": "PASS solo con albero FG completo; FAIL = dominio lessicale coperto ma unificazione/struttura impossibile; nessuna regex su frasi del benchmark."
+      }
+    },
+    {
+      "text": "Il tempo cura ogni ferita",
+      "expected": "PASS",
+      "got": "PASS",
+      "detail": {
+        "text": "Il tempo cura ogni ferita",
+        "status": "PASS",
+        "reason": "PASS",
+        "language_status": "ITALIAN_COMPATIBLE",
+        "surfaces": [
+          "Il",
+          "tempo",
+          "cura",
+          "ogni",
+          "ferita"
+        ],
+        "unanalyzed_words": [],
+        "articulations": [
+          {
+            "printed_form": "Il",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "il"
+              }
+            ]
+          },
+          {
+            "printed_form": "tempo",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "tempo"
+              }
+            ]
+          },
+          {
+            "printed_form": "cura",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "cura"
+              }
+            ]
+          },
+          {
+            "printed_form": "ogni",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "ogni"
+              }
+            ]
+          },
+          {
+            "printed_form": "ferita",
+            "kind": "ATOMIC",
+            "status": "ATOMIC",
+            "syntactic_words": [
+              {
+                "form": "ferita"
+              }
+            ]
+          }
+        ],
+        "fg": {
+          "ok": true,
+          "n_trees": 1,
+          "trees_head": "(S[]\n  (NP[GEN='Masc', NUM='Sg', PER=3]\n    (Det[DEF='Def', GEN='Masc', NUM='Sg'] il)\n    (N[GEN='Masc', NUM='Sg'] tempo))\n  (VP[NUM='Sg', PER=3]\n    (V[NUM='Sg', PER=3, VAL=2] cura)\n    (NP[GEN='Fem', NUM='Sg', PER=3]\n      (Det[DEF='Quant', GEN='Fem', NUM='Sg'] ogni)\n      (N[GEN='Fem', NUM='Sg'] ferita))))",
+          "independence": "FG+Morph-it+VALENCY table; non derivata dal PGF GF"
+        },
+        "proof": {
+          "surfaces": [
+            "Il",
+            "tempo",
+            "cura",
+            "ogni",
+            "ferita"
+          ],
+          "n_tokens": 5,
+          "coverage": "FULL_SEQUENCE",
+          "trees": [
+            "(S[]\n  (NP[GEN='Masc', NUM='Sg', PER=3]\n    (Det[DEF='Def', GEN='Masc', NUM='Sg'] il)\n    (N[GEN='Masc', NUM='Sg'] tempo))\n  (VP[NUM='Sg', PER=3]\n    (V[NUM='Sg', PER=3, VAL=2] cura)\n    (NP[GEN='Fem', NUM='Sg', PER=3]\n      (Det[DEF='Quant', GEN='Fem', NUM='Sg'] ogni)\n      (N[GEN='Fem', NUM='Sg'] ferita))))"
+          ],
+          "n_analyses": 1,
+          "engine": "nltk.FeatureEarleyChartParser",
+          "rules": [
+            "S -> NP[NUM,PER] VP[NUM,PER]",
+            "VP -> V[VAL=1] | V[VAL=2] NP",
+            "NP -> Det N | Det A N | Det N A | A N | N"
+          ],
+          "constraints_satisfied": [
+            "det_noun_gender_number_unify",
+            "subject_verb_number_person_unify",
+            "valency_in_domain",
+            "no_unconsumed_tokens"
+          ],
+          "alternative_readings": {
+            "Il": [
+              {
+                "LEMMA": "il",
+                "GENDER": "Masc",
+                "NUMBER": "Sg",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "Def",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "ART-M:s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "Det"
+              }
+            ],
+            "tempo": [
+              {
+                "LEMMA": "tempo",
+                "GENDER": "Masc",
+                "NUMBER": "Sg",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "NOUN-M:s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "N"
+              }
+            ],
+            "cura": [
+              {
+                "LEMMA": "cura",
+                "GENDER": "Fem",
+                "NUMBER": "Sg",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "NOUN-F:s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "N"
+              },
+              {
+                "LEMMA": "curare",
+                "GENDER": "UNKNOWN",
+                "NUMBER": "Sg",
+                "PERSON": "2",
+                "TENSE": "PRES",
+                "MOOD": "UNKNOWN",
+                "VERB_FORM": "FIN",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "UNKNOWN",
+                "POLARITY": "N/A",
+                "RAW": "VER:impr+pres+2+s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "V"
+              },
+              {
+                "LEMMA": "curare",
+                "GENDER": "UNKNOWN",
+                "NUMBER": "Sg",
+                "PERSON": "3",
+                "TENSE": "PRES",
+                "MOOD": "IND",
+                "VERB_FORM": "FIN",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "UNKNOWN",
+                "POLARITY": "N/A",
+                "RAW": "VER:ind+pres+3+s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "V"
+              }
+            ],
+            "ogni": [
+              {
+                "LEMMA": "ogni",
+                "GENDER": "Fem",
+                "NUMBER": "Pl",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "ADJ:pos+f+p",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "A"
+              },
+              {
+                "LEMMA": "ogni",
+                "GENDER": "Fem",
+                "NUMBER": "Sg",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "ADJ:pos+f+s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "A"
+              },
+              {
+                "LEMMA": "ogni",
+                "GENDER": "Masc",
+                "NUMBER": "Pl",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "ADJ:pos+m+p",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "A"
+              },
+              {
+                "LEMMA": "ogni",
+                "GENDER": "Masc",
+                "NUMBER": "Sg",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "ADJ:pos+m+s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "A"
+              },
+              {
+                "LEMMA": "ogni",
+                "GENDER": "UNKNOWN",
+                "NUMBER": "Sg",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "Def",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "DET-INDEF:f+s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "Det"
+              },
+              {
+                "LEMMA": "ogni",
+                "GENDER": "Masc",
+                "NUMBER": "Sg",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "Def",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "DET-INDEF:m+s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "Det"
+              }
+            ],
+            "ferita": [
+              {
+                "LEMMA": "ferire",
+                "GENDER": "UNKNOWN",
+                "NUMBER": "UNKNOWN",
+                "PERSON": "UNKNOWN",
+                "TENSE": "UNKNOWN",
+                "MOOD": "UNKNOWN",
+                "VERB_FORM": "FIN",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "UNKNOWN",
+                "POLARITY": "N/A",
+                "RAW": "VER:part+past+s+f",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "V"
+              },
+              {
+                "LEMMA": "ferita",
+                "GENDER": "Fem",
+                "NUMBER": "Sg",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "NOUN-F:s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "N"
+              },
+              {
+                "LEMMA": "ferito",
+                "GENDER": "Fem",
+                "NUMBER": "Sg",
+                "PERSON": "N/A",
+                "TENSE": "N/A",
+                "MOOD": "N/A",
+                "VERB_FORM": "N/A",
+                "DEFINITENESS": "N/A",
+                "VALENCY": "N/A",
+                "POLARITY": "N/A",
+                "RAW": "ADJ:pos+f+s",
+                "FEATURE_VERSION": "feat_v1",
+                "CATEGORY": "A"
+              }
+            ]
+          },
+          "punct_observed": [],
+          "grammar_version": "TracegenFG_LevelA_v1",
+          "lexicon_version": "morph_it_048+DET_TABLE+VALENCY"
+        },
+        "contract_note": "PASS solo con albero FG completo; FAIL = dominio lessicale coperto ma unificazione/struttura impossibile; nessuna regex su frasi del benchmark."
+      }
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "ok": true,
+  "failed": [],
+  "runs": [
+    {
+      "script": "math_dp.py",
+      "rc": 0,
+      "seconds": 0.069,
+      "stderr_tail": ""
+    },
+    {
+      "script": "build_corpus.py",
+      "rc": 0,
+      "seconds": 0.568,
+      "stderr_tail": ""
+    },
+    {
+      "script": "g1_sequence.py",
+      "rc": 0,
+      "seconds": 1.798,
+      "stderr_tail": ""
+    },
+    {
+      "script": "benchmark_g1.py",
+      "rc": 0,
+      "seconds": 1.78,
+      "stderr_tail": ""
+    },
+    {
+      "script": "prefixes.py",
+      "rc": 0,
+      "seconds": 1.805,
+      "stderr_tail": ""
+    },
+    {
+      "script": "g2_g3.py",
+      "rc": 0,
+      "seconds": 0.072,
+      "stderr_tail": ""
+    },
+    {
+      "script": "gf_spike.py",
+      "rc": 0,
+      "seconds": 0.337,
+      "stderr_tail": ""
+    },
+    {
+      "script": "cegis_real.py",
+      "rc": 0,
+      "seconds": 1.818,
+      "stderr_tail": ""
+    },
+    {
+      "script": "microlibro.py",
+      "rc": 0,
+      "seconds": 2.381,
+      "stderr_tail": ""
+    }
+  ],
+  "corpus_count": 300,
+  "benchmark": {
+    "TP": 8,
+    "TN": 8,
+    "FP": 0,
+    "FN": 0,
+    "UNKNOWN": 0,
+    "ce_gpt_ok": true
+  },
+  "math_ok": true,
+  "cegis_iters": 2,
+  "micro_interesting_safe_C": 6
+}

@@ -1,0 +1,29 @@
+{"id": "HR01", "text": "il ogni tempo cura", "label": "FAIL", "set": "HISTORICAL_REGRESSION"}
+{"id": "HR02", "text": "I sogni apre nuove strade.", "label": "FAIL", "set": "HISTORICAL_REGRESSION"}
+{"id": "HR03", "text": "Il memoria custodisce ricordi.", "label": "FAIL", "set": "HISTORICAL_REGRESSION"}
+{"id": "HR04", "text": "Il tempo cura le ferite.", "label": "PASS", "set": "HISTORICAL_REGRESSION"}
+{"id": "HR05", "text": "La memoria curiamo ricordi", "label": "FAIL", "set": "HISTORICAL_REGRESSION"}
+{"id": "HR06", "text": "Le strade nasce", "label": "FAIL", "set": "HISTORICAL_REGRESSION"}
+{"id": "HR07", "text": "Il silenzio cura cura ferite", "label": "FAIL", "set": "HISTORICAL_REGRESSION"}
+{"id": "HR08", "text": "Il tempo cura xyz", "label": "OUT_OF_DOMAIN", "set": "HISTORICAL_REGRESSION"}
+{"id": "HR09", "text": "Il tempo cura le ferite le", "label": "FAIL", "set": "HISTORICAL_REGRESSION"}
+{"id": "HR10", "text": "Il tempo cura le ferite e", "label": "FAIL", "set": "HISTORICAL_REGRESSION"}
+{"id": "HR11", "text": "Il tempo cambia cambia", "label": "FAIL", "set": "HISTORICAL_REGRESSION"}
+{"id": "HR12", "text": "Il tempo cura ogni ferita", "label": "PASS", "set": "HISTORICAL_REGRESSION"}
+{"id": "D01", "text": "Il silenzio cambia", "label": "PASS", "set": "DEVELOPMENT"}
+{"id": "D02", "text": "ogni distanza nasce", "label": "PASS", "set": "DEVELOPMENT"}
+{"id": "D03", "text": "la un", "label": "FAIL", "set": "DEVELOPMENT"}
+{"id": "D04", "text": "Il tempo cura", "label": "FAIL", "set": "DEVELOPMENT"}
+{"id": "V01", "text": "Le memorie custodiscono ricordi", "label": "PASS", "set": "VALIDATION"}
+{"id": "V02", "text": "I sogni aprono nuove strade", "label": "PASS", "set": "VALIDATION"}
+{"id": "V03", "text": "Il dubbio cura le ferite", "label": "PASS", "set": "VALIDATION"}
+{"id": "V04", "text": "Le parole nasce", "label": "FAIL", "set": "VALIDATION"}
+{"id": "L01", "text": "Il mondo apre le strade", "label": "PASS", "set": "LEXICAL_HOLDOUT"}
+{"id": "L02", "text": "La forma custodisce ricordi", "label": "PASS", "set": "LEXICAL_HOLDOUT"}
+{"id": "L03", "text": "I dubbi cambiano", "label": "PASS", "set": "LEXICAL_HOLDOUT"}
+{"id": "L04", "text": "Il mondo aprono le strade", "label": "FAIL", "set": "LEXICAL_HOLDOUT"}
+{"id": "S01", "text": "nuove strade aprono i sogni", "label": "PASS", "set": "STRUCTURAL_HOLDOUT"}
+{"id": "S02", "text": "Il tempo cura le ferite le strade", "label": "FAIL", "set": "STRUCTURAL_HOLDOUT"}
+{"id": "E01", "text": "Il tempo cambia", "label": "PASS", "set": "EXTERNAL_GOLD", "source": "author_fixture"}
+{"id": "E02", "text": "La quiete nasce", "label": "PASS", "set": "EXTERNAL_GOLD", "source": "author_fixture"}
+{"id": "GSH00", "text": null, "label": null, "set": "GPT_SUPERVISOR_HOLDOUT", "note": "Riservato al supervisore dopo freeze sorgenti; agente non anticipa risultati"}

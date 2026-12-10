@@ -1,0 +1,77 @@
+{
+  "elapsed_s": 29.24,
+  "steps": [
+    {
+      "step": "GF compile",
+      "rc": 0,
+      "seconds": 0.39,
+      "stdout_tail": "{\n  \"compile_rc\": 0,\n  \"pgf_exists\": true,\n  \"checks\": {\n    \"lin_u1\": true,\n    \"lin_u2_aprono\": true,\n    \"lin_u2\": true,\n    \"parse_good_present\": true,\n    \"bad_ogni_failed\": true,\n    \"uses_rgl_not_string_concat\": true,\n    \"paradigm_aprire_102\": true\n  },\n  \"compile_stderr\": \"\"\n}\n---STDOUT---\nil tempo cura le ferite\n\ni sogni aprono strade nuove\n\nla memoria custodisce ricordi\n\nil silenzio cambia\n\nogni distanza nasce\n\nil tempo cura le ferite\n\nUtterS (UseCl (PredNPVP (DetCN theSg_Det (UseN tempo_N)) (ComplV2 curare_V2 (DetCN thePl_Det (UseN ferita_N)))))\nu1\n\nUtterS (UseCl (PredNPVP (DetCN thePl_Det (UseN sogno_N)) (ComplV2 aprire_V2 (DetCN aPl_Det (AdjCN (UseA nuovo_A) (UseN strada_N))))))\nu2\n\nThe parser failed at token 2: \"ogni\"\nThe parser failed at token 3: \"apre\"\n\n",
+      "stderr_tail": ""
+    },
+    {
+      "step": "GF generation",
+      "rc": 0,
+      "seconds": 0.16,
+      "stdout_tail": "{\n  \"n\": 5,\n  \"samples\": [\n    \"il tempo cura le ferite\",\n    \"la memoria custodisce ricordi\",\n    \"i sogni aprono strade nuove\",\n    \"il silenzio cambia\",\n    \"ogni distanza nasce\"\n  ]\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "step": "G1 regression",
+      "rc": 0,
+      "seconds": 4.36,
+      "stdout_tail": "{\n  \"n\": 22,\n  \"tp\": 5,\n  \"tn\": 16,\n  \"fp\": 0,\n  \"fn\": 0,\n  \"unknown\": 0,\n  \"ood\": 1\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "step": "Benchmark build",
+      "rc": 0,
+      "seconds": 0.1,
+      "stdout_tail": "{\n  \"sets\": {\n    \"HISTORICAL_REGRESSION\": {\n      \"n\": 12,\n      \"sha256\": \"b936395869b6c85261078f2004d2cb154c8c12ff73b4b4f28bcf256fd5c7cb58\"\n    },\n    \"DEVELOPMENT\": {\n      \"n\": 4,\n      \"sha256\": \"3e4cec9024142f13bfeeb0ab8b650a5f12c57addb704932c2cf638223d1acfb1\"\n    },\n    \"VALIDATION\": {\n      \"n\": 4,\n      \"sha256\": \"a0ce47a38f6922ce1993cfbcf6af4759eae3c51564cbe8b99aeb0b3940de1ecf\"\n    },\n    \"LEXICAL_HOLDOUT\": {\n      \"n\": 4,\n      \"sha256\": \"fc165d94b284f112de258ee1ea2e8a46cb443831582b2f58fe5b56a2a7a51285\"\n    },\n    \"STRUCTURAL_HOLDOUT\": {\n      \"n\": 2,\n      \"sha256\": \"d8d495e3e460ca5413a489ba8ea9f7356ddfc821158a438a9e6c48a78796fa31\"\n    },\n    \"EXTERNAL_GOLD\": {\n      \"n\": 2,\n      \"sha256\": \"2cd6dbc9250943860ea1f2e5d70b0ed957f3f68c9d48f50ff0ce63f7e3d92e1d\"\n    },\n    \"GPT_SUPERVISOR_HOLDOUT\": {\n      \"n\": 1,\n      \"sha256\": \"4ef3d99d4395e17ed9cf3188b86e7d4ddf1bf737999e42d59cbd927432f5f640\"\n    }\n  },\n  \"independence_limits\": \"LEXICAL/STRUCTURAL_HOLDOUT creati nello stesso ciclo dell'agente: non sono held-out ciechi verso l'autore del codice. GPT_SUPERVISOR_HOLDOUT e' l'unico insieme davvero post-freeze.\",\n  \"previous_held_out_reclassified\": \"HISTORICAL_REGRESSION\"\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "step": "Benchmark run",
+      "rc": 0,
+      "seconds": 4.36,
+      "stdout_tail": "tp\": 2,\n    \"tn\": 0,\n    \"fp\": 0,\n    \"fn\": 0,\n    \"pos_unknown_or_ood\": 0,\n    \"neg_unknown_or_ood\": 0,\n    \"ood\": 0,\n    \"timeout\": 0,\n    \"decided\": 2,\n    \"precision\": 1.0,\n    \"recall\": 1.0,\n    \"false_positive_rate\": null\n  },\n  \"GPT_SUPERVISOR_HOLDOUT\": {\n    \"n\": 0,\n    \"note\": \"reserved/empty\"\n  },\n  \"HISTORICAL_REGRESSION\": {\n    \"ref_pos\": 2,\n    \"ref_neg\": 9,\n    \"tp\": 2,\n    \"tn\": 10,\n    \"fp\": 0,\n    \"fn\": 0,\n    \"pos_unknown_or_ood\": 0,\n    \"neg_unknown_or_ood\": 0,\n    \"ood\": 1,\n    \"timeout\": 0,\n    \"decided\": 12,\n    \"precision\": 1.0,\n    \"recall\": 1.0,\n    \"false_positive_rate\": 0.0\n  },\n  \"LEXICAL_HOLDOUT\": {\n    \"ref_pos\": 3,\n    \"ref_neg\": 1,\n    \"tp\": 3,\n    \"tn\": 1,\n    \"fp\": 0,\n    \"fn\": 0,\n    \"pos_unknown_or_ood\": 0,\n    \"neg_unknown_or_ood\": 0,\n    \"ood\": 0,\n    \"timeout\": 0,\n    \"decided\": 4,\n    \"precision\": 1.0,\n    \"recall\": 1.0,\n    \"false_positive_rate\": 0.0\n  },\n  \"STRUCTURAL_HOLDOUT\": {\n    \"ref_pos\": 1,\n    \"ref_neg\": 1,\n    \"tp\": 1,\n    \"tn\": 1,\n    \"fp\": 0,\n    \"fn\": 0,\n    \"pos_unknown_or_ood\": 0,\n    \"neg_unknown_or_ood\": 0,\n    \"ood\": 0,\n    \"timeout\": 0,\n    \"decided\": 2,\n    \"precision\": 1.0,\n    \"recall\": 1.0,\n    \"false_positive_rate\": 0.0\n  },\n  \"VALIDATION\": {\n    \"ref_pos\": 3,\n    \"ref_neg\": 1,\n    \"tp\": 3,\n    \"tn\": 1,\n    \"fp\": 0,\n    \"fn\": 0,\n    \"pos_unknown_or_ood\": 0,\n    \"neg_unknown_or_ood\": 0,\n    \"ood\": 0,\n    \"timeout\": 0,\n    \"decided\": 4,\n    \"precision\": 1.0,\n    \"recall\": 1.0,\n    \"false_positive_rate\": 0.0\n  }\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "step": "Mutations",
+      "rc": 0,
+      "seconds": 4.24,
+      "stdout_tail": "{\n  \"n\": 12,\n  \"ok\": 12,\n  \"by_class\": {\n    \"VIOLATION\": {\n      \"n\": 7,\n      \"ok\": 7\n    },\n    \"VALID_TRANSFORM\": {\n      \"n\": 4,\n      \"ok\": 4\n    },\n    \"OUT_OF_DOMAIN\": {\n      \"n\": 1,\n      \"ok\": 1\n    }\n  }\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "step": "Generation batch",
+      "rc": 0,
+      "seconds": 10.59,
+      "stdout_tail": "{\n  \"n_generated\": 960,\n  \"pass\": 960,\n  \"fail\": 0,\n  \"ood\": 0,\n  \"unknown\": 0,\n  \"note\": \"Frasi generate da template feature; NON gold letterario\"\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "step": "Pilot syntax",
+      "rc": 0,
+      "seconds": 4.81,
+      "stdout_tail": "{\n  \"n\": 35,\n  \"g1_pass\": 0,\n  \"g1_fail\": 0,\n  \"g1_ood\": 35,\n  \"g1_unknown\": 0,\n  \"gf_parsed\": 0,\n  \"note\": \"Copertura sintattica Level A sul testo intero; letterario spesso OOD/costruzioni mancanti\"\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "step": "Grammar lib",
+      "rc": 0,
+      "seconds": 0.09,
+      "stdout_tail": "{\n  \"n\": 5,\n  \"verified_in_domain\": 3\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "step": "Morph hash",
+      "rc": 0,
+      "seconds": 0.12,
+      "stdout_tail": "{\n  \"status\": \"FULL_DICTIONARY\",\n  \"path\": \"D:\\\\Work PERSONAL\\\\PROGETTI\\\\Alter-Eco\\\\LAVORI\\\\2026\\\\COLLANA - LIBRI DA SCRIVERE\\\\La traccia\\\\Tracegen\\\\Esperimenti\\\\r00_lingua\\\\.cache\\\\current_version\\\\morph-it_048.txt\",\n  \"bytes\": 19047561,\n  \"sha256\": \"705da3220c8b7dafa0731f057303da0c474efe248abe6d7ae331d1e470fd55fa\",\n  \"version\": \"048\",\n  \"install_doc\": \"docs/MORPHIT_REPRO.md\"\n}\n",
+      "stderr_tail": ""
+    }
+  ],
+  "execution_success": true,
+  "note": "execution_success != property_pass globale D02"
+}

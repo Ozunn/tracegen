@@ -1,0 +1,2 @@
+removed:Biblioteca/ITALIAN_REFERENCE_LIBRARY
+bytes:529105

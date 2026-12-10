@@ -1,0 +1,779 @@
+[
+  {
+    "file": "leopardi_C.json",
+    "sha256": "28830ce1e861bfde8719ff735c76a43edc67a5845aaa18b2db0a687b0b9a5f29",
+    "page": "Pensieri (Leopardi)/C",
+    "revid": 3737650,
+    "bytes": 18930
+  },
+  {
+    "file": "leopardi_CI.json",
+    "sha256": "2b33b0e4fdf75ce1008229f04bc8527831161708a6b41a3f5be6490e22fc7101",
+    "page": "Pensieri (Leopardi)/CI",
+    "revid": 3737651,
+    "bytes": 14472
+  },
+  {
+    "file": "leopardi_CII.json",
+    "sha256": "cb00736ed2cf1470004b06f69fbf2b590a70f025eb0094be1a5290684fab8b31",
+    "page": "Pensieri (Leopardi)/CII",
+    "revid": 3737652,
+    "bytes": 13685
+  },
+  {
+    "file": "leopardi_CIII.json",
+    "sha256": "60b4a7b5867f9b7b747ca455d53332b7b6a3e9f281c96877fb6e1fefd4441948",
+    "page": "Pensieri (Leopardi)/CIII",
+    "revid": 3737653,
+    "bytes": 13678
+  },
+  {
+    "file": "leopardi_CIV.json",
+    "sha256": "31203fbf253af44389f7004fa61986cb622bdafff365e29fcab91d8bf9ecc829",
+    "page": "Pensieri (Leopardi)/CIV",
+    "revid": 3737654,
+    "bytes": 17635
+  },
+  {
+    "file": "leopardi_CIX.json",
+    "sha256": "c8d579e59b211b0833456b0f44e4b356aa39f125ed4e44c13795e6dd5f93d86e",
+    "page": "Pensieri (Leopardi)/CIX",
+    "revid": 3737655,
+    "bytes": 13794
+  },
+  {
+    "file": "leopardi_CV.json",
+    "sha256": "acc4ab024bd24bc36440d51f2cc83a6b7c32f77f3cc1c98b615acd3f16dadc8c",
+    "page": "Pensieri (Leopardi)/CV",
+    "revid": 3737656,
+    "bytes": 13636
+  },
+  {
+    "file": "leopardi_CVI.json",
+    "sha256": "c729f3f9e28694dadec04bd0e5e7679ffbd3fa0d53954fc2dade7cb38fb19bb7",
+    "page": "Pensieri (Leopardi)/CVI",
+    "revid": 3737657,
+    "bytes": 14488
+  },
+  {
+    "file": "leopardi_CVII.json",
+    "sha256": "84dd6937d6d66abe9835527828c337ba23e2a16b8c0aef2a37c48b922ccd1142",
+    "page": "Pensieri (Leopardi)/CVII",
+    "revid": 3737658,
+    "bytes": 14173
+  },
+  {
+    "file": "leopardi_CVIII.json",
+    "sha256": "bc9e2d60d69a26418bf23582628cea4ff2bb9788d522f99fc85923dc97f36bcb",
+    "page": "Pensieri (Leopardi)/CVIII",
+    "revid": 3737659,
+    "bytes": 15171
+  },
+  {
+    "file": "leopardi_CX.json",
+    "sha256": "ed64b0cc866cd92524ed094ca7aaa978f8db201ceee2d8c7f102195f97c596a9",
+    "page": "Pensieri (Leopardi)/CX",
+    "revid": 3737660,
+    "bytes": 13643
+  },
+  {
+    "file": "leopardi_CXI.json",
+    "sha256": "1570988f3eeee554d8ca94b066ad0ae0f8c07db5a797c17e1c9f052f7ca8cf84",
+    "page": "Pensieri (Leopardi)/CXI",
+    "revid": 3737661,
+    "bytes": 13552
+  },
+  {
+    "file": "leopardi_I.json",
+    "sha256": "8e2d29928064d57c1235e2641ee346f992a459c88213c883901baeeba1e07ff4",
+    "page": "Pensieri (Leopardi)/I",
+    "revid": 3737662,
+    "bytes": 20770
+  },
+  {
+    "file": "leopardi_II.json",
+    "sha256": "658edaccd4bf3a253afa78d36ef5f4222a357a59680c4bf41f53a20404109293",
+    "page": "Pensieri (Leopardi)/II",
+    "revid": 3821355,
+    "bytes": 17071
+  },
+  {
+    "file": "leopardi_III.json",
+    "sha256": "79ff0d8f6697cf01f8826d86c143c35c11cba860b8778ca04539256463ae9b12",
+    "page": "Pensieri (Leopardi)/III",
+    "revid": 3821356,
+    "bytes": 14177
+  },
+  {
+    "file": "leopardi_IV.json",
+    "sha256": "ef529647fb440cc3eef753473629175b6c13a0b4e7d32d630cf6bb5df9233423",
+    "page": "Pensieri (Leopardi)/IV",
+    "revid": 3737665,
+    "bytes": 17208
+  },
+  {
+    "file": "leopardi_IX.json",
+    "sha256": "4c27779ba313dbbe47a8fda89d70593f50e5c5ac180ec4aa5735aaf3cdc1082b",
+    "page": "Pensieri (Leopardi)/IX",
+    "revid": 3737666,
+    "bytes": 13970
+  },
+  {
+    "file": "leopardi_L.json",
+    "sha256": "da36359dabe5c18ee34c6f8fa9bb0abb990d917ae71370c13c6963fe2d1121c0",
+    "page": "Pensieri (Leopardi)/L",
+    "revid": 3737667,
+    "bytes": 16981
+  },
+  {
+    "file": "leopardi_LI.json",
+    "sha256": "0e970d2882f1c864dfedd88c538664283642e12f5b2b82bd54877cd99acbaf33",
+    "page": "Pensieri (Leopardi)/LI",
+    "revid": 3737668,
+    "bytes": 16038
+  },
+  {
+    "file": "leopardi_LII.json",
+    "sha256": "6be0b6aa69de110094fe446c5e0c567a4fb8f61322e09c6b823ca20e27a7fadf",
+    "page": "Pensieri (Leopardi)/LII",
+    "revid": 3737669,
+    "bytes": 16089
+  },
+  {
+    "file": "leopardi_LIII.json",
+    "sha256": "6f81785b6df9ad8820fba1ef0efd49f030f274dd0d2e90fc5c31e8df52de100d",
+    "page": "Pensieri (Leopardi)/LIII",
+    "revid": 3737670,
+    "bytes": 14119
+  },
+  {
+    "file": "leopardi_LIV.json",
+    "sha256": "fb99bca2c28f6b27f529d37864749b6b8c0b2bab9f5e7724834955bec128e4b0",
+    "page": "Pensieri (Leopardi)/LIV",
+    "revid": 3737671,
+    "bytes": 17166
+  },
+  {
+    "file": "leopardi_LIX.json",
+    "sha256": "2ad301ba430b9165e469155413cab9948be5b3c0e9f4d070eee864ba31c9ea75",
+    "page": "Pensieri (Leopardi)/LIX",
+    "revid": 3737672,
+    "bytes": 15231
+  },
+  {
+    "file": "leopardi_LV.json",
+    "sha256": "41db5672aa953e699eb1e984373fd119262c403cf52b81b1a7e04ee9774af53f",
+    "page": "Pensieri (Leopardi)/LV",
+    "revid": 3737673,
+    "bytes": 14978
+  },
+  {
+    "file": "leopardi_LVI.json",
+    "sha256": "e992585ec72bc9356f6c03efe020ac6513ddaddee03d7b951443a0261d1d859b",
+    "page": "Pensieri (Leopardi)/LVI",
+    "revid": 3737674,
+    "bytes": 13600
+  },
+  {
+    "file": "leopardi_LVII.json",
+    "sha256": "7df3193f0ce3799f18f28bd8c851bdf0165f407ca648347bcf0d49e6bf775568",
+    "page": "Pensieri (Leopardi)/LVII",
+    "revid": 3737675,
+    "bytes": 13688
+  },
+  {
+    "file": "leopardi_LVIII.json",
+    "sha256": "5c834794219e6878ec6bc1819770457ec18ddc95db893a2b750c9b992d2593e7",
+    "page": "Pensieri (Leopardi)/LVIII",
+    "revid": 3737676,
+    "bytes": 13823
+  },
+  {
+    "file": "leopardi_LX.json",
+    "sha256": "36c927e2819a1296661686dec67d382db619ae06831acd7f201b9b99e67ce9af",
+    "page": "Pensieri (Leopardi)/LX",
+    "revid": 3737677,
+    "bytes": 14116
+  },
+  {
+    "file": "leopardi_LXI.json",
+    "sha256": "96062fe55b7a23dcd75a5b9d53f02104f7b8f520c1698db4cb776cb3c0d8599a",
+    "page": "Pensieri (Leopardi)/LXI",
+    "revid": 3737678,
+    "bytes": 13978
+  },
+  {
+    "file": "leopardi_LXII.json",
+    "sha256": "a067623967e7720e889ff7260cb0f414c5fce1a7cbd7cb8f26bca10441e40c21",
+    "page": "Pensieri (Leopardi)/LXII",
+    "revid": 3737679,
+    "bytes": 13597
+  },
+  {
+    "file": "leopardi_LXIII.json",
+    "sha256": "1a5a32d2d5d5c9cddc9add2aa5139823a1316aa78fab14c939c5f493b38e699e",
+    "page": "Pensieri (Leopardi)/LXIII",
+    "revid": 3737680,
+    "bytes": 13685
+  },
+  {
+    "file": "leopardi_LXIV.json",
+    "sha256": "85a153936fb796e94ca240402d75947c56d4f559a9bcbdf9c898afec16058515",
+    "page": "Pensieri (Leopardi)/LXIV",
+    "revid": 3737681,
+    "bytes": 14255
+  },
+  {
+    "file": "leopardi_LXIX.json",
+    "sha256": "7560586eb13ba6a584a6a06f930ecda7b6335dcbf6f883d1269c595a6df79811",
+    "page": "Pensieri (Leopardi)/LXIX",
+    "revid": 3737682,
+    "bytes": 14523
+  },
+  {
+    "file": "leopardi_LXV.json",
+    "sha256": "468c4e244845775dcae191c55790f4e9e8fc25749b5dfdba86ab8bb523ec544a",
+    "page": "Pensieri (Leopardi)/LXV",
+    "revid": 3737683,
+    "bytes": 13812
+  },
+  {
+    "file": "leopardi_LXVI.json",
+    "sha256": "9857cb9189e09b905a9093b5ae83a37a75eb26d1121dece2a913f5e39646ef20",
+    "page": "Pensieri (Leopardi)/LXVI",
+    "revid": 3737684,
+    "bytes": 14132
+  },
+  {
+    "file": "leopardi_LXVII.json",
+    "sha256": "967ff79fe59fcedd29a49e4d758030cc114c9463bf9f5f75cea22b731d77f70c",
+    "page": "Pensieri (Leopardi)/LXVII",
+    "revid": 3737685,
+    "bytes": 14260
+  },
+  {
+    "file": "leopardi_LXVIII.json",
+    "sha256": "d5df7b909cc76efc9ef30d025be8a19e6150ccfa877a388b100fbc58d5cf996f",
+    "page": "Pensieri (Leopardi)/LXVIII",
+    "revid": 3737686,
+    "bytes": 14435
+  },
+  {
+    "file": "leopardi_LXX.json",
+    "sha256": "2eb18dbc4be69336552311085e69bea1531bef8bd051d3d79bf3d299fccf5096",
+    "page": "Pensieri (Leopardi)/LXX",
+    "revid": 3737687,
+    "bytes": 14802
+  },
+  {
+    "file": "leopardi_LXXI.json",
+    "sha256": "bde7dcd29af6bb3fa5e5ec9a414e4dd0740c399f9ae4d0499f25c5bbbb53134d",
+    "page": "Pensieri (Leopardi)/LXXI",
+    "revid": 3737688,
+    "bytes": 14364
+  },
+  {
+    "file": "leopardi_LXXII.json",
+    "sha256": "8627151c8a8381020f61b465cb2023fe66f559912109f78dc8dc2bdba3bccaae",
+    "page": "Pensieri (Leopardi)/LXXII",
+    "revid": 3737689,
+    "bytes": 15876
+  },
+  {
+    "file": "leopardi_LXXIII.json",
+    "sha256": "ba79126ecc3ee2a5a0491316affd33fb20ce8a0bcec86187de97ff2eec88e1da",
+    "page": "Pensieri (Leopardi)/LXXIII",
+    "revid": 3737690,
+    "bytes": 14588
+  },
+  {
+    "file": "leopardi_LXXIV.json",
+    "sha256": "e287a7e11d807f0c338e5e8e029384a1927d3eb9aeac855ebe44440da5886331",
+    "page": "Pensieri (Leopardi)/LXXIV",
+    "revid": 3737691,
+    "bytes": 15453
+  },
+  {
+    "file": "leopardi_LXXIX.json",
+    "sha256": "04c6f10f48db67e7d59a4d58d3e99e5b479b0572c97acb80c600a642925257ff",
+    "page": "Pensieri (Leopardi)/LXXIX",
+    "revid": 3737692,
+    "bytes": 15761
+  },
+  {
+    "file": "leopardi_LXXV.json",
+    "sha256": "9a5d932181b102c29233b02c58cbf1bd2163253fd21ca9dae5a008846ec720d8",
+    "page": "Pensieri (Leopardi)/LXXV",
+    "revid": 3737693,
+    "bytes": 14638
+  },
+  {
+    "file": "leopardi_LXXVI.json",
+    "sha256": "d49968c15067f85679ced2eb710ba49decbb174d0638825b11c4d0cc35d63fcb",
+    "page": "Pensieri (Leopardi)/LXXVI",
+    "revid": 3737694,
+    "bytes": 13584
+  },
+  {
+    "file": "leopardi_LXXVII.json",
+    "sha256": "8718ed812c7ad7b8a5f739658ae850bea19ca6ed0bb9f8db0d30da9e735a49ca",
+    "page": "Pensieri (Leopardi)/LXXVII",
+    "revid": 3737695,
+    "bytes": 15224
+  },
+  {
+    "file": "leopardi_LXXVIII.json",
+    "sha256": "047baec29ca11533b29a1d82b02acd6e9e794ff9f12ab3821e1c2744164173d0",
+    "page": "Pensieri (Leopardi)/LXXVIII",
+    "revid": 3737696,
+    "bytes": 16219
+  },
+  {
+    "file": "leopardi_LXXX.json",
+    "sha256": "6c76f91d249f30792521ecb56297620c4fc389a34e9638ec0c1c990c4dca1759",
+    "page": "Pensieri (Leopardi)/LXXX",
+    "revid": 3737697,
+    "bytes": 14106
+  },
+  {
+    "file": "leopardi_LXXXI.json",
+    "sha256": "3bbd7a0d421c60e9ad1a2df2fad763c63f1f48cc4b21f9ef3909ddd03ac5a11a",
+    "page": "Pensieri (Leopardi)/LXXXI",
+    "revid": 3737698,
+    "bytes": 16107
+  },
+  {
+    "file": "leopardi_LXXXII.json",
+    "sha256": "a68c3ffa9e9c4667cf126ecdb1b7163432eef213d5640f9aaa5eea9f78399c28",
+    "page": "Pensieri (Leopardi)/LXXXII",
+    "revid": 3737699,
+    "bytes": 16383
+  },
+  {
+    "file": "leopardi_LXXXIII.json",
+    "sha256": "e7a2047bacf89bf0a4ecffe0802bc6e4d688165992d4866f10bf9469a899a2d9",
+    "page": "Pensieri (Leopardi)/LXXXIII",
+    "revid": 3737700,
+    "bytes": 14128
+  },
+  {
+    "file": "leopardi_LXXXIV.json",
+    "sha256": "272359dfc65569976889d789b33076b2b2c82b5b4527ddcbdb3051202f0739a8",
+    "page": "Pensieri (Leopardi)/LXXXIV",
+    "revid": 3737701,
+    "bytes": 15937
+  },
+  {
+    "file": "leopardi_LXXXIX.json",
+    "sha256": "b643949481460ad87631e3c55acbe2f1b293c8d71d51da0ffe688dc51abc3f04",
+    "page": "Pensieri (Leopardi)/LXXXIX",
+    "revid": 3737702,
+    "bytes": 13825
+  },
+  {
+    "file": "leopardi_LXXXV.json",
+    "sha256": "f2e474f1a587273b3bcf682a0126918e75f2c0710ff12fa45f56cae6d2db232a",
+    "page": "Pensieri (Leopardi)/LXXXV",
+    "revid": 3737703,
+    "bytes": 15569
+  },
+  {
+    "file": "leopardi_LXXXVI.json",
+    "sha256": "1ebcb79af2015c1645623180c77e0e343d11cff4b0892c6ff95f95e72e773d67",
+    "page": "Pensieri (Leopardi)/LXXXVI",
+    "revid": 3737704,
+    "bytes": 13615
+  },
+  {
+    "file": "leopardi_LXXXVII.json",
+    "sha256": "e00256faa9f56d5cce15474788c123bcff0b2e7b77487ed837a26599fd8d9570",
+    "page": "Pensieri (Leopardi)/LXXXVII",
+    "revid": 3737705,
+    "bytes": 13961
+  },
+  {
+    "file": "leopardi_LXXXVIII.json",
+    "sha256": "d1a5ee4586f9bc32c1772f405ad8af7b1e40e9218585f057de5e2b709debd931",
+    "page": "Pensieri (Leopardi)/LXXXVIII",
+    "revid": 3737706,
+    "bytes": 15608
+  },
+  {
+    "file": "leopardi_V.json",
+    "sha256": "fb1876ac434ea1187ae83d1a47021f69347067f5f511e69f7c65e6ea1ac5f539",
+    "page": "Pensieri (Leopardi)/V",
+    "revid": 3821357,
+    "bytes": 13938
+  },
+  {
+    "file": "leopardi_VI.json",
+    "sha256": "1ec15c98e53b92010622c949295b0f582f2ad1e609f6c4d5fb495c94cde8692a",
+    "page": "Pensieri (Leopardi)/VI",
+    "revid": 3821358,
+    "bytes": 13771
+  },
+  {
+    "file": "leopardi_VII.json",
+    "sha256": "7cfe8cf21af71c91ec4a8b5c0d16e118e43c2b05a204275f0ba0dee035d0e898",
+    "page": "Pensieri (Leopardi)/VII",
+    "revid": 3737709,
+    "bytes": 14173
+  },
+  {
+    "file": "leopardi_VIII.json",
+    "sha256": "beb02f3d6dcaa2429967c5928b1c89ac6e3e7cc1ff4faf3642444c3c8a9f9c64",
+    "page": "Pensieri (Leopardi)/VIII",
+    "revid": 3737710,
+    "bytes": 15997
+  },
+  {
+    "file": "leopardi_X.json",
+    "sha256": "ec8b17199883e00e0aa269f683db6149561cb7d16b0bca23c9377a0ff1015b27",
+    "page": "Pensieri (Leopardi)/X",
+    "revid": 3737711,
+    "bytes": 13689
+  },
+  {
+    "file": "leopardi_XC.json",
+    "sha256": "3484daf565c4341653705591397a4e8c11d305b82add84fb30e445204dd5fb83",
+    "page": "Pensieri (Leopardi)/XC",
+    "revid": 3737712,
+    "bytes": 13790
+  },
+  {
+    "file": "leopardi_XCI.json",
+    "sha256": "69c1363e034ea98308d73e9a0936ca63c3acedbe5b530a7cba2ef860e087971e",
+    "page": "Pensieri (Leopardi)/XCI",
+    "revid": 3737713,
+    "bytes": 14196
+  },
+  {
+    "file": "leopardi_XCII.json",
+    "sha256": "b041550138db0109ee27a325a3ead661057864da4ca6aedf4ada494e6891224c",
+    "page": "Pensieri (Leopardi)/XCII",
+    "revid": 3737714,
+    "bytes": 16995
+  },
+  {
+    "file": "leopardi_XCIII.json",
+    "sha256": "809ec09fb0d72cc45c6e72cebfbfbf7d97e2c3bc894d2c5b6c82a0dbaac0eb58",
+    "page": "Pensieri (Leopardi)/XCIII",
+    "revid": 3737715,
+    "bytes": 14549
+  },
+  {
+    "file": "leopardi_XCIV.json",
+    "sha256": "2affae1af54a5d75de8a4b2b424062a99dee1527ef765812292ec5bc4a7c6c20",
+    "page": "Pensieri (Leopardi)/XCIV",
+    "revid": 3737716,
+    "bytes": 15310
+  },
+  {
+    "file": "leopardi_XCIX.json",
+    "sha256": "037182d1755eda6ef45612efb63af1f60f2ebafc7da445a190db05f368a9d824",
+    "page": "Pensieri (Leopardi)/XCIX",
+    "revid": 3737717,
+    "bytes": 16433
+  },
+  {
+    "file": "leopardi_XCV.json",
+    "sha256": "1b8382c1d8fd5f0bac39cc5f68c6ac783d25215c3e3b7d700d23913ca6cf8bea",
+    "page": "Pensieri (Leopardi)/XCV",
+    "revid": 3737718,
+    "bytes": 14063
+  },
+  {
+    "file": "leopardi_XCVI.json",
+    "sha256": "2b2f0d8c44df4c28e7a5e0944658016c430d882ae81c1c93aa4d7573d3f0c795",
+    "page": "Pensieri (Leopardi)/XCVI",
+    "revid": 3737719,
+    "bytes": 13986
+  },
+  {
+    "file": "leopardi_XCVII.json",
+    "sha256": "84a06362556d463bdd6ebc3fdcfa91aba4ea45d3e17c66fe2efe18aba5ba7f65",
+    "page": "Pensieri (Leopardi)/XCVII",
+    "revid": 3737720,
+    "bytes": 15701
+  },
+  {
+    "file": "leopardi_XCVIII.json",
+    "sha256": "0afb9469579253c45cc128274a56f35a84848af9ab6f26494be8677dc3b7c77f",
+    "page": "Pensieri (Leopardi)/XCVIII",
+    "revid": 3737721,
+    "bytes": 14282
+  },
+  {
+    "file": "leopardi_XI.json",
+    "sha256": "ee26003f46eaf21b18cf65b0dbd6743b33b74f8ade3fd8ccaa46079eea277e0a",
+    "page": "Pensieri (Leopardi)/XI",
+    "revid": 3737722,
+    "bytes": 13592
+  },
+  {
+    "file": "leopardi_XII.json",
+    "sha256": "7b1fa3ec79767eaef1e24326dbeae5da25e0eb918d6020f8a3cdb0e3c9793ee9",
+    "page": "Pensieri (Leopardi)/XII",
+    "revid": 3821359,
+    "bytes": 14218
+  },
+  {
+    "file": "leopardi_XIII.json",
+    "sha256": "8e418dace50b8017386c573ca3774c5bf1a4c3c0cf925429e96514688aed9984",
+    "page": "Pensieri (Leopardi)/XIII",
+    "revid": 3737724,
+    "bytes": 16228
+  },
+  {
+    "file": "leopardi_XIV.json",
+    "sha256": "9d2e64bdfd46a141dd5936629b824f00d2ea468a2ea9510a6871a428fa3e9227",
+    "page": "Pensieri (Leopardi)/XIV",
+    "revid": 3737725,
+    "bytes": 14441
+  },
+  {
+    "file": "leopardi_XIX.json",
+    "sha256": "fa839876086f2718d323520fec0089c7d12fb944e6654b168ff990cf6d017b7b",
+    "page": "Pensieri (Leopardi)/XIX",
+    "revid": 3737726,
+    "bytes": 16910
+  },
+  {
+    "file": "leopardi_XL.json",
+    "sha256": "3e0326d63aa7d454319c2bf62df22f24f5db82ca68e514c2baedee6f0177d577",
+    "page": "Pensieri (Leopardi)/XL",
+    "revid": 3737727,
+    "bytes": 15106
+  },
+  {
+    "file": "leopardi_XLI.json",
+    "sha256": "0f907dc04f0f0ba4eb56779cccd9f7a3a9fc78efc44cb6293bbaebc2e8200a4d",
+    "page": "Pensieri (Leopardi)/XLI",
+    "revid": 3737728,
+    "bytes": 14428
+  },
+  {
+    "file": "leopardi_XLII.json",
+    "sha256": "9ddd03000517114b3de0ff661c1afbe7f77c7b236aad7ccd47e045672e2a90ec",
+    "page": "Pensieri (Leopardi)/XLII",
+    "revid": 3737729,
+    "bytes": 16000
+  },
+  {
+    "file": "leopardi_XLIII.json",
+    "sha256": "8855e2089b0d44a203a5963152e0a9f2896dd4a6a443c117313ef4f666aa92cf",
+    "page": "Pensieri (Leopardi)/XLIII",
+    "revid": 3737730,
+    "bytes": 13660
+  },
+  {
+    "file": "leopardi_XLIV.json",
+    "sha256": "1ff62a4ed3d50923b27d3b0a887c47a2c54196dc5290cef1e0c2d9f326aa6399",
+    "page": "Pensieri (Leopardi)/XLIV",
+    "revid": 3737731,
+    "bytes": 16774
+  },
+  {
+    "file": "leopardi_XLIX.json",
+    "sha256": "655c2f60bbc9c538780564c9812ab154ee4a2be0d6060d2e07d7130de03703ae",
+    "page": "Pensieri (Leopardi)/XLIX",
+    "revid": 3737732,
+    "bytes": 14470
+  },
+  {
+    "file": "leopardi_XLV.json",
+    "sha256": "523cade6e5d633a97c67411914402b13cda116fee61333afa548d0011914a37c",
+    "page": "Pensieri (Leopardi)/XLV",
+    "revid": 3737733,
+    "bytes": 15190
+  },
+  {
+    "file": "leopardi_XLVI.json",
+    "sha256": "cda29b3f334e5c82de469f0d85df3a45a8913ad86b294b0832197e6fff435591",
+    "page": "Pensieri (Leopardi)/XLVI",
+    "revid": 3737734,
+    "bytes": 14374
+  },
+  {
+    "file": "leopardi_XLVII.json",
+    "sha256": "7f0681a98cad7b7f9ad65e31bd153223ca26990dbe00190d5a539785f61153d8",
+    "page": "Pensieri (Leopardi)/XLVII",
+    "revid": 3737735,
+    "bytes": 13789
+  },
+  {
+    "file": "leopardi_XLVIII.json",
+    "sha256": "b5947e7ff71ee231a3843d72e35676a6c38d734b10af5a4765d56f28f0ff8cec",
+    "page": "Pensieri (Leopardi)/XLVIII",
+    "revid": 3737736,
+    "bytes": 15086
+  },
+  {
+    "file": "leopardi_XV.json",
+    "sha256": "284c0844a750fd2133231ad2316b758fde5962651ffab595ae5428179f3ac93c",
+    "page": "Pensieri (Leopardi)/XV",
+    "revid": 3737737,
+    "bytes": 15269
+  },
+  {
+    "file": "leopardi_XVI.json",
+    "sha256": "85693a96234ae9998f4534fbdb5f007b07bdb7b391b04ce9ecb02658e24180e6",
+    "page": "Pensieri (Leopardi)/XVI",
+    "revid": 3737738,
+    "bytes": 14707
+  },
+  {
+    "file": "leopardi_XVII.json",
+    "sha256": "9bb7447f8294f77601dd50ba0528653711fd4471ad94613e5de2e34b80d1824c",
+    "page": "Pensieri (Leopardi)/XVII",
+    "revid": 3737739,
+    "bytes": 13876
+  },
+  {
+    "file": "leopardi_XVIII.json",
+    "sha256": "638b9421764e42bc28b74d64d11d99f6bf11dd890f1092f20233141c04992dec",
+    "page": "Pensieri (Leopardi)/XVIII",
+    "revid": 3737740,
+    "bytes": 13864
+  },
+  {
+    "file": "leopardi_XX.json",
+    "sha256": "40af0d052a28e3cab7a4d32e51fa14ab3dda47a44acbff1e60b4b80c4c9665ca",
+    "page": "Pensieri (Leopardi)/XX",
+    "revid": 3737741,
+    "bytes": 23763
+  },
+  {
+    "file": "leopardi_XXI.json",
+    "sha256": "b383a46aaca1b208974c38f1787874e332ba364e7913340b16eee7a665c9eb7a",
+    "page": "Pensieri (Leopardi)/XXI",
+    "revid": 3737742,
+    "bytes": 14784
+  },
+  {
+    "file": "leopardi_XXII.json",
+    "sha256": "c93cb836ee7e6bc9a300cee883167acdf3552c5cf65049889d77f1a39b622747",
+    "page": "Pensieri (Leopardi)/XXII",
+    "revid": 3737743,
+    "bytes": 13681
+  },
+  {
+    "file": "leopardi_XXIII.json",
+    "sha256": "d9a17a424147915508b82bc0fcdd4bdb4dbb5a95b007a2c593bc411a0e2ee643",
+    "page": "Pensieri (Leopardi)/XXIII",
+    "revid": 3737744,
+    "bytes": 14568
+  },
+  {
+    "file": "leopardi_XXIV.json",
+    "sha256": "d13e67eaefe9a3dd4ec085d42cf439909159cb4588cee8ba8150d91262f04515",
+    "page": "Pensieri (Leopardi)/XXIV",
+    "revid": 3737745,
+    "bytes": 15443
+  },
+  {
+    "file": "leopardi_XXIX.json",
+    "sha256": "d508f9c609b0a19887e8ebee4432465565588fc8be04dba162053a1d0b0851a7",
+    "page": "Pensieri (Leopardi)/XXIX",
+    "revid": 3737746,
+    "bytes": 15619
+  },
+  {
+    "file": "leopardi_XXV.json",
+    "sha256": "de720a12f18394af2026188b8203942325226f930fbc5b04135eb72d71eff386",
+    "page": "Pensieri (Leopardi)/XXV",
+    "revid": 3737747,
+    "bytes": 13918
+  },
+  {
+    "file": "leopardi_XXVI.json",
+    "sha256": "9ead189cdaa21ab8ac77286d03828b9e7d27e5855e50377dca1029c71558140c",
+    "page": "Pensieri (Leopardi)/XXVI",
+    "revid": 3737748,
+    "bytes": 15989
+  },
+  {
+    "file": "leopardi_XXVII.json",
+    "sha256": "50c5bca1a91270fbdce403179d68b27c104a704f8be9c1e91a8adfcd858c0417",
+    "page": "Pensieri (Leopardi)/XXVII",
+    "revid": 3737749,
+    "bytes": 13617
+  },
+  {
+    "file": "leopardi_XXVIII.json",
+    "sha256": "6f3150c1a50a7aa9413e7f7b67fa43dc5095e65797172e805e39478ee96fedd4",
+    "page": "Pensieri (Leopardi)/XXVIII",
+    "revid": 3737750,
+    "bytes": 13905
+  },
+  {
+    "file": "leopardi_XXX.json",
+    "sha256": "be9172c4dd961a160a1d8176a5d303994d2ac38e9265736b59b6c564eff29afd",
+    "page": "Pensieri (Leopardi)/XXX",
+    "revid": 3737751,
+    "bytes": 13833
+  },
+  {
+    "file": "leopardi_XXXI.json",
+    "sha256": "c4d4d4ed8ff178287bea9128d737f308d538ab9e23de9f908732cdba8e592942",
+    "page": "Pensieri (Leopardi)/XXXI",
+    "revid": 3737752,
+    "bytes": 15057
+  },
+  {
+    "file": "leopardi_XXXII.json",
+    "sha256": "1b625652f309332591679616aead623c3e3d5a3aed41da0f3f54c8781a8be835",
+    "page": "Pensieri (Leopardi)/XXXII",
+    "revid": 3737753,
+    "bytes": 15203
+  },
+  {
+    "file": "leopardi_XXXIII.json",
+    "sha256": "f45f18dc81649d1c6380c99b85792462cf8ca59e5eed9549fe90c289a4d9990e",
+    "page": "Pensieri (Leopardi)/XXXIII",
+    "revid": 3737754,
+    "bytes": 14045
+  },
+  {
+    "file": "leopardi_XXXIV.json",
+    "sha256": "1d52bdb14d194e16b9d8463583af6b63913ece6144c2420058691f739e0e4bf3",
+    "page": "Pensieri (Leopardi)/XXXIV",
+    "revid": 3737755,
+    "bytes": 13944
+  },
+  {
+    "file": "leopardi_XXXIX.json",
+    "sha256": "6a297ed544dda55ac51c33b00df33cc4042130886503ecac2253996e3f8f60e1",
+    "page": "Pensieri (Leopardi)/XXXIX",
+    "revid": 3737756,
+    "bytes": 23417
+  },
+  {
+    "file": "leopardi_XXXV.json",
+    "sha256": "def565adad8970abd0b21263c44079fec338670fcd76deedad00bd7f576735df",
+    "page": "Pensieri (Leopardi)/XXXV",
+    "revid": 3737757,
+    "bytes": 14189
+  },
+  {
+    "file": "leopardi_XXXVI.json",
+    "sha256": "f870f7f3cb3e95d0f7a31dbe4b4b3276e792f7cfbf242744ec04156d0f338303",
+    "page": "Pensieri (Leopardi)/XXXVI",
+    "revid": 3737758,
+    "bytes": 13711
+  },
+  {
+    "file": "leopardi_XXXVII.json",
+    "sha256": "f193dab314f6de259c4bbd204a84140413f5d2fc8c01375775837b39b27481e8",
+    "page": "Pensieri (Leopardi)/XXXVII",
+    "revid": 3737759,
+    "bytes": 13647
+  },
+  {
+    "file": "leopardi_XXXVIII.json",
+    "sha256": "04e3a8bb7b7428b2bb5d321bf67b37b48b8be17cbd4c4786f1e115c080597f82",
+    "page": "Pensieri (Leopardi)/XXXVIII",
+    "revid": 3737760,
+    "bytes": 14544
+  }
+]

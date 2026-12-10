@@ -1,0 +1,2 @@
+removed:Biblioteca/Poesia_filosofica
+bytes:565778

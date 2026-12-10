@@ -1,0 +1,9 @@
+{
+  "n": 35,
+  "g1_pass": 0,
+  "g1_fail": 0,
+  "g1_ood": 35,
+  "g1_unknown": 0,
+  "gf_parsed": 0,
+  "note": "Copertura sintattica Level A sul testo intero; letterario spesso OOD/costruzioni mancanti"
+}

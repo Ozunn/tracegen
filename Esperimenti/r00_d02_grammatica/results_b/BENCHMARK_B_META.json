@@ -1,0 +1,34 @@
+{
+  "sets": {
+    "HISTORICAL_REGRESSION": {
+      "n": 12,
+      "sha256": "b936395869b6c85261078f2004d2cb154c8c12ff73b4b4f28bcf256fd5c7cb58"
+    },
+    "DEVELOPMENT": {
+      "n": 4,
+      "sha256": "3e4cec9024142f13bfeeb0ab8b650a5f12c57addb704932c2cf638223d1acfb1"
+    },
+    "VALIDATION": {
+      "n": 4,
+      "sha256": "a0ce47a38f6922ce1993cfbcf6af4759eae3c51564cbe8b99aeb0b3940de1ecf"
+    },
+    "LEXICAL_HOLDOUT": {
+      "n": 4,
+      "sha256": "fc165d94b284f112de258ee1ea2e8a46cb443831582b2f58fe5b56a2a7a51285"
+    },
+    "STRUCTURAL_HOLDOUT": {
+      "n": 2,
+      "sha256": "d8d495e3e460ca5413a489ba8ea9f7356ddfc821158a438a9e6c48a78796fa31"
+    },
+    "EXTERNAL_GOLD": {
+      "n": 2,
+      "sha256": "2cd6dbc9250943860ea1f2e5d70b0ed957f3f68c9d48f50ff0ce63f7e3d92e1d"
+    },
+    "GPT_SUPERVISOR_HOLDOUT": {
+      "n": 1,
+      "sha256": "4ef3d99d4395e17ed9cf3188b86e7d4ddf1bf737999e42d59cbd927432f5f640"
+    }
+  },
+  "independence_limits": "LEXICAL/STRUCTURAL_HOLDOUT creati nello stesso ciclo dell'agente: non sono held-out ciechi verso l'autore del codice. GPT_SUPERVISOR_HOLDOUT e' l'unico insieme davvero post-freeze.",
+  "previous_held_out_reclassified": "HISTORICAL_REGRESSION"
+}

@@ -1,0 +1,6 @@
+{
+  "ok": true,
+  "failed_properties": [],
+  "seconds": 1.109,
+  "stdout_tail": "{\n  \"wrote\": \"D:\\\\Work PERSONAL\\\\PROGETTI\\\\Alter-Eco\\\\LAVORI\\\\2026\\\\COLLANA - LIBRI DA SCRIVERE\\\\La traccia\\\\Tracegen\\\\Esperimenti\\\\r00_lab\\\\results\\\\exp_core.json\",\n  \"keys\": [\n    \"exp_1944\",\n    \"exp_revisit\",\n    \"exp_dfa\",\n    \"exp_z3_agreement\",\n    \"exp_z3_inevitable\",\n    \"exp_anti_tautology\",\n    \"exp_anchors\",\n    \"exp_graphs\",\n    \"exp_mixed\",\n    \"exp_pilot\",\n    \"exp_cegis_pareto\",\n    \"exp_negatives\"\n  ]\n}\n"
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "gate": "ACCEPT_CANDIDATE",
+    "language_status": "ITALIAN_COMPATIBLE",
+    "normalized_hash": "e1b2f4c3495f33c40aff732f0e112735c46b3db39e3d68f11a6bdad9c18ce2f9",
+    "productive_corpus": true,
+    "record_id": "T1",
+    "status_label": "PRODUCTION_ELIGIBLE"
+  },
+  {
+    "gate": "QUARANTINE_LANGUAGE",
+    "language_status": "MIXED_LANGUAGE",
+    "normalized_hash": "ead434f4711b28a2079a2994831ffce1a1532f5203d27ab46c8f6b2d5af57f16",
+    "productive_corpus": false,
+    "record_id": "T2",
+    "status_label": "DOCUMENTARY_VALID"
+  },
+  {
+    "gate": "QUARANTINE_LANGUAGE",
+    "language_status": "MIXED_LANGUAGE",
+    "normalized_hash": "8b8db6a52c17dce4842914bfff3d7d99fcc4620d7a3e7c47c88c82f71fad0c25",
+    "productive_corpus": false,
+    "record_id": "T3",
+    "status_label": "DOCUMENTARY_VALID"
+  },
+  {
+    "gate": "QUARANTINE_LANGUAGE",
+    "language_status": "MIXED_LANGUAGE",
+    "normalized_hash": "f6fec3598a4873db085636fa6a50029fe4d19293a7f5989b44d086755a53e375",
+    "productive_corpus": false,
+    "record_id": "T4",
+    "status_label": "DOCUMENTARY_VALID"
+  },
+  {
+    "gate": "QUARANTINE_SCHEMA",
+    "language_status": "LANGUAGE_UNKNOWN",
+    "normalized_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "productive_corpus": false,
+    "record_id": "T5",
+    "status_label": null
+  }
+]

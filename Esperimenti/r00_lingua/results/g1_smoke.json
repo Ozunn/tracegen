@@ -1,0 +1,97 @@
+[
+  {
+    "verdict": "FAIL",
+    "structure": "DET+DET",
+    "reason": "incompatible_determiners",
+    "grammar_version": "g1_seq_v2",
+    "coverage_gap": null,
+    "interpretations": null,
+    "n_analyses": 4,
+    "words": [
+      "il",
+      "ogni",
+      "tempo",
+      "cura"
+    ]
+  },
+  {
+    "verdict": "FAIL",
+    "structure": "VER+VER",
+    "reason": "adjacent_finite_3s_verbs",
+    "grammar_version": "g1_seq_v2",
+    "coverage_gap": null,
+    "interpretations": null,
+    "n_analyses": 4,
+    "words": [
+      "il",
+      "tempo",
+      "cura",
+      "insegna"
+    ]
+  },
+  {
+    "verdict": "PASS",
+    "structure": "DET/NOUN/VER/NOUN",
+    "reason": null,
+    "grammar_version": "g1_seq_v2",
+    "coverage_gap": null,
+    "interpretations": [
+      "DET/NOUN/VER/NOUN"
+    ],
+    "n_analyses": 4,
+    "words": [
+      "il",
+      "tempo",
+      "cura",
+      "ferite"
+    ]
+  },
+  {
+    "verdict": "PASS",
+    "structure": "ADV/VER/PRO",
+    "reason": null,
+    "grammar_version": "g1_seq_v2",
+    "coverage_gap": null,
+    "interpretations": [
+      "ADV/VER/PRO"
+    ],
+    "n_analyses": 3,
+    "words": [
+      "talvolta",
+      "perdiamo",
+      "tutto"
+    ]
+  },
+  {
+    "verdict": "FAIL",
+    "structure": "DET-NOUN",
+    "reason": "det_noun_agreement",
+    "grammar_version": "g1_seq_v2",
+    "coverage_gap": null,
+    "interpretations": null,
+    "n_analyses": 4,
+    "words": [
+      "le",
+      "tempo",
+      "cura",
+      "ferite"
+    ]
+  },
+  {
+    "verdict": "PASS",
+    "structure": "DET/NOUN/VER/NOUN",
+    "reason": null,
+    "grammar_version": "g1_seq_v2",
+    "coverage_gap": null,
+    "interpretations": [
+      "DET/NOUN/VER/NOUN"
+    ],
+    "n_analyses": 4,
+    "words": [
+      "il",
+      "silenzio",
+      "insegna",
+      "verita"
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+{"fixture_id":"CE_OCR_P0001","gold":"REJECTED","text":"to make the world's books discoverablc online","why":"paratext Internet Archive inglese"}
+{"fixture_id":"CE_OCR_P0005","gold":"REJECTED","text":"We also ask that you:","why":"paratext inglese"}
+{"fixture_id":"CE_OCR_P0010","gold":"REJECTED","text":"Informazioni su questo libro","why":"intestazione paratesto"}
+{"fixture_id":"CE_OCR_P0015","gold":"REJECTED","text":"Linee guide per l'utilizzo","why":"linee guida OCR"}
+{"fixture_id":"CE_OCR_P0020","gold":"REJECTED","text":"Proprietà degli Editori","why":"paratesto diritti"}
+{"fixture_id":"CE_OCR_P0023","gold":"REJECTED","text":"In questa seconda Edizione abbiamo aggiunto buon","why":"prefazione/edizione non proverbio"}
+{"fixture_id":"NEG_PAGE_NUM","gold":"REJECTED","text":"128","why":"numero di pagina"}
+{"fixture_id":"NEG_EMPTY","gold":"REJECTED","text":"","why":"vuoto"}
+{"fixture_id":"NEG_GOOGLE","gold":"REJECTED","text":"Digitized by Google","why":"marcatori OCR"}
+{"fixture_id":"NEG_EN_PARA","gold":"REJECTED","text":"Please take a look at the terms of service and the books online","why":"inglese paratesto"}

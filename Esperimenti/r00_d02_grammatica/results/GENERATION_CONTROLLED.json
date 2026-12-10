@@ -1,0 +1,38 @@
+{
+  "pgf": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d02_grammatica\\gf\\TracegenGram.pgf",
+  "exists": true,
+  "generations": [
+    {
+      "id": "tempo_cura_ferite",
+      "abstract_tree": "UtterS (UseCl (PredNPVP (DetCN theSg_Det (UseN tempo_N)) (ComplV2 curare_V2 (DetCN thePl_Det (UseN ferita_N)))))",
+      "linearized": "il tempo cura le ferite",
+      "note": "Dimostrazione grammaticale; NON aforisma editorialmente certificato"
+    },
+    {
+      "id": "memoria_custodisce_ricordi",
+      "abstract_tree": "UtterS (UseCl (PredNPVP (DetCN theSg_Det (UseN memoria_N)) (ComplV2 custodire_V2 (DetCN aPl_Det (UseN ricordo_N)))))",
+      "linearized": "la memoria custodisce ricordi",
+      "note": "Dimostrazione grammaticale; NON aforisma editorialmente certificato"
+    },
+    {
+      "id": "sogni_aprono_strade",
+      "abstract_tree": "UtterS (UseCl (PredNPVP (DetCN thePl_Det (UseN sogno_N)) (ComplV2 aprire_V2 (DetCN aPl_Det (AdjCN (UseA nuovo_A) (UseN strada_N))))))",
+      "linearized": "i sogni aprono strade nuove",
+      "note": "Dimostrazione grammaticale; NON aforisma editorialmente certificato"
+    },
+    {
+      "id": "silenzio_cambia",
+      "abstract_tree": "UtterS (UseCl (PredNPVP (DetCN theSg_Det (UseN silenzio_N)) (UseV cambiare_V)))",
+      "linearized": "il silenzio cambia",
+      "note": "Dimostrazione grammaticale; NON aforisma editorialmente certificato"
+    },
+    {
+      "id": "ogni_distanza_nasce",
+      "abstract_tree": "UtterS (UseCl (PredNPVP (DetCN every_Det (UseN distanza_N)) (UseV nascere_V)))",
+      "linearized": "ogni distanza nasce",
+      "note": "Dimostrazione grammaticale; NON aforisma editorialmente certificato"
+    }
+  ],
+  "stdout_tail": "il tempo cura le ferite\n\nla memoria custodisce ricordi\n\ni sogni aprono strade nuove\n\nil silenzio cambia\n\nogni distanza nasce\n\n",
+  "disclaimer": "G1 non risolve G2. Validita' sintattica != senso letterario. Niente pagine libro. Niente certificazione editoriale."
+}

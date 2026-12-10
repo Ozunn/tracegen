@@ -1,0 +1,18 @@
+source_id,collection_id,title,language,rights_status,documentary_status,editorial_proposal,author_decision,supervisor_decision,notes
+ia_tagore_uccelli_migranti_1918,tagore_uccelli_migranti_it,Uccelli migranti (Taglialatela 1918),it,ADMISSIBLE,VERIFIED_SUBSET_D02,APPROVED,APPROVED,APPROVED,Fonte e direzione artistica APPROVED. OCR grezzo D01-F non equivale ad approvazione di ogni unita'. D02 usa sottoinsieme verificato OL/Taglialatela. Diritti: verificare catena; traduttore PD 1937.
+sc_bilara_it_giovannizappa,sc_bilara_it_zappa_mn,SuttaCentral Bilara IT — Giovanni Zappa,it,ADMISSIBLE,SEGMENT_IDS_PRESERVED_D02,APPROVED_WITH_EXCLUSIONS,APPROVED_WITH_EXCLUSIONS,APPROVED_WITH_EXCLUSIONS,APPROVED_WITH_EXCLUSIONS. Escludere rituali/narrativi/anatomici/dogmatici non pertinenti. Conservare ID Bilara (es. mn19:6.1). CC0 Bilara.
+ia_castellani_regola_celeste,laozi_castellani_it,La regola celeste (Castellani),it,ADMISSIBLE,CHAPTER_SAMPLE_D02,APPROVED_WITH_EXCLUSIONS,APPROVED_WITH_EXCLUSIONS,APPROVED_WITH_EXCLUSIONS,APPROVED_WITH_EXCLUSIONS. Record D01-F 44 INVALIDATED (introduzione confusa coi capitoli). D02: campione capitoli reali OCR selettivo. Separare intro/cinese/commenti/note.
+heusos_xinxin_ming,zen_xinxin_heusos,Xin Xin Ming — Heusos,it,RIGHTS_UNKNOWN,QUARANTINE,QUARANTINE,QUARANTINE,QUARANTINE,QUARANTINE. Non nel corpus produttivo D02. Diritti non chiusi.
+author_supplied_pilot,author_fixtures_d02,Fixture letterarie originali D02,it,ADMISSIBLE,SYNTHETIC_FIXTURE,FIXTURE,FIXTURE,FIXTURE,Fixture originali illustrative; non citazioni storiche; non produttive automatiche.
+bilara_dhp_en_sujato,buddhism_dhp_en_sujato,Dhammapada,en,ADMISSIBLE,REBUILT_D01D,APPROVED_WITH_EXCLUSIONS,APPROVED_WITH_EXCLUSIONS,APPROVED_WITH_EXCLUSIONS,EN; escluso dal core italian-only operativo.
+pg_gibran_prophet_58585,gibran_prophet_en,The Prophet,en,ADMISSIBLE,REBUILT_D01D,APPROVED,APPROVED,APPROVED,EN; non pipeline traduzione.
+pg_tagore_stray_birds_6524,tagore_stray_birds_en,Stray Birds,en,ADMISSIBLE,REBUILT_D01D,APPROVED,APPROVED,APPROVED,EN originale; IT Taglialatela e' la fonte attiva.
+pg_legge_taoteching_216,tao_legge_en,Tao Te Ching,en,ADMISSIBLE,REBUILT_D01D,APPROVED,APPROVED,APPROVED,EN Legge; IT Castellani e' la fonte attiva.
+openzen_faith_in_mind_en,zen_faith_in_mind,Xin Xin Ming / Faith in Mind,en,RIGHTS_UNKNOWN,REBUILT_D01D,APPROVED,APPROVED,APPROVED,EN; Heusos IT in quarantena.
+openzen_gateless_barrier_ws,zen_gateless_barrier,Mumonkan / Gateless Barrier,zh,ADMISSIBLE,REBUILT_D01D,APPROVED_WITH_EXCLUSIONS,APPROVED_WITH_EXCLUSIONS,APPROVED_WITH_EXCLUSIONS,ZH testimone.
+openzen_wumenguan_1632_zh,zen_wumenguan_zh,Wumenguan 1632,zh,ADMISSIBLE,REBUILT_D01D,APPROVED_WITH_EXCLUSIONS,APPROVED_WITH_EXCLUSIONS,APPROVED_WITH_EXCLUSIONS,ZH.
+pg_epictetus_long_132,pg_epictetus_long_132,Falso Epitteto / Sun Tzu #132,,REJECTED,REMOVED,REJECTED,REJECTED,REJECTED,Gutenberg 132 = Art of War
+ws_epitteto_manuale_leopardi,ws_epitteto_manuale_leopardi,Manuale Epitteto Leopardi,,REJECTED,REMOVED,REJECTED,REJECTED,REJECTED,Respinto
+ws_leopardi_pensieri_1932,ws_leopardi_pensieri_1932,Pensieri Leopardi,,REJECTED,REMOVED,REJECTED,REJECTED,REJECTED,Respinto
+tatoeba_ita_cc_by_2_0_fr,tatoeba_ita_cc_by_2_0_fr,Tatoeba proverbi,,REJECTED,REMOVED,REJECTED,REJECTED,REJECTED,Respinto
+ia_giusti_ocr_r00_lingua,ia_giusti_ocr_r00_lingua,OCR Giusti,,REJECTED,REMOVED,REJECTED,REJECTED,REJECTED,Invalidato

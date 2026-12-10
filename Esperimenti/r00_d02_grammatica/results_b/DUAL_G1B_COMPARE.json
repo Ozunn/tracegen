@@ -1,0 +1,18 @@
+{
+  "identical_bytes": true,
+  "hash_a": "7105dc88735fc14d111dc83de8230a796b8d786f57205f53e63aecf9887f939c",
+  "hash_b": "7105dc88735fc14d111dc83de8230a796b8d786f57205f53e63aecf9887f939c",
+  "rc": [
+    0,
+    0
+  ],
+  "semantic_checks": {
+    "cura_ferite_pass": true,
+    "curiamo_fail": true,
+    "ogni_ferita_pass": true,
+    "trailing_e_fail": true,
+    "apre_fail": true,
+    "xyz_ood": true
+  },
+  "pass": true
+}

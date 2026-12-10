@@ -1,0 +1,38 @@
+{
+  "method": "DP su conteggi di ruolo equivalenti (Parikh)",
+  "equivalence_note": "Per la chiusura astratta S/V/(T|M) le occorrenze dello stesso ruolo sono intercambiabili; il moltiplicatore 'rem' conserva il conteggio dei percorsi.",
+  "k4": {
+    "k": 4,
+    "total": 11880,
+    "never_closed": 6048,
+    "ever_closed": 5832
+  },
+  "k9": {
+    "k": 9,
+    "total": 79833600,
+    "never_closed": 725760,
+    "ever_closed": 79107840
+  },
+  "k10": {
+    "k": 10,
+    "total": 239500800,
+    "never_closed": 0,
+    "ever_closed": 239500800
+  },
+  "expected_supervisor": {
+    "k4_total": 11880,
+    "k4_never": 6048,
+    "k9_never": 725760,
+    "k10_never": 0
+  },
+  "bound": {
+    "Q_non_predicate": 9,
+    "B_lower": 10,
+    "assumptions": "chiusura richiede almeno un predicato; apertura libera; no reuse occ",
+    "sufficient": false,
+    "necessary_under_assumptions": true
+  },
+  "match_k4": true,
+  "match_k9": true,
+  "match_k10": true
+}

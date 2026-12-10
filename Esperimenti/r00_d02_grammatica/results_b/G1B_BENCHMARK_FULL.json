@@ -1,0 +1,312 @@
+{
+  "DEVELOPMENT": {
+    "ref_pos": 2,
+    "ref_neg": 2,
+    "tp": 2,
+    "tn": 2,
+    "fp": 0,
+    "fn": 0,
+    "pos_unknown_or_ood": 0,
+    "neg_unknown_or_ood": 0,
+    "ood": 0,
+    "timeout": 0,
+    "decided": 4,
+    "precision": 1.0,
+    "recall": 1.0,
+    "false_positive_rate": 0.0,
+    "detail": [
+      {
+        "id": "D01",
+        "text": "Il silenzio cambia",
+        "label": "PASS",
+        "set": "DEVELOPMENT",
+        "got": "PASS"
+      },
+      {
+        "id": "D02",
+        "text": "ogni distanza nasce",
+        "label": "PASS",
+        "set": "DEVELOPMENT",
+        "got": "PASS"
+      },
+      {
+        "id": "D03",
+        "text": "la un",
+        "label": "FAIL",
+        "set": "DEVELOPMENT",
+        "got": "FAIL"
+      },
+      {
+        "id": "D04",
+        "text": "Il tempo cura",
+        "label": "FAIL",
+        "set": "DEVELOPMENT",
+        "got": "FAIL"
+      }
+    ]
+  },
+  "EXTERNAL_GOLD": {
+    "ref_pos": 2,
+    "ref_neg": 0,
+    "tp": 2,
+    "tn": 0,
+    "fp": 0,
+    "fn": 0,
+    "pos_unknown_or_ood": 0,
+    "neg_unknown_or_ood": 0,
+    "ood": 0,
+    "timeout": 0,
+    "decided": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "false_positive_rate": null,
+    "detail": [
+      {
+        "id": "E01",
+        "text": "Il tempo cambia",
+        "label": "PASS",
+        "set": "EXTERNAL_GOLD",
+        "source": "author_fixture",
+        "got": "PASS"
+      },
+      {
+        "id": "E02",
+        "text": "La quiete nasce",
+        "label": "PASS",
+        "set": "EXTERNAL_GOLD",
+        "source": "author_fixture",
+        "got": "PASS"
+      }
+    ]
+  },
+  "GPT_SUPERVISOR_HOLDOUT": {
+    "n": 0,
+    "note": "reserved/empty"
+  },
+  "HISTORICAL_REGRESSION": {
+    "ref_pos": 2,
+    "ref_neg": 9,
+    "tp": 2,
+    "tn": 10,
+    "fp": 0,
+    "fn": 0,
+    "pos_unknown_or_ood": 0,
+    "neg_unknown_or_ood": 0,
+    "ood": 1,
+    "timeout": 0,
+    "decided": 12,
+    "precision": 1.0,
+    "recall": 1.0,
+    "false_positive_rate": 0.0,
+    "detail": [
+      {
+        "id": "HR01",
+        "text": "il ogni tempo cura",
+        "label": "FAIL",
+        "set": "HISTORICAL_REGRESSION",
+        "got": "FAIL"
+      },
+      {
+        "id": "HR02",
+        "text": "I sogni apre nuove strade.",
+        "label": "FAIL",
+        "set": "HISTORICAL_REGRESSION",
+        "got": "FAIL"
+      },
+      {
+        "id": "HR03",
+        "text": "Il memoria custodisce ricordi.",
+        "label": "FAIL",
+        "set": "HISTORICAL_REGRESSION",
+        "got": "FAIL"
+      },
+      {
+        "id": "HR04",
+        "text": "Il tempo cura le ferite.",
+        "label": "PASS",
+        "set": "HISTORICAL_REGRESSION",
+        "got": "PASS"
+      },
+      {
+        "id": "HR05",
+        "text": "La memoria curiamo ricordi",
+        "label": "FAIL",
+        "set": "HISTORICAL_REGRESSION",
+        "got": "FAIL"
+      },
+      {
+        "id": "HR06",
+        "text": "Le strade nasce",
+        "label": "FAIL",
+        "set": "HISTORICAL_REGRESSION",
+        "got": "FAIL"
+      },
+      {
+        "id": "HR07",
+        "text": "Il silenzio cura cura ferite",
+        "label": "FAIL",
+        "set": "HISTORICAL_REGRESSION",
+        "got": "FAIL"
+      },
+      {
+        "id": "HR08",
+        "text": "Il tempo cura xyz",
+        "label": "OUT_OF_DOMAIN",
+        "set": "HISTORICAL_REGRESSION",
+        "got": "OUT_OF_DOMAIN"
+      },
+      {
+        "id": "HR09",
+        "text": "Il tempo cura le ferite le",
+        "label": "FAIL",
+        "set": "HISTORICAL_REGRESSION",
+        "got": "FAIL"
+      },
+      {
+        "id": "HR10",
+        "text": "Il tempo cura le ferite e",
+        "label": "FAIL",
+        "set": "HISTORICAL_REGRESSION",
+        "got": "FAIL"
+      },
+      {
+        "id": "HR11",
+        "text": "Il tempo cambia cambia",
+        "label": "FAIL",
+        "set": "HISTORICAL_REGRESSION",
+        "got": "FAIL"
+      },
+      {
+        "id": "HR12",
+        "text": "Il tempo cura ogni ferita",
+        "label": "PASS",
+        "set": "HISTORICAL_REGRESSION",
+        "got": "PASS"
+      }
+    ]
+  },
+  "LEXICAL_HOLDOUT": {
+    "ref_pos": 3,
+    "ref_neg": 1,
+    "tp": 3,
+    "tn": 1,
+    "fp": 0,
+    "fn": 0,
+    "pos_unknown_or_ood": 0,
+    "neg_unknown_or_ood": 0,
+    "ood": 0,
+    "timeout": 0,
+    "decided": 4,
+    "precision": 1.0,
+    "recall": 1.0,
+    "false_positive_rate": 0.0,
+    "detail": [
+      {
+        "id": "L01",
+        "text": "Il mondo apre le strade",
+        "label": "PASS",
+        "set": "LEXICAL_HOLDOUT",
+        "got": "PASS"
+      },
+      {
+        "id": "L02",
+        "text": "La forma custodisce ricordi",
+        "label": "PASS",
+        "set": "LEXICAL_HOLDOUT",
+        "got": "PASS"
+      },
+      {
+        "id": "L03",
+        "text": "I dubbi cambiano",
+        "label": "PASS",
+        "set": "LEXICAL_HOLDOUT",
+        "got": "PASS"
+      },
+      {
+        "id": "L04",
+        "text": "Il mondo aprono le strade",
+        "label": "FAIL",
+        "set": "LEXICAL_HOLDOUT",
+        "got": "FAIL"
+      }
+    ]
+  },
+  "STRUCTURAL_HOLDOUT": {
+    "ref_pos": 1,
+    "ref_neg": 1,
+    "tp": 1,
+    "tn": 1,
+    "fp": 0,
+    "fn": 0,
+    "pos_unknown_or_ood": 0,
+    "neg_unknown_or_ood": 0,
+    "ood": 0,
+    "timeout": 0,
+    "decided": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "false_positive_rate": 0.0,
+    "detail": [
+      {
+        "id": "S01",
+        "text": "nuove strade aprono i sogni",
+        "label": "PASS",
+        "set": "STRUCTURAL_HOLDOUT",
+        "got": "PASS"
+      },
+      {
+        "id": "S02",
+        "text": "Il tempo cura le ferite le strade",
+        "label": "FAIL",
+        "set": "STRUCTURAL_HOLDOUT",
+        "got": "FAIL"
+      }
+    ]
+  },
+  "VALIDATION": {
+    "ref_pos": 3,
+    "ref_neg": 1,
+    "tp": 3,
+    "tn": 1,
+    "fp": 0,
+    "fn": 0,
+    "pos_unknown_or_ood": 0,
+    "neg_unknown_or_ood": 0,
+    "ood": 0,
+    "timeout": 0,
+    "decided": 4,
+    "precision": 1.0,
+    "recall": 1.0,
+    "false_positive_rate": 0.0,
+    "detail": [
+      {
+        "id": "V01",
+        "text": "Le memorie custodiscono ricordi",
+        "label": "PASS",
+        "set": "VALIDATION",
+        "got": "PASS"
+      },
+      {
+        "id": "V02",
+        "text": "I sogni aprono nuove strade",
+        "label": "PASS",
+        "set": "VALIDATION",
+        "got": "PASS"
+      },
+      {
+        "id": "V03",
+        "text": "Il dubbio cura le ferite",
+        "label": "PASS",
+        "set": "VALIDATION",
+        "got": "PASS"
+      },
+      {
+        "id": "V04",
+        "text": "Le parole nasce",
+        "label": "FAIL",
+        "set": "VALIDATION",
+        "got": "FAIL"
+      }
+    ]
+  }
+}

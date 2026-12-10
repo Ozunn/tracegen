@@ -1,0 +1,12 @@
+{
+  "invalidated": "D01F Castellani 44 records",
+  "reason": "parser confuso introduzione con capitoli",
+  "replacement": "D02-TAO-* chapter samples",
+  "n_pilot_literary": 35,
+  "n_fixtures": 8,
+  "by_source": {
+    "ia_tagore_uccelli_migranti_1918": 11,
+    "sc_bilara_it_giovannizappa": 16,
+    "ia_castellani_regola_celeste": 8
+  }
+}

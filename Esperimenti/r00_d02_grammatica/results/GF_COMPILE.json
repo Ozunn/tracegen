@@ -1,0 +1,22 @@
+{
+  "gf": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_lingua\\gf\\core\\gf.exe",
+  "rgl": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_lingua\\gf\\rgl\\gf-rgl-20260403\\alltenses",
+  "gf_exists": true,
+  "compile_rc": 0,
+  "compile_stdout": "",
+  "compile_stderr": "",
+  "pgf_exists": true,
+  "pgf_bytes": 409859,
+  "probe_rc": 0,
+  "probe_stdout": "il tempo cura le ferite\n\ni sogni aprono strade nuove\n\nla memoria custodisce ricordi\n\nil silenzio cambia\n\nogni distanza nasce\n\nil tempo cura le ferite\n\nUtterS (UseCl (PredNPVP (DetCN theSg_Det (UseN tempo_N)) (ComplV2 curare_V2 (DetCN thePl_Det (UseN ferita_N)))))\nu1\n\nUtterS (UseCl (PredNPVP (DetCN thePl_Det (UseN sogno_N)) (ComplV2 aprire_V2 (DetCN aPl_Det (AdjCN (UseA nuovo_A) (UseN strada_N))))))\nu2\n\nThe parser failed at token 2: \"ogni\"\nThe parser failed at token 3: \"apre\"\n",
+  "probe_stderr": "",
+  "checks": {
+    "lin_u1": true,
+    "lin_u2_aprono": true,
+    "lin_u2": true,
+    "parse_good_present": true,
+    "bad_ogni_failed": true,
+    "uses_rgl_not_string_concat": true,
+    "paradigm_aprire_102": true
+  }
+}

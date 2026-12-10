@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-12-10T02:41:27.088038+00:00",
+  "n_records": 1032,
+  "by_collection": {
+    "tagore_stray_birds_en": 326,
+    "gibran_prophet_en": 28,
+    "tao_legge_en": 81,
+    "buddhism_dhp_en_sujato": 423,
+    "zen_faith_in_mind": 1,
+    "zen_gateless_barrier": 63,
+    "zen_wumenguan_zh": 110
+  },
+  "by_rights": {
+    "ADMISSIBLE": 1031,
+    "RIGHTS_UNKNOWN": 1
+  },
+  "by_editorial": {
+    "APPROVED": 436,
+    "APPROVED_WITH_EXCLUSIONS": 596
+  },
+  "by_language": {
+    "en": 859,
+    "zh": 173
+  }
+}

@@ -1,0 +1,355 @@
+{
+  "n": 70,
+  "files": [
+    {
+      "path": ".cache/candidates/bilara_author.json",
+      "sha256": "669c6fba9efb2ba791d41c9f96915200ef2b89f23bbe1e191d922d5c9ea2c6e6",
+      "bytes": 6084
+    },
+    {
+      "path": ".cache/candidates/bilara_dhp_en_sujato/dhp1-20_translation-en-sujato.json",
+      "sha256": "0f4104ecc71702f56dd8a84ee3b3adbdfe3c544e10bbcf7a1d22c9b0c0975ac3",
+      "bytes": 4943
+    },
+    {
+      "path": ".cache/candidates/bilara_dhp_en_sujato/dhp100-115_translation-en-sujato.json",
+      "sha256": "b9c52d3a794187900007211c6006caf6cae68456791cea7c2246b90fc6676a8a",
+      "bytes": 3637
+    },
+    {
+      "path": ".cache/candidates/bilara_dhp_en_sujato/dhp116-128_translation-en-sujato.json",
+      "sha256": "78b70cd2217cc0008f5f4aca04f921214ba8c1e44aa445f013047134a266857c",
+      "bytes": 3157
+    },
+    {
+      "path": ".cache/candidates/bilara_dhp_en_sujato/dhp129-145_translation-en-sujato.json",
+      "sha256": "0a9af9c21322aee07d46cdc296a75b3b0f4a7585062737d4550631966854d166",
+      "bytes": 3722
+    },
+    {
+      "path": ".cache/candidates/bilara_dhp_en_sujato/dhp146-156_translation-en-sujato.json",
+      "sha256": "f6e80908d7371ef4d6351c78b6454fe40498641259e7434e0765647e422aeb0d",
+      "bytes": 2511
+    },
+    {
+      "path": ".cache/candidates/bilara_dhp_en_sujato/dhp157-166_translation-en-sujato.json",
+      "sha256": "d52783478ba6dfca20319b46c8a8b326e94a6579c73ccde2be2ae106b1745821",
+      "bytes": 2531
+    },
+    {
+      "path": ".cache/candidates/bilara_dhp_en_sujato/dhp167-178_translation-en-sujato.json",
+      "sha256": "7024141c6fe1d2426eea0c0431fd39f5d347fcf88f44407db1cba2f67145553c",
+      "bytes": 2663
+    },
+    {
+      "path": ".cache/candidates/bilara_dhp_en_sujato/dhp179-196_translation-en-sujato.json",
+      "sha256": "249d0fb2dd3dc278339adfd252f65be40b7b3b721419fd368a42fca7205087b9",
+      "bytes": 4194
+    },
+    {
+      "path": ".cache/candidates/bilara_dhp_en_sujato/dhp197-208_translation-en-sujato.json",
+      "sha256": "70d5735a6cf64d690e8ad3f5017a42fbac574370f2548c34167194d097abb230",
+      "bytes": 2729
+    },
+    {
+      "path": ".cache/candidates/bilara_dhp_en_sujato/dhp209-220_translation-en-sujato.json",
+      "sha256": "1960779aa7616dc81e6f79075173450a53988de255986936b41230719cf55e3a",
+      "bytes": 2754
+    },
+    {
+      "path": ".cache/candidates/bilara_dhp_en_sujato/dhp21-32_translation-en-sujato.json",
+      "sha256": "f096c59006e49b44d89f31f1832ef972e208dbf9df1fb29cfc1a790062aa0e7d",
+      "bytes": 2757
+    },
+    {
+      "path": ".cache/candidates/bilara_dhp_en_sujato/dhp221-234_translation-en-sujato.json",
+      "sha256": "27d3d62b326b8939447d05f79b3ddd2d8a3732a32e1c4a3238f649589402014c",
+      "bytes": 3117
+    },
+    {
+      "path": ".cache/candidates/bilara_dhp_en_sujato/dhp235-255_translation-en-sujato.json",
+      "sha256": "bc407e870de2cf008308fc12424f034222332735c6c2bb8a3fa8bbc17ae0284f",
+      "bytes": 4695
+    },
+    {
+      "path": ".cache/candidates/bilara_dhp_en_sujato/dhp256-272_translation-en-sujato.json",
+      "sha256": "ef8a25889adf8115cd5d50a9cb0d1285bc8dfd71d54911685d262fcd65811a52",
+      "bytes": 3856
+    },
+    {
+      "path": ".cache/candidates/bilara_dhp_en_sujato/dhp273-289_translation-en-sujato.json",
+      "sha256": "c142644fd1b1ca994e7b0579a050af30ad71fd72d28a264bc3dcff546da3aac3",
+      "bytes": 3999
+    },
+    {
+      "path": ".cache/candidates/bilara_dhp_en_sujato/dhp290-305_translation-en-sujato.json",
+      "sha256": "b50dc5cc2fc6f0b3c24ff8509ddd2f325e17498f5e3bcde62b2ad41f2e596828",
+      "bytes": 3583
+    },
+    {
+      "path": ".cache/candidates/bilara_dhp_en_sujato/dhp306-319_translation-en-sujato.json",
+      "sha256": "8cf2825c829d933a4083ca426fdcc9bfd8b2e4d0c1f55d9558f0fa1ac9ce5fe4",
+      "bytes": 3175
+    },
+    {
+      "path": ".cache/candidates/bilara_dhp_en_sujato/dhp320-333_translation-en-sujato.json",
+      "sha256": "cbda4277a55820b037ed758d86e9040aec6826fe8cfef35094e90fd7aadf44bd",
+      "bytes": 3314
+    },
+    {
+      "path": ".cache/candidates/bilara_dhp_en_sujato/dhp33-43_translation-en-sujato.json",
+      "sha256": "31a489eefb5efeee94e4f80a61393a586e312e6bc20657c1f1d5f58c6afee3e6",
+      "bytes": 2359
+    },
+    {
+      "path": ".cache/candidates/bilara_dhp_en_sujato/dhp334-359_translation-en-sujato.json",
+      "sha256": "752dd239e5f047adbc9ddb684f5234fc93694130210a7831eb9e0b192566f14b",
+      "bytes": 6291
+    },
+    {
+      "path": ".cache/candidates/bilara_dhp_en_sujato/dhp360-382_translation-en-sujato.json",
+      "sha256": "45de02e10876988df63e468e47ec211ddea44fc8d315fa607bb35ddc564879f9",
+      "bytes": 5331
+    },
+    {
+      "path": ".cache/candidates/bilara_dhp_en_sujato/dhp383-423_translation-en-sujato.json",
+      "sha256": "763b866edbd9f5b6587b1eb916674c4f556bff5d44a3b429681a3e09dbe6a10f",
+      "bytes": 10898
+    },
+    {
+      "path": ".cache/candidates/bilara_dhp_en_sujato/dhp44-59_translation-en-sujato.json",
+      "sha256": "1be53faceb24db2f3c2c24f5a557df40fde1cfe12f101686a329403ea109ebac",
+      "bytes": 3506
+    },
+    {
+      "path": ".cache/candidates/bilara_dhp_en_sujato/dhp60-75_translation-en-sujato.json",
+      "sha256": "61c8b0d8afbbc8a69c365b299b4340ccb8361f8ee10a2f0808b3079781ceb36b",
+      "bytes": 3843
+    },
+    {
+      "path": ".cache/candidates/bilara_dhp_en_sujato/dhp76-89_translation-en-sujato.json",
+      "sha256": "f62251cf03af5cf3b355546f0a47a7f9faa6549bfc4ca34bb866979dd33a44ae",
+      "bytes": 3264
+    },
+    {
+      "path": ".cache/candidates/bilara_dhp_en_sujato/dhp90-99_translation-en-sujato.json",
+      "sha256": "66e453e1140b9a60d0efb040205878522503a5a031ea33d35e34d8a8b0180506",
+      "bytes": 2458
+    },
+    {
+      "path": ".cache/candidates/bilara_dhp_sujato_list.json",
+      "sha256": "23c5f84b804a4fb9e635cdf0c6feb075ef779a035168eb0a12913c613c9269c2",
+      "bytes": 31331
+    },
+    {
+      "path": ".cache/candidates/bilara_it_list.json",
+      "sha256": "b51ab6f5a9b0dba3310c17c08e6e5e98550b893f863523a82f83952c57357518",
+      "bytes": 1591
+    },
+    {
+      "path": ".cache/candidates/bilara_LICENSE.md",
+      "sha256": "fb244eaafc121b9f5b14dbecb20ac407b3acf6eec8c5028fc1e3bd0afb1a6f3f",
+      "bytes": 322
+    },
+    {
+      "path": ".cache/candidates/bilara_published_root.json",
+      "sha256": "e2f58f3a180a62abd1dc34ddc2477f6dda68c523fa1e66755413fc30a0382f43",
+      "bytes": 17196
+    },
+    {
+      "path": ".cache/candidates/bilara_zappa_list.json",
+      "sha256": "4d609b4d4dc86c5e3dd34d288d5e13c71e261f5017385b9e73c5dd4342b85719",
+      "bytes": 845
+    },
+    {
+      "path": ".cache/candidates/bilara_zappa_mn.json",
+      "sha256": "8264bd47993e0d479322105bcd3df1c07382b0eedb545ba6108a5a0eccf0e8a4",
+      "bytes": 188004
+    },
+    {
+      "path": ".cache/candidates/bilara_zappa_sn.json",
+      "sha256": "3aef8972ae47b9a1ddd41a9888b807965ad74c3030ba96896944cf1728f2e486",
+      "bytes": 1755
+    },
+    {
+      "path": ".cache/candidates/bilara_zappa_sutta.json",
+      "sha256": "58a11d8d881aaf3e9e4559891ea4c7c225544add05f5ae0d8c483475b81826dc",
+      "bytes": 1713
+    },
+    {
+      "path": ".cache/candidates/epictetus_enchiridion_long_132.txt",
+      "sha256": "2301ae1ce20875381a316b2fd0ac5ada00f71bacdc732458a11b3674b358e360",
+      "bytes": 342105
+    },
+    {
+      "path": ".cache/candidates/gibran_madman_7386.txt",
+      "sha256": "5d0bb72424db68da69b1ffd89e7acbd52fcd924305714d4202280d1d1308d3c6",
+      "bytes": 124567
+    },
+    {
+      "path": ".cache/candidates/gibran_prophet_58585.htm",
+      "sha256": "4086e5bbf28d68b788abc94e79fae3b9ccc36b4d21e2e1a0dfe75db344b33851",
+      "bytes": 82636
+    },
+    {
+      "path": ".cache/candidates/gibran_prophet_58585.txt",
+      "sha256": "55a7072e3c4f2924a010820fd45aa204d29915fb07cd3b917e3ab9adb63c336f",
+      "bytes": 89945
+    },
+    {
+      "path": ".cache/candidates/ia_pavolini_meta.json",
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "bytes": 2
+    },
+    {
+      "path": ".cache/candidates/ia_pavolini_search.json",
+      "sha256": "36dc7163d89791db9fcc14151247adb3bc4eafa43e7994f340b20a2fecd7a6a3",
+      "bytes": 554
+    },
+    {
+      "path": ".cache/candidates/legge_tao_te_ching_216.txt",
+      "sha256": "041568f8dfef3ac6c2deb7699756f9d26d6aa8669647f4ce611b0ed4a95b0db6",
+      "bytes": 80552
+    },
+    {
+      "path": ".cache/candidates/openzen_ce_list.json",
+      "sha256": "d496b28b77ca98463c12b728c06fdd3c52c47c462ac14db263e05145b48d6a34",
+      "bytes": 758
+    },
+    {
+      "path": ".cache/candidates/openzen_faith/apparatus.json",
+      "sha256": "b147f4e47dfaedb98bd96c1c7dadc6cfc842b3fef4495a78f000d535e9bc5f68",
+      "bytes": 7861
+    },
+    {
+      "path": ".cache/candidates/openzen_faith/documents.json",
+      "sha256": "241f57192915403b2f01d38fd8f62cbe4d1a3ba8519c0312ca168bc20ecaf8b4",
+      "bytes": 2709
+    },
+    {
+      "path": ".cache/candidates/openzen_faith/faith-in-mind-en.xml",
+      "sha256": "6b5891e82ce7a27b1dd344273248f3d953b27aa6791f1a2376d249285130f308",
+      "bytes": 11571
+    },
+    {
+      "path": ".cache/candidates/openzen_faith/faith-in-mind.xml",
+      "sha256": "f693358c650d6fa89fe60075ff4c0c860c2f7c21d187b3b6f0a629082659a3a9",
+      "bytes": 10344
+    },
+    {
+      "path": ".cache/candidates/openzen_faith/manifest.json",
+      "sha256": "dbe02f1027d57a42cf4e1a53f58bc3f9a87dc1aa3f9c8d4808526124bc122358",
+      "bytes": 7535
+    },
+    {
+      "path": ".cache/candidates/openzen_faith/process.json",
+      "sha256": "0f9de4772fabad8c4c64cc4e5678213fa28eb4052088ac6c1d4e9beba0a2566e",
+      "bytes": 12433
+    },
+    {
+      "path": ".cache/candidates/openzen_faith/README.md",
+      "sha256": "aa180f885a2de3256bb24e35f56b4fe7f67c0e8dfa300affc3ee2f7d241340e9",
+      "bytes": 1131
+    },
+    {
+      "path": ".cache/candidates/openzen_faith/stats.json",
+      "sha256": "c1e7f81588a98d255c95af5dd6409f8938f26e151f994e7e22c88f7fb6dd4afd",
+      "bytes": 553
+    },
+    {
+      "path": ".cache/candidates/openzen_faith/witnesses.json",
+      "sha256": "1c25f8cba0ef21d69d8467d23c52e26a500c99abd54397a54fa37a9c719ee537",
+      "bytes": 4919
+    },
+    {
+      "path": ".cache/candidates/openzen_faith_list.json",
+      "sha256": "4eb15b1efaa18c4734d8d0983d4ab5661f796041186e17e508afafcbbd95d908",
+      "bytes": 9317
+    },
+    {
+      "path": ".cache/candidates/openzen_gateless/gateless-barrier.xml",
+      "sha256": "13ec3ad31dd6f6f743f3fdbc7bfdda2cb105a297fe6f8548d8d3ed2c46ef1177",
+      "bytes": 83216
+    },
+    {
+      "path": ".cache/candidates/openzen_gateless/manifest.json",
+      "sha256": "14abe46760d9d2a3ea43ee503660a04e17138a1c3ca13381792ff09868b8da68",
+      "bytes": 3026
+    },
+    {
+      "path": ".cache/candidates/openzen_gateless/README.md",
+      "sha256": "dcde0e0962870fa089d72d4c4d42b7c86914c73a67f26a2eb1157ad934ed7c07",
+      "bytes": 4495
+    },
+    {
+      "path": ".cache/candidates/openzen_gateless/timeline.json",
+      "sha256": "cd05645bc738e55b366cdd56f1b61546716ced73ffeb2ca8af6aa7a664a52090",
+      "bytes": 2795
+    },
+    {
+      "path": ".cache/candidates/openzen_gateless_list.json",
+      "sha256": "492da5d5d6d503ba3034b3454af5b4b3bef934936e98607aae52a888fa10d02d",
+      "bytes": 3803
+    },
+    {
+      "path": ".cache/candidates/openzen_LICENSE.md",
+      "sha256": "d26317f39d9457c4a2ddfada47adf8b571da32ab7ecff5d023bba691284540ee",
+      "bytes": 4384
+    },
+    {
+      "path": ".cache/candidates/openzen_MANIFEST_SCHEMA.md",
+      "sha256": "29bab273f3d3dcd288bd9fd4a53b48f40da1e2ada4efa8574bccb96e1852c257",
+      "bytes": 13203
+    },
+    {
+      "path": ".cache/candidates/openzen_pd_list.json",
+      "sha256": "b6973438e7702cef417b890e4f29174b375bced3e0cfe6b1fc6b003dde51427e",
+      "bytes": 764
+    },
+    {
+      "path": ".cache/candidates/openzen_ws_list.json",
+      "sha256": "97d8c663e4acbe4b2124090ef250e9be041a13718d44063d1d4e6190d67298da",
+      "bytes": 776
+    },
+    {
+      "path": ".cache/candidates/openzen_wumen_list.json",
+      "sha256": "74c312d4b1a7dfb8f70dcff91b9325196eb309f85e607d046de62e1320abca6e",
+      "bytes": 9233
+    },
+    {
+      "path": ".cache/candidates/openzen_wumenguan-1632.xml",
+      "sha256": "58fa6c51e3b307e432ef5502ee4ac3399f9a0240d1f9636c0ca7b5d10cee3958",
+      "bytes": 107135
+    },
+    {
+      "path": ".cache/candidates/openzen_wumenguan_manifest.json",
+      "sha256": "8f5adccb32d87cfe92e216fca82543b3602263aed0c8fe6d12f07d8b2f1cf0d7",
+      "bytes": 14679
+    },
+    {
+      "path": ".cache/candidates/openzen_xml_open_list.json",
+      "sha256": "385ed9f3a96e74cfa1fde83b92d1295fd2dd33c1ad6ef0d128e009eec4f64b8a",
+      "bytes": 2029
+    },
+    {
+      "path": ".cache/candidates/tagore_stray_birds_6524.txt",
+      "sha256": "5f148f67550dd8b97d169eed06ad02858a5fa3cd8e7c1bf176b63e64f6a9e3c1",
+      "bytes": 51650
+    },
+    {
+      "path": ".cache/candidates/ws_epitteto_manuale.xml",
+      "sha256": "ff5ecd8e57385d8c434c987a70ece1d55d78b5755bfb1fb398f9d2918f13c96a",
+      "bytes": 4018
+    },
+    {
+      "path": ".cache/candidates/ws_marco_aurelio_ricordi_index.xml",
+      "sha256": "b207dbd53ec9cf0021e18cb1c6c2b5ea513ccd347df8b5f5f68a0333b100a76a",
+      "bytes": 4691
+    },
+    {
+      "path": ".cache/snapshots_d01c/epitteto_manuale.json",
+      "sha256": "c810603295ae690adf91ffa2ca626a238147ef37bc53ef92adb97f2fba521c16",
+      "bytes": 101743
+    }
+  ]
+}

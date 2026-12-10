@@ -1,0 +1,83 @@
+{
+  "elapsed_s": 12.29,
+  "steps": [
+    {
+      "step": "D02-A corpus",
+      "rc": 0,
+      "seconds": 0.24,
+      "stdout_tail": "{\n  \"invalidated\": \"D01F Castellani 44 records\",\n  \"reason\": \"parser confuso introduzione con capitoli\",\n  \"replacement\": \"D02-TAO-* chapter samples\",\n  \"n_pilot_literary\": 35,\n  \"n_fixtures\": 8,\n  \"by_source\": {\n    \"ia_tagore_uccelli_migranti_1918\": 11,\n    \"sc_bilara_it_giovannizappa\": 16,\n    \"ia_castellani_regola_celeste\": 8\n  }\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "step": "D02-B GF",
+      "rc": 0,
+      "seconds": 0.38,
+      "stdout_tail": "{\n  \"compile_rc\": 0,\n  \"pgf_exists\": true,\n  \"checks\": {\n    \"lin_u1\": true,\n    \"lin_u2\": true,\n    \"parse_good_present\": true,\n    \"bad_ogni_failed\": true,\n    \"uses_rgl_not_string_concat\": true\n  },\n  \"compile_stderr\": \"\"\n}\n---STDOUT---\nil tempo cura le ferite\n\ni sogni apriscono strade nuove\n\nla memoria custodisce ricordi\n\nil silenzio cambia\n\nogni distanza nasce\n\nil tempo cura le ferite\n\nUtterS (UseCl (PredNPVP (DetCN theSg_Det (UseN tempo_N)) (ComplV2 curare_V2 (DetCN thePl_Det (UseN ferita_N)))))\nu1\n\nThe parser failed at token 3: \"aprono\"\nThe parser failed at token 2: \"ogni\"\nThe parser failed at token 3: \"apre\"\n\n",
+      "stderr_tail": ""
+    },
+    {
+      "step": "D02-F generation",
+      "rc": 0,
+      "seconds": 0.16,
+      "stdout_tail": "{\n  \"n\": 5,\n  \"samples\": [\n    \"il tempo cura le ferite\",\n    \"Function aPl_Det is not in scope\",\n    \"Function aPl_Det is not in scope\",\n    \"il silenzio cambia\",\n    \"ogni distanza nasce\"\n  ]\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "step": "D02-C occurrence",
+      "rc": 0,
+      "seconds": 0.1,
+      "stdout_tail": "{\n  \"n\": 5\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "step": "D02-E grammar_lib",
+      "rc": 0,
+      "seconds": 0.1,
+      "stdout_tail": "{\n  \"n\": 5\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "step": "D02-D analyze",
+      "rc": 0,
+      "seconds": 2.17,
+      "stdout_tail": "{\n  \"n_units\": 35,\n  \"mean_coverage\": 0.9381851606850312,\n  \"units_cov_ge_0_7\": 34,\n  \"units_cov_ge_0_9\": 28,\n  \"note\": \"Copertura morfologica Morph-it!; non equivale a parsing sintattico completo\"\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "step": "benchmark build",
+      "rc": 0,
+      "seconds": 0.1,
+      "stdout_tail": "{\n  \"n_total\": 30,\n  \"n_held_out\": 10,\n  \"n_dev\": 10,\n  \"n_val\": 10,\n  \"note\": \"Held-out congelato; etichette motivate indipendentemente dal motore GF\"\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "step": "G1 regression",
+      "rc": 0,
+      "seconds": 2.16,
+      "stdout_tail": "{\n  \"n\": 14,\n  \"tp\": 3,\n  \"tn\": 10,\n  \"fp\": 0,\n  \"fn\": 0,\n  \"unknown\": 1\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "step": "G1 benchmark",
+      "rc": 0,
+      "seconds": 2.21,
+      "stdout_tail": "{\n  \"DEVELOPMENT\": {\n    \"tp\": 4,\n    \"tn\": 3,\n    \"fp\": 2,\n    \"fn\": 0,\n    \"unknown\": 1,\n    \"ood_handled\": 0,\n    \"n\": 10\n  },\n  \"VALIDATION\": {\n    \"tp\": 4,\n    \"tn\": 3,\n    \"fp\": 0,\n    \"fn\": 0,\n    \"unknown\": 0,\n    \"ood_handled\": 3,\n    \"n\": 10\n  },\n  \"HELD_OUT\": {\n    \"tp\": 4,\n    \"tn\": 4,\n    \"fp\": 0,\n    \"fn\": 0,\n    \"unknown\": 0,\n    \"ood_handled\": 2,\n    \"n\": 10\n  }\n}\nminimal_pairs_ok 3 / 3\n",
+      "stderr_tail": ""
+    },
+    {
+      "step": "Morph-it hash",
+      "rc": 0,
+      "seconds": 0.12,
+      "stdout_tail": "{\n  \"status\": \"FULL_DICTIONARY\",\n  \"path\": \"D:\\\\Work PERSONAL\\\\PROGETTI\\\\Alter-Eco\\\\LAVORI\\\\2026\\\\COLLANA - LIBRI DA SCRIVERE\\\\La traccia\\\\Tracegen\\\\Esperimenti\\\\r00_lingua\\\\.cache\\\\current_version\\\\morph-it_048.txt\",\n  \"bytes\": 19047561,\n  \"sha256\": \"705da3220c8b7dafa0731f057303da0c474efe248abe6d7ae331d1e470fd55fa\",\n  \"version\": \"048\",\n  \"install_doc\": \"docs/MORPHIT_REPRO.md\"\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "step": "dual run",
+      "rc": 0,
+      "seconds": 4.56,
+      "stdout_tail": "{\n  \"identical_bytes\": true,\n  \"hash_a\": \"ec804a9bbd243bb68190f8d4e2fe4bbc03d8bec51e974e105e8080e906e1b634\",\n  \"hash_b\": \"ec804a9bbd243bb68190f8d4e2fe4bbc03d8bec51e974e105e8080e906e1b634\",\n  \"rc_a\": 0,\n  \"rc_b\": 0,\n  \"stderr_a\": \"\",\n  \"stderr_b\": \"\",\n  \"label_checks\": {\n    \"T2_not_italian_auto\": true,\n    \"T3_mixed\": true,\n    \"T4_mixed\": true,\n    \"T5_not_productive\": true,\n    \"no_all_quarantine_runtime\": true\n  },\n  \"pass\": true\n}\n",
+      "stderr_tail": ""
+    }
+  ],
+  "all_ok": true
+}

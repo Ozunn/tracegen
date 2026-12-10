@@ -1,0 +1,188 @@
+{
+  "TP": 6,
+  "TN": 10,
+  "FP": 0,
+  "FN": 0,
+  "UNKNOWN": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "denominators": {
+    "precision": "TP/(TP+FP)",
+    "recall": "TP/(TP+FN)",
+    "note": "UNKNOWN esclusi dalle percentuali precision/recall"
+  },
+  "ce_review_all_rejected": true,
+  "zero_fp_on_negatives": true,
+  "rows": [
+    {
+      "fixture_id": "CE_OCR_P0001",
+      "gold": "REJECTED",
+      "text": "to make the world's books discoverablc online",
+      "why": "paratext Internet Archive inglese",
+      "pred": "REJECTED",
+      "reasons": [
+        "paratext_marker:to make the world's books"
+      ],
+      "outcome": "TN"
+    },
+    {
+      "fixture_id": "CE_OCR_P0005",
+      "gold": "REJECTED",
+      "text": "We also ask that you:",
+      "why": "paratext inglese",
+      "pred": "REJECTED",
+      "reasons": [
+        "paratext_marker:we also ask that you"
+      ],
+      "outcome": "TN"
+    },
+    {
+      "fixture_id": "CE_OCR_P0010",
+      "gold": "REJECTED",
+      "text": "Informazioni su questo libro",
+      "why": "intestazione paratesto",
+      "pred": "REJECTED",
+      "reasons": [
+        "paratext_marker:informazioni su questo libro"
+      ],
+      "outcome": "TN"
+    },
+    {
+      "fixture_id": "CE_OCR_P0015",
+      "gold": "REJECTED",
+      "text": "Linee guide per l'utilizzo",
+      "why": "linee guida OCR",
+      "pred": "REJECTED",
+      "reasons": [
+        "paratext_marker:linee guide per l'utilizzo"
+      ],
+      "outcome": "TN"
+    },
+    {
+      "fixture_id": "CE_OCR_P0020",
+      "gold": "REJECTED",
+      "text": "Proprietà degli Editori",
+      "why": "paratesto diritti",
+      "pred": "REJECTED",
+      "reasons": [
+        "paratext_marker:proprietà degli editori"
+      ],
+      "outcome": "TN"
+    },
+    {
+      "fixture_id": "CE_OCR_P0023",
+      "gold": "REJECTED",
+      "text": "In questa seconda Edizione abbiamo aggiunto buon",
+      "why": "prefazione/edizione non proverbio",
+      "pred": "REJECTED",
+      "reasons": [
+        "paratext_marker:in questa seconda edizione abbiamo aggiu"
+      ],
+      "outcome": "TN"
+    },
+    {
+      "fixture_id": "NEG_PAGE_NUM",
+      "gold": "REJECTED",
+      "text": "128",
+      "why": "numero di pagina",
+      "pred": "REJECTED",
+      "reasons": [
+        "page_number"
+      ],
+      "outcome": "TN"
+    },
+    {
+      "fixture_id": "NEG_EMPTY",
+      "gold": "REJECTED",
+      "text": "",
+      "why": "vuoto",
+      "pred": "REJECTED",
+      "reasons": [
+        "empty"
+      ],
+      "outcome": "TN"
+    },
+    {
+      "fixture_id": "NEG_GOOGLE",
+      "gold": "REJECTED",
+      "text": "Digitized by Google",
+      "why": "marcatori OCR",
+      "pred": "REJECTED",
+      "reasons": [
+        "paratext_marker:google"
+      ],
+      "outcome": "TN"
+    },
+    {
+      "fixture_id": "NEG_EN_PARA",
+      "gold": "REJECTED",
+      "text": "Please take a look at the terms of service and the books online",
+      "why": "inglese paratesto",
+      "pred": "REJECTED",
+      "reasons": [
+        "paratext_marker:please take a look"
+      ],
+      "outcome": "TN"
+    },
+    {
+      "fixture_id": "POS_LEO_I",
+      "gold": "VERIFIED",
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\.cache\\snapshots\\leopardi_I.json",
+      "text_preview": "I.\n\nIo ho lungamente ricusato di creder vere le cose che dirò qui sotto, perché, oltre che la natura mia era troppo rimo",
+      "why": "unita Pensieri Wikisource 100% con HTML prp",
+      "pred": "VERIFIED",
+      "outcome": "TP",
+      "record_id": "D01-LEO-I"
+    },
+    {
+      "fixture_id": "POS_LEO_V",
+      "gold": "VERIFIED",
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\.cache\\snapshots\\leopardi_V.json",
+      "text_preview": "V.\n\nNelle cose occulte vede meglio sempre il minor numero, nelle palesi il maggiore. È assurdo l’addurre quello che chia",
+      "why": "unita Pensieri Wikisource 100% con HTML prp",
+      "pred": "VERIFIED",
+      "outcome": "TP",
+      "record_id": "D01-LEO-V"
+    },
+    {
+      "fixture_id": "POS_LEO_X",
+      "gold": "VERIFIED",
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\.cache\\snapshots\\leopardi_X.json",
+      "text_preview": "X.\n\nLa maggior parte delle persone che deputiamo a educare i figliuoli, sappiamo di certo non essere state educate. Né d",
+      "why": "unita Pensieri Wikisource 100% con HTML prp",
+      "pred": "VERIFIED",
+      "outcome": "TP",
+      "record_id": "D01-LEO-X"
+    },
+    {
+      "fixture_id": "POS_LEO_L",
+      "gold": "VERIFIED",
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\.cache\\snapshots\\leopardi_L.json",
+      "text_preview": "L.\n\nIn un libro che hanno gli ebrei di sentenze e di detti vari, tradotto, come si dice, d’arabico, o piú verisimilmente",
+      "why": "unita Pensieri Wikisource 100% con HTML prp",
+      "pred": "VERIFIED",
+      "outcome": "TP",
+      "record_id": "D01-LEO-L"
+    },
+    {
+      "fixture_id": "POS_LEO_C",
+      "gold": "VERIFIED",
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\.cache\\snapshots\\leopardi_C.json",
+      "text_preview": "C.\n\nTornando ai difetti o svantaggi che alcuno può avere, non nego che molte volte il mondo non sia come quei giudici ai",
+      "why": "unita Pensieri Wikisource 100% con HTML prp",
+      "pred": "VERIFIED",
+      "outcome": "TP",
+      "record_id": "D01-LEO-C"
+    },
+    {
+      "fixture_id": "POS_LEO_CXI",
+      "gold": "VERIFIED",
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\.cache\\snapshots\\leopardi_CXI.json",
+      "text_preview": "CXI.\n\nUn abito silenzioso nella conversazione, allora piace ed è lodato, quando si conosce che la persona che tace ha qu",
+      "why": "unita Pensieri Wikisource 100% con HTML prp",
+      "pred": "VERIFIED",
+      "outcome": "TP",
+      "record_id": "D01-LEO-CXI"
+    }
+  ]
+}

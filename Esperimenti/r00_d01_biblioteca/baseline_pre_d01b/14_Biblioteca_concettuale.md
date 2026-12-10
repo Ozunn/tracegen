@@ -1,0 +1,37 @@
+# Biblioteca di riferimento e compilatore di significati — v0.2
+
+## Obiettivo
+Una biblioteca vasta, italiana e traducibile a livello concettuale, di proverbi, precetti, massime, aforismi e pensieri. Non un insieme di citazioni da ristampare o parafrasare superficialmente. La finalità è estrarre concetti e forme retoriche, quindi costruire tracce nuove attraverso vocaboli e schemi compatibili. Il software deve lavorare con regole, non IA o revisione manuale delle singole frasi. Non è dimostrato che possa interpretare qualsiasi testo: la copertura va misurata e ogni input non risolvibile resta UNKNOWN.
+
+## Stato D01 (10/12/2026) — acquisizione pilota affidabile
+- Corpus OCR `r00_lingua`: **INVALIDATED** (non usare).
+- Pipeline attiva: `Esperimenti/r00_d01_biblioteca/` (schema v1, registry, adapter Wikisource, JSONL+SQLite, audit).
+- Record VERIFIED pilota: 111 *Pensieri* di Leopardi (unità romane I–CXI), provenienza e hash snapshot.
+- Campi `syntactic_structure` / `semantic_representation` / `concept_ids` / `editorial_compatibility`: **NOT_TESTED** (D02+).
+- Distinzione A riferimento autentico / B ammissibile diritti / C filosofia libro: D01 verifica A e predispone B.
+
+## Fonti e acquisizione (R01 massiva; D01 = fattibilità)
+- [Proverbi italiani — Crusca](https://www.proverbi-italiani.org/), ampio corpus storico dal Cinquecento all'Ottocento; ottima fonte di temi e varianti. [Scheda scientifica](https://flore.unifi.it/handle/2158/1156085). Verificare condizioni accesso, estrazione, database e licenza prima di scaricare; non presumere API o permesso di scraping.
+- [Giusti, Raccolta di proverbi toscani (1853)](https://it.wikisource.org/wiki/Raccolta_di_proverbi_toscani), [Aggiunta](https://it.wikisource.org/wiki/Aggiunta_ai_proverbi_toscani_di_Giuseppe_Giusti), [Leopardi, Pensieri](https://it.wikisource.org/wiki/Pensieri_(Leopardi)): fonti storiche con edizioni identificabili. Verificare testo originario, trascrizione, apparato e licenza.
+- [Wikiquote italiano](https://it.wikiquote.org/wiki/Pagina_principale), [dumps Wikimedia](https://dumps.wikimedia.org/): grande indice di citazioni, non corpus automaticamente libero. [API Wikiquote e avvertenza sui diritti](https://enterprise.wikimedia.com/project-data/wikiquote-api/). Consultare fonti primarie e distinguere attribuzioni dubbie, traduzioni e diritti della singola citazione; usare solo accesso consentito. Non assumere API Enterprise gratuita o necessaria.
+- [proverbIT](https://proverbit.lorenzozane.com/), [dataset](https://huggingface.co/datasets/emensa/proverbIT): 100 proverbi e alternative di completamento, piccolo benchmark (non biblioteca massiva); verificare licenza e costruzione delle alternative prima di adottarlo.
+- [Wikisource: copyright](https://it.wikisource.org/wiki/Wikisource:Rispetto_del_copyright), raccolte storiche verificabili; ampliare a classici filosofici e moralisti, edizioni originali e traduzioni autorizzate. Non importare interi siti indiscriminatamente.
+
+## Provenienza e diritti
+Registro per fonte e per record: URL, autore/attribuzione, opera, data/edizione, lingua, traduttore, licenza testo e database, metodo autorizzato di acquisizione, data, hash, diritti per uso interno/redistribuzione/pubblicazione, evidenza, stato ALLOWED/QUARANTINE/REJECTED. Separare raw immutabile, normalizzato, concetti e output; quarantena non entra nel motore. Un testo antico non garantisce che una traduzione moderna sia libera; la licenza del sito non trasferisce diritti sul testo citato. Se incerto, non importare né distribuire. R01 verifica fonti e permessi; non aggirare restrizioni tecniche, termini o rate limit. Dedup e varianti mantengono provenienza. Non distribuire corpus grezzi in Must review. Nessun obbligo di raggiungere dimensioni tramite fonti incerte.
+
+## Rappresentazione semantica candidata
+Concept record: concept_id, source_refs, tema e sottotema, predicato astratto, ruoli tipati, polarità, modalità, quantificatori, condizioni, effetto/causa/contrasto, registro, forma retorica, metaphor_domain, canonical_signature, risk_flags, rule_ids, derivation, status. Esempi di famiglie: errore/apprendimento, perdita/cambiamento, ascolto/comprensione, attesa/tempo, relazioni, limiti, libertà, dubbio, ironia. Una relazione direzionale non è automaticamente simmetrica; negazione e modalità sono parte del significato, non ornamenti.
+
+Esempio originale illustrativo, non certificato: concetto «la speranza sostiene la capacità di affrontare l'incertezza» → frame SUPPORTO(astratto_positivo, risorsa_interiore), con condizioni e polarità; possibile realizzazione «La speranza sostiene il coraggio». Verificare che il frame non venga invertito semanticamente senza nuova analisi, che ogni parola sia selezionabile e che i percorsi restino validi. Una parafrasi locale corretta non certifica un libro.
+
+## Pipeline deterministica proposta
+1. Import consentito, normalizzazione NFC, dedup esatto e near-duplicate via n-gram/Jaccard, segmentazione, registro diritti e temi. SQLite FTS5 per ricerca, non per inferenza di significato.
+2. Analisi morfosintattica simbolica e pattern tipati: lemmi, valenza, relazioni, negazione, ruoli. GF/RGL italiano, T-PAS, WordNet, IFrameNet/LE-SIMPLE candidati; usare solo regole/risorse non neurali e licenze ammesse. Misurare coverage; ambiguità senza risoluzione deterministica = UNKNOWN.
+3. Estrazione di firma concettuale tramite regole composizionali: mappare lessico a sensi/ruoli, matching strutturale, preservare polarità e condizioni, dedup concetti. Non usare LLM, traduzione neurale o embedding come scorciatoia. Confrontare astrazione GF e sistema di frame proprio; ogni derivazione spiegabile. Nessuna promessa di estrazione universale.
+4. Realizzazione controllata: ricerca di schemi candidati e parole ammesse, con vincoli sintattici, semantici, stilistici; GF vs SimpleNLG-IT vs baseline simbolica. Cercare formulazioni originali e non semplici sostituzioni di sinonimi. Non copiare espressioni distintive. La realizzazione non modifica mai le parole già scelte dal lettore.
+5. Collegare i candidati alle pagine e chiusure, ottimizzare con CP-SAT/SMT/CEGIS. Per ogni concetto registrare se esprimibile nel dominio attuale, quante realizzazioni, quali schemi, motivo di non copertura. Provare la validità universale dei percorsi effettivamente stampabili, non solo dei concetti di partenza.
+6. Controllo G0–G3 e audit; i casi esclusi guidano nuovi schemi o lessico, non vengono corretti dal lettore. Segnalare similarità testuale anche su fonti di riferimento ammesse; non equivale a clearance legale o originalità assoluta.
+
+## Scale e criteri empirici
+Target di ricerca, non promessa: pilot 100–500 record ammissibili, poi 1k/10k/100k se fonti, copertura e costi lo consentono. Misurare record unici, concetti distinti, copertura per tema e relazione, UNKNOWN, realizzazioni ammesse, percentili qualità operativa, tempo/RAM. Aumentare varietà semantica, non replicare lo stesso pensiero. Conservare held-out per autore/opera/tema e template; fixture originali per falsificare inversione causale, negazione, polisemia, metafora e falsa equivalenza. R01: acquisizione e schema; R02: compilazione concetti e realizzatori; R04: controllo deterministico; R05–R07: massimizzazione copertura insieme alla densità. Se copertura insufficiente, spiegare in parole semplici cosa non si riesce a dire e proporre una famiglia grammaticale alternativa. Nessun giudice umano/IA per far passare il corpus.

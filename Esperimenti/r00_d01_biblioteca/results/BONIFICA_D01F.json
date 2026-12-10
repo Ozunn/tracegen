@@ -1,0 +1,143 @@
+{
+  "pre": {
+    "n_files": 646,
+    "bytes": 34144565
+  },
+  "post": {
+    "n_files": 448,
+    "bytes": 21236434
+  },
+  "removed": [
+    {
+      "path": "editorial",
+      "bytes": 18843
+    },
+    {
+      "path": "DISCONTINUED",
+      "bytes": 58272
+    },
+    {
+      "path": "spike_translate_d01d.py",
+      "bytes": 507
+    },
+    {
+      "path": "build_translation_queue.py",
+      "bytes": 4338
+    },
+    {
+      "path": "build_translation_review.py",
+      "bytes": 6821
+    },
+    {
+      "path": "REVIEW_TRANSLATIONS.html",
+      "bytes": 60306
+    },
+    {
+      "path": "REVIEW_TRANSLATIONS.md",
+      "bytes": 39078
+    },
+    {
+      "path": "Biblioteca/ITALIAN_REFERENCE_LIBRARY",
+      "bytes": 529105
+    },
+    {
+      "path": "Biblioteca/SOURCE_LIBRARY/CORPUS_APPROVED.jsonl",
+      "bytes": 2066976
+    },
+    {
+      "path": "Biblioteca/SOURCE_LIBRARY/snapshots/dhp_en_sujato_units.jsonl",
+      "bytes": 139499
+    },
+    {
+      "path": "Biblioteca/Buddhismo",
+      "bytes": 558836
+    },
+    {
+      "path": "Biblioteca/Zen",
+      "bytes": 299735
+    },
+    {
+      "path": "Biblioteca/Taoismo",
+      "bytes": 196421
+    },
+    {
+      "path": "Biblioteca/Poesia_filosofica",
+      "bytes": 565778
+    },
+    {
+      "path": "Biblioteca/Stoicismo",
+      "bytes": 415357
+    },
+    {
+      "path": "Biblioteca/Multilingue",
+      "bytes": 0
+    },
+    {
+      "path": "Biblioteca/Candidati",
+      "bytes": 2035788
+    },
+    {
+      "path": "Biblioteca/Altre_tradizioni",
+      "bytes": 0
+    },
+    {
+      "path": "CORPUS_CANDIDATI.jsonl",
+      "bytes": 2066976
+    },
+    {
+      "path": "results/TRANSLATION_QUEUE.jsonl",
+      "bytes": 461442
+    },
+    {
+      "path": "results/TRANSLATION_QUEUE_STATS.json",
+      "bytes": 157
+    },
+    {
+      "path": "results/CHATGPT_EXPORT_LOT_001.json",
+      "bytes": 38051
+    },
+    {
+      "path": "results/CHATGPT_EXPORT_LOT_001.jsonl",
+      "bytes": 31765
+    },
+    {
+      "path": "results/ITALIAN_CORPUS.jsonl",
+      "bytes": 260293
+    },
+    {
+      "path": "results/REVIEW_ITALIAN_CORPUS.html",
+      "bytes": 82990
+    },
+    {
+      "path": "results/REVIEW_ITALIAN_CORPUS.md",
+      "bytes": 44318
+    },
+    {
+      "path": "Tracegen_core/out/TRANSLATION_QUEUE.jsonl",
+      "bytes": 461442
+    },
+    {
+      "path": "Tracegen_core/out/ITALIAN_CORPUS.jsonl",
+      "bytes": 260293
+    },
+    {
+      "path": "Tracegen_core/out/REVIEW_ITALIAN_CORPUS.html",
+      "bytes": 82990
+    },
+    {
+      "path": "Tracegen_core/out/REVIEW_ITALIAN_CORPUS.md",
+      "bytes": 44318
+    },
+    {
+      "path": "Tracegen_core/fixtures/benchmark_heldout.jsonl",
+      "bytes": 3803
+    },
+    {
+      "path": ".cache/candidates",
+      "bytes": 2077221
+    }
+  ],
+  "freed_bytes": 12911719,
+  "freed_MB": 12.31,
+  "note": "Storico essenziale in Storico_essenziale_D01F/; Git history untouched"
+}

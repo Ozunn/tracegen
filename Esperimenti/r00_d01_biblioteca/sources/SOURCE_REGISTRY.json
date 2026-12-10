@@ -1,0 +1,100 @@
+{
+  "registry_version": "d01f_v1",
+  "policy": "fail-closed: source_id must be listed; record autodichiarazioni non bastano",
+  "sources": [
+    {
+      "source_id": "sc_bilara_it_giovannizappa",
+      "title": "Majjhima Nikaya (selezione) — traduzione italiana Giovanni Zappa",
+      "work_url": "https://github.com/suttacentral/bilara-data/tree/published/translation/it/giovannizappa",
+      "translator": "Giovanni Zappa",
+      "language": "it",
+      "license_id": "CC0-1.0",
+      "rights_status": "ADMISSIBLE",
+      "commercial_use": true,
+      "redistribution": true,
+      "notes": "Bilara published; CC0 SuttaCentral policy for Bilara translations"
+    },
+    {
+      "source_id": "ia_tagore_uccelli_migranti_1918",
+      "title": "Uccelli migranti",
+      "author": "Rabindranath Tagore",
+      "translator": "Eduardo Taglialatela (1875-1937)",
+      "edition": "Carabba, Lanciano, 1918",
+      "work_url": "https://archive.org/details/tagoreuccellimigranti/",
+      "language": "it",
+      "license_id": "PD-IT-UE-translator-1937",
+      "rights_status": "ADMISSIBLE",
+      "commercial_use": true,
+      "notes": "Traduttore deceduto 1937 (>70y). OCR DjVu qualità variabile. PENDING editorial."
+    },
+    {
+      "source_id": "ia_castellani_regola_celeste",
+      "title": "La regola celeste (Tao Te Ching)",
+      "author": "Laozi",
+      "translator": "Alberto Castellani (1884-1932)",
+      "edition": "Sansoni 1927; OCR da digitalizzazione IA",
+      "work_url": "https://archive.org/details/LaoTseRegolaCelesteCastellani",
+      "language": "it",
+      "license_id": "PD-IT-UE-translator-1932",
+      "rights_status": "ADMISSIBLE",
+      "commercial_use": true,
+      "notes": "Traduzione PD. Liber Liber packaging BY-NC-SA non usato come fonte primaria. PENDING editorial."
+    },
+    {
+      "source_id": "heusos_xinxin_ming",
+      "title": "Xin Xin Ming — versione italiana Heusos",
+      "work_url": "https://www.heusos.com/xinxin-ming.html",
+      "translator": "Heusos",
+      "language": "it",
+      "license_id": "UNKNOWN_TRANSLATION",
+      "rights_status": "RIGHTS_UNKNOWN",
+      "commercial_use": false,
+      "notes": "Originale PD; traduzione moderna del sito — quarantena"
+    },
+    {
+      "source_id": "author_supplied_pilot",
+      "title": "Campioni AUTHOR_SUPPLIED pilota",
+      "language": "it",
+      "license_id": "AUTHOR",
+      "rights_status": "ADMISSIBLE",
+      "commercial_use": true,
+      "notes": "Testi forniti dall'autore del progetto"
+    },
+    {
+      "source_id": "pavolini_dhp_1912",
+      "title": "Testi di morale buddistica (Pavolini)",
+      "translator": "Paolo Emilio Pavolini (1864-1942)",
+      "edition": "Carabba 1912",
+      "rights_status": "RIGHTS_UNKNOWN",
+      "commercial_use": false,
+      "notes": "Edizione storica PD plausibile; digitalizzazione integrale strutturata NON acquisita in D01-F (solo puntatori). Non in corpus attivo."
+    },
+    {
+      "source_id": "gibran_niosi_risos_1936",
+      "title": "Il Profeta — Eirene Niosi-Risos",
+      "edition": "Carabba 1936",
+      "rights_status": "RIGHTS_UNKNOWN",
+      "commercial_use": false,
+      "notes": "Data di morte traduttrice non verificata; non acquisito"
+    },
+    {
+      "source_id": "canonepali_net_generic",
+      "title": "canonepali.net (insieme eterogeneo)",
+      "rights_status": "RESTRICTED",
+      "commercial_use": false,
+      "notes": "Licenze miste incl. NC; non acquisito come blocco"
+    },
+    {
+      "source_id": "ws_leopardi_pensieri_1932",
+      "title": "Pensieri Leopardi",
+      "rights_status": "REJECTED",
+      "notes": "Esclusione editoriale confermata"
+    },
+    {
+      "source_id": "tatoeba_ita_cc_by_2_0_fr",
+      "title": "Tatoeba proverb",
+      "rights_status": "REJECTED",
+      "notes": "Esclusione editoriale confermata"
+    }
+  ]
+}

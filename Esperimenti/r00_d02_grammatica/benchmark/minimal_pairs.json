@@ -1,0 +1,17 @@
+[
+  {
+    "good": "I sogni aprono nuove strade.",
+    "bad": "I sogni apre nuove strade.",
+    "mutation": "VERB_NUMBER"
+  },
+  {
+    "good": "La memoria custodisce ricordi.",
+    "bad": "Il memoria custodisce ricordi.",
+    "mutation": "DET_GENDER"
+  },
+  {
+    "good": "Il tempo cura le ferite.",
+    "bad": "Il tempo curiamo le ferite.",
+    "mutation": "VERB_PERSON"
+  }
+]

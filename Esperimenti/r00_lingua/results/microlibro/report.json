@@ -1,0 +1,475 @@
+{
+  "pages_unsafe": [
+    {
+      "page": 0,
+      "words": [
+        "il",
+        "la",
+        "ogni"
+      ]
+    },
+    {
+      "page": 1,
+      "words": [
+        "tempo",
+        "silenzio",
+        "coraggio"
+      ]
+    },
+    {
+      "page": 2,
+      "words": [
+        "cura",
+        "insegna",
+        "apre"
+      ]
+    },
+    {
+      "page": 3,
+      "words": [
+        "ferite",
+        "verita",
+        "strade"
+      ]
+    }
+  ],
+  "pages_safe": [
+    {
+      "page": 0,
+      "words": [
+        "il",
+        "la",
+        "un"
+      ]
+    },
+    {
+      "page": 1,
+      "words": [
+        "tempo",
+        "silenzio",
+        "coraggio"
+      ]
+    },
+    {
+      "page": 2,
+      "words": [
+        "cura",
+        "insegna",
+        "apre"
+      ]
+    },
+    {
+      "page": 3,
+      "words": [
+        "ferite",
+        "verita",
+        "strade"
+      ]
+    }
+  ],
+  "profiles": {
+    "unsafe_A": {
+      "n_traces": 2322,
+      "table": {
+        "PASS": 6,
+        "FAIL": 39,
+        "UNKNOWN": 2277,
+        "mixed": 0
+      },
+      "interesting_unique": 6,
+      "examples": [
+        {
+          "text": "il tempo cura ferite",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "il silenzio insegna verita",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "il coraggio apre strade",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "ogni tempo cura ferite",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "ogni silenzio insegna verita",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "ogni coraggio apre strade",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        }
+      ]
+    },
+    "unsafe_B": {
+      "n_traces": 7740,
+      "table": {
+        "PASS": 6,
+        "FAIL": 72,
+        "UNKNOWN": 7662,
+        "mixed": 0
+      },
+      "interesting_unique": 6,
+      "examples": [
+        {
+          "text": "il tempo cura ferite",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "il silenzio insegna verita",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "il coraggio apre strade",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "ogni tempo cura ferite",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "ogni silenzio insegna verita",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "ogni coraggio apre strade",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        }
+      ]
+    },
+    "unsafe_C": {
+      "n_traces": 11880,
+      "table": {
+        "PASS": 6,
+        "FAIL": 90,
+        "UNKNOWN": 11784,
+        "mixed": 0
+      },
+      "interesting_unique": 6,
+      "examples": [
+        {
+          "text": "il tempo cura ferite",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "il silenzio insegna verita",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "il coraggio apre strade",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "ogni tempo cura ferite",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "ogni silenzio insegna verita",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "ogni coraggio apre strade",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        }
+      ]
+    },
+    "safe_A": {
+      "n_traces": 2322,
+      "table": {
+        "PASS": 6,
+        "FAIL": 39,
+        "UNKNOWN": 2277,
+        "mixed": 0
+      },
+      "interesting_unique": 6,
+      "examples": [
+        {
+          "text": "il tempo cura ferite",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "il silenzio insegna verita",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "il coraggio apre strade",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "un tempo cura ferite",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "un silenzio insegna verita",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "un coraggio apre strade",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        }
+      ]
+    },
+    "safe_B": {
+      "n_traces": 7740,
+      "table": {
+        "PASS": 6,
+        "FAIL": 72,
+        "UNKNOWN": 7662,
+        "mixed": 0
+      },
+      "interesting_unique": 6,
+      "examples": [
+        {
+          "text": "il tempo cura ferite",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "il silenzio insegna verita",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "il coraggio apre strade",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "un tempo cura ferite",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "un silenzio insegna verita",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "un coraggio apre strade",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        }
+      ]
+    },
+    "safe_C": {
+      "n_traces": 11880,
+      "table": {
+        "PASS": 6,
+        "FAIL": 90,
+        "UNKNOWN": 11784,
+        "mixed": 0
+      },
+      "interesting_unique": 6,
+      "examples": [
+        {
+          "text": "il tempo cura ferite",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "il silenzio insegna verita",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "il coraggio apre strade",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "un tempo cura ferite",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "un silenzio insegna verita",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        },
+        {
+          "text": "un coraggio apre strade",
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "g1_reason": null,
+          "g2_reason": null
+        }
+      ]
+    }
+  },
+  "counterexamples_unsafe_C": [
+    "il ogni la tempo",
+    "il ogni la silenzio",
+    "il ogni la coraggio",
+    "il ogni la cura",
+    "il ogni la insegna"
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "registry_version": "d01_v1",
+  "sources": [
+    {
+      "source_id": "ws_leopardi_pensieri_1932",
+      "title": "Pensieri (Giacomo Leopardi)",
+      "work_url": "https://it.wikisource.org/wiki/Pensieri_(Leopardi)",
+      "edition": "Wikisource da Indice BEIC 1858513, 1932",
+      "publication_year": 1932,
+      "author_of_thoughts": "Giacomo Leopardi",
+      "collector": null,
+      "curator_edition": "Alessandro Donati (edizione di riferimento Wikisource)",
+      "structure": "Unità numerate romane /I../CXI con transclusione ProofreadPage",
+      "rights_status": "ADMISSIBLE",
+      "license_id": "CC-BY-SA-4.0",
+      "underlying_work": "PD-author",
+      "permissions": {
+        "access": true,
+        "download": true,
+        "local_analysis": true,
+        "retention": true,
+        "redistribution": true,
+        "derivative": true,
+        "commercial_use": true
+      },
+      "share_alike": true,
+      "license": "Trascrizione: CC BY-SA 4.0 (vedi sources/licenses.json). Opera: PD.",
+      "attribution": "Giacomo Leopardi, Pensieri; trascrizione it.wikisource.org",
+      "commercial_note": "Trascrizione soggetta a condizioni Wikimedia CC BY-SA; opera sottostante PD",
+      "access": "MediaWiki Action API parse prop=text|wikitext|revid",
+      "status_note": "Qualità Wikisource 100% sulla raccolta"
+    },
+    {
+      "source_id": "ws_giusti_1853",
+      "title": "Raccolta di proverbi toscani (Giuseppe Giusti)",
+      "work_url": "https://it.wikisource.org/wiki/Raccolta_di_proverbi_toscani",
+      "edition": "Firenze, Le Monnier, 1853",
+      "publication_year": 1853,
+      "author_of_thoughts": "tradizione popolare",
+      "collector": "Giuseppe Giusti",
+      "rights_status": "RESTRICTED",
+      "license": "Opera 1853 PD; trascrizione Wikisource incompleta (qualità ~25%)",
+      "status_note": "Pagina indice senza sottosezioni Proverbi trascritte; NON usata per VERIFIED in D01",
+      "commercial_note": "Quando completa: PD+CC BY-SA trascrizione"
+    },
+    {
+      "source_id": "ws_gotti_1855",
+      "title": "Aggiunta ai proverbi toscani di Giuseppe Giusti (Aurelio Gotti)",
+      "work_url": "https://it.wikisource.org/wiki/Aggiunta_ai_proverbi_toscani_di_Giuseppe_Giusti",
+      "publication_year": 1855,
+      "collector": "Aurelio Gotti",
+      "rights_status": "RESTRICTED",
+      "status_note": "Stesso problema di completezza trascrizione; non usata per VERIFIED in D01"
+    },
+    {
+      "source_id": "crusca_proverbi_italiani",
+      "title": "Proverbi italiani — Accademia della Crusca",
+      "work_url": "https://www.proverbi-italiani.org/",
+      "rights_status": "UNKNOWN",
+      "permissions": {"commercial_use": false},
+      "status_note": "Banca dati; condizioni estrazione/commerciali non verificate; NON acquisita"
+    },
+    {
+      "source_id": "tatoeba_ita_cc_by_2_0_fr",
+      "title": "Tatoeba frasi italiane con tag esatto proverb",
+      "work_url": "https://tatoeba.org/it/downloads",
+      "rights_status": "REJECTED",
+      "license_id": "CC-BY-2.0-FR",
+      "permissions": {
+        "access": true,
+        "download": true,
+        "local_analysis": true,
+        "retention": true,
+        "redistribution": true,
+        "derivative": true,
+        "commercial_use": true
+      },
+      "attribution": "Tatoeba contributors CC BY 2.0 FR",
+      "status_note": "D01-C: REJECTED editorialmente (proverbi popolari incompatibili con EDITORIAL_POLICY). File rimossi; metadati in Storico_minimo."
+    },
+    {
+      "source_id": "textgrid_proverbs_italian_bible",
+      "title": "TextGrid Proverbs (Italian)",
+      "work_url": "https://textgridrep.org/browse/4957z.0",
+      "rights_status": "RESTRICTED",
+      "permissions": {"commercial_use": false},
+      "status_note": "Oggetto del Multilingual Bible Corpus (libro biblico dei Proverbi), non raccolta di proverbi popolari. CC0 sull'oggetto digitale non chiarisce i diritti della traduzione italiana. Non acquisito nel corpus proverbiale."
+    },
+    {
+      "source_id": "ia_giusti_ocr_r00_lingua",
+      "title": "OCR Internet Archive Giusti (ciclo R00-lingua)",
+      "work_url": "https://archive.org/details/raccoltadiprove00giusgoog",
+      "rights_status": "REJECTED",
+      "status_note": "INVALIDATED: metodo riga-OCR senza unità proverbiali; fixture negativa storica"
+    },
+    {
+      "source_id": "pg_tagore_stray_birds_6524",
+      "title": "Stray Birds (Tagore)",
+      "work_url": "https://www.gutenberg.org/ebooks/6524",
+      "rights_status": "ADMISSIBLE",
+      "license_id": "PD-US-Gutenberg",
+      "status_note": "D01-C candidato PENDING_EDITORIAL_REVIEW; claim PD USA Gutenberg"
+    },
+    {
+      "source_id": "pg_gibran_prophet_58585",
+      "title": "The Prophet (Gibran)",
+      "work_url": "https://www.gutenberg.org/ebooks/58585",
+      "rights_status": "ADMISSIBLE",
+      "license_id": "PD-US-Gutenberg",
+      "status_note": "D01-C candidato PENDING; 1923 EN"
+    },
+    {
+      "source_id": "pg_legge_taoteching_216",
+      "title": "Tao Te Ching (Legge)",
+      "work_url": "https://www.gutenberg.org/ebooks/216",
+      "rights_status": "ADMISSIBLE",
+      "license_id": "PD-US-Gutenberg",
+      "status_note": "D01-C candidato concettuale EN"
+    },
+    {
+      "source_id": "pg_epictetus_long_132",
+      "title": "Enchiridion (George Long)",
+      "work_url": "https://www.gutenberg.org/ebooks/132",
+      "rights_status": "ADMISSIBLE",
+      "license_id": "PD-US-Gutenberg",
+      "status_note": "D01-C supporto confronto con IT"
+    },
+    {
+      "source_id": "bilara_dhp_en_sujato",
+      "title": "Dhammapada EN Bhikkhu Sujato (Bilara)",
+      "work_url": "https://github.com/suttacentral/bilara-data/tree/published",
+      "rights_status": "ADMISSIBLE",
+      "license_id": "CC0",
+      "status_note": "Traduzioni Bilara supportate da SC: CC0 per LICENSE.md; verificare singola voce autore"
+    },
+    {
+      "source_id": "ws_epitteto_manuale_leopardi",
+      "title": "Manuale di Epitteto (trad. Leopardi)",
+      "work_url": "https://it.wikisource.org/wiki/Manuale_di_Epitteto/Manuale",
+      "rights_status": "ADMISSIBLE",
+      "license_id": "CC-BY-SA-4.0",
+      "status_note": "D01-C priorita IT; PENDING_EDITORIAL_REVIEW"
+    },
+    {
+      "source_id": "openzen_gateless_barrier_ws",
+      "title": "Gateless Barrier (OpenZen TEI)",
+      "work_url": "https://github.com/Fabulu/OpenZenTexts",
+      "rights_status": "ADMISSIBLE",
+      "status_note": "Licenza per-testo in manifest/TEI; review koan contestuale"
+    },
+    {
+      "source_id": "openzen_faith_in_mind_en",
+      "title": "Faith in Mind EN (OpenZen)",
+      "work_url": "https://github.com/Fabulu/OpenZenTexts",
+      "rights_status": "ADMISSIBLE",
+      "status_note": "Vedere manifest TEI"
+    },
+    {
+      "source_id": "openzen_wumenguan_1632_zh",
+      "title": "Wumenguan 1632 ZH (OpenZen PD)",
+      "work_url": "https://github.com/Fabulu/OpenZenTexts",
+      "rights_status": "ADMISSIBLE",
+      "status_note": "Prefisso xml-open/pd"
+    },
+    {
+      "source_id": "sc_candiani_dhp_it",
+      "title": "Dhammapada IT Candiani",
+      "work_url": "https://suttacentral.now/dhp1-20/it/candiani",
+      "rights_status": "RESTRICTED",
+      "status_note": "NC (no lucro); free rendering Munindo — non acquisito commerciale"
+    },
+    {
+      "source_id": "liberliber_castellani_tao_1927",
+      "title": "La regola celeste Castellani",
+      "work_url": "https://liberliber.it/autori/autori-l/lao-tzu/la-regola-celeste/",
+      "rights_status": "RESTRICTED",
+      "status_note": "CC BY-NC-SA 4.0 edizione digitale Liber Liber"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "by_set": {
+    "DEVELOPMENT": {
+      "tp": 4,
+      "tn": 4,
+      "fp": 0,
+      "fn": 0,
+      "unknown": 2,
+      "ood_handled": 0,
+      "n": 10
+    },
+    "VALIDATION": {
+      "tp": 4,
+      "tn": 3,
+      "fp": 0,
+      "fn": 0,
+      "unknown": 0,
+      "ood_handled": 3,
+      "n": 10
+    },
+    "HELD_OUT": {
+      "tp": 4,
+      "tn": 4,
+      "fp": 0,
+      "fn": 0,
+      "unknown": 0,
+      "ood_handled": 2,
+      "n": 10
+    }
+  },
+  "held_out_fp": 0,
+  "minimal_pairs": [
+    {
+      "good": "I sogni aprono nuove strade.",
+      "bad": "I sogni apre nuove strade.",
+      "mutation": "VERB_NUMBER",
+      "good_status": "PASS",
+      "bad_status": "FAIL",
+      "pair_ok": true
+    },
+    {
+      "good": "La memoria custodisce ricordi.",
+      "bad": "Il memoria custodisce ricordi.",
+      "mutation": "DET_GENDER",
+      "good_status": "PASS",
+      "bad_status": "FAIL",
+      "pair_ok": true
+    },
+    {
+      "good": "Il tempo cura le ferite.",
+      "bad": "Il tempo curiamo le ferite.",
+      "mutation": "VERB_PERSON",
+      "good_status": "PASS",
+      "bad_status": "FAIL",
+      "pair_ok": true
+    }
+  ],
+  "independence": "Etichette gold scritte a mano nel benchmark; G1 non le legge come whitelist. GF non e' usato in questo runner."
+}

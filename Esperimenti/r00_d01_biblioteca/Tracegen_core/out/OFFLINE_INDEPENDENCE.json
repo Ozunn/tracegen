@@ -1,0 +1,7 @@
+{
+  "forbidden_packages_installed_in_env": [],
+  "tracegen_core_imports_clean": true,
+  "note": "Pacchetti residuali nel venv non sono usati dal core; possono essere disinstallati. Funzionamento non richiede GPU/API.",
+  "gpu_required": false,
+  "api_required": false
+}

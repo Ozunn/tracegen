@@ -1,0 +1,96 @@
+[
+  {
+    "text": "il tempo cura ferite",
+    "G2": {
+      "verdict": "PASS",
+      "frame": "HEAL",
+      "subj_types": [
+        "time"
+      ],
+      "obj_types": [
+        "harm"
+      ]
+    },
+    "G3": {
+      "verdict": "PASS",
+      "reason": "passes_declared_rubric_v1",
+      "note": "PASS G3 != profondita letteraria dimostrata"
+    }
+  },
+  {
+    "text": "il silenzio insegna verita",
+    "G2": {
+      "verdict": "PASS",
+      "frame": "TEACH",
+      "subj_types": [
+        "state"
+      ],
+      "obj_types": [
+        "truth"
+      ]
+    },
+    "G3": {
+      "verdict": "PASS",
+      "reason": "passes_declared_rubric_v1",
+      "note": "PASS G3 != profondita letteraria dimostrata"
+    }
+  },
+  {
+    "text": "chiedere aiuto significa fallire",
+    "G2": {
+      "verdict": "FAIL",
+      "reason": "polarity_harmful_equivalence"
+    },
+    "G3": {
+      "verdict": "PASS",
+      "reason": "passes_declared_rubric_v1",
+      "note": "PASS G3 != profondita letteraria dimostrata"
+    }
+  },
+  {
+    "text": "xyz qwe rty",
+    "G2": {
+      "verdict": "UNKNOWN",
+      "reason": "no_known_verb_frame"
+    },
+    "G3": {
+      "verdict": "PASS",
+      "reason": "passes_declared_rubric_v1",
+      "note": "PASS G3 != profondita letteraria dimostrata"
+    }
+  },
+  {
+    "text": "ogni giorno conta",
+    "G2": {
+      "verdict": "PASS",
+      "frame": "MATTER",
+      "subj_types": [
+        "time"
+      ],
+      "obj_types": []
+    },
+    "G3": {
+      "verdict": "PASS",
+      "reason": "passes_declared_rubric_v1",
+      "note": "PASS G3 != profondita letteraria dimostrata"
+    }
+  },
+  {
+    "text": "il coraggio apre strade",
+    "G2": {
+      "verdict": "PASS",
+      "frame": "OPEN",
+      "subj_types": [
+        "virtue"
+      ],
+      "obj_types": [
+        "path"
+      ]
+    },
+    "G3": {
+      "verdict": "PASS",
+      "reason": "passes_declared_rubric_v1",
+      "note": "PASS G3 != profondita letteraria dimostrata"
+    }
+  }
+]

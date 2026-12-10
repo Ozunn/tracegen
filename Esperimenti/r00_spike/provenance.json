@@ -1,0 +1,48 @@
+{
+  "phase": "R00_spike",
+  "created": "2026-12-09",
+  "python": "3.11.9",
+  "os": "Windows 10.0.26300",
+  "packages": [
+    {
+      "name": "automata-lib",
+      "version": "9.1.2",
+      "source": "https://pypi.org/project/automata-lib/9.1.2/",
+      "repo": "https://github.com/caleb531/automata",
+      "license": "MIT",
+      "role": "DFA product, intersection, emptiness for G0/G1 structural checks"
+    },
+    {
+      "name": "z3-solver",
+      "version": "4.15.1.0",
+      "source": "https://pypi.org/project/z3-solver/4.15.1.0/",
+      "repo": "https://github.com/Z3Prover/z3",
+      "license": "MIT",
+      "role": "SMT encoding of path legality and typed agreement constraints"
+    },
+    {
+      "name": "hypothesis",
+      "version": "6.131.30",
+      "source": "https://pypi.org/project/hypothesis/6.131.30/",
+      "repo": "https://github.com/HypothesisWorks/hypothesis",
+      "license": "MPL-2.0",
+      "role": "Property testing of reverse closure and no-dead-end invariants"
+    }
+  ],
+  "not_installed_reasoned": [
+    {
+      "name": "Grammatical Framework",
+      "reason": "Requires separate GF runtime/compiler; documented for R02 spike, not needed for R00 domain math"
+    },
+    {
+      "name": "PySide6",
+      "reason": "GUI spike belongs to R03; R00 only records portable requirements"
+    },
+    {
+      "name": "OR-Tools",
+      "reason": "Optimization belongs to R05; not required for contract foundations"
+    }
+  ],
+  "cache_dir": "Esperimenti/r00_spike/.cache",
+  "venv_dir": "Esperimenti/r00_spike/venv"
+}

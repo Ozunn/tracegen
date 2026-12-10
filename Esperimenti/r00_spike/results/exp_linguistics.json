@@ -1,0 +1,574 @@
+{
+  "F_pair_symmetric": {
+    "family": "F_pair_symmetric",
+    "circular": true,
+    "lengths": [
+      3
+    ],
+    "stats": {
+      "paths_total": 48,
+      "g1_pass": 12,
+      "g2_pass": 12,
+      "local_ok_global_fail": 4,
+      "witnesses": [
+        {
+          "words": [
+            "coraggio",
+            "alimentano",
+            "sogni"
+          ],
+          "ids": [
+            2,
+            1,
+            0
+          ],
+          "start": 2,
+          "dir": -1,
+          "verdict": {
+            "G0": "PASS",
+            "G1": "FAIL:agreement",
+            "G2": "NOT_TESTED"
+          }
+        },
+        {
+          "words": [
+            "coraggio",
+            "alimentano",
+            "speranze"
+          ],
+          "ids": [
+            2,
+            1,
+            0
+          ],
+          "start": 2,
+          "dir": -1,
+          "verdict": {
+            "G0": "PASS",
+            "G1": "FAIL:agreement",
+            "G2": "NOT_TESTED"
+          }
+        },
+        {
+          "words": [
+            "coraggio",
+            "nutrono",
+            "sogni"
+          ],
+          "ids": [
+            2,
+            1,
+            0
+          ],
+          "start": 2,
+          "dir": -1,
+          "verdict": {
+            "G0": "PASS",
+            "G1": "FAIL:agreement",
+            "G2": "NOT_TESTED"
+          }
+        },
+        {
+          "words": [
+            "coraggio",
+            "nutrono",
+            "speranze"
+          ],
+          "ids": [
+            2,
+            1,
+            0
+          ],
+          "start": 2,
+          "dir": -1,
+          "verdict": {
+            "G0": "PASS",
+            "G1": "FAIL:agreement",
+            "G2": "NOT_TESTED"
+          }
+        }
+      ]
+    },
+    "full_profile_g1": false,
+    "full_profile_g2": false,
+    "examples_pass": [
+      "sogni alimentano coraggio",
+      "sogni alimentano desideri",
+      "sogni nutrono coraggio",
+      "sogni nutrono desideri",
+      "speranze alimentano coraggio"
+    ]
+  },
+  "F_rich_asymmetric": {
+    "family": "F_rich_asymmetric",
+    "circular": true,
+    "lengths": [
+      4
+    ],
+    "stats": {
+      "paths_total": 128,
+      "g1_pass": 8,
+      "g2_pass": 8,
+      "local_ok_global_fail": 8,
+      "witnesses": [
+        {
+          "words": [
+            "la",
+            "silenzio",
+            "insegna",
+            "lentamente"
+          ],
+          "ids": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "start": 0,
+          "dir": 1,
+          "verdict": {
+            "G0": "PASS",
+            "G1": "FAIL:agreement",
+            "G2": "NOT_TESTED"
+          }
+        },
+        {
+          "words": [
+            "la",
+            "silenzio",
+            "insegna",
+            "profondamente"
+          ],
+          "ids": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "start": 0,
+          "dir": 1,
+          "verdict": {
+            "G0": "PASS",
+            "G1": "FAIL:agreement",
+            "G2": "NOT_TESTED"
+          }
+        },
+        {
+          "words": [
+            "la",
+            "silenzio",
+            "rivela",
+            "lentamente"
+          ],
+          "ids": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "start": 0,
+          "dir": 1,
+          "verdict": {
+            "G0": "PASS",
+            "G1": "FAIL:agreement",
+            "G2": "NOT_TESTED"
+          }
+        },
+        {
+          "words": [
+            "la",
+            "silenzio",
+            "rivela",
+            "profondamente"
+          ],
+          "ids": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "start": 0,
+          "dir": 1,
+          "verdict": {
+            "G0": "PASS",
+            "G1": "FAIL:agreement",
+            "G2": "NOT_TESTED"
+          }
+        },
+        {
+          "words": [
+            "il",
+            "pazienza",
+            "insegna",
+            "lentamente"
+          ],
+          "ids": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "start": 0,
+          "dir": 1,
+          "verdict": {
+            "G0": "PASS",
+            "G1": "FAIL:agreement",
+            "G2": "NOT_TESTED"
+          }
+        },
+        {
+          "words": [
+            "il",
+            "pazienza",
+            "insegna",
+            "profondamente"
+          ],
+          "ids": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "start": 0,
+          "dir": 1,
+          "verdict": {
+            "G0": "PASS",
+            "G1": "FAIL:agreement",
+            "G2": "NOT_TESTED"
+          }
+        },
+        {
+          "words": [
+            "il",
+            "pazienza",
+            "rivela",
+            "lentamente"
+          ],
+          "ids": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "start": 0,
+          "dir": 1,
+          "verdict": {
+            "G0": "PASS",
+            "G1": "FAIL:agreement",
+            "G2": "NOT_TESTED"
+          }
+        },
+        {
+          "words": [
+            "il",
+            "pazienza",
+            "rivela",
+            "profondamente"
+          ],
+          "ids": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "start": 0,
+          "dir": 1,
+          "verdict": {
+            "G0": "PASS",
+            "G1": "FAIL:agreement",
+            "G2": "NOT_TESTED"
+          }
+        }
+      ]
+    },
+    "full_profile_g1": false,
+    "full_profile_g2": false,
+    "examples_pass": [
+      "la pazienza insegna lentamente",
+      "la pazienza insegna profondamente",
+      "la pazienza rivela lentamente",
+      "la pazienza rivela profondamente",
+      "il silenzio insegna lentamente"
+    ]
+  },
+  "local_vs_global": {
+    "paths": 72,
+    "local_ok": 32,
+    "global_ok": 4,
+    "local_ok_global_fail": 28,
+    "both_fail": 40,
+    "witnesses": [
+      {
+        "words": [
+          "tempo",
+          "cura"
+        ],
+        "pos": [
+          "N",
+          "V"
+        ],
+        "ids": [
+          0,
+          1
+        ]
+      },
+      {
+        "words": [
+          "tempo",
+          "curano"
+        ],
+        "pos": [
+          "N",
+          "V"
+        ],
+        "ids": [
+          0,
+          1
+        ]
+      },
+      {
+        "words": [
+          "giorni",
+          "cura"
+        ],
+        "pos": [
+          "N",
+          "V"
+        ],
+        "ids": [
+          0,
+          1
+        ]
+      },
+      {
+        "words": [
+          "giorni",
+          "curano"
+        ],
+        "pos": [
+          "N",
+          "V"
+        ],
+        "ids": [
+          0,
+          1
+        ]
+      },
+      {
+        "words": [
+          "cura",
+          "ferite"
+        ],
+        "pos": [
+          "V",
+          "N"
+        ],
+        "ids": [
+          1,
+          2
+        ]
+      },
+      {
+        "words": [
+          "cura",
+          "memorie"
+        ],
+        "pos": [
+          "V",
+          "N"
+        ],
+        "ids": [
+          1,
+          2
+        ]
+      },
+      {
+        "words": [
+          "curano",
+          "ferite"
+        ],
+        "pos": [
+          "V",
+          "N"
+        ],
+        "ids": [
+          1,
+          2
+        ]
+      },
+      {
+        "words": [
+          "curano",
+          "memorie"
+        ],
+        "pos": [
+          "V",
+          "N"
+        ],
+        "ids": [
+          1,
+          2
+        ]
+      },
+      {
+        "words": [
+          "cura",
+          "tempo"
+        ],
+        "pos": [
+          "V",
+          "N"
+        ],
+        "ids": [
+          1,
+          0
+        ]
+      },
+      {
+        "words": [
+          "cura",
+          "giorni"
+        ],
+        "pos": [
+          "V",
+          "N"
+        ],
+        "ids": [
+          1,
+          0
+        ]
+      }
+    ],
+    "thesis": "Compatibilita locale a coppie non implica validita della frase intera."
+  },
+  "negatives": [
+    {
+      "id": "NEG_single_word",
+      "words": [
+        "oggi"
+      ],
+      "expect": "FAIL_G0",
+      "why": "una parola non chiude",
+      "observed": {
+        "G0": "FAIL",
+        "G1": "NOT_TESTED"
+      }
+    },
+    {
+      "id": "NEG_hinge",
+      "words": [
+        "significa"
+      ],
+      "expect": "FAIL_G1",
+      "why": "cerniera isolata non e frase",
+      "observed": {
+        "G0": "FAIL",
+        "G1": "NOT_TESTED"
+      }
+    },
+    {
+      "id": "NEG_agreement",
+      "words": [
+        "sogni",
+        "alimenta",
+        "speranze"
+      ],
+      "expect": "FAIL_G1",
+      "why": "plurale + verbo singolare",
+      "observed": {
+        "G0": "PASS",
+        "G1": "FAIL:agreement",
+        "G2": "NOT_TESTED"
+      }
+    },
+    {
+      "id": "NEG_semantics",
+      "words": [
+        "ferite",
+        "curano",
+        "tempo"
+      ],
+      "expect": "FAIL_G2",
+      "why": "ruoli invertiti rispetto al frame HEAL",
+      "observed": {
+        "G0": "PASS",
+        "G1": "PASS",
+        "G2": "FAIL:semantic"
+      }
+    },
+    {
+      "id": "NEG_order",
+      "words": [
+        "lentamente",
+        "insegna",
+        "pazienza",
+        "la"
+      ],
+      "expect": "FAIL_G1",
+      "why": "pattern ADV V N DET non ammesso",
+      "observed": {
+        "G0": "PASS",
+        "G1": "FAIL:pattern",
+        "G2": "NOT_TESTED"
+      }
+    }
+  ],
+  "incompatibility_full_rich": {
+    "requirement": "FULL + start ovunque + entrambe le direzioni + k=2 ammesso",
+    "forward_pair": [
+      "la",
+      "pazienza"
+    ],
+    "backward_pair": [
+      "pazienza",
+      "la"
+    ],
+    "conflict": "La stessa adiacenza di pagine produce DET-N in una direzione e N-DET nell'altra. Se entrambe devono essere frasi complete, o si impoverisce il lessico a schemi palindromici/simmetrici, o si esclude k=2, o si rinuncia al profilo FULL su tutte le parole.",
+    "options": [
+      "A: profilo non-FULL (parole tipizzate per ruolo di pagina)",
+      "B: K solo lunghezze strutturali simmetrizzabili (es. N V N)",
+      "C: direzione unica (rompe requisito autore)",
+      "D: stop non a k=2 ma solo a schemi chiusi riconosciuti su carta"
+    ]
+  },
+  "deadend_path_counts": {
+    "linear_k4_paths": 32,
+    "circular_k4_paths": 128,
+    "linear_starts_covered": [
+      0,
+      3
+    ],
+    "circular_starts_covered": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "linear_missing_start_dirs": [
+      {
+        "start": 0,
+        "dir": -1
+      },
+      {
+        "start": 1,
+        "dir": 1
+      },
+      {
+        "start": 1,
+        "dir": -1
+      },
+      {
+        "start": 2,
+        "dir": 1
+      },
+      {
+        "start": 2,
+        "dir": -1
+      },
+      {
+        "start": 3,
+        "dir": 1
+      }
+    ]
+  }
+}

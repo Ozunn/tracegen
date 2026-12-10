@@ -1,0 +1,49 @@
+{
+  "il": [],
+  "ogni": [],
+  "tempo": [],
+  "cura": [
+    {
+      "form": "cura",
+      "lemma": "cura",
+      "raw": "NOUN-F:s",
+      "pos": "NOUN",
+      "gender": "f",
+      "number": "s"
+    },
+    {
+      "form": "cura",
+      "lemma": "curare",
+      "raw": "VER:impr+pres+2+s",
+      "pos": "VER"
+    },
+    {
+      "form": "cura",
+      "lemma": "curare",
+      "raw": "VER:ind+pres+3+s",
+      "pos": "VER"
+    }
+  ],
+  "ferite": [
+    {
+      "form": "ferite",
+      "lemma": "ferire",
+      "raw": "VER:impr+pres+2+p",
+      "pos": "VER"
+    },
+    {
+      "form": "ferite",
+      "lemma": "ferire",
+      "raw": "VER:ind+pres+2+p",
+      "pos": "VER"
+    },
+    {
+      "form": "ferite",
+      "lemma": "ferire",
+      "raw": "VER:part+past+p+f",
+      "pos": "VER"
+    }
+  ],
+  "insegna": [],
+  "silenzio": []
+}

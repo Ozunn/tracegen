@@ -1,0 +1,180 @@
+{
+  "when": "2026-12-10T01:47:19.564610+00:00",
+  "freed_bytes": 17476996,
+  "freed_mb": 16.67,
+  "removed": [
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\corpus\\tatoeba_proverb.jsonl",
+      "bytes": 386330,
+      "sha256": "c85ad9ca59d99d5987ca5f330273c5d3e761804cd4f3f1dba6abb4552d848358"
+    },
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\.cache\\remote\\ita_sentences.tsv.bz2",
+      "bytes": 9663183,
+      "sha256": "5382503625f5a1bd155e533855ddd5230e404f13de7fb6f3f7c1e9913e33c261"
+    },
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\.cache\\remote\\ita_sentences_CC0.tsv.bz2",
+      "bytes": 1015,
+      "sha256": "3c73ed486b6a8b97044ea80063365612596e6e5ea1f143362ccb0725a84eb366"
+    },
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\.cache\\remote\\ita_sentences_CC0.tsv",
+      "bytes": 1896,
+      "sha256": "d2ec3d6e606bb0232d731bdf3b7f953e473b15f6f8f22d6a61c44b13715741ca"
+    },
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\.cache\\remote\\tags.tar.bz2",
+      "bytes": 4921077,
+      "sha256": "ebb363bdcef4a3692f4194dd0c575401404fc59119bb8d26e46c87f8bc8c7fd7"
+    },
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_lingua\\corpus\\pilot_records.jsonl",
+      "bytes": 207467,
+      "sha256": "73a2d13ecfdb6e2dbe739e5fae26379d8b29d2d5e8efffe2a0d407d125f127b2"
+    },
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_lingua\\.cache\\raccoltadiprove00giusgoog_djvu.txt",
+      "bytes": 1171072,
+      "sha256": "e4c6cda796673de2c2436243b8ce95f046cd15d1bf487370a9a672ddd1a1f8f1"
+    },
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_lingua\\.cache\\bub_gb_PAOZTLWs1v4C_djvu.txt",
+      "bytes": 591838,
+      "sha256": "031abaaca12e72fc46a7d9c52721d4bc6870a54d0d9de7a378702152e493bc22"
+    },
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\corpus\\commercial_admissible.jsonl",
+      "bytes": 533118,
+      "sha256": "106a3c8979ac0a1cb8c2f0da7c6ef69fec9a69d515175d740ef7a0066a3886bd",
+      "action": "removed_from_active_commercial"
+    }
+  ],
+  "excluded_from_active": [
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\corpus\\verified.jsonl",
+      "bytes": 522240,
+      "sha256": "cbff444792c969af6fef0a2b5d8e56146dbe74328e7b076bd3766efcf4e6701a",
+      "action": "excluded_pending_editorial",
+      "copy": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\Biblioteca\\Quarantena\\leopardi_excluded_verified.jsonl"
+    },
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\corpus\\linguistic.jsonl",
+      "bytes": 122404,
+      "sha256": "d18684f3eff027132c8b1ad9d62ae7d35d25afc656b07639dfa8f4b5451abb67",
+      "action": "excluded_pending_editorial",
+      "copy": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\Biblioteca\\Quarantena\\leopardi_excluded_linguistic.jsonl"
+    },
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\corpus\\raw_extracted.jsonl",
+      "bytes": 357485,
+      "sha256": "6e6f4a87a814fb1a9d6b22d49abae812076c8cebf1dbf2e691396a0756a02b4f",
+      "action": "excluded_pending_editorial",
+      "copy": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\Biblioteca\\Quarantena\\leopardi_excluded_raw_extracted.jsonl"
+    },
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\corpus\\biblioteca_d01.sqlite",
+      "bytes": 643072,
+      "sha256": "0b32309b09da88c59de3d6b9216fe87fe8484700c359eadd7e125dac8602b29b",
+      "action": "excluded_pending_editorial",
+      "copy": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\Biblioteca\\Quarantena\\leopardi_excluded_biblioteca_d01.sqlite"
+    }
+  ],
+  "kept": [
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_lingua\\corpus\\INVALIDATED.md",
+      "bytes": 448,
+      "why": "storico/riproducibilita"
+    },
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_lingua\\corpus\\manifest.json",
+      "bytes": 1307,
+      "why": "storico/riproducibilita"
+    },
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_lingua\\corpus\\sample_review.json",
+      "bytes": 19294,
+      "why": "storico/riproducibilita"
+    },
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\.cache\\snapshots",
+      "bytes": 1678489,
+      "why": "storico/riproducibilita"
+    }
+  ],
+  "inventory": [
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\corpus\\tatoeba_proverb.jsonl",
+      "bytes": 386330,
+      "sha256": "c85ad9ca59d99d5987ca5f330273c5d3e761804cd4f3f1dba6abb4552d848358"
+    },
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\.cache\\remote\\ita_sentences.tsv.bz2",
+      "bytes": 9663183,
+      "sha256": "5382503625f5a1bd155e533855ddd5230e404f13de7fb6f3f7c1e9913e33c261"
+    },
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\.cache\\remote\\ita_sentences_CC0.tsv.bz2",
+      "bytes": 1015,
+      "sha256": "3c73ed486b6a8b97044ea80063365612596e6e5ea1f143362ccb0725a84eb366"
+    },
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\.cache\\remote\\ita_sentences_CC0.tsv",
+      "bytes": 1896,
+      "sha256": "d2ec3d6e606bb0232d731bdf3b7f953e473b15f6f8f22d6a61c44b13715741ca"
+    },
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\.cache\\remote\\tags.tar.bz2",
+      "bytes": 4921077,
+      "sha256": "ebb363bdcef4a3692f4194dd0c575401404fc59119bb8d26e46c87f8bc8c7fd7"
+    },
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_lingua\\corpus\\pilot_records.jsonl",
+      "bytes": 207467,
+      "sha256": "73a2d13ecfdb6e2dbe739e5fae26379d8b29d2d5e8efffe2a0d407d125f127b2"
+    },
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_lingua\\.cache\\raccoltadiprove00giusgoog_djvu.txt",
+      "bytes": 1171072,
+      "sha256": "e4c6cda796673de2c2436243b8ce95f046cd15d1bf487370a9a672ddd1a1f8f1"
+    },
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_lingua\\.cache\\bub_gb_PAOZTLWs1v4C_djvu.txt",
+      "bytes": 591838,
+      "sha256": "031abaaca12e72fc46a7d9c52721d4bc6870a54d0d9de7a378702152e493bc22"
+    },
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\corpus\\verified.jsonl",
+      "bytes": 522240,
+      "sha256": "cbff444792c969af6fef0a2b5d8e56146dbe74328e7b076bd3766efcf4e6701a"
+    },
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\corpus\\linguistic.jsonl",
+      "bytes": 122404,
+      "sha256": "d18684f3eff027132c8b1ad9d62ae7d35d25afc656b07639dfa8f4b5451abb67"
+    },
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\corpus\\commercial_admissible.jsonl",
+      "bytes": 533118,
+      "sha256": "106a3c8979ac0a1cb8c2f0da7c6ef69fec9a69d515175d740ef7a0066a3886bd"
+    },
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\corpus\\raw_extracted.jsonl",
+      "bytes": 357485,
+      "sha256": "6e6f4a87a814fb1a9d6b22d49abae812076c8cebf1dbf2e691396a0756a02b4f"
+    },
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d01_biblioteca\\corpus\\biblioteca_d01.sqlite",
+      "bytes": 643072,
+      "sha256": "0b32309b09da88c59de3d6b9216fe87fe8484700c359eadd7e125dac8602b29b"
+    }
+  ],
+  "not_removed": [
+    "pipeline code",
+    "Evergreen/Piani",
+    "Morph-it cache if present",
+    "GF installs",
+    "Leopardi snapshots (history)",
+    "test fixtures"
+  ]
+}

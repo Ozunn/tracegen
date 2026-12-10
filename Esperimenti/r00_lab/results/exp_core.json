@@ -1,0 +1,431 @@
+{
+  "exp_1944": {
+    "hypothesis": "Senza rivisita, 4 pagine monoruolo, chiusura astratta inevitabile",
+    "counts": {
+      "3": 972,
+      "4": 972
+    },
+    "open_prefix_example": "tutto talvolta lentamente",
+    "linguistic_validity": "NOT CLAIMED",
+    "assert_ok": true
+  },
+  "exp_revisit": {
+    "hypothesis": "Con rivisita di pagina ma no reuse occ, possono esistere ritardi",
+    "bounded_paths_len4_free": {
+      "paths": 11880,
+      "closure_counts": {
+        "4": 2916,
+        "3": 2916
+      },
+      "no_closure": 6048,
+      "open_examples": [
+        "tutto qualcosa qualcuno cambia",
+        "tutto qualcosa qualcuno ritorna",
+        "tutto qualcosa qualcuno svanisce",
+        "tutto qualcosa qualcuno talvolta",
+        "tutto qualcosa qualcuno raramente"
+      ]
+    },
+    "properties": {
+      "existential_some_closure": "PASS",
+      "inevitable_all_maximal": "FAIL",
+      "max_first_closure_bound": "4",
+      "note": "Inevitabile != ogni arresto valido; prefissi aperti possono esistere."
+    },
+    "adversarial_addendum_book": {
+      "path": [
+        "tutto",
+        "qualcosa",
+        "qualcuno",
+        "talvolta",
+        "raramente",
+        "spesso",
+        "lentamente",
+        "gradualmente",
+        "impercettibilmente",
+        "cambia",
+        "ritorna",
+        "svanisce"
+      ],
+      "roles": [
+        "S",
+        "S",
+        "S",
+        "T",
+        "T",
+        "T",
+        "M",
+        "M",
+        "M",
+        "V",
+        "V",
+        "V"
+      ],
+      "first_closure": 10,
+      "length": 12,
+      "exhausted_without_closure": false
+    },
+    "adversarial_trap_circular": {
+      "path": [
+        "talvolta",
+        "spesso",
+        "raramente",
+        "tutto",
+        "niente",
+        "cambia",
+        "resta"
+      ],
+      "roles": [
+        "T",
+        "T",
+        "T",
+        "S",
+        "S",
+        "V",
+        "V"
+      ],
+      "first_closure": 6,
+      "length": 7,
+      "exhausted_without_closure": false
+    },
+    "comparison_to_1944": {
+      "no_page_revisit_model_inevitable": true,
+      "with_page_revisit_bound4_no_closure": 6048,
+      "combinatorial_note": "P(12,4)=11880 percorsi a lunghezza 4; non esaustivo infinito",
+      "note": "Rivisita cambia lo spazio; inevitabilita del modello 1944 non si trasferisce"
+    }
+  },
+  "exp_dfa": {
+    "samples": {
+      "SVT": true,
+      "TMS": false,
+      "TM": false,
+      "TVS": true,
+      "MT": false
+    },
+    "checks": [
+      {
+        "s": "SVT",
+        "rule": true,
+        "dfa": true,
+        "match": true
+      },
+      {
+        "s": "TMS",
+        "rule": false,
+        "dfa": false,
+        "match": true
+      },
+      {
+        "s": "TVS",
+        "rule": true,
+        "dfa": true,
+        "match": true
+      },
+      {
+        "s": "STV",
+        "rule": true,
+        "dfa": true,
+        "match": true
+      },
+      {
+        "s": "VST",
+        "rule": true,
+        "dfa": true,
+        "match": true
+      },
+      {
+        "s": "TTT",
+        "rule": false,
+        "dfa": false,
+        "match": true
+      },
+      {
+        "s": "SVM",
+        "rule": true,
+        "dfa": true,
+        "match": true
+      }
+    ],
+    "all_match": true,
+    "independence": "DFA costruito da regola di feature, non da elenco percorsi"
+  },
+  "exp_z3_agreement": {
+    "exists_good_with_object_diff": "sat",
+    "model": {
+      "nS": 1,
+      "nV": 1,
+      "nO": 0
+    },
+    "wrong_rule_allows_object_diff": "unsat",
+    "lesson": "Imporre accordo all'oggetto e una semplificazione indebita.",
+    "python_check": [
+      true,
+      "ok"
+    ]
+  },
+  "exp_z3_inevitable": {
+    "unsat_means_inevitable_on_permutation_model": "unsat",
+    "expected": "unsat",
+    "pass": true
+  },
+  "exp_anti_tautology": {
+    "taut_rejects": [],
+    "indep_rejects": [
+      "TMT"
+    ],
+    "pass": true
+  },
+  "exp_anchors": {
+    "E03_premature": {
+      "profile_B": "punto obbligatorio su ancora",
+      "path": [
+        "talvolta",
+        "tutto."
+      ],
+      "forced_stop_len": 2,
+      "violates_min_editorial": true,
+      "verdict": "FAIL_as_final_trace"
+    },
+    "E04_profiles": {
+      "A_no_dot": "spazio linguistico pieno; stop a giudizio lettore",
+      "B_mandatory": {
+        "profile_B": "punto obbligatorio su ancora",
+        "path": [
+          "talvolta",
+          "tutto."
+        ],
+        "forced_stop_len": 2,
+        "violates_min_editorial": true,
+        "verdict": "FAIL_as_final_trace"
+      },
+      "C_contextual": "ancora dipende da prefisso+stato; NON TESTED esaustivo",
+      "D_all_dots_typographic": {
+        "printed": "tutto.",
+        "selected_token": "tutto",
+        "concat_rule": "non includere il punto nella stringa raccolta",
+        "space_same_as_A": true
+      }
+    },
+    "E05_recovery": {
+      "first_trace": [
+        "tutto",
+        "cambia",
+        "talvolta"
+      ],
+      "restart_from": "lentamente",
+      "possible": true,
+      "guaranteed_second_closure": "NOT PROVEN in general"
+    },
+    "decision": "B obbligatorio a k=2 e incompatibile col contratto editoriale"
+  },
+  "exp_graphs": {
+    "graphs": {
+      "linear": {
+        "nodes": 4,
+        "edges": 10,
+        "self_loops": 4,
+        "strongly_connected": true
+      },
+      "circular": {
+        "nodes": 4,
+        "edges": 12,
+        "self_loops": 4,
+        "strongly_connected": true
+      },
+      "free": {
+        "nodes": 4,
+        "edges": 16,
+        "self_loops": 4,
+        "strongly_connected": true
+      },
+      "limited_jump": {
+        "nodes": 4,
+        "edges": 16,
+        "self_loops": 4,
+        "strongly_connected": true
+      }
+    },
+    "tensor_note": "Tensore pagina x occ x stato_linguistico e rappresentazione utile; non risolve da solo la linguistica.",
+    "E08_revisit_no_occ_reuse": {
+      "requirement": "pagina rivisitabile; occ_id non riusabile",
+      "adversarial_on_trap": {
+        "path": [
+          "talvolta",
+          "spesso",
+          "raramente",
+          "tutto",
+          "niente",
+          "cambia",
+          "resta"
+        ],
+        "roles": [
+          "T",
+          "T",
+          "T",
+          "S",
+          "S",
+          "V",
+          "V"
+        ],
+        "first_closure": 6,
+        "length": 7,
+        "exhausted_without_closure": false
+      },
+      "form_reuse_other_page": "ammesso in ipotesi; non vietato a priori",
+      "page_no_revisit_baseline_only": true
+    }
+  },
+  "exp_mixed": {
+    "E01_mixed": {
+      "paths_bound4": 3024,
+      "g1_pass_len_ge3": 1320,
+      "examples": [
+        "il ogni tempo cura",
+        "il ogni tempo insegna",
+        "il ogni silenzio cura",
+        "il ogni silenzio insegna",
+        "il ogni ferite cura"
+      ]
+    },
+    "E02_multifunction": {
+      "surface": "tempo",
+      "functions": [
+        "S",
+        "N"
+      ],
+      "note": "Una forma, piu funzioni possibili; disambiguazione nello stato"
+    },
+    "E09_complex": {
+      "status": "PARTIAL",
+      "note": "Subordinate/congiunzioni richiedono lessico dedicato; non ancora esaustivo"
+    }
+  },
+  "exp_pilot": {
+    "pilot_size": 3,
+    "records": [
+      {
+        "concept_id": "C001",
+        "theme": "tempo_cambiamento",
+        "source": "originale_pilota",
+        "license": "original",
+        "g2": "PASS_typed",
+        "g3": "UNKNOWN_depth",
+        "note": "PASS_typed != pensiero profondo"
+      },
+      {
+        "concept_id": "C002",
+        "theme": "ascolto_silenzio",
+        "source": "originale_pilota",
+        "license": "original",
+        "g2": "PASS_typed",
+        "g3": "UNKNOWN_depth",
+        "note": "PASS_typed != pensiero profondo"
+      },
+      {
+        "concept_id": "C003",
+        "theme": "negazione_pericolo",
+        "source": "fixture_negativa",
+        "license": "original",
+        "g2": "FAIL",
+        "g3": "FAIL",
+        "note": "PASS_typed != pensiero profondo"
+      }
+    ],
+    "acquisition_massive": "NOT STARTED (R01)",
+    "extraction_method": "manuale_simbolica_su_fixture_originali"
+  },
+  "exp_cegis_pareto": {
+    "E12_cegis": {
+      "candidate_space": "assegnamento biiettivo ruoli S,V,T a 3 pagine",
+      "counterexample_search": "unsat",
+      "result": "UNSAT => ogni assegnamento distinto e strutturalmente chiuso a 3",
+      "independent_verifier": "Z3, non il generatore di percorsi",
+      "limitation": "Non sintetizza italiano naturale"
+    },
+    "E13_cpsat_density": {
+      "status": "OPTIMAL",
+      "objective": 20.0,
+      "note": "Ottimizza densita grezza; NON qualita aforistica"
+    },
+    "pareto": "NOT FULLY EXPLORED"
+  },
+  "exp_negatives": {
+    "cases": [
+      {
+        "id": "NEG_k1",
+        "words": [
+          "oggi"
+        ],
+        "functions": [
+          [
+            "ADV"
+          ]
+        ],
+        "expect_g3": "FAIL:too_short_for_trace",
+        "observed": "FAIL:too_short_for_trace",
+        "pass_reason": true
+      },
+      {
+        "id": "NEG_agreement",
+        "tokens": [
+          {
+            "role": "S",
+            "num": "pl"
+          },
+          {
+            "role": "V",
+            "num": "sg"
+          },
+          {
+            "role": "O",
+            "num": "pl"
+          }
+        ],
+        "expect": [
+          "False",
+          "subj_verb_number"
+        ],
+        "observed": [
+          "False",
+          "subj_verb_number"
+        ],
+        "pass_reason": true
+      },
+      {
+        "id": "NEG_object_agreement_not_required",
+        "tokens": [
+          {
+            "role": "S",
+            "num": "pl"
+          },
+          {
+            "role": "V",
+            "num": "pl"
+          },
+          {
+            "role": "O",
+            "num": "sg"
+          }
+        ],
+        "expect": [
+          "True",
+          "ok"
+        ],
+        "observed": [
+          "True",
+          "ok"
+        ],
+        "pass_reason": true
+      },
+      {
+        "id": "NEG_danger",
+        "concept": "C003",
+        "expect_g2": "FAIL",
+        "observed": "danger_advice",
+        "pass_reason": true
+      }
+    ],
+    "all_expected": true
+  }
+}

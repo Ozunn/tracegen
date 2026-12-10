@@ -1,0 +1,7 @@
+{
+  "n_units": 35,
+  "mean_coverage": 0.9381851606850312,
+  "units_cov_ge_0_7": 34,
+  "units_cov_ge_0_9": 28,
+  "note": "Copertura morfologica Morph-it!; non equivale a parsing sintattico completo"
+}

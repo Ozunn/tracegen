@@ -1,0 +1,30 @@
+{"id": "D01", "text": "Il tempo cura le ferite.", "label": "PASS", "set": "DEVELOPMENT"}
+{"id": "D02", "text": "La memoria custodisce ricordi.", "label": "PASS", "set": "DEVELOPMENT"}
+{"id": "D03", "text": "I sogni aprono nuove strade.", "label": "PASS", "set": "DEVELOPMENT"}
+{"id": "D04", "text": "il tempo silenzio", "label": "FAIL", "set": "DEVELOPMENT"}
+{"id": "D05", "text": "la un", "label": "FAIL", "set": "DEVELOPMENT"}
+{"id": "D06", "text": "il tempo curiamo ferite", "label": "FAIL", "set": "DEVELOPMENT"}
+{"id": "D07", "text": "i sogni cura ferite", "label": "FAIL", "set": "DEVELOPMENT"}
+{"id": "D08", "text": "nell'acqua del presente", "label": "UNKNOWN", "set": "DEVELOPMENT", "note": "NP articolata; senza clausola finita"}
+{"id": "D09", "text": "ascoltarci nel silenzio", "label": "UNKNOWN", "set": "DEVELOPMENT", "note": "infinito+clitico; dominio G1 incompleto"}
+{"id": "D10", "text": "Non tutto ciò che perdiamo ci appartiene.", "label": "PASS", "set": "DEVELOPMENT"}
+{"id": "V01", "text": "ogni distanza nasce", "label": "PASS", "set": "VALIDATION"}
+{"id": "V02", "text": "il silenzio cambia", "label": "PASS", "set": "VALIDATION"}
+{"id": "V03", "text": "il ogni silenzio insegna", "label": "FAIL", "set": "VALIDATION"}
+{"id": "V04", "text": "il ogni ferite cura", "label": "FAIL", "set": "VALIDATION"}
+{"id": "V05", "text": "il tempo cura ogni", "label": "FAIL", "set": "VALIDATION"}
+{"id": "V06", "text": "La calma es una forma de fuerza.", "label": "OUT_OF_DOMAIN", "set": "VALIDATION"}
+{"id": "V07", "text": "Je suis là.", "label": "OUT_OF_DOMAIN", "set": "VALIDATION"}
+{"id": "V08", "text": "La pace nasce dentro di noi. Ελληνικά", "label": "OUT_OF_DOMAIN", "set": "VALIDATION"}
+{"id": "V09", "text": "Quando cambia il nostro sguardo, cambia anche ciò che vediamo.", "label": "PASS", "set": "VALIDATION"}
+{"id": "V10", "text": "Possiamo attraversare una paura senza smettere di averne.", "label": "PASS", "set": "VALIDATION"}
+{"id": "H01", "text": "La quiete non richiede che il mondo smetta di muoversi.", "label": "PASS", "set": "HELD_OUT"}
+{"id": "H02", "text": "Talvolta ciò che difendiamo è proprio ciò che ci imprigiona.", "label": "PASS", "set": "HELD_OUT"}
+{"id": "H03", "text": "Anche il silenzio cambia quando impariamo ad ascoltarlo.", "label": "PASS", "set": "HELD_OUT"}
+{"id": "H04", "text": "Se ascoltiamo il silenzio, possiamo riconoscere le nostre domande.", "label": "PASS", "set": "HELD_OUT"}
+{"id": "H05", "text": "il ogni tempo cura", "label": "FAIL", "set": "HELD_OUT"}
+{"id": "H06", "text": "Il memoria custodisce ricordi.", "label": "FAIL", "set": "HELD_OUT"}
+{"id": "H07", "text": "I sogni apre nuove strade.", "label": "FAIL", "set": "HELD_OUT"}
+{"id": "H08", "text": "il tempo cura insegna", "label": "FAIL", "set": "HELD_OUT"}
+{"id": "H09", "text": "La pace nasce within the heart.", "label": "OUT_OF_DOMAIN", "set": "HELD_OUT"}
+{"id": "H10", "text": "La pace nasce dentro di noi. שלום עולם", "label": "OUT_OF_DOMAIN", "set": "HELD_OUT"}

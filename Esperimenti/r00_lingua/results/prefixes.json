@@ -1,0 +1,65 @@
+[
+  {
+    "prefix": "talvolta",
+    "state": "OPEN",
+    "witness_closure": "talvolta perdiamo tutto",
+    "g1_now": "FAIL",
+    "reason_now": "incomplete_clause"
+  },
+  {
+    "prefix": "talvolta perdiamo",
+    "state": "OPEN",
+    "witness_closure": "talvolta perdiamo tutto",
+    "g1_now": "FAIL",
+    "reason_now": "incomplete_clause"
+  },
+  {
+    "prefix": "talvolta perdiamo tutto",
+    "state": "CLOSED",
+    "extensible": false,
+    "g1": "PASS",
+    "reason": null
+  },
+  {
+    "prefix": "il ogni",
+    "state": "DEAD",
+    "g1_now": "FAIL",
+    "reason_now": "incompatible_determiners",
+    "note": "nessuna continuazione legale nel dominio/continuazioni fornite"
+  },
+  {
+    "prefix": "il ogni ferite",
+    "state": "DEAD",
+    "g1_now": "FAIL",
+    "reason_now": "incompatible_determiners",
+    "note": "nessuna continuazione legale nel dominio/continuazioni fornite"
+  },
+  {
+    "prefix": "il tempo",
+    "state": "OPEN",
+    "witness_closure": "il tempo perdiamo",
+    "g1_now": "FAIL",
+    "reason_now": "incomplete_clause"
+  },
+  {
+    "prefix": "il tempo cura",
+    "state": "CLOSED",
+    "extensible": true,
+    "g1": "PASS",
+    "reason": null
+  },
+  {
+    "prefix": "chi cerca",
+    "state": "OPEN",
+    "witness_closure": "chi cerca tutto",
+    "g1_now": "FAIL",
+    "reason_now": "incomplete_clause"
+  },
+  {
+    "prefix": "ogni giorno",
+    "state": "OPEN",
+    "witness_closure": "ogni giorno perdiamo",
+    "g1_now": "FAIL",
+    "reason_now": "incomplete_clause"
+  }
+]

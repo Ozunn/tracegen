@@ -1,0 +1,194 @@
+{
+  "baseline_v02": {
+    "A_historical_paths_incl_k1": 65496,
+    "A_v02_theory_excl_k1": 65472,
+    "A_v02_expected_count": 65472,
+    "A_v02_enumerated": 65472,
+    "A_match": true,
+    "B_historical": 52416,
+    "B_v02_expected": 52416,
+    "B_enumerated": 52416,
+    "B_match": true,
+    "note": "A storico non e accettazione v0.2; B resta ristretto a lunghezze pari."
+  },
+  "linear_vs_circular": {
+    "circular_no_dead_end_K234": {
+      "ok": true,
+      "failures": []
+    },
+    "linear_no_dead_end_K234": {
+      "ok": false,
+      "failures": [
+        {
+          "start": 0,
+          "dir": -1,
+          "reason": "no_closure"
+        },
+        {
+          "start": 3,
+          "dir": 1,
+          "reason": "no_closure"
+        }
+      ]
+    },
+    "linear_fixed_K4_dead_ends": {
+      "ok": false,
+      "failures": [
+        {
+          "start": 0,
+          "dir": -1,
+          "reason": "no_closure"
+        },
+        {
+          "start": 1,
+          "dir": 1,
+          "reason": "no_closure"
+        },
+        {
+          "start": 1,
+          "dir": -1,
+          "reason": "no_closure"
+        },
+        {
+          "start": 2,
+          "dir": 1,
+          "reason": "no_closure"
+        },
+        {
+          "start": 2,
+          "dir": -1,
+          "reason": "no_closure"
+        },
+        {
+          "start": 3,
+          "dir": 1,
+          "reason": "no_closure"
+        }
+      ]
+    },
+    "circular_fixed_K4": {
+      "ok": true,
+      "failures": []
+    },
+    "reverse_circular": {
+      "ok": true,
+      "missing": []
+    },
+    "reverse_linear": {
+      "ok": true,
+      "missing": []
+    },
+    "count_circular_W2": 224,
+    "count_linear_W2": 88,
+    "formula_circular_uniform": 224,
+    "formula_matches_enum": true,
+    "finding": "Lineare con K={4} lascia partenze senza chiusura nella direzione che esaurisce le pagine; circolare con K={4} evita il bordo."
+  },
+  "stop_profiles": {
+    "S1_all_ge_m": {
+      "K": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "circular": {
+        "ok": true,
+        "failures": []
+      },
+      "linear": {
+        "ok": false,
+        "failures": [
+          {
+            "start": 0,
+            "dir": -1,
+            "reason": "no_closure"
+          },
+          {
+            "start": 5,
+            "dir": 1,
+            "reason": "no_closure"
+          }
+        ]
+      },
+      "reverse_circular": {
+        "ok": true,
+        "missing": []
+      },
+      "paper_signal": "S1: lettore decide stop dopo m se 'frase completa' — ambigua su carta senza segnale. S2/S3: lunghezza fissata riconoscibile (passi/parita) — eseguibile analogicamente se istruita."
+    },
+    "S2_structural": {
+      "K": [
+        3,
+        6
+      ],
+      "circular": {
+        "ok": true,
+        "failures": []
+      },
+      "linear": {
+        "ok": false,
+        "failures": [
+          {
+            "start": 0,
+            "dir": -1,
+            "reason": "no_closure"
+          },
+          {
+            "start": 1,
+            "dir": -1,
+            "reason": "no_closure"
+          },
+          {
+            "start": 4,
+            "dir": 1,
+            "reason": "no_closure"
+          },
+          {
+            "start": 5,
+            "dir": 1,
+            "reason": "no_closure"
+          }
+        ]
+      },
+      "reverse_circular": {
+        "ok": true,
+        "missing": []
+      },
+      "paper_signal": "S1: lettore decide stop dopo m se 'frase completa' — ambigua su carta senza segnale. S2/S3: lunghezza fissata riconoscibile (passi/parita) — eseguibile analogicamente se istruita."
+    },
+    "S3_even": {
+      "K": [
+        2,
+        4,
+        6
+      ],
+      "circular": {
+        "ok": true,
+        "failures": []
+      },
+      "linear": {
+        "ok": false,
+        "failures": [
+          {
+            "start": 0,
+            "dir": -1,
+            "reason": "no_closure"
+          },
+          {
+            "start": 5,
+            "dir": 1,
+            "reason": "no_closure"
+          }
+        ]
+      },
+      "reverse_circular": {
+        "ok": true,
+        "missing": []
+      },
+      "paper_signal": "S1: lettore decide stop dopo m se 'frase completa' — ambigua su carta senza segnale. S2/S3: lunghezza fissata riconoscibile (passi/parita) — eseguibile analogicamente se istruita."
+    },
+    "implication": "Chiusura 'solo quando la frase e completa' senza segnale cartaceo non e eseguibile dal solo libro; richiede regola analogica esplicita oppure accettazione di stop basato su giudizio del lettore (fuori contratto)."
+  }
+}

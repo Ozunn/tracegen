@@ -1,0 +1,27 @@
+{
+  "gf_exe": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_lingua\\gf\\core\\gf.exe",
+  "gf_exists": true,
+  "rgl_exists": true,
+  "pgf_pip": "FAILED: missing gu/mem.h without C runtime from package",
+  "note": "GF shell via stdin; .gfs non supportato in questa build Windows",
+  "mini_session": {
+    "returncode": 0,
+    "stdout": "il tempo cura ferite\n\nPred (DetCN the_Det time_N) (Compl heal_V2 (UseN wound_N))\n\nThe parser failed at token 2: \"ogni\"\nPred (DetCN the_Det silence_N) (Compl teach_V2 (UseN truth_N))\n\n",
+    "stderr": ""
+  },
+  "checks": {
+    "linearize_ok": true,
+    "parse_good_ok": true,
+    "parse_bad_rejected": true
+  },
+  "langita_gfo": [
+    "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_lingua\\gf\\rgl\\gf-rgl-20260403\\alltenses\\LangIta.gfo"
+  ],
+  "rgl_probe": {
+    "mode": "batch",
+    "returncode": 0,
+    "stdout_tail": "",
+    "stderr_tail": "",
+    "note": "LangIta.gfo presente; RGL usata come libreria, non come parser Tracegen"
+  }
+}

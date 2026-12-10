@@ -1,0 +1,53 @@
+{
+  "EXECUTION_SUCCESS": true,
+  "PROPERTY_PASS": true,
+  "failed_properties": [],
+  "runs": [
+    {
+      "script": "build_italian_library_d01f.py",
+      "rc": 0,
+      "seconds": 0.221,
+      "stderr_tail": "",
+      "EXECUTION_SUCCESS": true
+    },
+    {
+      "script": "Tracegen_core/run_ingestion_spike.py",
+      "rc": 0,
+      "seconds": 3.348,
+      "stderr_tail": "",
+      "EXECUTION_SUCCESS": true
+    },
+    {
+      "script": "Tracegen_core/test_ingestion.py",
+      "rc": 0,
+      "seconds": 2.197,
+      "stderr_tail": "",
+      "EXECUTION_SUCCESS": true
+    },
+    {
+      "script": "build_review_italian_library.py",
+      "rc": 0,
+      "seconds": 0.142,
+      "stderr_tail": "",
+      "EXECUTION_SUCCESS": true
+    },
+    {
+      "script": "Tracegen_core/proof_offline_independence.py",
+      "rc": 0,
+      "seconds": 0.081,
+      "stderr_tail": "",
+      "EXECUTION_SUCCESS": true
+    }
+  ],
+  "n_italian_library": 690,
+  "n_ingested": 690,
+  "props": {
+    "italian_library_nonempty": true,
+    "ingested_nonempty": true,
+    "no_fixtures_in_corpus": true,
+    "dual_run_match": true,
+    "ingestion_tests": true,
+    "offline_no_llm": true
+  },
+  "note": "D01-F Italian-only authentic sources; no translation pipeline"
+}

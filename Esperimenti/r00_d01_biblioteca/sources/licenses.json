@@ -1,0 +1,44 @@
+{
+  "verified_on": "2026-12-10",
+  "licenses": [
+    {
+      "license_id": "CC-BY-SA-4.0",
+      "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.it",
+      "legal": "https://creativecommons.org/licenses/by-sa/4.0/legalcode",
+      "scope": "Testi contribuiti su progetti Wikimedia, salvo diversa indicazione di pagina",
+      "evidence": [
+        "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+        "https://it.wikisource.org/wiki/Wikisource:Copyright"
+      ],
+      "obligations": ["attribution", "share_alike", "indicate_changes"],
+      "commercial_use": true,
+      "note": "L'opera di Leopardi (1837) e in pubblico dominio. La licenza CC BY-SA 4.0 copre la trascrizione/edizione wiki, non 'rivitalizza' il PD dell'autore. Verifica 2026-12-10 sulle policy Wikimedia; non e una 'CC BY-SA tipica' generica."
+    },
+    {
+      "license_id": "PD-author",
+      "name": "Pubblico dominio dell'autore (Italia, termine 70 anni post mortem)",
+      "scope": "Testo originale Leopardi / Guicciardini / Giusti 1853 come opere",
+      "commercial_use": true,
+      "note": "Non copre automaticamente trascrizioni, traduzioni moderne o banche dati."
+    },
+    {
+      "license_id": "CC0-1.0",
+      "name": "Creative Commons Zero 1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "scope": "Sottoinsieme frasi Tatoeba marcate CC0",
+      "evidence": ["https://tatoeba.org/it/downloads", "https://en.wiki.tatoeba.org/articles/show/cc0-contributions"],
+      "commercial_use": true,
+      "note": "Etichetta comunitaria 'proverb' non prova autenticita storica."
+    },
+    {
+      "license_id": "CC-BY-2.0-FR",
+      "name": "Creative Commons Attribution 2.0 France",
+      "url": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "scope": "Export generale Tatoeba (non solo CC0)",
+      "evidence": ["https://tatoeba.org/en/terms_of_use"],
+      "commercial_use": true,
+      "note": "Richiede attribuzione. Preferire CC0 quando possibile."
+    }
+  ]
+}

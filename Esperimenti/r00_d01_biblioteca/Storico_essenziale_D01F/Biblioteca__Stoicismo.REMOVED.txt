@@ -1,0 +1,2 @@
+removed:Biblioteca/Stoicismo
+bytes:415357

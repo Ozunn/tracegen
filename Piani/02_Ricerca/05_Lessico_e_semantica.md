@@ -1,0 +1,15 @@
+# Lessico italiano e semantica controllata
+
+## Pipeline
+Import versionato delle fonti ammissibili S02–S07 e S09 (S08 esclusa dal flusso produttivo), normalizzazione Unicode NFC, confronto forme casefold per duplicati (mantenere accenti distintivi), lemmi e analisi morfologiche multiple. Non usare regex ASCII per definire parola. Definire in R00 apostrofi, parole con trattino, clitici, elisioni, maiuscole e segni: una unità ortografica stampata e selezionabile; token del parser non è la stessa cosa. Escludere numeri, parole multiword e forme problematiche finché non approvate. Ogni forma conserva la provenienza e la licenza.
+
+Schema candidato: word_id stabile, surface, lemma_id, pos, mood, person, tense, gender, number, valency_frame_ids, sense_ids, semantic_type_ids, autonomy, register, frequency, risk_flags, source_refs, license, review_status, version. Le letture ambigue devono essere marcate; non assegnare un'unica analisi per comodità. Ogni uso in una classe grammaticale lega un senso e una forma. La classe semantica deve avere un test e esempi positivi/negativi. Usare tassonomia compatta di azioni, emozioni, tempo, crescita, relazioni, limiti, percezione ecc. senza confondere tema con compatibilità.
+
+## Lavoro editoriale sulle classi
+Per i verbi distinguere assoluti, transitivi con uso assoluto attestato, riflessivi, reciproci, pronominali, impersonali e con complementi obbligatori. Verificare la persona e la modalità, il senso attivato e le restrizioni di selezione. Le parole ambigue sono ammesse solo quando il senso risultante è accettabile in tutti i contesti autorizzati o il contesto disambigua in modo dimostrabile. Marcare termini offensivi, prescrizioni pericolose, formulazioni fatalistiche, conflitti tra imperativi, cliché e tautologie. Non escludere parole solo perché rare, se leggibili e letterariamente efficaci.
+
+## Dati e misura
+Fixture originale stratificata (proposta 300–500 forme, incluse ambigue, rare, accenti, clitici e falsi amici); etichette di specifica verificabili e test indipendenti dei conflitti; train/dev/held-out per lemma e famiglie, niente contaminazione. Misurare precisione/recall delle caratteristiche e della compatibilità, copertura, tempo e memoria, errori per categoria. Usare risorse morfologiche come candidati, non come etichette infallibili. Conservare licenze e modifiche, non distribuire corpora non autorizzati. Mai importare aforismi protetti come corpus da stampare.
+
+## Estensione v0.2
+Ampliare categorie, non solo infiniti/imperativi: nomi, aggettivi, pronomi, articoli, connettivi, preposizioni, avverbi e verbi coniugati. Ammettere forme funzionali se tutte le chiusure e partenze sono dimostrate. La biblioteca concettuale (14) fornisce frame, relazioni, polarità, ruoli e realizzazioni candidate; mappare per senso, non semplice sinonimia. Sostituire la doppia annotazione della produzione con fixture di specifica e regole deterministiche indipendenti: conflitti e ambiguità non risolti automaticamente sono UNKNOWN. Nessun modello IA obbligatorio o giudice umano.

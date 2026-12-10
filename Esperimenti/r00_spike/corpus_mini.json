@@ -1,0 +1,61 @@
+{
+  "note": "Corpus sperimentale originale R00. Non certificato. Non stampabile.",
+  "F_pair_symmetric": {
+    "description": "Coppie N-V-N simmetriche: soggetto e oggetto scambiabili.",
+    "pages": [
+      {"id": 0, "words": [{"surface": "sogni", "pos": "N", "num": "pl", "sem": "abstract"}, {"surface": "speranze", "pos": "N", "num": "pl", "sem": "abstract"}]},
+      {"id": 1, "words": [{"surface": "alimentano", "pos": "V", "num": "pl", "frame": "SUPPORT"}, {"surface": "nutrono", "pos": "V", "num": "pl", "frame": "SUPPORT"}]},
+      {"id": 2, "words": [{"surface": "coraggio", "pos": "N", "num": "sg", "sem": "abstract"}, {"surface": "desideri", "pos": "N", "num": "pl", "sem": "abstract"}]}
+    ],
+    "valid_patterns": [["N", "V", "N"]],
+    "agreement": "subject_verb_number",
+    "semantic_ok": [["abstract", "SUPPORT", "abstract"]],
+    "K_circular": [3],
+    "K_linear": [3]
+  },
+  "F_rich_asymmetric": {
+    "description": "Frasi ricche non simmetriche: articolo-nome-verbo-avverbio.",
+    "pages": [
+      {"id": 0, "words": [{"surface": "la", "pos": "DET", "gen": "f", "num": "sg"}, {"surface": "il", "pos": "DET", "gen": "m", "num": "sg"}]},
+      {"id": 1, "words": [{"surface": "pazienza", "pos": "N", "gen": "f", "num": "sg", "sem": "virtue"}, {"surface": "silenzio", "pos": "N", "gen": "m", "num": "sg", "sem": "state"}]},
+      {"id": 2, "words": [{"surface": "insegna", "pos": "V", "num": "sg", "frame": "TEACH"}, {"surface": "rivela", "pos": "V", "num": "sg", "frame": "REVEAL"}]},
+      {"id": 3, "words": [{"surface": "lentamente", "pos": "ADV"}, {"surface": "profondamente", "pos": "ADV"}]}
+    ],
+    "valid_patterns": [["DET", "N", "V", "ADV"]],
+    "agreement": "det_noun_gender_number_and_noun_verb_number",
+    "semantic_ok": [["virtue", "TEACH"], ["state", "REVEAL"], ["virtue", "REVEAL"], ["state", "TEACH"]],
+    "K_circular": [4],
+    "K_linear": [4]
+  },
+  "F_deadend_demo": {
+    "description": "Lineare con chiusura solo a fine libro: partenza centrale crea vicolo cieco se K richiede 4.",
+    "pages": [
+      {"id": 0, "words": [{"surface": "ogni", "pos": "DET"}, {"surface": "alcuna", "pos": "DET"}]},
+      {"id": 1, "words": [{"surface": "scelta", "pos": "N"}, {"surface": "traccia", "pos": "N"}]},
+      {"id": 2, "words": [{"surface": "apre", "pos": "V"}, {"surface": "chiude", "pos": "V"}]},
+      {"id": 3, "words": [{"surface": "strade", "pos": "N"}, {"surface": "porte", "pos": "N"}]}
+    ],
+    "valid_patterns": [["DET", "N", "V", "N"]],
+    "K_linear_fixed": [4],
+    "K_circular": [4]
+  },
+  "F_local_vs_global": {
+    "description": "Coppie locali OK ma tripla globale FAIL (accordo o semantica).",
+    "pages": [
+      {"id": 0, "words": [{"surface": "tempo", "pos": "N", "num": "sg", "sem": "time"}, {"surface": "giorni", "pos": "N", "num": "pl", "sem": "time"}]},
+      {"id": 1, "words": [{"surface": "cura", "pos": "V", "num": "sg", "frame": "HEAL"}, {"surface": "curano", "pos": "V", "num": "pl", "frame": "HEAL"}]},
+      {"id": 2, "words": [{"surface": "ferite", "pos": "N", "num": "pl", "sem": "harm"}, {"surface": "memorie", "pos": "N", "num": "pl", "sem": "mind"}]}
+    ],
+    "pairwise_allowed": [["N", "V"], ["V", "N"]],
+    "global_patterns": [["N", "V", "N"]],
+    "require_number_chain": true,
+    "K": [2, 3]
+  },
+  "negatives": [
+    {"id": "NEG_single_word", "words": ["oggi"], "expect": "FAIL_G0", "why": "una parola non chiude"},
+    {"id": "NEG_hinge", "words": ["significa"], "expect": "FAIL_G1", "why": "cerniera isolata non e frase"},
+    {"id": "NEG_agreement", "words": ["sogni", "alimenta", "speranze"], "expect": "FAIL_G1", "why": "plurale + verbo singolare"},
+    {"id": "NEG_semantics", "words": ["ferite", "curano", "tempo"], "expect": "FAIL_G2", "why": "ruoli invertiti rispetto al frame HEAL"},
+    {"id": "NEG_order", "words": ["lentamente", "insegna", "pazienza", "la"], "expect": "FAIL_G1", "why": "pattern ADV V N DET non ammesso"}
+  ]
+}

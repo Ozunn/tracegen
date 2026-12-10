@@ -1,0 +1,16 @@
+{
+  "n_input": 690,
+  "n_output": 690,
+  "gates": {
+    "ACCEPT_CANDIDATE": 640,
+    "QUARANTINE_DUPLICATE": 6,
+    "QUARANTINE_LANGUAGE": 8,
+    "QUARANTINE_RIGHTS": 36
+  },
+  "dual_run_full_canonical_match": true,
+  "canonical_sha256": "767ccd89decc3eed2c19674140416b0349d77d385cdd399444967ec60739c5d0",
+  "seconds": 2.84,
+  "offline": true,
+  "llm_runtime": false,
+  "fixtures_in_corpus": false
+}

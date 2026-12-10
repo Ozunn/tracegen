@@ -1,0 +1,998 @@
+{
+  "DEVELOPMENT": {
+    "tp": 4,
+    "tn": 4,
+    "fp": 0,
+    "fn": 0,
+    "unknown": 2,
+    "ood_handled": 0,
+    "n": 10,
+    "detail": [
+      {
+        "id": "D01",
+        "text": "Il tempo cura le ferite.",
+        "label": "PASS",
+        "set": "DEVELOPMENT",
+        "got": "PASS",
+        "detail": {
+          "text": "Il tempo cura le ferite.",
+          "status": "PASS",
+          "has_verb": true,
+          "has_finite_verb": true,
+          "language_status": "ITALIAN_COMPATIBLE",
+          "unknown_tokens": [],
+          "partial_tokens": [],
+          "ambiguous_tokens": [
+            "cura",
+            "le",
+            "ferite"
+          ],
+          "det_noun": {
+            "ok": true,
+            "issues": []
+          },
+          "illegal": {
+            "ok": true,
+            "issues": []
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      },
+      {
+        "id": "D02",
+        "text": "La memoria custodisce ricordi.",
+        "label": "PASS",
+        "set": "DEVELOPMENT",
+        "got": "PASS",
+        "detail": {
+          "text": "La memoria custodisce ricordi.",
+          "status": "PASS",
+          "has_verb": true,
+          "has_finite_verb": true,
+          "language_status": "ITALIAN_COMPATIBLE",
+          "unknown_tokens": [],
+          "partial_tokens": [],
+          "ambiguous_tokens": [
+            "La",
+            "ricordi"
+          ],
+          "det_noun": {
+            "ok": true,
+            "issues": []
+          },
+          "illegal": {
+            "ok": true,
+            "issues": []
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      },
+      {
+        "id": "D03",
+        "text": "I sogni aprono nuove strade.",
+        "label": "PASS",
+        "set": "DEVELOPMENT",
+        "got": "PASS",
+        "detail": {
+          "text": "I sogni aprono nuove strade.",
+          "status": "PASS",
+          "has_verb": true,
+          "has_finite_verb": true,
+          "language_status": "LANGUAGE_UNKNOWN",
+          "unknown_tokens": [],
+          "partial_tokens": [],
+          "ambiguous_tokens": [
+            "sogni"
+          ],
+          "det_noun": {
+            "ok": true,
+            "issues": []
+          },
+          "illegal": {
+            "ok": true,
+            "issues": []
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      },
+      {
+        "id": "D04",
+        "text": "il tempo silenzio",
+        "label": "FAIL",
+        "set": "DEVELOPMENT",
+        "got": "FAIL",
+        "detail": {
+          "text": "il tempo silenzio",
+          "status": "FAIL",
+          "has_verb": true,
+          "has_finite_verb": true,
+          "language_status": "ITALIAN_COMPATIBLE",
+          "unknown_tokens": [],
+          "partial_tokens": [],
+          "ambiguous_tokens": [
+            "silenzio"
+          ],
+          "det_noun": {
+            "ok": true,
+            "issues": []
+          },
+          "illegal": {
+            "ok": false,
+            "issues": [
+              "NO_VERB"
+            ]
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      },
+      {
+        "id": "D05",
+        "text": "la un",
+        "label": "FAIL",
+        "set": "DEVELOPMENT",
+        "got": "FAIL",
+        "detail": {
+          "text": "la un",
+          "status": "FAIL",
+          "has_verb": false,
+          "has_finite_verb": false,
+          "language_status": "ITALIAN_COMPATIBLE",
+          "unknown_tokens": [],
+          "partial_tokens": [],
+          "ambiguous_tokens": [
+            "la"
+          ],
+          "det_noun": {
+            "ok": false,
+            "issues": [
+              {
+                "type": "DET_DET",
+                "span": [
+                  "la",
+                  "un"
+                ]
+              }
+            ]
+          },
+          "illegal": {
+            "ok": false,
+            "issues": [
+              "DET_DET_STACK"
+            ]
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      },
+      {
+        "id": "D06",
+        "text": "il tempo curiamo ferite",
+        "label": "FAIL",
+        "set": "DEVELOPMENT",
+        "got": "FAIL",
+        "detail": {
+          "text": "il tempo curiamo ferite",
+          "status": "FAIL",
+          "has_verb": true,
+          "has_finite_verb": true,
+          "language_status": "ITALIAN_COMPATIBLE",
+          "unknown_tokens": [],
+          "partial_tokens": [],
+          "ambiguous_tokens": [
+            "curiamo",
+            "ferite"
+          ],
+          "det_noun": {
+            "ok": true,
+            "issues": []
+          },
+          "illegal": {
+            "ok": false,
+            "issues": [
+              "SUBJ_VERB_PERSON"
+            ]
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      },
+      {
+        "id": "D07",
+        "text": "i sogni cura ferite",
+        "label": "FAIL",
+        "set": "DEVELOPMENT",
+        "got": "FAIL",
+        "detail": {
+          "text": "i sogni cura ferite",
+          "status": "FAIL",
+          "has_verb": true,
+          "has_finite_verb": true,
+          "language_status": "ITALIAN_COMPATIBLE",
+          "unknown_tokens": [],
+          "partial_tokens": [],
+          "ambiguous_tokens": [
+            "sogni",
+            "cura",
+            "ferite"
+          ],
+          "det_noun": {
+            "ok": true,
+            "issues": []
+          },
+          "illegal": {
+            "ok": false,
+            "issues": [
+              "SUBJ_VERB_NUM"
+            ]
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      },
+      {
+        "id": "D08",
+        "text": "nell'acqua del presente",
+        "label": "UNKNOWN",
+        "set": "DEVELOPMENT",
+        "note": "NP articolata; senza clausola finita",
+        "got": "UNKNOWN",
+        "detail": {
+          "text": "nell'acqua del presente",
+          "status": "UNKNOWN",
+          "has_verb": true,
+          "has_finite_verb": true,
+          "language_status": "ITALIAN_COMPATIBLE",
+          "unknown_tokens": [],
+          "partial_tokens": [
+            "nell'acqua"
+          ],
+          "ambiguous_tokens": [
+            "del",
+            "presente"
+          ],
+          "det_noun": {
+            "ok": true,
+            "issues": []
+          },
+          "illegal": {
+            "ok": true,
+            "issues": []
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      },
+      {
+        "id": "D09",
+        "text": "ascoltarci nel silenzio",
+        "label": "UNKNOWN",
+        "set": "DEVELOPMENT",
+        "note": "infinito+clitico; dominio G1 incompleto",
+        "got": "UNKNOWN",
+        "detail": {
+          "text": "ascoltarci nel silenzio",
+          "status": "UNKNOWN",
+          "has_verb": true,
+          "has_finite_verb": true,
+          "language_status": "ITALIAN_COMPATIBLE",
+          "unknown_tokens": [],
+          "partial_tokens": [],
+          "ambiguous_tokens": [
+            "silenzio"
+          ],
+          "det_noun": {
+            "ok": true,
+            "issues": []
+          },
+          "illegal": {
+            "ok": true,
+            "issues": []
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      },
+      {
+        "id": "D10",
+        "text": "Non tutto ciò che perdiamo ci appartiene.",
+        "label": "PASS",
+        "set": "DEVELOPMENT",
+        "got": "PASS",
+        "detail": {
+          "text": "Non tutto ciò che perdiamo ci appartiene.",
+          "status": "PASS",
+          "has_verb": true,
+          "has_finite_verb": true,
+          "language_status": "ITALIAN_COMPATIBLE",
+          "unknown_tokens": [],
+          "partial_tokens": [],
+          "ambiguous_tokens": [
+            "tutto",
+            "che",
+            "perdiamo",
+            "ci"
+          ],
+          "det_noun": {
+            "ok": true,
+            "issues": []
+          },
+          "illegal": {
+            "ok": true,
+            "issues": []
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      }
+    ]
+  },
+  "VALIDATION": {
+    "tp": 4,
+    "tn": 3,
+    "fp": 0,
+    "fn": 0,
+    "unknown": 0,
+    "ood_handled": 3,
+    "n": 10,
+    "detail": [
+      {
+        "id": "V01",
+        "text": "ogni distanza nasce",
+        "label": "PASS",
+        "set": "VALIDATION",
+        "got": "PASS",
+        "detail": {
+          "text": "ogni distanza nasce",
+          "status": "PASS",
+          "has_verb": true,
+          "has_finite_verb": true,
+          "language_status": "ITALIAN_COMPATIBLE",
+          "unknown_tokens": [],
+          "partial_tokens": [],
+          "ambiguous_tokens": [
+            "ogni"
+          ],
+          "det_noun": {
+            "ok": true,
+            "issues": []
+          },
+          "illegal": {
+            "ok": true,
+            "issues": []
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      },
+      {
+        "id": "V02",
+        "text": "il silenzio cambia",
+        "label": "PASS",
+        "set": "VALIDATION",
+        "got": "PASS",
+        "detail": {
+          "text": "il silenzio cambia",
+          "status": "PASS",
+          "has_verb": true,
+          "has_finite_verb": true,
+          "language_status": "ITALIAN_COMPATIBLE",
+          "unknown_tokens": [],
+          "partial_tokens": [],
+          "ambiguous_tokens": [
+            "silenzio",
+            "cambia"
+          ],
+          "det_noun": {
+            "ok": true,
+            "issues": []
+          },
+          "illegal": {
+            "ok": true,
+            "issues": []
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      },
+      {
+        "id": "V03",
+        "text": "il ogni silenzio insegna",
+        "label": "FAIL",
+        "set": "VALIDATION",
+        "got": "FAIL",
+        "detail": {
+          "text": "il ogni silenzio insegna",
+          "status": "FAIL",
+          "has_verb": true,
+          "has_finite_verb": true,
+          "language_status": "ITALIAN_COMPATIBLE",
+          "unknown_tokens": [],
+          "partial_tokens": [],
+          "ambiguous_tokens": [
+            "ogni",
+            "silenzio",
+            "insegna"
+          ],
+          "det_noun": {
+            "ok": true,
+            "issues": []
+          },
+          "illegal": {
+            "ok": false,
+            "issues": [
+              "DET_QUANT_STACK"
+            ]
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      },
+      {
+        "id": "V04",
+        "text": "il ogni ferite cura",
+        "label": "FAIL",
+        "set": "VALIDATION",
+        "got": "FAIL",
+        "detail": {
+          "text": "il ogni ferite cura",
+          "status": "FAIL",
+          "has_verb": true,
+          "has_finite_verb": true,
+          "language_status": "ITALIAN_COMPATIBLE",
+          "unknown_tokens": [],
+          "partial_tokens": [],
+          "ambiguous_tokens": [
+            "ogni",
+            "ferite",
+            "cura"
+          ],
+          "det_noun": {
+            "ok": true,
+            "issues": []
+          },
+          "illegal": {
+            "ok": false,
+            "issues": [
+              "DET_QUANT_STACK",
+              "DET_NOUN_NUMBER"
+            ]
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      },
+      {
+        "id": "V05",
+        "text": "il tempo cura ogni",
+        "label": "FAIL",
+        "set": "VALIDATION",
+        "got": "FAIL",
+        "detail": {
+          "text": "il tempo cura ogni",
+          "status": "FAIL",
+          "has_verb": true,
+          "has_finite_verb": true,
+          "language_status": "ITALIAN_COMPATIBLE",
+          "unknown_tokens": [],
+          "partial_tokens": [],
+          "ambiguous_tokens": [
+            "cura",
+            "ogni"
+          ],
+          "det_noun": {
+            "ok": true,
+            "issues": []
+          },
+          "illegal": {
+            "ok": false,
+            "issues": [
+              "TRAILING_QUANT"
+            ]
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      },
+      {
+        "id": "V06",
+        "text": "La calma es una forma de fuerza.",
+        "label": "OUT_OF_DOMAIN",
+        "set": "VALIDATION",
+        "got": "UNKNOWN",
+        "match_ood": true,
+        "detail": {
+          "text": "La calma es una forma de fuerza.",
+          "status": "UNKNOWN",
+          "has_verb": true,
+          "has_finite_verb": true,
+          "language_status": "NON_ITALIAN",
+          "unknown_tokens": [
+            "es",
+            "fuerza"
+          ],
+          "partial_tokens": [],
+          "ambiguous_tokens": [
+            "La",
+            "calma",
+            "una",
+            "forma",
+            "de"
+          ],
+          "det_noun": {
+            "ok": true,
+            "issues": []
+          },
+          "illegal": {
+            "ok": true,
+            "issues": []
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      },
+      {
+        "id": "V07",
+        "text": "Je suis là.",
+        "label": "OUT_OF_DOMAIN",
+        "set": "VALIDATION",
+        "got": "UNKNOWN",
+        "match_ood": true,
+        "detail": {
+          "text": "Je suis là.",
+          "status": "UNKNOWN",
+          "has_verb": false,
+          "has_finite_verb": false,
+          "language_status": "NON_ITALIAN",
+          "unknown_tokens": [
+            "Je",
+            "suis"
+          ],
+          "partial_tokens": [],
+          "ambiguous_tokens": [],
+          "det_noun": {
+            "ok": true,
+            "issues": []
+          },
+          "illegal": {
+            "ok": true,
+            "issues": []
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      },
+      {
+        "id": "V08",
+        "text": "La pace nasce dentro di noi. Ελληνικά",
+        "label": "OUT_OF_DOMAIN",
+        "set": "VALIDATION",
+        "got": "UNKNOWN",
+        "match_ood": true,
+        "detail": {
+          "text": "La pace nasce dentro di noi. Ελληνικά",
+          "status": "UNKNOWN",
+          "has_verb": true,
+          "has_finite_verb": true,
+          "language_status": "MIXED_LANGUAGE",
+          "unknown_tokens": [
+            "Ε",
+            "λ",
+            "λ",
+            "η",
+            "ν",
+            "ι",
+            "κ",
+            "ά"
+          ],
+          "partial_tokens": [],
+          "ambiguous_tokens": [
+            "La",
+            "dentro",
+            "noi"
+          ],
+          "det_noun": {
+            "ok": true,
+            "issues": []
+          },
+          "illegal": {
+            "ok": true,
+            "issues": []
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      },
+      {
+        "id": "V09",
+        "text": "Quando cambia il nostro sguardo, cambia anche ciò che vediamo.",
+        "label": "PASS",
+        "set": "VALIDATION",
+        "got": "PASS",
+        "detail": {
+          "text": "Quando cambia il nostro sguardo, cambia anche ciò che vediamo.",
+          "status": "PASS",
+          "has_verb": true,
+          "has_finite_verb": true,
+          "language_status": "ITALIAN_COMPATIBLE",
+          "unknown_tokens": [],
+          "partial_tokens": [],
+          "ambiguous_tokens": [
+            "cambia",
+            "nostro",
+            "cambia",
+            "che",
+            "vediamo"
+          ],
+          "det_noun": {
+            "ok": true,
+            "issues": []
+          },
+          "illegal": {
+            "ok": true,
+            "issues": []
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      },
+      {
+        "id": "V10",
+        "text": "Possiamo attraversare una paura senza smettere di averne.",
+        "label": "PASS",
+        "set": "VALIDATION",
+        "got": "PASS",
+        "detail": {
+          "text": "Possiamo attraversare una paura senza smettere di averne.",
+          "status": "PASS",
+          "has_verb": true,
+          "has_finite_verb": true,
+          "language_status": "ITALIAN_COMPATIBLE",
+          "unknown_tokens": [],
+          "partial_tokens": [],
+          "ambiguous_tokens": [
+            "Possiamo",
+            "una",
+            "senza",
+            "averne"
+          ],
+          "det_noun": {
+            "ok": true,
+            "issues": []
+          },
+          "illegal": {
+            "ok": true,
+            "issues": []
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      }
+    ]
+  },
+  "HELD_OUT": {
+    "tp": 4,
+    "tn": 4,
+    "fp": 0,
+    "fn": 0,
+    "unknown": 0,
+    "ood_handled": 2,
+    "n": 10,
+    "detail": [
+      {
+        "id": "H01",
+        "text": "La quiete non richiede che il mondo smetta di muoversi.",
+        "label": "PASS",
+        "set": "HELD_OUT",
+        "got": "PASS",
+        "detail": {
+          "text": "La quiete non richiede che il mondo smetta di muoversi.",
+          "status": "PASS",
+          "has_verb": true,
+          "has_finite_verb": true,
+          "language_status": "ITALIAN_COMPATIBLE",
+          "unknown_tokens": [],
+          "partial_tokens": [],
+          "ambiguous_tokens": [
+            "La",
+            "quiete",
+            "che",
+            "mondo",
+            "smetta"
+          ],
+          "det_noun": {
+            "ok": true,
+            "issues": []
+          },
+          "illegal": {
+            "ok": true,
+            "issues": []
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      },
+      {
+        "id": "H02",
+        "text": "Talvolta ciò che difendiamo è proprio ciò che ci imprigiona.",
+        "label": "PASS",
+        "set": "HELD_OUT",
+        "got": "PASS",
+        "detail": {
+          "text": "Talvolta ciò che difendiamo è proprio ciò che ci imprigiona.",
+          "status": "PASS",
+          "has_verb": true,
+          "has_finite_verb": true,
+          "language_status": "ITALIAN_COMPATIBLE",
+          "unknown_tokens": [],
+          "partial_tokens": [],
+          "ambiguous_tokens": [
+            "che",
+            "difendiamo",
+            "è",
+            "proprio",
+            "che",
+            "ci",
+            "imprigiona"
+          ],
+          "det_noun": {
+            "ok": true,
+            "issues": []
+          },
+          "illegal": {
+            "ok": true,
+            "issues": []
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      },
+      {
+        "id": "H03",
+        "text": "Anche il silenzio cambia quando impariamo ad ascoltarlo.",
+        "label": "PASS",
+        "set": "HELD_OUT",
+        "got": "PASS",
+        "detail": {
+          "text": "Anche il silenzio cambia quando impariamo ad ascoltarlo.",
+          "status": "PASS",
+          "has_verb": true,
+          "has_finite_verb": true,
+          "language_status": "ITALIAN_COMPATIBLE",
+          "unknown_tokens": [],
+          "partial_tokens": [],
+          "ambiguous_tokens": [
+            "silenzio",
+            "cambia",
+            "impariamo"
+          ],
+          "det_noun": {
+            "ok": true,
+            "issues": []
+          },
+          "illegal": {
+            "ok": true,
+            "issues": []
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      },
+      {
+        "id": "H04",
+        "text": "Se ascoltiamo il silenzio, possiamo riconoscere le nostre domande.",
+        "label": "PASS",
+        "set": "HELD_OUT",
+        "got": "PASS",
+        "detail": {
+          "text": "Se ascoltiamo il silenzio, possiamo riconoscere le nostre domande.",
+          "status": "PASS",
+          "has_verb": true,
+          "has_finite_verb": true,
+          "language_status": "ITALIAN_COMPATIBLE",
+          "unknown_tokens": [],
+          "partial_tokens": [],
+          "ambiguous_tokens": [
+            "Se",
+            "ascoltiamo",
+            "silenzio",
+            "possiamo",
+            "le",
+            "nostre"
+          ],
+          "det_noun": {
+            "ok": true,
+            "issues": []
+          },
+          "illegal": {
+            "ok": true,
+            "issues": []
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      },
+      {
+        "id": "H05",
+        "text": "il ogni tempo cura",
+        "label": "FAIL",
+        "set": "HELD_OUT",
+        "got": "FAIL",
+        "detail": {
+          "text": "il ogni tempo cura",
+          "status": "FAIL",
+          "has_verb": true,
+          "has_finite_verb": true,
+          "language_status": "ITALIAN_COMPATIBLE",
+          "unknown_tokens": [],
+          "partial_tokens": [],
+          "ambiguous_tokens": [
+            "ogni",
+            "cura"
+          ],
+          "det_noun": {
+            "ok": true,
+            "issues": []
+          },
+          "illegal": {
+            "ok": false,
+            "issues": [
+              "DET_QUANT_STACK"
+            ]
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      },
+      {
+        "id": "H06",
+        "text": "Il memoria custodisce ricordi.",
+        "label": "FAIL",
+        "set": "HELD_OUT",
+        "got": "FAIL",
+        "detail": {
+          "text": "Il memoria custodisce ricordi.",
+          "status": "FAIL",
+          "has_verb": true,
+          "has_finite_verb": true,
+          "language_status": "ITALIAN_COMPATIBLE",
+          "unknown_tokens": [],
+          "partial_tokens": [],
+          "ambiguous_tokens": [
+            "ricordi"
+          ],
+          "det_noun": {
+            "ok": false,
+            "issues": [
+              {
+                "type": "DET_NOUN_GENDER",
+                "span": [
+                  "Il",
+                  "memoria"
+                ]
+              }
+            ]
+          },
+          "illegal": {
+            "ok": false,
+            "issues": [
+              "DET_NOUN_GENDER"
+            ]
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      },
+      {
+        "id": "H07",
+        "text": "I sogni apre nuove strade.",
+        "label": "FAIL",
+        "set": "HELD_OUT",
+        "got": "FAIL",
+        "detail": {
+          "text": "I sogni apre nuove strade.",
+          "status": "FAIL",
+          "has_verb": true,
+          "has_finite_verb": true,
+          "language_status": "LANGUAGE_UNKNOWN",
+          "unknown_tokens": [],
+          "partial_tokens": [],
+          "ambiguous_tokens": [
+            "sogni"
+          ],
+          "det_noun": {
+            "ok": true,
+            "issues": []
+          },
+          "illegal": {
+            "ok": false,
+            "issues": [
+              "SUBJ_VERB_NUM"
+            ]
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      },
+      {
+        "id": "H08",
+        "text": "il tempo cura insegna",
+        "label": "FAIL",
+        "set": "HELD_OUT",
+        "got": "FAIL",
+        "detail": {
+          "text": "il tempo cura insegna",
+          "status": "FAIL",
+          "has_verb": true,
+          "has_finite_verb": true,
+          "language_status": "ITALIAN_COMPATIBLE",
+          "unknown_tokens": [],
+          "partial_tokens": [],
+          "ambiguous_tokens": [
+            "cura",
+            "insegna"
+          ],
+          "det_noun": {
+            "ok": true,
+            "issues": []
+          },
+          "illegal": {
+            "ok": false,
+            "issues": [
+              "VERB_VERB_STACK"
+            ]
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      },
+      {
+        "id": "H09",
+        "text": "La pace nasce within the heart.",
+        "label": "OUT_OF_DOMAIN",
+        "set": "HELD_OUT",
+        "got": "UNKNOWN",
+        "match_ood": true,
+        "detail": {
+          "text": "La pace nasce within the heart.",
+          "status": "UNKNOWN",
+          "has_verb": true,
+          "has_finite_verb": true,
+          "language_status": "MIXED_LANGUAGE",
+          "unknown_tokens": [
+            "within",
+            "heart"
+          ],
+          "partial_tokens": [],
+          "ambiguous_tokens": [
+            "La"
+          ],
+          "det_noun": {
+            "ok": true,
+            "issues": []
+          },
+          "illegal": {
+            "ok": true,
+            "issues": []
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      },
+      {
+        "id": "H10",
+        "text": "La pace nasce dentro di noi. שלום עולם",
+        "label": "OUT_OF_DOMAIN",
+        "set": "HELD_OUT",
+        "got": "UNKNOWN",
+        "match_ood": true,
+        "detail": {
+          "text": "La pace nasce dentro di noi. שלום עולם",
+          "status": "UNKNOWN",
+          "has_verb": true,
+          "has_finite_verb": true,
+          "language_status": "MIXED_LANGUAGE",
+          "unknown_tokens": [
+            "ש",
+            "ל",
+            "ו",
+            "ם",
+            "ע",
+            "ו",
+            "ל",
+            "ם"
+          ],
+          "partial_tokens": [],
+          "ambiguous_tokens": [
+            "La",
+            "dentro",
+            "noi"
+          ],
+          "det_noun": {
+            "ok": true,
+            "issues": []
+          },
+          "illegal": {
+            "ok": true,
+            "issues": []
+          },
+          "independence_note": "G1 feature-check Morph-it + pattern strutturali + language_check; GF usato separatamente per generazione/parsing nel dominio lessicale controllato. Non e' un round-trip unico."
+        }
+      }
+    ]
+  }
+}
