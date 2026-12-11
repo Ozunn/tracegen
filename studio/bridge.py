@@ -298,13 +298,24 @@ class StudioBridge(QObject):
         return self._json_out(SP.list_split_panels(query))
 
     @Slot(int, int, int, int, int, int, int, result=str)
-    def updateMix(self, n_pages: int, density: int, verb: int, adv: int, adj: int, noun: int, balance: int) -> str:
-        r = MX.update_mix(
-            n_pages=n_pages, density=density, verb_bias=verb, adv_bias=adv,
-            adj_bias=adj, noun_bias=noun, family_balance=balance,
+    def updateMix(
+        self, n_pages: int, density: int, verb: int, adv: int, adj: int, noun: int, balance: int
+    ) -> str:
+        # commit su disco + dataChanged
+        return self._json_out(
+            BOP.mix_update(n_pages, density, verb, adv, adj, noun, balance, persist=True),
+            notify=True,
         )
-        r["feasibility"] = MX.preview_feasibility()
-        return self._emit_json(r)
+
+    @Slot(int, int, int, int, int, int, int, result=str)
+    def previewMix(
+        self, n_pages: int, density: int, verb: int, adv: int, adj: int, noun: int, balance: int
+    ) -> str:
+        # anteprima RAM: no save, no dataChanged (cursori fluidi)
+        return self._json_out(
+            BOP.mix_update(n_pages, density, verb, adv, adj, noun, balance, persist=False),
+            notify=False,
+        )
 
     @Slot(result=str)
     def feasibility(self) -> str:
@@ -343,10 +354,11 @@ class StudioBridge(QObject):
     @Slot(result=str)
     def currentMix(self) -> str:
         proj = load_project()
+        mix = MX.effective_mix(proj)
         return self._json_out(
             {
                 "ok": True,
-                "mix": proj.get("mix") or {},
+                "mix": mix,
                 "snapshot_id": proj.get("snapshot_id"),
                 "feasibility": MX.preview_feasibility(),
             }

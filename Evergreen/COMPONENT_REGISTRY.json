@@ -1399,6 +1399,42 @@
       "missing_work": ""
     },
     {
+      "component_id": "mix_slider_live_preview",
+      "description": "Mix cursori: anteprima RAM senza save/dataChanged; commit al rilascio",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "studio/services/mix_service.py",
+        "studio/bridge.py",
+        "studio/qml/stations/MixPage.qml",
+        "studio/qml/components/CompactMixControl.qml"
+      ],
+      "paths_existing": [
+        "studio/services/mix_service.py",
+        "studio/bridge.py",
+        "studio/qml/stations/MixPage.qml",
+        "studio/qml/components/CompactMixControl.qml"
+      ],
+      "outcome": "preview avg ~9ms su project 1MB; commit ~49ms; no dataChanged in drag",
+      "roadmap_ref": "S035",
+      "version": "035",
+      "dependencies": [
+        "editorial_studio_qml",
+        "pipeline_mix"
+      ],
+      "quantities": {
+        "preview_avg_ms_real": 9.08,
+        "commit_avg_ms_real": 49.09
+      },
+      "data_origin": "035",
+      "licenses": "progetto",
+      "tests": [
+        "studio.tests.test_mix_slider_latency"
+      ],
+      "last_test": "2026-12-11",
+      "limits": "feasibility ancora sync su UI thread; commit debounce 120ms",
+      "missing_work": ""
+    },
+    {
       "component_id": "studio_lucide_icons",
       "description": "Lucide SVG icons ISC for Editorial Studio",
       "state": "IMPLEMENTED",

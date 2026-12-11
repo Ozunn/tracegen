@@ -22,15 +22,39 @@ Item {
         return Math.max(100, Math.min(400, Math.round(Number(d) || 4) * 50))
     }
 
-    function pushMix() {
+    function mixArgs() {
         page.engineDensity = densFromWords(wordsSlider.value)
-        last = JSON.parse(bridge.updateMix(
+        return [
             pagesSlider.value, page.engineDensity,
             verbSlider.value, advSlider.value, adjSlider.value, nounSlider.value,
             balSlider.value
-        ))
-        feas = last.feasibility || JSON.parse(bridge.feasibility())
+        ]
+    }
+
+    function pushMixPreview() {
+        // durante il drag: solo RAM, niente save/dataChanged
+        var a = mixArgs()
+        last = JSON.parse(bridge.previewMix(a[0], a[1], a[2], a[3], a[4], a[5], a[6]))
+        feas = last.feasibility || {}
         refreshKdpHint()
+        commitTimer.restart()
+    }
+
+    function pushMixCommit() {
+        commitTimer.stop()
+        var a = mixArgs()
+        last = JSON.parse(bridge.updateMix(a[0], a[1], a[2], a[3], a[4], a[5], a[6]))
+        feas = last.feasibility || {}
+        refreshKdpHint()
+    }
+
+    function pushMix() { pushMixCommit() }
+
+    Timer {
+        id: commitTimer
+        interval: 120
+        repeat: false
+        onTriggered: pushMixCommit()
     }
 
     function refreshKdpHint() {
@@ -115,7 +139,7 @@ Item {
             }
         }
         Text {
-            text: "Muovendo un cursore si ricalcola la fattibilita'. I pesi lessicali sono indipendenti (non si sottraggono a vicenda)."
+            text: "Durante lo scorrimento l'anteprima e' istantanea; il salvataggio avviene al rilascio. I pesi lessicali sono indipendenti."
             color: Theme.textDim
             wrapMode: Text.WordWrap
             Layout.fillWidth: true
@@ -181,19 +205,22 @@ Item {
                         id: pagesSlider
                         label: "Pagine"; from: 4; to: 200; value: 100; stepSize: 4
                         Layout.fillWidth: true
-                        onUserMoved: { pushMix(); refreshKdpHint() }
+                        onUserMoved: pushMixPreview()
+                        onUserCommitted: pushMixCommit()
                     }
                     CompactMixControl {
                         id: wordsSlider
                         label: "Parole/pag"; from: 100; to: 400; value: 250; stepSize: 10
                         Layout.fillWidth: true
-                        onUserMoved: pushMix()
+                        onUserMoved: pushMixPreview()
+                        onUserCommitted: pushMixCommit()
                     }
                     CompactMixControl {
                         id: balSlider
                         label: "Bilancio A/B"; from: 0; to: 100; value: 50; stepSize: 5
                         Layout.fillWidth: true
-                        onUserMoved: pushMix()
+                        onUserMoved: pushMixPreview()
+                        onUserCommitted: pushMixCommit()
                     }
                     Text {
                         Layout.fillWidth: true
@@ -224,25 +251,29 @@ Item {
                         id: verbSlider
                         label: "Verbi"; from: 0; to: 100; value: 25
                         Layout.fillWidth: true
-                        onUserMoved: pushMix()
+                        onUserMoved: pushMixPreview()
+                        onUserCommitted: pushMixCommit()
                     }
                     CompactMixControl {
                         id: advSlider
                         label: "Avverbi"; from: 0; to: 100; value: 25
                         Layout.fillWidth: true
-                        onUserMoved: pushMix()
+                        onUserMoved: pushMixPreview()
+                        onUserCommitted: pushMixCommit()
                     }
                     CompactMixControl {
                         id: adjSlider
                         label: "Aggettivi"; from: 0; to: 100; value: 25
                         Layout.fillWidth: true
-                        onUserMoved: pushMix()
+                        onUserMoved: pushMixPreview()
+                        onUserCommitted: pushMixCommit()
                     }
                     CompactMixControl {
                         id: nounSlider
                         label: "Sostantivi"; from: 0; to: 100; value: 25
                         Layout.fillWidth: true
-                        onUserMoved: pushMix()
+                        onUserMoved: pushMixPreview()
+                        onUserCommitted: pushMixCommit()
                     }
                     Text {
                         text: "Pesi indipendenti sul pool eleggibile (non inventano forme; non si azzerano a vicenda)."

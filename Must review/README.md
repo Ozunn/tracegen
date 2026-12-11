@@ -1,9 +1,12 @@
-# Must Review ufficiale — 035 REV.C
+# Must Review ufficiale — 035 GUI Screens GPT (REVD)
 
-- ZIP: `MustReview_035_EditorialStudio_20261211_171310_REVC.zip`
-- SHA256: `2ADD94D14C40385C017F29440F36DDB1B7CE6ACADE47B695ADAAC09D511B0905`
-- File regolari nello ZIP: 64
-- Fase: Editorial Studio 035 REV.C
-- Baseline CURRENT: `902C7218B73784F3A70BFF8392DB76DB35257FE33FE59D68CD7FCA5C016D9A1F`
-- Stato dichiarato: gate tecnico empirico; R00/S02 PARTIAL; no LOCK; no S03; no CERTIFIED_BOOK
-- Apertura: estrarre ZIP; leggere `00_LEGGIMI.md` poi `01`/`02`/`03`; eseguire `replay/RUN.txt`
+- ZIP: `MustReview_035_GUI_Screens_GPT_20261211_201805_REVD.zip`
+- SHA256: `A6281BBA9E1A5B205ACDE17DD63EF35A596554DA34404BC943169A9D61BEA666`
+- File regolari nello ZIP: 21
+- Fase: Editorial Studio 035 — pacchetto screenshot stazioni + fix Mix cursori (preview RAM)
+- Contenuto: 7 stazioni + blacklist + Impostazioni (+ extra Alias/Spezza/Mix)
+- Baseline: working tree post Mix live-preview / Spezza 2-colonne
+- Stato: evidenze VISUAL; no LOCK; no CERTIFIED_BOOK
+- Apertura: estrarre ZIP; leggere `00_LEGGIMI.md` poi `01`/`02`/`03`; cartella `evidence/screens/`
+
+Nota: il ZIP precedente REVC non e' piu' il pacchetto ufficiale corrente.

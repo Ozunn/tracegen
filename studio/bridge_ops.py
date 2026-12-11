@@ -117,3 +117,28 @@ def import_all_validated() -> dict[str, Any]:
 
 def dumps(payload: dict[str, Any]) -> str:
     return json.dumps(payload, ensure_ascii=False)
+
+
+def mix_update(
+    n_pages: int,
+    density: int,
+    verb: int,
+    adv: int,
+    adj: int,
+    noun: int,
+    balance: int,
+    *,
+    persist: bool,
+) -> dict[str, Any]:
+    from studio.services import mix_service as MX
+
+    return MX.update_mix(
+        n_pages=n_pages,
+        density=density,
+        verb_bias=verb,
+        adv_bias=adv,
+        adj_bias=adj,
+        noun_bias=noun,
+        family_balance=balance,
+        persist=persist,
+    )

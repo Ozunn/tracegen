@@ -1,10 +1,11 @@
 # COMPONENT REGISTRY — Tracegen
 
-Aggiornato: 2026-12-11 (wrap anteprime + BL overlay + alias lock).
+Aggiornato: 2026-12-11 (Mix cursori istantanei preview/commit).
 
 | id | stato | esito |
 |---|---|---|
 | `editorial_studio_qml` | **IMPLEMENTED** | 7 stazioni Vocab-first; KDP Mix; Libro dark+zoom |
+| `mix_slider_live_preview` | **TESTED_IN_DOMAIN** | preview RAM no save/dataChanged; commit al rilascio |
 | `preview_wordwrap` | **TESTED_IN_DOMAIN** | ScrollView contentWidth + WordWrap Vocab/Lib/Alias |
 | `blacklist_drawer_overlay` | **TESTED_IN_DOMAIN** | BlacklistDrawer a comparsa (non fissa) |
 | `alias_lock_pencil` | **TESTED_IN_DOMAIN** | lucchetto skip-regen + matita edit + msg bozze |

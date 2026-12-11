@@ -12,11 +12,18 @@ Item {
     property bool showSpin: true
 
     signal userMoved()
+    signal userCommitted()
 
     implicitHeight: 40
     Layout.fillWidth: true
     Layout.preferredHeight: 40
     Layout.minimumWidth: 280
+
+    function bump(delta) {
+        mix.value = Math.max(mix.from, Math.min(mix.to, mix.value + delta))
+        root.userMoved()
+        root.userCommitted()
+    }
 
     Text {
         id: cap
@@ -42,10 +49,7 @@ Item {
             implicitWidth: 28
             implicitHeight: 28
             iconSize: 14
-            onClicked: {
-                mix.value = Math.max(mix.from, mix.value - Math.max(1, mix.stepSize || 1))
-                root.userMoved()
-            }
+            onClicked: root.bump(-(Math.max(1, mix.stepSize || 1)))
         }
         Rectangle {
             width: 48
@@ -68,6 +72,7 @@ Item {
                     if (isNaN(nv)) return
                     mix.value = Math.max(mix.from, Math.min(mix.to, nv))
                     root.userMoved()
+                    root.userCommitted()
                 }
             }
         }
@@ -77,10 +82,7 @@ Item {
             implicitWidth: 28
             implicitHeight: 28
             iconSize: 14
-            onClicked: {
-                mix.value = Math.min(mix.to, mix.value + Math.max(1, mix.stepSize || 1))
-                root.userMoved()
-            }
+            onClicked: root.bump(Math.max(1, mix.stepSize || 1))
         }
     }
 
@@ -93,5 +95,6 @@ Item {
         anchors.verticalCenter: parent.verticalCenter
         height: 28
         onMoved: root.userMoved()
+        onReleased: root.userCommitted()
     }
 }

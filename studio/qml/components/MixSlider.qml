@@ -37,7 +37,6 @@ Slider {
             width: parent.width * control.fillRatio
             radius: 3
             color: Theme.text
-            Behavior on width { NumberAnimation { duration: Theme.motion; easing.type: Easing.OutCubic } }
         }
     }
 
