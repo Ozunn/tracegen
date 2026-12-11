@@ -7,8 +7,10 @@ Item {
     id: page
     property var bridge
     property var meta: ({})
-
-    ListModel { id: rowModel; dynamicRoles: true }
+    property var phrases: []
+    property var forms: []
+    property int nPhrases: 0
+    property int nForms: 0
 
     function persist() {
         if (!bridge) return
@@ -16,31 +18,23 @@ Item {
             split: {
                 only_approved: onlyAppr.checked,
                 experimental: expDraft.checked,
-                role: roleBox.currentText,
                 query: search.text
             }
         }))
     }
 
     function refresh() {
-        rowModel.clear()
-        if (!bridge) return
-        var role = roleBox.currentText === "Tutti" ? "" : roleBox.currentText
-        var raw = JSON.parse(bridge.listTokens(role, search.text))
-        var rs = raw.rows || []
-        for (var i = 0; i < rs.length; i++) {
-            var r = rs[i]
-            var lemmas = r.lemmas || []
-            rowModel.append({
-                "form": r.form || "",
-                "role": r.role || "UNKNOWN",
-                "lemmas": lemmas.join ? lemmas.join(", ") : "",
-                "ambiguous": !!r.ambiguous,
-                "unknown_morph": !!r.unknown_morph,
-                "alias_status": r.alias_status || "",
-                "original": r.original || ""
-            })
-        }
+        if (!bridge) { phrases = []; forms = []; return }
+        var raw = JSON.parse(bridge.listSplitPanels(search.text))
+        phrases = raw.phrases || []
+        forms = raw.forms || []
+        nPhrases = raw.n_phrases || phrases.length
+        nForms = raw.n_forms || forms.length
+    }
+
+    function toggleBl(form, isBlack) {
+        bridge.setVocabList(form, isBlack ? "clear_black" : "blacklist")
+        refresh()
     }
 
     ColumnLayout {
@@ -61,8 +55,7 @@ Item {
                 checked: false
                 onCheckedChanged: persist()
                 contentItem: Text {
-                    text: onlyAppr.text
-                    color: Theme.text
+                    text: onlyAppr.text; color: Theme.text
                     leftPadding: onlyAppr.indicator.width + 8
                     verticalAlignment: Text.AlignVCenter
                 }
@@ -74,8 +67,7 @@ Item {
                 enabled: onlyAppr.checked
                 onCheckedChanged: persist()
                 contentItem: Text {
-                    text: expDraft.text
-                    color: Theme.textDim
+                    text: expDraft.text; color: Theme.textDim
                     leftPadding: expDraft.indicator.width + 8
                     verticalAlignment: Text.AlignVCenter
                 }
@@ -86,8 +78,7 @@ Item {
                 primary: true
                 onClicked: {
                     meta = JSON.parse(bridge.rebuildTokensMode(onlyAppr.checked, expDraft.checked))
-                    refresh()
-                    persist()
+                    refresh(); persist()
                 }
             }
             IconButton {
@@ -97,87 +88,161 @@ Item {
             }
         }
         Text {
-            text: "Solo approvati esclude le BOZZA. Contesto + Morph-it (non certificazione). Liste in Vocabolario."
+            text: "Sinistra = frasi alias spezzate. Destra = parole uniche A–Z (stesso pool del libro). Icona ban = blacklist (come in Vocabolario)."
             color: Theme.textDim
             wrapMode: Text.WordWrap
             Layout.fillWidth: true
             font.pixelSize: 12
         }
-        RowLayout {
-            ComboBox {
-                id: roleBox
-                model: ["Tutti", "VERB", "ADV", "ADJ", "NOUN", "FUNC", "UNKNOWN"]
-                onActivated: { refresh(); persist() }
-                background: Rectangle {
-                    radius: Theme.radius
-                    color: Theme.input
-                    border.color: Theme.border
-                }
-                contentItem: Text {
-                    text: roleBox.displayText
-                    color: Theme.text
-                    verticalAlignment: Text.AlignVCenter
-                    leftPadding: 10
-                }
-            }
-            DarkField {
-                id: search
-                placeholderText: "Filtra forma…"
-                Layout.fillWidth: true
-                onTextChanged: { refresh(); persist() }
-            }
+        DarkField {
+            id: search
+            placeholderText: "Filtra frase o forma…"
+            Layout.fillWidth: true
+            onTextChanged: { refresh(); persist() }
         }
-        Rectangle {
+        SplitView {
             Layout.fillWidth: true
             Layout.fillHeight: true
-            color: Theme.surface
-            radius: Theme.radius
-            border.color: Theme.border
-            ListView {
-                anchors.fill: parent
-                anchors.margins: 8
-                clip: true
-                model: rowModel
-                delegate: Rectangle {
-                    width: ListView.view.width
-                    height: 52
-                    color: index % 2 ? Theme.elevated : "transparent"
-                    RowLayout {
-                        anchors.fill: parent
-                        anchors.margins: 8
-                        Text { text: model.form; color: Theme.text; font.bold: true; Layout.preferredWidth: 120 }
-                        Text {
-                            text: model.role
-                            color: model.role === "UNKNOWN" ? Theme.warn : Theme.accent
-                            Layout.preferredWidth: 80
+            orientation: Qt.Horizontal
+            handle: Rectangle { implicitWidth: 4; color: Theme.border }
+
+            Rectangle {
+                SplitView.preferredWidth: parent.width * 0.55
+                SplitView.minimumWidth: 280
+                color: Theme.surface
+                radius: Theme.radius
+                border.color: Theme.border
+                ColumnLayout {
+                    anchors.fill: parent
+                    anchors.margins: 8
+                    spacing: 6
+                    Text {
+                        text: "Frasi spezzate (" + page.nPhrases + ")"
+                        color: Theme.accent
+                        font.pixelSize: 12
+                        font.bold: true
+                    }
+                    ListView {
+                        Layout.fillWidth: true
+                        Layout.fillHeight: true
+                        clip: true
+                        model: page.phrases
+                        delegate: Rectangle {
+                            required property var modelData
+                            required property int index
+                            width: ListView.view.width
+                            height: col.implicitHeight + 16
+                            color: index % 2 ? Theme.elevated : "transparent"
+                            radius: 6
+                            Column {
+                                id: col
+                                anchors.left: parent.left
+                                anchors.right: parent.right
+                                anchors.verticalCenter: parent.verticalCenter
+                                anchors.margins: 8
+                                spacing: 4
+                                Text {
+                                    width: parent.width
+                                    text: "#" + (modelData.n || "?") + "  " + (modelData.alias || "")
+                                    color: Theme.text
+                                    wrapMode: Text.WordWrap
+                                    font.pixelSize: 13
+                                }
+                                Text {
+                                    width: parent.width
+                                    text: modelData.tokens_line || ""
+                                    color: Theme.textDim
+                                    wrapMode: Text.WordWrap
+                                    font.pixelSize: 12
+                                    font.family: Theme.serifFont
+                                }
+                            }
                         }
                         Text {
-                            text: model.lemmas
+                            anchors.centerIn: parent
+                            visible: page.phrases.length === 0
+                            text: "Nessuna frase. Premi Spezza alias."
                             color: Theme.textDim
-                            elide: Text.ElideRight
-                            Layout.fillWidth: true
-                        }
-                        Text {
-                            text: model.ambiguous ? "ambigua" : (model.unknown_morph ? "no morph" : model.alias_status)
-                            color: Theme.textDim
-                            font.pixelSize: 11
                         }
                     }
                 }
-                Text {
-                    anchors.centerIn: parent
-                    visible: rowModel.count === 0
-                    text: "Nessun token. Esegui Spezza alias."
-                    color: Theme.textDim
+            }
+
+            Rectangle {
+                SplitView.fillWidth: true
+                SplitView.minimumWidth: 220
+                color: Theme.panel
+                radius: Theme.radius
+                border.color: Theme.border
+                ColumnLayout {
+                    anchors.fill: parent
+                    anchors.margins: 8
+                    spacing: 6
+                    Text {
+                        text: "Parole libro A–Z (" + page.nForms + ")"
+                        color: Theme.accent
+                        font.pixelSize: 12
+                        font.bold: true
+                    }
+                    ListView {
+                        Layout.fillWidth: true
+                        Layout.fillHeight: true
+                        clip: true
+                        model: page.forms
+                        delegate: Rectangle {
+                            required property var modelData
+                            required property int index
+                            width: ListView.view.width
+                            height: 44
+                            color: index % 2 ? Theme.elevated : "transparent"
+                            radius: 6
+                            RowLayout {
+                                anchors.fill: parent
+                                anchors.margins: 8
+                                spacing: 6
+                                Text {
+                                    text: modelData.form
+                                    color: Theme.text
+                                    font.pixelSize: 14
+                                    Layout.fillWidth: true
+                                    elide: Text.ElideRight
+                                }
+                                StatusChip { label: modelData.role || "?"; tone: "neutral" }
+                                Text {
+                                    text: "×" + (modelData.count || 1)
+                                    color: Theme.textDim
+                                    font.pixelSize: 11
+                                }
+                                IconButton {
+                                    iconName: "ban"
+                                    iconSize: 15
+                                    tip: modelData.blacklisted ? "Togli dalla blacklist" : "Metti in blacklist"
+                                    danger: !!modelData.blacklisted
+                                    primary: !!modelData.blacklisted
+                                    implicitWidth: 28; implicitHeight: 28
+                                    onClicked: page.toggleBl(modelData.form, !!modelData.blacklisted)
+                                }
+                            }
+                        }
+                        Text {
+                            anchors.centerIn: parent
+                            visible: page.forms.length === 0
+                            text: "Nessuna parola."
+                            color: Theme.textDim
+                        }
+                    }
                 }
             }
         }
         Text {
             text: meta.n_tokens
-                  ? (meta.n_tokens + " token · ambigue " + meta.ambiguous + " · modo " + (meta.mode || ""))
-                  : (rowModel.count + " token in elenco")
+                  ? (meta.n_tokens + " token · ambigue " + meta.ambiguous + " · modo " + (meta.mode || "")
+                     + (meta.skipped_blacklist ? (" · BL skip " + meta.skipped_blacklist) : ""))
+                  : (page.nForms + " forme · " + page.nPhrases + " frasi")
             color: Theme.textDim
             font.pixelSize: 11
+            wrapMode: Text.WordWrap
+            Layout.fillWidth: true
         }
     }
     Connections {

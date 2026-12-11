@@ -2,7 +2,7 @@ import QtQuick
 import QtQuick.Controls
 import QtQuick.Layouts
 
-RowLayout {
+Item {
     id: root
     property alias label: cap.text
     property alias from: mix.from
@@ -10,35 +10,38 @@ RowLayout {
     property alias value: mix.value
     property alias stepSize: mix.stepSize
     property string unit: ""
-    property int trackWidth: 100
     property bool showSpin: true
 
     signal userMoved()
 
-    spacing: 6
+    // Altezza fissa; larghezza = parent (fill)
+    implicitHeight: 36
+    Layout.fillWidth: true
+    Layout.preferredHeight: 36
 
     Text {
         id: cap
+        anchors.left: parent.left
+        anchors.verticalCenter: parent.verticalCenter
+        width: 92
         color: Theme.textDim
         font.pixelSize: 12
         font.family: Theme.uiFont
-        Layout.preferredWidth: 84
         elide: Text.ElideRight
-        verticalAlignment: Text.AlignVCenter
     }
 
-    MixSlider {
-        id: mix
-        Layout.preferredWidth: root.trackWidth
-        onMoved: root.userMoved()
-    }
-
-    RowLayout {
-        visible: root.showSpin
+    Row {
+        id: spin
+        anchors.right: parent.right
+        anchors.verticalCenter: parent.verticalCenter
         spacing: 2
+        visible: root.showSpin
         IconButton {
             iconName: "minus"
             tip: "Diminuisci"
+            implicitWidth: 28
+            implicitHeight: 28
+            iconSize: 14
             onClicked: {
                 var nv = Math.max(mix.from, mix.value - Math.max(1, mix.stepSize || 1))
                 mix.value = nv
@@ -46,8 +49,8 @@ RowLayout {
             }
         }
         Rectangle {
-            Layout.preferredWidth: 44
-            Layout.preferredHeight: 28
+            width: 48
+            height: 28
             radius: 6
             color: Theme.input
             border.color: Theme.border
@@ -72,6 +75,9 @@ RowLayout {
         IconButton {
             iconName: "plus"
             tip: "Aumenta"
+            implicitWidth: 28
+            implicitHeight: 28
+            iconSize: 14
             onClicked: {
                 var nv = Math.min(mix.to, mix.value + Math.max(1, mix.stepSize || 1))
                 mix.value = nv
@@ -80,20 +86,14 @@ RowLayout {
         }
     }
 
-    Rectangle {
-        visible: !root.showSpin
-        Layout.preferredWidth: 40
-        Layout.preferredHeight: 26
-        radius: 6
-        color: Theme.panel
-        border.color: Theme.border
-        Text {
-            anchors.centerIn: parent
-            text: unit !== "" ? (Math.round(mix.value) + unit) : String(Math.round(mix.value))
-            color: Theme.text
-            font.pixelSize: 12
-            font.family: Theme.uiFont
-        }
+    MixSlider {
+        id: mix
+        anchors.left: cap.right
+        anchors.leftMargin: 8
+        anchors.right: spin.left
+        anchors.rightMargin: 8
+        anchors.verticalCenter: parent.verticalCenter
+        height: 28
+        onMoved: root.userMoved()
     }
-
 }

@@ -150,8 +150,40 @@ Item {
                             color: Theme.textDim
                             font.pixelSize: 13
                             text: "L'icona divieto (ban) e' un interruttore: rossa/attiva = parola esclusa; "
-                                  + "neutra = ammessa. Un secondo clic inverte lo stato. "
-                                  + "La maniglia verticale sul bordo destro apre/chiude il pannello gruppi."
+                                  + "neutra = ammessa. Vale in Vocabolario e in Spezza (colonna A–Z). "
+                                  + "La maniglia a destra in Vocabolario apre i gruppi."
+                        }
+                    }
+                }
+
+                Rectangle {
+                    Layout.fillWidth: true
+                    implicitHeight: mixCol.implicitHeight + 28
+                    radius: Theme.radius
+                    color: Theme.panel
+                    border.color: Theme.border
+                    ColumnLayout {
+                        id: mixCol
+                        anchors.fill: parent
+                        anchors.margins: 14
+                        spacing: 8
+                        Text {
+                            text: "Mix: densita' e bilancio A/B"
+                            color: Theme.text
+                            font.pixelSize: 16
+                            font.bold: true
+                        }
+                        Text {
+                            Layout.fillWidth: true
+                            wrapMode: Text.WordWrap
+                            color: Theme.textDim
+                            font.pixelSize: 13
+                            text: "• Parole/pag = obiettivo tipografico (100–400). Internamente diventa "
+                                  + "«forme per pagina» del motore simbolico (1–8).\n"
+                                  + "• Bilancio A/B = quota pagine della famiglia simbolica A rispetto a B "
+                                  + "(0 solo B, 100 solo A). Le pagine devono stare a multipli di 4.\n"
+                                  + "• Verbi/Avverbi/Aggettivi/Sostantivi = pesi indipendenti: muoverne uno "
+                                  + "non azzera gli altri; aggiorna pero' la fattibilita'."
                         }
                     }
                 }

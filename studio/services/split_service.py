@@ -160,3 +160,60 @@ def list_tokens(role: str = "", query: str = "") -> list[dict[str, Any]]:
     if q:
         rows = [t for t in rows if q in (t.get("form") or "").lower()]
     return rows
+
+
+def list_split_panels(query: str = "") -> dict[str, Any]:
+    """Due pannelli Spezza: frasi spezzate + forme uniche A-Z (con flag blacklist)."""
+    proj = load_project()
+    vocab = proj.get("vocabulary") if isinstance(proj.get("vocabulary"), dict) else {}
+    bl = {str(x).lower() for x in (vocab.get("blacklist") or [])}
+    q = (query or "").lower().strip()
+    tokens = list(proj.get("tokens") or [])
+    phrases: dict[str, dict[str, Any]] = {}
+    forms: dict[str, dict[str, Any]] = {}
+    for t in tokens:
+        form = str(t.get("form") or "")
+        fk = form.lower()
+        if not fk:
+            continue
+        if q and q not in fk and q not in str(t.get("alias") or "").lower():
+            continue
+        pid = str(t.get("phrase_id") or "")
+        if pid not in phrases:
+            phrases[pid] = {
+                "id": pid,
+                "n": t.get("n_phrase"),
+                "alias": t.get("alias") or "",
+                "original": t.get("original") or "",
+                "alias_status": t.get("alias_status") or "",
+                "tokens": [],
+            }
+        phrases[pid]["tokens"].append(
+            {"form": form, "role": t.get("role") or "?", "pos": t.get("pos")}
+        )
+        card = forms.get(fk)
+        if card is None:
+            forms[fk] = {
+                "form": form,
+                "role": t.get("role") or "?",
+                "count": 1,
+                "blacklisted": fk in bl,
+            }
+        else:
+            card["count"] = int(card.get("count") or 0) + 1
+    phrase_rows = sorted(
+        phrases.values(),
+        key=lambda r: int(r.get("n") or 0),
+    )
+    for pr in phrase_rows:
+        pr["tokens"] = sorted(pr["tokens"], key=lambda x: int(x.get("pos") or 0))
+        pr["tokens_line"] = " · ".join(x["form"] for x in pr["tokens"])
+    form_rows = sorted(forms.values(), key=lambda r: (r.get("form") or "").lower())
+    return {
+        "ok": True,
+        "phrases": phrase_rows,
+        "forms": form_rows,
+        "n_phrases": len(phrase_rows),
+        "n_forms": len(form_rows),
+        "blacklist_n": len(bl),
+    }

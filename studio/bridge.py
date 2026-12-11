@@ -293,6 +293,10 @@ class StudioBridge(QObject):
     def listTokens(self, role: str, query: str) -> str:
         return self._json_out({"ok": True, "rows": SP.list_tokens(role, query)})
 
+    @Slot(str, result=str)
+    def listSplitPanels(self, query: str) -> str:
+        return self._json_out(SP.list_split_panels(query))
+
     @Slot(int, int, int, int, int, int, int, result=str)
     def updateMix(self, n_pages: int, density: int, verb: int, adv: int, adj: int, noun: int, balance: int) -> str:
         r = MX.update_mix(

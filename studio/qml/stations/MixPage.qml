@@ -11,10 +11,21 @@ Item {
     property var kdpPresets: []
     property string kdpPresetId: "kdp_6x9"
     property string kdpHint: ""
+    property int engineDensity: 4
+
+    // Parole/pagina (obiettivo tipografico) → densita' motore 1..8
+    function densFromWords(w) {
+        var n = Math.round(Number(w) || 200)
+        return Math.max(1, Math.min(8, Math.round(n / 50)))
+    }
+    function wordsFromDens(d) {
+        return Math.max(100, Math.min(400, Math.round(Number(d) || 4) * 50))
+    }
 
     function pushMix() {
+        page.engineDensity = densFromWords(wordsSlider.value)
         last = JSON.parse(bridge.updateMix(
-            pagesSlider.value, densSlider.value,
+            pagesSlider.value, page.engineDensity,
             verbSlider.value, advSlider.value, adjSlider.value, nounSlider.value,
             balSlider.value
         ))
@@ -30,8 +41,9 @@ Item {
                 var m = b.margins_in || {}
                 kdpHint = (b.label || page.kdpPresetId)
                     + " · fuori " + (m.outside || "?") + "\" · gutter "
-                    + (m.gutter || "?") + "\" · ~"
+                    + (m.gutter || "?") + "\" · capacita' tipografica ~"
                     + (b.words_per_page_est || "?") + " parole/pag"
+                    + " · motore forme/pag " + page.engineDensity
             } else {
                 kdpHint = b.reason || "preset non valido"
             }
@@ -61,15 +73,15 @@ Item {
     function applyAlternative(alt) {
         if (!alt) return
         if (alt.n_pages !== undefined) pagesSlider.value = alt.n_pages
-        if (alt.density !== undefined) densSlider.value = alt.density
+        if (alt.density !== undefined) wordsSlider.value = wordsFromDens(alt.density)
         if (alt.family_balance !== undefined) balSlider.value = alt.family_balance
         pushMix()
     }
 
     ColumnLayout {
         anchors.fill: parent
-        anchors.margins: 20
-        spacing: 12
+        anchors.margins: 16
+        spacing: 10
         RowLayout {
             Text {
                 text: "Composizione"
@@ -103,50 +115,38 @@ Item {
             }
         }
         Text {
-            text: "Richiesto vs ottenibile. Formato tipografico = solo preset Amazon KDP (menu a tendina)."
+            text: "Muovendo un cursore si ricalcola la fattibilita'. I pesi lessicali sono indipendenti (non si sottraggono a vicenda)."
             color: Theme.textDim
             wrapMode: Text.WordWrap
             Layout.fillWidth: true
+            font.pixelSize: 12
         }
 
         Rectangle {
             Layout.fillWidth: true
-            Layout.preferredHeight: 72
+            Layout.preferredHeight: 64
             color: Theme.surface
             radius: Theme.radius
             border.color: Theme.border
             RowLayout {
                 anchors.fill: parent
-                anchors.margins: 12
-                spacing: 12
-                Text {
-                    text: "Formato KDP"
-                    color: Theme.accent
-                    font.pixelSize: 13
-                    font.bold: true
-                }
+                anchors.margins: 10
+                spacing: 10
+                Text { text: "Formato KDP"; color: Theme.accent; font.pixelSize: 13; font.bold: true }
                 ComboBox {
                     id: kdpBox
-                    Layout.preferredWidth: 280
+                    Layout.preferredWidth: 260
                     model: []
                     onActivated: {
                         if (currentIndex < 0 || currentIndex >= page.kdpPresets.length) return
                         page.kdpPresetId = page.kdpPresets[currentIndex].id
                         bridge.setKdpPreset(page.kdpPresetId)
-                        refreshKdpHint()
-                        pushMix()
+                        refreshKdpHint(); pushMix()
                     }
-                    background: Rectangle {
-                        radius: Theme.radius
-                        color: Theme.input
-                        border.color: Theme.border
-                    }
+                    background: Rectangle { radius: Theme.radius; color: Theme.input; border.color: Theme.border }
                     contentItem: Text {
-                        text: kdpBox.displayText
-                        color: Theme.text
-                        verticalAlignment: Text.AlignVCenter
-                        leftPadding: 10
-                        elide: Text.ElideRight
+                        text: kdpBox.displayText; color: Theme.text
+                        verticalAlignment: Text.AlignVCenter; leftPadding: 10; elide: Text.ElideRight
                     }
                 }
                 Text {
@@ -161,11 +161,55 @@ Item {
 
         RowLayout {
             Layout.fillWidth: true
-            spacing: 14
+            Layout.fillHeight: true
+            spacing: 12
             Rectangle {
                 Layout.fillWidth: true
+                Layout.fillHeight: true
                 Layout.preferredWidth: 1
-                Layout.minimumHeight: 220
+                color: Theme.surface
+                radius: Theme.radius
+                border.color: Theme.border
+                ColumnLayout {
+                    anchors.fill: parent
+                    anchors.margins: 12
+                    spacing: 10
+                    Text { text: "Scala libro"; color: Theme.accent; font.pixelSize: 13; font.bold: true }
+                    CompactMixControl {
+                        id: pagesSlider
+                        label: "Pagine"; from: 4; to: 200; value: 100; stepSize: 4
+                        Layout.fillWidth: true
+                        onUserMoved: { pushMix(); refreshKdpHint() }
+                    }
+                    CompactMixControl {
+                        id: wordsSlider
+                        label: "Parole/pag"; from: 100; to: 400; value: 250; stepSize: 10
+                        Layout.fillWidth: true
+                        onUserMoved: pushMix()
+                    }
+                    CompactMixControl {
+                        id: balSlider
+                        label: "Bilancio A/B"; from: 0; to: 100; value: 50; stepSize: 5
+                        Layout.fillWidth: true
+                        onUserMoved: pushMix()
+                    }
+                    Text {
+                        Layout.fillWidth: true
+                        wrapMode: Text.WordWrap
+                        color: Theme.textDim
+                        font.pixelSize: 11
+                        text: "Parole/pag = obiettivo tipografico (mappato a forme motore "
+                              + page.engineDensity + "/8). "
+                              + "Bilancio A/B: quanto del libro usa la famiglia simbolica A rispetto a B "
+                              + "(0 = solo B, 100 = solo A, 50 = meta' e meta'; pagine a multipli di 4)."
+                    }
+                    Item { Layout.fillHeight: true }
+                }
+            }
+            Rectangle {
+                Layout.fillWidth: true
+                Layout.fillHeight: true
+                Layout.preferredWidth: 1
                 color: Theme.surface
                 radius: Theme.radius
                 border.color: Theme.border
@@ -173,73 +217,33 @@ Item {
                     anchors.fill: parent
                     anchors.margins: 12
                     spacing: 8
-                    Text { text: "Scala libro"; color: Theme.accent; font.pixelSize: 13; font.bold: true }
-                    CompactMixControl {
-                        id: pagesSlider
-                        label: "Pagine"; from: 4; to: 200; value: 8; stepSize: 1
-                        Layout.fillWidth: true
-                        onUserMoved: { pushMix(); refreshKdpHint() }
-                    }
-                    CompactMixControl {
-                        id: densSlider
-                        label: "Densita'"; from: 1; to: 8; value: 2; stepSize: 1
-                        Layout.fillWidth: true
-                        onUserMoved: pushMix()
-                    }
-                    CompactMixControl {
-                        id: balSlider
-                        label: "Bilancio A/B"; from: 0; to: 100; value: 50
-                        Layout.fillWidth: true
-                        onUserMoved: pushMix()
-                    }
-                    Text {
-                        text: "0 = solo B · 100 = solo A · 50 = misto · max 200 pagine"
-                        color: Theme.textDim
-                        font.pixelSize: 11
-                    }
-                    Item { Layout.fillHeight: true }
-                }
-            }
-            Rectangle {
-                Layout.fillWidth: true
-                Layout.preferredWidth: 1
-                Layout.minimumHeight: 220
-                color: Theme.surface
-                radius: Theme.radius
-                border.color: Theme.border
-                ColumnLayout {
-                    anchors.fill: parent
-                    anchors.margins: 12
-                    spacing: 6
                     Text { text: "Preferenze lessicali"; color: Theme.accent; font.pixelSize: 13; font.bold: true }
-                    GridLayout {
+                    CompactMixControl {
+                        id: verbSlider
+                        label: "Verbi"; from: 0; to: 100; value: 25
                         Layout.fillWidth: true
-                        columns: 2
-                        columnSpacing: 8
-                        rowSpacing: 6
-                        CompactMixControl {
-                            id: verbSlider
-                            label: "Verbi"; from: 0; to: 100; value: 25; trackWidth: 80
-                            onUserMoved: pushMix()
-                        }
-                        CompactMixControl {
-                            id: advSlider
-                            label: "Avverbi"; from: 0; to: 100; value: 25; trackWidth: 80
-                            onUserMoved: pushMix()
-                        }
-                        CompactMixControl {
-                            id: adjSlider
-                            label: "Aggettivi"; from: 0; to: 100; value: 25; trackWidth: 80
-                            onUserMoved: pushMix()
-                        }
-                        CompactMixControl {
-                            id: nounSlider
-                            label: "Sostantivi"; from: 0; to: 100; value: 25; trackWidth: 80
-                            onUserMoved: pushMix()
-                        }
+                        onUserMoved: pushMix()
+                    }
+                    CompactMixControl {
+                        id: advSlider
+                        label: "Avverbi"; from: 0; to: 100; value: 25
+                        Layout.fillWidth: true
+                        onUserMoved: pushMix()
+                    }
+                    CompactMixControl {
+                        id: adjSlider
+                        label: "Aggettivi"; from: 0; to: 100; value: 25
+                        Layout.fillWidth: true
+                        onUserMoved: pushMix()
+                    }
+                    CompactMixControl {
+                        id: nounSlider
+                        label: "Sostantivi"; from: 0; to: 100; value: 25
+                        Layout.fillWidth: true
+                        onUserMoved: pushMix()
                     }
                     Text {
-                        text: "Pesi sul pool eleggibile (non inventano forme)."
+                        text: "Pesi indipendenti sul pool eleggibile (non inventano forme; non si azzerano a vicenda)."
                         color: Theme.textDim
                         font.pixelSize: 11
                         wrapMode: Text.WordWrap
@@ -251,13 +255,12 @@ Item {
         }
         FeasibilityPanel {
             Layout.fillWidth: true
-            Layout.preferredHeight: 168
+            Layout.preferredHeight: 160
             feas: page.feas
             lastSnap: page.last
             bridgeProgress: bridge ? bridge.progress : 0
             onAlternativeChosen: (alt) => page.applyAlternative(alt)
         }
-        Item { Layout.fillHeight: true }
     }
 
     function hydrate() {
@@ -266,7 +269,11 @@ Item {
             var cur = JSON.parse(bridge.currentMix())
             var m = cur.mix || {}
             if (m.n_pages !== undefined && m.n_pages !== null) pagesSlider.value = m.n_pages
-            if (m.density !== undefined && m.density !== null) densSlider.value = m.density
+            if (m.density !== undefined && m.density !== null) {
+                page.engineDensity = m.density
+                // default tipografico sensato; densita' storica 1-2 non deve restare a 100 parole
+                wordsSlider.value = Math.max(200, wordsFromDens(m.density))
+            }
             if (m.verb_bias !== undefined) verbSlider.value = m.verb_bias
             if (m.adv_bias !== undefined) advSlider.value = m.adv_bias
             if (m.adj_bias !== undefined) adjSlider.value = m.adj_bias
@@ -285,6 +292,8 @@ Item {
             pushMix()
         }
         loadPresets()
+        page.engineDensity = densFromWords(wordsSlider.value)
+        refreshKdpHint()
     }
     Component.onCompleted: Qt.callLater(hydrate)
 }
