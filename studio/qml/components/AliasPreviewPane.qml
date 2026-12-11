@@ -62,7 +62,7 @@ Rectangle {
             Text {
                 width: previewScroll.availableWidth
                 wrapMode: Text.WordWrap
-                text: page.previewText()
+                text: page.previewBody
                 color: Theme.text
                 font.pixelSize: 18
                 font.family: Theme.serifFont

@@ -5,7 +5,9 @@ import QtQuick.Layouts
 Rectangle {
     id: rail
     property int current: 0
+    property bool settingsActive: false
     signal selected(int index)
+    signal openSettings()
     color: Theme.panel
     width: 196
     focus: true
@@ -117,6 +119,14 @@ Rectangle {
             }
         }
         Item { Layout.fillHeight: true }
+        IconButton {
+            iconName: "settings"
+            tip: "Impostazioni e guide"
+            Layout.alignment: Qt.AlignHCenter
+            primary: rail.settingsActive
+            checked: rail.settingsActive
+            onClicked: rail.openSettings()
+        }
         IconButton {
             iconName: "rotate-ccw"
             tip: "Ripristina impostazioni UI"

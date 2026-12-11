@@ -17,15 +17,20 @@ ApplicationWindow {
     font.pixelSize: 13
 
     property int station: 0
+    property bool settingsOpen: false
     property var api: bridge
     readonly property var stationNames: [
         "Vocabolario", "Libreria", "Alias", "Spezza", "Mix", "Qualita'", "Libro"
     ]
 
     function applyStation(i) {
+        win.settingsOpen = false
         win.station = Math.max(0, Math.min(6, i))
         if (win.api) win.api.setStation(win.station)
     }
+
+    function openSettings() { win.settingsOpen = true }
+    function closeSettings() { win.settingsOpen = false }
 
     Component.onCompleted: {
         if (!win.api) return
@@ -37,7 +42,10 @@ ApplicationWindow {
 
     Shortcut {
         sequences: ["Esc"]
-        onActivated: win.close()
+        onActivated: {
+            if (win.settingsOpen) win.closeSettings()
+            else win.close()
+        }
     }
 
     RowLayout {
@@ -47,18 +55,19 @@ ApplicationWindow {
             id: stationRail
             Layout.fillHeight: true
             current: win.station
+            settingsActive: win.settingsOpen
             onSelected: function (i) { win.applyStation(i) }
+            onOpenSettings: win.openSettings()
         }
         ColumnLayout {
             Layout.fillWidth: true
             Layout.fillHeight: true
             spacing: 0
+            visible: !win.settingsOpen
             Rectangle {
                 Layout.fillWidth: true
                 height: 42
                 color: Theme.panel
-                border.color: Theme.border
-                border.width: 0
                 RowLayout {
                     anchors.fill: parent
                     anchors.leftMargin: 16
@@ -131,11 +140,21 @@ ApplicationWindow {
                 BookPage { bridge: win.api }
             }
         }
+        SettingsPage {
+            Layout.fillWidth: true
+            Layout.fillHeight: true
+            visible: win.settingsOpen
+            bridge: win.api
+            onCloseRequested: win.closeSettings()
+        }
     }
 
     Connections {
         target: win.api
         function onStatusMessage(msg) { statusLab.text = msg }
-        function onNavigateTo(i, phraseId) { win.station = i }
+        function onNavigateTo(i, phraseId) {
+            win.settingsOpen = false
+            win.station = i
+        }
     }
 }

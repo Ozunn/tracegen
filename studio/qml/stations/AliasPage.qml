@@ -11,6 +11,7 @@ Item {
     property int selected: -1
     property bool editMode: false
     property string draftInfo: ""
+    property string previewBody: "Seleziona una riga"
 
     function persist() {
         if (!bridge) return
@@ -58,22 +59,35 @@ Item {
         } catch (e) {}
         if (selected >= rows.length) selected = -1
         if (selected < 0 && rows.length > 0) selectRow(0)
-        else if (selected >= 0) previewPane.editAlias.text = rows[selected].alias || ""
+        else if (selected >= 0) {
+            previewPane.editAlias.text = rows[selected].alias || ""
+            syncPreview()
+        } else {
+            syncPreview()
+        }
     }
 
     function selectRow(i) {
         selected = i
         page.editMode = false
         if (i >= 0 && i < rows.length) previewPane.editAlias.text = rows[i].alias || ""
+        syncPreview()
         persist()
     }
 
-    function previewText() {
-        if (selected < 0) return "Seleziona una riga"
+    function syncPreview() {
+        if (selected < 0 || selected >= rows.length) {
+            previewBody = "Seleziona una riga"
+            return
+        }
         var r = rows[selected]
-        if (r.alias) return r.alias
-        if (r.display) return r.display
-        return r.original || ""
+        var alias = (r.alias || "").trim()
+        // Sempre la frase: alias se c'e', altrimenti originale (anche se Da rivedere)
+        previewBody = alias.length > 0 ? alias : (r.original || "")
+    }
+
+    function previewText() {
+        return previewBody
     }
 
     function reasonTip(r) {

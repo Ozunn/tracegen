@@ -1,6 +1,8 @@
+VocabularyPage 1.0 VocabularyPage.qml
 LibraryPage 1.0 LibraryPage.qml
 AliasPage 1.0 AliasPage.qml
 SplitPage 1.0 SplitPage.qml
 MixPage 1.0 MixPage.qml
 QualityPage 1.0 QualityPage.qml
 BookPage 1.0 BookPage.qml
+SettingsPage 1.0 SettingsPage.qml

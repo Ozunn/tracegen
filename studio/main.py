@@ -36,7 +36,7 @@ from PySide6.QtQuickControls2 import QQuickStyle
 from studio.bridge import StudioBridge
 from studio.theme_colors import ThemeColors
 
-_LOCK = "TracegenEditorialStudio_035"
+_LOCK = "TracegenEditorialStudio_035c"
 
 
 def _already_running() -> bool:
