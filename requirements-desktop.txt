@@ -1,0 +1,2 @@
+# Ambiente locale Tracegen Desktop Research Studio (non installare globalmente)
+PySide6>=6.6,<6.9

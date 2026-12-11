@@ -1,0 +1,264 @@
+import QtQuick
+import QtQuick.Controls
+import QtQuick.Layouts
+import QtQuick.Dialogs
+import "../components"
+
+Item {
+    id: page
+    property var bridge
+    property var book: ({ pages: [] })
+    property int spread: 0
+    property var seq: []
+    property string feedback: ""
+    property real zoom: 1.0
+    property bool darkLeaves: true
+
+    readonly property real spreadPad: 14
+    readonly property real leafAspect: 340 / 480
+
+    function refresh() {
+        try {
+            var raw = bridge.loadBook()
+            book = JSON.parse(raw)
+            spread = 0
+            seq = []
+            var n = (book.pages || []).length
+            feedback = book.ok
+                ? ("Snapshot candidato — non e' CURRENT · pagine " + n + " · " + (book.snapshot_id || ""))
+                : (book.reason || "errore load")
+        } catch (e) {
+            book = ({ pages: [] })
+            feedback = "refresh err: " + e
+        }
+    }
+
+    function pageAt(i) {
+        var pages = book.pages || []
+        return i >= 0 && i < pages.length ? pages[i] : null
+    }
+
+    function choose(p, form) {
+        if (!p) return
+        var res = JSON.parse(bridge.validateChoice(JSON.stringify(seq), JSON.stringify(p), form))
+        if (!res.ok) {
+            feedback = res.message || res.reason
+            return
+        }
+        var next = seq.slice()
+        next.push({ family_id: p.family_id, symbol: p.symbol, form: form, page_id: p.page_id })
+        seq = next
+        feedback = res.next ? "Ok. Prossimo simbolo del percorso." : "Traccia completa"
+    }
+
+    function undoLast() {
+        if (seq.length === 0) return
+        seq = seq.slice(0, seq.length - 1)
+        feedback = "Ultima scelta annullata"
+    }
+
+    function maxSpread() {
+        return Math.max(0, Math.floor(((book.pages || []).length - 1) / 2))
+    }
+
+    function nudgeZoom(delta) {
+        page.zoom = Math.max(0.6, Math.min(1.8, page.zoom + delta))
+    }
+
+    FileDialog {
+        id: exportDlg
+        fileMode: FileDialog.SaveFile
+        nameFilters: ["PDF (*.pdf)"]
+        onAccepted: {
+            var pth = selectedFile.toString().replace("file:///", "").replace("file://", "")
+            var r = JSON.parse(bridge.exportBook(pth))
+            feedback = r.ok ? ("PDF: " + r.path) : (r.reason || "export fallito")
+        }
+    }
+
+    Keys.onPressed: (event) => {
+        if (event.key === Qt.Key_Left) {
+            spread = Math.max(0, spread - 1); event.accepted = true
+        } else if (event.key === Qt.Key_Right) {
+            spread = Math.min(maxSpread(), spread + 1); event.accepted = true
+        } else if (event.key === Qt.Key_Backspace) {
+            undoLast(); event.accepted = true
+        } else if (event.key === Qt.Key_Home) {
+            spread = 0; event.accepted = true
+        } else if (event.key === Qt.Key_Plus || event.key === Qt.Key_Equal) {
+            nudgeZoom(0.08); event.accepted = true
+        } else if (event.key === Qt.Key_Minus) {
+            nudgeZoom(-0.08); event.accepted = true
+        }
+    }
+    focus: true
+
+    ColumnLayout {
+        anchors.fill: parent
+        anchors.margins: 12
+        spacing: 6
+
+        RowLayout {
+            spacing: 6
+            Text {
+                text: "Libro"
+                color: Theme.text
+                font.pixelSize: 22
+                font.family: Theme.serifFont
+                Layout.fillWidth: true
+            }
+            IconButton {
+                iconName: page.darkLeaves ? "moon" : "sun"
+                tip: page.darkLeaves ? "Pagine scure (clic = chiare)" : "Pagine chiare (clic = scure)"
+                onClicked: page.darkLeaves = !page.darkLeaves
+            }
+            IconButton { iconName: "refresh-cw"; tip: "Ricarica libro"; onClicked: refresh() }
+            IconButton { iconName: "book-open"; tip: "Esporta PDF"; onClicked: exportDlg.open() }
+            IconButton { iconName: "undo-2"; tip: "Annulla ultima scelta"; onClicked: undoLast() }
+            IconButton {
+                iconName: "arrow-up"
+                tip: "Promuovi a CURRENT (bloccato in 035)"
+                onClicked: {
+                    var r = JSON.parse(bridge.promoteCurrent())
+                    feedback = r.message || r.reason
+                }
+            }
+            IconButton {
+                iconName: "rotate-ccw"
+                tip: "Ricomincia traccia"
+                primary: true
+                onClicked: { seq = []; feedback = "Traccia vuota" }
+            }
+        }
+
+        Rectangle {
+            Layout.fillWidth: true
+            implicitHeight: Math.min(48, fbText.implicitHeight + 16)
+            color: Theme.panel
+            radius: Theme.radius
+            border.color: Theme.border
+            Text {
+                id: fbText
+                anchors.fill: parent
+                anchors.margins: 8
+                text: feedback
+                color: Theme.warn
+                wrapMode: Text.WordWrap
+                font.pixelSize: 12
+            }
+        }
+
+        Item {
+            id: spreadHost
+            Layout.fillWidth: true
+            Layout.fillHeight: true
+
+            readonly property real pairGap: 20
+            readonly property real leafH: Math.min(
+                height * 0.94,
+                (width - pairGap - spreadPad * 2) / (2 * leafAspect * zoom)
+            )
+            readonly property real leafW: leafH * leafAspect
+
+            Row {
+                anchors.centerIn: parent
+                spacing: spreadHost.pairGap
+                scale: page.zoom
+                transformOrigin: Item.Center
+                BookLeaf {
+                    width: spreadHost.leafW
+                    height: spreadHost.leafH
+                    pageData: pageAt(spread * 2)
+                    outerRight: false
+                    darkMode: page.darkLeaves
+                    onWordChosen: (form) => choose(pageAt(spread * 2), form)
+                }
+                BookLeaf {
+                    width: spreadHost.leafW
+                    height: spreadHost.leafH
+                    pageData: pageAt(spread * 2 + 1)
+                    outerRight: true
+                    darkMode: page.darkLeaves
+                    onWordChosen: (form) => choose(pageAt(spread * 2 + 1), form)
+                }
+            }
+
+            MouseArea {
+                anchors.fill: parent
+                acceptedButtons: Qt.NoButton
+                onWheel: (w) => {
+                    if (w.modifiers & Qt.ControlModifier) {
+                        page.nudgeZoom(w.angleDelta.y > 0 ? 0.08 : -0.08)
+                        w.accepted = true
+                    } else {
+                        page.nudgeZoom(w.angleDelta.y > 0 ? 0.05 : -0.05)
+                        w.accepted = true
+                    }
+                }
+            }
+        }
+
+        RowLayout {
+            spacing: 8
+            IconButton {
+                iconName: "chevron-left"
+                tip: "Bifoglio precedente"
+                onClicked: spread = Math.max(0, spread - 1)
+            }
+            Slider {
+                from: 0.6; to: 1.8; value: page.zoom
+                Layout.preferredWidth: 100
+                onMoved: page.zoom = value
+            }
+            Text {
+                text: Math.round(page.zoom * 100) + "%"
+                color: Theme.textDim
+                font.pixelSize: 11
+                Layout.preferredWidth: 40
+            }
+            Slider {
+                from: 0; to: Math.max(1, maxSpread()); value: spread
+                stepSize: 1
+                snapMode: Slider.SnapAlways
+                Layout.fillWidth: true
+                onMoved: spread = Math.round(value)
+            }
+            Text {
+                text: "Bifoglio " + (spread + 1) + "/" + (maxSpread() + 1)
+                color: Theme.textDim
+                font.pixelSize: 11
+                Layout.preferredWidth: 90
+            }
+            IconButton {
+                iconName: "chevron-right"
+                tip: "Bifoglio successivo"
+                onClicked: spread = Math.min(maxSpread(), spread + 1)
+            }
+        }
+
+        Text {
+            text: "Traccia: " + (seq.length ? seq.map(function (s) { return s.form }).join(" ") : "—")
+            color: Theme.text
+            font.pixelSize: 12
+            Layout.fillWidth: true
+            elide: Text.ElideRight
+        }
+
+        Text {
+            text: "CURRENT hash: " + (book.current_hash || bridge.currentHash()).slice(0, 16)
+                  + "… · rotella = zoom · frecce = sfoglia · Backspace = annulla"
+            color: Theme.textDim
+            font.pixelSize: 10
+        }
+    }
+
+    Connections {
+        target: bridge
+        function onDataChanged() { refresh() }
+        function onJobFinished(kind) {
+            if (kind === "mix") refresh()
+        }
+    }
+    onSpreadChanged: if (spread > maxSpread()) spread = maxSpread()
+    Component.onCompleted: Qt.callLater(refresh)
+}

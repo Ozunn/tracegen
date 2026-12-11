@@ -1,0 +1,278 @@
+import QtQuick
+import QtQuick.Controls
+import QtQuick.Layouts
+import QtQuick.Dialogs
+import "../components"
+
+Item {
+    id: page
+    property var bridge
+    property var rows: []
+    property int selected: -1
+    property bool editMode: false
+    property string draftInfo: ""
+
+    function persist() {
+        if (!bridge) return
+        var id = selected >= 0 && selected < rows.length ? rows[selected].id : ""
+        bridge.saveUiPrefs(JSON.stringify({
+            alias: { search: search.text, selected_id: id }
+        }))
+    }
+
+    function refresh() {
+        if (!bridge) { rows = []; return }
+        var raw = JSON.parse(bridge.listPairs(search.text))
+        var rs = raw.rows || []
+        var copy = []
+        for (var i = 0; i < rs.length; i++) {
+            copy.push({
+                id: rs[i].id || "",
+                n: rs[i].n || (i + 1),
+                original: rs[i].original || "",
+                alias: rs[i].alias || "",
+                display: rs[i].display || rs[i].alias || "",
+                status: rs[i].status || "",
+                linked: !!rs[i].linked,
+                locked: !!rs[i].locked,
+                too_similar: !!rs[i].too_similar,
+                similarity: rs[i].similarity || 0,
+                source_path: rs[i].source_path || "",
+                provenance: rs[i].provenance || ""
+            })
+        }
+        rows = copy
+        try {
+            var prefs = (JSON.parse(bridge.getUiPrefs()).ui_prefs || {}).alias || {}
+            if (prefs.selected_id) {
+                for (var j = 0; j < rows.length; j++) {
+                    if (rows[j].id === prefs.selected_id) {
+                        selected = j
+                        previewPane.editAlias.text = rows[j].alias
+                        break
+                    }
+                }
+            }
+        } catch (e) {}
+        if (selected >= rows.length) selected = -1
+        if (selected < 0 && rows.length > 0) selectRow(0)
+        else if (selected >= 0) previewPane.editAlias.text = rows[selected].alias || ""
+    }
+
+    function selectRow(i) {
+        selected = i
+        page.editMode = false
+        if (i >= 0 && i < rows.length) previewPane.editAlias.text = rows[i].alias || ""
+        persist()
+    }
+
+    function previewText() {
+        if (selected < 0) return "Seleziona una riga"
+        var r = rows[selected]
+        if (r.display) return r.display
+        if (r.alias) return r.alias
+        if (r.locked) return r.original
+        return "(nessuna bozza — troppo simile o mancante)"
+    }
+
+    function statusTone(st) {
+        if (st === "APPROVATO_AUTORE") return "pass"
+        if (st === "DA_RIVEDERE") return "warn"
+        if (st === "MISSING" || !st) return "fail"
+        return "neutral"
+    }
+
+    function statusLabel(st) {
+        if (st === "APPROVATO_AUTORE") return "Approvato"
+        if (st === "DA_RIVEDERE") return "Da rivedere"
+        if (st === "BOZZA") return "Bozza"
+        if (st === "MISSING") return "Mancante"
+        return st || "—"
+    }
+
+    function toggleLock() {
+        if (selected < 0) return
+        var want = !rows[selected].locked
+        bridge.setAliasLocked(rows[selected].id, want)
+        refresh()
+    }
+
+    FileDialog {
+        id: exportDlg
+        fileMode: FileDialog.SaveFile
+        nameFilters: ["JSONL (*.jsonl)"]
+        onAccepted: {
+            var p = selectedFile.toString().replace("file:///", "").replace("file://", "")
+            bridge.exportAliasBatch(p)
+        }
+    }
+    FileDialog {
+        id: importDlg
+        fileMode: FileDialog.OpenFile
+        nameFilters: ["JSONL (*.jsonl)"]
+        onAccepted: {
+            var p = selectedFile.toString().replace("file:///", "").replace("file://", "")
+            bridge.importAliasBatch(p)
+            refresh()
+        }
+    }
+
+    ColumnLayout {
+        anchors.fill: parent
+        anchors.margins: 16
+        spacing: 10
+        RowLayout {
+            Text {
+                text: "Alias"
+                color: Theme.text
+                font.pixelSize: 22
+                font.family: Theme.serifFont
+                Layout.fillWidth: true
+            }
+            IconButton {
+                iconName: "sparkles"
+                tip: "Genera bozze (salta lucchetti; niente troppo-simili)"
+                primary: true
+                onClicked: {
+                    var raw = JSON.parse(bridge.autoDraftAliases())
+                    page.draftInfo = raw.message || (
+                        "Bozze " + (raw.drafted || 0)
+                        + " · da rivedere " + (raw.da_rivedere || 0)
+                        + " · troppo simili " + (raw.skipped_too_similar || 0)
+                        + " · bloccati " + (raw.skipped_locked || 0)
+                    )
+                    refresh()
+                }
+            }
+            IconButton { iconName: "upload"; tip: "Esporta batch"; onClicked: exportDlg.open() }
+            IconButton { iconName: "download"; tip: "Importa batch"; onClicked: importDlg.open() }
+            IconButton { iconName: "refresh-cw"; tip: "Aggiorna"; onClicked: refresh() }
+        }
+        Text {
+            text: "Anteprima come Libreria. Matita = modifica. Lucchetto = non rigenerare e usa questo testo nelle fasi successive."
+            color: Theme.textDim
+            wrapMode: Text.WordWrap
+            Layout.fillWidth: true
+            font.pixelSize: 12
+        }
+        Text {
+            visible: page.draftInfo.length > 0
+            text: page.draftInfo
+            color: Theme.warn
+            wrapMode: Text.WordWrap
+            Layout.fillWidth: true
+            font.pixelSize: 12
+        }
+        DarkField {
+            id: search
+            placeholderText: "Cerca originale o alias…"
+            Layout.fillWidth: true
+            onTextChanged: { refresh(); persist() }
+        }
+        SplitView {
+            Layout.fillWidth: true
+            Layout.fillHeight: true
+            orientation: Qt.Horizontal
+            handle: Rectangle { implicitWidth: 4; color: Theme.border }
+
+            Rectangle {
+                SplitView.preferredWidth: parent.width * 0.42
+                SplitView.minimumWidth: 240
+                color: Theme.surface
+                radius: Theme.radius
+                border.color: Theme.border
+                ListView {
+                    id: list
+                    anchors.fill: parent
+                    anchors.margins: 6
+                    clip: true
+                    model: page.rows
+                    delegate: Rectangle {
+                        required property var modelData
+                        required property int index
+                        width: list.width
+                        height: 58
+                        radius: 6
+                        color: page.selected === index ? Theme.accentSoft : (index % 2 ? Theme.elevated : "transparent")
+                        border.color: page.selected === index ? Theme.accent : "transparent"
+                        MouseArea {
+                            anchors.fill: parent
+                            hoverEnabled: true
+                            cursorShape: Qt.PointingHandCursor
+                            onClicked: page.selectRow(index)
+                        }
+                        RowLayout {
+                            anchors.fill: parent
+                            anchors.margins: 8
+                            Text {
+                                text: String(modelData.n)
+                                color: Theme.accent
+                                font.bold: true
+                                Layout.preferredWidth: 32
+                            }
+                            ColumnLayout {
+                                Layout.fillWidth: true
+                                spacing: 2
+                                Text {
+                                    Layout.fillWidth: true
+                                    text: modelData.original
+                                    color: Theme.text
+                                    elide: Text.ElideRight
+                                    font.pixelSize: 12
+                                }
+                                Text {
+                                    Layout.fillWidth: true
+                                    text: modelData.alias || (modelData.locked ? "(originale bloccato)" : "(senza alias)")
+                                    color: Theme.textDim
+                                    elide: Text.ElideRight
+                                    font.pixelSize: 11
+                                }
+                            }
+                            StatusChip {
+                                visible: modelData.locked
+                                label: "lock"
+                                tone: "pass"
+                            }
+                            StatusChip {
+                                visible: modelData.too_similar && !modelData.locked
+                                label: "~uguale"
+                                tone: "warn"
+                            }
+                            StatusChip {
+                                label: page.statusLabel(modelData.status)
+                                tone: page.statusTone(modelData.status)
+                            }
+                        }
+                    }
+                }
+            }
+
+            AliasPreviewPane {
+                id: previewPane
+                SplitView.fillWidth: true
+                page: page
+            }
+        }
+    }
+
+    Connections {
+        target: bridge
+        function onDataChanged() { refresh() }
+        function onNavigateTo(i, phraseId) {
+            if (i !== 2) return
+            refresh()
+            for (var j = 0; j < rows.length; j++) {
+                if (rows[j].id === phraseId) { selectRow(j); break }
+            }
+        }
+    }
+    Component.onCompleted: {
+        if (bridge) {
+            try {
+                var prefs = (JSON.parse(bridge.getUiPrefs()).ui_prefs || {}).alias || {}
+                if (prefs.search) search.text = prefs.search
+            } catch (e) {}
+        }
+        Qt.callLater(refresh)
+    }
+}

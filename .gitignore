@@ -20,3 +20,7 @@ Thumbs.db
 Esperimenti/_must_review_stage*/
 Esperimenti/_tmp*/
 **/agent-tools/
+
+# T-PAS full archive (local cache; subset is committed)
+Esperimenti/r00_u01_k0_lo/data/tpas/tpas_secure.zip
+Esperimenti/r00_u01_k0_lo/data/tpas_raw/

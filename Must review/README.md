@@ -1,9 +1,9 @@
-# Must review
+# Must Review ufficiale — 035 REV.C
 
-- `MustReview_R00_20261210_1116_D02B_generalizzazione.zip`
-- SHA256: `99fda3255a8883334d9d3ef5704bd112c34c61bc67908b57f3fa3ba528c56e86`
-- Size: 457779 bytes
-- Scope: R00-D02-B generalizzazione grammaticale / G1 rigoroso
-- Solo ZIP corrente + README
-- D02-B NON auto-approvata. STOP supervisione GPT.
-- changes.diff: unified snapshot (550405 bytes)
+- ZIP: `MustReview_035_EditorialStudio_20261211_171310_REVC.zip`
+- SHA256: `2ADD94D14C40385C017F29440F36DDB1B7CE6ACADE47B695ADAAC09D511B0905`
+- File regolari nello ZIP: 64
+- Fase: Editorial Studio 035 REV.C
+- Baseline CURRENT: `902C7218B73784F3A70BFF8392DB76DB35257FE33FE59D68CD7FCA5C016D9A1F`
+- Stato dichiarato: gate tecnico empirico; R00/S02 PARTIAL; no LOCK; no S03; no CERTIFIED_BOOK
+- Apertura: estrarre ZIP; leggere `00_LEGGIMI.md` poi `01`/`02`/`03`; eseguire `replay/RUN.txt`

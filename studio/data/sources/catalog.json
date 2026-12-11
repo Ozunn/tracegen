@@ -1,0 +1,50 @@
+{
+  "schema": "tracegen_source_catalog_v1",
+  "note": "Sorgenti editoriali ammissibili per ingest P1.",
+  "sources": [
+    {
+      "id": "sample_phrases",
+      "title": "Campione Editorial Studio",
+      "path": "studio/data/sample_phrases.txt",
+      "rights": "project_sample",
+      "validated": true,
+      "provenance": "Tracegen sample",
+      "source_url": "",
+      "split_sentences": false,
+      "description": "Frasi campione test 035."
+    },
+    {
+      "id": "italian_library_d01",
+      "title": "Biblioteca italiana D01 (CC0/ADMISSIBLE)",
+      "path": "Esperimenti/r00_d01_biblioteca/Biblioteca/ITALIAN_LIBRARY/ITALIAN_LIBRARY.jsonl",
+      "rights": "ADMISSIBLE",
+      "validated": true,
+      "provenance": "SuttaCentral Bilara / catalogo D01",
+      "source_url": "https://suttacentral.net",
+      "split_sentences": true,
+      "description": "690 unita' IT; spezzate in frasi corte per Studio."
+    },
+    {
+      "id": "d01_import_sample_txt",
+      "title": "D01 fixture TXT",
+      "path": "Esperimenti/r00_d01_biblioteca/Tracegen_core/fixtures/import_sample.txt",
+      "rights": "fixture",
+      "validated": true,
+      "provenance": "fixture D01",
+      "source_url": "",
+      "split_sentences": false,
+      "description": "Fixture import Biblioteca D01."
+    },
+    {
+      "id": "d01_import_sample_csv",
+      "title": "D01 fixture CSV",
+      "path": "Esperimenti/r00_d01_biblioteca/Tracegen_core/fixtures/import_sample.csv",
+      "rights": "fixture",
+      "validated": true,
+      "provenance": "fixture D01",
+      "source_url": "",
+      "split_sentences": false,
+      "description": "Fixture CSV Biblioteca D01."
+    }
+  ]
+}

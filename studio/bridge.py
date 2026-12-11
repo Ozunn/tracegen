@@ -1,0 +1,383 @@
+"""Bridge Python ↔ QML (nessuna regola linguistica in QML). Job async annullabili."""
+from __future__ import annotations
+
+import json
+from typing import Any, Callable
+
+from PySide6.QtCore import Property, QObject, Signal, Slot
+
+from studio.jobs import StudioJob
+from studio.services import alias_service as AS
+from studio.services import book_service as BS
+from studio.services import mix_service as MX
+from studio.services import phrase_library as PL
+from studio.services import quality_service as QS
+from studio.services import split_service as SP
+from studio.services import ui_prefs as UP
+from studio import bridge_ops as BOP
+from studio.services.pdf_export import export_snapshot_pdf
+from studio.services.project_store import load_project
+
+
+class StudioBridge(QObject):
+    dataChanged = Signal()
+    statusMessage = Signal(str)
+    jobFinished = Signal(str)
+    jobProgress = Signal(int, str)
+    navigateTo = Signal(int, str)
+
+    def __init__(self) -> None:
+        super().__init__()
+        self._station = 0
+        self._busy = False
+        self._progress = 0
+        self._last_json = "{}"
+        self._cancel = [False]
+        self._job: StudioJob | None = None
+        self._focus_phrase = ""
+        try:
+            boot = BOP.ensure_startup_seed()
+            ph = boot.get("phrases") or {}
+            if ph.get("seeded"):
+                self.statusMessage.emit(f"Sorgenti caricate: {ph.get('total')} frasi")
+            bl = boot.get("blacklist") or {}
+            if bl.get("seeded"):
+                self.statusMessage.emit(f"Blacklist rumore: +{bl.get('added')} forme")
+        except Exception:  # noqa: BLE001
+            pass
+        try:
+            self._station = int(UP.get_prefs().get("station") or 0)
+        except Exception:  # noqa: BLE001
+            self._station = 0
+
+    def _json_out(self, payload: dict, *, notify: bool = False) -> str:
+        self._last_json = json.dumps(payload, ensure_ascii=False)
+        if notify:
+            self.dataChanged.emit()
+        return self._last_json
+
+    def _emit_json(self, payload: dict) -> str:
+        return self._json_out(payload, notify=True)
+
+    def _start_job(
+        self,
+        kind: str,
+        fn: Callable[[Callable[[], bool]], dict[str, Any]],
+    ) -> str:
+        if self._busy:
+            return self._emit_json(
+                {"ok": False, "status": "BUSY", "reason": "job_in_corso"}
+            )
+        self._cancel[0] = False
+        self._busy = True
+        self._progress = 0
+        self.dataChanged.emit()
+        job = StudioJob(kind, fn, self._cancel, self)
+        self._job = job
+        job.progress.connect(self._on_progress)
+        job.finishedJson.connect(self._on_job_finished)
+        job.failed.connect(self._on_job_failed)
+        job.start()
+        return self._emit_json(
+            {"ok": True, "async": True, "started": True, "kind": kind, "status": "RUNNING"}
+        )
+
+    def _on_progress(self, pct: int, msg: str) -> None:
+        self._progress = int(pct)
+        self.jobProgress.emit(self._progress, msg)
+        self.statusMessage.emit(msg)
+        self.dataChanged.emit()
+
+    def _on_job_finished(self, payload: str) -> None:
+        self._last_json = payload
+        self._busy = False
+        self._progress = 100
+        self._job = None
+        self.dataChanged.emit()
+        try:
+            kind = json.loads(payload).get("kind") or "job"
+        except json.JSONDecodeError:
+            kind = "job"
+        self.jobFinished.emit(str(kind))
+        self.statusMessage.emit("Operazione completata")
+
+    def _on_job_failed(self, err: str) -> None:
+        self._busy = False
+        self._job = None
+        self._emit_json({"ok": False, "status": "FAIL", "error": err})
+        self.jobFinished.emit("error")
+        self.statusMessage.emit("Errore job")
+
+    @Property(int, notify=dataChanged)
+    def station(self) -> int:
+        return self._station
+
+    @Slot(int)
+    def setStation(self, i: int) -> None:
+        self._station = max(0, min(6, int(i)))
+        UP.update_prefs({"station": self._station})
+        self.dataChanged.emit()
+
+    @Slot(int, str)
+    def goToStation(self, i: int, phrase_id: str = "") -> None:
+        self._focus_phrase = phrase_id or ""
+        self.setStation(i)
+        self.navigateTo.emit(self._station, self._focus_phrase)
+
+    @Slot(result=str)
+    def focusPhraseId(self) -> str:
+        return self._focus_phrase
+
+    @Slot(result=str)
+    def listSources(self) -> str:
+        return self._json_out(BOP.list_sources())
+
+    @Slot(str, result=str)
+    def importCatalogSource(self, source_id: str) -> str:
+        r = BOP.import_catalog_source(source_id)
+        self.statusMessage.emit(
+            f"Sorgente {source_id}: +{r.get('added')} (tot {r.get('total')})"
+        )
+        return self._emit_json(r)
+
+    @Slot(result=str)
+    def importAllValidatedSources(self) -> str:
+        r = BOP.import_all_validated()
+        self.statusMessage.emit(f"Sorgenti validate: +{r.get('added')} (tot {r.get('total')})")
+        return self._emit_json(r)
+
+    @Slot(result=str)
+    def getUiPrefs(self) -> str:
+        return self._json_out({"ok": True, "ui_prefs": UP.get_prefs()})
+
+    @Slot(str, result=str)
+    def saveUiPrefs(self, patch_json: str) -> str:
+        try:
+            patch = json.loads(patch_json) if patch_json else {}
+        except json.JSONDecodeError:
+            return self._emit_json({"ok": False, "reason": "bad_json"})
+        if not isinstance(patch, dict):
+            return self._emit_json({"ok": False, "reason": "not_object"})
+        return self._emit_json(UP.update_prefs(patch))
+
+    @Slot(result=str)
+    def resetUiPrefs(self) -> str:
+        r = UP.reset_prefs()
+        self._station = 0
+        self.dataChanged.emit()
+        self.statusMessage.emit("Impostazioni UI ripristinate")
+        return self._emit_json(r)
+
+    @Slot(str, str, result=str)
+    def listVocab(self, role: str, query: str) -> str:
+        return self._json_out(BOP.vocab_page(role, query))
+
+    @Slot(str, str, int, int, str, str, result=str)
+    def listVocabFiltered(
+        self, role: str, query: str, limit: int, offset: int, bl_filter: str, kind: str
+    ) -> str:
+        return self._json_out(
+            BOP.vocab_page(role, query, limit=limit, offset=offset, bl_filter=bl_filter, kind=kind)
+        )
+
+    @Slot(result=str)
+    def vocabStats(self) -> str:
+        return self._json_out(BOP.vocab_stats())
+
+    @Slot(str, result=str)
+    def openSourcePath(self, path: str) -> str:
+        return self._emit_json(BOP.open_path(path))
+
+    @Slot(result=str)
+    def kdpPresets(self) -> str:
+        return self._json_out(BOP.kdp_presets())
+
+    @Slot(str, int, result=str)
+    def kdpBudget(self, preset_id: str, n_pages: int) -> str:
+        return self._json_out(BOP.kdp_budget(preset_id, n_pages))
+
+    @Slot(str, result=str)
+    def setKdpPreset(self, preset_id: str) -> str:
+        return self._emit_json(BOP.set_kdp_preset(preset_id))
+
+    @Slot(str, str, result=str)
+    def setVocabList(self, form: str, action: str) -> str:
+        return self._emit_json(BOP.set_vocab_action(form, action))
+
+    @Property(bool, notify=dataChanged)
+    def busy(self) -> bool:
+        return self._busy
+
+    @Property(int, notify=dataChanged)
+    def progress(self) -> int:
+        return self._progress
+
+    @Property(str, notify=dataChanged)
+    def lastJson(self) -> str:
+        return self._last_json
+
+    @Slot(result=str)
+    def pipelineStates(self) -> str:
+        p = load_project().get("pipeline") or {}
+        return json.dumps(p, ensure_ascii=False)
+
+    @Slot(result=str)
+    def currentHash(self) -> str:
+        return BS.current_hash()
+
+    @Slot(str, result=str)
+    def importFiles(self, paths_json: str) -> str:
+        try:
+            paths = json.loads(paths_json)
+        except json.JSONDecodeError:
+            return self._emit_json({"ok": False, "reason": "bad_paths"})
+        if not isinstance(paths, list):
+            paths = [str(paths_json)]
+        r = PL.import_paths([str(x) for x in paths])
+        self.statusMessage.emit(f"Import: +{r.get('added')} (tot {r.get('total')})")
+        return self._emit_json(r)
+
+    @Slot(str, result=str)
+    def listPhrases(self, query: str) -> str:
+        # read-only: no dataChanged (evita refresh ricorsivo che svuota ListModel)
+        return self._json_out({"ok": True, "rows": PL.list_phrases(query)})
+
+    @Slot(str, result=str)
+    def removePhrase(self, phrase_id: str) -> str:
+        return self._emit_json(PL.remove_phrase(phrase_id))
+
+    @Slot(str, result=str)
+    def listPairs(self, query: str) -> str:
+        return self._json_out({"ok": True, "rows": AS.pairs(query)})
+
+    @Slot(str, str, str, result=str)
+    def setAlias(self, phrase_id: str, alias: str, status: str) -> str:
+        return self._emit_json(AS.set_alias(phrase_id, alias, status or "BOZZA"))
+
+    @Slot(str, bool, result=str)
+    def setAliasLocked(self, phrase_id: str, locked: bool) -> str:
+        return self._emit_json(AS.set_locked(phrase_id, locked))
+
+    @Slot(result=str)
+    def autoDraftAliases(self) -> str:
+        r = AS.auto_draft_missing(500, refresh_similar=True)
+        self.statusMessage.emit(r.get("message") or f"Bozze: {r.get('drafted')}")
+        return self._emit_json(r)
+
+    @Slot(str, result=str)
+    def exportAliasBatch(self, path: str) -> str:
+        return self._emit_json(AS.export_batch_jsonl(path))
+
+    @Slot(str, result=str)
+    def importAliasBatch(self, path: str) -> str:
+        return self._emit_json(AS.import_batch_jsonl(path))
+
+    @Slot(result=str)
+    def aliasPrompt(self) -> str:
+        return AS.batch_prompt_text()
+
+    def _rebuild(self, only_approved: bool, experimental: bool = False) -> str:
+        r = SP.rebuild_tokens(only_approved=bool(only_approved), experimental_drafts=bool(experimental))
+        self.statusMessage.emit(f"Token: {r.get('n_tokens')} ({r.get('mode')})")
+        return self._emit_json(r)
+
+    @Slot(result=str)
+    def rebuildTokens(self) -> str:
+        return self._rebuild(False, False)
+
+    @Slot(bool, bool, result=str)
+    def rebuildTokensMode(self, only_approved: bool, experimental: bool) -> str:
+        return self._rebuild(only_approved, experimental)
+
+    @Slot(str, str, result=str)
+    def listTokens(self, role: str, query: str) -> str:
+        return self._json_out({"ok": True, "rows": SP.list_tokens(role, query)})
+
+    @Slot(int, int, int, int, int, int, int, result=str)
+    def updateMix(self, n_pages: int, density: int, verb: int, adv: int, adj: int, noun: int, balance: int) -> str:
+        r = MX.update_mix(
+            n_pages=n_pages, density=density, verb_bias=verb, adv_bias=adv,
+            adj_bias=adj, noun_bias=noun, family_balance=balance,
+        )
+        r["feasibility"] = MX.preview_feasibility()
+        return self._emit_json(r)
+
+    @Slot(result=str)
+    def feasibility(self) -> str:
+        return self._emit_json(MX.preview_feasibility())
+
+    @Slot(int, result=str)
+    def buildSnapshot(self, seed: int) -> str:
+        seed_i = int(seed or 35)
+
+        def work(cancel: Callable[[], bool]) -> dict[str, Any]:
+            return MX.build_snapshot(seed=seed_i, cancel=cancel, commit=True)
+
+        return self._start_job("mix", work)
+
+    @Slot(result=str)
+    def runQuality(self) -> str:
+        def work(cancel: Callable[[], bool]) -> dict[str, Any]:
+            return QS.run_quality(cancel=cancel)
+
+        return self._start_job("quality", work)
+
+    @Slot(str, str, str, result=str)
+    def annotate(self, phrase_id: str, grade: str, note: str) -> str:
+        return self._emit_json(QS.add_annotation(phrase_id, grade, note))
+
+    @Slot(result=str)
+    def loadBook(self) -> str:
+        return self._json_out(BS.load_book_pages())
+
+    @Slot(result=str)
+    def lastQualityReport(self) -> str:
+        proj = load_project()
+        rep = (proj.get("quality") or {}).get("last_report") or {}
+        return self._json_out(rep if rep else {"ok": False, "reason": "nessun_report"})
+
+    @Slot(result=str)
+    def currentMix(self) -> str:
+        proj = load_project()
+        return self._json_out(
+            {
+                "ok": True,
+                "mix": proj.get("mix") or {},
+                "snapshot_id": proj.get("snapshot_id"),
+                "feasibility": MX.preview_feasibility(),
+            }
+        )
+
+    @Slot(str, str, str, result=str)
+    def validateChoice(self, seq_json: str, page_json: str, form: str) -> str:
+        try:
+            seq = json.loads(seq_json) if seq_json else []
+            page = json.loads(page_json) if page_json else {}
+        except json.JSONDecodeError:
+            return self._emit_json({"ok": False, "reason": "bad_json"})
+        return self._emit_json(BS.validate_choice(seq, page, form))
+
+    @Slot(str, result=str)
+    def exportBook(self, path: str) -> str:
+        return self._emit_json(export_snapshot_pdf(path))
+
+    @Slot(result=str)
+    def promoteCurrent(self) -> str:
+        return self._emit_json(BS.promote_current_blocked())
+
+    @Slot()
+    def cancelJob(self) -> None:
+        self._cancel[0] = True
+        if self._job and self._job.isRunning():
+            self._job.requestInterruption()
+        self.statusMessage.emit("Annullamento richiesto")
+
+    def shutdown(self) -> None:
+        """Chiusura pulita: interrompe job e attende il thread (evita processi zombie)."""
+        self._cancel[0] = True
+        job = self._job
+        if job is not None and job.isRunning():
+            job.requestInterruption()
+            job.wait(4000)
+        self._job = None
+        self._busy = False

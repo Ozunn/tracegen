@@ -1,0 +1,141 @@
+import QtQuick
+import QtQuick.Controls
+import QtQuick.Layouts
+import "components"
+import "stations"
+
+ApplicationWindow {
+    id: win
+    width: 1366
+    height: 800
+    minimumWidth: 1100
+    minimumHeight: 680
+    visible: true
+    title: "Tracegen — Editorial Studio"
+    color: Theme.canvas
+    font.family: Theme.uiFont
+    font.pixelSize: 13
+
+    property int station: 0
+    property var api: bridge
+    readonly property var stationNames: [
+        "Vocabolario", "Libreria", "Alias", "Spezza", "Mix", "Qualita'", "Libro"
+    ]
+
+    function applyStation(i) {
+        win.station = Math.max(0, Math.min(6, i))
+        if (win.api) win.api.setStation(win.station)
+    }
+
+    Component.onCompleted: {
+        if (!win.api) return
+        try {
+            var prefs = JSON.parse(win.api.getUiPrefs()).ui_prefs || {}
+            if (prefs.station !== undefined) win.station = prefs.station
+        } catch (e) {}
+    }
+
+    Shortcut {
+        sequences: ["Esc"]
+        onActivated: win.close()
+    }
+
+    RowLayout {
+        anchors.fill: parent
+        spacing: 0
+        StationRail {
+            id: stationRail
+            Layout.fillHeight: true
+            current: win.station
+            onSelected: function (i) { win.applyStation(i) }
+        }
+        ColumnLayout {
+            Layout.fillWidth: true
+            Layout.fillHeight: true
+            spacing: 0
+            Rectangle {
+                Layout.fillWidth: true
+                height: 42
+                color: Theme.panel
+                border.color: Theme.border
+                border.width: 0
+                RowLayout {
+                    anchors.fill: parent
+                    anchors.leftMargin: 16
+                    anchors.rightMargin: 12
+                    Text {
+                        text: win.stationNames[win.station] || ""
+                        color: Theme.text
+                        font.pixelSize: 14
+                        font.bold: true
+                    }
+                    Item { Layout.fillWidth: true }
+                    Text {
+                        id: statusLab
+                        text: "Offline · sperimentale · non certificato"
+                        color: Theme.textDim
+                        font.pixelSize: 11
+                    }
+                    IconButton {
+                        iconName: "x"
+                        tip: "Chiudi Studio (Esc)"
+                        danger: true
+                        onClicked: win.close()
+                    }
+                }
+            }
+            Rectangle {
+                Layout.fillWidth: true
+                height: 36
+                color: Theme.canvas
+                Row {
+                    anchors.verticalCenter: parent.verticalCenter
+                    anchors.left: parent.left
+                    anchors.leftMargin: 16
+                    spacing: 8
+                    Repeater {
+                        model: win.stationNames.length
+                        delegate: Rectangle {
+                            width: chipText.width + 16
+                            height: 24
+                            radius: 12
+                            color: win.station === index ? Theme.accentSoft : Theme.surface
+                            border.color: win.station === index ? Theme.accent : Theme.border
+                            Text {
+                                id: chipText
+                                anchors.centerIn: parent
+                                text: (index + 1).toString()
+                                color: Theme.text
+                                font.pixelSize: 11
+                            }
+                            MouseArea {
+                                anchors.fill: parent
+                                hoverEnabled: true
+                                cursorShape: Qt.PointingHandCursor
+                                onClicked: win.applyStation(index)
+                            }
+                        }
+                    }
+                }
+            }
+            StackLayout {
+                Layout.fillWidth: true
+                Layout.fillHeight: true
+                currentIndex: win.station
+                VocabularyPage { bridge: win.api }
+                LibraryPage { bridge: win.api }
+                AliasPage { bridge: win.api }
+                SplitPage { bridge: win.api }
+                MixPage { bridge: win.api }
+                QualityPage { bridge: win.api }
+                BookPage { bridge: win.api }
+            }
+        }
+    }
+
+    Connections {
+        target: win.api
+        function onStatusMessage(msg) { statusLab.text = msg }
+        function onNavigateTo(i, phraseId) { win.station = i }
+    }
+}
