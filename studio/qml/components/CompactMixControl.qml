@@ -9,21 +9,20 @@ Item {
     property alias to: mix.to
     property alias value: mix.value
     property alias stepSize: mix.stepSize
-    property string unit: ""
     property bool showSpin: true
 
     signal userMoved()
 
-    // Altezza fissa; larghezza = parent (fill)
-    implicitHeight: 36
+    implicitHeight: 40
     Layout.fillWidth: true
-    Layout.preferredHeight: 36
+    Layout.preferredHeight: 40
+    Layout.minimumWidth: 280
 
     Text {
         id: cap
         anchors.left: parent.left
         anchors.verticalCenter: parent.verticalCenter
-        width: 92
+        width: 96
         color: Theme.textDim
         font.pixelSize: 12
         font.family: Theme.uiFont
@@ -36,6 +35,7 @@ Item {
         anchors.verticalCenter: parent.verticalCenter
         spacing: 2
         visible: root.showSpin
+        width: visible ? implicitWidth : 0
         IconButton {
             iconName: "minus"
             tip: "Diminuisci"
@@ -43,8 +43,7 @@ Item {
             implicitHeight: 28
             iconSize: 14
             onClicked: {
-                var nv = Math.max(mix.from, mix.value - Math.max(1, mix.stepSize || 1))
-                mix.value = nv
+                mix.value = Math.max(mix.from, mix.value - Math.max(1, mix.stepSize || 1))
                 root.userMoved()
             }
         }
@@ -79,8 +78,7 @@ Item {
             implicitHeight: 28
             iconSize: 14
             onClicked: {
-                var nv = Math.min(mix.to, mix.value + Math.max(1, mix.stepSize || 1))
-                mix.value = nv
+                mix.value = Math.min(mix.to, mix.value + Math.max(1, mix.stepSize || 1))
                 root.userMoved()
             }
         }
@@ -89,9 +87,9 @@ Item {
     MixSlider {
         id: mix
         anchors.left: cap.right
-        anchors.leftMargin: 8
+        anchors.leftMargin: 10
         anchors.right: spin.left
-        anchors.rightMargin: 8
+        anchors.rightMargin: 10
         anchors.verticalCenter: parent.verticalCenter
         height: 28
         onMoved: root.userMoved()

@@ -167,6 +167,8 @@ Item {
                 Layout.fillWidth: true
                 Layout.fillHeight: true
                 Layout.preferredWidth: 1
+                Layout.minimumWidth: 320
+                clip: true
                 color: Theme.surface
                 radius: Theme.radius
                 border.color: Theme.border
@@ -198,10 +200,8 @@ Item {
                         wrapMode: Text.WordWrap
                         color: Theme.textDim
                         font.pixelSize: 11
-                        text: "Parole/pag = obiettivo tipografico (mappato a forme motore "
-                              + page.engineDensity + "/8). "
-                              + "Bilancio A/B: quanto del libro usa la famiglia simbolica A rispetto a B "
-                              + "(0 = solo B, 100 = solo A, 50 = meta' e meta'; pagine a multipli di 4)."
+                        text: "Parole/pag → forme motore " + page.engineDensity + "/8. "
+                              + "A/B: 0=solo B, 100=solo A (pagine multipli di 4). Dettagli in Impostazioni."
                     }
                     Item { Layout.fillHeight: true }
                 }
@@ -210,6 +210,8 @@ Item {
                 Layout.fillWidth: true
                 Layout.fillHeight: true
                 Layout.preferredWidth: 1
+                Layout.minimumWidth: 320
+                clip: true
                 color: Theme.surface
                 radius: Theme.radius
                 border.color: Theme.border
