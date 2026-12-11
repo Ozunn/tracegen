@@ -271,7 +271,9 @@ def pairs(query: str = "") -> list[dict[str, Any]]:
             "source_path": p.get("source_path") or "",
             "provenance": p.get("provenance") or p.get("source") or "",
             "source_url": p.get("source_url") or "",
-            "display": alias or (original if a.get("locked") else ""),
+            "reason": a.get("reason") or "",
+            "note": a.get("note") or "",
+            "display": alias or original,
         }
         if q and q not in original.lower() and q not in alias.lower():
             continue

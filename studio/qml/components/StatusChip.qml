@@ -1,9 +1,11 @@
 import QtQuick
+import QtQuick.Controls
 
 Rectangle {
     id: chip
     property string label: ""
     property string tone: "neutral"
+    property string tip: ""
 
     implicitWidth: Math.max(48, txt.implicitWidth + 16)
     implicitHeight: 22
@@ -36,5 +38,13 @@ Rectangle {
         }
         font.pixelSize: 10
         font.family: Theme.uiFont
+    }
+    MouseArea {
+        anchors.fill: parent
+        hoverEnabled: true
+        acceptedButtons: Qt.NoButton
+        ToolTip.visible: chip.tip.length > 0 && containsMouse
+        ToolTip.text: chip.tip
+        ToolTip.delay: 280
     }
 }

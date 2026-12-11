@@ -8,10 +8,41 @@ Item {
     property int blackN: 0
     property var categories: []
     signal closeRequested()
+    signal openToggleRequested()
     signal seedRequested()
     signal clearRequested()
     signal categoryBan(string catId)
     signal categoryAllow(string catId)
+
+    // Maniglia laterale destra
+    Rectangle {
+        anchors.top: parent.top
+        anchors.bottom: parent.bottom
+        anchors.right: parent.right
+        anchors.topMargin: 72
+        anchors.bottomMargin: 72
+        width: 18
+        z: 25
+        radius: 8
+        color: root.open ? Theme.accentSoft : Theme.elevated
+        border.color: root.open ? Theme.accent : Theme.border
+        Text {
+            anchors.centerIn: parent
+            text: root.open ? "‹" : "›"
+            color: Theme.accent
+            font.pixelSize: 14
+            font.bold: true
+        }
+        MouseArea {
+            anchors.fill: parent
+            cursorShape: Qt.PointingHandCursor
+            hoverEnabled: true
+            onClicked: root.openToggleRequested()
+            ToolTip.visible: containsMouse
+            ToolTip.text: root.open ? "Chiudi blacklist" : "Apri blacklist"
+            ToolTip.delay: 250
+        }
+    }
 
     Rectangle {
         anchors.fill: parent

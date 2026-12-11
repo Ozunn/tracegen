@@ -37,6 +37,8 @@ Item {
                 locked: !!rs[i].locked,
                 too_similar: !!rs[i].too_similar,
                 similarity: rs[i].similarity || 0,
+                reason: rs[i].reason || "",
+                note: rs[i].note || "",
                 source_path: rs[i].source_path || "",
                 provenance: rs[i].provenance || ""
             })
@@ -69,10 +71,26 @@ Item {
     function previewText() {
         if (selected < 0) return "Seleziona una riga"
         var r = rows[selected]
-        if (r.display) return r.display
         if (r.alias) return r.alias
-        if (r.locked) return r.original
-        return "(nessuna bozza — troppo simile o mancante)"
+        if (r.display) return r.display
+        return r.original || ""
+    }
+
+    function reasonTip(r) {
+        if (!r) return ""
+        var reason = r.reason || ""
+        if (reason === "too_similar_to_source")
+            return "Troppo simile all'originale: nessuna bozza automatica. Usa matita o lucchetto."
+        if (reason === "troppo_complessa")
+            return "Frase troppo complessa per la regola automatica: serve revisione."
+        if (reason === "empty")
+            return "Testo originale vuoto."
+        if (r.note) return r.note
+        if (r.too_similar)
+            return "Troppo simile all'originale: nessuna bozza automatica."
+        if (r.status === "DA_RIVEDERE")
+            return "Da rivedere: manca un alias approvato o la bozza non e' affidabile."
+        return ""
     }
 
     function statusTone(st) {
@@ -237,10 +255,12 @@ Item {
                                 visible: modelData.too_similar && !modelData.locked
                                 label: "~uguale"
                                 tone: "warn"
+                                tip: page.reasonTip(modelData)
                             }
                             StatusChip {
                                 label: page.statusLabel(modelData.status)
                                 tone: page.statusTone(modelData.status)
+                                tip: page.reasonTip(modelData)
                             }
                         }
                     }

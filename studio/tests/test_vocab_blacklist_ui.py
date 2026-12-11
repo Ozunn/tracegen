@@ -70,6 +70,17 @@ class TestVocabBlacklist(unittest.TestCase):
         self.assertTrue(cat.get("ok"), cat)
         page = VS.list_cards("", "", limit=40, offset=0, bl_filter="blacklisted")
         self.assertGreater(len(page.get("rows") or []), 0)
+        self.assertEqual(int(page.get("filter_n") or 0), len(load_project()["vocabulary"]["blacklist"]))
+        # anche con kind italiano il filtro Blacklist non deve svuotarsi del tutto
+        # (seed contiene simboli/NPR: senza bypass resterebbe vuoto)
+        page_it = VS.list_cards(
+            "", "", limit=40, offset=0, bl_filter="blacklisted", kind="italian_word"
+        )
+        page_all = VS.list_cards(
+            "", "", limit=40, offset=0, bl_filter="blacklisted", kind=""
+        )
+        self.assertGreater(len(page_all.get("rows") or []), 0)
+        self.assertGreaterEqual(int(page_all.get("filter_n") or 0), int(page_it.get("filter_n") or 0))
 
     def test_blacklist_excludes_from_split(self) -> None:
         PL.import_paths([str(ROOT / "studio" / "data" / "sample_phrases.txt")])

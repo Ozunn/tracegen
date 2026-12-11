@@ -26,11 +26,13 @@ Rectangle {
                 visible: page.selected >= 0 && page.rows[page.selected].too_similar
                 label: "Troppo simile"
                 tone: "warn"
+                tip: page.selected >= 0 ? page.reasonTip(page.rows[page.selected]) : ""
             }
             StatusChip {
                 visible: page.selected >= 0
                 label: page.selected >= 0 ? page.statusLabel(page.rows[page.selected].status) : ""
                 tone: page.selected >= 0 ? page.statusTone(page.rows[page.selected].status) : "neutral"
+                tip: page.selected >= 0 ? page.reasonTip(page.rows[page.selected]) : ""
             }
             IconButton {
                 iconName: page.selected >= 0 && page.rows[page.selected].locked ? "lock" : "lock-open"
@@ -92,18 +94,11 @@ Rectangle {
 
         Text {
             visible: page.selected >= 0
-            text: "Originale: " + page.rows[page.selected].original
-            color: Theme.textDim
-            font.pixelSize: 11
-            Layout.fillWidth: true
-            wrapMode: Text.WordWrap
-        }
-        Text {
-            visible: page.selected >= 0
             text: "Provenienza: " + (page.rows[page.selected].provenance || "—")
                   + (page.rows[page.selected].similarity
                      ? (" · similarita' " + page.rows[page.selected].similarity)
                      : "")
+                  + (page.rows[page.selected].alias ? "" : " · anteprima = originale (niente bozza)")
             color: Theme.textDim
             font.pixelSize: 11
             Layout.fillWidth: true

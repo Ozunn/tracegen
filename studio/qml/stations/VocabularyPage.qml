@@ -64,8 +64,8 @@ Item {
         ))
         rows = raw.rows || []
         blackN = raw.blacklist_n || 0
-        totalN = raw.forms_distinct || raw.n_matched_est || rows.length
-        morphInfo = (raw.source || "Morph-it") + " · " + (raw.forms_distinct || "?") + " forme"
+        totalN = raw.filter_n != null ? raw.filter_n : (raw.n_matched_est || rows.length)
+        morphInfo = (raw.source || "Morph-it") + " · " + totalN + " filtrate"
         italianNote = raw.italian_note || ""
         categories = raw.categories || []
         if (selected >= rows.length) selected = -1
@@ -73,7 +73,6 @@ Item {
             var st = JSON.parse(bridge.vocabStats())
             if (st.ok) {
                 blackN = st.blacklist_n || blackN
-                morphInfo = (st.source || "Morph-it") + " · " + (st.forms_distinct || totalN) + " forme"
                 italianNote = st.italian_note || italianNote
                 if ((st.categories || []).length) categories = st.categories
             }
@@ -111,6 +110,9 @@ Item {
         bridge.setVocabList(form, on ? "blacklist" : "clear_black")
         refresh()
     }
+    function toggleBlackRow(form, isBlack) {
+        toggleBlack(form, !isBlack)
+    }
     function runCategory(cid, enable) {
         bridge.setVocabList("", enable ? ("cat_on:" + cid) : ("cat_off:" + cid))
         refresh()
@@ -131,9 +133,7 @@ Item {
             }
             event.accepted = true
         } else if (event.key === Qt.Key_B && selected >= 0) {
-            toggleBlack(rows[selected].form, true); event.accepted = true
-        } else if (event.key === Qt.Key_U && selected >= 0) {
-            toggleBlack(rows[selected].form, false); event.accepted = true
+            toggleBlackRow(rows[selected].form, !!rows[selected].blacklisted); event.accepted = true
         } else if (event.key === Qt.Key_Escape && page.panelOpen) {
             page.panelOpen = false; event.accepted = true
         }
@@ -155,13 +155,6 @@ Item {
             StatusChip { label: page.morphInfo || ""; tone: "accent" }
             StatusChip { label: "BL " + page.blackN; tone: page.blackN ? "fail" : "neutral" }
             IconButton { iconName: "refresh-cw"; tip: "Aggiorna"; onClicked: refresh() }
-            IconButton {
-                iconName: "panel-right-open"
-                tip: "Apri / chiudi blacklist"
-                primary: true
-                checked: page.panelOpen
-                onClicked: { page.panelOpen = !page.panelOpen; persist() }
-            }
         }
 
         Text {
@@ -189,7 +182,12 @@ Item {
                 id: blBox
                 model: ["Tutte le forme", "Blacklist", "Ammesse"]
                 Layout.preferredWidth: 130
-                onActivated: { page.offset = 0; refresh(); persist() }
+                onActivated: {
+                    page.offset = 0
+                    // Blacklist = tutte le tipologie (il seed non e' "solo italiane")
+                    if (blBox.currentIndex === 1) kindBox.currentIndex = 0
+                    refresh(); persist()
+                }
                 background: Rectangle { radius: Theme.radius; color: Theme.input; border.color: Theme.border }
                 contentItem: Text {
                     text: blBox.displayText; color: Theme.text
@@ -274,16 +272,13 @@ Item {
                                 elide: Text.ElideRight
                             }
                             StatusChip { label: modelData.role || "?"; tone: "neutral" }
-                            StatusChip { visible: modelData.blacklisted; label: "BL"; tone: "fail" }
                             IconButton {
-                                iconName: "ban"; iconSize: 15; tip: "Blacklist"; danger: true
+                                iconName: "ban"; iconSize: 15
+                                tip: modelData.blacklisted ? "Togli dalla blacklist" : "Metti in blacklist"
+                                danger: !!modelData.blacklisted
+                                primary: !!modelData.blacklisted
                                 implicitWidth: 28; implicitHeight: 28
-                                onClicked: page.toggleBlack(modelData.form, true)
-                            }
-                            IconButton {
-                                iconName: "shield-off"; iconSize: 15; tip: "Togli blacklist"
-                                implicitWidth: 28; implicitHeight: 28
-                                onClicked: page.toggleBlack(modelData.form, false)
+                                onClicked: page.toggleBlackRow(modelData.form, !!modelData.blacklisted)
                             }
                         }
                     }
@@ -338,7 +333,7 @@ Item {
                         }
                     }
                     Text {
-                        text: "Frecce = lista/pagine · B/U = blacklist · Esc = chiudi pannello"
+                        text: "Frecce = lista/pagine · B = toggle blacklist · maniglia destra = pannello · Esc = chiudi"
                         color: Theme.textDim
                         font.pixelSize: 10
                         wrapMode: Text.WordWrap
@@ -347,12 +342,11 @@ Item {
                     RowLayout {
                         visible: page.selected >= 0
                         IconButton {
-                            iconName: "ban"; tip: "Blacklist"; danger: true
-                            onClicked: page.toggleBlack(page.rows[page.selected].form, true)
-                        }
-                        IconButton {
-                            iconName: "shield-off"; tip: "Togli blacklist"
-                            onClicked: page.toggleBlack(page.rows[page.selected].form, false)
+                            iconName: "ban"
+                            tip: page.rows[page.selected].blacklisted ? "Togli dalla blacklist" : "Metti in blacklist"
+                            danger: !!page.rows[page.selected].blacklisted
+                            primary: !!page.rows[page.selected].blacklisted
+                            onClicked: page.toggleBlackRow(page.rows[page.selected].form, !!page.rows[page.selected].blacklisted)
                         }
                         Item { Layout.fillWidth: true }
                         IconButton {
@@ -371,6 +365,7 @@ Item {
         blackN: page.blackN
         categories: page.categories
         onCloseRequested: { page.panelOpen = false; persist() }
+        onOpenToggleRequested: { page.panelOpen = !page.panelOpen; persist() }
         onSeedRequested: { bridge.setVocabList("", "seed_noise"); refresh() }
         onClearRequested: { bridge.setVocabList("", "clear_all"); refresh() }
         onCategoryBan: (catId) => page.runCategory(catId, true)
