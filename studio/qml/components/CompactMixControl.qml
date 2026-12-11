@@ -95,6 +95,10 @@ Item {
         anchors.verticalCenter: parent.verticalCenter
         height: 28
         onMoved: root.userMoved()
-        onReleased: root.userCommitted()
+        // Slider Qt non ha signal released: commit quando si lascia il thumb
+        onPressedChanged: {
+            if (!pressed)
+                root.userCommitted()
+        }
     }
 }
