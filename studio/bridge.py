@@ -7,6 +7,7 @@ from typing import Any, Callable
 from PySide6.QtCore import Property, QObject, Signal, Slot
 
 from studio.jobs import StudioJob
+from studio.bridge_jobs import BridgeJobHost
 from studio.services import alias_service as AS
 from studio.services import book_service as BS
 from studio.services import mix_service as MX
@@ -19,7 +20,7 @@ from studio.services.pdf_export import export_snapshot_pdf
 from studio.services.project_store import load_project
 
 
-class StudioBridge(QObject):
+class StudioBridge(BridgeJobHost, QObject):
     dataChanged = Signal()
     statusMessage = Signal(str)
     jobFinished = Signal(str)
@@ -37,15 +38,11 @@ class StudioBridge(QObject):
         self._focus_phrase = ""
         try:
             boot = BOP.ensure_startup_seed()
-            ph = boot.get("phrases") or {}
+            ph, bl = boot.get("phrases") or {}, boot.get("blacklist") or {}
             if ph.get("seeded"):
                 self.statusMessage.emit(f"Sorgenti caricate: {ph.get('total')} frasi")
-            bl = boot.get("blacklist") or {}
             if bl.get("seeded"):
                 self.statusMessage.emit(f"Blacklist rumore: +{bl.get('added')} forme")
-        except Exception:  # noqa: BLE001
-            pass
-        try:
             self._station = int(UP.get_prefs().get("station") or 0)
         except Exception:  # noqa: BLE001
             self._station = 0
@@ -58,55 +55,6 @@ class StudioBridge(QObject):
 
     def _emit_json(self, payload: dict) -> str:
         return self._json_out(payload, notify=True)
-
-    def _start_job(
-        self,
-        kind: str,
-        fn: Callable[[Callable[[], bool]], dict[str, Any]],
-    ) -> str:
-        if self._busy:
-            return self._emit_json(
-                {"ok": False, "status": "BUSY", "reason": "job_in_corso"}
-            )
-        self._cancel[0] = False
-        self._busy = True
-        self._progress = 0
-        self.dataChanged.emit()
-        job = StudioJob(kind, fn, self._cancel, self)
-        self._job = job
-        job.progress.connect(self._on_progress)
-        job.finishedJson.connect(self._on_job_finished)
-        job.failed.connect(self._on_job_failed)
-        job.start()
-        return self._emit_json(
-            {"ok": True, "async": True, "started": True, "kind": kind, "status": "RUNNING"}
-        )
-
-    def _on_progress(self, pct: int, msg: str) -> None:
-        self._progress = int(pct)
-        self.jobProgress.emit(self._progress, msg)
-        self.statusMessage.emit(msg)
-        self.dataChanged.emit()
-
-    def _on_job_finished(self, payload: str) -> None:
-        self._last_json = payload
-        self._busy = False
-        self._progress = 100
-        self._job = None
-        self.dataChanged.emit()
-        try:
-            kind = json.loads(payload).get("kind") or "job"
-        except json.JSONDecodeError:
-            kind = "job"
-        self.jobFinished.emit(str(kind))
-        self.statusMessage.emit("Operazione completata")
-
-    def _on_job_failed(self, err: str) -> None:
-        self._busy = False
-        self._job = None
-        self._emit_json({"ok": False, "status": "FAIL", "error": err})
-        self.jobFinished.emit("error")
-        self.statusMessage.emit("Errore job")
 
     @Property(int, notify=dataChanged)
     def station(self) -> int:
@@ -184,6 +132,22 @@ class StudioBridge(QObject):
     def vocabStats(self) -> str:
         return self._json_out(BOP.vocab_stats())
 
+    @Slot(str, str, bool, str, result=str)
+    def listLmpDoors(
+        self, door_class: str, area: str, mix_only: bool, query: str
+    ) -> str:
+        return self._json_out(
+            BOP.list_lmp_doors(door_class, area, mix_only, query)
+        )
+
+    @Slot(result=str)
+    def lmpDoorsSummary(self) -> str:
+        return self._json_out(BOP.lmp_doors_summary())
+
+    @Slot(str, result=str)
+    def profileLmpForm(self, form: str) -> str:
+        return self._json_out(BOP.profile_lmp_form(form or ""))
+
     @Slot(str, result=str)
     def openSourcePath(self, path: str) -> str:
         return self._emit_json(BOP.open_path(path))
@@ -203,6 +167,37 @@ class StudioBridge(QObject):
     @Slot(str, str, result=str)
     def setVocabList(self, form: str, action: str) -> str:
         return self._emit_json(BOP.set_vocab_action(form, action))
+
+    @Slot(result=str)
+    def runVocabSieve(self) -> str:
+        return self._emit_json(BOP.run_vocab_sieve(""))
+
+    @Slot(str, result=str)
+    def runRastrello(self, enabled_json: str) -> str:
+        ids, err = BOP.parse_rastrello_enabled(enabled_json or "")
+        if err is not None:
+            return self._emit_json(err)
+
+        def work(cancel: Callable[[], bool], progress=None) -> dict[str, Any]:
+            return BOP.run_rastrello_job(ids, cancel, progress)
+
+        return self._start_job("rastrello", work)
+
+    @Slot(str, result=str)
+    def previewRastrello(self, enabled_json: str) -> str:
+        return self._json_out(BOP.preview_rastrello(enabled_json or ""))
+
+    @Slot(str, str, result=str)
+    def listRastrelloFilters(self, query: str, letter: str) -> str:
+        return self._json_out(BOP.list_rastrello_filters(query or "", letter or ""))
+
+    @Slot(result=str)
+    def cascadeCounters(self) -> str:
+        return self._json_out(BOP.cascade_counters())
+
+    @Slot(str, result=str)
+    def saveRastrelloPrefs(self, enabled_json: str) -> str:
+        return self._emit_json(BOP.save_rastrello_prefs(enabled_json or "[]"))
 
     @Property(bool, notify=dataChanged)
     def busy(self) -> bool:
@@ -239,8 +234,20 @@ class StudioBridge(QObject):
 
     @Slot(str, result=str)
     def listPhrases(self, query: str) -> str:
-        # read-only: no dataChanged (evita refresh ricorsivo che svuota ListModel)
-        return self._json_out({"ok": True, "rows": PL.list_phrases(query)})
+        # cascata: nasconde frasi con token black (default)
+        return self._json_out(BOP.list_phrases_cascade(query, False))
+
+    @Slot(str, bool, result=str)
+    def listPhrasesCascade(self, query: str, show_hidden: bool) -> str:
+        return self._json_out(BOP.list_phrases_cascade(query, show_hidden))
+
+    @Slot(str, result=str)
+    def grantPhrasePassport(self, phrase_id: str) -> str:
+        return self._emit_json(BOP.grant_phrase_passport(phrase_id))
+
+    @Slot(str, result=str)
+    def revokePhrasePassport(self, phrase_id: str) -> str:
+        return self._emit_json(BOP.revoke_phrase_passport(phrase_id))
 
     @Slot(str, result=str)
     def removePhrase(self, phrase_id: str) -> str:
@@ -248,7 +255,11 @@ class StudioBridge(QObject):
 
     @Slot(str, result=str)
     def listPairs(self, query: str) -> str:
-        return self._json_out({"ok": True, "rows": AS.pairs(query)})
+        return self._json_out(BOP.list_pairs_cascade(query, False))
+
+    @Slot(str, bool, result=str)
+    def listPairsCascade(self, query: str, show_hidden: bool) -> str:
+        return self._json_out(BOP.list_pairs_cascade(query, show_hidden))
 
     @Slot(str, str, str, result=str)
     def setAlias(self, phrase_id: str, alias: str, status: str) -> str:
@@ -301,7 +312,6 @@ class StudioBridge(QObject):
     def updateMix(
         self, n_pages: int, density: int, verb: int, adv: int, adj: int, noun: int, balance: int
     ) -> str:
-        # commit su disco + dataChanged
         return self._json_out(
             BOP.mix_update(n_pages, density, verb, adv, adj, noun, balance, persist=True),
             notify=True,
@@ -311,11 +321,14 @@ class StudioBridge(QObject):
     def previewMix(
         self, n_pages: int, density: int, verb: int, adv: int, adj: int, noun: int, balance: int
     ) -> str:
-        # anteprima RAM: no save, no dataChanged (cursori fluidi)
         return self._json_out(
             BOP.mix_update(n_pages, density, verb, adv, adj, noun, balance, persist=False),
             notify=False,
         )
+
+    @Slot(str, str, result=str)
+    def pipelineOp(self, kind: str, payload_json: str) -> str:
+        return self._emit_json(BOP.pipeline_op(kind, payload_json or "{}"))
 
     @Slot(result=str)
     def feasibility(self) -> str:
@@ -354,15 +367,12 @@ class StudioBridge(QObject):
     @Slot(result=str)
     def currentMix(self) -> str:
         proj = load_project()
-        mix = MX.effective_mix(proj)
-        return self._json_out(
-            {
-                "ok": True,
-                "mix": mix,
-                "snapshot_id": proj.get("snapshot_id"),
-                "feasibility": MX.preview_feasibility(),
-            }
-        )
+        return self._json_out({
+            "ok": True,
+            "mix": MX.effective_mix(proj),
+            "snapshot_id": proj.get("snapshot_id"),
+            "feasibility": MX.preview_feasibility(),
+        })
 
     @Slot(str, str, str, result=str)
     def validateChoice(self, seq_json: str, page_json: str, form: str) -> str:
@@ -383,17 +393,7 @@ class StudioBridge(QObject):
 
     @Slot()
     def cancelJob(self) -> None:
-        self._cancel[0] = True
-        if self._job and self._job.isRunning():
-            self._job.requestInterruption()
-        self.statusMessage.emit("Annullamento richiesto")
+        self.cancel_job()
 
     def shutdown(self) -> None:
-        """Chiusura pulita: interrompe job e attende il thread (evita processi zombie)."""
-        self._cancel[0] = True
-        job = self._job
-        if job is not None and job.isRunning():
-            job.requestInterruption()
-            job.wait(4000)
-        self._job = None
-        self._busy = False
+        self.shutdown_jobs()

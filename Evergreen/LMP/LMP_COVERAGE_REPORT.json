@@ -1,0 +1,66 @@
+{
+  "resources_studied": 46,
+  "resources_by_state": {
+    "ENGINE_CONNECTED": 3,
+    "STUDIED": 27,
+    "ACQUIRED": 1,
+    "METHOD_STUDIED": 15
+  },
+  "fields_registry_n": 173,
+  "fields_by_area": {
+    "editorial": 10,
+    "ergonomics": 20,
+    "identity": 12,
+    "mathematics": 34,
+    "morphology": 24,
+    "semantics": 25,
+    "syntax": 25,
+    "usage": 23
+  },
+  "dictionary_forms_morphit": 405399,
+  "candidates_n": 1011,
+  "candidates_with_sheet": 1011,
+  "every_candidate_has_sheet": true,
+  "fact_status_counts": {
+    "OBSERVED": 8074,
+    "DERIVED": 0,
+    "INFERRED": 0,
+    "UNKNOWN": 166829,
+    "CONFLICT": 0,
+    "NOT_APPLICABLE": 0
+  },
+  "grammar_phenomena_n": 28,
+  "gf": {
+    "state": "TESTED",
+    "exe": true,
+    "pgf": true
+  },
+  "math_bounds_100x60": {
+    "P": 100,
+    "d": 60,
+    "r": 25,
+    "r_effective": 25,
+    "K": 1,
+    "m": 3,
+    "D_min_necessary": 240,
+    "b_alternatives_min": 4,
+    "F_min_necessary": 3840,
+    "sufficient": false,
+    "NOTE": "F e' formulazioni distinte raggiungibili come prima chiusura; non equivale a significati distinti; non generare F frasi a mano",
+    "proof_sketch": "D>=ceil(P*d/r) per conteggio occorrenze; ogni contesto aperto richiede P*K uscite, ciascuna parola copre <=r pagine => b; da ogni inizio, alberi di profondita m-1 con branching >=b => F>=D*b^(m-1)"
+  },
+  "math_example_match_spec": true,
+  "all_start_survivors": 0,
+  "discovery_ready": false,
+  "book_autonomous_config_found": false,
+  "LOCK": false,
+  "gates": {
+    "G1_AUDIT": "DONE",
+    "G2_ACQUIRE": "PARTIAL",
+    "G3_PROFILE": "PARTIAL",
+    "G4_ENGINE": "PARTIAL",
+    "G5_MATH": "PARTIAL",
+    "G6_SYNTHESIS": "BLOCKED_preflight_empty"
+  },
+  "NOTE": "fondamenta LMP avviate; molte risorse solo STUDIED; sintesi libro non avviata perche' nucleo all-start vuoto"
+}

@@ -104,36 +104,71 @@ def apply_category(category_id: str, *, enable: bool) -> dict[str, Any]:
     if category_id not in ids:
         return {"ok": False, "reason": "unknown_category", "allowed": sorted(ids)}
     forms = forms_for_category(category_id)
+    if enable:
+        from studio.services import exclusion_registry as EX
+
+        bulk = EX.add_exclusions_bulk(
+            forms,
+            reason_code="structural_category_" + category_id,
+            reason_text="Setaccio categoria " + category_id,
+            origin="POLICY",
+            rule="vocab_blacklist.apply_category",
+        )
+        return {
+            "ok": True,
+            "category": category_id,
+            "enable": True,
+            "changed": int(bulk.get("added_blacklist") or 0),
+            "blacklist_n": int(bulk.get("blacklist_n") or 0),
+            "category_forms_est": len(forms),
+            "registry_added": int(bulk.get("added_registry") or 0),
+        }
     proj = load_project()
     vocab = proj.get("vocabulary") if isinstance(proj.get("vocabulary"), dict) else {}
     bl = [str(x) for x in (vocab.get("blacklist") or [])]
-    bl_set = {x.lower() for x in bl}
-    changed = 0
-    if enable:
-        for f in forms:
-            if f.lower() not in bl_set:
-                bl.append(f)
-                bl_set.add(f.lower())
-                changed += 1
-    else:
-        remove = {f.lower() for f in forms}
-        before = len(bl)
-        bl = [x for x in bl if x.lower() not in remove]
-        changed = before - len(bl)
+    remove = {f.lower() for f in forms}
+    before = len(bl)
+    bl = [x for x in bl if x.lower() not in remove]
+    changed = before - len(bl)
     proj["vocabulary"] = {"blacklist": bl, "whitelist": []}
     save_project(proj)
     return {
         "ok": True,
         "category": category_id,
-        "enable": enable,
+        "enable": False,
         "changed": changed,
         "blacklist_n": len(bl),
         "category_forms_est": len(forms),
     }
 
 
+def forms_for_morph_markers(markers: list[str], *, limit: int = 20000) -> list[str]:
+    con = _connect()
+    if con is None:
+        return []
+    out: list[str] = []
+    seen: set[str] = set()
+    try:
+        for m in markers:
+            cur = con.execute(
+                "SELECT DISTINCT form FROM morph WHERE upper(tag) LIKE ? LIMIT ?",
+                ("%" + m.upper() + "%", limit),
+            )
+            for (form,) in cur:
+                key = str(form).lower()
+                if key in seen:
+                    continue
+                seen.add(key)
+                out.append(str(form))
+                if len(out) >= limit:
+                    return out
+    finally:
+        con.close()
+    return out
+
+
 def seed_book_noise() -> dict[str, Any]:
-    """Precarica rumore inutile al libro (simboli, cifre, NPR, prestiti…)."""
+    """Precarica rumore inutile al libro (simboli, cifre, NPR, prestiti, tag Morph)."""
     total = 0
     details = []
     for cid in (
@@ -148,7 +183,28 @@ def seed_book_noise() -> dict[str, Any]:
         r = apply_category(cid, enable=True)
         total += int(r.get("changed") or 0)
         details.append({"id": cid, "changed": r.get("changed")})
-    return {"ok": True, "added": total, "details": details, "seeded_noise": True}
+    from studio.services import exclusion_registry as EX
+
+    tag_forms = forms_for_morph_markers(
+        ["ABL", "PON", "SYM", "SENT", "SMI"], limit=20000
+    )
+    bulk = EX.add_exclusions_bulk(
+        tag_forms,
+        reason_code="structural_morph_tags",
+        reason_text="Etichette Morph rumore (ABL/PON/SYM/SENT/SMI)",
+        origin="POLICY",
+        rule="vocab_blacklist.seed_book_noise",
+    )
+    tag_n = int(bulk.get("added_blacklist") or 0)
+    total += tag_n
+    details.append({"id": "morph_tags_noise", "changed": tag_n})
+    return {
+        "ok": True,
+        "added": total,
+        "details": details,
+        "seeded_noise": True,
+        "policy": "setaccio_fase1_completo",
+    }
 
 
 def conflict_in_pages(pages: list[dict[str, Any]]) -> dict[str, Any]:

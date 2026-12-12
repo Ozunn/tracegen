@@ -1,0 +1,28 @@
+{"phenomenon": "Paradigmi morfologici", "state": "PARTIAL", "source": "Morph-it!", "notes": "forme/lemmi/tag"}
+{"phenomenon": "Flessioni nominali", "state": "PARTIAL", "source": "Morph-it!", "notes": "genere/numero mappati"}
+{"phenomenon": "Flessioni verbali", "state": "PARTIAL", "source": "Morph-it!", "notes": "modo/tempo/persona parziale"}
+{"phenomenon": "Accordi genere/numero", "state": "STUDIED", "source": "UD/GF", "notes": "unificatore LMP minimo"}
+{"phenomenon": "Persona", "state": "PARTIAL", "source": "Morph-it map", "notes": ""}
+{"phenomenon": "Tempi e modi", "state": "PARTIAL", "source": "Morph-it map", "notes": ""}
+{"phenomenon": "Soggetto espresso/sottinteso", "state": "NOT_COVERED", "source": "", "notes": ""}
+{"phenomenon": "Articoli/determinanti", "state": "PARTIAL", "source": "LexDB mini", "notes": ""}
+{"phenomenon": "Allomorfia (lo/il)", "state": "NOT_COVERED", "source": "", "notes": ""}
+{"phenomenon": "Preposizioni/reggenze", "state": "NOT_COVERED", "source": "T-PAS/LexIt non acquisiti", "notes": ""}
+{"phenomenon": "Clitici", "state": "NOT_COVERED", "source": "", "notes": ""}
+{"phenomenon": "Ausiliari", "state": "NOT_COVERED", "source": "", "notes": ""}
+{"phenomenon": "Transitivi/intransitivi", "state": "NOT_COVERED", "source": "", "notes": ""}
+{"phenomenon": "Valenze multiple", "state": "NOT_COVERED", "source": "T-PAS bloccato NC", "notes": ""}
+{"phenomenon": "Verbi pronominali", "state": "NOT_COVERED", "source": "", "notes": ""}
+{"phenomenon": "Impersonali", "state": "NOT_COVERED", "source": "", "notes": ""}
+{"phenomenon": "Negazioni/scope", "state": "NOT_COVERED", "source": "", "notes": ""}
+{"phenomenon": "Modalita'", "state": "NOT_COVERED", "source": "", "notes": ""}
+{"phenomenon": "Quantificazione", "state": "NOT_COVERED", "source": "", "notes": ""}
+{"phenomenon": "Coordinazione/subordinazione", "state": "NOT_COVERED", "source": "", "notes": ""}
+{"phenomenon": "Relative", "state": "NOT_COVERED", "source": "", "notes": ""}
+{"phenomenon": "Infiniti/nominalizzazioni", "state": "NOT_COVERED", "source": "", "notes": ""}
+{"phenomenon": "Predicazioni nominali", "state": "NOT_COVERED", "source": "", "notes": ""}
+{"phenomenon": "Ordine costituenti", "state": "NOT_COVERED", "source": "", "notes": ""}
+{"phenomenon": "Ellissi/costruzioni marcate", "state": "NOT_COVERED", "source": "", "notes": ""}
+{"phenomenon": "Polisemia / letture multiple", "state": "PARTIAL", "source": "Morph-it + unifier", "notes": "cura N/V/IMP"}
+{"phenomenon": "Restrizioni di selezione", "state": "NOT_COVERED", "source": "", "notes": ""}
+{"phenomenon": "Generazione GF RGL", "state": "PARTIAL", "source": "gf.exe + PGF D02", "notes": "non RGL completa come motore libro"}

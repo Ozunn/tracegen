@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-11",
-  "mandate": "035_REV_C",
+  "updated": "2026-12-12T02:00:00Z",
+  "mandate": "036_PIPELINE_A5",
+  "mandate_status": "PARTIAL_STOP",
+  "product_density_target": {
+    "P_min": 100,
+    "d_forms_per_page": 300,
+    "note": "chiarimento_20261211; 60=stima_prudente_GPT_storica"
+  },
+  "methodology_ref": "Evergreen/METODOLOGIA_FASE_PER_FASE.md",
   "states_allowed": [
     "BLOCKED",
     "DATA_AVAILABLE",
@@ -13,6 +20,326 @@
     "VALIDATED"
   ],
   "components": [
+    {
+      "component_id": "rastrello_tree_v2",
+      "description": "Rastrello albero folto: tree_path, ricerca+suggerimenti, lettere A-Z, default oracolo (oscenita/vezz-disp/impr/impf)",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "Evergreen/RASTRELLO_MANIFESTO.md",
+        "Evergreen/LMP/RASTRELLO_FILTERS.json",
+        "studio/services/rastrello_tree.py",
+        "studio/services/rastrello_morph.py",
+        "studio/services/rastrello_service.py",
+        "studio/qml/stations/VocabRastrelloPanel.qml",
+        "studio/qml/stations/RastrelloTreeNode.qml",
+        "studio/tests/test_rastrello_tree_v2.py"
+      ],
+      "paths_existing": [
+        "Evergreen/RASTRELLO_MANIFESTO.md",
+        "Evergreen/LMP/RASTRELLO_FILTERS.json",
+        "studio/services/rastrello_tree.py",
+        "studio/services/rastrello_morph.py",
+        "studio/services/rastrello_service.py",
+        "studio/qml/stations/VocabRastrelloPanel.qml",
+        "studio/qml/stations/RastrelloTreeNode.qml",
+        "studio/tests/test_rastrello_tree_v2.py"
+      ],
+      "version": "2.1",
+      "dependencies": [
+        "rastrello_manifesto_filters",
+        "rastrello_cascade_v1"
+      ],
+      "quantities": {
+        "checkable_filters": 22,
+        "tree_roots": 7
+      },
+      "data_origin": "author_decision_20261212 + Morph-it + LDNOOBW IT",
+      "licenses": "LDNOOBW IT CC-BY-4.0",
+      "tests": [
+        "studio/tests/test_rastrello_tree_v2.py"
+      ],
+      "last_test": "2026-12-12",
+      "outcome": "PASS",
+      "limits": "GUI collaudo autore §24 ancora dovuto"
+    },
+    {
+      "component_id": "rastrello_cascade_v1",
+      "description": "Cascata black: hide Libreria/Alias, passport frase, anteprima+conferma, sospensione DERIVATA",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "Evergreen/RASTRELLO_CASCADE_CONTRACT.md",
+        "studio/services/rastrello_cascade.py",
+        "studio/services/rastrello_service.py",
+        "studio/qml/stations/VocabRastrelloPanel.qml",
+        "studio/qml/stations/LibraryPage.qml",
+        "studio/qml/stations/AliasPage.qml",
+        "studio/tests/test_rastrello_cascade.py"
+      ],
+      "paths_existing": [
+        "Evergreen/RASTRELLO_CASCADE_CONTRACT.md",
+        "studio/services/rastrello_cascade.py",
+        "studio/services/rastrello_service.py",
+        "studio/qml/stations/VocabRastrelloPanel.qml",
+        "studio/qml/stations/LibraryPage.qml",
+        "studio/qml/stations/AliasPage.qml",
+        "studio/tests/test_rastrello_cascade.py"
+      ],
+      "version": "1.0",
+      "dependencies": [
+        "rastrello_manifesto_filters",
+        "exclusion_registry_v1"
+      ],
+      "quantities": {
+        "cascade_tests": 4
+      },
+      "data_origin": "author_decision_20261212",
+      "licenses": "n/a",
+      "notes": "fase3 gated until cascade closed; closed 2026-12-12"
+    },
+    {
+      "component_id": "rastrello_manifesto_filters",
+      "description": "Rastrello: manifesto Evergreen v2 + filtri albero JSON",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "Evergreen/RASTRELLO_MANIFESTO.md",
+        "Evergreen/LMP/RASTRELLO_FILTERS.json",
+        "studio/services/rastrello_service.py",
+        "studio/qml/stations/VocabRastrelloPanel.qml",
+        "studio/tests/test_rastrello.py"
+      ],
+      "paths_existing": [
+        "Evergreen/RASTRELLO_MANIFESTO.md",
+        "Evergreen/LMP/RASTRELLO_FILTERS.json",
+        "studio/services/rastrello_service.py",
+        "studio/qml/stations/VocabRastrelloPanel.qml",
+        "studio/tests/test_rastrello.py"
+      ],
+      "version": "rastrello_oracolo_v2.1",
+      "dependencies": [
+        "vocab_sieve_oracolo_button"
+      ],
+      "quantities": {
+        "checkable_filters": 22,
+        "documented_only": 12
+      },
+      "data_origin": "EDITORIAL_POLICY + Morph tools",
+      "licenses": "n/a",
+      "tests": [
+        "studio/tests/test_rastrello.py",
+        "studio/tests/test_rastrello_tree_v2.py"
+      ],
+      "last_test": "2026-12-12",
+      "outcome": "PASS",
+      "limits": "semantic filters documented_only; superseded UI by rastrello_tree_v2",
+      "missing_work": "slogan/temi motore in Qualita/G2",
+      "roadmap_ref": "R00"
+    },
+    {
+      "component_id": "vocab_sieve_oracolo_button",
+      "description": "Bottone Setaccia vocabolario: seed+INT+trattini libro-oracolo",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "studio/services/vocab_sieve.py",
+        "studio/services/editorial_classify.py",
+        "studio/qml/stations/VocabularyPage.qml",
+        "studio/tests/test_vocab_sieve.py"
+      ],
+      "paths_existing": [
+        "studio/services/vocab_sieve.py",
+        "studio/services/editorial_classify.py",
+        "studio/qml/stations/VocabularyPage.qml",
+        "studio/tests/test_vocab_sieve.py"
+      ],
+      "version": "vocab_sieve_oracolo_v1",
+      "dependencies": [
+        "setaccio_fase1_completo"
+      ],
+      "quantities": {},
+      "data_origin": "Morph-it INT + hyphen compounds + structural seed",
+      "licenses": "Morph-it",
+      "tests": [
+        "studio/tests/test_vocab_sieve.py"
+      ],
+      "last_test": "2026-12-12",
+      "outcome": "6/6 PASS; classify v3",
+      "limits": "no auto-AMMESSA; themes still Qualita",
+      "missing_work": "",
+      "roadmap_ref": "R00"
+    },
+    {
+      "component_id": "lmp_profile_sheet_fase3",
+      "description": "Scheda LMP full doors + tab Schede LMP (fase 3)",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "studio/services/lmp_profile_card.py",
+        "studio/qml/stations/VocabProfilesPanel.qml",
+        "studio/qml/stations/VocabularyPage.qml",
+        "studio/bridge.py",
+        "studio/bridge_ops.py",
+        "studio/tests/test_lmp_profile_fase3.py"
+      ],
+      "paths_existing": [
+        "studio/services/lmp_profile_card.py",
+        "studio/qml/stations/VocabProfilesPanel.qml",
+        "studio/qml/stations/VocabularyPage.qml",
+        "studio/bridge.py",
+        "studio/bridge_ops.py",
+        "studio/tests/test_lmp_profile_fase3.py"
+      ],
+      "version": "2026-12-12",
+      "dependencies": [
+        "lmp_doors_core_map",
+        "lmp_profile_card_lite",
+        "morphit_dictionary"
+      ],
+      "quantities": {
+        "observable_keys": 8,
+        "tests_pass": 4
+      },
+      "data_origin": "Morph-it + LMP_DOORS_CORE; LexO/VocBench-like sheet",
+      "licenses": "Morph-it",
+      "tests": [
+        "studio/tests/test_lmp_profile_fase3.py"
+      ],
+      "last_test": "2026-12-12",
+      "outcome": "4/4 PASS; OBSERVED morph + UNKNOWN syntax; GUI tab Schede LMP",
+      "limits": "not VALIDATED 173; Mix rete porte = fase 4",
+      "missing_work": "fase 4 Spezza/Mix doors; G2-G4 VALIDATED",
+      "roadmap_ref": "R00"
+    },
+    {
+      "component_id": "lmp_profile_card_lite",
+      "description": "Scheda profilo Morph OBSERVED su Vocabolario (fase 3 lite; UI superseduta da sheet)",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "studio/services/lmp_profile_card.py",
+        "studio/services/morph_map.py",
+        "studio/tests/test_lmp_profile_fase3.py"
+      ],
+      "paths_existing": [
+        "studio/services/lmp_profile_card.py",
+        "studio/services/morph_map.py",
+        "studio/tests/test_lmp_profile_fase3.py"
+      ],
+      "version": "2026-12-12",
+      "dependencies": [
+        "lmp_doors_core_map",
+        "morphit_dictionary"
+      ],
+      "quantities": {
+        "observable_keys": 8
+      },
+      "data_origin": "Morph-it tags via morph_map",
+      "licenses": "Morph-it",
+      "tests": [
+        "studio/tests/test_lmp_profile_fase3.py"
+      ],
+      "last_test": "2026-12-12",
+      "outcome": "4/4 PASS with full sheet; no fake syntax",
+      "limits": "superseded UI by lmp_profile_sheet_fase3",
+      "missing_work": "",
+      "roadmap_ref": "R00"
+    },
+    {
+      "component_id": "lmp_doors_core_map",
+      "description": "Mappa porte LMP day-1 da LMP_FIELDS + GUI tab Porte",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "Evergreen/LMP/LMP_DOORS_CORE.json",
+        "studio/services/lmp_doors.py",
+        "Piani/05_Schede_Cascata_Libro/12_MAPPA_PORTE_LMP.md",
+        "studio/qml/stations/VocabDoorsPanel.qml",
+        "studio/tests/test_lmp_doors_fase2.py"
+      ],
+      "paths_existing": [
+        "Evergreen/LMP/LMP_DOORS_CORE.json",
+        "studio/services/lmp_doors.py",
+        "Piani/05_Schede_Cascata_Libro/12_MAPPA_PORTE_LMP.md",
+        "studio/qml/stations/VocabDoorsPanel.qml",
+        "studio/tests/test_lmp_doors_fase2.py"
+      ],
+      "version": "2026-12-12",
+      "dependencies": [],
+      "quantities": {
+        "doors_n": 173,
+        "day1_mix_n": 38
+      },
+      "data_origin": "LMP_FIELDS curated classes",
+      "licenses": "n/a",
+      "tests": [
+        "studio/tests/test_lmp_doors_fase2.py"
+      ],
+      "last_test": "2026-12-12",
+      "outcome": "5/5 unittest PASS; mappa consultabile in GUI",
+      "limits": "MAP not VALIDATED profiles; fase 3 schede-per-forma",
+      "missing_work": "popolare schede su ammesse",
+      "roadmap_ref": "R00"
+    },
+    {
+      "component_id": "setaccio_fase1_completo",
+      "description": "Setaccio vocabolario classify v2 + zipf soft + bulk registry",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "studio/services/editorial_classify.py",
+        "studio/services/vocab_frequency.py",
+        "studio/tests/test_setaccio_fase1.py"
+      ],
+      "paths_existing": [
+        "studio/services/editorial_classify.py",
+        "studio/services/vocab_frequency.py",
+        "studio/tests/test_setaccio_fase1.py"
+      ],
+      "version": "2026-12-12",
+      "dependencies": [
+        "morphit_dictionary"
+      ],
+      "quantities": {},
+      "data_origin": "Morph-it tags + wordfreq",
+      "licenses": "Morph-it / wordfreq CC BY-SA",
+      "tests": [
+        "studio/tests/test_setaccio_fase1.py"
+      ],
+      "last_test": "2026-12-12",
+      "outcome": "6 assert PASS via pytest",
+      "limits": "AMMESSA non automatica; temi in Qualita",
+      "missing_work": "Mix ranking su zipf (fase 4)",
+      "roadmap_ref": "R00"
+    },
+    {
+      "component_id": "chiarimento_densita_metodo_20261211",
+      "description": "Target densita ~300 e metodo fase-per-fase",
+      "state": "DOCUMENTED_ONLY",
+      "paths": [
+        "Evergreen/CHIARIMENTO_DENSITA_E_METODO_20261211.md",
+        "Evergreen/METODOLOGIA_FASE_PER_FASE.md",
+        "Evergreen/PRODUCT_TARGET_BOOK_SCALE.md",
+        "Piani/05_Schede_Cascata_Libro",
+        "Piani/05_Schede_Cascata_Libro/11_CHECKLIST_AVANZAMENTO.md",
+        "AGENTS.md"
+      ],
+      "paths_existing": [
+        "Evergreen/CHIARIMENTO_DENSITA_E_METODO_20261211.md",
+        "Evergreen/METODOLOGIA_FASE_PER_FASE.md",
+        "Evergreen/PRODUCT_TARGET_BOOK_SCALE.md",
+        "Piani/05_Schede_Cascata_Libro",
+        "Piani/05_Schede_Cascata_Libro/11_CHECKLIST_AVANZAMENTO.md",
+        "AGENTS.md"
+      ],
+      "version": "2026-12-11",
+      "dependencies": [],
+      "quantities": {
+        "d_target": 300,
+        "P_min": 100
+      },
+      "data_origin": "author_clarification",
+      "licenses": "n/a",
+      "tests": [],
+      "last_test": "",
+      "outcome": "Evergreen e AGENTS allineati; 100x300 non ancora dimostrato",
+      "limits": "documentale; no LOCK",
+      "missing_work": "esecuzione sequenza piano 05 con metodologia",
+      "roadmap_ref": "R00"
+    },
     {
       "component_id": "biblioteca_italiana",
       "description": "Corpus/biblioteca fonti italiane",
@@ -1675,6 +2002,366 @@
       "last_test": "2026-12-11",
       "limits": "",
       "missing_work": ""
+    },
+    {
+      "component_id": "contratto_pipeline_editoriale_v1",
+      "description": "Contratto pipeline editoriale v1 (036)",
+      "state": "IMPLEMENTED",
+      "paths": [
+        "Evergreen/CONTRATTO_PIPELINE_EDITORIALE.md"
+      ],
+      "paths_existing": [
+        "Evergreen/CONTRATTO_PIPELINE_EDITORIALE.md"
+      ],
+      "outcome": "036 cycle1",
+      "roadmap_ref": "S036",
+      "version": "036",
+      "dependencies": [],
+      "quantities": {},
+      "data_origin": "036",
+      "licenses": "progetto",
+      "tests": [],
+      "last_test": "2026-12-11",
+      "limits": "",
+      "missing_work": ""
+    },
+    {
+      "component_id": "phrase_screening_v1",
+      "description": "Screening meccanico libreria G2",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "studio/services/phrase_screening.py"
+      ],
+      "paths_existing": [
+        "studio/services/phrase_screening.py"
+      ],
+      "outcome": "036 cycle1",
+      "roadmap_ref": "S036",
+      "version": "036",
+      "dependencies": [],
+      "quantities": {},
+      "data_origin": "036",
+      "licenses": "progetto",
+      "tests": [
+        "studio.tests.test_036_g2_g3_foundation"
+      ],
+      "last_test": "2026-12-11",
+      "limits": "superseded policy phrase_screening_reva_v2",
+      "missing_work": ""
+    },
+    {
+      "component_id": "phrase_screening_reva_v2",
+      "description": "Screening meccanico + diritti REV.A",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "studio/services/phrase_screening.py",
+        "studio/services/rights_screening.py"
+      ],
+      "paths_existing": [
+        "studio/services/phrase_screening.py",
+        "studio/services/rights_screening.py"
+      ],
+      "outcome": "036 REV.A",
+      "roadmap_ref": "S036",
+      "version": "036_reva",
+      "dependencies": [
+        "rights_screening_reva"
+      ],
+      "quantities": {},
+      "data_origin": "036",
+      "licenses": "progetto",
+      "tests": [
+        "studio.tests.test_036_reva_screening"
+      ],
+      "last_test": "2026-12-11",
+      "limits": "no fastText runtime",
+      "missing_work": "optional lid.176.ftz portable bind"
+    },
+    {
+      "component_id": "rights_screening_reva",
+      "description": "RIGHTS_UNVERIFIED su fonti sensibili",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "studio/services/rights_screening.py"
+      ],
+      "paths_existing": [
+        "studio/services/rights_screening.py"
+      ],
+      "outcome": "036 REV.A",
+      "roadmap_ref": "S036",
+      "version": "036_reva",
+      "dependencies": [],
+      "quantities": {},
+      "data_origin": "036",
+      "licenses": "progetto",
+      "tests": [
+        "studio.tests.test_036_reva_screening"
+      ],
+      "last_test": "2026-12-11",
+      "limits": "",
+      "missing_work": ""
+    },
+    {
+      "component_id": "identity_pool_freeze_reva",
+      "description": "FREEZE identity senza purge pool Spezza",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "studio/services/identity_pool.py",
+        "studio/services/split_service.py"
+      ],
+      "paths_existing": [
+        "studio/services/identity_pool.py",
+        "studio/services/split_service.py"
+      ],
+      "outcome": "036 REV.A",
+      "roadmap_ref": "S036",
+      "version": "036_reva",
+      "dependencies": [],
+      "quantities": {},
+      "data_origin": "036",
+      "licenses": "progetto",
+      "tests": [
+        "studio.tests.test_036_reva_screening"
+      ],
+      "last_test": "2026-12-11",
+      "limits": "",
+      "missing_work": ""
+    },
+    {
+      "component_id": "alias_pilot_reva_036",
+      "description": "Pilota alias 036 REV.A (selezione, audit, import staging)",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "studio/services/alias_pilot_reva.py",
+        "studio/out/run_036/alias_pilot_036_reva.jsonl",
+        "studio/out/run_036/import_alias_pilot_reva.py"
+      ],
+      "paths_existing": [
+        "studio/services/alias_pilot_reva.py",
+        "studio/out/run_036/alias_pilot_036_reva.jsonl",
+        "studio/out/run_036/import_alias_pilot_reva.py"
+      ],
+      "outcome": "105 voci AI_REVIEWED/EXPERIMENTAL_ELIGIBLE; no APPROVED_AUTHOR",
+      "roadmap_ref": "S036",
+      "version": "036_reva",
+      "dependencies": [
+        "phrase_screening_reva_v2",
+        "rights_screening_reva"
+      ],
+      "quantities": {
+        "pilot_aliases": 105
+      },
+      "data_origin": "studio/data_staging_036 + sample + Suttacentral CC0",
+      "licenses": "progetto",
+      "tests": [
+        "studio.tests.test_036_reva_alias_pilot"
+      ],
+      "last_test": "2026-12-11",
+      "limits": "non certificazione autore; ADMISSIBLE_PENDING_REVIEW su CC0",
+      "missing_work": "revisione umana APPROVED_AUTHOR"
+    },
+    {
+      "component_id": "exclusion_registry_v1",
+      "description": "Registro esclusioni centralizzato",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "studio/services/exclusion_registry.py"
+      ],
+      "paths_existing": [
+        "studio/services/exclusion_registry.py"
+      ],
+      "outcome": "036 cycle1",
+      "roadmap_ref": "S036",
+      "version": "036",
+      "dependencies": [],
+      "quantities": {},
+      "data_origin": "036",
+      "licenses": "progetto",
+      "tests": [
+        "studio.tests.test_036_g2_g3_foundation"
+      ],
+      "last_test": "2026-12-11",
+      "limits": "",
+      "missing_work": ""
+    },
+    {
+      "component_id": "kdp_a5_preset",
+      "description": "Preset KDP A5 148x210",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "studio/services/kdp_layout.py"
+      ],
+      "paths_existing": [
+        "studio/services/kdp_layout.py"
+      ],
+      "outcome": "036 cycle1",
+      "roadmap_ref": "S036",
+      "version": "036",
+      "dependencies": [],
+      "quantities": {},
+      "data_origin": "036",
+      "licenses": "progetto",
+      "tests": [
+        "studio.tests.test_036_g2_g3_foundation"
+      ],
+      "last_test": "2026-12-11",
+      "limits": "",
+      "missing_work": ""
+    },
+    {
+      "component_id": "editorial_classify_structural_v1",
+      "description": "Classificazione strutturale Morph-it G1",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "studio/services/editorial_classify.py",
+        "studio/out/run_036/editorial_classify_inventory.json"
+      ],
+      "paths_existing": [
+        "studio/services/editorial_classify.py",
+        "studio/out/run_036/editorial_classify_inventory.json"
+      ],
+      "outcome": "405399 forms; AMMESSA auto=0",
+      "roadmap_ref": "S036",
+      "version": "036",
+      "dependencies": [
+        "morphit_dictionary"
+      ],
+      "quantities": {
+        "forms": 405399,
+        "ammessa_auto": 0
+      },
+      "data_origin": "036",
+      "licenses": "progetto + Morph-it",
+      "tests": [],
+      "last_test": "2026-12-11",
+      "limits": "non semantica; non promuove AMMESSA",
+      "missing_work": ""
+    },
+    {
+      "component_id": "guardian_036",
+      "description": "Guardian indipendente progetto/snapshot",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "studio/services/guardian.py"
+      ],
+      "paths_existing": [
+        "studio/services/guardian.py"
+      ],
+      "outcome": "PASS consistency + book 104p",
+      "roadmap_ref": "S036",
+      "version": "036",
+      "dependencies": [],
+      "quantities": {},
+      "data_origin": "036",
+      "licenses": "progetto",
+      "tests": [
+        "studio.tests.test_036_guardian_provenance"
+      ],
+      "last_test": "2026-12-11",
+      "limits": "non certificazione editoriale",
+      "missing_work": ""
+    },
+    {
+      "component_id": "provenance_trace_036",
+      "description": "Catena provenienza forma",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "studio/services/provenance.py"
+      ],
+      "paths_existing": [
+        "studio/services/provenance.py"
+      ],
+      "outcome": "metti -> frase -> token -> pagine",
+      "roadmap_ref": "S036",
+      "version": "036",
+      "dependencies": [],
+      "quantities": {},
+      "data_origin": "036",
+      "licenses": "progetto",
+      "tests": [
+        "studio.tests.test_036_guardian_provenance"
+      ],
+      "last_test": "2026-12-11",
+      "limits": "",
+      "missing_work": ""
+    },
+    {
+      "component_id": "quality_five_views_036",
+      "description": "Qualita' 5 viste interne",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "studio/qml/stations/QualityPage.qml"
+      ],
+      "paths_existing": [
+        "studio/qml/stations/QualityPage.qml"
+      ],
+      "outcome": "Panoramica/Pensieri/Simboli/Percorsi/Diagnostica",
+      "roadmap_ref": "S036",
+      "version": "036",
+      "dependencies": [],
+      "quantities": {
+        "tabs": 5
+      },
+      "data_origin": "036",
+      "licenses": "progetto",
+      "tests": [],
+      "last_test": "2026-12-11",
+      "limits": "Guardian UI puo' restare ? se pipelineOp fallisce",
+      "missing_work": ""
+    },
+    {
+      "component_id": "mix_words_per_page_vs_density",
+      "description": "Allineamento tipografico vs densita' motore",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "studio/services/mix_engine.py",
+        "studio/services/mix_service.py"
+      ],
+      "paths_existing": [
+        "studio/services/mix_engine.py",
+        "studio/services/mix_service.py"
+      ],
+      "outcome": "words_per_page != density 1-8",
+      "roadmap_ref": "S036",
+      "version": "036",
+      "dependencies": [],
+      "quantities": {},
+      "data_origin": "036",
+      "licenses": "progetto",
+      "tests": [
+        "studio.tests.test_036_mix_density_align"
+      ],
+      "last_test": "2026-12-11",
+      "limits": "100x60 forme non fattibile con densita' motore attuale",
+      "missing_work": ""
+    },
+    {
+      "component_id": "proto_a5_frontier_104p",
+      "description": "Prototipo A5 fronte 104p dens2",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "studio/data_staging_036/snapshots/snap_20261211_210015_58a3e2.json",
+        "studio/out/run_036/proto_A5_frontier.pdf"
+      ],
+      "paths_existing": [
+        "studio/data_staging_036/snapshots/snap_20261211_210015_58a3e2.json",
+        "studio/out/run_036/proto_A5_frontier.pdf"
+      ],
+      "outcome": "PARTIAL; 2 forme/pagina; non 100x60",
+      "roadmap_ref": "S036",
+      "version": "036",
+      "dependencies": [],
+      "quantities": {
+        "pages_n": 104,
+        "density_engine": 2,
+        "distinct_forms_per_page": 2
+      },
+      "data_origin": "036 staging",
+      "licenses": "sperimentale",
+      "tests": [],
+      "last_test": "2026-12-11",
+      "limits": "book_valid false; CERTIFIED false",
+      "missing_work": "scala 60 forme/pag richiede contratto densita'/famiglie diverso"
     }
   ],
   "note": "DOCUMENTED_ONLY != IMPLEMENTED"

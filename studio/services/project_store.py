@@ -12,6 +12,8 @@ from typing import Any, Iterator
 ROOT = Path(__file__).resolve().parents[1]
 _DEFAULT_DATA = ROOT / "data"
 _ctx: dict[str, Path] = {"data": _DEFAULT_DATA}
+# Cache in RAM: evita di riparsare project.json (~40MB) a ogni chiamata
+_mem: dict[str, Any] = {"path": "", "mtime_ns": -1, "proj": None}
 
 
 def data_dir() -> Path:
@@ -26,8 +28,15 @@ def snapshots_dir() -> Path:
     return data_dir() / "snapshots"
 
 
+def clear_project_cache() -> None:
+    _mem["path"] = ""
+    _mem["mtime_ns"] = -1
+    _mem["proj"] = None
+
+
 def set_data_dir(path: Path | None) -> None:
     _ctx["data"] = Path(path) if path else _DEFAULT_DATA
+    clear_project_cache()
 
 
 @contextmanager
@@ -87,7 +96,19 @@ def load_project() -> dict[str, Any]:
         p = empty_project()
         save_project(p)
         return p
-    return json.loads(pp.read_text(encoding="utf-8"))
+    mtime_ns = pp.stat().st_mtime_ns
+    key = str(pp.resolve())
+    if (
+        _mem["proj"] is not None
+        and _mem["path"] == key
+        and _mem["mtime_ns"] == mtime_ns
+    ):
+        return _mem["proj"]
+    proj = json.loads(pp.read_text(encoding="utf-8"))
+    _mem["path"] = key
+    _mem["mtime_ns"] = mtime_ns
+    _mem["proj"] = proj
+    return proj
 
 
 def save_project(proj: dict[str, Any]) -> dict[str, Any]:
@@ -96,9 +117,14 @@ def save_project(proj: dict[str, Any]) -> dict[str, Any]:
     proj["updated"] = time.time()
     pp = project_path()
     tmp = pp.with_suffix(".tmp")
-    blob = json.dumps(proj, ensure_ascii=False, indent=2)
+    # Compatto: meno I/O e file piu' piccolo (stesso JSON valido)
+    blob = json.dumps(proj, ensure_ascii=False, separators=(",", ":"))
     tmp.write_text(blob, encoding="utf-8")
     tmp.replace(pp)
+    key = str(pp.resolve())
+    _mem["path"] = key
+    _mem["mtime_ns"] = pp.stat().st_mtime_ns
+    _mem["proj"] = proj
     return {"ok": True, "path": str(pp), "sha256": _sha_text(blob)}
 
 
@@ -112,7 +138,7 @@ def write_snapshot(payload: dict[str, Any]) -> dict[str, Any]:
     sid = "snap_" + time.strftime("%Y%m%d_%H%M%S") + "_" + uuid.uuid4().hex[:6]
     path = snap / f"{sid}.json"
     body = {"snapshot_id": sid, "created": time.time(), "experimental": True, **payload}
-    text = json.dumps(body, ensure_ascii=False, indent=2)
+    text = json.dumps(body, ensure_ascii=False, separators=(",", ":"))
     path.write_text(text, encoding="utf-8")
     return {"ok": True, "snapshot_id": sid, "path": str(path), "sha256": _sha_text(text)}
 

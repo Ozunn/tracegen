@@ -1,0 +1,32 @@
+{
+  "zip_path": "d:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Evergreen\\Tracegen_LMP_Evergreen.zip",
+  "zip_sha256": "dd93acd2d1e54bb23f1ca92cacb1ed1808fb3d72a7cf7d06cb79397633a5b84e",
+  "expected_sha256": "66d13d1bcfee495e924d4eed5c8ec2cc4b9b67fe29b8a50be22e6eb54af85252",
+  "zip_match_expected": false,
+  "NOTE": "Cartella gia estratta in Evergreen/Tracegen_LMP_Evergreen; ZIP ricreato localmente se SHA diverso",
+  "imported_to": "Evergreen/LMP",
+  "files": {
+    "README.md": {
+      "exists": true,
+      "bytes": 714,
+      "sha256": "32070e19796c8e450d98a1c1dcadccbad277a198880011199c93a18e0f6e8fcd"
+    },
+    "LMP_SPEC.md": {
+      "exists": true,
+      "bytes": 16467,
+      "sha256": "76a0c8676524ca3e970db6e291291c2aeff9c451ba9478c49ef2ec559f889b00"
+    },
+    "LMP_FIELDS.json": {
+      "exists": true,
+      "bytes": 88032,
+      "sha256": "497f98504f8387be9e3e75c515fd13cd16bc9700d45c54e083610e0032d45e99"
+    },
+    "LMP_SOURCES.md": {
+      "exists": true,
+      "bytes": 8196,
+      "sha256": "d9a04838e00296163dacadf6f938f994c748c5fe6f61f51f76039aecf556ac83"
+    }
+  },
+  "fields_n": 173,
+  "schema_version": "1.0-proposed"
+}

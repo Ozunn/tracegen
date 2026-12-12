@@ -6,25 +6,16 @@ from pathlib import Path
 from typing import Any
 
 from studio.services import vocab_blacklist as VB
+from studio.services import vocab_card as VC
+from studio.services import vocab_pool as VP
 from studio.services.project_store import load_project, save_project
+
+# Compat test / bridge legacy
+_card_from_rows = VC.card_from_rows
 
 _LAB = Path(__file__).resolve().parents[2] / "Esperimenti" / "r00_u01_k0_lo"
 _MORPH = _LAB / "p3c" / "data" / "morphit_048.sqlite"
-
-
-def _role_from_tag(tag: str) -> str:
-    t = tag or ""
-    if "VER:" in t:
-        return "VERB"
-    if t.startswith("ADV") or " ADV" in f" {t}":
-        return "ADV"
-    if "ADJ:" in t:
-        return "ADJ"
-    if "NOUN" in t:
-        return "NOUN"
-    if "PRO:" in t or "DET:" in t or "PRE" in t or "CON" in t:
-        return "FUNC"
-    return "UNKNOWN"
+_morph_stats_cache: dict[str, Any] | None = None
 
 
 def _lists(proj: dict[str, Any]) -> dict[str, Any]:
@@ -46,70 +37,66 @@ def _connect() -> sqlite3.Connection | None:
     return con
 
 
+def _morph_totals(con: sqlite3.Connection) -> dict[str, int]:
+    global _morph_stats_cache
+    if _morph_stats_cache is not None:
+        return _morph_stats_cache
+    _morph_stats_cache = {
+        "rows_morph": int(con.execute("SELECT COUNT(*) FROM morph").fetchone()[0]),
+        "forms_distinct": int(
+            con.execute("SELECT COUNT(DISTINCT form) FROM morph").fetchone()[0]
+        ),
+        "lemmas_distinct": int(
+            con.execute("SELECT COUNT(DISTINCT lemma) FROM morph").fetchone()[0]
+        ),
+        "npr_forms": int(
+            con.execute(
+                "SELECT COUNT(DISTINCT form) FROM morph WHERE tag LIKE '%NPR%'"
+            ).fetchone()[0]
+        ),
+    }
+    return _morph_stats_cache
+
+
 def stats() -> dict[str, Any]:
     con = _connect()
     if con is None:
         return {"ok": False, "reason": "morphit_missing", "path": str(_MORPH)}
     try:
-        n = con.execute("SELECT COUNT(*) FROM morph").fetchone()[0]
-        nf = con.execute("SELECT COUNT(DISTINCT form) FROM morph").fetchone()[0]
-        nl = con.execute("SELECT COUNT(DISTINCT lemma) FROM morph").fetchone()[0]
-        npr = con.execute(
-            "SELECT COUNT(DISTINCT form) FROM morph WHERE tag LIKE '%NPR%'"
-        ).fetchone()[0]
+        totals = _morph_totals(con)
+        proj = load_project()
+        lists = _lists(proj)
+        ew = (proj.get("vocabulary") or {}).get("editorial_whitelist") or {}
+        ew_forms = list(ew.get("forms") or []) if isinstance(ew, dict) else []
+        ew_n = int(ew.get("n") or len(ew_forms)) if isinstance(ew, dict) else 0
+        bl_list = list(lists.get("blacklist") or [])
+        pool = VP.pool_counts(con, [str(x) for x in bl_list])
     finally:
         con.close()
-    proj = load_project()
-    lists = _lists(proj)
     return {
         "ok": True,
-        "rows_morph": n,
-        "forms_distinct": nf,
-        "lemmas_distinct": nl,
-        "npr_forms": npr,
-        "blacklist_n": len(lists.get("blacklist") or []),
-        "whitelist_n": 0,
-        "whitelist_disabled": True,
+        "rows_morph": totals["rows_morph"],
+        "forms_distinct": totals["forms_distinct"],
+        "lemmas_distinct": totals["lemmas_distinct"],
+        "npr_forms": totals["npr_forms"],
+        "blacklist_n": len(bl_list),
+        "italian_pool_n": pool.get("italian_pool_n") or 0,
+        "black_in_pool_n": pool.get("black_in_pool_n") or 0,
+        "remaining_n": pool.get("remaining_n") or 0,
+        "whitelist_n": ew_n,
+        "whitelist_disabled": False,
+        "editorial_whitelist_policy": (ew.get("policy") if isinstance(ew, dict) else None),
         "source": "Morph-it 048",
         "path": str(_MORPH),
         "italian_note": (
             "Morph-it e' morfologia italiana: include anche NPR, emoticon, "
-            "cifre e prestiti. Non e' un dizionario solo-libro."
+            "cifre e prestiti. Non e' un dizionario solo-libro. "
+            f"Dopo rastrello (solo italiane alphabetiche): restanti "
+            f"{pool.get('remaining_n') or 0} "
+            f"(escluse nel pool {pool.get('black_in_pool_n') or 0}; "
+            f"blacklist totale {len(bl_list)})."
         ),
         "categories": VB.CATEGORIES,
-    }
-
-
-def _card_from_rows(
-    form: str,
-    morph_rows: list[tuple[Any, ...]],
-    *,
-    bl: set[str],
-) -> dict[str, Any]:
-    key = str(form).lower()
-    tags = [str(t or "") for _, _, t in morph_rows]
-    lemmas = []
-    for _, lem, _ in morph_rows:
-        if lem and lem not in lemmas:
-            lemmas.append(lem)
-    hint = VB.italian_hint(str(form), tags or [""])
-    role = _role_from_tag(tags[0] if tags else "")
-    return {
-        "form": form,
-        "form_key": key,
-        "role": role,
-        "lemmas": lemmas,
-        "tags": tags[:6],
-        "readings": [{"lemma": lem, "tag": tag} for _, lem, tag in morph_rows[:8]],
-        "count": max(1, len(morph_rows)),
-        "blacklisted": key in bl,
-        "whitelisted": False,
-        "kinds": hint["kinds"],
-        "likely_italian": hint["likely_italian"],
-        "ambiguous": len(morph_rows) > 1,
-        "unknown_morph": len(morph_rows) == 0,
-        "examples": [],
-        "phrase_ids": [],
     }
 
 
@@ -124,7 +111,7 @@ def list_cards(
 ) -> dict[str, Any]:
     """Elenco paginato Morph-it. bl_filter: all|blacklisted|allowed."""
     con = _connect()
-    st = stats()
+    # Non richiamare stats() qui: raddoppiava Morph COUNT + pool (avvio lentissimo)
     proj = load_project()
     lists = _lists(proj)
     bl_raw = [str(x) for x in lists.get("blacklist") or []]
@@ -135,25 +122,39 @@ def list_cards(
     blf = (bl_filter or "all").strip().lower()
     lim = max(20, min(200, int(limit)))
     off = max(0, int(offset))
+    forms_n = 0
+    lemmas_n = 0
+    if con is not None:
+        totals = _morph_totals(con)
+        forms_n = totals["forms_distinct"]
+        lemmas_n = totals["lemmas_distinct"]
     base = {
         "ok": True,
         "limit": lim,
         "offset": off,
         "bl_filter": blf,
         "kind": kind_u,
-        "forms_distinct": st.get("forms_distinct"),
-        "lemmas_distinct": st.get("lemmas_distinct"),
+        "forms_distinct": forms_n,
+        "lemmas_distinct": lemmas_n,
         "blacklist_n": len(bl),
         "whitelist_n": 0,
         "whitelist_disabled": True,
         "source": "Morph-it 048",
         "complete": True,
-        "italian_note": st.get("italian_note"),
+        "italian_note": "",
         "categories": VB.CATEGORIES,
-        "note": "Blacklist-only: tutto il resto e' ammesso.",
+        "note": "Setaccio: ESCLUSA in blacklist; italiane = DA_VALUTARE (no AMMESSA auto).",
     }
     if con is None:
-        return {**st, **base, "rows": [], "n": 0, "n_matched_est": 0, "filter_n": 0}
+        return {
+            **base,
+            "ok": False,
+            "reason": "morphit_missing",
+            "rows": [],
+            "n": 0,
+            "n_matched_est": 0,
+            "filter_n": 0,
+        }
 
     # RADICE: filtro Blacklist legge dalla lista, non da un campione "Solo italiane"
     if blf == "blacklisted":
@@ -167,7 +168,7 @@ def list_cards(
             )
             morph_rows = list(cur.fetchall())
             disp = morph_rows[0][0] if morph_rows else form
-            card = _card_from_rows(disp, morph_rows, bl=bl)
+            card = VC.card_from_rows(disp, morph_rows, bl=bl)
             card["blacklisted"] = True
             if role_u and role_u != "TUTTI" and card["role"] != role_u:
                 continue
@@ -192,9 +193,50 @@ def list_cards(
     fetch_n = lim * 12 + off + 120
     use_py_slice_off = True
     sql_filter_n: int | None = None
-    _alpha = (
-        "form GLOB '[A-Za-zÀÈÉÌÍÎÒÓÙÚàèéìíîòóùú]*' AND tag NOT LIKE '%NPR%'"
-    )
+    pool_meta: dict[str, Any] = {}
+    _alpha = VP.ALPHA_SQL
+    # Default libro: solo restanti italiane — conteggio e pagina veri
+    if (
+        not q
+        and kind_u == "italian_word"
+        and blf in {"allowed", "ok", "white"}
+        and (not role_u or role_u == "TUTTI")
+    ):
+        morph_rows, pool_meta = VP.fetch_remaining_italian(
+            con, bl_raw, limit=lim, offset=off
+        )
+        agg_pre: dict[str, dict[str, Any]] = {}
+        for form, lemma, tag in morph_rows:
+            key = str(form).lower()
+            card = agg_pre.get(key)
+            if card is None:
+                card = VC.card_from_rows(str(form), [(form, lemma, tag)], bl=bl)
+                agg_pre[key] = card
+            else:
+                if lemma and lemma not in card["lemmas"]:
+                    card["lemmas"].append(lemma)
+                if tag and tag not in card["tags"] and len(card["tags"]) < 6:
+                    card["tags"].append(tag)
+                card["readings"].append({"lemma": lemma, "tag": tag})
+                card["count"] += 1
+        con.close()
+        rows_out = list(agg_pre.values())
+        rows_out.sort(key=lambda r: (r.get("form") or "").lower())
+        page_out = rows_out[:lim]
+        rem = int(pool_meta.get("remaining_n") or len(rows_out))
+        return {
+            **base,
+            "rows": page_out,
+            "n": len(page_out),
+            "n_matched_est": rem,
+            "filter_n": rem,
+            "remaining_n": rem,
+            "italian_pool_n": pool_meta.get("italian_pool_n") or 0,
+            "black_in_pool_n": pool_meta.get("black_in_pool_n") or 0,
+            "page_from": off + 1 if page_out else 0,
+            "page_to": off + len(page_out),
+        }
+
     if q:
         cur = con.execute(
             "SELECT form, lemma, tag FROM morph "
@@ -234,13 +276,13 @@ def list_cards(
         )
     agg: dict[str, dict[str, Any]] = {}
     for form, lemma, tag in cur:
-        r = _role_from_tag(str(tag or ""))
+        r = VC.role_from_tag(str(tag or ""))
         if role_u and role_u != "TUTTI" and r != role_u:
             continue
         key = str(form).lower()
         card = agg.get(key)
         if card is None:
-            card = _card_from_rows(str(form), [(form, lemma, tag)], bl=bl)
+            card = VC.card_from_rows(str(form), [(form, lemma, tag)], bl=bl)
             agg[key] = card
         else:
             if lemma and lemma not in card["lemmas"]:

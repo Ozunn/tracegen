@@ -1,0 +1,59 @@
+{
+  "schema_version": "2.4",
+  "policy_id": "rastrello_oracolo_v2",
+  "manifesto": "Evergreen/RASTRELLO_MANIFESTO.md",
+  "editorial_policy": "Evergreen/EDITORIAL_POLICY.md",
+  "tree_ui": true,
+  "invariants": [
+    {"id": "no_auto_ammessa", "label_it": "Niente ammissione automatica al libro", "locked": true},
+    {"id": "keep_function_words", "label_it": "Conservare parole di collegamento (senza trattino)", "locked": true},
+    {"id": "zipf_soft_only", "label_it": "Frequenza solo come preferenza (mai esclusione dura)", "locked": true},
+    {"id": "no_dark_theme_hard_ban", "label_it": "Non escludere dolore/morte/oscurità solo per tema", "locked": true},
+    {"id": "keep_pres_past_fut", "label_it": "Preservare presente / passato / futuro (non esclusi di default)", "locked": true}
+  ],
+  "filters": [
+    {"filter_id": "structural_symbols", "label_it": "Simboli e punteggiatura", "tree_path": ["Rumore e grafia", "Simboli"], "tool": "category", "effect": "hard_exclude", "default_enabled": true, "implemented": true, "category_id": "symbols", "letter": "S"},
+    {"filter_id": "structural_digits", "label_it": "Numeri / cifre", "tree_path": ["Rumore e grafia", "Numeri"], "tool": "category", "effect": "hard_exclude", "default_enabled": true, "implemented": true, "category_id": "digits", "letter": "N"},
+    {"filter_id": "structural_emoticons", "label_it": "Emoticon / ASCII art", "tree_path": ["Rumore e grafia", "Emoticon"], "tool": "category", "effect": "hard_exclude", "default_enabled": true, "implemented": true, "category_id": "emoticons", "letter": "E"},
+    {"filter_id": "structural_special", "label_it": "Caratteri speciali misti", "tree_path": ["Rumore e grafia", "Speciali"], "tool": "category", "effect": "hard_exclude", "default_enabled": true, "implemented": true, "category_id": "special", "letter": "C"},
+    {"filter_id": "structural_non_italian", "label_it": "Grafie non italiane", "tree_path": ["Rumore e grafia", "Non IT"], "tool": "category", "effect": "hard_exclude", "default_enabled": true, "implemented": true, "category_id": "non_italian", "letter": "G"},
+    {"filter_id": "morph_tag_noise", "label_it": "Tag Morph rumore (ABL/PON/SYM/SENT/SMI)", "tree_path": ["Rumore e grafia", "Tag Morph"], "tool": "morph_markers", "effect": "hard_exclude", "default_enabled": true, "implemented": true, "morph_markers": ["ABL", "PON", "SYM", "SENT", "SMI"], "letter": "T"},
+    {"filter_id": "hyphen_compounds", "label_it": "Parole con trattino", "tree_path": ["Rumore e grafia", "Trattini"], "tool": "hyphen", "effect": "hard_exclude", "default_enabled": true, "implemented": true, "letter": "P"},
+
+    {"filter_id": "proper_names", "label_it": "Nomi propri (NPR)", "tree_path": ["Nomi e prestiti", "Nomi propri"], "tool": "category", "effect": "hard_exclude", "default_enabled": true, "implemented": true, "category_id": "proper_names", "letter": "N"},
+    {"filter_id": "english_ish", "label_it": "Prestiti / finali inglesi", "tree_path": ["Nomi e prestiti", "Anglicismi"], "tool": "category", "effect": "hard_exclude", "default_enabled": true, "implemented": true, "category_id": "english_ish", "letter": "A"},
+
+    {"filter_id": "lexicon_obscenity", "label_it": "Oscenità / volgarità (lista LDNOOBW IT)", "tree_path": ["Registro e decoro", "Oscenità"], "tool": "obscenity", "morph_kind": "obscenity", "effect": "hard_exclude", "default_enabled": true, "implemented": true, "letter": "O", "manifesto_ref": "libro contemplativo: fuori registro volgare"},
+    {"filter_id": "evaluative_vezz_disp", "label_it": "Vezzeggiativi e dispregiativi", "tree_path": ["Registro e decoro", "Valutativi"], "tool": "evaluative", "morph_kind": "evaluative", "effect": "hard_exclude", "default_enabled": true, "implemented": true, "letter": "V", "manifesto_ref": "niente -accio/-uccio e simili sul libro"},
+    {"filter_id": "morph_interjections", "label_it": "Interiezioni (INT)", "tree_path": ["Registro e decoro", "Interiezioni"], "tool": "int", "effect": "hard_exclude", "default_enabled": true, "implemented": true, "letter": "I"},
+
+    {"filter_id": "morph_verb_imperative", "label_it": "Imperativo", "tree_path": ["Forme verbali", "Modi", "Imperativo"], "tool": "morph_tag", "morph_kind": "tag", "tag_include": ["impr"], "tag_exclude": ["impf"], "effect": "hard_exclude", "default_enabled": true, "implemented": true, "letter": "I"},
+    {"filter_id": "morph_verb_gerund", "label_it": "Gerundio", "tree_path": ["Forme verbali", "Modi", "Gerundio"], "tool": "morph_tag", "tag_include": ["ger+"], "effect": "hard_exclude", "default_enabled": false, "implemented": true, "letter": "G"},
+    {"filter_id": "morph_verb_subjunctive", "label_it": "Congiuntivo", "tree_path": ["Forme verbali", "Modi", "Congiuntivo"], "tool": "morph_tag", "tag_include": ["sub+"], "effect": "hard_exclude", "default_enabled": false, "implemented": true, "letter": "C"},
+    {"filter_id": "morph_verb_conditional", "label_it": "Condizionale", "tree_path": ["Forme verbali", "Modi", "Condizionale"], "tool": "morph_tag", "tag_include": [":cond+", "VER:cond"], "effect": "hard_exclude", "default_enabled": false, "implemented": true, "letter": "C"},
+    {"filter_id": "morph_verb_infinitive", "label_it": "Infinito", "tree_path": ["Forme verbali", "Modi", "Infinito"], "tool": "morph_tag", "tag_include": ["inf+"], "effect": "hard_exclude", "default_enabled": false, "implemented": true, "letter": "I"},
+    {"filter_id": "morph_verb_participle", "label_it": "Participio", "tree_path": ["Forme verbali", "Modi", "Participio"], "tool": "morph_tag", "tag_include": ["part+"], "effect": "hard_exclude", "default_enabled": false, "implemented": true, "letter": "P"},
+    {"filter_id": "morph_verb_clitics", "label_it": "Verbi con clitici attaccati", "tree_path": ["Forme verbali", "Clitici"], "tool": "morph_tag", "tag_include": ["+lo", "+la", "+li", "+le", "+mi", "+ti", "+si", "+ci", "+vi", "+ne", "+gli"], "effect": "hard_exclude", "default_enabled": false, "implemented": true, "letter": "C"},
+
+    {"filter_id": "morph_tense_imperfect", "label_it": "Imperfetto (escludi)", "tree_path": ["Forme verbali", "Tempi da escludere", "Imperfetto"], "tool": "morph_tag", "tag_include": ["impf"], "tag_exclude": ["impr"], "effect": "hard_exclude", "default_enabled": true, "implemented": true, "letter": "I", "manifesto_ref": "restano presente/passato/futuro"},
+    {"filter_id": "doc_keep_present", "label_it": "Presente (conservato — non è esclusione)", "tree_path": ["Forme verbali", "Tempi conservati", "Presente"], "tool": "none", "effect": "documented_only", "default_enabled": false, "implemented": false, "blocked_reason_it": "Invariante: non si esclude. Solo informativo.", "letter": "P"},
+    {"filter_id": "doc_keep_past", "label_it": "Passato (conservato — non è esclusione)", "tree_path": ["Forme verbali", "Tempi conservati", "Passato"], "tool": "none", "effect": "documented_only", "default_enabled": false, "implemented": false, "blocked_reason_it": "Invariante: non si esclude. Solo informativo.", "letter": "P"},
+    {"filter_id": "doc_keep_future", "label_it": "Futuro (conservato — non è esclusione)", "tree_path": ["Forme verbali", "Tempi conservati", "Futuro"], "tool": "none", "effect": "documented_only", "default_enabled": false, "implemented": false, "blocked_reason_it": "Invariante: non si esclude. Solo informativo.", "letter": "F"},
+
+    {"filter_id": "morph_adj_comparative", "label_it": "Aggettivi comparativi", "tree_path": ["Aggettivi", "Grado", "Comparativo"], "tool": "morph_tag", "tag_include": ["ADJ:comp"], "effect": "hard_exclude", "default_enabled": false, "implemented": true, "letter": "C"},
+    {"filter_id": "morph_adj_superlative", "label_it": "Aggettivi superlativi", "tree_path": ["Aggettivi", "Grado", "Superlativo"], "tool": "morph_tag", "tag_include": ["ADJ:sup"], "effect": "hard_exclude", "default_enabled": false, "implemented": true, "letter": "S"},
+
+    {"filter_id": "doc_adv_manner_ban", "label_it": "Avverbi di modo (lista chiusa)", "tree_path": ["Altre parti del discorso", "Avverbi"], "tool": "none_yet", "effect": "documented_only", "default_enabled": false, "implemented": false, "blocked_reason_it": "Serve lista editoriale; non Morph puro.", "letter": "A"},
+    {"filter_id": "doc_foreign_scripts", "label_it": "Alfabeti non latini", "tree_path": ["Altre parti del discorso", "Script"], "tool": "none_yet", "effect": "documented_only", "default_enabled": false, "implemented": false, "blocked_reason_it": "Parzialmente coperto da grafie non IT.", "letter": "A"},
+    {"filter_id": "doc_archaic_spellings", "label_it": "Grafie arcaiche / letterarie rare", "tree_path": ["Altre parti del discorso", "Arcaismi grafici"], "tool": "none_yet", "effect": "documented_only", "default_enabled": false, "implemented": false, "blocked_reason_it": "Serve dizionario diacronico; non day-1.", "letter": "G"},
+
+    {"filter_id": "doc_slogan_motivational", "label_it": "Slogan / motivazionali / proverbi inflazionati", "tree_path": ["Contenuto editoriale (dopo)", "Slogan"], "tool": "none_yet", "effect": "documented_only", "default_enabled": false, "implemented": false, "blocked_reason_it": "Qualita / G2, non Morph.", "letter": "S"},
+    {"filter_id": "doc_pseudoscience", "label_it": "Pseudoscienza / manipolazione", "tree_path": ["Contenuto editoriale (dopo)", "Pseudoscienza"], "tool": "none_yet", "effect": "documented_only", "default_enabled": false, "implemented": false, "blocked_reason_it": "Policy testuale; niente motore Morph.", "letter": "P"},
+    {"filter_id": "doc_moralism", "label_it": "Moralismo / colpevolizzazione", "tree_path": ["Contenuto editoriale (dopo)", "Moralismo"], "tool": "none_yet", "effect": "documented_only", "default_enabled": false, "implemented": false, "blocked_reason_it": "Giudizio editoriale in Qualita.", "letter": "M"},
+    {"filter_id": "doc_prosperity_gospel", "label_it": "Culto ricchezza / successo", "tree_path": ["Contenuto editoriale (dopo)", "Successo"], "tool": "none_yet", "effect": "documented_only", "default_enabled": false, "implemented": false, "blocked_reason_it": "EDITORIAL_POLICY; non setaccio Morph.", "letter": "C"},
+    {"filter_id": "doc_prefer_introspection", "label_it": "Privilegiare introspezione (preferenza, non ban)", "tree_path": ["Contenuto editoriale (dopo)", "Introspezione"], "tool": "none_as_hard_exclude", "effect": "documented_only", "default_enabled": false, "implemented": false, "blocked_reason_it": "Preferenza Mix/schede, non esclusione.", "letter": "I"},
+    {"filter_id": "doc_dialect_heavy", "label_it": "Dialettalismi marcati", "tree_path": ["Contenuto editoriale (dopo)", "Dialetto"], "tool": "none_yet", "effect": "documented_only", "default_enabled": false, "implemented": false, "blocked_reason_it": "Serve lessico regionale; decisione autore.", "letter": "D"},
+    {"filter_id": "doc_tech_jargon", "label_it": "Jargon tecnico / informatico", "tree_path": ["Contenuto editoriale (dopo)", "Tecnico"], "tool": "none_yet", "effect": "documented_only", "default_enabled": false, "implemented": false, "blocked_reason_it": "Lista dominio; non Morph.", "letter": "J"},
+    {"filter_id": "doc_cliche_spiritual", "label_it": "Cliché spiritualeggiante", "tree_path": ["Contenuto editoriale (dopo)", "Cliché"], "tool": "none_yet", "effect": "documented_only", "default_enabled": false, "implemented": false, "blocked_reason_it": "Senso/Qualita, non tag Morph.", "letter": "C"}
+  ]
+}

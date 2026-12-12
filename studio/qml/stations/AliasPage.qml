@@ -9,21 +9,24 @@ Item {
     property var bridge
     property var rows: []
     property int selected: -1
+    property int hiddenN: 0
+    property bool showHidden: false
     property bool editMode: false
     property string draftInfo: ""
     property string previewBody: "Seleziona una riga"
+    property string cascadeMsg: ""
 
     function persist() {
         if (!bridge) return
         var id = selected >= 0 && selected < rows.length ? rows[selected].id : ""
         bridge.saveUiPrefs(JSON.stringify({
-            alias: { search: search.text, selected_id: id }
+            alias: { search: search.text, selected_id: id, show_hidden: page.showHidden }
         }))
     }
 
     function refresh() {
         if (!bridge) { rows = []; return }
-        var raw = JSON.parse(bridge.listPairs(search.text))
+        var raw = JSON.parse(bridge.listPairsCascade(search.text, page.showHidden))
         var rs = raw.rows || []
         var copy = []
         for (var i = 0; i < rs.length; i++) {
@@ -41,10 +44,15 @@ Item {
                 reason: rs[i].reason || "",
                 note: rs[i].note || "",
                 source_path: rs[i].source_path || "",
-                provenance: rs[i].provenance || ""
+                provenance: rs[i].provenance || "",
+                black_hits: rs[i].black_hits || [],
+                cascade_hidden: !!rs[i].cascade_hidden,
+                suspended_black: !!rs[i].suspended_black
             })
         }
         rows = copy
+        hiddenN = raw.hidden_n || 0
+        cascadeMsg = raw.message || ""
         try {
             var prefs = (JSON.parse(bridge.getUiPrefs()).ui_prefs || {}).alias || {}
             if (prefs.selected_id) {
@@ -109,7 +117,7 @@ Item {
 
     function statusTone(st) {
         if (st === "APPROVATO_AUTORE") return "pass"
-        if (st === "DA_RIVEDERE") return "warn"
+        if (st === "DA_RIVEDERE" || st === "SOSPESO_BLACK") return "warn"
         if (st === "MISSING" || !st) return "fail"
         return "neutral"
     }
@@ -119,6 +127,7 @@ Item {
         if (st === "DA_RIVEDERE") return "Da rivedere"
         if (st === "BOZZA") return "Bozza"
         if (st === "MISSING") return "Mancante"
+        if (st === "SOSPESO_BLACK") return "Sospeso (black)"
         return st || "—"
     }
 
@@ -160,6 +169,21 @@ Item {
                 font.pixelSize: 22
                 font.family: Theme.serifFont
                 Layout.fillWidth: true
+            }
+            StatusChip {
+                visible: page.hiddenN > 0 || page.showHidden
+                label: page.hiddenN + " nascosti"
+                tone: page.hiddenN ? "warn" : "neutral"
+            }
+            DarkCheckBox {
+                text: "Mostra nascosti"
+                checked: page.showHidden
+                textColor: Theme.textDim
+                Layout.preferredWidth: 150
+                onToggled: function (on) {
+                    page.showHidden = on
+                    refresh(); persist()
+                }
             }
             IconButton {
                 iconName: "sparkles"

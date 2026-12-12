@@ -9,21 +9,25 @@ Item {
     property var bridge
     property var rows: []
     property var sources: []
+    property var hiddenRows: []
     property int selected: -1
+    property int hiddenN: 0
+    property bool showHidden: false
     property string debugInfo: ""
+    property string cascadeMsg: ""
 
     function persist() {
         if (!bridge) return
         var id = selected >= 0 && selected < rows.length ? rows[selected].id : ""
         bridge.saveUiPrefs(JSON.stringify({
-            library: { search: search.text, selected_id: id }
+            library: { search: search.text, selected_id: id, show_hidden: page.showHidden }
         }))
     }
 
     function refresh() {
         if (!bridge) { rows = []; return }
         try {
-            var raw = JSON.parse(bridge.listPhrases(search.text))
+            var raw = JSON.parse(bridge.listPhrasesCascade(search.text, page.showHidden))
             var rs = raw.rows || []
             var copy = []
             for (var i = 0; i < rs.length; i++) {
@@ -35,11 +39,17 @@ Item {
                     provenance: rs[i].provenance || rs[i].source || "",
                     source_path: rs[i].source_path || "",
                     source_url: rs[i].source_url || "",
-                    rights: rs[i].rights || ""
+                    rights: rs[i].rights || "",
+                    black_hits: rs[i].black_hits || [],
+                    has_passport: !!rs[i].has_passport,
+                    cascade_hidden: !!rs[i].cascade_hidden
                 })
             }
             rows = copy
-            debugInfo = "ok n=" + rows.length
+            hiddenN = raw.hidden_n || 0
+            hiddenRows = raw.hidden_rows || []
+            cascadeMsg = raw.message || ""
+            debugInfo = "ok n=" + rows.length + " nascoste=" + hiddenN
             var src = JSON.parse(bridge.listSources())
             sources = src.rows || []
             try {
@@ -54,6 +64,12 @@ Item {
             rows = []
             debugInfo = "err " + e
         }
+    }
+
+    function grantPassport(pid) {
+        if (!bridge || !pid) return
+        bridge.grantPhrasePassport(pid)
+        refresh()
     }
 
     function selectRow(i) {
@@ -89,6 +105,21 @@ Item {
                 Layout.fillWidth: true
             }
             StatusChip { label: page.rows.length + " frasi"; tone: "accent" }
+            StatusChip {
+                visible: page.hiddenN > 0 || page.showHidden
+                label: page.hiddenN + " nascoste"
+                tone: page.hiddenN ? "warn" : "neutral"
+            }
+            DarkCheckBox {
+                text: "Mostra nascoste"
+                checked: page.showHidden
+                textColor: Theme.textDim
+                Layout.preferredWidth: 150
+                onToggled: function (on) {
+                    page.showHidden = on
+                    refresh(); persist()
+                }
+            }
             IconButton {
                 iconName: "download"
                 tip: "Importa file esterni"
@@ -108,83 +139,18 @@ Item {
         }
 
         Text {
-            text: "Sorgenti validate (clic = carica). Cartella = Esplora risorse. Lista + anteprima."
+            text: "Sorgenti validate (clic = carica). Frasi con parole in blacklist restano nascoste finché non dai passport o ripristini la forma."
+                  + (page.cascadeMsg ? (" · " + page.cascadeMsg) : "")
             color: Theme.textDim
             wrapMode: Text.WordWrap
             Layout.fillWidth: true
             font.pixelSize: 12
         }
 
-        Rectangle {
-            Layout.fillWidth: true
-            Layout.preferredHeight: 78
-            color: Theme.surface
-            radius: Theme.radius
-            border.color: Theme.border
-            Flickable {
-                anchors.fill: parent
-                anchors.margins: 8
-                contentWidth: srcRow.width
-                clip: true
-                Row {
-                    id: srcRow
-                    spacing: 8
-                    Repeater {
-                        model: page.sources
-                        delegate: Rectangle {
-                            width: 230
-                            height: 58
-                            radius: 8
-                            color: srcArea.containsMouse ? Theme.hover : Theme.elevated
-                            border.color: modelData.exists ? Theme.accent : Theme.fail
-                            opacity: modelData.exists ? 1 : 0.55
-                            Column {
-                                anchors.fill: parent
-                                anchors.margins: 8
-                                anchors.rightMargin: 36
-                                spacing: 2
-                                Text {
-                                    text: modelData.title || modelData.id
-                                    color: Theme.text
-                                    font.pixelSize: 12
-                                    elide: Text.ElideRight
-                                    width: parent.width
-                                }
-                                Text {
-                                    text: (modelData.provenance || modelData.rights || "").slice(0, 42)
-                                    color: Theme.textDim
-                                    font.pixelSize: 10
-                                    elide: Text.ElideRight
-                                    width: parent.width
-                                }
-                            }
-                            MouseArea {
-                                id: srcArea
-                                anchors.fill: parent
-                                anchors.rightMargin: 34
-                                hoverEnabled: true
-                                cursorShape: Qt.PointingHandCursor
-                                enabled: !!modelData.exists
-                                onClicked: {
-                                    bridge.importCatalogSource(modelData.id)
-                                    refresh()
-                                }
-                            }
-                            IconButton {
-                                anchors.right: parent.right
-                                anchors.verticalCenter: parent.verticalCenter
-                                anchors.rightMargin: 4
-                                iconName: "folder"
-                                tip: "Apri cartella in Esplora risorse"
-                                onClicked: bridge.openSourcePath(modelData.path || "")
-                            }
-                            ToolTip.visible: srcArea.containsMouse
-                            ToolTip.text: (modelData.description || "") + "\n" + (modelData.path || "")
-                            ToolTip.delay: 400
-                        }
-                    }
-                }
-            }
+        LibrarySourcesStrip {
+            bridge: page.bridge
+            sources: page.sources
+            onImported: page.refresh()
         }
 
         DarkField {
@@ -229,6 +195,7 @@ Item {
                         RowLayout {
                             anchors.fill: parent
                             anchors.margins: 8
+                            opacity: modelData.cascade_hidden ? 0.45 : 1.0
                             Text {
                                 text: String(modelData.n)
                                 color: Theme.accent
@@ -238,9 +205,14 @@ Item {
                             Text {
                                 Layout.fillWidth: true
                                 text: modelData.text
-                                color: Theme.text
+                                color: modelData.cascade_hidden ? Theme.textDim : Theme.text
                                 elide: Text.ElideRight
                                 font.pixelSize: 13
+                            }
+                            StatusChip {
+                                visible: !!modelData.has_passport
+                                label: "passport"
+                                tone: "accent"
                             }
                             StatusChip {
                                 label: (modelData.provenance || modelData.source || "").slice(0, 16)
@@ -296,8 +268,29 @@ Item {
                         Layout.fillWidth: true
                         font.pixelSize: 11
                     }
+                    Text {
+                        visible: page.selected >= 0 && (page.rows[page.selected].black_hits || []).length > 0
+                        text: "Forme in blacklist: "
+                              + (page.rows[page.selected].black_hits || []).join(", ")
+                              + (page.rows[page.selected].has_passport
+                                 ? " · passport attivo (eccezione sulla frase)"
+                                 : " · nasconde la frase finché non dai passport o ripristini la forma")
+                        color: Theme.warn
+                        wrapMode: Text.WordWrap
+                        Layout.fillWidth: true
+                        font.pixelSize: 11
+                    }
                     RowLayout {
                         visible: page.selected >= 0
+                        IconButton {
+                            iconName: "lock-open"
+                            tip: page.rows[page.selected].has_passport
+                                 ? "Passport gia attivo"
+                                 : "Passport: mostra questa frase nonostante la blacklist"
+                            enabled: !page.rows[page.selected].has_passport
+                                     && (page.rows[page.selected].black_hits || []).length > 0
+                            onClicked: page.grantPassport(page.rows[page.selected].id)
+                        }
                         IconButton {
                             iconName: "folder"
                             tip: "Apri cartella sorgente"

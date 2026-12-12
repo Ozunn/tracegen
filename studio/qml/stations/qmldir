@@ -6,3 +6,8 @@ MixPage 1.0 MixPage.qml
 QualityPage 1.0 QualityPage.qml
 BookPage 1.0 BookPage.qml
 SettingsPage 1.0 SettingsPage.qml
+VocabRastrelloPanel 1.0 VocabRastrelloPanel.qml
+VocabRastrelloSide 1.0 VocabRastrelloSide.qml
+VocabRastrelloFooter 1.0 VocabRastrelloFooter.qml
+VocabProfilesPanel 1.0 VocabProfilesPanel.qml
+RastrelloTreeNode 1.0 RastrelloTreeNode.qml

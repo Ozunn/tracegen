@@ -7,9 +7,135 @@ from pathlib import Path
 from typing import Any
 
 from studio.services import kdp_layout as KDP
+from studio.services import lmp_doors as LMPD
 from studio.services import vocab_blacklist as VB
 from studio.services import vocab_service as VS
+from studio.services import rastrello_service as RST
 from studio.services.project_store import load_project, save_project
+
+
+def list_lmp_doors(
+    door_class: str = "",
+    area: str = "",
+    mix_only: bool = False,
+    query: str = "",
+) -> dict[str, Any]:
+    return LMPD.list_doors(
+        door_class=door_class,
+        area=area,
+        mix_only=bool(mix_only),
+        query=query,
+    )
+
+
+def lmp_doors_summary() -> dict[str, Any]:
+    return LMPD.door_summary()
+
+
+def profile_lmp_form(form: str) -> dict[str, Any]:
+    from studio.services import lmp_profile_card as LPC
+
+    return LPC.profile_form(form or "")
+
+
+def run_vocab_sieve(enabled_json: str = "") -> dict[str, Any]:
+    ids = None
+    raw = (enabled_json or "").strip()
+    if raw:
+        try:
+            parsed = json.loads(raw)
+            if isinstance(parsed, list):
+                ids = [str(x) for x in parsed]
+            elif isinstance(parsed, dict) and isinstance(parsed.get("enabled"), list):
+                ids = [str(x) for x in parsed["enabled"]]
+        except json.JSONDecodeError:
+            return {"ok": False, "reason": "enabled_json_invalid"}
+    return RST.run_rastrello(ids)
+
+
+def parse_rastrello_enabled(enabled_json: str = "") -> tuple[list[str] | None, dict[str, Any] | None]:
+    """Parse lista filtri; None ids = usa preferenze salvate."""
+    raw = (enabled_json or "").strip()
+    if not raw:
+        return None, None
+    try:
+        parsed = json.loads(raw)
+        if isinstance(parsed, list):
+            return [str(x) for x in parsed], None
+        if isinstance(parsed, dict) and isinstance(parsed.get("enabled"), list):
+            return [str(x) for x in parsed["enabled"]], None
+    except json.JSONDecodeError:
+        return None, {"ok": False, "reason": "enabled_json_invalid"}
+    return None, {"ok": False, "reason": "enabled_json_invalid"}
+
+
+def run_rastrello_job(ids: list[str] | None, cancel: Any = None, progress: Any = None) -> dict[str, Any]:
+    from studio.services import rastrello_run as RR
+
+    return RR.run_rastrello(ids, cancel=cancel, progress=progress)
+
+
+def list_rastrello_filters(query: str = "", letter: str = "") -> dict[str, Any]:
+    return RST.list_filters_for_gui(query=query or "", letter=letter or "")
+
+
+def preview_rastrello(enabled_json: str = "") -> dict[str, Any]:
+    ids = None
+    raw = (enabled_json or "").strip()
+    if raw:
+        try:
+            parsed = json.loads(raw)
+            if isinstance(parsed, list):
+                ids = [str(x) for x in parsed]
+            elif isinstance(parsed, dict) and isinstance(parsed.get("enabled"), list):
+                ids = [str(x) for x in parsed["enabled"]]
+        except json.JSONDecodeError:
+            return {"ok": False, "reason": "enabled_json_invalid"}
+    return RST.preview_rastrello(ids)
+
+
+def list_phrases_cascade(query: str = "", show_hidden: bool = False) -> dict[str, Any]:
+    from studio.services import rastrello_cascade as RC
+
+    return RC.list_phrases_view(query, show_hidden=bool(show_hidden))
+
+
+def list_pairs_cascade(query: str = "", show_hidden: bool = False) -> dict[str, Any]:
+    from studio.services import rastrello_cascade as RC
+
+    return RC.list_pairs_view(query, show_hidden=bool(show_hidden))
+
+
+def grant_phrase_passport(phrase_id: str) -> dict[str, Any]:
+    from studio.services import rastrello_cascade as RC
+
+    return RC.grant_passport(phrase_id)
+
+
+def revoke_phrase_passport(phrase_id: str) -> dict[str, Any]:
+    from studio.services import rastrello_cascade as RC
+
+    return RC.revoke_passport(phrase_id)
+
+
+def cascade_counters() -> dict[str, Any]:
+    from studio.services import rastrello_cascade as RC
+
+    return RC.cascade_counters()
+
+
+def save_rastrello_prefs(enabled_json: str) -> dict[str, Any]:
+    try:
+        parsed = json.loads(enabled_json or "[]")
+    except json.JSONDecodeError:
+        return {"ok": False, "reason": "json_invalid"}
+    if isinstance(parsed, dict):
+        ids = parsed.get("enabled") or []
+    else:
+        ids = parsed
+    if not isinstance(ids, list):
+        return {"ok": False, "reason": "enabled_not_list"}
+    return RST.save_rastrello_prefs([str(x) for x in ids])
 
 
 def vocab_page(
@@ -78,6 +204,8 @@ def set_vocab_action(form: str, action: str) -> dict[str, Any]:
         return VS.clear_lists()
     if act == "seed_noise":
         return VB.seed_book_noise()
+    if act in {"sieve", "run_sieve", "setaccia", "rastrello"}:
+        return RST.run_rastrello()
     if act.startswith("cat_on:"):
         return VB.apply_category(act.split(":", 1)[1], enable=True)
     if act.startswith("cat_off:"):
@@ -142,3 +270,107 @@ def mix_update(
         family_balance=balance,
         persist=persist,
     )
+
+
+def screen_library() -> dict[str, Any]:
+    from studio.services import phrase_screening as PH
+
+    return PH.screen_all_phrases(persist=True)
+
+
+def library_rights_report() -> dict[str, Any]:
+    from studio.services import phrase_screening as PH
+
+    return PH.library_rights_report()
+
+
+def list_exclusions(object_type: str = "", query: str = "") -> dict[str, Any]:
+    from studio.services import exclusion_registry as EX
+
+    return EX.list_exclusions(object_type=object_type, query=query)
+
+
+def add_exclusion(object_type: str, key: str, reason_code: str, reason_text: str = "") -> dict[str, Any]:
+    from studio.services import exclusion_registry as EX
+
+    return EX.add_exclusion(
+        object_type=object_type,
+        key=key,
+        reason_code=reason_code,
+        reason_text=reason_text,
+        origin="MANUALE",
+        persist=True,
+    )
+
+
+def restore_exclusion(exclusion_id: str) -> dict[str, Any]:
+    from studio.services import exclusion_registry as EX
+
+    return EX.restore_exclusion(exclusion_id, persist=True)
+
+
+def pipeline_op(kind: str, payload_json: str = "{}") -> dict[str, Any]:
+    """Dispatch operazioni 036 (screening/esclusioni) senza gonfiare bridge.py."""
+    try:
+        payload = json.loads(payload_json) if payload_json else {}
+    except json.JSONDecodeError:
+        return {"ok": False, "reason": "bad_json"}
+    if not isinstance(payload, dict):
+        payload = {}
+    k = (kind or "").strip()
+    if k == "screen_library":
+        return screen_library()
+    if k == "library_rights_report":
+        return library_rights_report()
+    if k == "list_exclusions":
+        return list_exclusions(
+            str(payload.get("object_type") or ""),
+            str(payload.get("query") or ""),
+        )
+    if k == "add_exclusion":
+        return add_exclusion(
+            str(payload.get("object_type") or "forma"),
+            str(payload.get("key") or ""),
+            str(payload.get("reason_code") or "manual"),
+            str(payload.get("reason_text") or ""),
+        )
+    if k == "restore_exclusion":
+        return restore_exclusion(str(payload.get("id") or ""))
+    if k in {"preview_mix", "commit_mix"}:
+        from studio.services import mix_service as MX
+
+        keys = (
+            "n_pages",
+            "density",
+            "words_per_page",
+            "max_occ",
+            "verb_bias",
+            "adv_bias",
+            "adj_bias",
+            "noun_bias",
+            "family_balance",
+        )
+        kw = {x: int(payload[x]) for x in keys if x in payload and payload[x] is not None}
+        if "kdp_preset" in payload and payload.get("kdp_preset"):
+            kw["kdp_preset"] = str(payload["kdp_preset"])
+        return MX.update_mix(persist=(k == "commit_mix"), **kw)
+    if k == "classify_sample":
+        from studio.services import editorial_classify as EC
+
+        return EC.classify_inventory_sample(
+            limit=int(payload.get("limit") or 5000),
+            offset=int(payload.get("offset") or 0),
+        )
+    if k == "guardian_check":
+        from studio.services import guardian as GU
+
+        return GU.check_project_consistency()
+    if k == "guardian_book":
+        from studio.services import guardian as GU
+
+        return GU.check_snapshot_book(payload.get("snapshot_id"))
+    if k == "trace_form":
+        from studio.services import provenance as PV
+
+        return PV.trace_form(str(payload.get("form") or ""), snapshot_id=payload.get("snapshot_id"))
+    return {"ok": False, "reason": "op_unknown", "got": k}

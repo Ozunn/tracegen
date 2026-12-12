@@ -10,24 +10,65 @@ Item {
     property var categories: []
     property int selected: -1
     property int blackN: 0
-    property int totalN: 0
+    property int remainingN: 0
     property int offset: 0
     property int pageSize: 80
-    property string morphInfo: ""
+    property int listMatchN: 0
     property string italianNote: ""
     property bool panelOpen: false
+    property int mainTab: 0
+    property bool syncingPageField: false
+
+    readonly property int currentPage: Math.floor(offset / pageSize) + 1
+    readonly property int pageCount: {
+        var n = listMatchN > 0 ? listMatchN : remainingN
+        if (n <= 0) return 1
+        return Math.max(1, Math.ceil(n / pageSize))
+    }
 
     focus: true
 
+    function loadPoolCounters() {
+        if (!bridge) return
+        try {
+            var st = JSON.parse(bridge.vocabStats())
+            if (!st.ok) return
+            blackN = st.blacklist_n || 0
+            remainingN = st.remaining_n || 0
+            italianNote = st.italian_note || italianNote
+            if ((st.categories || []).length) categories = st.categories
+        } catch (e) {}
+    }
+
+    function goToPage(num) {
+        var p = parseInt(num, 10)
+        if (isNaN(p) || p < 1) p = 1
+        if (p > pageCount) p = pageCount
+        page.offset = (p - 1) * page.pageSize
+        refreshListOnly()
+        persist()
+        syncPageField()
+    }
+
+    function syncPageField() {
+        if (!listPanel || !listPanel.pageField) return
+        syncingPageField = true
+        listPanel.pageField.text = "" + currentPage
+        syncingPageField = false
+    }
+
     function blFilterKey() {
-        var t = blBox.currentText || "Tutte"
-        if (t.indexOf("Blacklist") === 0) return "blacklisted"
-        if (t.indexOf("Ammesse") === 0) return "allowed"
+        var t = listPanel.blBox.currentText || "Solo restanti"
+        if (t.indexOf("Solo escluse") === 0 || t.indexOf("Blacklist") === 0)
+            return "blacklisted"
+        if (t.indexOf("Solo restanti") === 0 || t.indexOf("Ammesse") === 0)
+            return listPanel.showExcluded.checked ? "all" : "allowed"
+        // Tutte (ispezione) o legacy
         return "all"
     }
 
     function kindKey() {
-        var t = kindBox.currentText || "Solo italiane"
+        var t = listPanel.kindBox.currentText || "Solo italiane"
         if (t === "Tutte le tipologie") return ""
         if (t === "Solo italiane") return "italian_word"
         if (t === "Simboli") return "symbols"
@@ -45,8 +86,8 @@ Item {
         var form = selected >= 0 && selected < rows.length ? rows[selected].form : ""
         bridge.saveUiPrefs(JSON.stringify({
             vocab: {
-                search: search.text,
-                role: roleBox.currentText === "Tutti" ? "" : roleBox.currentText,
+                search: listPanel.search.text,
+                role: listPanel.roleBox.currentText === "Tutti" ? "" : listPanel.roleBox.currentText,
                 selected_form: form,
                 offset: page.offset,
                 panel_open: page.panelOpen,
@@ -56,33 +97,35 @@ Item {
         }))
     }
 
-    function refresh() {
+    function refreshListOnly() {
         if (!bridge) { rows = []; return }
-        var role = roleBox.currentText === "Tutti" ? "" : roleBox.currentText
+        var role = listPanel.roleBox.currentText === "Tutti" ? "" : listPanel.roleBox.currentText
         var raw = JSON.parse(bridge.listVocabFiltered(
-            role, search.text, page.pageSize, page.offset, blFilterKey(), kindKey()
+            role, listPanel.search.text, page.pageSize, page.offset, blFilterKey(), kindKey()
         ))
         rows = raw.rows || []
-        blackN = raw.blacklist_n || 0
-        totalN = raw.filter_n != null ? raw.filter_n : (raw.n_matched_est || rows.length)
-        morphInfo = (raw.source || "Morph-it") + " · " + totalN + " filtrate"
-        italianNote = raw.italian_note || ""
-        categories = raw.categories || []
+        // Totale elenco corrente (per pagine); contatori Restanti/Escluse restano da loadPoolCounters
+        if (blFilterKey() === "allowed" && kindKey() === "italian_word" && !listPanel.search.text) {
+            listMatchN = remainingN
+        } else if (raw.filter_n != null) {
+            listMatchN = raw.filter_n
+        } else if (raw.n_matched_est != null) {
+            listMatchN = raw.n_matched_est
+        } else {
+            listMatchN = rows.length
+        }
         if (selected >= rows.length) selected = -1
-        try {
-            var st = JSON.parse(bridge.vocabStats())
-            if (st.ok) {
-                blackN = st.blacklist_n || blackN
-                italianNote = st.italian_note || italianNote
-                if ((st.categories || []).length) categories = st.categories
-            }
-        } catch (e) {}
+        syncPageField()
+    }
+
+    function refresh() {
+        loadPoolCounters()
+        refreshListOnly()
     }
 
     function selectRow(i) {
         if (i < 0 || i >= rows.length) return
         selected = i
-        list.forceActiveFocus()
         persist()
     }
 
@@ -91,16 +134,16 @@ Item {
         if (selected < 0) { selectRow(0); return }
         var ni = selected + delta
         if (ni < 0) {
-            if (page.offset > 0) {
-                page.offset = Math.max(0, page.offset - page.pageSize)
-                refresh(); selectRow(Math.max(0, rows.length - 1))
+            if (page.currentPage > 1) {
+                goToPage(page.currentPage - 1)
+                selectRow(Math.max(0, rows.length - 1))
             }
             return
         }
         if (ni >= rows.length) {
-            if (rows.length >= page.pageSize) {
-                page.offset += page.pageSize
-                refresh(); selectRow(0)
+            if (page.currentPage < page.pageCount) {
+                goToPage(page.currentPage + 1)
+                selectRow(0)
             }
             return
         }
@@ -108,28 +151,44 @@ Item {
     }
     function toggleBlack(form, on) {
         bridge.setVocabList(form, on ? "blacklist" : "clear_black")
-        refresh()
+        loadPoolCounters()
+        refreshListOnly()
     }
     function toggleBlackRow(form, isBlack) {
         toggleBlack(form, !isBlack)
     }
     function runCategory(cid, enable) {
         bridge.setVocabList("", enable ? ("cat_on:" + cid) : ("cat_off:" + cid))
-        refresh()
+        loadPoolCounters()
+        refreshListOnly()
+    }
+    function openLmpSheet(form) {
+        page.mainTab = 2
+        Qt.callLater(function () {
+            profilesPanel.searchField.text = form || ""
+            profilesPanel.loadForm(form || "")
+        })
+    }
+
+    function onRastrelloDone() {
+        loadPoolCounters()
+        page.offset = 0
+        refreshListOnly()
     }
     Keys.onPressed: (event) => {
+        if (page.mainTab !== 0) return
         if (event.key === Qt.Key_Up) { moveSelection(-1); event.accepted = true }
         else if (event.key === Qt.Key_Down) { moveSelection(1); event.accepted = true }
         else if (event.key === Qt.Key_Left || event.key === Qt.Key_PageUp) {
-            if (page.offset > 0) {
-                page.offset = Math.max(0, page.offset - page.pageSize)
-                refresh(); selectRow(0); persist()
+            if (page.currentPage > 1) {
+                goToPage(page.currentPage - 1)
+                selectRow(0)
             }
             event.accepted = true
         } else if (event.key === Qt.Key_Right || event.key === Qt.Key_PageDown) {
-            if (rows.length >= page.pageSize) {
-                page.offset += page.pageSize
-                refresh(); selectRow(0); persist()
+            if (page.currentPage < page.pageCount) {
+                goToPage(page.currentPage + 1)
+                selectRow(0)
             }
             event.accepted = true
         } else if (event.key === Qt.Key_B && selected >= 0) {
@@ -152,210 +211,84 @@ Item {
                 font.family: Theme.serifFont
                 Layout.fillWidth: true
             }
-            StatusChip { label: page.morphInfo || ""; tone: "accent" }
-            StatusChip { label: "BL " + page.blackN; tone: page.blackN ? "fail" : "neutral" }
-            IconButton { iconName: "refresh-cw"; tip: "Aggiorna"; onClicked: refresh() }
+            StatusChip {
+                visible: page.mainTab === 1
+                label: doorsPanel.doorInfo || "Porte"
+                tone: "accent"
+            }
+            StatusChip {
+                visible: page.mainTab === 2
+                label: "Rastrello"
+                tone: "accent"
+            }
+            StatusChip {
+                visible: page.mainTab === 0
+                label: "Restanti " + page.remainingN
+                tip: "Forme italiane ancora usabili (non in blacklist)"
+                tone: "accent"
+            }
+            StatusChip {
+                visible: page.mainTab === 0 || page.mainTab === 2
+                label: "Escluse " + page.blackN
+                tip: "Forme in blacklist"
+                tone: page.blackN ? "fail" : "neutral"
+            }
+            IconButton {
+                iconName: "refresh-cw"; tip: "Aggiorna"
+                onClicked: {
+                    if (page.mainTab === 0) refresh()
+                    else if (page.mainTab === 1) doorsPanel.refreshDoors()
+                    else if (page.mainTab === 2) { /* schede */ }
+                    else rastrelloPanel.loadFilters()
+                }
+            }
         }
 
-        Text {
-            text: "Default: solo forme italiane utili al libro. Morph-it include anche NPR/prestiti (filtrabili)."
-                  + (page.italianNote ? (" " + page.italianNote) : "")
-            color: Theme.textDim
-            wrapMode: Text.WordWrap
+        TabBar {
             Layout.fillWidth: true
-            font.pixelSize: 12
+            currentIndex: page.mainTab
+            onCurrentIndexChanged: {
+                page.mainTab = currentIndex
+                if (currentIndex === 1) doorsPanel.refreshDoors()
+                if (currentIndex === 3) rastrelloPanel.loadFilters()
+            }
+            TabButton { text: "Elenco parole" }
+            TabButton { text: "Porte profilo" }
+            TabButton { text: "Schede LMP" }
+            TabButton { text: "Rastrello" }
         }
 
-        RowLayout {
-            ComboBox {
-                id: roleBox
-                model: ["Tutti", "VERB", "ADV", "ADJ", "NOUN", "FUNC", "UNKNOWN"]
-                Layout.preferredWidth: 120
-                onActivated: { page.offset = 0; refresh(); persist() }
-                background: Rectangle { radius: Theme.radius; color: Theme.input; border.color: Theme.border }
-                contentItem: Text {
-                    text: roleBox.displayText; color: Theme.text
-                    verticalAlignment: Text.AlignVCenter; leftPadding: 10
-                }
-            }
-            ComboBox {
-                id: blBox
-                model: ["Tutte le forme", "Blacklist", "Ammesse"]
-                Layout.preferredWidth: 130
-                onActivated: {
-                    page.offset = 0
-                    // Blacklist = tutte le tipologie (il seed non e' "solo italiane")
-                    if (blBox.currentIndex === 1) kindBox.currentIndex = 0
-                    refresh(); persist()
-                }
-                background: Rectangle { radius: Theme.radius; color: Theme.input; border.color: Theme.border }
-                contentItem: Text {
-                    text: blBox.displayText; color: Theme.text
-                    verticalAlignment: Text.AlignVCenter; leftPadding: 10
-                }
-            }
-            ComboBox {
-                id: kindBox
-                model: ["Tutte le tipologie", "Solo italiane", "Simboli", "Numeri", "Emoticon", "Speciali", "Non IT", "Nomi propri", "Prestiti EN"]
-                Layout.preferredWidth: 150
-                onActivated: { page.offset = 0; refresh(); persist() }
-                background: Rectangle { radius: Theme.radius; color: Theme.input; border.color: Theme.border }
-                contentItem: Text {
-                    text: kindBox.displayText; color: Theme.text
-                    verticalAlignment: Text.AlignVCenter; leftPadding: 10; elide: Text.ElideRight
-                }
-            }
-            DarkField {
-                id: search
-                placeholderText: "Filtra forma o lemma…"
-                Layout.fillWidth: true
-                onTextChanged: { page.offset = 0; refresh(); persist() }
-            }
-            IconButton {
-                iconName: "chevron-left"; tip: "Pagina precedente"; enabled: page.offset > 0
-                onClicked: { page.offset = Math.max(0, page.offset - page.pageSize); refresh(); persist() }
-            }
-            Text { text: "da " + (page.offset + 1); color: Theme.textDim; font.pixelSize: 11 }
-            IconButton {
-                iconName: "chevron-right"; tip: "Pagina successiva"
-                enabled: page.rows.length >= page.pageSize
-                onClicked: { page.offset += page.pageSize; refresh(); persist() }
-            }
-        }
-
-        SplitView {
+        VocabListPanel {
+            id: listPanel
+            visible: page.mainTab === 0
             Layout.fillWidth: true
             Layout.fillHeight: true
-            orientation: Qt.Horizontal
-            handle: Rectangle { implicitWidth: 4; color: Theme.border }
+            pageRef: page
+        }
 
-            Rectangle {
-                SplitView.preferredWidth: parent.width * 0.42
-                color: Theme.surface
-                radius: Theme.radius
-                border.color: Theme.border
-                ListView {
-                    id: list
-                    anchors.fill: parent
-                    anchors.margins: 6
-                    clip: true
-                    model: page.rows
-                    focus: true
-                    keyNavigationEnabled: false
-                    Keys.onPressed: (event) => {
-                        if (event.key === Qt.Key_Up) { page.moveSelection(-1); event.accepted = true }
-                        else if (event.key === Qt.Key_Down) { page.moveSelection(1); event.accepted = true }
-                    }
-                    delegate: Rectangle {
-                        required property var modelData
-                        required property int index
-                        width: list.width
-                        height: 48
-                        radius: 6
-                        color: page.selected === index ? Theme.accentSoft : (index % 2 ? Theme.elevated : "transparent")
-                        border.color: page.selected === index ? Theme.accent : "transparent"
-                        MouseArea {
-                            anchors.fill: parent
-                            hoverEnabled: true
-                            cursorShape: Qt.PointingHandCursor
-                            onClicked: page.selectRow(index)
-                        }
-                        RowLayout {
-                            anchors.fill: parent
-                            anchors.margins: 8
-                            spacing: 6
-                            Text {
-                                text: modelData.form
-                                color: Theme.text
-                                font.pixelSize: 14
-                                Layout.fillWidth: true
-                                elide: Text.ElideRight
-                            }
-                            StatusChip { label: modelData.role || "?"; tone: "neutral" }
-                            IconButton {
-                                iconName: "ban"; iconSize: 15
-                                tip: modelData.blacklisted ? "Togli dalla blacklist" : "Metti in blacklist"
-                                danger: !!modelData.blacklisted
-                                primary: !!modelData.blacklisted
-                                implicitWidth: 28; implicitHeight: 28
-                                onClicked: page.toggleBlackRow(modelData.form, !!modelData.blacklisted)
-                            }
-                        }
-                    }
-                }
-            }
+        VocabDoorsPanel {
+            id: doorsPanel
+            visible: page.mainTab === 1
+            Layout.fillWidth: true
+            Layout.fillHeight: true
+            bridge: page.bridge
+        }
 
-            Rectangle {
-                SplitView.fillWidth: true
-                color: Theme.panel
-                radius: Theme.radius
-                border.color: Theme.border
-                ColumnLayout {
-                    anchors.fill: parent
-                    anchors.margins: 14
-                    spacing: 8
-                    Text {
-                        text: page.selected >= 0 ? page.rows[page.selected].form : "Scheda parola"
-                        color: Theme.text
-                        font.pixelSize: 22
-                        font.family: Theme.serifFont
-                        wrapMode: Text.WordWrap
-                        Layout.fillWidth: true
-                    }
-                    ScrollView {
-                        id: detailScroll
-                        Layout.fillWidth: true
-                        Layout.fillHeight: true
-                        clip: true
-                        contentWidth: availableWidth
-                        Column {
-                            width: detailScroll.availableWidth
-                            spacing: 8
-                            Text {
-                                visible: page.selected >= 0
-                                width: parent.width
-                                wrapMode: Text.WordWrap
-                                color: Theme.textDim
-                                text: page.selected >= 0
-                                      ? ("Ruolo " + page.rows[page.selected].role
-                                         + " · lemmi: " + ((page.rows[page.selected].lemmas || []).join(", ") || "—")
-                                         + " · tipi: " + ((page.rows[page.selected].kinds || []).join(", ") || "—")
-                                         + "\nTag: " + ((page.rows[page.selected].tags || []).join(" · ") || "—"))
-                                      : "Seleziona una forma a sinistra"
-                            }
-                            Text {
-                                visible: page.selected >= 0 && !page.rows[page.selected].likely_italian
-                                width: parent.width
-                                wrapMode: Text.WordWrap
-                                color: Theme.warn
-                                text: "Attenzione: forma non tipicamente italiana (rumore/NPR/prestito)."
-                            }
-                        }
-                    }
-                    Text {
-                        text: "Frecce = lista/pagine · B = toggle blacklist · maniglia destra = pannello · Esc = chiudi"
-                        color: Theme.textDim
-                        font.pixelSize: 10
-                        wrapMode: Text.WordWrap
-                        Layout.fillWidth: true
-                    }
-                    RowLayout {
-                        visible: page.selected >= 0
-                        IconButton {
-                            iconName: "ban"
-                            tip: page.rows[page.selected].blacklisted ? "Togli dalla blacklist" : "Metti in blacklist"
-                            danger: !!page.rows[page.selected].blacklisted
-                            primary: !!page.rows[page.selected].blacklisted
-                            onClicked: page.toggleBlackRow(page.rows[page.selected].form, !!page.rows[page.selected].blacklisted)
-                        }
-                        Item { Layout.fillWidth: true }
-                        IconButton {
-                            iconName: "scissors"; tip: "Vai a Spezza"
-                            onClicked: bridge.goToStation(3, "")
-                        }
-                    }
-                }
-            }
+        VocabProfilesPanel {
+            id: profilesPanel
+            visible: page.mainTab === 2
+            Layout.fillWidth: true
+            Layout.fillHeight: true
+            bridge: page.bridge
+        }
+
+        VocabRastrelloPanel {
+            id: rastrelloPanel
+            visible: page.mainTab === 3
+            Layout.fillWidth: true
+            Layout.fillHeight: true
+            bridge: page.bridge
+            onExecuted: page.onRastrelloDone()
         }
     }
 
@@ -366,8 +299,15 @@ Item {
         categories: page.categories
         onCloseRequested: { page.panelOpen = false; persist() }
         onOpenToggleRequested: { page.panelOpen = !page.panelOpen; persist() }
-        onSeedRequested: { bridge.setVocabList("", "seed_noise"); refresh() }
-        onClearRequested: { bridge.setVocabList("", "clear_all"); refresh() }
+        onSeedRequested: {
+            page.mainTab = 3
+            Qt.callLater(function () { rastrelloPanel.loadFilters() })
+        }
+        onClearRequested: {
+            bridge.setVocabList("", "clear_all")
+            loadPoolCounters()
+            refreshListOnly()
+        }
         onCategoryBan: (catId) => page.runCategory(catId, true)
         onCategoryAllow: (catId) => page.runCategory(catId, false)
     }
@@ -378,13 +318,15 @@ Item {
         function onJobFinished(kind) { if (kind === "mix" || kind === "quality") refresh() }
     }
     Component.onCompleted: {
-        kindBox.currentIndex = 1
+        listPanel.kindBox.currentIndex = 1
+        listPanel.blBox.currentIndex = 0
+        listPanel.showExcluded.checked = false
         page.offset = 0
         page.panelOpen = false
         if (bridge) {
             try {
                 var prefs = (JSON.parse(bridge.getUiPrefs()).ui_prefs || {}).vocab || {}
-                if (prefs.search) search.text = prefs.search
+                if (prefs.search) listPanel.search.text = prefs.search
             } catch (e) {}
         }
         Qt.callLater(function () { refresh(); page.forceActiveFocus() })

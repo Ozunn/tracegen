@@ -1,0 +1,7 @@
+LDNOOBW — List of Dirty, Naughty, Obscene and Otherwise Bad Words (Italian)
+Source: https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words
+File used: it (Italian word list)
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Credit: Shutterstock and contributors (LDNOOBW).
+Used by Tracegen Rastrello filter "lexicon_obscenity" as reversible blacklist seed.
+Local copy: Evergreen/LMP/data/ldnoobw_it.txt

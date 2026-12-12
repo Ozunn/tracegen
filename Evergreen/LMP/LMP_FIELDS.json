@@ -1,0 +1,2737 @@
+{
+  "schema_version": "1.0-proposed",
+  "status": "FIELD_REGISTRY_NOT_POPULATED",
+  "description": "Inventario iniziale estensibile; nessuna proprietà di una parola è qui dichiarata acquisita.",
+  "fact_statuses": [
+    "OBSERVED",
+    "DERIVED",
+    "INFERRED",
+    "UNKNOWN",
+    "CONFLICT",
+    "NOT_APPLICABLE"
+  ],
+  "fact_required_metadata": [
+    "field_id",
+    "entity_id",
+    "scope",
+    "value",
+    "status",
+    "evidence_id",
+    "source_version",
+    "source_locator",
+    "method",
+    "parameters",
+    "domain",
+    "license",
+    "validation_status",
+    "commercial_use_status",
+    "timestamp"
+  ],
+  "fields": [
+    {
+      "field_id": "identity.form_id",
+      "scope": "form/lexeme",
+      "value_type": "id",
+      "meaning": "Identità stabile della grafia",
+      "source_candidates": [
+        "Morph-it",
+        "Wikizionario",
+        "LexDB"
+      ],
+      "role": "identity",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "identity.surface_nfc",
+      "scope": "form/lexeme",
+      "value_type": "str",
+      "meaning": "Forma stampabile NFC esatta",
+      "source_candidates": [
+        "Morph-it",
+        "Wikizionario",
+        "LexDB"
+      ],
+      "role": "identity",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "identity.case_variants",
+      "scope": "form/lexeme",
+      "value_type": "list",
+      "meaning": "Varianti di maiuscole documentate",
+      "source_candidates": [
+        "Morph-it",
+        "Wikizionario",
+        "LexDB"
+      ],
+      "role": "identity",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "identity.lexeme_ids",
+      "scope": "form/lexeme",
+      "value_type": "list",
+      "meaning": "Entrate e lemmi distinti per grafia",
+      "source_candidates": [
+        "Morph-it",
+        "Wikizionario",
+        "LexDB"
+      ],
+      "role": "identity",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "identity.lemma",
+      "scope": "form/lexeme",
+      "value_type": "str",
+      "meaning": "Lemma della specifica entrata",
+      "source_candidates": [
+        "Morph-it",
+        "Wikizionario",
+        "LexDB"
+      ],
+      "role": "identity",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "identity.reading_ids",
+      "scope": "form/lexeme",
+      "value_type": "list",
+      "meaning": "Tutte le letture della forma",
+      "source_candidates": [
+        "Morph-it",
+        "Wikizionario",
+        "LexDB"
+      ],
+      "role": "identity",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "identity.sense_ids",
+      "scope": "form/lexeme",
+      "value_type": "list",
+      "meaning": "Sensi associati alla lettura",
+      "source_candidates": [
+        "Morph-it",
+        "Wikizionario",
+        "LexDB"
+      ],
+      "role": "identity",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "identity.orthographic_variants",
+      "scope": "form/lexeme",
+      "value_type": "list",
+      "meaning": "Varianti attestate senza sostituzione implicita",
+      "source_candidates": [
+        "Morph-it",
+        "Wikizionario",
+        "LexDB"
+      ],
+      "role": "identity",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "identity.language",
+      "scope": "form/lexeme",
+      "value_type": "str",
+      "meaning": "Lingua dell'entrata, italiano",
+      "source_candidates": [
+        "Morph-it",
+        "Wikizionario",
+        "LexDB"
+      ],
+      "role": "identity",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "identity.tokenization",
+      "scope": "form/lexeme",
+      "value_type": "object",
+      "meaning": "Confini di parola fisica e segmenti sintattici",
+      "source_candidates": [
+        "Morph-it",
+        "Wikizionario",
+        "LexDB"
+      ],
+      "role": "identity",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "identity.clitic_segments",
+      "scope": "form/lexeme",
+      "value_type": "list",
+      "meaning": "Clitici interni alla forma, se pertinenti",
+      "source_candidates": [
+        "Morph-it",
+        "Wikizionario",
+        "LexDB"
+      ],
+      "role": "identity",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "identity.mwe_memberships",
+      "scope": "form/lexeme",
+      "value_type": "list",
+      "meaning": "Locuzioni e composti documentati",
+      "source_candidates": [
+        "Morph-it",
+        "Wikizionario",
+        "LexDB"
+      ],
+      "role": "identity",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "morphology.upos",
+      "scope": "reading",
+      "value_type": "enum",
+      "meaning": "Categoria grammaticale normalizzata",
+      "source_candidates": [
+        "Morph-it",
+        "UniMorph",
+        "UD",
+        "GF RGL"
+      ],
+      "role": "hard_if_applicable",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "morphology.xpos",
+      "scope": "reading",
+      "value_type": "str",
+      "meaning": "Categoria specifica del tagset sorgente",
+      "source_candidates": [
+        "Morph-it",
+        "UniMorph",
+        "UD",
+        "GF RGL"
+      ],
+      "role": "hard_if_applicable",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "morphology.gender",
+      "scope": "reading",
+      "value_type": "set",
+      "meaning": "Genere compatibile",
+      "source_candidates": [
+        "Morph-it",
+        "UniMorph",
+        "UD",
+        "GF RGL"
+      ],
+      "role": "hard_if_applicable",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "morphology.number",
+      "scope": "reading",
+      "value_type": "set",
+      "meaning": "Numero compatibile",
+      "source_candidates": [
+        "Morph-it",
+        "UniMorph",
+        "UD",
+        "GF RGL"
+      ],
+      "role": "hard_if_applicable",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "morphology.person",
+      "scope": "reading",
+      "value_type": "set",
+      "meaning": "Persona grammaticale",
+      "source_candidates": [
+        "Morph-it",
+        "UniMorph",
+        "UD",
+        "GF RGL"
+      ],
+      "role": "hard_if_applicable",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "morphology.verb_form",
+      "scope": "reading",
+      "value_type": "enum",
+      "meaning": "Forma finita, infinito, gerundio o participio",
+      "source_candidates": [
+        "Morph-it",
+        "UniMorph",
+        "UD",
+        "GF RGL"
+      ],
+      "role": "hard_if_applicable",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "morphology.mood",
+      "scope": "reading",
+      "value_type": "set",
+      "meaning": "Modo verbale",
+      "source_candidates": [
+        "Morph-it",
+        "UniMorph",
+        "UD",
+        "GF RGL"
+      ],
+      "role": "hard_if_applicable",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "morphology.tense",
+      "scope": "reading",
+      "value_type": "set",
+      "meaning": "Tempo grammaticale",
+      "source_candidates": [
+        "Morph-it",
+        "UniMorph",
+        "UD",
+        "GF RGL"
+      ],
+      "role": "hard_if_applicable",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "morphology.aspect",
+      "scope": "reading",
+      "value_type": "set",
+      "meaning": "Tratti aspettuali grammaticali attestati",
+      "source_candidates": [
+        "Morph-it",
+        "UniMorph",
+        "UD",
+        "GF RGL"
+      ],
+      "role": "hard_if_applicable",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "morphology.voice",
+      "scope": "reading",
+      "value_type": "set",
+      "meaning": "Diatesi, se pertinente",
+      "source_candidates": [
+        "Morph-it",
+        "UniMorph",
+        "UD",
+        "GF RGL"
+      ],
+      "role": "hard_if_applicable",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "morphology.degree",
+      "scope": "reading",
+      "value_type": "set",
+      "meaning": "Grado dell'aggettivo o avverbio",
+      "source_candidates": [
+        "Morph-it",
+        "UniMorph",
+        "UD",
+        "GF RGL"
+      ],
+      "role": "hard_if_applicable",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "morphology.pron_type",
+      "scope": "reading",
+      "value_type": "set",
+      "meaning": "Tipo di pronome o determinante",
+      "source_candidates": [
+        "Morph-it",
+        "UniMorph",
+        "UD",
+        "GF RGL"
+      ],
+      "role": "hard_if_applicable",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "morphology.definiteness",
+      "scope": "reading",
+      "value_type": "enum",
+      "meaning": "Definitezza",
+      "source_candidates": [
+        "Morph-it",
+        "UniMorph",
+        "UD",
+        "GF RGL"
+      ],
+      "role": "hard_if_applicable",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "morphology.possessive",
+      "scope": "reading",
+      "value_type": "bool",
+      "meaning": "Tratto possessivo",
+      "source_candidates": [
+        "Morph-it",
+        "UniMorph",
+        "UD",
+        "GF RGL"
+      ],
+      "role": "hard_if_applicable",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "morphology.reflexive",
+      "scope": "reading",
+      "value_type": "bool",
+      "meaning": "Tratto riflessivo",
+      "source_candidates": [
+        "Morph-it",
+        "UniMorph",
+        "UD",
+        "GF RGL"
+      ],
+      "role": "hard_if_applicable",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "morphology.polarity",
+      "scope": "reading",
+      "value_type": "set",
+      "meaning": "Polarità codificata morfologicamente",
+      "source_candidates": [
+        "Morph-it",
+        "UniMorph",
+        "UD",
+        "GF RGL"
+      ],
+      "role": "hard_if_applicable",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "morphology.num_type",
+      "scope": "reading",
+      "value_type": "set",
+      "meaning": "Tipo di numerale",
+      "source_candidates": [
+        "Morph-it",
+        "UniMorph",
+        "UD",
+        "GF RGL"
+      ],
+      "role": "hard_if_applicable",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "morphology.inflection_class",
+      "scope": "reading",
+      "value_type": "str",
+      "meaning": "Classe flessiva documentata",
+      "source_candidates": [
+        "Morph-it",
+        "UniMorph",
+        "UD",
+        "GF RGL"
+      ],
+      "role": "hard_if_applicable",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "morphology.paradigm_id",
+      "scope": "reading",
+      "value_type": "id",
+      "meaning": "Paradigma con forme effettive",
+      "source_candidates": [
+        "Morph-it",
+        "UniMorph",
+        "UD",
+        "GF RGL"
+      ],
+      "role": "hard_if_applicable",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "morphology.invariance",
+      "scope": "reading",
+      "value_type": "bool",
+      "meaning": "Invariabilità morfologica",
+      "source_candidates": [
+        "Morph-it",
+        "UniMorph",
+        "UD",
+        "GF RGL"
+      ],
+      "role": "hard_if_applicable",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "morphology.allomorph_condition",
+      "scope": "reading",
+      "value_type": "object",
+      "meaning": "Condizione fonologica/sintattica della variante",
+      "source_candidates": [
+        "Morph-it",
+        "UniMorph",
+        "UD",
+        "GF RGL"
+      ],
+      "role": "hard_if_applicable",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "morphology.contraction_parts",
+      "scope": "reading",
+      "value_type": "list",
+      "meaning": "Componenti di preposizione articolata o contrazione",
+      "source_candidates": [
+        "Morph-it",
+        "UniMorph",
+        "UD",
+        "GF RGL"
+      ],
+      "role": "hard_if_applicable",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "morphology.auxiliary_selection",
+      "scope": "reading",
+      "value_type": "set",
+      "meaning": "Ausiliare compatibile nel frame",
+      "source_candidates": [
+        "Morph-it",
+        "UniMorph",
+        "UD",
+        "GF RGL"
+      ],
+      "role": "hard_if_applicable",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "morphology.agreement_constraints",
+      "scope": "reading",
+      "value_type": "list",
+      "meaning": "Vincoli di accordo e domini di feature",
+      "source_candidates": [
+        "Morph-it",
+        "UniMorph",
+        "UD",
+        "GF RGL"
+      ],
+      "role": "hard_if_applicable",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "syntax.frame_ids",
+      "scope": "reading/frame",
+      "value_type": "list",
+      "meaning": "Schemi argomentali pertinenti alla lettura",
+      "source_candidates": [
+        "GF RGL",
+        "T-PAS",
+        "LexIt",
+        "PAROLE-SIMPLE-CLIPS",
+        "UD"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "syntax.head_types",
+      "scope": "reading/frame",
+      "value_type": "set",
+      "meaning": "Tipi di testa sintattica ammissibile",
+      "source_candidates": [
+        "GF RGL",
+        "T-PAS",
+        "LexIt",
+        "PAROLE-SIMPLE-CLIPS",
+        "UD"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "syntax.dependent_types",
+      "scope": "reading/frame",
+      "value_type": "set",
+      "meaning": "Tipi di dipendenti ammessi",
+      "source_candidates": [
+        "GF RGL",
+        "T-PAS",
+        "LexIt",
+        "PAROLE-SIMPLE-CLIPS",
+        "UD"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "syntax.valency_min_max",
+      "scope": "reading/frame",
+      "value_type": "object",
+      "meaning": "Numero di argomenti obbligatori e facoltativi per frame",
+      "source_candidates": [
+        "GF RGL",
+        "T-PAS",
+        "LexIt",
+        "PAROLE-SIMPLE-CLIPS",
+        "UD"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "syntax.argument_slots",
+      "scope": "reading/frame",
+      "value_type": "list",
+      "meaning": "Ruolo, categoria, obbligatorietà e tipo di ogni argomento",
+      "source_candidates": [
+        "GF RGL",
+        "T-PAS",
+        "LexIt",
+        "PAROLE-SIMPLE-CLIPS",
+        "UD"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "syntax.subject_requirement",
+      "scope": "reading/frame",
+      "value_type": "object",
+      "meaning": "Soggetto espresso, sottinteso o impersonale",
+      "source_candidates": [
+        "GF RGL",
+        "T-PAS",
+        "LexIt",
+        "PAROLE-SIMPLE-CLIPS",
+        "UD"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "syntax.object_requirement",
+      "scope": "reading/frame",
+      "value_type": "object",
+      "meaning": "Oggetto diretto/indiretto e omissione ammessa",
+      "source_candidates": [
+        "GF RGL",
+        "T-PAS",
+        "LexIt",
+        "PAROLE-SIMPLE-CLIPS",
+        "UD"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "syntax.preposition_government",
+      "scope": "reading/frame",
+      "value_type": "set",
+      "meaning": "Preposizioni richieste o ammesse nel frame",
+      "source_candidates": [
+        "GF RGL",
+        "T-PAS",
+        "LexIt",
+        "PAROLE-SIMPLE-CLIPS",
+        "UD"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "syntax.complement_clause_types",
+      "scope": "reading/frame",
+      "value_type": "set",
+      "meaning": "Completive ammissibili",
+      "source_candidates": [
+        "GF RGL",
+        "T-PAS",
+        "LexIt",
+        "PAROLE-SIMPLE-CLIPS",
+        "UD"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "syntax.infinitive_complement",
+      "scope": "reading/frame",
+      "value_type": "object",
+      "meaning": "Requisiti sul complemento infinitivo",
+      "source_candidates": [
+        "GF RGL",
+        "T-PAS",
+        "LexIt",
+        "PAROLE-SIMPLE-CLIPS",
+        "UD"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "syntax.control_binding",
+      "scope": "reading/frame",
+      "value_type": "object",
+      "meaning": "Controllo del soggetto dell'infinito",
+      "source_candidates": [
+        "GF RGL",
+        "T-PAS",
+        "LexIt",
+        "PAROLE-SIMPLE-CLIPS",
+        "UD"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "syntax.raising",
+      "scope": "reading/frame",
+      "value_type": "object",
+      "meaning": "Sollevamento, se documentato",
+      "source_candidates": [
+        "GF RGL",
+        "T-PAS",
+        "LexIt",
+        "PAROLE-SIMPLE-CLIPS",
+        "UD"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "syntax.transitivity",
+      "scope": "reading/frame",
+      "value_type": "enum",
+      "meaning": "Transitività per frame",
+      "source_candidates": [
+        "GF RGL",
+        "T-PAS",
+        "LexIt",
+        "PAROLE-SIMPLE-CLIPS",
+        "UD"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "syntax.unaccusativity",
+      "scope": "reading/frame",
+      "value_type": "enum",
+      "meaning": "Classe verbale quando pertinente",
+      "source_candidates": [
+        "GF RGL",
+        "T-PAS",
+        "LexIt",
+        "PAROLE-SIMPLE-CLIPS",
+        "UD"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "syntax.alternations",
+      "scope": "reading/frame",
+      "value_type": "list",
+      "meaning": "Alternanze di valenza documentate",
+      "source_candidates": [
+        "GF RGL",
+        "T-PAS",
+        "LexIt",
+        "PAROLE-SIMPLE-CLIPS",
+        "UD"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "syntax.clitic_compatibility",
+      "scope": "reading/frame",
+      "value_type": "object",
+      "meaning": "Clitici e posizioni autorizzate",
+      "source_candidates": [
+        "GF RGL",
+        "T-PAS",
+        "LexIt",
+        "PAROLE-SIMPLE-CLIPS",
+        "UD"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "syntax.order_constraints",
+      "scope": "reading/frame",
+      "value_type": "list",
+      "meaning": "Ordine di costituenti e condizioni",
+      "source_candidates": [
+        "GF RGL",
+        "T-PAS",
+        "LexIt",
+        "PAROLE-SIMPLE-CLIPS",
+        "UD"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "syntax.modifier_slots",
+      "scope": "reading/frame",
+      "value_type": "list",
+      "meaning": "Modificatori compatibili e loro requisiti",
+      "source_candidates": [
+        "GF RGL",
+        "T-PAS",
+        "LexIt",
+        "PAROLE-SIMPLE-CLIPS",
+        "UD"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "syntax.coordination",
+      "scope": "reading/frame",
+      "value_type": "object",
+      "meaning": "Compatibilità di coordinazione",
+      "source_candidates": [
+        "GF RGL",
+        "T-PAS",
+        "LexIt",
+        "PAROLE-SIMPLE-CLIPS",
+        "UD"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "syntax.negation_scope",
+      "scope": "reading/frame",
+      "value_type": "object",
+      "meaning": "Regole per negazione e ambito",
+      "source_candidates": [
+        "GF RGL",
+        "T-PAS",
+        "LexIt",
+        "PAROLE-SIMPLE-CLIPS",
+        "UD"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "syntax.modal_scope",
+      "scope": "reading/frame",
+      "value_type": "object",
+      "meaning": "Regole per modalità e ambito",
+      "source_candidates": [
+        "GF RGL",
+        "T-PAS",
+        "LexIt",
+        "PAROLE-SIMPLE-CLIPS",
+        "UD"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "syntax.quantifier_scope",
+      "scope": "reading/frame",
+      "value_type": "object",
+      "meaning": "Regole per quantificatori e ambito",
+      "source_candidates": [
+        "GF RGL",
+        "T-PAS",
+        "LexIt",
+        "PAROLE-SIMPLE-CLIPS",
+        "UD"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "syntax.anaphora_requirements",
+      "scope": "reading/frame",
+      "value_type": "object",
+      "meaning": "Antecedente o contesto richiesto",
+      "source_candidates": [
+        "GF RGL",
+        "T-PAS",
+        "LexIt",
+        "PAROLE-SIMPLE-CLIPS",
+        "UD"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "syntax.standalone_construction",
+      "scope": "reading/frame",
+      "value_type": "list",
+      "meaning": "Costruzioni autonome documentate",
+      "source_candidates": [
+        "GF RGL",
+        "T-PAS",
+        "LexIt",
+        "PAROLE-SIMPLE-CLIPS",
+        "UD"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "syntax.register_order",
+      "scope": "reading/frame",
+      "value_type": "list",
+      "meaning": "Ordini standard, marcati e condizioni d'uso",
+      "source_candidates": [
+        "GF RGL",
+        "T-PAS",
+        "LexIt",
+        "PAROLE-SIMPLE-CLIPS",
+        "UD"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "semantics.definition_ref",
+      "scope": "sense/frame",
+      "value_type": "id",
+      "meaning": "Definizione italiana con provenienza",
+      "source_candidates": [
+        "Wikizionario",
+        "ItalWordNet",
+        "MultiWordNet",
+        "T-PAS",
+        "CompL-it",
+        "LexIt",
+        "LexDB"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "semantics.semantic_type_ids",
+      "scope": "sense/frame",
+      "value_type": "list",
+      "meaning": "Tipi ontologici distinti per senso",
+      "source_candidates": [
+        "Wikizionario",
+        "ItalWordNet",
+        "MultiWordNet",
+        "T-PAS",
+        "CompL-it",
+        "LexIt",
+        "LexDB"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "semantics.semantic_traits",
+      "scope": "sense/frame",
+      "value_type": "list",
+      "meaning": "Tratti documentati, animato, astratto ecc.",
+      "source_candidates": [
+        "Wikizionario",
+        "ItalWordNet",
+        "MultiWordNet",
+        "T-PAS",
+        "CompL-it",
+        "LexIt",
+        "LexDB"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "semantics.argument_role_types",
+      "scope": "sense/frame",
+      "value_type": "object",
+      "meaning": "Restrizioni semantiche di ciascun ruolo",
+      "source_candidates": [
+        "Wikizionario",
+        "ItalWordNet",
+        "MultiWordNet",
+        "T-PAS",
+        "CompL-it",
+        "LexIt",
+        "LexDB"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "semantics.predicate_signature",
+      "scope": "sense/frame",
+      "value_type": "object",
+      "meaning": "Firma tipizzata del predicato",
+      "source_candidates": [
+        "Wikizionario",
+        "ItalWordNet",
+        "MultiWordNet",
+        "T-PAS",
+        "CompL-it",
+        "LexIt",
+        "LexDB"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "semantics.logical_form",
+      "scope": "sense/frame",
+      "value_type": "object",
+      "meaning": "Rappresentazione semantica composizionale",
+      "source_candidates": [
+        "Wikizionario",
+        "ItalWordNet",
+        "MultiWordNet",
+        "T-PAS",
+        "CompL-it",
+        "LexIt",
+        "LexDB"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "semantics.semantic_roles",
+      "scope": "sense/frame",
+      "value_type": "set",
+      "meaning": "Agente, paziente, esperiente, tema ecc.",
+      "source_candidates": [
+        "Wikizionario",
+        "ItalWordNet",
+        "MultiWordNet",
+        "T-PAS",
+        "CompL-it",
+        "LexIt",
+        "LexDB"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "semantics.event_type",
+      "scope": "sense/frame",
+      "value_type": "enum",
+      "meaning": "Stato, processo, evento ecc. nel frame",
+      "source_candidates": [
+        "Wikizionario",
+        "ItalWordNet",
+        "MultiWordNet",
+        "T-PAS",
+        "CompL-it",
+        "LexIt",
+        "LexDB"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "semantics.causativity",
+      "scope": "sense/frame",
+      "value_type": "object",
+      "meaning": "Relazione causale e partecipanti",
+      "source_candidates": [
+        "Wikizionario",
+        "ItalWordNet",
+        "MultiWordNet",
+        "T-PAS",
+        "CompL-it",
+        "LexIt",
+        "LexDB"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "semantics.aspectual_class",
+      "scope": "sense/frame",
+      "value_type": "enum",
+      "meaning": "Classe azionale documentata",
+      "source_candidates": [
+        "Wikizionario",
+        "ItalWordNet",
+        "MultiWordNet",
+        "T-PAS",
+        "CompL-it",
+        "LexIt",
+        "LexDB"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "semantics.modality_kind",
+      "scope": "sense/frame",
+      "value_type": "enum",
+      "meaning": "Tipo di modalità semantica",
+      "source_candidates": [
+        "Wikizionario",
+        "ItalWordNet",
+        "MultiWordNet",
+        "T-PAS",
+        "CompL-it",
+        "LexIt",
+        "LexDB"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "semantics.factivity",
+      "scope": "sense/frame",
+      "value_type": "enum",
+      "meaning": "Fattività del predicato se pertinente",
+      "source_candidates": [
+        "Wikizionario",
+        "ItalWordNet",
+        "MultiWordNet",
+        "T-PAS",
+        "CompL-it",
+        "LexIt",
+        "LexDB"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "semantics.presuppositions",
+      "scope": "sense/frame",
+      "value_type": "list",
+      "meaning": "Presupposizioni rilevanti e condizioni",
+      "source_candidates": [
+        "Wikizionario",
+        "ItalWordNet",
+        "MultiWordNet",
+        "T-PAS",
+        "CompL-it",
+        "LexIt",
+        "LexDB"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "semantics.selectional_constraints",
+      "scope": "sense/frame",
+      "value_type": "list",
+      "meaning": "Vincoli duri documentati, distinti da preferenze",
+      "source_candidates": [
+        "Wikizionario",
+        "ItalWordNet",
+        "MultiWordNet",
+        "T-PAS",
+        "CompL-it",
+        "LexIt",
+        "LexDB"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "semantics.synset_ids",
+      "scope": "sense/frame",
+      "value_type": "list",
+      "meaning": "Identità dei gruppi semantici",
+      "source_candidates": [
+        "Wikizionario",
+        "ItalWordNet",
+        "MultiWordNet",
+        "T-PAS",
+        "CompL-it",
+        "LexIt",
+        "LexDB"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "semantics.synonyms",
+      "scope": "sense/frame",
+      "value_type": "list",
+      "meaning": "Relazioni di sinonimia per senso",
+      "source_candidates": [
+        "Wikizionario",
+        "ItalWordNet",
+        "MultiWordNet",
+        "T-PAS",
+        "CompL-it",
+        "LexIt",
+        "LexDB"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "semantics.antonyms",
+      "scope": "sense/frame",
+      "value_type": "list",
+      "meaning": "Relazioni di antonimia per senso",
+      "source_candidates": [
+        "Wikizionario",
+        "ItalWordNet",
+        "MultiWordNet",
+        "T-PAS",
+        "CompL-it",
+        "LexIt",
+        "LexDB"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "semantics.hypernyms",
+      "scope": "sense/frame",
+      "value_type": "list",
+      "meaning": "Sovraordinati per senso",
+      "source_candidates": [
+        "Wikizionario",
+        "ItalWordNet",
+        "MultiWordNet",
+        "T-PAS",
+        "CompL-it",
+        "LexIt",
+        "LexDB"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "semantics.hyponyms",
+      "scope": "sense/frame",
+      "value_type": "list",
+      "meaning": "Subordinati per senso",
+      "source_candidates": [
+        "Wikizionario",
+        "ItalWordNet",
+        "MultiWordNet",
+        "T-PAS",
+        "CompL-it",
+        "LexIt",
+        "LexDB"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "semantics.meronyms",
+      "scope": "sense/frame",
+      "value_type": "list",
+      "meaning": "Relazioni parte-tutto",
+      "source_candidates": [
+        "Wikizionario",
+        "ItalWordNet",
+        "MultiWordNet",
+        "T-PAS",
+        "CompL-it",
+        "LexIt",
+        "LexDB"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "semantics.semantic_domain",
+      "scope": "sense/frame",
+      "value_type": "set",
+      "meaning": "Domini tematici attestati",
+      "source_candidates": [
+        "Wikizionario",
+        "ItalWordNet",
+        "MultiWordNet",
+        "T-PAS",
+        "CompL-it",
+        "LexIt",
+        "LexDB"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "semantics.qualia_structure",
+      "scope": "sense/frame",
+      "value_type": "object",
+      "meaning": "Ruoli formale, costitutivo, telico, agentivo ove utili",
+      "source_candidates": [
+        "Wikizionario",
+        "ItalWordNet",
+        "MultiWordNet",
+        "T-PAS",
+        "CompL-it",
+        "LexIt",
+        "LexDB"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "semantics.metaphorical_uses",
+      "scope": "sense/frame",
+      "value_type": "list",
+      "meaning": "Estensioni metaforiche ammesse con evidenze",
+      "source_candidates": [
+        "Wikizionario",
+        "ItalWordNet",
+        "MultiWordNet",
+        "T-PAS",
+        "CompL-it",
+        "LexIt",
+        "LexDB"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "semantics.sense_shift_rules",
+      "scope": "sense/frame",
+      "value_type": "list",
+      "meaning": "Trasferimenti di tipo con condizioni documentate",
+      "source_candidates": [
+        "Wikizionario",
+        "ItalWordNet",
+        "MultiWordNet",
+        "T-PAS",
+        "CompL-it",
+        "LexIt",
+        "LexDB"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "semantics.contextual_substitutions",
+      "scope": "sense/frame",
+      "value_type": "list",
+      "meaning": "Sostituzioni validate in un frame specifico",
+      "source_candidates": [
+        "Wikizionario",
+        "ItalWordNet",
+        "MultiWordNet",
+        "T-PAS",
+        "CompL-it",
+        "LexIt",
+        "LexDB"
+      ],
+      "role": "hard_if_validated",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "usage.form_count",
+      "scope": "reading/sense/frame/corpus",
+      "value_type": "int",
+      "meaning": "Conteggio della forma nel corpus identificato",
+      "source_candidates": [
+        "UD",
+        "LexIt",
+        "CoLFIS",
+        "wordfreq",
+        "DICI-A",
+        "CombiNet"
+      ],
+      "role": "soft_statistical",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "usage.lemma_count",
+      "scope": "reading/sense/frame/corpus",
+      "value_type": "int",
+      "meaning": "Conteggio del lemma con disambiguazione dichiarata",
+      "source_candidates": [
+        "UD",
+        "LexIt",
+        "CoLFIS",
+        "wordfreq",
+        "DICI-A",
+        "CombiNet"
+      ],
+      "role": "soft_statistical",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "usage.frequency_pmw",
+      "scope": "reading/sense/frame/corpus",
+      "value_type": "float",
+      "meaning": "Frequenza per milione di token del corpus",
+      "source_candidates": [
+        "UD",
+        "LexIt",
+        "CoLFIS",
+        "wordfreq",
+        "DICI-A",
+        "CombiNet"
+      ],
+      "role": "soft_statistical",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "usage.zipf_frequency",
+      "scope": "reading/sense/frame/corpus",
+      "value_type": "float",
+      "meaning": "Log10 della frequenza per miliardo, fonte dichiarata",
+      "source_candidates": [
+        "UD",
+        "LexIt",
+        "CoLFIS",
+        "wordfreq",
+        "DICI-A",
+        "CombiNet"
+      ],
+      "role": "soft_statistical",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "usage.document_frequency",
+      "scope": "reading/sense/frame/corpus",
+      "value_type": "int",
+      "meaning": "Numero di documenti con la forma",
+      "source_candidates": [
+        "UD",
+        "LexIt",
+        "CoLFIS",
+        "wordfreq",
+        "DICI-A",
+        "CombiNet"
+      ],
+      "role": "soft_statistical",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "usage.contextual_diversity",
+      "scope": "reading/sense/frame/corpus",
+      "value_type": "float",
+      "meaning": "Diversità di contesti, definizione documentata",
+      "source_candidates": [
+        "UD",
+        "LexIt",
+        "CoLFIS",
+        "wordfreq",
+        "DICI-A",
+        "CombiNet"
+      ],
+      "role": "soft_statistical",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "usage.dispersion",
+      "scope": "reading/sense/frame/corpus",
+      "value_type": "float",
+      "meaning": "Dispersione tra documenti/registri con metodo dichiarato",
+      "source_candidates": [
+        "UD",
+        "LexIt",
+        "CoLFIS",
+        "wordfreq",
+        "DICI-A",
+        "CombiNet"
+      ],
+      "role": "soft_statistical",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "usage.register_distribution",
+      "scope": "reading/sense/frame/corpus",
+      "value_type": "object",
+      "meaning": "Distribuzione per genere testuale",
+      "source_candidates": [
+        "UD",
+        "LexIt",
+        "CoLFIS",
+        "wordfreq",
+        "DICI-A",
+        "CombiNet"
+      ],
+      "role": "soft_statistical",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "usage.pos_distribution",
+      "scope": "reading/sense/frame/corpus",
+      "value_type": "object",
+      "meaning": "Distribuzione delle letture nel corpus",
+      "source_candidates": [
+        "UD",
+        "LexIt",
+        "CoLFIS",
+        "wordfreq",
+        "DICI-A",
+        "CombiNet"
+      ],
+      "role": "soft_statistical",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "usage.sense_distribution",
+      "scope": "reading/sense/frame/corpus",
+      "value_type": "object",
+      "meaning": "Distribuzione dei sensi se annotati",
+      "source_candidates": [
+        "UD",
+        "LexIt",
+        "CoLFIS",
+        "wordfreq",
+        "DICI-A",
+        "CombiNet"
+      ],
+      "role": "soft_statistical",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "usage.frame_frequency",
+      "scope": "reading/sense/frame/corpus",
+      "value_type": "object",
+      "meaning": "Conteggi dei frame",
+      "source_candidates": [
+        "UD",
+        "LexIt",
+        "CoLFIS",
+        "wordfreq",
+        "DICI-A",
+        "CombiNet"
+      ],
+      "role": "soft_statistical",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "usage.slot_filler_counts",
+      "scope": "reading/sense/frame/corpus",
+      "value_type": "object",
+      "meaning": "Conteggi di filler per frame e slot",
+      "source_candidates": [
+        "UD",
+        "LexIt",
+        "CoLFIS",
+        "wordfreq",
+        "DICI-A",
+        "CombiNet"
+      ],
+      "role": "soft_statistical",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "usage.relative_order_counts",
+      "scope": "reading/sense/frame/corpus",
+      "value_type": "object",
+      "meaning": "Conteggi di ordine relativo",
+      "source_candidates": [
+        "UD",
+        "LexIt",
+        "CoLFIS",
+        "wordfreq",
+        "DICI-A",
+        "CombiNet"
+      ],
+      "role": "soft_statistical",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "usage.left_right_contexts",
+      "scope": "reading/sense/frame/corpus",
+      "value_type": "object",
+      "meaning": "Distribuzione di contesti adiacenti",
+      "source_candidates": [
+        "UD",
+        "LexIt",
+        "CoLFIS",
+        "wordfreq",
+        "DICI-A",
+        "CombiNet"
+      ],
+      "role": "soft_statistical",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "usage.association_pmi",
+      "scope": "reading/sense/frame/corpus",
+      "value_type": "object",
+      "meaning": "PMI per relazione e conteggi di supporto",
+      "source_candidates": [
+        "UD",
+        "LexIt",
+        "CoLFIS",
+        "wordfreq",
+        "DICI-A",
+        "CombiNet"
+      ],
+      "role": "soft_statistical",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "usage.association_lmi",
+      "scope": "reading/sense/frame/corpus",
+      "value_type": "object",
+      "meaning": "Conteggio congiunto moltiplicato PMI",
+      "source_candidates": [
+        "UD",
+        "LexIt",
+        "CoLFIS",
+        "wordfreq",
+        "DICI-A",
+        "CombiNet"
+      ],
+      "role": "soft_statistical",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "usage.selectional_preferences",
+      "scope": "reading/sense/frame/corpus",
+      "value_type": "object",
+      "meaning": "P(tipo semantico | frame, slot)",
+      "source_candidates": [
+        "UD",
+        "LexIt",
+        "CoLFIS",
+        "wordfreq",
+        "DICI-A",
+        "CombiNet"
+      ],
+      "role": "soft_statistical",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "usage.context_entropy",
+      "scope": "reading/sense/frame/corpus",
+      "value_type": "float",
+      "meaning": "Entropia di distribuzione con base dichiarata",
+      "source_candidates": [
+        "UD",
+        "LexIt",
+        "CoLFIS",
+        "wordfreq",
+        "DICI-A",
+        "CombiNet"
+      ],
+      "role": "soft_statistical",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "usage.collocations",
+      "scope": "reading/sense/frame/corpus",
+      "value_type": "list",
+      "meaning": "Combinazioni convenzionali attestate",
+      "source_candidates": [
+        "UD",
+        "LexIt",
+        "CoLFIS",
+        "wordfreq",
+        "DICI-A",
+        "CombiNet"
+      ],
+      "role": "soft_statistical",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "usage.idiom_fixedness",
+      "scope": "reading/sense/frame/corpus",
+      "value_type": "object",
+      "meaning": "Grado di fissità e variabilità di locuzioni",
+      "source_candidates": [
+        "UD",
+        "LexIt",
+        "CoLFIS",
+        "wordfreq",
+        "DICI-A",
+        "CombiNet"
+      ],
+      "role": "soft_statistical",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "usage.ngram_surprisal",
+      "scope": "reading/sense/frame/corpus",
+      "value_type": "object",
+      "meaning": "Sorpresa -log2 P nel contesto, modello e smoothing identificati",
+      "source_candidates": [
+        "UD",
+        "LexIt",
+        "CoLFIS",
+        "wordfreq",
+        "DICI-A",
+        "CombiNet"
+      ],
+      "role": "soft_statistical",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "usage.sample_size",
+      "scope": "reading/sense/frame/corpus",
+      "value_type": "int",
+      "meaning": "Numero di osservazioni pertinenti",
+      "source_candidates": [
+        "UD",
+        "LexIt",
+        "CoLFIS",
+        "wordfreq",
+        "DICI-A",
+        "CombiNet"
+      ],
+      "role": "soft_statistical",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "usage.uncertainty_interval",
+      "scope": "reading/sense/frame/corpus",
+      "value_type": "object",
+      "meaning": "Intervallo e metodo per la stima",
+      "source_candidates": [
+        "UD",
+        "LexIt",
+        "CoLFIS",
+        "wordfreq",
+        "DICI-A",
+        "CombiNet"
+      ],
+      "role": "soft_statistical",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "ergonomics.grapheme_count",
+      "scope": "form/sense/font",
+      "value_type": "int",
+      "meaning": "Numero di grafemi Unicode",
+      "source_candidates": [
+        "ItAoA",
+        "LEXVAR",
+        "CONcreTEXT",
+        "Italian Sensorimotor Norms",
+        "QFontMetricsF"
+      ],
+      "role": "soft_statistical_or_layout",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "ergonomics.syllable_count",
+      "scope": "form/sense/font",
+      "value_type": "int",
+      "meaning": "Sillabe con metodo documentato",
+      "source_candidates": [
+        "ItAoA",
+        "LEXVAR",
+        "CONcreTEXT",
+        "Italian Sensorimotor Norms",
+        "QFontMetricsF"
+      ],
+      "role": "soft_statistical_or_layout",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "ergonomics.phonetic_form",
+      "scope": "form/sense/font",
+      "value_type": "str",
+      "meaning": "Forma fonetica attestata",
+      "source_candidates": [
+        "ItAoA",
+        "LEXVAR",
+        "CONcreTEXT",
+        "Italian Sensorimotor Norms",
+        "QFontMetricsF"
+      ],
+      "role": "soft_statistical_or_layout",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "ergonomics.stress_position",
+      "scope": "form/sense/font",
+      "value_type": "int",
+      "meaning": "Posizione dell'accento tonico",
+      "source_candidates": [
+        "ItAoA",
+        "LEXVAR",
+        "CONcreTEXT",
+        "Italian Sensorimotor Norms",
+        "QFontMetricsF"
+      ],
+      "role": "soft_statistical_or_layout",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "ergonomics.orthographic_neighbors",
+      "scope": "form/sense/font",
+      "value_type": "int",
+      "meaning": "Numero di vicini ortografici con definizione",
+      "source_candidates": [
+        "ItAoA",
+        "LEXVAR",
+        "CONcreTEXT",
+        "Italian Sensorimotor Norms",
+        "QFontMetricsF"
+      ],
+      "role": "soft_statistical_or_layout",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "ergonomics.old20",
+      "scope": "form/sense/font",
+      "value_type": "float",
+      "meaning": "Distanza Levenshtein media dai 20 vicini più prossimi",
+      "source_candidates": [
+        "ItAoA",
+        "LEXVAR",
+        "CONcreTEXT",
+        "Italian Sensorimotor Norms",
+        "QFontMetricsF"
+      ],
+      "role": "soft_statistical_or_layout",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "ergonomics.phonological_neighbors",
+      "scope": "form/sense/font",
+      "value_type": "int",
+      "meaning": "Vicini fonologici, se disponibili",
+      "source_candidates": [
+        "ItAoA",
+        "LEXVAR",
+        "CONcreTEXT",
+        "Italian Sensorimotor Norms",
+        "QFontMetricsF"
+      ],
+      "role": "soft_statistical_or_layout",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "ergonomics.familiarity",
+      "scope": "form/sense/font",
+      "value_type": "float",
+      "meaning": "Giudizio empirico di familiarità",
+      "source_candidates": [
+        "ItAoA",
+        "LEXVAR",
+        "CONcreTEXT",
+        "Italian Sensorimotor Norms",
+        "QFontMetricsF"
+      ],
+      "role": "soft_statistical_or_layout",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "ergonomics.age_of_acquisition",
+      "scope": "form/sense/font",
+      "value_type": "float",
+      "meaning": "Età media di acquisizione in anni",
+      "source_candidates": [
+        "ItAoA",
+        "LEXVAR",
+        "CONcreTEXT",
+        "Italian Sensorimotor Norms",
+        "QFontMetricsF"
+      ],
+      "role": "soft_statistical_or_layout",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "ergonomics.concreteness",
+      "scope": "form/sense/font",
+      "value_type": "float",
+      "meaning": "Concretezza, scala e contesto dichiarati",
+      "source_candidates": [
+        "ItAoA",
+        "LEXVAR",
+        "CONcreTEXT",
+        "Italian Sensorimotor Norms",
+        "QFontMetricsF"
+      ],
+      "role": "soft_statistical_or_layout",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "ergonomics.imageability",
+      "scope": "form/sense/font",
+      "value_type": "float",
+      "meaning": "Immaginabilità, scala dichiarata",
+      "source_candidates": [
+        "ItAoA",
+        "LEXVAR",
+        "CONcreTEXT",
+        "Italian Sensorimotor Norms",
+        "QFontMetricsF"
+      ],
+      "role": "soft_statistical_or_layout",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "ergonomics.valence",
+      "scope": "form/sense/font",
+      "value_type": "float",
+      "meaning": "Valenza affettiva, scala dichiarata",
+      "source_candidates": [
+        "ItAoA",
+        "LEXVAR",
+        "CONcreTEXT",
+        "Italian Sensorimotor Norms",
+        "QFontMetricsF"
+      ],
+      "role": "soft_statistical_or_layout",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "ergonomics.arousal",
+      "scope": "form/sense/font",
+      "value_type": "float",
+      "meaning": "Attivazione affettiva, scala dichiarata",
+      "source_candidates": [
+        "ItAoA",
+        "LEXVAR",
+        "CONcreTEXT",
+        "Italian Sensorimotor Norms",
+        "QFontMetricsF"
+      ],
+      "role": "soft_statistical_or_layout",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "ergonomics.dominance",
+      "scope": "form/sense/font",
+      "value_type": "float",
+      "meaning": "Dominanza affettiva, scala dichiarata",
+      "source_candidates": [
+        "ItAoA",
+        "LEXVAR",
+        "CONcreTEXT",
+        "Italian Sensorimotor Norms",
+        "QFontMetricsF"
+      ],
+      "role": "soft_statistical_or_layout",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "ergonomics.sensorimotor_norms",
+      "scope": "form/sense/font",
+      "value_type": "object",
+      "meaning": "Dimensioni percettive e motorie",
+      "source_candidates": [
+        "ItAoA",
+        "LEXVAR",
+        "CONcreTEXT",
+        "Italian Sensorimotor Norms",
+        "QFontMetricsF"
+      ],
+      "role": "soft_statistical_or_layout",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "ergonomics.naming_latency_ms",
+      "scope": "form/sense/font",
+      "value_type": "float",
+      "meaning": "Tempo medio di denominazione in millisecondi",
+      "source_candidates": [
+        "ItAoA",
+        "LEXVAR",
+        "CONcreTEXT",
+        "Italian Sensorimotor Norms",
+        "QFontMetricsF"
+      ],
+      "role": "soft_statistical_or_layout",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "ergonomics.norm_metadata",
+      "scope": "form/sense/font",
+      "value_type": "object",
+      "meaning": "Campione, deviazione, scala e fonte delle norme",
+      "source_candidates": [
+        "ItAoA",
+        "LEXVAR",
+        "CONcreTEXT",
+        "Italian Sensorimotor Norms",
+        "QFontMetricsF"
+      ],
+      "role": "soft_statistical_or_layout",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "ergonomics.font_advance_mm",
+      "scope": "form/sense/font",
+      "value_type": "float",
+      "meaning": "Larghezza tipografica reale per font e dimensione",
+      "source_candidates": [
+        "ItAoA",
+        "LEXVAR",
+        "CONcreTEXT",
+        "Italian Sensorimotor Norms",
+        "QFontMetricsF"
+      ],
+      "role": "soft_statistical_or_layout",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "ergonomics.font_ink_bounds",
+      "scope": "form/sense/font",
+      "value_type": "object",
+      "meaning": "Ingombro di inchiostro con font e dimensione",
+      "source_candidates": [
+        "ItAoA",
+        "LEXVAR",
+        "CONcreTEXT",
+        "Italian Sensorimotor Norms",
+        "QFontMetricsF"
+      ],
+      "role": "soft_statistical_or_layout",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "ergonomics.line_break_constraints",
+      "scope": "form/sense/font",
+      "value_type": "object",
+      "meaning": "Condizioni tipografiche per forma indivisibile",
+      "source_candidates": [
+        "ItAoA",
+        "LEXVAR",
+        "CONcreTEXT",
+        "Italian Sensorimotor Norms",
+        "QFontMetricsF"
+      ],
+      "role": "soft_statistical_or_layout",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "editorial.theme_ids",
+      "scope": "sense/usage",
+      "value_type": "list",
+      "meaning": "Temi editoriali annotati",
+      "source_candidates": [
+        "EDITORIAL_POLICY",
+        "curated catalog",
+        "lexical blacklist"
+      ],
+      "role": "hard_policy_or_review",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "editorial.concept_ids",
+      "scope": "sense/usage",
+      "value_type": "list",
+      "meaning": "Concetti effettivamente espressi",
+      "source_candidates": [
+        "EDITORIAL_POLICY",
+        "curated catalog",
+        "lexical blacklist"
+      ],
+      "role": "hard_policy_or_review",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "editorial.register",
+      "scope": "sense/usage",
+      "value_type": "set",
+      "meaning": "Registro pertinente al senso",
+      "source_candidates": [
+        "EDITORIAL_POLICY",
+        "curated catalog",
+        "lexical blacklist"
+      ],
+      "role": "hard_policy_or_review",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "editorial.risk_categories",
+      "scope": "sense/usage",
+      "value_type": "list",
+      "meaning": "Categorie di rischio della policy",
+      "source_candidates": [
+        "EDITORIAL_POLICY",
+        "curated catalog",
+        "lexical blacklist"
+      ],
+      "role": "hard_policy_or_review",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "editorial.lexical_exclusion",
+      "scope": "sense/usage",
+      "value_type": "enum",
+      "meaning": "HARD_EXCLUDE, CONTEXT_RESTRICTED o EDITORIAL_REVIEW",
+      "source_candidates": [
+        "EDITORIAL_POLICY",
+        "curated catalog",
+        "lexical blacklist"
+      ],
+      "role": "hard_policy_or_review",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "editorial.semantic_restriction_ids",
+      "scope": "sense/usage",
+      "value_type": "list",
+      "meaning": "Restrizioni applicabili alla composizione",
+      "source_candidates": [
+        "EDITORIAL_POLICY",
+        "curated catalog",
+        "lexical blacklist"
+      ],
+      "role": "hard_policy_or_review",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "editorial.policy_status",
+      "scope": "sense/usage",
+      "value_type": "enum",
+      "meaning": "Esito formale della policy con evidenze",
+      "source_candidates": [
+        "EDITORIAL_POLICY",
+        "curated catalog",
+        "lexical blacklist"
+      ],
+      "role": "hard_policy_or_review",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "editorial.editorial_status",
+      "scope": "sense/usage",
+      "value_type": "enum",
+      "meaning": "Candidato, revisione, approvazione esplicita",
+      "source_candidates": [
+        "EDITORIAL_POLICY",
+        "curated catalog",
+        "lexical blacklist"
+      ],
+      "role": "hard_policy_or_review",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "editorial.interpretation_notes",
+      "scope": "sense/usage",
+      "value_type": "list",
+      "meaning": "Interpretazioni e limiti documentati",
+      "source_candidates": [
+        "EDITORIAL_POLICY",
+        "curated catalog",
+        "lexical blacklist"
+      ],
+      "role": "hard_policy_or_review",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "editorial.originality_provenance",
+      "scope": "sense/usage",
+      "value_type": "object",
+      "meaning": "Origine autoriale o fonte italiana autorizzata",
+      "source_candidates": [
+        "EDITORIAL_POLICY",
+        "curated catalog",
+        "lexical blacklist"
+      ],
+      "role": "hard_policy_or_review",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.start_path_count",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "int",
+      "meaning": "Formulazioni distinte che iniziano con la forma",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.start_first_closure_count",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "int",
+      "meaning": "Prime chiusure raggiungibili dalla forma",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.start_concept_ids",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "list",
+      "meaning": "Concetti annotati raggiungibili iniziando con la forma",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.start_successor_ids",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "list",
+      "meaning": "Successori distinti del prefisso di una parola",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.middle_path_count",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "int",
+      "meaning": "Formulazioni con la forma in posizione interna",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.end_path_count",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "int",
+      "meaning": "Formulazioni che terminano con la forma",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.end_concept_ids",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "list",
+      "meaning": "Concetti annotati con chiusura sulla forma",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.context_ids",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "list",
+      "meaning": "Prefissi nei quali la forma interviene come transizione",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.predecessor_ids",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "list",
+      "meaning": "Predecessori immediati nel catalogo",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.successor_ids",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "list",
+      "meaning": "Successori immediati, non garanzia contestuale",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.contextual_successor_sets",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "object",
+      "meaning": "Successori distinti per ciascun contesto",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.min_remaining_length",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "object",
+      "meaning": "Minimo numero di passi per chiudere per stato",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.max_remaining_length",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "object",
+      "meaning": "Massimo numero di passi per chiudere nel dominio finito",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.reachable_concept_ids",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "list",
+      "meaning": "Concetti distinti annotati, non giudizi semantici automatici",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.construction_ids",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "list",
+      "meaning": "Costruzioni validate in cui interviene la forma",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.transition_signature",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "object",
+      "meaning": "Firma di comportamento futuro, equivalenza da provare",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.singleton_context_ids",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "list",
+      "meaning": "Contesti in cui è unico successore",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.mandatory_dependency_sets",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "list",
+      "meaning": "Insiemi di alternative che devono essere coperti",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.minimum_frequency_bound",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "int",
+      "meaning": "Limite inferiore provato per presenza nelle pagine",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.frequency_cap",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "int",
+      "meaning": "Limite di presenze assegnato nei parametri",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.frequency_actual",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "int",
+      "meaning": "Pagine reali contenenti la forma",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.all_start_core_member",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "bool",
+      "meaning": "Appartenenza al punto fisso del catalogo finito",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.all_start_elimination_round",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "int",
+      "meaning": "Iterazione di eliminazione, se esclusa",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.context_branching_deficits",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "object",
+      "meaning": "Deficit di alternative rispetto al limite necessario",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.coverage_gain",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "object",
+      "meaning": "Differenza verificata di copertura prima/dopo aggiunta",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.coverage_loss",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "object",
+      "meaning": "Differenza verificata prima/dopo rimozione",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.new_obligations",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "list",
+      "meaning": "Vincoli aggiunti da una formulazione candidata",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.semantic_diversity",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "object",
+      "meaning": "Concetti annotati e metodo di conteggio",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.context_entropy",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "float",
+      "meaning": "Entropia con pesi dichiarati, non punteggio intuitivo",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.centrality",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "object",
+      "meaning": "Metriche grafo con definizione di nodi e archi",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.physical_reachability",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "object",
+      "meaning": "Testimone di percorso con pagina e ID fisico",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.unification_conflicts",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "list",
+      "meaning": "Cause effettive di fallimento per contesto/lettura",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.solver_sensitivity",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "object",
+      "meaning": "Effetto su fattibilità/obiettivi e prova di confronto",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    },
+    {
+      "field_id": "mathematics.profile_coverage",
+      "scope": "form/context/catalog_version/book_parameters",
+      "value_type": "object",
+      "meaning": "Copertura delle proprietà applicabili con denominatore",
+      "source_candidates": [
+        "derived from compiled active catalog",
+        "independent verifier",
+        "CP-SAT"
+      ],
+      "role": "computed_constraint_or_objective",
+      "applicability": "Required if pertinent to the selected reading/use; explicit NOT_APPLICABLE otherwise.",
+      "evidence_required": true
+    }
+  ]
+}

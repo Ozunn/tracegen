@@ -1,9 +1,39 @@
 # COMPONENT REGISTRY — Tracegen
 
-Aggiornato: 2026-12-11 (Mix cursori istantanei preview/commit).
+Aggiornato: 2026-12-12 (fase 3 Schede LMP + UI).
 
 | id | stato | esito |
 |---|---|---|
+| `lmp_profile_sheet_fase3` | **TESTED_IN_DOMAIN** | scheda full doors + VocabProfilesPanel + profileLmpForm; 4 PASS |
+| `rastrello_tree_v2` | **TESTED_IN_DOMAIN** | albero+search+A–Z; defaults oracolo; test_rastrello_tree_v2 |
+| `rastrello_cascade_v1` | **TESTED_IN_DOMAIN** | hide Libreria/Alias; passport; anteprima; test_rastrello_cascade |
+| `rastrello_cascade_contract` | **DOCUMENTED** | RASTRELLO_CASCADE_CONTRACT.md |
+| `chiarimento_densita_metodo_20261211` | **DOCUMENTED** | target ~300; metodo obbligatorio |
+| `metodologia_fase_per_fase` | **DOCUMENTED** | Evergreen/METODOLOGIA_FASE_PER_FASE.md |
+| `product_target_book_scale_v11` | **DOCUMENTED** | ≥100p × ~300 forme/pagina |
+| `piano_05_schede_cascata` | **DOCUMENTED** | Piani/05_Schede_Cascata_Libro/ |
+| `checklist_avanzamento_05` | **DOCUMENTED** | 11_CHECKLIST: fase 1+3 FATTO; fase 4 aperta |
+| `stop_decisionale_agent` | **DOCUMENTED** | AGENTS 11d + METODOLOGIA STOP |
+| `setaccio_fase1_completo` | **TESTED_IN_DOMAIN** | classify v2 + zipf soft + bulk registry; test_setaccio_fase1 |
+| `vocab_frequency_soft` | **TESTED_IN_DOMAIN** | wordfreq IT preferenza; hard_exclude=false |
+| `lmp_doors_core_map` | **TESTED_IN_DOMAIN** | LMP_DOORS_CORE + lmp_doors + tab Porte; test_lmp_doors_fase2 |
+| `lmp_profile_card_lite` | **TESTED_IN_DOMAIN** | Morph OBSERVED su scheda; superseduto UI da sheet_fase3 |
+| `vocab_sieve_oracolo_button` | **TESTED_IN_DOMAIN** | Bottone Setaccia: seed+INT+trattini; test_vocab_sieve |
+| `rastrello_manifesto_filters` | **TESTED_IN_DOMAIN** | Manifesto v2 + albero checkbox; test_rastrello |
+| `contratto_pipeline_editoriale_v1` | **IMPLEMENTED** | densità aggiornata a ~300 nel testo attivo |
+| `editorial_classify_structural_v1` | **TESTED_IN_DOMAIN** | Morph 405399; AMMESSA auto=0 |
+| `phrase_screening_v1` | **TESTED_IN_DOMAIN** | screening meccanico libreria (G2); superseduto policy da `phrase_screening_reva_v2` |
+| `phrase_screening_reva_v2` | **TESTED_IN_DOMAIN** | lingua+dritti REV.A; report `library_rights_report` |
+| `rights_screening_reva` | **TESTED_IN_DOMAIN** | RIGHTS_UNVERIFIED fonti sensibili |
+| `identity_pool_freeze_reva` | **TESTED_IN_DOMAIN** | esclusione IDENTITY_UNREVIEWED da Spezza senza purge |
+| `alias_pilot_reva_036` | **TESTED_IN_DOMAIN** | pilota >=105 alias; screening+diritti; import staging |
+| `exclusion_registry_v1` | **TESTED_IN_DOMAIN** | registro esclusioni + restore |
+| `guardian_036` | **TESTED_IN_DOMAIN** | consistency + snapshot book |
+| `provenance_trace_036` | **TESTED_IN_DOMAIN** | sorgente→alias→token→pagina |
+| `quality_five_views_036` | **TESTED_IN_DOMAIN** | 5 tab Qualita' QML |
+| `mix_words_per_page_vs_density` | **TESTED_IN_DOMAIN** | tipografico ≠ densita' motore 1–8 |
+| `kdp_a5_preset` | **TESTED_IN_DOMAIN** | A5 148x210 mm in Mix |
+| `proto_a5_frontier_104p` | **TESTED_IN_DOMAIN** | 104p dens2 PARTIAL; non 100×60 |
 | `editorial_studio_qml` | **IMPLEMENTED** | 7 stazioni Vocab-first; KDP Mix; Libro dark+zoom |
 | `mix_slider_live_preview` | **TESTED_IN_DOMAIN** | preview RAM no save/dataChanged; commit al rilascio |
 | `preview_wordwrap` | **TESTED_IN_DOMAIN** | ScrollView contentWidth + WordWrap Vocab/Lib/Alias |

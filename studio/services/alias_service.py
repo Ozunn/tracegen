@@ -33,58 +33,56 @@ def _similarity(a: str, b: str) -> float:
     return len(ta & tb) / max(len(ta | tb), 1)
 
 
-def conservative_simplify(text: str) -> dict[str, Any]:
-    """Semplificazione dichiarata (no LLM): riduce filler/det e mira a 3-5 token."""
+def legacy_deletion_preview(text: str) -> dict[str, Any]:
+    """Solo diagnostica G3: mostra cosa faceva la vecchia cancellazione filler.
+    Non e' riscrittura semantica e non deve alimentare produzione.
+    """
     t = (text or "").strip()
     if not t:
         return {"alias": "", "status": "DA_RIVEDERE", "reason": "empty"}
     words = t.split()
-    if len(words) > 22 or "?" in t:
-        return {
-            "alias": "",
-            "status": "DA_RIVEDERE",
-            "reason": "troppo_complessa",
-            "note": "richiede revisione umana o batch esterno",
-            "too_similar": False,
-        }
     simplified = _FILLERS.sub(" ", t)
     simplified = _DET.sub(" ", simplified)
     simplified = re.sub(r"\s{2,}", " ", simplified).strip(" ,;.")
-    toks = [w for w in simplified.split() if w]
-    # togli congiunzioni isolate ripetute
-    toks = [w for w in toks if not _CONJ.fullmatch(w)]
-    # mira a 3-5 forme content-like; se troppe, tieni estremi+centro
+    toks = [w for w in simplified.split() if w and not _CONJ.fullmatch(w)]
     if len(toks) > 5:
         mid = toks[len(toks) // 2]
         toks = [toks[0], mid, toks[-2], toks[-1]] if len(toks) > 3 else toks[:4]
         toks = list(dict.fromkeys(toks))[:5]
     if len(toks) < 3:
-        # fallback: prime 4 parole originali senza filler
         base = [w for w in words if not _FILLERS.fullmatch(w)]
         toks = base[:4] if len(base) >= 3 else words[:4]
     alias = " ".join(toks).strip(" ,;.")
-    sim = _similarity(t, alias)
-    too_similar = sim >= 0.85 or alias.lower() == t.lower()
-    if too_similar:
-        # Non creare bozza utilizzabile: l'autore puo' bloccare l'originale col lucchetto
-        return {
-            "alias": "",
-            "status": "DA_RIVEDERE",
-            "reason": "too_similar_to_source",
-            "too_similar": True,
-            "similarity": round(sim, 3),
-            "source_text": t,
-            "not_certified": True,
-            "note": "troppo simile: nessuna bozza automatica; lucchetto = tieni l'originale",
-        }
-    status = "BOZZA" if 3 <= len(alias.split()) <= 6 else "DA_RIVEDERE"
     return {
         "alias": alias,
-        "status": status,
-        "reason": "conservative_rule_v2",
-        "too_similar": False,
-        "similarity": round(sim, 3),
+        "status": "DA_RIVEDERE",
+        "reason": "legacy_deletion_not_semantic",
+        "too_similar": _similarity(t, alias) >= 0.85,
         "not_certified": True,
+        "forbidden_as_rewrite": True,
+    }
+
+
+def conservative_simplify(text: str) -> dict[str, Any]:
+    """G3 mandato 036: non produrre alias per cancellazione di parole.
+    Richiede edit manuale o batch import/export da agente di preparazione.
+    """
+    t = (text or "").strip()
+    if not t:
+        return {"alias": "", "status": "DA_RIVEDERE", "reason": "empty"}
+    preview = legacy_deletion_preview(t)
+    return {
+        "alias": "",
+        "status": "DA_RIVEDERE",
+        "reason": "semantic_rewrite_required",
+        "too_similar": False,
+        "not_certified": True,
+        "note": (
+            "La cancellazione di articoli/filler non e' riscrittura semantica. "
+            "Usa modifica manuale o export/import batch (ID+versione)."
+        ),
+        "legacy_deletion_preview": preview.get("alias") or "",
+        "source_text": t,
     }
 
 
@@ -314,19 +312,27 @@ def import_batch_jsonl(path: str) -> dict[str, Any]:
         except json.JSONDecodeError as e:
             errors.append(f"{i}:{e}")
             continue
-        pid = obj.get("id")
+        pid = obj.get("id") or obj.get("phrase_id")
         if not pid:
             errors.append(f"{i}:missing_id")
             continue
         alias = (obj.get("alias") or "").strip()
         status = obj.get("status") or "BOZZA"
         if alias:
+            prev = dict(proj["aliases"].get(pid) or {})
+            if prev.get("locked"):
+                errors.append(f"{i}:skipped_locked:{pid}")
+                continue
             proj["aliases"][pid] = {
                 "phrase_id": pid,
                 "alias": alias,
                 "status": status,
+                "locked": bool(prev.get("locked")),
                 "not_certified": True,
                 "from_batch": True,
+                "author": obj.get("author") or "batch_import",
+                "version": int(obj.get("version") or 1),
+                "note": obj.get("note") or "",
             }
             n += 1
     proj["pipeline"]["P2"] = "ready" if proj["aliases"] else "empty"

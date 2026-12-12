@@ -1,4 +1,4 @@
-"""Worker QThread annullabili per Mix/Qualita' (GUI non bloccata)."""
+"""Worker QThread annullabili (GUI non bloccata)."""
 from __future__ import annotations
 
 import json
@@ -6,6 +6,11 @@ import traceback
 from typing import Any, Callable
 
 from PySide6.QtCore import QThread, Signal
+
+
+ProgressFn = Callable[[int, str], None]
+CancelFn = Callable[[], bool]
+JobFn = Callable[..., dict[str, Any]]
 
 
 class StudioJob(QThread):
@@ -16,7 +21,7 @@ class StudioJob(QThread):
     def __init__(
         self,
         kind: str,
-        fn: Callable[[Callable[[], bool]], dict[str, Any]],
+        fn: JobFn,
         cancel_flag: list[bool],
         parent=None,
     ) -> None:
@@ -27,6 +32,9 @@ class StudioJob(QThread):
 
     def _cancelled(self) -> bool:
         return bool(self._cancel[0]) or self.isInterruptionRequested()
+
+    def _report(self, pct: int, msg: str = "") -> None:
+        self.progress.emit(max(0, min(100, int(pct))), str(msg or ""))
 
     def run(self) -> None:
         try:
@@ -44,8 +52,11 @@ class StudioJob(QThread):
                     )
                 )
                 return
-            self.progress.emit(5, self.kind + ":avvio")
-            result = self._fn(self._cancelled)
+            self._report(3, self.kind + ":avvio")
+            try:
+                result = self._fn(self._cancelled, self._report)
+            except TypeError:
+                result = self._fn(self._cancelled)
             if self._cancelled():
                 result = {
                     "ok": False,
@@ -58,7 +69,7 @@ class StudioJob(QThread):
             else:
                 result = dict(result or {})
                 result.setdefault("kind", self.kind)
-            self.progress.emit(100, self.kind + ":fine")
+            self._report(100, self.kind + ":fine")
             self.finishedJson.emit(json.dumps(result, ensure_ascii=False))
         except Exception as exc:  # noqa: BLE001
             self.failed.emit(f"{self.kind}: {exc}\n{traceback.format_exc()[:800]}")
