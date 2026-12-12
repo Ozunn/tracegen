@@ -42,7 +42,9 @@ Item {
                     rights: rs[i].rights || "",
                     black_hits: rs[i].black_hits || [],
                     has_passport: !!rs[i].has_passport,
-                    cascade_hidden: !!rs[i].cascade_hidden
+                    cascade_hidden: !!rs[i].cascade_hidden,
+                    screen_status: rs[i].screen_status || "",
+                    screen_ok: !!rs[i].screen_ok
                 })
             }
             rows = copy
@@ -139,7 +141,7 @@ Item {
         }
 
         Text {
-            text: "Sorgenti validate (clic = carica). Frasi con parole in blacklist restano nascoste finché non dai passport o ripristini la forma."
+            text: "Sorgenti validate (clic = carica). In elenco vedi soprattutto le frasi ammesse dal controllo meccanico; blacklist e quarantena restano nascoste (spunta «Mostra nascoste» per vederle)."
                   + (page.cascadeMsg ? (" · " + page.cascadeMsg) : "")
             color: Theme.textDim
             wrapMode: Text.WordWrap

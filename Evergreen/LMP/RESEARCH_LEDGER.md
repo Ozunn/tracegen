@@ -361,6 +361,46 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Test: test_lmp_profile_fase3 4 PASS
 - Limiti: non giudica temi; non ancora rete Spezza/Mix
 
+## Voce 060-QUALITA-CODA-E-LADDER-DENSITA
+- Problema: fase 5+6 roadmap — coda Qualità (temi/senso meccanici) + prova densità verso 100×~300
+- Data: 2026-12-12
+- Fonti: scheda 06 testa/coda; CONTRATTO_PIPELINE §06; PRODUCT_TARGET_BOOK_SCALE v1.1; soft zipf (wordfreq); HPSG-lite compose_path già in Studio
+- Alternative: (A) LLM giudice — vietato AGENTS; (B) solo macchina morph già in quality_service — insufficiente (anti-pattern 06); (C) coda meccanica BL+path+densità+soft + umano S0–S3 — scelta
+- Impl: `quality_coda_audit` → `run_quality`; GUI Qualità; `product_density_ladder` in report coda
+- Empirico: snap 20261211 path 2/2; leak `custodisci` (snapshot stale); densità max/set=8 gap=292; ladder max FEASIBLE **8×2**; pool Spezza V11/A5/J10/N7; `demonstrated_100x300=false`
+- Test: test_quality_coda_fase5 6 PASS; test_density_ladder_fase6 3 PASS
+- Decisione: fase 5–6 **FATTO***; ostacolo certo = patrimonio Spezza; fase 7 = ampliare pool usabile (non inventare)
+
+## Voce 059-PATH-UNIFY-FASE4
+- Problema: ripresa checklist — chiudere B-lite fase 4 (match percorso ≠ solo etichetta ruolo)
+- Data: 2026-12-12
+- Fonti: addendum 13 strati 0–3; cascata 05; HPSG-lite unification (Carpenter/Pollard; obblighi residui)
+- Alternative: (A) GF PGF ora — opzionale/costoso; (B) solo verify_trace lab — già parallelo; (C) compose_path Studio + gate campione — scelta
+- Impl: `lmp_unifier.compose_path`; `mix_feasibility.path_unification_gate`; FeasibilityPanel «Percorso LMP»
+- Test: test_lmp_path_fase4 3 PASS (+ valence/unifier)
+- Decisione: fase 4 **FATTO***; GF rimandato; prossimo = fase 5 Qualità o 6 prova densità (chiedere autore se biforca)
+
+## Voce 058-LETTERE-NPR-STRUCTURAL
+- Problema: consonanti/lettere singole ancora in elenco; esclusione strutturale «a mano»
+- Data: 2026-12-12
+- EVIDENZA: `forms_for_category("proper_names")` = **0** (classify senza tag → NPR mai riconosciuti; 2711/2845 NPR fuori BL); scan Morph con `LIMIT` tagliava categorie; lettere NPR `B/C/F/G/S/V/X` visibili in allowed
+- Fonti confronto: filtri Morph-it wordlists (drop NPR; forme len≥2); contratto pipeline (rumore strutturale)
+- Fix: classify con tag; NPR da SQL+tag; scan Morph completo; lettere isolate non in {a,e,i,o,è,é} → symbols
+- Apply: +2704 proper_names, +7 symbols lettere; allowed singles solo funzionali; Mario nascosto
+- Test: test_vocab_structural_categories
+- Decisione: bug di radice nel setaccio strutturale, non «mancava un click manuale»
+
+## Voce 057-TRONCHI-ESCO-VALENZA
+- Problema: tronchi ancora in lista; tipologie -esco/-issima; valenza T-PAS sul pool
+- Data: 2026-12-12
+- Fonti: Treccani troncamento/apocope; Morph-it VER consonant≈apocopi; T-PAS UniPV/FBK typed argument structures
+- EVIDENZA: motore vecchio missava orfani (*consumeron* senza *consumerono*); falsi *film*↔*films*; id filtro = `morph_truncated`
+- Fix trunc: VER tutte le forme a consonante; NOUN/ADJ estensione solo vocali/no|ne; DET/ADV/ADJ lemma=forma + sonorante se completa in Morph
+- Tipologia -esco: aggettivi di relazione (da nome/cognome/luogo: andreottesco); gradi -eschissima via esco+sup
+- Valenza: `lmp_valence` apre `needs_object` se T-PAS object_mode=required; NOUN chiude; gate Mix + chip Spezza + FeasibilityPanel
+- Misura: trunc≈46069; consumeron/presenton BL; andreottesch* n=0 allowed; film allowed; test 20 PASS correlati
+- Decisione: schema RASTRELLO 2.5.3; fase 4 strato 3 chiuso codice+test; GUI Elenco ok su mangiare/consumeron
+
 ## Voce 056-RASTRELLO-MIRROR-E-FASE4
 - Problema: Schede mostravano *cercar*/*cercan* nonostante morph_truncate; fase 4 dopo collaudo OK
 - Data: 2026-12-12
@@ -485,3 +525,14 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - FAIL T-PAS: solo verbi
 - Verdetto: **EXHAUSTED** — nessuna nuova fonte FREE + lemma-indicizzata + scaricabile a qualita' VALIDATED_SOURCE per le due porte
 - Decisione: non inventare regole; tenere UNKNOWN / note `sources_exhausted_*`; LexIt resta gap documentato (contatto autori / autorizzazione export)
+
+## Voce 061-LIBRARY-CURATED — Wipe Bilara + corpus ispirativo
+- Problema: Libreria piena di frammenti Bilara inutili per Alias; serve tono vita/rapporti/psiche/esistenze
+- Data: 2026-12-12
+- Fonti: Tagore Taglialatela 1918 (ITALIAN_LIBRARY); Castellani Tao capitoli OCR; Leonardo Wikisource Aforismi PD; Oracolo author_owned
+- Metodo: clear phrases/aliases/tokens (vocab intatto); extract+screen curated; catalogo senza Bilara/fixture; vista nasconde non-AMMESSA_MECCANICA
+- Decisione autore: (1) svuota tutto (2) tutti i pilastri (3) togli Bilara (4) mostra principalmente ammesse; aforismi/psicologia si
+- GAP: Gibran IT PD non acquisito — non inventare traduzione; tono coperto da oracolo_riflessioni
+- Implementazione: `library_curation.py`, `studio/data/sources/curated/`, `catalog.json`, screening np/bilara, `list_phrases_view`, `LibraryPage.qml`
+- Test: `test_library_curation_fase7` 5 PASS; progetto 877 frasi tutte AMMESSA_MECCANICA; Bilara=0
+- Limite: Spezza/Mix da rifare (token azzerati); molte frasi ancora nascoste da blacklist rastrello (corretto)

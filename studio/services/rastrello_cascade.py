@@ -107,13 +107,23 @@ def list_phrases_view(
     all_rows = PL.list_phrases(query)
     visible: list[dict[str, Any]] = []
     hidden: list[dict[str, Any]] = []
+    screen_hidden = 0
     for p in all_rows:
         hits = text_hits(str(p.get("text") or ""), black)
         pid = str(p.get("id") or "")
         row = dict(p)
+        scr = p.get("screen") if isinstance(p.get("screen"), dict) else {}
+        st = str(scr.get("status") or "")
         row["black_hits"] = hits
         row["has_passport"] = pid in passports
-        row["cascade_hidden"] = bool(hits) and pid not in passports
+        row["screen_status"] = st or "UNKNOWN"
+        row["screen_ok"] = bool(scr.get("ok_mechanical")) if scr else False
+        black_hide = bool(hits) and pid not in passports
+        # Default: mostra principalmente AMMESSA_MECCANICA
+        screen_hide = bool(scr) and not bool(scr.get("ok_mechanical"))
+        row["cascade_hidden"] = black_hide or screen_hide
+        if screen_hide and not black_hide:
+            screen_hidden += 1
         if row["cascade_hidden"]:
             hidden.append(row)
             if show_hidden:
@@ -127,10 +137,13 @@ def list_phrases_view(
         "hidden_rows": hidden[:50],
         "show_hidden": show_hidden,
         "blacklist_n": len(black),
+        "screen_hidden_n": screen_hidden,
         "message": (
-            f"{len(hidden)} frasi nascoste (token in blacklist)"
+            f"{len(hidden)} frasi nascoste "
+            f"(blacklist o non ammesse meccanicamente; "
+            f"screen={screen_hidden})"
             if hidden
-            else "Nessuna frase nascosta dal rastrello"
+            else "Nessuna frase nascosta (ammesse meccaniche in vista)"
         ),
     }
 

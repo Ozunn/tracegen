@@ -1,50 +1,56 @@
 {
   "schema": "tracegen_source_catalog_v1",
-  "note": "Sorgenti editoriali ammissibili per ingest P1.",
+  "note": "Sorgenti editoriali ammissibili per ingest P1. Bilara/SuttaCentral e fixture D01 rimossi (decisione autore 2026-12-12).",
   "sources": [
     {
-      "id": "sample_phrases",
-      "title": "Campione Editorial Studio",
-      "path": "studio/data/sample_phrases.txt",
-      "rights": "project_sample",
-      "validated": true,
-      "provenance": "Tracegen sample",
-      "source_url": "",
-      "split_sentences": false,
-      "description": "Frasi campione test 035."
-    },
-    {
-      "id": "italian_library_d01",
-      "title": "Biblioteca italiana D01 (CC0/ADMISSIBLE)",
-      "path": "Esperimenti/r00_d01_biblioteca/Biblioteca/ITALIAN_LIBRARY/ITALIAN_LIBRARY.jsonl",
+      "id": "tagore_uccelli_migranti",
+      "title": "Tagore — Uccelli migranti (Taglialatela 1918)",
+      "path": "studio/data/sources/curated/tagore_uccelli_migranti.jsonl",
       "rights": "ADMISSIBLE",
       "validated": true,
-      "provenance": "SuttaCentral Bilara / catalogo D01",
-      "source_url": "https://suttacentral.net",
-      "split_sentences": true,
-      "description": "690 unita' IT; spezzate in frasi corte per Studio."
+      "provenance": "Tagore Uccelli migranti Taglialatela 1918 (curato)",
+      "source_url": "https://archive.org",
+      "split_sentences": false,
+      "description": "Aforismi poetici esistenziali; pilastro artistico."
     },
     {
-      "id": "d01_import_sample_txt",
-      "title": "D01 fixture TXT",
-      "path": "Esperimenti/r00_d01_biblioteca/Tracegen_core/fixtures/import_sample.txt",
-      "rights": "fixture",
+      "id": "laozi_castellani_capitoli",
+      "title": "Laozi — Regola celeste (capitoli Castellani)",
+      "path": "studio/data/sources/curated/laozi_castellani_capitoli.jsonl",
+      "rights": "ADMISSIBLE",
       "validated": true,
-      "provenance": "fixture D01",
-      "source_url": "",
+      "provenance": "Laozi Castellani capitoli poetici (no introduzione OCR)",
+      "source_url": "https://archive.org",
       "split_sentences": false,
-      "description": "Fixture import Biblioteca D01."
+      "description": "Versi contemplativi Tao Te Ching; pilastro artistico."
     },
     {
-      "id": "d01_import_sample_csv",
-      "title": "D01 fixture CSV",
-      "path": "Esperimenti/r00_d01_biblioteca/Tracegen_core/fixtures/import_sample.csv",
-      "rights": "fixture",
+      "id": "leonardo_aforismi",
+      "title": "Leonardo — Aforismi (Wikisource PD)",
+      "path": "studio/data/sources/curated/leonardo_aforismi.jsonl",
+      "rights": "ADMISSIBLE",
       "validated": true,
-      "provenance": "fixture D01",
+      "provenance": "Leonardo da Vinci aforismi Wikisource",
+      "source_url": "https://it.wikisource.org/wiki/Aforismi,_novelle_e_profezie",
+      "split_sentences": false,
+      "description": "Psiche, vita, giudizio, rapporti: aforismi PD."
+    },
+    {
+      "id": "oracolo_riflessioni",
+      "title": "Oracolo — riflessioni vita/rapporti/psiche",
+      "path": "studio/data/sources/curated/oracolo_riflessioni.jsonl",
+      "rights": "author_owned",
+      "validated": true,
+      "provenance": "Corpus riflessivo Oracolo Tracegen (author_owned)",
       "source_url": "",
       "split_sentences": false,
-      "description": "Fixture CSV Biblioteca D01."
+      "description": "Tono ispirativo libro; copre gap Gibran IT non acquisito."
     }
+  ],
+  "removed_from_productive": [
+    "italian_library_d01 (Bilara/SuttaCentral)",
+    "d01_import_sample_txt",
+    "d01_import_sample_csv",
+    "sample_phrases (fixture test)"
   ]
 }

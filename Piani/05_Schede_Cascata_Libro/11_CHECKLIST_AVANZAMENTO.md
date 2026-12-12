@@ -9,7 +9,7 @@ Cascata rastrello: [`Evergreen/RASTRELLO_CASCADE_CONTRACT.md`](../../Evergreen/R
 **Opzione B (unificazione Spezza/Mix):** [`13_ADDENDUM_OPZIONE_B_UNIFICAZIONE.md`](13_ADDENDUM_OPZIONE_B_UNIFICAZIONE.md) — ricerca conclusa.  
 **Audit UNKNOWN + wiring:** [`14_ADDENDUM_AUDIT_UNKNOWN_E_WIRING.md`](14_ADDENDUM_AUDIT_UNKNOWN_E_WIRING.md) — **prove:** schede ≠ motore Mix.
 
-Ultimo aggiornamento: **2026-12-12** (collaudo Schede OK; mirror rastrello fix; fase 4 B-lite unifier IN_CORSO).
+Ultimo aggiornamento: **2026-12-12** (Libreria curata: wipe Bilara + Tagore/Laozi/Leonardo/Oracolo; fase 7 in corso).
 
 ---
 
@@ -18,17 +18,17 @@ Ultimo aggiornamento: **2026-12-12** (collaudo Schede OK; mirror rastrello fix; 
 | # | Fase | Stato | Note / evidenza |
 |---|---|---|---|
 | 0 | Consapevolezza + densità/metodo/STOP | **FATTO** | Evergreen + AGENTS 11c–11f |
-| 1 | Setaccio / Rastrello + **cascata viste** | **FATTO**+ | + filtro `morph_truncated` (troncamenti) default ON; v2.5.1 |
+| 1 | Setaccio / Rastrello + **cascata viste** | **FATTO**+ | `morph_truncated` v2.5.3 (VER+sonoranti); `morph_adj_esco`+sup ON |
 | 2 | Nucleo porte LMP | **FATTO** | `LMP_DOORS_CORE.json` + GUI tab Porte |
 | 2b | G2 fonti oltre Morph | **FATTO*** | T-PAS completo OK; CompL GitHub OK; LexIt → proxy UD; *glosse CompL euristiche |
 | 3 | Schede LMP + UI tab | **FATTO** | canvas: elenco restanti sx + scheda dx; fonti G2 |
 | 3b | BL = scorciatoia filtri attivi | **RIMANDATO_FINE** | decisione autore: dopo fasi importanti; non blocca rete |
 | 3c | Vetrina: fill+fonti (ogni buco) | **FATTO*** | *residui UNKNOWN solo order (+modifier ADJ); note `sources_exhausted_*`; LexIt no dump |
 | 3d | Audit wiring schede↔Mix | **FATTO** | addendum 14: Mix non legge porte (ok: viene **dopo** vetrina) |
-| 4 | Cascata Spezza/Mix (rete porte / opz. B) | **IN_CORSO** | KEEP attach; unifier Studio; mirror rastrello=lista; collaudo Schede OK autore |
-| 5 | Qualità (temi/senso) | **TODO** | |
-| 6 | Prova pipeline → 100×~300 | **TODO** | |
-| 7 | Più sorgenti se 6 incoraggia | **TODO** | |
+| 4 | Cascata Spezza/Mix (rete porte / opz. B) | **FATTO*** | B-lite strati 0–3; *GF PGF (strato 4) opzionale |
+| 5 | Qualità (temi/senso) | **FATTO*** | coda meccanica in `run_quality` + GUI; *artistico = solo S0–S3 umano |
+| 6 | Prova pipeline → 100×~300 | **FATTO*** | ladder onesta; max dimostrato **8×2**; *100×300 NON dimostrato (pool Spezza) |
+| 7 | Più sorgenti se 6 incoraggia | **IN_CORSO*** | Libreria produttiva ripulita e ricaricata (pilastri+aforismi); Spezza/Mix ancora da rifare su pool nuovo |
 | 8 | Preflight / matrice / CP-SAT | **TODO** | |
 
 ---
@@ -40,7 +40,9 @@ Ultimo aggiornamento: **2026-12-12** (collaudo Schede OK; mirror rastrello fix; 
 2. [x] Motori Morph/categorie/INT/trattini/oscenità/valutativi/impr≠impf  
 2b. [x] GUI albero + ricerca con suggerimenti + lettere A–Z  
 2c. [x] Default: oscenità ON; vezz/disp ON; imperativo ON; imperfetto ON; gerundio/cong/cond OFF  
-2d. [x] **Forme tronche / incomplete** (`morph_truncated`): troncamento Morph (*abbondan*↔*abbondano*); default **ON**; ~40k candidati; test PASS  
+2d. [x] **Forme tronche / incomplete** (`morph_truncated`): v2.5.3 VER consonante + DET/ADV/ADJ orfani; niente falsi *film*; +*consumeron*; test PASS  
+2e. [x] **Aggettivi -esco / superlativi**: `morph_adj_esco` + `morph_adj_superlative` ON (*andreotteschi* / *andreotteschissima*)  
+2f. [x] **Bug strutturali**: `forms_for_category` NPR=0 (senza tag) + LIMIT cieco; lettere isolate non funzionali → symbols; +2704 NPR; test structural PASS; GUI: `B` non in restanti
 
 3. [x] Contratto cascata black/white documentato  
 4. [x] Layout Rastrello a tutta area + contatori forme/BL/frasi/alias  
@@ -103,9 +105,9 @@ Misura runtime: *cane* UNKNOWN=1; *blu*=2; verbi campione UNKNOWN=1 (solo order 
 
 ---
 
-## Fase 4 — Spezza/Mix (**IN_CORSO**)
+## Fase 4 — Spezza/Mix (**FATTO***)
 
-Riferimento: [`13_ADDENDUM_OPZIONE_B_UNIFICAZIONE.md`](13_ADDENDUM_OPZIONE_B_UNIFICAZIONE.md) · ledger 056.
+Riferimento: [`13_ADDENDUM_OPZIONE_B_UNIFICAZIONE.md`](13_ADDENDUM_OPZIONE_B_UNIFICAZIONE.md) · ledger 056–059.
 
 ### Decisione autore (2026-12-12)
 KEEP `lmp_attach`; collaudo OK; Procedi; lista = solo restanti rastrello.
@@ -115,9 +117,53 @@ KEEP `lmp_attach`; collaudo OK; Procedi; lista = solo restanti rastrello.
 2. [x] `lmp_attach` + `lmp_doors_morph` + chip Spezza  
 3. [x] `lmp_unifier` Studio + pool Mix `token_fits_role`  
 4. [x] Test mirror + attach + unifier PASS  
+5. [x] Valenza T-PAS obblighi/gate (`lmp_valence` + chip Spezza + FeasibilityPanel)  
+6. [x] Unificazione **percorso** famiglia (`compose_path` + `path_unification_gate`; test_lmp_path_fase4 PASS)  
+7. [x] GUI Mix: riga «Percorso LMP» nel pannello fattibilità  
 
-### Ancora nel pacchetto (11e)
-5. [ ] Valenza T-PAS come obblighi di stato sul pool (prossimo pezzo necessario)
+### Fuori pacchetto ora (oggettivamente altrove)
+- GF PGF costruzioni certificate = strato 4 **opzionale** (addendum 13)  
+- Gate temi/senso = **fase 5 Qualità** (non Mix)
+
+---
+
+## Fase 5 — Qualità coda (**FATTO***)
+
+Riferimento: [`06_Testa_coda_semantica.md`](06_Testa_coda_semantica.md) · ledger 060.
+
+### Decisione autore (2026-12-12)
+Entrambe le fasi 5 e 6 in ordine roadmap; niente salti; implementazioni usate; no bug.
+
+### Fatto (evidenza)
+1. [x] `quality_coda_audit`: leak blacklist, compose_path su set stampati, densità prodotto, alert soft freq  
+2. [x] `run_quality` espone `coda` / `coda_ok` / `quality_gate` / `product_density` (usato, non dead)  
+3. [x] GUI Qualità: Panoramica + Percorsi + Diagnostica JSON con coda  
+4. [x] Annotazioni S0–S3 restano umane; `CERTIFIED_BOOK=false`; nessun LLM  
+5. [x] Test `test_quality_coda_fase5` (+ annotazioni list) PASS  
+6. [x] Empirico snapshot `snap_20261211_171303_5e4e3a`: path 2/2 OK; leak `custodisci` (snapshot stale vs BL); densità max/set=8 gap=292  
+7. [x] Follow-up explore: `surface_policy` (screening+temi = alert); GUI annotazioni S0–S3 in Pensieri (`QualityAnnotPanel`); list/export/import via `pipelineOp`  
+
+### Fuori pacchetto (corretto altrove)
+- Giudizio «bello / pubblicabile» = solo autore (annotazioni in GUI)  
+- 100×300 = fase 6 / patrimonio, non «perdonato» da Qualità  
+- PASS semantico automatico = **vietato** (solo alert)  
+
+---
+
+## Fase 6 — Prova densità (**FATTO*** — massimo onesto)
+
+### Fatto (evidenza)
+1. [x] `product_density_ladder.ladder_probe` scale 8×2 → 104×300 (n_pages multipli di 8)  
+2. [x] Collegato in coda Qualità (`density_ladder` in report GUI)  
+3. [x] Test `test_density_ladder_fase6` **3 PASS**  
+4. [x] Empirico pool Spezza attuale: VERB=11 ADV=5 ADJ=10 NOUN=7 → **solo micro_8×2 FEASIBLE**; first block `small_16x4` = `insufficient_distinct_forms`  
+5. [x] `claims_100x300=false`; `demonstrated=false` — target Evergreen **non** abbassato  
+6. [x] Follow-up mappa densità: GUI Mix **Forme/simbolo** `to: 80→300` (allineato a `mix["density"]` = forme/pagina-simbolo); nota A/B→104  
+7. [x] Fix radice: `build_book` con **max_occ globale** tra famiglie A/B (prima feasibility verde, build FAIL su doppioni); ladder verifica anche `build_ok`  
+
+### Ostacolo certo (non ipotesi)
+Patrimonio token Spezza/Mix insufficiente per densità>2 a scale maggiori. 8×2 ora **build+audit OK** sul pool attuale; 100×300 resta non dimostrato.  
+Slider GUI arriva a 300; oltre 8×2 il blocco resta il pool.
 
 ---
 
@@ -142,6 +188,27 @@ KEEP `lmp_attach`; collaudo OK; Procedi; lista = solo restanti rastrello.
 | 2026-12-12 | B | Studio unificazione Spezza/Mix | Addendum 13; B-lite; **prima UNKNOWN** | chat / 13_ADDENDUM |
 | 2026-12-12 | 1 | Escludere forme «non finite» tipo abbondan | **Sì** — filtro tronchi ON | chat / morph_truncated |
 | 2026-12-12 | 3d | Porte scheda usate da Mix? | **NO** (prove codice) — serve fase 4 | chat / 14_ADDENDUM |
+| 2026-12-12 | 5+6 | Entrambe in ordine roadmap? | **Sì** — no salti; usate+testate | chat |
+| 2026-12-12 | Lib | Svuota frasi vecchie dal PC | **Sì** (frasi/alias/token; vocab OK) | chat |
+| 2026-12-12 | Lib | Pilastri Tagore+Gibran+Laozi | **Tutte**; Gibran IT gap → Oracolo author_owned | chat |
+| 2026-12-12 | Lib | Togli Bilara | **Sì** — fuori catalogo produttivo | chat |
+| 2026-12-12 | Lib | Vista = principalmente ammesse | **Sì** (+ blacklist) | chat |
+
+---
+
+## Fase 7 — Libreria curata (pilastri + aforismi)
+
+### Fatto (evidenza)
+1. [x] Wipe controllato: 1327 frasi / 501 alias / 82 token Spezza rimossi; vocabolario/blacklist intatti  
+2. [x] Catalogo: Bilara + fixture D01 + sample rimossi da acquisizione produttiva  
+3. [x] Ingest curato: Tagore 313 + Laozi capitoli 393 + Leonardo 131 + Oracolo 40 = **877** tutte `AMMESSA_MECCANICA`  
+4. [x] Vista Libreria: nasconde quarantena meccanica; help GUI aggiornato  
+5. [x] Test `test_library_curation_fase7` **5 PASS** (+ screening/cascade regressione OK)  
+6. [x] Gibran IT PD non acquisito (policy): tono vita/rapporti in `oracolo_riflessioni`  
+
+### Residuo
+- Spezza/Alias/Mix da rifare sul nuovo corpus (token azzerati di proposito).  
+- ~679 frasi ancora nascoste dal rastrello blacklist (comportamento corretto).
 
 ## Decisione autore (2026-12-12)
 

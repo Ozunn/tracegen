@@ -21,6 +21,36 @@
   ],
   "components": [
     {
+      "id": "quality_coda_fase5",
+      "status": "TESTED_IN_DOMAIN",
+      "note": "coda BL+path+density+soft in run_quality/GUI; 6 PASS; 2026-12-12",
+      "paths": [
+        "studio/services/quality_coda_audit.py",
+        "studio/services/quality_service.py",
+        "studio/qml/stations/QualityPage.qml",
+        "studio/tests/test_quality_coda_fase5.py"
+      ]
+    },
+    {
+      "id": "product_density_ladder_fase6",
+      "status": "TESTED_IN_DOMAIN",
+      "note": "ladder 8x2..104x300; max honest 8x2; no false 100x300; 3 PASS; 2026-12-12",
+      "paths": [
+        "studio/services/product_density_ladder.py",
+        "studio/tests/test_density_ladder_fase6.py"
+      ]
+    },
+    {
+      "id": "vocab_structural_categories_fix",
+      "status": "TESTED_IN_DOMAIN",
+      "note": "NPR tags+full scan; single non-func letters; 2026-12-12"
+    },
+    {
+      "id": "lmp_valence_fase4",
+      "status": "TESTED_IN_DOMAIN",
+      "note": "T-PAS valence obligations+gate; 2026-12-12"
+    },
+    {
       "component_id": "lmp_vetrina_fonti_3c",
       "description": "Vetrina Schede: Flex It, morph-it-ud, UD aux/noun, allomorfi; order/mod ADJ EXHAUSTED",
       "state": "TESTED_IN_DOMAIN",
@@ -2108,31 +2138,70 @@
     },
     {
       "component_id": "source_catalog_p1",
-      "description": "Catalogo sorgenti validate + provenienza Libreria",
+      "description": "Catalogo sorgenti validate + provenienza Libreria (no Bilara)",
       "state": "TESTED_IN_DOMAIN",
       "paths": [
         "studio/services/source_catalog.py",
         "studio/data/sources/catalog.json"
       ],
-      "outcome": "import sorgenti + seed se vuoto",
+      "outcome": "import curated Tagore/Laozi/Leonardo/Oracolo; seed se vuoto",
       "roadmap_ref": "S035",
       "paths_existing": [
         "studio/services/source_catalog.py",
         "studio/data/sources/catalog.json"
       ],
-      "version": "035",
+      "version": "035+libcur",
       "dependencies": [
-        "biblioteca_italiana"
+        "library_curation_v1"
       ],
-      "quantities": {},
-      "data_origin": "D01 + catalog",
-      "licenses": "progetto",
+      "quantities": {
+        "curated_phrases": 877
+      },
+      "data_origin": "studio/data/sources/curated",
+      "licenses": "PD-IT + author_owned",
       "tests": [
-        "studio.tests.test_gui_ux_followup"
+        "studio.tests.test_library_curation_fase7"
       ],
-      "last_test": "2026-12-11",
-      "limits": "",
+      "last_test": "2026-12-12",
+      "limits": "Gibran IT non acquisito",
       "missing_work": ""
+    },
+    {
+      "component_id": "library_curation_v1",
+      "description": "Wipe Libreria + extract curated + screening vista ammesse",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "studio/services/library_curation.py",
+        "studio/data/sources/curated/"
+      ],
+      "outcome": "877 AMMESSA_MECCANICA; Bilara fuori pipeline",
+      "roadmap_ref": "fase7_libreria",
+      "paths_existing": [
+        "studio/services/library_curation.py",
+        "studio/data/sources/curated/tagore_uccelli_migranti.jsonl",
+        "studio/data/sources/curated/laozi_castellani_capitoli.jsonl",
+        "studio/data/sources/curated/leonardo_aforismi.jsonl",
+        "studio/data/sources/curated/oracolo_riflessioni.jsonl"
+      ],
+      "version": "1",
+      "dependencies": [
+        "phrase_screening_reva_v2",
+        "pipeline_phrase_library"
+      ],
+      "quantities": {
+        "tagore": 313,
+        "laozi": 393,
+        "leonardo": 131,
+        "oracolo": 40
+      },
+      "data_origin": "curated extracts",
+      "licenses": "PD-IT + author_owned",
+      "tests": [
+        "studio.tests.test_library_curation_fase7"
+      ],
+      "last_test": "2026-12-12",
+      "limits": "token Spezza azzerati; rifare Alias/Spezza",
+      "missing_work": "acquisire Gibran IT se diritti OK"
     },
     {
       "component_id": "legacy_widgets_gui",

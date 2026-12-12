@@ -1,12 +1,17 @@
 # COMPONENT REGISTRY — Tracegen
 
-Aggiornato: 2026-12-12 (vetrina 3c: UD aux/noun + EXHAUST order/mod ADJ).
+Aggiornato: 2026-12-12 (fase 5 coda Qualità + fase 6 ladder densità).
 
 | id | stato | esito |
 |---|---|---|
+| `quality_coda_fase5` | **TESTED_IN_DOMAIN** | coda BL+path+densità+soft in run_quality/GUI; 6 PASS |
+| `product_density_ladder_fase6` | **TESTED_IN_DOMAIN** | ladder 8×2…104×300; max onesto 8×2; no claim 100×300; 3 PASS |
+| `lmp_path_unify_fase4` | **TESTED_IN_DOMAIN** | compose_path + path_gate Mix; FeasibilityPanel; 3 PASS |
+| `vocab_structural_categories_fix` | **TESTED_IN_DOMAIN** | NPR con tag; scan Morph completo; lettere non-funz → symbols; +2704 NPR |
+| `lmp_valence_fase4` | **TESTED_IN_DOMAIN** | T-PAS obblighi/gate pool; chip Spezza; FeasibilityPanel; 6 PASS |
 | `lmp_attach_fase4` | **TESTED_IN_DOMAIN** | token Spezza + pool Mix `lmp_ready`; chip GUI; test_lmp_attach_fase4 |
 | `lmp_vetrina_fonti_3c` | **TESTED_IN_DOMAIN** | Flex+morphud+UD aux/noun+allomorfi; cane unk=1; blu=2; EXHAUST LexIt; 15 PASS |
-| `rastrello_morph_truncated` | **TESTED_IN_DOMAIN** | troncamento Morph; default ON; ~40k; abbondan sì / film no; 12 PASS |
+| `rastrello_morph_truncated` | **TESTED_IN_DOMAIN** | v2.5.3 VER+sonoranti; film no; consumeron sì; +esco/sup; test PASS |
 | `lmp_sheet_polish_unknown` | **TESTED_IN_DOMAIN** | N/A+DEFERRED+anagrafe; UniMorph/T-PAS derive; cane UNKNOWN~53→9; 8 PASS |
 | `addendum_opzione_b_unificazione` | **DOCUMENTED** | Piani/05…/13_ADDENDUM; B-lite; citato in checklist |
 | `lmp_g2_sources_index` | **TESTED_IN_DOMAIN** | OMW+UniMorph+Wiki+T-PAS → sqlite; enrich VALIDATED_SOURCE; 3 PASS |
@@ -47,10 +52,11 @@ Aggiornato: 2026-12-12 (vetrina 3c: UD aux/noun + EXHAUST order/mod ADJ).
 | `alias_lock_pencil` | **TESTED_IN_DOMAIN** | lucchetto skip-regen + matita edit + msg bozze |
 | `vocab_italian_default` | **TESTED_IN_DOMAIN** | Solo italiane da A; no Charlie/offset doppio |
 | `kdp_layout_presets` | **TESTED_IN_DOMAIN** | dropdown trim/margini Amazon KDP |
-| `source_catalog_p1` | **TESTED_IN_DOMAIN** | catalogo + provenienza + seed |
+| `source_catalog_p1` | **TESTED_IN_DOMAIN** | catalogo + provenienza + seed (no Bilara) |
+| `library_curation_v1` | **TESTED_IN_DOMAIN** | wipe+extract Tagore/Laozi/Leonardo/Oracolo; test fase7 |
 | `studio_lucide_icons` | **IMPLEMENTED** | Lucide SVG ISC in `studio/qml/icons` |
 | `vocab_blacklist_only` | **TESTED_IN_DOMAIN** | seed rumore + esclusione Spezza/Mix |
-| `pipeline_phrase_library` | **TESTED_IN_DOMAIN** | import; test isolati |
+| `pipeline_phrase_library` | **TESTED_IN_DOMAIN** | import; rights_verified da riga; test isolati |
 | `pipeline_alias` | **TESTED_IN_DOMAIN** | stati whitelist; BOGUS rifiutato |
 | `pipeline_split` | **TESTED_IN_DOMAIN** | only_approved esclude BOZZA |
 | `pipeline_mix` | **TESTED_IN_DOMAIN** | no padding/duplicati; BLOCKED onesto; balance 0/100 |

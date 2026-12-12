@@ -156,6 +156,7 @@ def import_paths(
                     "n": n,
                     "text": text,
                     "theme": row.get("theme") or row.get("collection_id") or "",
+                    "author": str(row.get("author") or ""),
                     "source": path.name,
                     "source_path": str(path.resolve()),
                     "source_url": str(
@@ -171,6 +172,8 @@ def import_paths(
                     "rights": str(
                         row.get("rights_status") or row.get("rights") or rights
                     ),
+                    "rights_verified": bool(row.get("rights_verified")),
+                    "translator_verified": bool(row.get("translator_verified")),
                     "status": "imported",
                 }
                 proj["phrases"].append(item)
