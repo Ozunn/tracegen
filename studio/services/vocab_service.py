@@ -69,8 +69,11 @@ def stats() -> dict[str, Any]:
         ew = (proj.get("vocabulary") or {}).get("editorial_whitelist") or {}
         ew_forms = list(ew.get("forms") or []) if isinstance(ew, dict) else []
         ew_n = int(ew.get("n") or len(ew_forms)) if isinstance(ew, dict) else 0
-        bl_list = list(lists.get("blacklist") or [])
-        pool = VP.pool_counts(con, [str(x) for x in bl_list])
+        from studio.services import exclusion_registry as EX
+
+        bl_keys = EX.active_form_keys(proj)
+        bl_list = sorted(bl_keys)
+        pool = VP.pool_counts(con, bl_list)
     finally:
         con.close()
     return {
@@ -94,7 +97,7 @@ def stats() -> dict[str, Any]:
             f"Dopo rastrello (solo italiane alphabetiche): restanti "
             f"{pool.get('remaining_n') or 0} "
             f"(escluse nel pool {pool.get('black_in_pool_n') or 0}; "
-            f"blacklist totale {len(bl_list)})."
+            f"esclusioni attive {len(bl_list)})."
         ),
         "categories": VB.CATEGORIES,
     }
@@ -114,8 +117,11 @@ def list_cards(
     # Non richiamare stats() qui: raddoppiava Morph COUNT + pool (avvio lentissimo)
     proj = load_project()
     lists = _lists(proj)
-    bl_raw = [str(x) for x in lists.get("blacklist") or []]
-    bl = {x.lower() for x in bl_raw}
+    # Fonte unica: registry ACTIVE ∪ blacklist (tronchi rastrello inclusi)
+    from studio.services import exclusion_registry as EX
+
+    bl = EX.active_form_keys(proj)
+    bl_raw = sorted(bl)
     q = (query or "").strip().lower()
     role_u = (role or "").strip().upper()
     kind_u = (kind or "").strip().lower()

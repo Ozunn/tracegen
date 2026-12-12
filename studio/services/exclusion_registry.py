@@ -251,8 +251,9 @@ def restore_exclusion(exclusion_id: str, *, persist: bool = True) -> dict[str, A
     return {"ok": True, "row": found, "cascade_resume": cascade_resume}
 
 
-def active_form_keys() -> set[str]:
-    proj = load_project()
+def active_form_keys(project: dict[str, Any] | None = None) -> set[str]:
+    """Fonte unica esclusioni forma: registry ACTIVE ∪ blacklist legacy."""
+    proj = project if isinstance(project, dict) else load_project()
     reg = _ensure(proj)
     keys = {
         str(r.get("key") or "").casefold()
@@ -262,3 +263,45 @@ def active_form_keys() -> set[str]:
     for f in (proj.get("vocabulary") or {}).get("blacklist") or []:
         keys.add(str(f).casefold())
     return {k for k in keys if k}
+
+
+def sync_blacklist_from_registry(
+    *,
+    project: dict[str, Any] | None = None,
+    persist: bool = True,
+) -> dict[str, Any]:
+    """Radice mirror: ogni ACTIVE forma deve stare anche in vocabulary.blacklist."""
+    proj = project if isinstance(project, dict) else load_project()
+    reg = _ensure(proj)
+    vb = dict(proj.get("vocabulary") or {})
+    bl = list(vb.get("blacklist") or [])
+    bl_set = {str(x).casefold() for x in bl}
+    added = 0
+    for r in reg:
+        if r.get("status") != "ACTIVE" or r.get("object_type") != "forma":
+            continue
+        k = str(r.get("key") or "").strip()
+        if not k:
+            continue
+        ck = k.casefold()
+        if ck not in bl_set:
+            bl.append(k)
+            bl_set.add(ck)
+            added += 1
+    vb["blacklist"] = bl
+    proj["vocabulary"] = vb
+    proj["exclusion_registry"] = reg
+    if persist:
+        save_project(proj)
+    return {
+        "ok": True,
+        "added_blacklist": added,
+        "blacklist_n": len(bl),
+        "active_forms_n": len(
+            {
+                str(r.get("key") or "").casefold()
+                for r in reg
+                if r.get("status") == "ACTIVE" and r.get("object_type") == "forma"
+            }
+        ),
+    }

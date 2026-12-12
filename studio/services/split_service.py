@@ -88,8 +88,9 @@ def rebuild_tokens(
         if not only_approved and not experimental_drafts and st in {"RIFIUTATO"}:
             continue
         forms = _TOKEN.findall(alias)
-        vocab = proj.get("vocabulary") if isinstance(proj.get("vocabulary"), dict) else {}
-        blacklist = {str(x).lower() for x in (vocab.get("blacklist") or [])}
+        from studio.services import exclusion_registry as EX
+
+        blacklist = EX.active_form_keys(proj)
         for i, form in enumerate(forms):
             fk = form.lower()
             if fk in blacklist:
@@ -136,6 +137,7 @@ def rebuild_tokens(
                     "lmp_observed_n": lmp.get("lmp_observed_n"),
                     "lmp_upos": lmp.get("lmp_upos") or [],
                     "lmp_note": lmp.get("lmp_note") or "",
+                    "lmp_doors_morph": lmp.get("lmp_doors_morph") or {},
                 }
             )
     proj["tokens"] = tokens
@@ -183,8 +185,9 @@ def list_tokens(role: str = "", query: str = "") -> list[dict[str, Any]]:
 def list_split_panels(query: str = "") -> dict[str, Any]:
     """Due pannelli Spezza: frasi spezzate + forme uniche A-Z (con flag blacklist)."""
     proj = load_project()
-    vocab = proj.get("vocabulary") if isinstance(proj.get("vocabulary"), dict) else {}
-    bl = {str(x).lower() for x in (vocab.get("blacklist") or [])}
+    from studio.services import exclusion_registry as EX
+
+    bl = EX.active_form_keys(proj)
     q = (query or "").lower().strip()
     tokens = list(proj.get("tokens") or [])
     phrases: dict[str, dict[str, Any]] = {}

@@ -9,7 +9,7 @@ Cascata rastrello: [`Evergreen/RASTRELLO_CASCADE_CONTRACT.md`](../../Evergreen/R
 **Opzione B (unificazione Spezza/Mix):** [`13_ADDENDUM_OPZIONE_B_UNIFICAZIONE.md`](13_ADDENDUM_OPZIONE_B_UNIFICAZIONE.md) — ricerca conclusa.  
 **Audit UNKNOWN + wiring:** [`14_ADDENDUM_AUDIT_UNKNOWN_E_WIRING.md`](14_ADDENDUM_AUDIT_UNKNOWN_E_WIRING.md) — **prove:** schede ≠ motore Mix.
 
-Ultimo aggiornamento: **2026-12-12** (vetrina 3c*; fix GUI lista/hover/prefs; guide Impostazioni; **fase 4 aperta**).
+Ultimo aggiornamento: **2026-12-12** (collaudo Schede OK; mirror rastrello fix; fase 4 B-lite unifier IN_CORSO).
 
 ---
 
@@ -25,7 +25,7 @@ Ultimo aggiornamento: **2026-12-12** (vetrina 3c*; fix GUI lista/hover/prefs; gu
 | 3b | BL = scorciatoia filtri attivi | **RIMANDATO_FINE** | decisione autore: dopo fasi importanti; non blocca rete |
 | 3c | Vetrina: fill+fonti (ogni buco) | **FATTO*** | *residui UNKNOWN solo order (+modifier ADJ); note `sources_exhausted_*`; LexIt no dump |
 | 3d | Audit wiring schede↔Mix | **FATTO** | addendum 14: Mix non legge porte (ok: viene **dopo** vetrina) |
-| 4 | Cascata Spezza/Mix (rete porte / opz. B) | **IN_CORSO** | B-lite strato 1–2: attacco porte LMP a token/pool (addendum 13) |
+| 4 | Cascata Spezza/Mix (rete porte / opz. B) | **IN_CORSO** | KEEP attach; unifier Studio; mirror rastrello=lista; collaudo Schede OK autore |
 | 5 | Qualità (temi/senso) | **TODO** | |
 | 6 | Prova pipeline → 100×~300 | **TODO** | |
 | 7 | Più sorgenti se 6 incoraggia | **TODO** | |
@@ -97,24 +97,27 @@ Autore: la BL **deve** mostrare i tipi blacklistati / filtri attivi come scorcia
 2. [x] `order_constraints` — **EXHAUSTED** (LexIt web-only; ledger 048)  
 3. [x] `modifier_slots` ADJ — **EXHAUSTED** (stesso)  
 4. [x] Fix GUI collaudo: lista clitici, pagine Schede, hover porte, prefs sidecar, guide Impostazioni+DEFERRED  
-5. [ ] Collaudo autore esplicito *cane* / *blu* / *cercare* in Schede (conferma verbale)  
+5. [x] Collaudo autore Schede (*cane*/*blu*/*cercare*): OK 2026-12-12 (pochi UNKNOWN; sbavatura tronchi → fix mirror)  
 
 Misura runtime: *cane* UNKNOWN=1; *blu*=2; verbi campione UNKNOWN=1 (solo order + nota).
 
 ---
 
-## Fase 4 — Spezza/Mix (IN_CORSO)
+## Fase 4 — Spezza/Mix (**IN_CORSO**)
 
-Riferimento: [`13_ADDENDUM_OPZIONE_B_UNIFICAZIONE.md`](13_ADDENDUM_OPZIONE_B_UNIFICAZIONE.md)  
-B-lite a strati: blacklist → morph_lock → unifier OBSERVED/VALIDATED → valenza T-PAS → GF opzionale.  
-**Non** ACE/ERG in runtime Windows.
+Riferimento: [`13_ADDENDUM_OPZIONE_B_UNIFICAZIONE.md`](13_ADDENDUM_OPZIONE_B_UNIFICAZIONE.md) · ledger 056.
 
-### Pacchetto ora (strato 1–2)
-1. [x] `lmp_attach.summary_from_tags` → campi `lmp_ready` / `lmp_observed_n` / `lmp_upos` su token Spezza  
-2. [x] `pool_by_role`: `lmp_ready=False` escluso dal Mix (UNKNOWN Morph ≠ PASS)  
-3. [x] GUI Spezza: chip LMP / LMP? + contatori ultimo rebuild; test `test_lmp_attach_fase4`  
-4. [ ] Unifier lab → modulo Studio (prossimo)  
-5. [ ] Valenza T-PAS come obblighi di stato sul pool (dopo unifier)
+### Decisione autore (2026-12-12)
+KEEP `lmp_attach`; collaudo OK; Procedi; lista = solo restanti rastrello.
+
+### Fatto (evidenza)
+1. [x] Mirror registry→blacklist + `active_form_keys` in list/stats/Spezza/Mix (`cercar` nascosto)  
+2. [x] `lmp_attach` + `lmp_doors_morph` + chip Spezza  
+3. [x] `lmp_unifier` Studio + pool Mix `token_fits_role`  
+4. [x] Test mirror + attach + unifier PASS  
+
+### Ancora nel pacchetto (11e)
+5. [ ] Valenza T-PAS come obblighi di stato sul pool (prossimo pezzo necessario)
 
 ---
 

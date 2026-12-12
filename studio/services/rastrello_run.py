@@ -42,11 +42,9 @@ def _run_one_filter(
         cat = str(meta.get("category_id") or "")
         if not cat:
             return {"id": fid, "ok": False, "added": 0, "reason": "no_category"}
-        r = VB.apply_category(cat, enable=True)
-        if project is not None:
-            fresh = load_project()
-            project.clear()
-            project.update(fresh)
+        # Non reloadare project da disco: cancellerebbe le esclusioni
+        # gia' accumulate in RAM (persist=False) da filtri precedenti.
+        r = VB.apply_category(cat, enable=True, project=project, persist=False)
         return {
             "id": fid,
             "ok": bool(r.get("ok")),
@@ -236,7 +234,9 @@ def run_rastrello(
             "details": details,
             "message": f"Rastrello interrotto dopo +{added_total} escluse.",
         }
-    _prog(88, "Salvo blacklist e preferenze…")
+    _prog(88, "Allineo blacklist al registro e salvo…")
+    # Radice: registry ACTIVE → blacklist (evita Schede/Spezza/Mix ciechi)
+    sync = EX.sync_blacklist_from_registry(project=proj, persist=False)
     vocab = dict(proj.get("vocabulary") or {})
     vocab["rastrello_last_policy"] = policy
     vocab["sieve_oracolo_v1"] = True
@@ -248,6 +248,7 @@ def run_rastrello(
     vocab["rastrello_applied"] = sorted(applied)
     proj["vocabulary"] = vocab
     save_project(proj)
+    added_total += int(sync.get("added_blacklist") or 0)
     RP.mark_applied(reg, ids)
     _prog(92, "Cascata Libreria/Alias…")
     cascade = RC.apply_after_blacklist()

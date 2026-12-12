@@ -361,6 +361,23 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Test: test_lmp_profile_fase3 4 PASS
 - Limiti: non giudica temi; non ancora rete Spezza/Mix
 
+## Voce 056-RASTRELLO-MIRROR-E-FASE4
+- Problema: Schede mostravano *cercar*/*cercan* nonostante morph_truncate; fase 4 dopo collaudo OK
+- Data: 2026-12-12
+- EVIDENZA: 30660 ACTIVE morph_truncate non in vocabulary.blacklist; list_cards leggeva solo blacklist; reload project.clear() nei filtri strutturali poteva cancellare mirror in RAM
+- Fix: `sync_blacklist_from_registry`; list/stats/Spezza/Mix usano `active_form_keys`; apply_category(project, persist=False)
+- Misura: sync +30660; query cercare allowed senza cercar/cercan; cercare sì
+- Fase 4 (KEEP attach, studio locale+addendum 13): `lmp_doors_morph` + `lmp_unifier` Studio; pool Mix con token_fits_role
+- Autore: collaudo Schede OK; tronchi = sbavatura; Procedi
+- Test: test_exclusion_mirror + test_lmp_attach_fase4 + test_lmp_unifier_fase4
+
+## Voce 055-AGENTS-STOP-FASE4
+- Problema: fase 4 aperta/patchata senza rispettare AGENTS 11c–11d–11f
+- Data: 2026-12-12
+- EVIDENZA: `lmp_attach` + filtro Mix + chip Spezza in git; collaudo Schede autore ancora aperto; nessun ledger pre-patch unifier
+- Decisione: **STOP_DECISIONALE** (poi sbloccato da autore 056: KEEP + Procedi + collaudo OK)
+- Limiti: codice provvisorio resta nel tree finche' l'autore non dice tenere/ritoccare/ritirare
+
 ## Voce 054-UD-AUX-NOUN-ALLO-EXHAUST
 - Problema: goal — tappare buchi restanti con fonti degne o dichiarare esausti
 - Data: 2026-12-12

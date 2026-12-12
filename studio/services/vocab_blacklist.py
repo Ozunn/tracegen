@@ -99,7 +99,13 @@ def forms_for_category(category_id: str, *, limit: int = 20000) -> list[str]:
     return out
 
 
-def apply_category(category_id: str, *, enable: bool) -> dict[str, Any]:
+def apply_category(
+    category_id: str,
+    *,
+    enable: bool,
+    project: dict[str, Any] | None = None,
+    persist: bool = True,
+) -> dict[str, Any]:
     ids = {c["id"] for c in CATEGORIES}
     if category_id not in ids:
         return {"ok": False, "reason": "unknown_category", "allowed": sorted(ids)}
@@ -113,6 +119,8 @@ def apply_category(category_id: str, *, enable: bool) -> dict[str, Any]:
             reason_text="Setaccio categoria " + category_id,
             origin="POLICY",
             rule="vocab_blacklist.apply_category",
+            project=project,
+            persist=persist,
         )
         return {
             "ok": True,
@@ -208,9 +216,9 @@ def seed_book_noise() -> dict[str, Any]:
 
 
 def conflict_in_pages(pages: list[dict[str, Any]]) -> dict[str, Any]:
-    proj = load_project()
-    vocab = proj.get("vocabulary") if isinstance(proj.get("vocabulary"), dict) else {}
-    bl = {str(x).lower() for x in (vocab.get("blacklist") or [])}
+    from studio.services import exclusion_registry as EX
+
+    bl = EX.active_form_keys()
     hits: list[dict[str, Any]] = []
     for p in pages or []:
         for form in p.get("forms") or []:

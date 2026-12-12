@@ -20,7 +20,14 @@ class TestLmpAttachFase4(unittest.TestCase):
 
     def test_pool_skips_not_ready(self) -> None:
         toks = [
-            {"form": "cane", "role": "NOUN", "lmp_ready": True},
+            {
+                "form": "cane",
+                "role": "NOUN",
+                "lmp_ready": True,
+                "tags": ["NOUN-M:s"],
+                "lemmas": ["cane"],
+                "lmp_upos": ["NOUN"],
+            },
             {"form": "boh", "role": "NOUN", "lmp_ready": False},
             {"form": "casa", "role": "NOUN"},  # pre-fase4: ammesso
         ]

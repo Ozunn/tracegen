@@ -22,17 +22,29 @@ def summary_from_tags(
     else:
         upos_set = set()
     ready = bool(upos_set)
+    # Porte Morph OBSERVED (solo fatti noti; niente inventare UNKNOWN)
+    doors = {
+        k: {"status": "OBSERVED", "value": v}
+        for k, v in sorted(observed.items())
+    }
     return {
         "lmp_observed_n": len(observed),
         "lmp_upos": sorted(upos_set) if upos_set else [],
         "lmp_ready": ready,
         "lmp_note": "morph_observed" if ready else "morph_no_upos_unknown_not_pass",
+        "lmp_doors_morph": doors,
         "form": form,
     }
 
 
-def mix_token_ok(token: dict[str, Any]) -> bool:
-    """Pool Mix: senza lmp_ready esplicito False resta ammesso (token pre-fase4)."""
+def mix_token_ok(token: dict[str, Any], *, role: str | None = None) -> bool:
+    """Pool Mix: lmp_ready + (opz.) unifier ruolo. Pre-fase4 senza chiave = ammesso."""
     if "lmp_ready" not in token:
         return True
-    return bool(token.get("lmp_ready"))
+    if not bool(token.get("lmp_ready")):
+        return False
+    if not role:
+        return True
+    from studio.services import lmp_unifier as UNI
+
+    return UNI.token_fits_role(token, role)

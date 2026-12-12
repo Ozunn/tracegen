@@ -56,7 +56,7 @@ def pool_by_role(tokens: list[dict]) -> dict[str, list[dict]]:
         role, form = t.get("role"), t.get("form")
         if role not in pools or not form:
             continue
-        if not mix_token_ok(t):
+        if not mix_token_ok(t, role=str(role)):
             continue
         key = str(form).lower()
         if key in seen[role]:
