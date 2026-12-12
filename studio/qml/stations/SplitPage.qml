@@ -88,7 +88,12 @@ Item {
             }
         }
         Text {
-            text: "Sinistra = frasi alias spezzate. Destra = parole uniche A–Z (stesso pool del libro). Icona ban = blacklist (come in Vocabolario)."
+            text: "Sinistra = frasi alias spezzate. Destra = parole uniche A–Z (pool libro). "
+                  + "Chip LMP = Morph pronto per Mix (UNKNOWN Morph non passa). Icona ban = blacklist."
+                  + (meta.lmp_ready_n != null
+                     ? (" · Ultimo Spezza: LMP ok " + meta.lmp_ready_n
+                        + " / non pronti " + (meta.lmp_not_ready_n || 0))
+                     : "")
             color: Theme.textDim
             wrapMode: Text.WordWrap
             Layout.fillWidth: true
@@ -208,6 +213,15 @@ Item {
                                     elide: Text.ElideRight
                                 }
                                 StatusChip { label: modelData.role || "?"; tone: "neutral" }
+                                StatusChip {
+                                    label: modelData.lmp_ready ? "LMP" : "LMP?"
+                                    tone: modelData.lmp_ready ? "pass" : "warn"
+                                    tip: modelData.lmp_ready
+                                         ? ("Morph pronto · osservati "
+                                            + (modelData.lmp_observed_n != null
+                                               ? ("" + modelData.lmp_observed_n) : "?"))
+                                         : "Morph senza UPOS: Mix non lo tratta come PASS"
+                                }
                                 Text {
                                     text: "×" + (modelData.count || 1)
                                     color: Theme.textDim

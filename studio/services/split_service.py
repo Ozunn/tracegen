@@ -6,6 +6,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
+from studio.services.identity_pool import alias_eligible_for_productive_pool
 from studio.services.project_store import load_project, save_project
 
 _LAB = Path(__file__).resolve().parents[2] / "Esperimenti" / "r00_u01_k0_lo"
@@ -68,10 +69,14 @@ def rebuild_tokens(
     ambig = 0
     skipped_draft = 0
     skipped_bl = 0
+    skipped_identity = 0
     for p in proj["phrases"]:
         a = proj["aliases"].get(p["id"]) or {}
         alias = (a.get("alias") or "").strip()
         if not alias:
+            continue
+        if not alias_eligible_for_productive_pool(a):
+            skipped_identity += 1
             continue
         st = a.get("status") or "UNKNOWN"
         if only_approved and st not in _APPROVED:
@@ -103,6 +108,9 @@ def rebuild_tokens(
             readings_n = len(rs)
             if readings_n > 1 or role == "UNKNOWN":
                 ambig += 1
+            from studio.services import lmp_attach as LATT
+
+            lmp = LATT.summary_from_tags(form, tags, lemmas)
             tokens.append(
                 {
                     "token_id": f"{p['id']}_t{i}",
@@ -124,6 +132,10 @@ def rebuild_tokens(
                     "ambiguous": readings_n > 1,
                     "unknown_morph": readings_n == 0,
                     "provenance": "alias+" + st,
+                    "lmp_ready": lmp.get("lmp_ready"),
+                    "lmp_observed_n": lmp.get("lmp_observed_n"),
+                    "lmp_upos": lmp.get("lmp_upos") or [],
+                    "lmp_note": lmp.get("lmp_note") or "",
                 }
             )
     proj["tokens"] = tokens
@@ -137,17 +149,23 @@ def rebuild_tokens(
         proj["pipeline"]["P5"] = "stale"
     save_project(proj)
     roles: dict[str, int] = {}
+    lmp_ready_n = 0
     for t in tokens:
         roles[t["role"]] = roles.get(t["role"], 0) + 1
+        if t.get("lmp_ready"):
+            lmp_ready_n += 1
     return {
         "ok": True,
         "n_tokens": len(tokens),
         "ambiguous": ambig,
         "skipped_non_approved": skipped_draft,
+        "skipped_identity_unreviewed": skipped_identity,
         "skipped_blacklist": skipped_bl,
+        "lmp_ready_n": lmp_ready_n,
+        "lmp_not_ready_n": len(tokens) - lmp_ready_n,
         "mode": mode,
         "roles": roles,
-        "note": "Morph-it = letture morfologiche; blacklist esclude forme da Spezza",
+        "note": "Morph-it + LMP lite su token; blacklist esclude; Mix ignora lmp_ready=False",
     }
 
 
@@ -198,9 +216,13 @@ def list_split_panels(query: str = "") -> dict[str, Any]:
                 "role": t.get("role") or "?",
                 "count": 1,
                 "blacklisted": fk in bl,
+                "lmp_ready": bool(t.get("lmp_ready")),
+                "lmp_observed_n": t.get("lmp_observed_n"),
             }
         else:
             card["count"] = int(card.get("count") or 0) + 1
+            if t.get("lmp_ready"):
+                card["lmp_ready"] = True
     phrase_rows = sorted(
         phrases.values(),
         key=lambda r: int(r.get("n") or 0),

@@ -110,10 +110,11 @@ B-lite a strati: blacklist → morph_lock → unifier OBSERVED/VALIDATED → val
 **Non** ACE/ERG in runtime Windows.
 
 ### Pacchetto ora (strato 1–2)
-1. [ ] Attaccare riepilogo porte LMP (OBSERVED/VALIDATED) ai token Spezza  
-2. [ ] Filtrare pool Mix: UNKNOWN non conta come PASS sulle porte dure  
-3. [ ] Prove unitarie + osservabile in GUI Spezza/Mix  
-4. [ ] Unifier lab → modulo Studio (dopo 1–2)
+1. [x] `lmp_attach.summary_from_tags` → campi `lmp_ready` / `lmp_observed_n` / `lmp_upos` su token Spezza  
+2. [x] `pool_by_role`: `lmp_ready=False` escluso dal Mix (UNKNOWN Morph ≠ PASS)  
+3. [x] GUI Spezza: chip LMP / LMP? + contatori ultimo rebuild; test `test_lmp_attach_fase4`  
+4. [ ] Unifier lab → modulo Studio (prossimo)  
+5. [ ] Valenza T-PAS come obblighi di stato sul pool (dopo unifier)
 
 ---
 

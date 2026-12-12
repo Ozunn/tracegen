@@ -4,6 +4,7 @@ Aggiornato: 2026-12-12 (vetrina 3c: UD aux/noun + EXHAUST order/mod ADJ).
 
 | id | stato | esito |
 |---|---|---|
+| `lmp_attach_fase4` | **TESTED_IN_DOMAIN** | token Spezza + pool Mix `lmp_ready`; chip GUI; test_lmp_attach_fase4 |
 | `lmp_vetrina_fonti_3c` | **TESTED_IN_DOMAIN** | Flex+morphud+UD aux/noun+allomorfi; cane unk=1; blu=2; EXHAUST LexIt; 15 PASS |
 | `rastrello_morph_truncated` | **TESTED_IN_DOMAIN** | troncamento Morph; default ON; ~40k; abbondan sì / film no; 12 PASS |
 | `lmp_sheet_polish_unknown` | **TESTED_IN_DOMAIN** | N/A+DEFERRED+anagrafe; UniMorph/T-PAS derive; cane UNKNOWN~53→9; 8 PASS |
