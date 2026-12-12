@@ -138,6 +138,54 @@ def forms_evaluative(*, limit: int = 15000) -> list[str]:
     return out[:limit]
 
 
+@lru_cache(maxsize=1)
+def _truncated_forms_cached() -> tuple[str, ...]:
+    """Troncamento/apocope Morph: forma senza vocale finale se esiste forma+vocale stesso lemma.
+
+    Esempio: abbondan ↔ abbondano (stesso lemma). Non sono pezzi di parola inventati:
+    Morph-it le elenca come varianti tronche (Treccani: troncamento).
+    Anglisismi tipo film/sport non matchano (nessun film+a stesso lemma).
+    """
+    from collections import defaultdict
+
+    con = _connect()
+    if con is None:
+        return tuple()
+    vow = set("aeiouàèéìòóùy")
+    lem_forms: dict[str, set[str]] = defaultdict(set)
+    cands: list[tuple[str, str, str]] = []
+    try:
+        for form, lemma in con.execute("SELECT form, lemma FROM morph"):
+            f = str(form or "")
+            lem = str(lemma or "").casefold()
+            if not f or not lem:
+                continue
+            fc = f.casefold()
+            lem_forms[lem].add(fc)
+            if len(fc) < 4:
+                continue
+            if "'" in fc or "-" in fc:
+                continue
+            if fc[-1] not in vow:
+                cands.append((f, lem, fc))
+    finally:
+        con.close()
+    out: list[str] = []
+    seen: set[str] = set()
+    for orig, lem, fc in cands:
+        if fc in seen:
+            continue
+        forms = lem_forms.get(lem) or set()
+        if any((fc + v) in forms for v in "aeiou"):
+            seen.add(fc)
+            out.append(orig)
+    return tuple(out)
+
+
+def forms_truncated(*, limit: int = 50000) -> list[str]:
+    return list(_truncated_forms_cached()[: max(0, int(limit))])
+
+
 def forms_for_meta(meta: dict[str, Any]) -> list[str]:
     """Dispatch da campi JSON del filtro."""
     kind = str(meta.get("morph_kind") or "")
@@ -145,6 +193,8 @@ def forms_for_meta(meta: dict[str, Any]) -> list[str]:
         return forms_obscenity()
     if kind == "evaluative":
         return forms_evaluative()
+    if kind == "truncated":
+        return forms_truncated(limit=int(meta.get("limit") or 50000))
     inc = list(meta.get("tag_include") or [])
     exc = list(meta.get("tag_exclude") or [])
     if inc:

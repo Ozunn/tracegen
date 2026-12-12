@@ -62,7 +62,8 @@ def _run_one_filter(
         "hyphen_compounds",
         "lexicon_obscenity",
         "evaluative_vezz_disp",
-    } and not meta.get("tag_include"):
+        "morph_truncated",
+    } and not meta.get("tag_include") and meta.get("morph_kind") != "truncated":
         return {"id": fid, "ok": False, "added": 0, "reason": "unknown_filter"}
     bulk = EX.add_exclusions_bulk(
         forms,
@@ -70,7 +71,7 @@ def _run_one_filter(
         reason_text=f"Rastrello: {meta.get('label_it') or fid}",
         origin="POLICY",
         rule=policy,
-        max_n=25000,
+        max_n=int(meta.get("limit") or 25000),
         project=project,
         persist=persist,
     )

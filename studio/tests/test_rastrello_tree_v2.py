@@ -39,6 +39,21 @@ class TestRastrelloTreeV2(unittest.TestCase):
         self.assertTrue(prev.get("ok"), prev)
         self.assertGreaterEqual(prev.get("filters_on") or 0, 1)
 
+    def test_truncated_forms_engine(self) -> None:
+        RM._truncated_forms_cached.cache_clear()
+        trunc = {x.casefold() for x in RM.forms_truncated()}
+        self.assertIn("abbondan", trunc)
+        self.assertIn("mangiar", trunc)
+        self.assertNotIn("film", trunc)
+        self.assertNotIn("abbondano", trunc)
+        rows = {r["filter_id"]: r for r in (RST.list_filters_for_gui().get("rows") or [])}
+        meta = rows.get("morph_truncated") or {}
+        self.assertTrue(meta.get("implemented"))
+        self.assertTrue(meta.get("default_enabled") or meta.get("enabled"))
+        prev = RST.preview_rastrello(["morph_truncated"])
+        self.assertTrue(prev.get("ok"), prev)
+        self.assertGreaterEqual(prev.get("filters_on") or 0, 1)
+
     def test_letters(self) -> None:
         rows = RST.list_filters_for_gui().get("rows") or []
         letters = RT.letters_available(rows)

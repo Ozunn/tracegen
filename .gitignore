@@ -37,5 +37,12 @@ Evergreen/LMP/acquired/lmp_sources.sqlite-*
 Evergreen/LMP/acquired/ud/*.conllu
 Evergreen/LMP/acquired/complit/*.gz
 Evergreen/LMP/acquired/complit/*.ttl
+Evergreen/LMP/acquired/flexit/*.csv
+Evergreen/LMP/acquired/morphud/*.tsv
+Evergreen/LMP/acquired/morphud/*.zip
+.venv_tracegen/
+studio/data/project.json
+studio/data/snapshots/
+studio/out/
 *.sqlite-wal
 *.sqlite-shm

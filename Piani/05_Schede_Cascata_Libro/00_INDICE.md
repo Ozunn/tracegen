@@ -31,6 +31,9 @@ Questo pacchetto raccoglie **tutto** quanto concordato nella lunga chiacchierata
 | [10_Link_diretti.md](10_Link_diretti.md) | Percorsi repo + URL esterni da studiare |
 | [11_CHECKLIST_AVANZAMENTO.md](11_CHECKLIST_AVANZAMENTO.md) | **Viva:** fasi FATTO/TODO fino a copertura 100×~300 |
 | [12_MAPPA_PORTE_LMP.md](12_MAPPA_PORTE_LMP.md) | Fase 2: nucleo porte (JSON + GUI tab Porte) |
+| [13_ADDENDUM_OPZIONE_B_UNIFICAZIONE.md](13_ADDENDUM_OPZIONE_B_UNIFICAZIONE.md) | Ricerca B-lite Spezza/Mix; citato in checklist |
+| [14_ADDENDUM_AUDIT_UNKNOWN_E_WIRING.md](14_ADDENDUM_AUDIT_UNKNOWN_E_WIRING.md) | Audit: UNKNOWN + Mix non consuma porte |
+| [15_ADDENDUM_FONTI_PER_OGNI_BUCO.md](15_ADDENDUM_FONTI_PER_OGNI_BUCO.md) | Piano fonti 1-a-1; vetrina prima della fase 4 |
 
 ## Relazione con altri piani
 

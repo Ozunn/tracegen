@@ -1,9 +1,13 @@
 # COMPONENT REGISTRY — Tracegen
 
-Aggiornato: 2026-12-12 (G2 fonti LMP acquisite + enrich scheda).
+Aggiornato: 2026-12-12 (vetrina 3c: UD aux/noun + EXHAUST order/mod ADJ).
 
 | id | stato | esito |
 |---|---|---|
+| `lmp_vetrina_fonti_3c` | **TESTED_IN_DOMAIN** | Flex+morphud+UD aux/noun+allomorfi; cane unk=1; blu=2; EXHAUST LexIt; 15 PASS |
+| `rastrello_morph_truncated` | **TESTED_IN_DOMAIN** | troncamento Morph; default ON; ~40k; abbondan sì / film no; 12 PASS |
+| `lmp_sheet_polish_unknown` | **TESTED_IN_DOMAIN** | N/A+DEFERRED+anagrafe; UniMorph/T-PAS derive; cane UNKNOWN~53→9; 8 PASS |
+| `addendum_opzione_b_unificazione` | **DOCUMENTED** | Piani/05…/13_ADDENDUM; B-lite; citato in checklist |
 | `lmp_g2_sources_index` | **TESTED_IN_DOMAIN** | OMW+UniMorph+Wiki+T-PAS → sqlite; enrich VALIDATED_SOURCE; 3 PASS |
 | `lmp_profile_sheet_fase3` | **TESTED_IN_DOMAIN** | scheda full doors + VocabProfilesPanel + profileLmpForm; 4 PASS |
 | `rastrello_tree_v2` | **TESTED_IN_DOMAIN** | albero+search+A–Z; defaults oracolo; test_rastrello_tree_v2 |
@@ -13,7 +17,7 @@ Aggiornato: 2026-12-12 (G2 fonti LMP acquisite + enrich scheda).
 | `metodologia_fase_per_fase` | **DOCUMENTED** | Evergreen/METODOLOGIA_FASE_PER_FASE.md |
 | `product_target_book_scale_v11` | **DOCUMENTED** | ≥100p × ~300 forme/pagina |
 | `piano_05_schede_cascata` | **DOCUMENTED** | Piani/05_Schede_Cascata_Libro/ |
-| `checklist_avanzamento_05` | **DOCUMENTED** | 11_CHECKLIST: fase 1+3 FATTO; fase 4 aperta |
+| `checklist_avanzamento_05` | **DOCUMENTED** | 11_CHECKLIST: 1+3+3c* FATTO; residui EXHAUSTED; 4 dopo collaudo GUI |
 | `stop_decisionale_agent` | **DOCUMENTED** | AGENTS 11d + METODOLOGIA STOP |
 | `setaccio_fase1_completo` | **TESTED_IN_DOMAIN** | classify v2 + zipf soft + bulk registry; test_setaccio_fase1 |
 | `vocab_frequency_soft` | **TESTED_IN_DOMAIN** | wordfreq IT preferenza; hard_exclude=false |

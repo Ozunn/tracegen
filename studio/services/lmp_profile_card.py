@@ -14,6 +14,8 @@ _OBSERVABLE_KEYS = (
     "morphology.verb_form",
     "morphology.mood",
     "morphology.tense",
+    "morphology.reflexive",
+    "syntax.clitic_compatibility",
 )
 
 # Porte in scheda GUI (LexO/VocBench-like): anagrafe + porte Mix/deferred
@@ -27,6 +29,19 @@ _SHEET_CLASSES = frozenset(
         "DOOR_DEFERRED",
     }
 )
+
+
+def _freeze_val(val: Any) -> Any:
+    """Liste (es. clitici) non sono hashabili: tuple per set, lista in uscita."""
+    if isinstance(val, list):
+        return tuple(_freeze_val(x) for x in val)
+    return val
+
+
+def _thaw_val(val: Any) -> Any:
+    if isinstance(val, tuple):
+        return [_thaw_val(x) for x in val]
+    return val
 
 
 def _morph_observed(tags: list[str]) -> tuple[dict[str, Any], list[dict[str, Any]], list[str]]:
@@ -43,15 +58,15 @@ def _morph_observed(tags: list[str]) -> tuple[dict[str, Any], list[dict[str, Any
         )
         for k in _OBSERVABLE_KEYS:
             if k in mapped and mapped[k] not in (None, ""):
-                merged[k].add(mapped[k])
+                merged[k].add(_freeze_val(mapped[k]))
         losses.extend(mapped.get("mapping_loss") or [])
     values: dict[str, Any] = {}
     for k in _OBSERVABLE_KEYS:
         vals = sorted(merged[k], key=lambda x: str(x))
         if len(vals) == 1:
-            values[k] = vals[0]
+            values[k] = _thaw_val(vals[0])
         elif len(vals) > 1:
-            values[k] = vals
+            values[k] = [_thaw_val(v) for v in vals]
     return values, readings, losses
 
 
@@ -157,22 +172,30 @@ def profile_from_tags(
             },
         )
 
-    observed_n = sum(1 for d in doors_out if d["status"] == "OBSERVED")
+    from studio.services import lmp_sheet_polish as POL
+
+    POL.polish_doors(
+        doors_out,
+        form=form,
+        lemmas=lemmas,
+        readings=readings,
+        tags=list(tags or []),
+        upos=observed.get("morphology.upos"),
+    )
+    counts = POL.recount(doors_out)
     snap = {
         "form": form,
         "lemmas": lemmas,
         "doors": doors_out,
         "readings_n": len(tags or []),
         "readings": readings,
-        "observed_n": observed_n,
-        "unknown_n": len(doors_out) - observed_n,
-        "doors_n": len(doors_out),
         "mapping_loss": sorted(set(losses)),
         "note": (
-            "Scheda LMP: Morph OBSERVED; fonti G2 (WordNet/UniMorph/"
-            "Wikizionario/T-PAS) = VALIDATED_SOURCE se presenti. "
-            "Niente inventato. Mandato autore interno 2026-12-12."
+            "Scheda LMP: Morph OBSERVED; N/A se non applicabile; "
+            "DEFERRED se differita; fonti G2 = VALIDATED_SOURCE. "
+            "Niente inventato. Mandato autore 2026-12-12."
         ),
+        **counts,
     }
     try:
         from studio.services import lmp_enrich as ENR

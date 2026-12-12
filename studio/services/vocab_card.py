@@ -45,7 +45,8 @@ def card_from_rows(
     if key in bl and status != "ESCLUSA":
         status = "ESCLUSA"
     zipf = freq.get("zipf")
-    prof = LPC.profile_from_tags(str(form), tags, lemmas)
+    # Lista: solo Morph osservato (veloce). Scheda completa = tab Schede LMP / profileLmpForm.
+    observed, _readings, _losses = LPC._morph_observed(tags)
     return {
         "form": form,
         "form_key": key,
@@ -64,10 +65,13 @@ def card_from_rows(
         "editorial_reason": ed.get("reason_code") or "",
         "freq_zipf": zipf,
         "freq_status": freq.get("status") or "UNKNOWN",
-        "lmp_observed_n": prof.get("observed_n"),
-        "lmp_unknown_n": prof.get("unknown_n"),
-        "lmp_doors": prof.get("doors"),
-        "lmp_note": prof.get("note"),
+        "lmp_observed_n": len(observed),
+        "lmp_unknown_n": None,
+        "lmp_doors": [
+            {"field_id": k, "status": "OBSERVED", "value": v, "meaning_it": ""}
+            for k, v in sorted(observed.items())
+        ],
+        "lmp_note": "Anteprima Morph; porte complete in Schede LMP",
         "freq_note": "preferenza; non esclude le rare",
         "examples": [],
         "phrase_ids": [],

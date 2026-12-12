@@ -254,7 +254,7 @@ Item {
 
     Connections {
         target: bridge
-        function onDataChanged() { refresh() }
+        function onDataChanged() { if (visible) refresh() }
         function onJobFinished(kind) {
             if (kind === "mix") refresh()
         }

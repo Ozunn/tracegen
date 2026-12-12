@@ -276,13 +276,13 @@ Item {
                                 font.pixelSize: 11
                                 text: {
                                     var doors = pageRef.rows[pageRef.selected].lmp_doors || []
-                                    if (!doors.length) return ""
+                                    if (!doors.length)
+                                        return pageRef.rows[pageRef.selected].lmp_note || ""
                                     var lines = [pageRef.rows[pageRef.selected].lmp_note || ""]
                                     for (var i = 0; i < doors.length; i++) {
                                         var d = doors[i]
-                                        var head = d.field_id || ""
-                                        if (d.meaning_it) head = head + " — " + d.meaning_it
-                                        lines.push(head + ": " + d.status + " = " + d.value)
+                                        lines.push((d.field_id || "") + ": "
+                                                   + d.status + " = " + d.value)
                                     }
                                     return lines.join("\n")
                                 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T02:00:00Z",
+  "updated": "2026-12-12",
   "mandate": "036_PIPELINE_A5",
   "mandate_status": "PARTIAL_STOP",
   "product_density_target": {
@@ -20,6 +20,121 @@
     "VALIDATED"
   ],
   "components": [
+    {
+      "component_id": "lmp_vetrina_fonti_3c",
+      "description": "Vetrina Schede: Flex It, morph-it-ud, UD aux/noun, allomorfi; order/mod ADJ EXHAUSTED",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "studio/services/lmp_enrich_lexextra.py",
+        "studio/services/lmp_ud_aux_noun.py",
+        "studio/services/lmp_allomorph.py",
+        "studio/services/lmp_load_flex_ud.py",
+        "studio/services/lmp_enrich.py",
+        "studio/tests/test_lmp_ud_aux_noun.py",
+        "Piani/05_Schede_Cascata_Libro/15_ADDENDUM_FONTI_PER_OGNI_BUCO.md"
+      ],
+      "paths_existing": [
+        "studio/services/lmp_enrich_lexextra.py",
+        "studio/services/lmp_ud_aux_noun.py",
+        "studio/services/lmp_allomorph.py",
+        "studio/services/lmp_load_flex_ud.py",
+        "studio/services/lmp_enrich.py",
+        "studio/tests/test_lmp_ud_aux_noun.py",
+        "Piani/05_Schede_Cascata_Libro/15_ADDENDUM_FONTI_PER_OGNI_BUCO.md"
+      ],
+      "version": "2026-12-12",
+      "dependencies": [
+        "lmp_g2_sources_index",
+        "lmp_sheet_polish_unknown"
+      ],
+      "quantities": {
+        "cane_unknown": 1,
+        "blu_unknown": 2,
+        "ud_aux_lemmas": 508,
+        "ud_noun_frames": 4610,
+        "tests_pass": 15
+      },
+      "data_origin": "Flex It MIT; morph-it-ud CC-BY-SA; UD ISDT aux+noun; Morph-it variants",
+      "licenses": "MIT; CC-BY-SA; UD ISDT NC-SA AUTHOR_USE_MANDATE",
+      "tests": [
+        "studio/tests/test_lmp_ud_aux_noun.py",
+        "studio/tests/test_lmp_flex_morphud.py",
+        "studio/tests/test_lmp_profile_fase3.py",
+        "studio/tests/test_lmp_enrich_g2.py"
+      ],
+      "last_test": "2026-12-12",
+      "outcome": "15/15 PASS; residual UNKNOWN only order(+mod ADJ) with sources_exhausted notes",
+      "limits": "LexIt web-only blocks order_constraints and ADJ modifier_slots",
+      "missing_work": "collaudo GUI autore Schede LMP; fase 4 dopo accettazione vetrina"
+    },
+    {
+      "component_id": "lmp_sheet_polish_unknown",
+      "description": "Riduzione UNKNOWN spurii: anagrafe, N/A UPOS, DEFERRED, derive UniMorph/T-PAS",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "studio/services/lmp_sheet_polish.py",
+        "studio/services/lmp_enrich_derive.py",
+        "studio/services/lmp_profile_card.py",
+        "studio/services/lmp_enrich.py",
+        "studio/services/morph_map.py",
+        "studio/qml/stations/VocabProfilesPanel.qml",
+        "studio/tests/test_lmp_profile_fase3.py"
+      ],
+      "paths_existing": [
+        "studio/services/lmp_sheet_polish.py",
+        "studio/services/lmp_enrich_derive.py",
+        "studio/services/lmp_profile_card.py",
+        "studio/services/lmp_enrich.py",
+        "studio/services/morph_map.py",
+        "studio/qml/stations/VocabProfilesPanel.qml",
+        "studio/tests/test_lmp_profile_fase3.py"
+      ],
+      "version": "2026-12-12",
+      "dependencies": [
+        "lmp_profile_sheet_fase3",
+        "lmp_g2_sources_index"
+      ],
+      "quantities": {
+        "cane_unknown_before": 53,
+        "cane_unknown_after": 9,
+        "tests_pass": 8
+      },
+      "data_origin": "Morph-it + LMP_DOORS_CORE + UniMorph + T-PAS derive",
+      "licenses": "Morph-it; UniMorph; T-PAS AUTHOR_USE_MANDATE",
+      "tests": [
+        "studio/tests/test_lmp_profile_fase3.py",
+        "studio/tests/test_lmp_enrich_g2.py"
+      ],
+      "last_test": "2026-12-12",
+      "outcome": "8/8 PASS; cane UNKNOWN ~53->9; N/A e DEFERRED onesti",
+      "limits": "gap onesti restano UNKNOWN senza fonte",
+      "missing_work": "collaudo GUI autore; ulteriori fonti per 9 gap cane"
+    },
+    {
+      "component_id": "addendum_opzione_b_unificazione",
+      "description": "Ricerca unificazione Spezza/Mix (B-lite); non implementazione completa",
+      "state": "DOCUMENTED",
+      "paths": [
+        "Piani/05_Schede_Cascata_Libro/13_ADDENDUM_OPZIONE_B_UNIFICAZIONE.md",
+        "Piani/05_Schede_Cascata_Libro/11_CHECKLIST_AVANZAMENTO.md"
+      ],
+      "paths_existing": [
+        "Piani/05_Schede_Cascata_Libro/13_ADDENDUM_OPZIONE_B_UNIFICAZIONE.md",
+        "Piani/05_Schede_Cascata_Libro/11_CHECKLIST_AVANZAMENTO.md"
+      ],
+      "version": "2026-12-12",
+      "dependencies": [
+        "checklist_avanzamento_05"
+      ],
+      "quantities": {},
+      "data_origin": "studio locale + GF/ACE/OpenCCG/T-PAS/RosaeNLG",
+      "licenses": "n/a documentation",
+      "tests": [],
+      "last_test": null,
+      "outcome": "B-lite proposta; cablaggio dopo 3c UNKNOWN",
+      "limits": "non LOCK; non ACE/ERG runtime",
+      "missing_work": "fase 4 dopo riduzione UNKNOWN"
+    },
     {
       "component_id": "rastrello_tree_v2",
       "description": "Rastrello albero folto: tree_path, ricerca+suggerimenti, lettere A-Z, default oracolo (oscenita/vezz-disp/impr/impf)",
@@ -244,9 +359,9 @@
         "studio/tests/test_lmp_profile_fase3.py"
       ],
       "last_test": "2026-12-12",
-      "outcome": "4/4 PASS; OBSERVED morph + UNKNOWN syntax; GUI tab Schede LMP",
+      "outcome": "scheda + polish UNKNOWN; vedi lmp_sheet_polish_unknown",
       "limits": "not VALIDATED 173; Mix rete porte = fase 4",
-      "missing_work": "fase 4 Spezza/Mix doors; G2-G4 VALIDATED",
+      "missing_work": "fase 3c collaudo GUI; poi fase 4 Mix",
       "roadmap_ref": "R00"
     },
     {

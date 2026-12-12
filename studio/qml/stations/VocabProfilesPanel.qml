@@ -34,9 +34,22 @@ Item {
             else if (raw.n_matched_est != null) matchN = raw.n_matched_est
             else matchN = rows.length
             if (selected >= rows.length) selected = -1
+            // Offset fuori range (es. dopo errore) → riparti da pag. 1
+            if (rows.length === 0 && offset > 0 && matchN > 0) {
+                offset = 0
+                refreshList()
+                return
+            }
+            if (rows.length === 0 && matchN === 0 && offset > 0) {
+                offset = 0
+                refreshList()
+            }
         } catch (e) {
             rows = []
             matchN = 0
+            offset = 0
+            sheet = ({})
+            status = "Elenco non disponibile (errore lettura)"
         }
     }
 
@@ -48,7 +61,9 @@ Item {
             var raw = JSON.parse(bridge.profileLmpForm(form))
             panel.sheet = raw
             panel.status = raw.ok
-                  ? ("OBSERVED/VALIDATED " + (raw.observed_n || 0)
+                  ? ("noti " + (raw.observed_n || 0)
+                     + " · N/A " + (raw.not_applicable_n || 0)
+                     + " · differite " + (raw.deferred_n || 0)
                      + " · UNKNOWN " + (raw.unknown_n || 0)
                      + " · porte " + (raw.doors_n || 0))
                   : (raw.reason || "Scheda non disponibile")
@@ -156,7 +171,11 @@ Item {
                             required property int index
                             width: listView.width
                             height: 36
-                            color: index === panel.selected ? Theme.accentSoft : "transparent"
+                            color: {
+                                if (index === panel.selected) return Theme.accentSoft
+                                if (rowMa.containsMouse) return Theme.hover
+                                return "transparent"
+                            }
                             border.color: index === panel.selected ? Theme.accent : "transparent"
                             radius: 4
                             Text {
@@ -171,7 +190,10 @@ Item {
                                 text: modelData.form || ""
                             }
                             MouseArea {
+                                id: rowMa
                                 anchors.fill: parent
+                                hoverEnabled: true
+                                cursorShape: Qt.PointingHandCursor
                                 onClicked: panel.selectRow(index)
                             }
                         }
@@ -268,10 +290,15 @@ Item {
                                     width: parent.width
                                     height: col.implicitHeight + 12
                                     radius: 6
-                                    color: Theme.surface
-                                    border.color: (modelData.status === "OBSERVED"
-                                                   || modelData.status === "VALIDATED_SOURCE")
-                                                  ? Theme.accent : Theme.border
+                                    color: doorMa.containsMouse ? Theme.hover : Theme.surface
+                                    border.color: doorMa.containsMouse
+                                                  ? Theme.accent
+                                                  : ((modelData.status === "OBSERVED"
+                                                      || modelData.status === "VALIDATED_SOURCE")
+                                                     ? Theme.accent : Theme.border)
+                                    border.width: doorMa.containsMouse ? 2 : 1
+                                    Behavior on color { ColorAnimation { duration: Theme.motion } }
+                                    Behavior on border.color { ColorAnimation { duration: Theme.motion } }
                                     Column {
                                         id: col
                                         anchors.left: parent.left
@@ -295,7 +322,9 @@ Item {
                                             wrapMode: Text.WordWrap
                                             color: (modelData.status === "OBSERVED"
                                                     || modelData.status === "VALIDATED_SOURCE")
-                                                   ? Theme.accent : Theme.textDim
+                                                   ? Theme.accent
+                                                   : (modelData.status === "UNKNOWN")
+                                                     ? Theme.fail : Theme.textDim
                                             font.pixelSize: 12
                                             text: (modelData.status || "?")
                                                   + " = "
@@ -306,6 +335,12 @@ Item {
                                                   + (modelData.note
                                                      ? (" · " + modelData.note) : "")
                                         }
+                                    }
+                                    MouseArea {
+                                        id: doorMa
+                                        anchors.fill: parent
+                                        hoverEnabled: true
+                                        acceptedButtons: Qt.NoButton
                                     }
                                 }
                             }

@@ -322,7 +322,7 @@ Item {
 
     Connections {
         target: bridge
-        function onDataChanged() { refresh() }
+        function onDataChanged() { if (visible) refresh() }
         function onNavigateTo(i, phraseId) {
             if (i !== 1) return
             refresh()

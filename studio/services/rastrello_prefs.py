@@ -76,34 +76,58 @@ def mark_applied(reg: dict[str, Any], filter_ids: list[str]) -> list[str]:
 
 
 def get_enabled(reg: dict[str, Any], schema_version: str) -> list[str]:
-    """Spunte GUI = preferenze ∪ gia' applicati (sticky)."""
+    """Spunte GUI = preferenze ∪ gia' applicati (sticky).
+
+    Su cambio schema: aggiunge i default nuovi.
+    Inoltre: ogni filter_id default_enabled mai visto viene acceso una volta
+    (cosi' un filtro nuovo ON non resta spento se lo schema era gia' aggiornato).
+    """
     allowed = _allowed(reg)
     defaults = _defaults(reg)
     applied = set(get_applied_ids(reg))
     proj = load_project()
     vocab = proj.get("vocabulary") if isinstance(proj.get("vocabulary"), dict) else {}
     saved = vocab.get("rastrello_enabled")
+    seen_ids = {
+        str(x)
+        for x in (vocab.get("rastrello_seen_filters") or [])
+        if str(x) in allowed
+    }
+    dirty = False
     if not isinstance(saved, list) or not saved:
         cleaned = list(dict.fromkeys([*defaults, *sorted(applied)]))
+        dirty = True
     else:
         cleaned = [str(x) for x in saved if str(x) in allowed]
         # sticky: non si possono spegnere filtri gia' applicati al dizionario
         for a in applied:
             if a not in cleaned:
                 cleaned.append(a)
+                dirty = True
         if str(vocab.get("rastrello_schema") or "") != schema_version:
             seen = set(cleaned)
             for d in defaults:
                 if d not in seen:
                     cleaned.append(d)
                     seen.add(d)
-            vocab = dict(vocab)
-            vocab["rastrello_enabled"] = cleaned
-            vocab["rastrello_schema"] = schema_version
-            if applied:
-                vocab["rastrello_applied"] = sorted(applied)
-            proj["vocabulary"] = vocab
-            save_project(proj)
+            dirty = True
+        # default nuovi mai incontrati → ON (attivazione una tantum)
+        have = set(cleaned)
+        for d in defaults:
+            if d not in seen_ids and d not in have:
+                cleaned.append(d)
+                have.add(d)
+                dirty = True
+    new_seen = sorted(seen_ids | set(cleaned) | set(defaults))
+    if dirty or new_seen != sorted(seen_ids) or str(vocab.get("rastrello_schema") or "") != schema_version:
+        vocab = dict(vocab)
+        vocab["rastrello_enabled"] = cleaned
+        vocab["rastrello_schema"] = schema_version
+        vocab["rastrello_seen_filters"] = new_seen
+        if applied:
+            vocab["rastrello_applied"] = sorted(applied)
+        proj["vocabulary"] = vocab
+        save_project(proj)
     return cleaned
 
 
@@ -116,9 +140,16 @@ def save_enabled(reg: dict[str, Any], enabled_ids: list[str] | None, schema_vers
             cleaned.append(a)
     proj = load_project()
     vocab = dict(proj.get("vocabulary") or {})
+    seen = {
+        str(x)
+        for x in (vocab.get("rastrello_seen_filters") or [])
+        if str(x) in allowed
+    }
+    seen |= set(cleaned) | set(_defaults(reg))
     vocab["rastrello_enabled"] = cleaned
     vocab["rastrello_schema"] = schema_version
     vocab["rastrello_applied"] = sorted(applied)
+    vocab["rastrello_seen_filters"] = sorted(seen)
     proj["vocabulary"] = vocab
     save_project(proj)
     return {

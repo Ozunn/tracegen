@@ -1,4 +1,4 @@
-"""Prove scheda profilo lite (fase 3 iniziale)."""
+"""Prove scheda profilo LMP (fase 3 + polish UNKNOWN)."""
 from __future__ import annotations
 
 import unittest
@@ -27,18 +27,22 @@ class TestLmpProfileFase3(unittest.TestCase):
         ]
         self.assertEqual(genders[0]["value"], "Masc")
 
-    def test_syntax_unknown_not_invented(self) -> None:
+    def test_verb_doors_na_on_noun(self) -> None:
         snap = LPC.profile_from_tags("cane", ["NOUN-M:s"], ["cane"])
         by = {d["field_id"]: d for d in snap["doors"]}
-        self.assertIn("syntax.argument_slots", by)
-        self.assertEqual(by["syntax.argument_slots"]["status"], "UNKNOWN")
+        self.assertEqual(by["syntax.argument_slots"]["status"], "NOT_APPLICABLE")
         self.assertIsNone(by["syntax.argument_slots"]["value"])
-        self.assertGreaterEqual(snap.get("doors_n") or 0, 20)
+        self.assertEqual(by["morphology.person"]["status"], "NOT_APPLICABLE")
+        self.assertEqual(by["identity.language"]["status"], "OBSERVED")
+        self.assertEqual(by["identity.language"]["value"], "it")
+        self.assertGreaterEqual(snap.get("not_applicable_n") or 0, 5)
+        self.assertLess(snap.get("unknown_n") or 999, 55)
 
     def test_profile_form_ok(self) -> None:
         raw = LPC.profile_form("cane")
         self.assertTrue(raw.get("ok"), raw)
         self.assertGreaterEqual(raw.get("observed_n") or 0, 2)
+        self.assertIn("not_applicable_n", raw)
 
 
 if __name__ == "__main__":

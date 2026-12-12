@@ -99,23 +99,34 @@ Item {
 
     function refreshListOnly() {
         if (!bridge) { rows = []; return }
-        var role = listPanel.roleBox.currentText === "Tutti" ? "" : listPanel.roleBox.currentText
-        var raw = JSON.parse(bridge.listVocabFiltered(
-            role, listPanel.search.text, page.pageSize, page.offset, blFilterKey(), kindKey()
-        ))
-        rows = raw.rows || []
-        // Totale elenco corrente (per pagine); contatori Restanti/Escluse restano da loadPoolCounters
-        if (blFilterKey() === "allowed" && kindKey() === "italian_word" && !listPanel.search.text) {
-            listMatchN = remainingN
-        } else if (raw.filter_n != null) {
-            listMatchN = raw.filter_n
-        } else if (raw.n_matched_est != null) {
-            listMatchN = raw.n_matched_est
-        } else {
-            listMatchN = rows.length
+        try {
+            var role = listPanel.roleBox.currentText === "Tutti" ? "" : listPanel.roleBox.currentText
+            var raw = JSON.parse(bridge.listVocabFiltered(
+                role, listPanel.search.text, page.pageSize, page.offset, blFilterKey(), kindKey()
+            ))
+            rows = raw.rows || []
+            // Totale elenco corrente (per pagine); contatori Restanti/Escluse restano da loadPoolCounters
+            if (blFilterKey() === "allowed" && kindKey() === "italian_word" && !listPanel.search.text) {
+                listMatchN = remainingN
+            } else if (raw.filter_n != null) {
+                listMatchN = raw.filter_n
+            } else if (raw.n_matched_est != null) {
+                listMatchN = raw.n_matched_est
+            } else {
+                listMatchN = rows.length
+            }
+            if (selected >= rows.length) selected = -1
+            // Se offset oltre i risultati, torna a pag. 1
+            if (rows.length === 0 && page.offset > 0 && listMatchN > 0) {
+                page.offset = 0
+                refreshListOnly()
+                return
+            }
+            syncPageField()
+        } catch (e) {
+            rows = []
+            syncPageField()
         }
-        if (selected >= rows.length) selected = -1
-        syncPageField()
     }
 
     function refresh() {
@@ -326,7 +337,7 @@ Item {
 
     Connections {
         target: bridge
-        function onDataChanged() { refresh() }
+        function onDataChanged() { if (page.visible) refresh() }
         function onJobFinished(kind) { if (kind === "mix" || kind === "quality") refresh() }
     }
     Component.onCompleted: {

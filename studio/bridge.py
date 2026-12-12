@@ -22,6 +22,7 @@ from studio.services.project_store import load_project
 
 class StudioBridge(BridgeJobHost, QObject):
     dataChanged = Signal()
+    stationChanged = Signal()
     statusMessage = Signal(str)
     jobFinished = Signal(str)
     jobProgress = Signal(int, str)
@@ -56,15 +57,19 @@ class StudioBridge(BridgeJobHost, QObject):
     def _emit_json(self, payload: dict) -> str:
         return self._json_out(payload, notify=True)
 
-    @Property(int, notify=dataChanged)
+    @Property(int, notify=stationChanged)
     def station(self) -> int:
         return self._station
 
     @Slot(int)
     def setStation(self, i: int) -> None:
-        self._station = max(0, min(6, int(i)))
+        """Cambio stazione: prefs leggere (sidecar) + NO dataChanged (evita refresh 5 pagine)."""
+        ni = max(0, min(6, int(i)))
+        if ni == self._station:
+            return
+        self._station = ni
         UP.update_prefs({"station": self._station})
-        self.dataChanged.emit()
+        self.stationChanged.emit()
 
     @Slot(int, str)
     def goToStation(self, i: int, phrase_id: str = "") -> None:

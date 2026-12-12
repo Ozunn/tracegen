@@ -12,7 +12,7 @@ from studio.services import rastrello_tree as RT
 _TRACE = Path(__file__).resolve().parents[2]
 _FILTERS_PATH = _TRACE / "Evergreen" / "LMP" / "RASTRELLO_FILTERS.json"
 POLICY_FALLBACK = "rastrello_oracolo_v2"
-SCHEMA_VERSION = "2.4"
+SCHEMA_VERSION = "2.5.1"
 
 
 @lru_cache(maxsize=1)

@@ -32,6 +32,12 @@ def clear_project_cache() -> None:
     _mem["path"] = ""
     _mem["mtime_ns"] = -1
     _mem["proj"] = None
+    try:
+        from studio.services import ui_prefs as UP
+
+        UP.clear_prefs_cache()
+    except Exception:  # noqa: BLE001
+        pass
 
 
 def set_data_dir(path: Path | None) -> None:

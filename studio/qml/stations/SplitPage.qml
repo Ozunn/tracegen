@@ -247,7 +247,7 @@ Item {
     }
     Connections {
         target: bridge
-        function onDataChanged() { refresh() }
+        function onDataChanged() { if (visible) refresh() }
     }
     Component.onCompleted: {
         if (bridge) {

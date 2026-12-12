@@ -361,6 +361,63 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Test: test_lmp_profile_fase3 4 PASS
 - Limiti: non giudica temi; non ancora rete Spezza/Mix
 
+## Voce 054-UD-AUX-NOUN-ALLO-EXHAUST
+- Problema: goal — tappare buchi restanti con fonti degne o dichiarare esausti
+- Data: 2026-12-12
+- Fonti cablate: UD ISDT aux (508 lemmi→avere/essere); UD noun frames (4610); Morph varianti allomorfi; AUX: morph_map
+- Onesta negativa: infinitive_complement False se T-PAS senza "inf"; allomorph False se Morph senza varianti; agreement N/A se underspec
+- EXHAUSTED (voce 048): order_constraints; modifier_slots ADJ (LexIt web-only)
+- Misura: cane/cercare/andare/essere/mangiare UNKNOWN=1 (solo order+nota exhausted); blu UNKNOWN=2 (order+modifier, note exhausted)
+- Test: 15 PASS (ud_aux_noun + flex + fase3 + enrich)
+- Decisione: goal chiuso per criterio B sui residui + A su porte cablate; fase 4 ancora dopo collaudo GUI
+
+## Voce 053-FLEX-MORPHUD-SEVERI
+- Problema: AGENTS — niente soluzioni superficiali; tappo concreto
+- Data: 2026-12-12
+- Autocritica: ritirato proxy `unimorph_forms_n` su inflection_class
+- Fonti: Flex It MIT (71954); morph-it-ud CC-BY-SA TSV only (482324); NO ISDT NC
+- Impl: lmp_load_flex_ud.py; lmp_enrich_lexextra.py; test_lmp_flex_morphud
+- Misura: cane UNKNOWN≤3; inflection_class=e_i; blu invariance morphud
+- Test: 11 PASS (flex+fase3+enrich)
+
+## Voce 052-VETRINA-FONTI-PRIMA
+- Problema: ordine corretto = riempire caselle con fonti reali prima del cablaggio Mix
+- Data: 2026-12-12
+- Decisione autore: enrich/fonti → poi fase 4
+- Fix: semantic_traits; UniMorph lemma+NFIN; paradigma proxy; T-PAS prep/ruoli; DEFERRED promuovibile; riflessivo Morph
+- Misura: cercare UNKNOWN ~21→~8 (poi ~6 con riflessivo/clitici)
+- Artefatto: 15_ADDENDUM_FONTI_PER_OGNI_BUCO.md
+- Next: morph-it-ud, Flex It (STOP conferma coda)
+
+## Voce 051-AUDIT-UNKNOWN-WIRING-MIX
+- Problema: UNKNOWN inaccettabili; dubbio se porte = oggetti di match
+- Data: 2026-12-12
+- Metodi: subagenti explore + grep Mix/Spezza + profile_form cane/cercare/mangiare
+- EVIDENZA: G2 riempie scheda in parte; Mix/Spezza **zero** import LMP; unifier lab non cablato
+- UNKNOWN cane = 9 onesti (+ semantic_traits gate); T-PAS VALIDATED in scheda ma inutilizzato da Mix
+- Decisione: addendum 14; STOP autore fase 4 vs fix enrich
+- Artefatto: Piani/05…/14_ADDENDUM_AUDIT_UNKNOWN_E_WIRING.md
+
+## Voce 050-FORME-TRONCHE-RASTRELLO
+- Problema: forme «non finite» tipo *abbondan* nel lessico; non usarle nel libro
+- Data: 2026-12-12
+- Fonti: Treccani (troncamento/apocope); Morph-it PDF (truncated verbs *portar*); evidenza locale `abbondan` = VER:ind+pres+3+p stesso tag di *abbondano*
+- Metodo: candidato se forma finisce senza vocale (≥4 lettere) ed esiste forma+vocale a/e/i/o/u con **stesso lemma**
+- Decisione: filtro `morph_truncated` default ON (Rumore → Troncamenti); schema 2.5.1; auto-ON default nuovi
+- Implementazione: `rastrello_morph.forms_truncated`; RASTRELLO_FILTERS; prefs seen_filters
+- Test: test_rastrello_tree_v2 (+ suite) 12 PASS; ~40k candidati; film/sport esclusi
+- Limiti: non cattura tronchi multi-lettera senza +vocale (es. gran↔grande); apostrofi già fuori
+
+## Voce 049-UNKNOWN-POLISH + OPZIONE B
+- Problema: moltitudine UNKNOWN spurii in schede; priorità autore prima del cablaggio Mix
+- Data: 2026-12-12
+- Fonti: audit `cane`; Morph-it; UniMorph; T-PAS; addendum B (GF/ACE/OpenCCG)
+- EVIDENZA: UNKNOWN = anagrafe vuota + porte verbali su nomi + DEFERRED contati male + enrich incompleto
+- Decisione: `lmp_sheet_polish` (N/A, DEFERRED, anagrafe) + `lmp_enrich_derive`; B-lite documentata in addendum 13; fase 4 dopo 3c
+- Implementazione: polish/enrich/morph_map ADJ; GUI contatori; checklist cita 13
+- Test: test_lmp_profile_fase3 + test_lmp_enrich_g2 **8 PASS**; cane UNKNOWN ~53→9
+- Limiti: 9 gap cane restano onesti (paradigma, agreement, …) senza inventare
+
 ## Voce 047-G2-ACQUIRE-INTEGRATE — Acquisizione + indice + scheda
 - Problema: autore vuole tutte le fonti per rete libro (uso interno, non rivendita lessici)
 - Data: 2026-12-12
@@ -391,3 +448,23 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Decisione: **STOP autore** su quale pacchetto acquisire per G2 (vedi chat)
 - Implementazione: nessuna in questa voce (solo ricerca)
 - Limiti: LexIt non è dump; CompL-it/T-PAS NC non in libro commerciale senza autorizzazione
+
+## Voce 048-ORDER-MODSLOTS-EXHAUST — Porte dure order + modifier_slots ADJ
+- Problema: dopo wiring, restano UNKNOWN `syntax.order_constraints` e `syntax.modifier_slots` su ADJ (es. blu)
+- Data: 2026-12-12
+- Ambito ricerca: academic + GitHub + CLARIN/ILC + HuggingFace + Zenodo + ACL + UD licenses
+- Gia' esausti (premesse task): Flex It, Morph-it-UD, UD ISDT aux+noun frames, T-PAS Sketch, Morph-it tags, Vallex-style, UD ISDT
+- EVIDENZA chiave: LexIt (Lenci et al. LREC 2012 / L12-1356) ha profili SCF anche per **aggettivi**, con slot `pred` e posizione testa nominale pre/post rispetto all'ADJ — scientificamente adatto a **entrambe** le porte; accesso solo **web interface**, zero dump bulk (paper: "freely available through a web interface"; endpoint storico/attuale senza export scaricabile)
+- Near-miss GF RGL `prefA` in `LexiconIta.gf` (LGPL/BSD): lemma→anteposto per ~10 lemmi campione RGL; **non** blu; non lessico di copertura
+- Near-miss UD free-license (MarkIT CC BY 4.0; PUD/TWITTIRO/Valico BY-SA): si possono contare amod ante/post, ma **non** e' un lessico lemma→vincoli; estrazione fai-da-te = proxy; blu quasi assente (MarkIT n=1)
+- FAIL CombiNet (amsacta 6506): CC BY-NC 4.0 + MWE validate, non order/slots ADJ
+- FAIL DICI-A (dici-a.it / dictionary.dici-a.it): collocazioni L2, solo sito, nessun dump
+- FAIL CompL-it (GitHub klab-ilc-cnr): morph+sense OntoLex; README dichiara assenza layer sintattico; NC
+- FAIL BLiMP-IT (HF NeTSlab, CC BY-SA 4.0): minimal pairs, nessun fenomeno adjective order
+- FAIL Wiktionary/Kaikki: nessuna categoria `Italian prenominal adjectives`; blu senza note di posizione strutturate
+- FAIL ItalianFrameNet Tonelli (dhfbk): frasi gold FrameNet, non indice lemma→ordine
+- FAIL deriving-italian-adjectives: cluster semantici, non posizione
+- FAIL PAROLE-SIMPLE-CLIPS: sintassi teoricamente pertinente; accesso/licenza non dump libero pipeline
+- FAIL T-PAS: solo verbi
+- Verdetto: **EXHAUSTED** — nessuna nuova fonte FREE + lemma-indicizzata + scaricabile a qualita' VALIDATED_SOURCE per le due porte
+- Decisione: non inventare regole; tenere UNKNOWN / note `sources_exhausted_*`; LexIt resta gap documentato (contatto autori / autorizzazione export)

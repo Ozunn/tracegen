@@ -5,9 +5,11 @@ Stati: `TODO` · `IN_STUDIO` · `STOP_DECISIONALE` · `IN_CORSO` · `FATTO` · `
 
 Metodologia: [`Evergreen/METODOLOGIA_FASE_PER_FASE.md`](../../Evergreen/METODOLOGIA_FASE_PER_FASE.md)  
 Densità: [`Evergreen/PRODUCT_TARGET_BOOK_SCALE.md`](../../Evergreen/PRODUCT_TARGET_BOOK_SCALE.md) v1.1 (~300)  
-Cascata rastrello: [`Evergreen/RASTRELLO_CASCADE_CONTRACT.md`](../../Evergreen/RASTRELLO_CASCADE_CONTRACT.md)
+Cascata rastrello: [`Evergreen/RASTRELLO_CASCADE_CONTRACT.md`](../../Evergreen/RASTRELLO_CASCADE_CONTRACT.md)  
+**Opzione B (unificazione Spezza/Mix):** [`13_ADDENDUM_OPZIONE_B_UNIFICAZIONE.md`](13_ADDENDUM_OPZIONE_B_UNIFICAZIONE.md) — ricerca conclusa.  
+**Audit UNKNOWN + wiring:** [`14_ADDENDUM_AUDIT_UNKNOWN_E_WIRING.md`](14_ADDENDUM_AUDIT_UNKNOWN_E_WIRING.md) — **prove:** schede ≠ motore Mix.
 
-Ultimo aggiornamento: **2026-12-12** (Schede LMP: canvas lista restanti + anteprima dx; BL-filtri rimandata a fine).
+Ultimo aggiornamento: **2026-12-12** (vetrina 3c*; fix GUI lista/hover/prefs; guide Impostazioni; **fase 4 aperta**).
 
 ---
 
@@ -16,12 +18,14 @@ Ultimo aggiornamento: **2026-12-12** (Schede LMP: canvas lista restanti + antepr
 | # | Fase | Stato | Note / evidenza |
 |---|---|---|---|
 | 0 | Consapevolezza + densità/metodo/STOP | **FATTO** | Evergreen + AGENTS 11c–11f |
-| 1 | Setaccio / Rastrello + **cascata viste** | **FATTO** | albero v2+test; collaudo GUI autore OK |
+| 1 | Setaccio / Rastrello + **cascata viste** | **FATTO**+ | + filtro `morph_truncated` (troncamenti) default ON; v2.5.1 |
 | 2 | Nucleo porte LMP | **FATTO** | `LMP_DOORS_CORE.json` + GUI tab Porte |
 | 2b | G2 fonti oltre Morph | **FATTO*** | T-PAS completo OK; CompL GitHub OK; LexIt → proxy UD; *glosse CompL euristiche |
 | 3 | Schede LMP + UI tab | **FATTO** | canvas: elenco restanti sx + scheda dx; fonti G2 |
 | 3b | BL = scorciatoia filtri attivi | **RIMANDATO_FINE** | decisione autore: dopo fasi importanti; non blocca rete |
-| 4 | Cascata Spezza/Mix (rete porte) | **IN_STUDIO** | prossima: porte LMP in Spezza/Mix |
+| 3c | Vetrina: fill+fonti (ogni buco) | **FATTO*** | *residui UNKNOWN solo order (+modifier ADJ); note `sources_exhausted_*`; LexIt no dump |
+| 3d | Audit wiring schede↔Mix | **FATTO** | addendum 14: Mix non legge porte (ok: viene **dopo** vetrina) |
+| 4 | Cascata Spezza/Mix (rete porte / opz. B) | **IN_CORSO** | B-lite strato 1–2: attacco porte LMP a token/pool (addendum 13) |
 | 5 | Qualità (temi/senso) | **TODO** | |
 | 6 | Prova pipeline → 100×~300 | **TODO** | |
 | 7 | Più sorgenti se 6 incoraggia | **TODO** | |
@@ -36,6 +40,7 @@ Ultimo aggiornamento: **2026-12-12** (Schede LMP: canvas lista restanti + antepr
 2. [x] Motori Morph/categorie/INT/trattini/oscenità/valutativi/impr≠impf  
 2b. [x] GUI albero + ricerca con suggerimenti + lettere A–Z  
 2c. [x] Default: oscenità ON; vezz/disp ON; imperativo ON; imperfetto ON; gerundio/cong/cond OFF  
+2d. [x] **Forme tronche / incomplete** (`morph_truncated`): troncamento Morph (*abbondan*↔*abbondano*); default **ON**; ~40k candidati; test PASS  
 
 3. [x] Contratto cascata black/white documentato  
 4. [x] Layout Rastrello a tutta area + contatori forme/BL/frasi/alias  
@@ -62,12 +67,53 @@ Ultimo aggiornamento: **2026-12-12** (Schede LMP: canvas lista restanti + antepr
 
 ### Non in questa fase (corretto altrove)
 - Giudizio artistico / temi → Qualità (fase 5)  
-- Rete porte in Spezza/Mix → fase 4  
+- Rete porte in Spezza/Mix → fase 4 (addendum B)  
 - 173 campi tutti VALIDATED → gate G2–G4 LMP, non day-1  
 - BL come scorciatoia filtri attivi → **fine checklist** (3b RIMANDATO_FINE)  
 
 ### Log decisione BL (2026-12-12)
 Autore: la BL **deve** mostrare i tipi blacklistati / filtri attivi come scorciatoia del Rastrello, ma è **opzionale** e va fatta **alla fine di tutto**. Ora contano le cose importanti (rete Spezza/Mix).
+
+---
+
+## Fase 3c — Riduzione UNKNOWN (priorità corrente)
+
+### Cause certe (audit `cane`)
+- Anagrafe (`language`, `form_id`, `lexeme_ids`, …) lasciata UNKNOWN pur essendo letterale  
+- Porte **verbali** su nomi lasciate UNKNOWN invece di **NOT_APPLICABLE**  
+- Porte **DOOR_DEFERRED** contate come UNKNOWN (buco falso)  
+- Enrich incompleto: UniMorph/T-PAS non propagati su porte morphology/sintassi derivate  
+
+### Fatto codice (evidenza test)
+1. [x] `lmp_sheet_polish.py` — anagrafe + N/A per UPOS + stato DEFERRED  
+2. [x] `lmp_enrich_derive.py` — tratti UniMorph + transitività/valenza da T-PAS  
+3. [x] `morph_map` ADJ gender/number/degree  
+4. [x] GUI contatori: noti / N/A / differite / UNKNOWN  
+5. [x] Test: `test_lmp_profile_fase3` + `test_lmp_enrich_g2` **8 PASS**  
+6. [x] Misura `cane`: UNKNOWN ~53 → **9** (resto = gap onesti senza fonte)  
+
+### Residui UNKNOWN onesti (EXHAUSTED 2026-12-12)
+1. [x] Flex It + morph-it-ud + UD aux/noun + allomorfi Morph — **cablati** (test 15 PASS)  
+2. [x] `order_constraints` — **EXHAUSTED** (LexIt web-only; ledger 048)  
+3. [x] `modifier_slots` ADJ — **EXHAUSTED** (stesso)  
+4. [x] Fix GUI collaudo: lista clitici, pagine Schede, hover porte, prefs sidecar, guide Impostazioni+DEFERRED  
+5. [ ] Collaudo autore esplicito *cane* / *blu* / *cercare* in Schede (conferma verbale)  
+
+Misura runtime: *cane* UNKNOWN=1; *blu*=2; verbi campione UNKNOWN=1 (solo order + nota).
+
+---
+
+## Fase 4 — Spezza/Mix (IN_CORSO)
+
+Riferimento: [`13_ADDENDUM_OPZIONE_B_UNIFICAZIONE.md`](13_ADDENDUM_OPZIONE_B_UNIFICAZIONE.md)  
+B-lite a strati: blacklist → morph_lock → unifier OBSERVED/VALIDATED → valenza T-PAS → GF opzionale.  
+**Non** ACE/ERG in runtime Windows.
+
+### Pacchetto ora (strato 1–2)
+1. [ ] Attaccare riepilogo porte LMP (OBSERVED/VALIDATED) ai token Spezza  
+2. [ ] Filtrare pool Mix: UNKNOWN non conta come PASS sulle porte dure  
+3. [ ] Prove unitarie + osservabile in GUI Spezza/Mix  
+4. [ ] Unifier lab → modulo Studio (dopo 1–2)
 
 ---
 
@@ -89,7 +135,26 @@ Autore: la BL **deve** mostrare i tipi blacklistati / filtri attivi come scorcia
 | 2026-12-12 | G2 | Usare tutte le fonti (anche NC) per rete libro interna | **Sì** | AUTHOR_USE_MANDATE_20261212 |
 | 2026-12-12 | 3 | Schede = lista restanti + anteprima dx | **Sì** | chat |
 | 2026-12-12 | 3b | BL scorciatoia filtri attivi | **Fine di tutto** | chat |
+| 2026-12-12 | B | Studio unificazione Spezza/Mix | Addendum 13; B-lite; **prima UNKNOWN** | chat / 13_ADDENDUM |
+| 2026-12-12 | 1 | Escludere forme «non finite» tipo abbondan | **Sì** — filtro tronchi ON | chat / morph_truncated |
+| 2026-12-12 | 3d | Porte scheda usate da Mix? | **NO** (prove codice) — serve fase 4 | chat / 14_ADDENDUM |
+
+## Decisione autore (2026-12-12)
+
+**Vetrina e fonti prima → fase 4 dopo.**  
+Piano porta→fonte: [`15_ADDENDUM_FONTI_PER_OGNI_BUCO.md`](15_ADDENDUM_FONTI_PER_OGNI_BUCO.md).
+
+### Fatto (fonti reali)
+
+Flex It + morph-it-ud + **UD aux** + **UD noun modifiers** + allomorfi Morph. Proxy superficiale ritirato.
+
+### Residui (esausti, non inventati)
+
+`syntax.order_constraints` e `syntax.modifier_slots` (ADJ): LexIt avrebbe i dati ma **non c'e dump**. Note in scheda: `sources_exhausted_*`.
+
+**Collaudo GUI:** Schede LMP su *cane* / *blu* / *cercare* (ancora da fare dall'autore).
 
 ## In parole semplici
 
-In Schede LMP vedi a sinistra le parole ancora usabili e a destra la scheda quando clicchi. La Blacklist come scorciatoia dei filtri del Rastrello la faremo alla fine. Ora tocca far usare queste porte a Spezza e Mix.
+Abbiamo riempito quasi tutte le caselle con dizionari veri. Restano vuote solo quelle per cui non esiste un file scaricabile serio (ordine delle parole e pezzi dell'aggettivo): non le abbiamo inventate.
+

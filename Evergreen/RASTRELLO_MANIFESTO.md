@@ -45,7 +45,7 @@ Rami principali: Rumore e grafia · Nomi e prestiti · Registro e decoro · Form
 
 ## Default oracolo (spunte day-1)
 
-**ON (escludono):** rumore strutturale; nomi propri; anglicismi; **oscenità**; **vezzeggiativi/dispregiativi**; interiezioni; **imperativo**; **imperfetto** (restano presente / passato / futuro).  
+**ON (escludono):** rumore strutturale; **forme tronche / incomplete** (troncamento: *abbondan*, *mangiar*…); nomi propri; anglicismi; **oscenità**; **vezzeggiativi/dispregiativi**; interiezioni; **imperativo**; **imperfetto** (restano presente / passato / futuro).  
 
 **OFF (disponibili):** gerundio, congiuntivo, condizionale, infinito, participio, clitici; comparativo/superlativo.  
 
