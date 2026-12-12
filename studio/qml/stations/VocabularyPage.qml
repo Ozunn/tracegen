@@ -166,6 +166,8 @@ Item {
         page.mainTab = 2
         Qt.callLater(function () {
             profilesPanel.searchField.text = form || ""
+            profilesPanel.offset = 0
+            profilesPanel.refreshList()
             profilesPanel.loadForm(form || "")
         })
     }
@@ -174,6 +176,8 @@ Item {
         loadPoolCounters()
         page.offset = 0
         refreshListOnly()
+        if (profilesPanel)
+            profilesPanel.refreshList()
     }
     Keys.onPressed: (event) => {
         if (page.mainTab !== 0) return
@@ -217,7 +221,7 @@ Item {
                 tone: "accent"
             }
             StatusChip {
-                visible: page.mainTab === 2
+                visible: page.mainTab === 3
                 label: "Rastrello"
                 tone: "accent"
             }
@@ -228,7 +232,7 @@ Item {
                 tone: "accent"
             }
             StatusChip {
-                visible: page.mainTab === 0 || page.mainTab === 2
+                visible: page.mainTab === 0 || page.mainTab === 3
                 label: "Escluse " + page.blackN
                 tip: "Forme in blacklist"
                 tone: page.blackN ? "fail" : "neutral"
@@ -238,7 +242,14 @@ Item {
                 onClicked: {
                     if (page.mainTab === 0) refresh()
                     else if (page.mainTab === 1) doorsPanel.refreshDoors()
-                    else if (page.mainTab === 2) { /* schede */ }
+                    else if (page.mainTab === 2) {
+                        profilesPanel.refreshList()
+                        if (profilesPanel.selected >= 0
+                            && profilesPanel.rows[profilesPanel.selected])
+                            profilesPanel.loadForm(
+                                profilesPanel.rows[profilesPanel.selected].form
+                            )
+                    }
                     else rastrelloPanel.loadFilters()
                 }
             }
@@ -250,6 +261,7 @@ Item {
             onCurrentIndexChanged: {
                 page.mainTab = currentIndex
                 if (currentIndex === 1) doorsPanel.refreshDoors()
+                if (currentIndex === 2) profilesPanel.refreshList()
                 if (currentIndex === 3) rastrelloPanel.loadFilters()
             }
             TabButton { text: "Elenco parole" }

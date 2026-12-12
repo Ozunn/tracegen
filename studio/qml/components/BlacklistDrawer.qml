@@ -82,6 +82,13 @@ Item {
                 Layout.fillWidth: true
                 font.pixelSize: 11
             }
+            Text {
+                text: "Qui NON vedi i filtri del Rastrello (albero Morph). Quelli stanno nella tab «Rastrello». Qui solo 8 gruppi grossi + conteggio escluse."
+                color: Theme.accent
+                wrapMode: Text.WordWrap
+                Layout.fillWidth: true
+                font.pixelSize: 11
+            }
             StatusChip { label: root.blackN + " escluse"; tone: root.blackN ? "fail" : "neutral" }
             ScrollView {
                 Layout.fillWidth: true
@@ -127,9 +134,17 @@ Item {
                 }
             }
             IconButton {
-                iconName: "shield-ban"; tip: "Seed rumore"
+                iconName: "shield-ban"
+                tip: "Apri e esegui Rastrello (filtri manifesto)"
                 Layout.fillWidth: true
                 onClicked: root.seedRequested()
+            }
+            Text {
+                text: "Icone grigie = pulsanti azione (escludi / riammetti), non «filtro acceso». Filtri manifesto = tab Rastrello."
+                color: Theme.textDim
+                wrapMode: Text.WordWrap
+                Layout.fillWidth: true
+                font.pixelSize: 10
             }
             IconButton {
                 iconName: "trash-2"; tip: "Svuota blacklist"; danger: true

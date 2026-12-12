@@ -7,7 +7,7 @@ Metodologia: [`Evergreen/METODOLOGIA_FASE_PER_FASE.md`](../../Evergreen/METODOLO
 Densità: [`Evergreen/PRODUCT_TARGET_BOOK_SCALE.md`](../../Evergreen/PRODUCT_TARGET_BOOK_SCALE.md) v1.1 (~300)  
 Cascata rastrello: [`Evergreen/RASTRELLO_CASCADE_CONTRACT.md`](../../Evergreen/RASTRELLO_CASCADE_CONTRACT.md)
 
-Ultimo aggiornamento: **2026-12-12** (G2 fonti: WordNet/UniMorph/Wiki/T-PAS in scheda; mandato autore interno).
+Ultimo aggiornamento: **2026-12-12** (Schede LMP: canvas lista restanti + anteprima dx; BL-filtri rimandata a fine).
 
 ---
 
@@ -19,8 +19,9 @@ Ultimo aggiornamento: **2026-12-12** (G2 fonti: WordNet/UniMorph/Wiki/T-PAS in s
 | 1 | Setaccio / Rastrello + **cascata viste** | **FATTO** | albero v2+test; collaudo GUI autore OK |
 | 2 | Nucleo porte LMP | **FATTO** | `LMP_DOORS_CORE.json` + GUI tab Porte |
 | 2b | G2 fonti oltre Morph | **FATTO*** | T-PAS completo OK; CompL GitHub OK; LexIt → proxy UD; *glosse CompL euristiche |
-| 3 | Schede LMP + UI tab | **FATTO** | + VALIDATED_SOURCE da fonti; `test_lmp_enrich_g2` 3 PASS |
-| 4 | Cascata Spezza/Mix (rete porte) | **TODO** | blacklist già vincola Mix; raffinare con porte |
+| 3 | Schede LMP + UI tab | **FATTO** | canvas: elenco restanti sx + scheda dx; fonti G2 |
+| 3b | BL = scorciatoia filtri attivi | **RIMANDATO_FINE** | decisione autore: dopo fasi importanti; non blocca rete |
+| 4 | Cascata Spezza/Mix (rete porte) | **IN_STUDIO** | prossima: porte LMP in Spezza/Mix |
 | 5 | Qualità (temi/senso) | **TODO** | |
 | 6 | Prova pipeline → 100×~300 | **TODO** | |
 | 7 | Più sorgenti se 6 incoraggia | **TODO** | |
@@ -54,6 +55,7 @@ Ultimo aggiornamento: **2026-12-12** (G2 fonti: WordNet/UniMorph/Wiki/T-PAS in s
 2. [x] Scheda da `LMP_DOORS_CORE` (ANAGRAFE + porte hard/deferred), non inventata  
 3. [x] Hover/dettaglio elenco: `lmp_doors` + `meaning_it`  
 4. [x] Tab **Schede LMP** (`VocabProfilesPanel`) + bottone «Scheda LMP» dall’elenco  
+4b. [x] Canvas: stessa lista Vocabolario ma **solo restanti**; click → anteprima scheda a destra  
 5. [x] Bridge `profileLmpForm` → `bridge_ops.profile_lmp_form`  
 6. [x] Prove: `test_lmp_profile_fase3` **4 PASS** (2026-12-12)  
 7. [x] Stile LexO/VocBench: una scheda, porte leggibili; niente LLM  
@@ -62,6 +64,10 @@ Ultimo aggiornamento: **2026-12-12** (G2 fonti: WordNet/UniMorph/Wiki/T-PAS in s
 - Giudizio artistico / temi → Qualità (fase 5)  
 - Rete porte in Spezza/Mix → fase 4  
 - 173 campi tutti VALIDATED → gate G2–G4 LMP, non day-1  
+- BL come scorciatoia filtri attivi → **fine checklist** (3b RIMANDATO_FINE)  
+
+### Log decisione BL (2026-12-12)
+Autore: la BL **deve** mostrare i tipi blacklistati / filtri attivi come scorciatoia del Rastrello, ma è **opzionale** e va fatta **alla fine di tutto**. Ora contano le cose importanti (rete Spezza/Mix).
 
 ---
 
@@ -81,7 +87,9 @@ Ultimo aggiornamento: **2026-12-12** (G2 fonti: WordNet/UniMorph/Wiki/T-PAS in s
 | 2026-12-12 | 1 | Collaudo GUI cascata | **OK** → apri fase 3 | chat |
 | 2026-12-12 | 3 | Schede LMP day-1 Morph + UNKNOWN onesto | **Sì** (LexO-like) | chat / RESEARCH_LEDGER 045 |
 | 2026-12-12 | G2 | Usare tutte le fonti (anche NC) per rete libro interna | **Sì** | AUTHOR_USE_MANDATE_20261212 |
+| 2026-12-12 | 3 | Schede = lista restanti + anteprima dx | **Sì** | chat |
+| 2026-12-12 | 3b | BL scorciatoia filtri attivi | **Fine di tutto** | chat |
 
 ## In parole semplici
 
-Oltre a Morph, Tracegen ora pesca anche WordNet, UniMorph, Wikizionario e i pattern T-PAS già scaricati: li vedi nella scheda parola. Alcune fonti (form FBK, CompL-it, LexIt) ancora non si possono prendere da soli. Non inventiamo nulla; segniamo sempre da dove viene.
+In Schede LMP vedi a sinistra le parole ancora usabili e a destra la scheda quando clicchi. La Blacklist come scorciatoia dei filtri del Rastrello la faremo alla fine. Ora tocca far usare queste porte a Spezza e Mix.
