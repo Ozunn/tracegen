@@ -1,21 +1,35 @@
 # Stato acquisizione fonti LMP (2026-12-12)
 
 Mandato: [`../AUTHOR_USE_MANDATE_20261212.md`](../AUTHOR_USE_MANDATE_20261212.md)  
-Indice: `lmp_sources.sqlite` (generato da `python -m studio.services.lmp_build_index`)
+Indice: `lmp_sources.sqlite` ← `python -m studio.services.lmp_build_index`
 
-| Fonte | Stato locale | Licenza dichiarata | In scheda LMP |
-|---|---|---|---|
-| Morph-it | già in lab | CC BY-SA / LGPL | OBSERVED |
-| MultiWordNet (OMW) | `omw/wn-data-ita-mwn.tab` | CC BY 3.0 | `semantics.synset_ids` |
-| ItalWordNet (OMW) | `omw/wn-data-ita-iwn.tab` | ODC-BY | stesso |
-| UniMorph IT | `unimorph/ita` | CC BY-SA 3.0 | `morphology.unimorph_feats` |
-| Wikizionario (Kaikki) | `wiktionary/it-extract.jsonl.gz` | CC BY-SA 4.0 | `semantics.definition_ref` |
-| T-PAS (Sketch Engine zip) | `tpas/tpas_secure.zip` → 1165 verbi | LICENSE_UNKNOWN + mandato | `syntax.argument_slots` |
-| T-PAS FBK form ufficiale | **serve tuo form** su tpas.fbk.eu/download | CC BY 3.0 (pagina) | quando consegni ZIP |
-| LexIt | solo sito web | export non disponibile | BLOCKED_EXPORT |
-| CompL-it | URL CLARIN 404 / login | CC BY-NC-SA | BLOCKED_EXPORT |
-| UD Italian-ISDT train | `ud/it_isdt-ud-train.conllu` (~18 MB) | CC BY-NC-SA 3.0 tipica | file locale; adapter stats **prossima passata** |
-| wordfreq | già soft in Vocabolario | Apache + CC BY-SA dati | soft |
+## Risposte chiare ai 3 pezzi
+
+### 1) T-PAS — «copia di lavoro» vs «via ufficiale»
+- **Già usiamo il pacchetto intero** (1165 verbi) preso in precedenza via Sketch Engine.
+- «Via ufficiale» = solo il form sul sito FBK. **Non serve** se tu confermi (come ora) che l’acquisizione precedente vale come permesso.
+- Stato aggiornato: `AUTHOR_CONFIRMED_PRIOR_ACQUISITION`. Niente blocco.
+
+### 2) LexIt — senza quale file?
+- LexIt **non pubblica alcun file** da scaricare: esiste solo il sito web.
+- **Come si risolve:** costruiamo un **sostituto** dagli stessi tipi di informazione (frasi annotate UD Italian-ISDT): frame verbo → soggetto/oggetto/…  
+  Tabella `ud_verb_frame` (~1948 frame). Non è il marchio LexIt; fa lo stesso mestiere per la rete.
+
+### 3) CompL-it — altro modo
+- CLARIN web dava pagina HTML (non il file).
+- **Preso da GitHub release ufficiale** CNR:  
+  `CompL-it/releases/v1.0/CompL-it-2024.02.22.ttl.gz` (~24 MB)  
+  → ~593 834 forme/lemmi indicizzati + glosse.
+
+## Tabella
+
+| Fonte | Stato | In scheda |
+|---|---|---|
+| T-PAS zip completo | **IN USO** (permesso autore) | slot argomentali |
+| LexIt ufficiale | nessun dump | — |
+| Proxy LexIt (UD) | **IN USO** | slot se manca T-PAS |
+| CompL-it GitHub v1.0 | **IN USO** | glosse / tratti |
+| OMW / UniMorph / Wiki / Morph | **IN USO** | come prima |
 
 ## Comandi
 ```text
@@ -24,6 +38,4 @@ python -m unittest studio.tests.test_lmp_enrich_g2 -v
 ```
 
 ## In parole semplici
-Abbiamo scaricato e collegato le fonti che si possono prendere da soli.
-T-PAS ufficiale FBK e CompL-it/LexIt richiedono ancora un passaggio tuo o non hanno dump.
-La scheda parola in Tracegen ora mostra anche queste fonti quando ci sono.
+T-PAS c’era già e lo usiamo. LexIt non manda file: lo sostituiamo con i dati UD. CompL-it l’abbiamo preso da GitHub invece che dal sito che non apriva.

@@ -66,6 +66,15 @@ def enrich_snapshot(snap: dict[str, Any]) -> dict[str, Any]:
         "wiki_glosses": [],
         "unimorph_feats": [],
         "tpas_patterns": [],
+        "complit_glosses": [],
+        "complit_known": [],
+        "ud_frames": [],
+    }
+    tables = {
+        r[0]
+        for r in con.execute(
+            "SELECT name FROM sqlite_master WHERE type='table'"
+        )
     }
 
     for k in keys:
@@ -99,6 +108,26 @@ def enrich_snapshot(snap: dict[str, Any]) -> dict[str, Any]:
                     "patterns": pats[:12],
                 }
             )
+        if "complit_lemma" in tables:
+            row = con.execute(
+                "SELECT 1 FROM complit_lemma WHERE lemma=? LIMIT 1", (k,)
+            ).fetchone()
+            if row:
+                hits["complit_known"].append(k)
+        if "complit_def" in tables:
+            for row in con.execute(
+                "SELECT gloss FROM complit_def WHERE lemma=? LIMIT 6", (k,)
+            ):
+                hits["complit_glosses"].append({"lemma": k, "gloss": row["gloss"]})
+        if "ud_verb_frame" in tables:
+            for row in con.execute(
+                "SELECT frame, count FROM ud_verb_frame WHERE lemma=? "
+                "ORDER BY count DESC LIMIT 8",
+                (k,),
+            ):
+                hits["ud_frames"].append(
+                    {"lemma": k, "frame": row["frame"], "count": row["count"]}
+                )
 
     doors = list(snap.get("doors") or [])
     by = {d["field_id"]: d for d in doors}
@@ -151,6 +180,33 @@ def enrich_snapshot(snap: dict[str, Any]) -> dict[str, Any]:
             "Kaikki it-extract (glosse IT)",
             meaning_it="Definizione italiana con provenienza",
         )
+    elif hits["complit_glosses"]:
+        glosses = [x["gloss"] for x in hits["complit_glosses"][:5]]
+        _set(
+            "semantics.definition_ref",
+            glosses,
+            "complit_v1",
+            "CompL-it glosse (GitHub v1.0)",
+            meaning_it="Definizione italiana con provenienza",
+        )
+
+    if hits["complit_glosses"] and hits["wiki_glosses"]:
+        _set(
+            "semantics.semantic_traits",
+            [x["gloss"] for x in hits["complit_glosses"][:5]],
+            "complit_v1",
+            "CompL-it (oltre Wiki)",
+            meaning_it="Tratti / glosse CompL-it",
+        )
+    if hits["complit_known"]:
+        _set(
+            "identity.complit_attested",
+            True,
+            "complit_v1",
+            "Forma presente in CompL-it (~594k)",
+            meaning_it="Attestata in CompL-it",
+            door_class="ANAGRAFE",
+        )
 
     if hits["unimorph_feats"]:
         feats = sorted({x["feats"] for x in hits["unimorph_feats"]})[:12]
@@ -188,7 +244,7 @@ def enrich_snapshot(snap: dict[str, Any]) -> dict[str, Any]:
             "syntax.argument_slots",
             patterns[:10],
             "tpas_sketch",
-            "T-PAS patterns (archivio locale; LICENSE_UNKNOWN+mandato)",
+            "T-PAS completo (permesso autore; 1165 verbi)",
         )
         for alt in (
             "syntax.valency_patterns",
@@ -197,6 +253,14 @@ def enrich_snapshot(snap: dict[str, Any]) -> dict[str, Any]:
         ):
             if alt in by:
                 _set(alt, patterns[:10], "tpas_sketch", "T-PAS")
+    elif hits["ud_frames"]:
+        frames = [f"{x['frame']} (n={x['count']})" for x in hits["ud_frames"][:8]]
+        _set(
+            "syntax.argument_slots",
+            frames,
+            "ud_isdt_lexit_proxy",
+            "Proxy LexIt da UD ISDT (LexIt ufficiale non ha dump)",
+        )
 
     observed_n = sum(
         1
@@ -215,6 +279,8 @@ def enrich_snapshot(snap: dict[str, Any]) -> dict[str, Any]:
             "wiki_n": len(hits["wiki_glosses"]),
             "unimorph_n": len(hits["unimorph_feats"]),
             "tpas_n": len(hits["tpas_patterns"]),
+            "complit_n": len(hits["complit_known"]) + len(hits["complit_glosses"]),
+            "ud_lexit_n": len(hits["ud_frames"]),
         },
         "mandate": "AUTHOR_USE_MANDATE_20261212",
     }

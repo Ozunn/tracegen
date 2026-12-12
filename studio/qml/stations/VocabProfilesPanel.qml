@@ -86,6 +86,8 @@ Item {
                        + " · Wiki " + (h.wiki_n || 0)
                        + " · UniMorph " + (h.unimorph_n || 0)
                        + " · T-PAS " + (h.tpas_n || 0)
+                       + " · CompL " + (h.complit_n || 0)
+                       + " · UD/LexIt " + (h.ud_lexit_n || 0)
                        + " (uso interno autore)"
             }
             color: Theme.textDim

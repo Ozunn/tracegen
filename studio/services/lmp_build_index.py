@@ -249,17 +249,19 @@ def _load_tpas(con: sqlite3.Connection, zip_path: Path) -> int:
         "INSERT OR REPLACE INTO source_meta VALUES(?,?,?,?,?,?)",
         (
             "tpas_sketch",
-            "LICENSE_UNKNOWN+AUTHOR_MANDATE_INTERNAL",
+            "AUTHOR_CONFIRMED_PRIOR_ACQUISITION",
             str(zip_path),
             _sha(zip_path),
             n,
-            "Sketch Engine archive; mandato autore 2026-12-12",
+            "ZIP completo in uso (1165 verbi); permesso autore 2026-12-12",
         ),
     )
     return n
 
 
 def build() -> dict[str, Any]:
+    from studio.services import lmp_load_extra as EXT
+
     con = _connect()
     try:
         _schema(con)
@@ -275,6 +277,12 @@ def build() -> dict[str, Any]:
                 con, ACQ / "wiktionary" / "it-extract.jsonl.gz"
             ),
             "tpas": _load_tpas(con, ACQ / "tpas" / "tpas_secure.zip"),
+            "complit": EXT.load_complit(
+                con, ACQ / "complit" / "CompL-it-2024.02.22.ttl.gz"
+            ),
+            "ud_lexit_proxy": EXT.load_ud_lexit_proxy(
+                con, ACQ / "ud" / "it_isdt-ud-train.conllu"
+            ),
         }
         con.commit()
     finally:
@@ -284,6 +292,10 @@ def build() -> dict[str, Any]:
         "db": str(DB),
         "stats": stats,
         "mandate": "AUTHOR_USE_MANDATE_20261212",
+        "tpas_note": (
+            "Archivio completo gia in uso (1165 verbi). "
+            "Autore: acquisizione precedente = permesso confermato."
+        ),
     }
     MANIFEST.parent.mkdir(parents=True, exist_ok=True)
     MANIFEST.write_text(json.dumps(out, indent=2), encoding="utf-8")

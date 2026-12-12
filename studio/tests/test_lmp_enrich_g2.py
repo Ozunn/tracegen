@@ -33,6 +33,12 @@ class TestLmpEnrichG2(unittest.TestCase):
         self.assertTrue(by["syntax.argument_slots"]["value"])
         self.assertEqual(by["syntax.argument_slots"].get("source"), "tpas_sketch")
 
+    def test_complit_and_ud_present(self) -> None:
+        st = ENR.source_status()
+        names = {s["source"] for s in st.get("sources") or []}
+        self.assertIn("complit_v1", names)
+        self.assertIn("ud_isdt_lexit_proxy", names)
+
 
 if __name__ == "__main__":
     unittest.main()

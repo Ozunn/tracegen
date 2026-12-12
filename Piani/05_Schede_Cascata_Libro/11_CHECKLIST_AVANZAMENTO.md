@@ -18,7 +18,7 @@ Ultimo aggiornamento: **2026-12-12** (G2 fonti: WordNet/UniMorph/Wiki/T-PAS in s
 | 0 | Consapevolezza + densità/metodo/STOP | **FATTO** | Evergreen + AGENTS 11c–11f |
 | 1 | Setaccio / Rastrello + **cascata viste** | **FATTO** | albero v2+test; collaudo GUI autore OK |
 | 2 | Nucleo porte LMP | **FATTO** | `LMP_DOORS_CORE.json` + GUI tab Porte |
-| 2b | G2 fonti oltre Morph | **IN_CORSO** | indice SQLite + enrich; LexIt/CompL/FBK form aperti |
+| 2b | G2 fonti oltre Morph | **FATTO*** | T-PAS completo OK; CompL GitHub OK; LexIt → proxy UD; *glosse CompL euristiche |
 | 3 | Schede LMP + UI tab | **FATTO** | + VALIDATED_SOURCE da fonti; `test_lmp_enrich_g2` 3 PASS |
 | 4 | Cascata Spezza/Mix (rete porte) | **TODO** | blacklist già vincola Mix; raffinare con porte |
 | 5 | Qualità (temi/senso) | **TODO** | |

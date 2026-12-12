@@ -35,5 +35,7 @@ Evergreen/LMP/acquired/unimorph/*.segmentations
 Evergreen/LMP/acquired/lmp_sources.sqlite
 Evergreen/LMP/acquired/lmp_sources.sqlite-*
 Evergreen/LMP/acquired/ud/*.conllu
+Evergreen/LMP/acquired/complit/*.gz
+Evergreen/LMP/acquired/complit/*.ttl
 *.sqlite-wal
 *.sqlite-shm
