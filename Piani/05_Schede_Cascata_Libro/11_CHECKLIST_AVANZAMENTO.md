@@ -7,7 +7,7 @@ Metodologia: [`Evergreen/METODOLOGIA_FASE_PER_FASE.md`](../../Evergreen/METODOLO
 Densità: [`Evergreen/PRODUCT_TARGET_BOOK_SCALE.md`](../../Evergreen/PRODUCT_TARGET_BOOK_SCALE.md) v1.1 (~300)  
 Cascata rastrello: [`Evergreen/RASTRELLO_CASCADE_CONTRACT.md`](../../Evergreen/RASTRELLO_CASCADE_CONTRACT.md)
 
-Ultimo aggiornamento: **2026-12-12** (fase 3 Schede LMP **FATTO** codice+test; collaudo GUI cascata dichiarato dall’autore).
+Ultimo aggiornamento: **2026-12-12** (G2 fonti: WordNet/UniMorph/Wiki/T-PAS in scheda; mandato autore interno).
 
 ---
 
@@ -18,7 +18,8 @@ Ultimo aggiornamento: **2026-12-12** (fase 3 Schede LMP **FATTO** codice+test; c
 | 0 | Consapevolezza + densità/metodo/STOP | **FATTO** | Evergreen + AGENTS 11c–11f |
 | 1 | Setaccio / Rastrello + **cascata viste** | **FATTO** | albero v2+test; collaudo GUI autore OK |
 | 2 | Nucleo porte LMP | **FATTO** | `LMP_DOORS_CORE.json` + GUI tab Porte |
-| 3 | Schede LMP + UI tab | **FATTO** | scheda full doors + tab Schede LMP; `test_lmp_profile_fase3` 4 PASS |
+| 2b | G2 fonti oltre Morph | **IN_CORSO** | indice SQLite + enrich; LexIt/CompL/FBK form aperti |
+| 3 | Schede LMP + UI tab | **FATTO** | + VALIDATED_SOURCE da fonti; `test_lmp_enrich_g2` 3 PASS |
 | 4 | Cascata Spezza/Mix (rete porte) | **TODO** | blacklist già vincola Mix; raffinare con porte |
 | 5 | Qualità (temi/senso) | **TODO** | |
 | 6 | Prova pipeline → 100×~300 | **TODO** | |
@@ -79,7 +80,8 @@ Ultimo aggiornamento: **2026-12-12** (fase 3 Schede LMP **FATTO** codice+test; c
 | 2026-12-12 | 1 | Default oscenità / tempi P-P-F / imperativo / vezz-disp | Sì | chat |
 | 2026-12-12 | 1 | Collaudo GUI cascata | **OK** → apri fase 3 | chat |
 | 2026-12-12 | 3 | Schede LMP day-1 Morph + UNKNOWN onesto | **Sì** (LexO-like) | chat / RESEARCH_LEDGER 045 |
+| 2026-12-12 | G2 | Usare tutte le fonti (anche NC) per rete libro interna | **Sì** | AUTHOR_USE_MANDATE_20261212 |
 
 ## In parole semplici
 
-Il rastrello è collaudato. Ora ogni parola ha una scheda LMP: ciò che Morph sa è scritto chiaro; il resto resta «non ancora saputo», senza inventare. In Vocabolario c’è la tab **Schede LMP**. Prossima fase: far usare queste porte a Spezza/Mix.
+Oltre a Morph, Tracegen ora pesca anche WordNet, UniMorph, Wikizionario e i pattern T-PAS già scaricati: li vedi nella scheda parola. Alcune fonti (form FBK, CompL-it, LexIt) ancora non si possono prendere da soli. Non inventiamo nulla; segniamo sempre da dove viene.

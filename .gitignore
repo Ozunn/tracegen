@@ -24,3 +24,16 @@ Esperimenti/_tmp*/
 # T-PAS full archive (local cache; subset is committed)
 Esperimenti/r00_u01_k0_lo/data/tpas/tpas_secure.zip
 Esperimenti/r00_u01_k0_lo/data/tpas_raw/
+
+# LMP acquired dumps (ricostruibili con lmp_build_index; troppo pesanti per git)
+Evergreen/LMP/acquired/tpas/*.zip
+Evergreen/LMP/acquired/wiktionary/*.gz
+Evergreen/LMP/acquired/wiktionary/*.jsonl
+Evergreen/LMP/acquired/unimorph/ita
+Evergreen/LMP/acquired/unimorph/*.args
+Evergreen/LMP/acquired/unimorph/*.segmentations
+Evergreen/LMP/acquired/lmp_sources.sqlite
+Evergreen/LMP/acquired/lmp_sources.sqlite-*
+Evergreen/LMP/acquired/ud/*.conllu
+*.sqlite-wal
+*.sqlite-shm

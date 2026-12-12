@@ -38,6 +38,12 @@ def profile_lmp_form(form: str) -> dict[str, Any]:
     return LPC.profile_form(form or "")
 
 
+def lmp_sources_status() -> dict[str, Any]:
+    from studio.services import lmp_enrich as ENR
+
+    return ENR.source_status()
+
+
 def run_vocab_sieve(enabled_json: str = "") -> dict[str, Any]:
     ids = None
     raw = (enabled_json or "").strip()

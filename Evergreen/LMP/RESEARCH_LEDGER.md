@@ -360,3 +360,34 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Decisione: fase 3 chiusa codice+test; Mix porte = fase 4; VALIDATED 173 = G2–G4
 - Test: test_lmp_profile_fase3 4 PASS
 - Limiti: non giudica temi; non ancora rete Spezza/Mix
+
+## Voce 047-G2-ACQUIRE-INTEGRATE — Acquisizione + indice + scheda
+- Problema: autore vuole tutte le fonti per rete libro (uso interno, non rivendita lessici)
+- Data: 2026-12-12
+- Mandato: AUTHOR_USE_MANDATE_20261212.md
+- Fonti acquisite: OMW MWN+IWN; UniMorph ita; Kaikki it-extract; T-PAS zip locale (1165 verbi)
+- Metodi: SQLite `lmp_sources.sqlite`; enrich_snapshot → VALIDATED_SOURCE + provenance
+- Software: lmp_build_index.py; lmp_enrich.py; VocabProfilesPanel contatori fonti
+- Decisione: integrare dump scaricabili subito; FBK form / CompL-it / LexIt = gap documentati
+- Test: test_lmp_enrich_g2 3 PASS (+ fase3)
+- Limiti: LexIt no dump; CompL-it 404; T-PAS archivio LICENSE_UNKNOWN etichettato; UD non ancora
+
+## Voce 046-FONTI-OLTRE-MORPH — Cosa può riempire gli UNKNOWN
+- Problema: Morph-it non sa sintassi/semantica/valenza; si può prendere altrove?
+- Data: 2026-12-12 (studio online + LMP_SOURCES + ledger TPAS/S01)
+- Fonti rete: UniMorph schema; morph-it-ud (GitHub); UD IT feats; T-PAS (tpas.unipv.it / FBK);
+  LexIt (lexit.fileli.unipi.it, solo web); MultiWordNet CC BY 3.0 (OMW); ItalWordNet RDF ODC-BY
+  + IWN-OMW CC BY-SA 4.0; CompL-it CC BY-NC-SA; Wiktextract/Wikizionario; wordfreq già soft
+- EVIDENZA: sì, esistono risorse professionali per quasi ogni porta dura; LIMITE = licenza + export
+- Mappa utile:
+  - morfologia fine / allineamento UD → UniMorph + morph-it-ud (oltre Morph grezzo)
+  - slot/valenza verbi → T-PAS (oro linguistico) ma NC o LICENSE_UNKNOWN finché non acquisito FBK BY
+  - slot distribuzionali → LexIt (affidabile scientificamente; niente dump pipeline chiaro)
+  - sensi/relazioni → MultiWordNet / ItalWordNet RDF / IWN-OMW (candidati prodotto se licenza OK)
+  - definizioni/forme → Wikizionario (CC BY-SA; qualità variabile)
+  - preferenze corpus → UD (spesso NC-SA) / LexIt; non inventare
+- Alternative: (A) inventare UNKNOWN — vietato; (B) T-PAS subito in produttivo — bloccato licenza;
+  (C) prima strato CC-compatibile (WordNet IT + Wikizionario + UniMorph), T-PAS in lab — proposta
+- Decisione: **STOP autore** su quale pacchetto acquisire per G2 (vedi chat)
+- Implementazione: nessuna in questa voce (solo ricerca)
+- Limiti: LexIt non è dump; CompL-it/T-PAS NC non in libro commerciale senza autorizzazione

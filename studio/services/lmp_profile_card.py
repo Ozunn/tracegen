@@ -158,8 +158,9 @@ def profile_from_tags(
         )
 
     observed_n = sum(1 for d in doors_out if d["status"] == "OBSERVED")
-    return {
+    snap = {
         "form": form,
+        "lemmas": lemmas,
         "doors": doors_out,
         "readings_n": len(tags or []),
         "readings": readings,
@@ -168,11 +169,18 @@ def profile_from_tags(
         "doors_n": len(doors_out),
         "mapping_loss": sorted(set(losses)),
         "note": (
-            "Scheda LMP: Morph OBSERVED dove mappabile; "
-            "sintassi/semantica restano UNKNOWN finche' non VALIDATED. "
-            "Stile LexO/VocBench: una scheda, porte leggibili, niente inventato."
+            "Scheda LMP: Morph OBSERVED; fonti G2 (WordNet/UniMorph/"
+            "Wikizionario/T-PAS) = VALIDATED_SOURCE se presenti. "
+            "Niente inventato. Mandato autore interno 2026-12-12."
         ),
     }
+    try:
+        from studio.services import lmp_enrich as ENR
+
+        snap = ENR.enrich_snapshot(snap)
+    except Exception as exc:  # noqa: BLE001 — scheda resta usabile
+        snap["enrichment"] = {"ok": False, "reason": f"enrich_error:{exc}"}
+    return snap
 
 
 def doors_plain_text(snapshot: dict[str, Any]) -> str:

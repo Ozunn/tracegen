@@ -167,6 +167,48 @@
       "roadmap_ref": "R00"
     },
     {
+      "component_id": "lmp_g2_sources_index",
+      "description": "Indice G2 OMW+UniMorph+Wiki+T-PAS e enrich scheda LMP",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "studio/services/lmp_build_index.py",
+        "studio/services/lmp_enrich.py",
+        "Evergreen/LMP/AUTHOR_USE_MANDATE_20261212.md",
+        "Evergreen/LMP/acquired/ACQUIRED_STATUS.md",
+        "studio/tests/test_lmp_enrich_g2.py"
+      ],
+      "paths_existing": [
+        "studio/services/lmp_build_index.py",
+        "studio/services/lmp_enrich.py",
+        "Evergreen/LMP/AUTHOR_USE_MANDATE_20261212.md",
+        "Evergreen/LMP/acquired/ACQUIRED_STATUS.md",
+        "studio/tests/test_lmp_enrich_g2.py"
+      ],
+      "version": "2026-12-12",
+      "dependencies": [
+        "lmp_profile_sheet_fase3",
+        "lmp_doors_core_map"
+      ],
+      "quantities": {
+        "omw_mwn": 63133,
+        "omw_iwn": 24135,
+        "unimorph": 509574,
+        "wiki_cap": 400000,
+        "tpas_verbs": 1165,
+        "tests_pass": 3
+      },
+      "data_origin": "OMW GitHub; UniMorph; Kaikki; T-PAS Sketch Engine zip locale",
+      "licenses": "mixed; AUTHOR_USE_MANDATE_20261212 internal book network",
+      "tests": [
+        "studio/tests/test_lmp_enrich_g2.py"
+      ],
+      "last_test": "2026-12-12",
+      "outcome": "3/3 PASS; VALIDATED_SOURCE on synsets/gloss/T-PAS slots",
+      "limits": "LexIt/CompL blocked export; FBK form pending; UD file present not yet adapter",
+      "missing_work": "UD stats adapter; CompL/LexIt; FBK official T-PAS",
+      "roadmap_ref": "R00"
+    },
+    {
       "component_id": "lmp_profile_sheet_fase3",
       "description": "Scheda LMP full doors + tab Schede LMP (fase 3)",
       "state": "TESTED_IN_DOMAIN",

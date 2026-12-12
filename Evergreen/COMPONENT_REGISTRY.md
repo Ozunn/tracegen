@@ -1,9 +1,10 @@
 # COMPONENT REGISTRY — Tracegen
 
-Aggiornato: 2026-12-12 (fase 3 Schede LMP + UI).
+Aggiornato: 2026-12-12 (G2 fonti LMP acquisite + enrich scheda).
 
 | id | stato | esito |
 |---|---|---|
+| `lmp_g2_sources_index` | **TESTED_IN_DOMAIN** | OMW+UniMorph+Wiki+T-PAS → sqlite; enrich VALIDATED_SOURCE; 3 PASS |
 | `lmp_profile_sheet_fase3` | **TESTED_IN_DOMAIN** | scheda full doors + VocabProfilesPanel + profileLmpForm; 4 PASS |
 | `rastrello_tree_v2` | **TESTED_IN_DOMAIN** | albero+search+A–Z; defaults oracolo; test_rastrello_tree_v2 |
 | `rastrello_cascade_v1` | **TESTED_IN_DOMAIN** | hide Libreria/Alias; passport; anteprima; test_rastrello_cascade |

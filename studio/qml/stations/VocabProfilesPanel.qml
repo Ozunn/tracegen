@@ -78,6 +78,21 @@ Item {
             font.pixelSize: 12
             Layout.fillWidth: true
         }
+        Text {
+            visible: panel.sheet.enrichment != null && panel.sheet.enrichment.ok === true
+            text: {
+                var h = (panel.sheet.enrichment && panel.sheet.enrichment.hits) || {}
+                return "Fonti: OMW " + (h.omw_n || 0)
+                       + " · Wiki " + (h.wiki_n || 0)
+                       + " · UniMorph " + (h.unimorph_n || 0)
+                       + " · T-PAS " + (h.tpas_n || 0)
+                       + " (uso interno autore)"
+            }
+            color: Theme.textDim
+            font.pixelSize: 11
+            Layout.fillWidth: true
+            wrapMode: Text.WordWrap
+        }
 
         Text {
             visible: panel.sheet.form != null
@@ -112,7 +127,9 @@ Item {
                         height: col.implicitHeight + 12
                         radius: 6
                         color: Theme.surface
-                        border.color: modelData.status === "OBSERVED" ? Theme.accent : Theme.border
+                        border.color: (modelData.status === "OBSERVED"
+                                       || modelData.status === "VALIDATED_SOURCE")
+                                      ? Theme.accent : Theme.border
                         Column {
                             id: col
                             anchors.left: parent.left
@@ -134,13 +151,15 @@ Item {
                             Text {
                                 width: parent.width
                                 wrapMode: Text.WordWrap
-                                color: modelData.status === "OBSERVED" ? Theme.accent : Theme.textDim
+                                color: (modelData.status === "OBSERVED"
+                                        || modelData.status === "VALIDATED_SOURCE")
+                                       ? Theme.accent : Theme.textDim
                                 font.pixelSize: 12
                                 text: (modelData.status || "?")
                                       + " = "
                                       + (modelData.value != null ? ("" + modelData.value) : "—")
+                                      + (modelData.source ? (" · src=" + modelData.source) : "")
                                       + (modelData.note ? (" · " + modelData.note) : "")
-                                      + (modelData.door_class ? (" · " + modelData.door_class) : "")
                             }
                         }
                     }
