@@ -9,7 +9,7 @@ Cascata rastrello: [`Evergreen/RASTRELLO_CASCADE_CONTRACT.md`](../../Evergreen/R
 **Opzione B (unificazione Spezza/Mix):** [`13_ADDENDUM_OPZIONE_B_UNIFICAZIONE.md`](13_ADDENDUM_OPZIONE_B_UNIFICAZIONE.md) — ricerca conclusa.  
 **Audit UNKNOWN + wiring:** [`14_ADDENDUM_AUDIT_UNKNOWN_E_WIRING.md`](14_ADDENDUM_AUDIT_UNKNOWN_E_WIRING.md) — **prove:** schede ≠ motore Mix.
 
-Ultimo aggiornamento: **2026-12-12** (Libreria curata: wipe Bilara + Tagore/Laozi/Leonardo/Oracolo; fase 7 in corso).
+Ultimo aggiornamento: **2026-12-14** (P001 in libreria; corpo a misura di 300; zoom come pagina stampata, fino al 400%).
 
 ---
 
@@ -28,8 +28,23 @@ Ultimo aggiornamento: **2026-12-12** (Libreria curata: wipe Bilara + Tagore/Laoz
 | 4 | Cascata Spezza/Mix (rete porte / opz. B) | **FATTO*** | B-lite strati 0–3; *GF PGF (strato 4) opzionale |
 | 5 | Qualità (temi/senso) | **FATTO*** | coda meccanica in `run_quality` + GUI; *artistico = solo S0–S3 umano |
 | 6 | Prova pipeline → 100×~300 | **FATTO*** | ladder onesta; max dimostrato **8×2**; *100×300 NON dimostrato (pool Spezza) |
-| 7 | Più sorgenti se 6 incoraggia | **IN_CORSO*** | Libreria produttiva ripulita e ricaricata (pilastri+aforismi); Spezza/Mix ancora da rifare su pool nuovo |
+| 7 | Più sorgenti se 6 incoraggia | **IN_CORSO*** | Libreria differita. P001 misurato, non promuove |
 | 8 | Preflight / matrice / CP-SAT | **TODO** | |
+
+## P001 — corpus chiuso (misura, non chiusura del libro)
+
+39. [x] 1000 frasi P001 nell'elenco unico della libreria, origine `P001`, insieme alle 951 già presenti. Prova: `test_pack_console` e ingest sulla libreria viva.
+40. [x] I 40 blocchi sono chiusi uno per uno. Fusi, il lettore può comporre frasi che non sono nel corpus. Il gruppo senza estranee copre 25 frasi.
+41. [x] Mix legge la porta della categoria (`morphology.upos`): alterarla fa uscire la parola. La frase estranea resta grammaticalmente possibile. Non è un filtro invisibile.
+42. [ ] Libro da 100 pagine per circa 300 forme: non dimostrato. Dopo i filtri la pagina più piena ha 54 parole. Senza filtri il massimo del pack era 90. Serve una decisione dell'autore prima di P002.
+43. [x] Corpo a misura di circa 300 parole, e zoom che ingrandisce il foglio già composto (50%–400%) senza spostare le parole. Prova: stesse posizioni a 100%, 300% e 400%; scala visiva 1 e 3; 54 parole dentro il foglio.
+
+### Aperto (decisione autore, non un buco di codice)
+- Tenere i blocchi separati con un segno visibile sul foglio, oppure accettare che il libro libero produca frasi fuori corpus, oppure cambiare il target. Non è stato scelto nulla al posto dell'autore.
+
+## Panoramica — nota P001
+
+P001 è una fonte della libreria, non un secondo programma. Non certifica e non tocca CURRENT. 516 frasi restano nascoste dalla lista nera già presente.
 
 ---
 
@@ -196,6 +211,69 @@ Slider GUI arriva a 300; oltre 8×2 il blocco resta il pool.
 
 ---
 
+## Fase 7 — REV.3 Implementazione (GO)
+
+### Fatto (evidenza)
+1. [x] sanify_service/session in app (2026 protetto; join token; PROPOSE)
+2. [x] Empirico calib 76/85 exact; split 19/24 (vs PREP.2 63/85 e 6/24)
+3. [x] LibraryFase7Panel in Libreria (analizza/sessione/revisione/P000 + Approva/Applica)
+4. [x] library_review misura→approva→applica; Lock≠REJECTED eleggibile
+5. [x] Pilastri P000 staging + report; entry sanify_external_entry.py
+6. [x] Hang avvio: causa `text_hits` ricostruiva 165k blacklist a ogni frase; cache + warm thread; vista ~41 ms a caldo
+7. [x] GUI collaudo: `f7_ui_poll` + shot pack; 02 PROPOSE_REPAIR+proposta; 07 misura; 12 import 100; Approva/Applica revisione
+8. [x] Audit avversariale locale (`test_fase7_adversarial`) + entry esterni sanify/review + replay ZIP
+9. [x] Foto 01–14 **distinte** (no byte-gemelle) in `studio/out/screens_fase7_rev3/` + dentro ZIP evidence
+10. [x] **REV.3b:** niente `demo_*`; se manca SOSPENDI/RECUPERA si mostrano stati reali (CORREGGI/VERIFICA)
+11. [x] Hang avvio (2° radice): VocabProfiles/Rastrello/Doors non caricano Morph a boot se tab nascosta; stazioni lazy su `bridge.station`
+12. [x] Must Review v2 (pre-REV.3b): ZIP `…20261213_002137…` archiviato
+13. [x] **REV.3b** Theme scuro pannello F7; misura `limit=0` → GUI `n=792/lib=792 demo=False`
+14. [x] Sanità meccanica ≠ pertinenza messaggio; punct_guard; Lock/diritti in `apply_review`
+15. [x] 14 PNG hash-distinte (reshot 2026-12-14); replay + `morphit_min.sqlite`
+16. [x] Must Review ufficiale: `MustReview_FASE7_REV3_LibSanify_20261214_114813_HANDOVER.zip` SHA256 `AC534B1160B85B76CFDFCE45808EF4CDB7D22C47FF7A651955661B0AF9027C1F`; replay OK (14 shot + lexicon + project_min)
+17. [x] AGENTS 0a–0g + PROTOCOLLO §10 aggiornati (addendum supervisione GPT 2026-12-14)
+18. [x] Libreria GUI a schede: Elenco / Sorgenti / Fase 7 / Blacklist frasi (Theme scuro)
+19. [x] Blacklist **frasi** separata dal rastrello (forme): `phrase_blacklist.py` + hide in cascata
+20. [x] Purge nonsense hard-remove: 7 frasi (incl. «V ì tao.»); log `phrase_blacklist_removed.jsonl`; test 4 PASS
+21. [x] OCR riparabile («ri cordanza») lasciato come KEEP_FIX (non cancellato)
+22. [x] UX: anteprima Frasi via `page.current` + Flickable (fix ScrollView width=0)
+23. [x] Ordine schede: Sorgenti → Frasi → Pulizia → Blacklist; TabBar Theme scuro
+24. [x] Sorgenti: carte colorate + Importa/Vedi/Cartella/Togli + conteggio `in_library`
+25. [x] Pulizia (ex Fase 7): 3 blocchi (prova frase / revisione / pilastri)
+26. [x] Blacklist frasi: liste su `Theme.surface` (niente bianco su testo chiaro)
+27. [x] Hang/lentezza: `list_phrases_view` cold~850ms → cache warm **0ms**; niente copia set(165k)
+28. [x] Timer Pulizia solo se scheda visibile; refresh per-scheda; debounce cerca 280ms
+29. [x] Warm thread: black_keys + list_phrases_view active all'avvio
+30. [x] Follow-up [Profile bridge](b3566766-c4aa-4669-94ab-3d2059fff36e): QA scan senza `save_project` (~67ms); `black_keys` non si invalida per mtime
+31. [x] Follow-up [Investigate Library GUI hang](ff42094d-ee4f-43ff-a4fe-fbbfcf75445d): `saveUiPrefs` senza `dataChanged` (spezza ciclo persist→refresh)
+32. [x] Anteprima Frasi: binding su `selected`+`rows` (non solo `var current`); icone lock/sparkles/folder/link/trash in alto
+33. [x] Icona sparkles: Frasi → Pulizia con frase precaricata (`openInPulizia`)
+34. [x] Pulizia ergonomica: `scanLibraryAnomalies` intera libreria + lista multi-select + dettaglio + bulk elim/lock; OCR avanzato opzionale
+35. [x] Test `test_library_anomaly_scan` **3 PASS**; scan live **11 anomale** (9 OCR + 2 dialogo) / 951 frasi ~0.9s; report `library_anomalies_last.json`
+36. [x] Frasi di default all'apertura (scheda 1); la frase ricordata non viene cancellata prima di leggere le preferenze
+37. [x] Anteprima Frasi: il clic copia il testo nel riquadro (il collegamento `var` non si aggiornava). Pagine da 20: frecce e numero. Test `test_library_phrase_pager` **PASS**
+38. [x] Alfabeto tolto. Contatore = elenco del filtro (`In elenco: N` e `residui in questa vista`). Scheda mancante non conta come ammessa. Test lock_qa + pager **PASS**
+
+### Aperto
+- Hold-out privato supervisore (chiave esterna; non in Cursor)
+- Alias ORIGINAL_READY in corpus produttivo (volutamente solo staging; no CURRENT/LOCK)
+- Riparare a mano KEEP_FIX OCR residui (es. ricordanza)
+
+---
+
+## Fase 7 — PREP.2 Sanificazione (studio)
+
+### Fatto (evidenza spike, non GO)
+1. [x] Contratto `CONTRATTO_SANIFICAZIONE_E_ALIAS_80_20` **v2** (80% riflessioni / 20% consigli sul libro); v1 archiviato
+2. [x] Spike isolato B0–B3 su 111 `SANIFY_CALIBRAZIONE` — report `studio/spikes/sanify_prep2/out/`
+3. [x] B2 (ftfy+Morph digit univoco+join conservativo): exact_ref 63/85; repairable 48/69; CER≈0.004; false_abstain=0
+4. [x] Spec `PILASTRO_ORIGINALE_E_ORIGINAL_READY_SPEC` + studio ricalibrazione Rastrello/Revisione
+5. [x] RESEARCH_LEDGER 068–069; invarianti: no Libreria/B000/blacklist/Lock/Alias/GUI/LOCK
+
+### Non fatto (voluto)
+- Revisione funzionale produttiva; Alias 80/20; canale Pilastri in GUI; hold-out; CURRENT/LOCK
+
+---
+
 ## Fase 7 — Libreria curata (pilastri + aforismi)
 
 ### Fatto (evidenza)
@@ -207,8 +285,40 @@ Slider GUI arriva a 300; oltre 8×2 il blocco resta il pool.
 6. [x] Gibran IT PD non acquisito (policy): tono vita/rapporti in `oracolo_riflessioni`  
 
 ### Residuo
-- Spezza/Alias/Mix da rifare sul nuovo corpus (token azzerati di proposito).  
-- ~679 frasi ancora nascoste dal rastrello blacklist (comportamento corretto).
+- ~679 frasi ancora nascoste dal rastrello blacklist (comportamento corretto).  
+
+### Probe densità post-cura (2026-12-12, background)
+- Alias: **877 BOZZA sperimentali** (non APPROVATO_AUTORE; G3 non auto-riscrive).  
+- Spezza: **8104** token; pool Mix ready VERB=491 ADV=**44** ADJ=197 NOUN=466.  
+- Ladder: solo **micro_8×2** OK (build+feas); da **16×4** in poi `insufficient_distinct_forms` (dopo lock famiglia ADV collassa).  
+- Target **≥100×~300**: `demonstrated=false` / `claims_100x300=false`. Report: `studio/data/reports/alias_split_density_probe.json`.
+
+### Tubo corpus + Alias A (2026-12-12) — evidenza
+- Decisioni autore: Alias **A** offline; acquisizione batch con controllo; ogni fase certificata.  
+- Registry pin + zone `00..50`; REJECTED (Leopardi/Florio proverbi/Bilara) **bloccati**.  
+- Batch **B000_seal_tagore** `CERTIFIED.json` OK; Libreria dopo reseal: **792** frasi, OCR defect **0**, spezzate **0**, tutte `AMMESSA_MECCANICA`.  
+- Alias offline: `studio/data/corpus/alias_offline/` (INBOX/OUTBOX).  
+- Test: `test_corpus_seal_b000` **5 PASS**.  
+- Ancora **non** acquisite centinaia di migliaia: sistema pronto; prossimi batch solo se pin+diritti+qualità OK.  
+- **Adapter multi-formato** + triage lista 100: `SOURCE_TRIAGE_LISTA100.md`; `corpus_ingest.ingest_source`; test adapter **6 PASS**.  
+- Unitize v2 per genere (`aforisma|citazione|capitolo_verso|prosa_riflessiva`); PySBD opzionale.
+
+### Dogana residui + lock a livelli (2026-12-12) — evidenza
+1. [x] Causa certa rastrello: `son` **assente** da blacklist; fiore #33 nascosta per `sei/fiore/cuor` (non per `son`)  
+2. [x] Lock Libreria (= passport) toggle in GUI; abilita passaggio ad Alias nonostante black  
+3. [x] Lock Alias: non sospeso dal rastrello; eligible verso Mix/libro  
+4. [x] Scanner residui Libreria (pulsante cerca + filtro «Solo residui»); report `library_qa_residuals.json`  
+5. [x] OCR: aggiunti `esu beranza`, `mu sica`, `ri cordanza`, …; `text_hits` ignora sola punteggiatura  
+6. [x] Test `test_library_lock_qa` **8 PASS**; live scan **8 residui / 0 visibili** su 792 frasi  
+7. [x] Vista Libreria a 3 modi: **active** (default) / **hidden** (solo non attive) / **all**; non ripristina più «tutte» dal vecchio show_hidden  
+8. [x] Autore: scanner residui ≠ Revisione funzionale; serve strumento serio + **gold set >=500** (prep GPT)  
+9. [x] Must Review HANDOVER `FASE7_LibReview_GoldPrep` in `Must review/` (sostituisce ZIP 036 REV.A ufficiale)  
+
+### Prossimo (STOP prep → GPT)
+- [x] GPT: Must Review verificato + PREP gold (540 candidati; hold-out privato non a Cursor)  
+- [x] Cursor: campione live congelato `studio/out/goldprep/` (100+200 + challenge; no labels)  
+- [ ] Autore/GPT: etichette + freeze Gold Set  
+- [ ] Solo dopo GO: implementare Revisione funzionale completa (no pezzo superficiale)
 
 ## Decisione autore (2026-12-12)
 

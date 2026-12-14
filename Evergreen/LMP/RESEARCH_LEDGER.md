@@ -536,3 +536,204 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Implementazione: `library_curation.py`, `studio/data/sources/curated/`, `catalog.json`, screening np/bilara, `list_phrases_view`, `LibraryPage.qml`
 - Test: `test_library_curation_fase7` 5 PASS; progetto 877 frasi tutte AMMESSA_MECCANICA; Bilara=0
 - Limite: Spezza/Mix da rifare (token azzerati); molte frasi ancora nascoste da blacklist rastrello (corretto)
+
+## Voce 062-LIBRARY-SEAL-STUDY — Ingest, vista, alias, avverbi
+- Problema: frasi spezzate/OCR in Libreria; vista non sigillata; ADV/lock insufficienti per 100x300; alias non auto-scrivibili dall'autore
+- Data: 2026-12-12
+- EVIDENZA locale: 877 frasi (Tagore313+Laozi393+Leonardo131+Oracolo40). NON scaricate migliaia di frasi psicologiche. OCR in sorgente ITALIAN_LIBRARY gia' rotto (`ri spose`, `1' albero`, `so spiro`). 64 coppie spezzate rilevate. Hide: 679 blacklist + 0 screen. Lock famiglia B VERB=3, A VERB=11, ADV unique=44.
+- Fonti rete: CLiC-it 2024 sentence splitting IT romanzi XIX (spaCy Sentencizer, Stanza, UDPipe, sentencesplit); Tint FBK tok/sent; Morph-it ADV; CompL-it ADV 3222 ma CC BY-NC-SA; NooJ paraphrase SVC IT; TextHumaniser rule-based offline (EN-centric); Wikisource Pepoli Sampieri sentenze; Leopardi Zibaldone PD ma POLICY REJECTED Pensieri di Leopardi
+- Alternative ingest: (A) regex OCR+merge incompleti — veloce, sufficiente Tagore OCR; (B) spaCy Sentencizer IT — standard, debole su aforismi senza punto; (C) Stanza neural — migliore letterario, piu' pesante PC
+- Alternative alias (no LLM runtime): (A) preparazione offline esterna poi import JSONL; (B) NooJ trasformazionale IT; (C) template/sinonimi WordNet IT — qualita' bassa per Oracolo
+- Alternative ADV/densita': (A) corpus piu' ricco di ADV negli alias; (B) allargare forme che passano morph lock famiglie; (C) CompL-it ADV — bloccato NC commerciale
+- Decisione: STOP autore (alias tech + corpora ammessi); raccomandazione sotto in chat
+- Limiti: 100x300 richiede ordini di grandezza piu' forme lock-pass, non solo 44 ADV
+
+## Voce 063-CORPUS-SEAL-B000 — Tubo acquisizione + Alias A
+- Problema: OCR/spezzate in Libreria; bisogno di acquisizione scalabile senza scaricare la cosa sbagliata; alias offline
+- Data: 2026-12-12
+- Fonti metodo: Open LLM Eng. curation pipeline (zone immutabili); HF Data Cards/provenance; CLiC-it 2024 sentence split; pd3f/Polifonia post-OCR; EDITORIAL_POLICY REJECTED list
+- Decisione autore: (1) Alias A offline (2) batch fonti controllate (3) certificare ogni fase
+- Implementazione: corpus_registry/ocr/units/pipeline/certify + alias_offline; B000 Tagore sealed; screening ocr_artifact
+- Test: test_corpus_seal_b000 5 PASS; audit ocr_defect_n=0 split_pair_n=0; library 792 AMMESSA_MECCANICA
+- Limiti: volume enorme ancora da batch successivi; 100x300 non sbloccato da B000 solo
+- AGENTS: no LLM runtime; fail-closed hash pin; Leopardi/Florio non acquisiti
+
+## Voce 064-CORPUS-ADAPTERS — Lista 100 + ingest multi-formato
+- Problema: fonti diverse (XML/EPUB/TXT/JSONL); spezzatura professionale; non scaricare REJECTED
+- Data: 2026-12-12
+- Fonti: CLiC-it/IJCoL sentence split IT XIX; PySBD IT; Wikiquote dump + heyseth/wikiquote-parser (MIT, ispirazione); Liber Liber EPUB; Open LLM curation zones; EDITORIAL_POLICY
+- Triage: SOURCE_TRIAGE_LISTA100.md (Epitteto/Leopardi/proverbi/motivazionali/scrape portali = REJECT o CONSULT)
+- Implementazione: corpus_adapters/* + corpus_ingest + corpus_units v2 genre profiles
+- Test: test_corpus_adapters 6 PASS; ingest Tagore B001 adapter jsonl_rows kept 306 CERTIFIED
+- Decisione: Alias dopo; ora Libreria dogana multi-formato; Wikiquote pin READY ma batch_eligible=false finche' download+hash
+- Limiti: niente copia massiva siti 26-40; diritti Wikimedia CC-BY-SA da gestire in alias/export libro
+
+## Voce 065-UNITIZE-SPLIT-STACK — Follow-up studio split IT
+- Problema: quale SBD per prosa riflessiva senza rompere aforismi
+- Data: 2026-12-12
+- Fonte primaria: Redaelli & Sprugnoli IJCoL 12-1/2026 (DOI 10.17454/ijcol121.03): SentenceSplitter IT F1 0.94 Manzoni; spaCy Sentencizer 0.61; Stanza default 0.69; LLM fuori runtime
+- Decisione: default Tracegen = router genere + merge; split solo prosa_riflessiva; catena SentenceSplitter -> PySBD -> regex (lazy, dep opzionali)
+- Implementazione: corpus_units.split_long_prose aggiornato
+- Limiti: SentenceSplitter/PySBD non installati di default (desktop leggero); Pinocchio F1 bassa per SentenceSplitter nel paper = non usarlo alla cieca su tutti i generi
+
+## Voce 066-TRIAGE-LISTA100 — Follow-up subagente triage
+- Problema: classificare 100 fonti autore vs policy
+- Data: 2026-12-12
+- Esito: ALLOW_NOW = Laozi/Tagore/Leonardo(+Oracolo); ALLOW_WITH_PIN = Wikiquote/LL/WS/Aurelio/Seneca/Montaigne/Emerson; REJECT_POLICY = Epitteto 58, Leopardi 59-61, motivazionali, proverbi 81-89; CONSULT_ONLY portali 26-40; REJECT_RIGHTS community/blog psy
+- Doc: SOURCE_TRIAGE_LISTA100.md aggiornato Top8
+- Prossimo: GO autore su Wikiquote dump pinmato (batch_eligible oggi false)
+
+## Voce 067-LIBRARY-LOCK-QA — Dogana residui + lock a livelli
+- Problema: residui OCR/garbage tra frasi “buone”; rastrello opaco (es. *son* vs *fiore*); serve salvataggio manuale a cascata
+- Data: 2026-12-12
+- EVIDENZA (cause certe):
+  - `son` **non** e' in blacklist → «I rami son radici nell'aria» resta visibile (corretto)
+  - frase fiore nascosta per `sei`,`fiore`,`cuor` (non per `son`)
+  - token solo-punteggiatura (`'`) in blacklist non devono colpire → filtro alpha in `text_hits`
+  - `esu beranza` / `mu sica` / `ri cordanza` sfuggivano a `still_broken` → esteso `corpus_ocr`
+- Fonti metodo: ELRC data validation (auto+sample umano); post-OCR split-word (CEUR OCR newspapers); Taxonomy of Weeds
+- Implementazione: `library_lock.py` (passport = Lock Libreria); `library_qa_scan.py` + GUI; Alias lock non sospeso da rastrello + eligible Mix
+- Test: `test_library_lock_qa` **8 PASS** + regressione cascade OK
+- Empirico live: scansione 792 frasi → **8 residui** (tutti gia' nascosti; 0 visibili)
+- Decisione: lock a due livelli come chiesto dall'autore; niente LLM runtime
+
+## Voce 068 — PREP.2 sanificazione empirica (111 calib)
+- Problema: sanificazione pre-Libreria; confronto B0 corpus_ocr vs ftfy/Morph/RapidFuzz/pySBD; OCR-D come metodo CER/WER
+- Data: 2026-12-12
+- Fonti: OCR-D eval CER/WER; two-step OCR post-correction (detector→corrector, LaTeCH-CLfL 2020); contratto sanificazione v2; SANIFY_CALIBRAZIONE.jsonl (111)
+- Software/dati: ftfy 6.3.1; Morph-it 048 (404710 forme); vendor spike rapidfuzz 3.14.7, pysbd 0.3.4, symspellpy; script studio/spikes/sanify_prep2/run_spike_calib.py
+- Proprieta: offline; Windows; vendor isolato (non runtime Tracegen)
+- Vantaggi: B2 exact_ref 63/85 (74%), repairable 48/69 (70%), CER 0.0044, false_abstain_repair 0
+- Limiti: SPLIT_WORD 6/24 (astensione se entrambi i frammenti in Morph-it); digit ambigui; Lingua/fastText/LT/Tesseract NOT_TESTED; nessun hold-out
+- Decisione: sanify pre-Libreria a regole+Morph; RapidFuzz non obbligatorio su questo set; nessun GO live
+- Implementazione: solo spike isolato + specifica; Libreria/B000/blacklist/Lock intatti
+- Test: python studio/spikes/sanify_prep2/run_spike_calib.py → out/spike_calib_report.json
+- Risultati: report + Piani/.../prep2/SPIKE_SANIFY_EMPIRICO.md
+
+## Voce 069 — Alias style risorse + pilastri
+- Problema: preparazione Alias 80/20 e canale PILASTRO_ORIGINALE / ORIGINAL_READY
+- Data: 2026-12-12
+- Fonti: IMPaCTS (IT simplification corpus); READ-IT (ACL); metafore letterarie IT (PLOS One 2014); contratto v2
+- Decisione: specifica Evergreen/PILASTRO_ORIGINALE_E_ORIGINAL_READY_SPEC.md; nessun Alias runtime; 80% riflessioni / 20% consigli sul libro riempito
+- Limiti: risorse stilistiche esterne non sono gold Alias; licenze da verificare prima di batch
+
+## Voce 070 — Matrice tool sanify (ricerca) vs spike empirico 068
+- Problema: allineare classificazione CORE/OPZIONALE/NO_RUNTIME del subagente ricerca OCR con misure sui 111 casi
+- Data: 2026-12-12
+- Fonti: report subagente ricerca PREP.2; spike 068; OCR-D metodo CER; contratto v2
+- Decisione (consolidata):
+  - CORE empirico: ftfy + Morph-it + regole corpus_ocr estese (B2); RapidFuzz utile per QA/dedup, non per riparazione OCR su questo set (B3=B2)
+  - OPZIONALE: SymSpellPy / pySBD (solo prosa) / Lingua / LT / Tesseract — solo spike, mai AUTO_SAFE di default
+  - NO_RUNTIME produttivo: fastText, OCR-D stack, LT come default portable
+- Evidenza: B2 exact_ref 63/85; false_abstain_repair 0; RapidFuzz OCR-repair delta 0
+- Limite: licenze SymSpell dizionario IT e LT JVM da misurare prima di eventuale GO; calib sintetica
+
+## Voce 071 — Rastrello vs QA vs Revisione (triangolazione codice)
+- Problema: evitare rastrello²; progettare Revisione funzionale
+- Data: 2026-12-12
+- Fonti: rastrello_run/cascade/morph; phrase_screening; library_qa_scan; library_lock; contratto v2 §4; report subagente B
+- Evidenza: QA non scrive BL; Lock solo black_hide; screen_hide indipendente; residual ≠ setaccio forme
+- Decisione: supersedere QA con misura→approva→applica; doc Evergreen/RICALIBRAZIONE_RASTRELLO_REVISIONE_PREP2.md v0.2
+- Implementazione: nessuna in PREP.2
+
+## Voce 073 — Canali ORIGINAL_READY + baseline Alias + IMPaCTS/READ-IT
+- Problema: specifica pilastri e confronto Alias esterno; chiarire acronimi
+- Data: 2026-12-12
+- Fonti: contratto v2; subagente C; IMPaCTS (IT simplification corpus LREC); READ-IT (ACL W11-2308); identity_pool IDENTITY_UNREVIEWED
+- Decisione: spec v0.2; IMPaCTS=semplificazione parallelizzata IT (non metaphor gold); READ-IT=leggibilita'; MUSST da ancorare; 4 baseline esterne senza fine-tuning
+- Implementazione: nessuna GUI/Alias runtime
+
+## Voce 079 — Hang/lentezza schede Libreria (cause certe + patch)
+- Problema: app si blocca / schede lente dopo UX a tab
+- Data: 2026-12-14
+- Evidenza: list_phrases_view cold 851–861ms UI-thread; warm ripetuto 61ms poi cache 0ms; Timer f7_ui_poll 400ms sempre on; refresh() caricava frasi+sorgenti insieme; cerca senza debounce
+- Cause certe: (1) black_keys copiava set(165k); (2) vista senza cache; (3) poll Pulizia anche nascosta; (4) refresh full su ogni tab/dataChanged/tasto
+- Fix: frozenset; library_phrase_view cache mtime; Timer solo visible; refresh per-scheda; debounce 280ms; warm thread include list_phrases_view
+- Test: phrase_blacklist + fase7 gates OK
+
+## Voce 078 — UX Libreria: anteprima, Sorgenti operative, Pulizia, Theme tab
+- Problema: anteprima vuota; Sorgenti non usabili; «Fase 7» confuso; tab bianchi / liste bianche
+- Data: 2026-12-14
+- Fonti: Pangur library workspace (list+detail); Zotero item pane sections; Interface Lab cards+actions; AGENTS 0f Theme
+- Causa certa anteprima: ScrollView availableWidth=0 → Text height 0; fix Flickable + page.current
+- Decisione: ordine Sorgenti→Frasi→Pulizia→Blacklist; carte sorgente con azioni; Pulizia a 3 blocchi
+- Implementazione: LibraryPreviewPane/SourcesPane/Fase7Panel/Page TabBar Theme; source_catalog.in_library + remove
+- Limite: conferma UI autore dopo riavvio
+
+## Voce 077 — Blacklist frasi vs rastrello + UX schede Libreria
+- Problema: spazzatura tipo «V ì tao» restava in Libreria; UI confusa; rischio di mescolare BL parole e frasi
+- Data: 2026-12-14
+- Fonti: CometChat lists (keyword vs sentence); Walls.io moderation tabs; rastrello_cascade; exclusion_registry
+- Decisione: lista sentence-level separata (reason_code phrase_blacklist); rastrello resta su forme; GUI a 4 schede
+- Implementazione: phrase_blacklist.py; hide in list_phrases_view; purge hard-remove + jsonl; LibraryPage tabs
+- Test: test_phrase_blacklist 4 PASS; purge live removed=7; KEEP_FIX OCR non cancellato
+- Limite: euristiche deterministiche (no LLM); pezzi borderline restano a revisione umana
+
+## Voce 080 — Anteprima Frasi + Pulizia anomaly scan
+- Problema: click frase non aggiorna anteprima/icone; Pulizia poco usabile; serve scan anomale intera libreria
+- Data: 2026-12-14
+- Fonti: Qt docs `var` change notification; SO property-var bindings; library_qa_scan; library_review
+- Evidenza: binding su `page.current` (var annidato) non aggiornava UI; fix con `selected`+`rows` + Object.assign; scan live 11 anomale/951 (~0.9s)
+- Decisione: anteprima da indice; salto Frasi→Pulizia; scan OCR/screen/dialogo (no rastrello-only); multi-select bulk
+- Implementazione: LibraryPreviewPane; LibraryPulizia*; library_anomaly_scan.py; bridge slots
+- Test: test_library_anomaly_scan 3 PASS; lock_qa 9 PASS
+- Limite: collaudo GUI autore dopo riavvio; bridge.py ancora >399 (preesistente)
+
+## Voce 081 — Pagine Frasi e anteprima al clic
+- Problema: all'apertura le frasi ammesse non sono a pagine; il clic non riempie l'anteprima
+- Data: 2026-12-14
+- Fonti: voce 080 (binding `var` inaffidabile); Alias `syncPreview` (stringa scritta al clic); VocabListPanel (numero pagina); Qt Repeater reparent al genitore
+- Evidenza: prefs `selected_id` salvato ma anteprima resta il testo vuoto; i tasti 1–7 sono le stazioni, non le pagine; `list_phrases` copia tutte le ammesse in un solo elenco
+- Causa: dopo il fix anti-blocco la scheda iniziale era Sorgenti e non esisteva un paginatore frasi; l'anteprima rileggeva `rows[indice]` attraverso `property var`
+- Decisione: scheda Frasi di default; 20 frasi ammesse per pagina; frecce, numero digitato, lettere A–Z; anteprima = copia del testo al momento della scelta
+- Implementazione: LibraryPage/Browse/Preview/PageNav
+- Test: `test_library_phrase_pager` PASS (ripristino frase, pagina, lettera accentata, lettera assente, tastiera A); foto senza fascia vuota
+- Limite: l'ordine resta quello della libreria, non l'alfabeto; la lettera porta alla prima frase che inizia così
+
+## Voce 082 — P001 corpus chiuso, schede, Spezza, Mix
+- Problema: ogni frase componibile deve stare nel corpus e ogni frase del corpus deve essere raggiungibile
+- Data: 2026-12-14
+- Fonti: Ngo et al. worst-case optimal joins, arXiv:1803.09930; Mathiesen, The Programming of Algebra (trie, cardinalita' senza espandere il prodotto); contratto P001; LMP_DOORS_CORE; mix_feasibility
+- Evidenza: 1000 frasi, 40 blocchi chiusi da soli, fusione con intrusi (es. 11840 combinazioni contro 200 frasi da 3 parole); copertura senza intrusi = 25; porte upos alterata ribalta Mix; 291 forme, 4000 occorrenze; test_closed_corpus_p001 2 OK
+- Decisione: non nascondere gli intrusi con un filtro invisibile; non materializzare i prodotti; non promuovere
+- Implementazione: closed_corpus_*.py, poi pack_console.py nella libreria canonica. L'avvio separato e' stato tolto.
+- Test: studio.tests.test_closed_corpus_p001
+- Limite: REPORT.json originale assente nel pacchetto; target 100x300 non dimostrato; dopo i filtri la pagina piu' piena ha 54 forme
+
+## Voce 083 — Pack nella libreria unica
+- Problema: i pack non devono vivere in un secondo programma; devono entrare nell'elenco, con origine distinta e filtri gia' attivi
+- Data: 2026-12-14
+- Fonti: catalogo sorgenti gia' in studio/services/source_catalog.py; phrase_screening; exclusion_registry; split_service. Confronto interno: sandbox separata contro la stessa libreria. La sandbox e' stata scartata perche' l'autore la rifiuta.
+- Decisione: riusare il catalogo, kind symbol_pack, diritti author_owned senza approvazione editoriale; pagine dai simboli del pack dopo i filtri; non svuotare la lista nera
+- Implementazione: pack_console.py, pack_pages.py, pulsante Pack
+- Test: test_pack_console; ingest vivo 1000 aggiunte, 951 precedenti intatte, 12 pagine, CURRENT invariato
+- Limite: la lista nera nasconde 516 frasi; la grammatica non cancella le combinazioni nuove; 54 forme non sono 300
+
+## Voce 084 — Zoom del libro come pagina stampata
+- Problema: lo zoom arrivava solo al 180% e, crescendo, rimpiccioliva il riquadro prima di riscalarlo, quindi le parole si ridisponevano
+- Data: 2026-12-14
+- Fonti: BookPage.qml (leafH diviso per zoom e scale insieme); BookLeaf.qml (il corpo si ricalcola se cambia la larghezza); comportamento di un lettore PDF (scala della pagina già composta)
+- Decisione: il foglio si impagina una volta, a misura della finestra; lo zoom è solo una scala, dal 50% al 400%, con trascinamento
+- Implementazione: BookPage.qml
+- Test: stesse coordinate delle 54 parole a 100%, 300% e 400%; scala visiva 1.0 e 3.0; il testo resta dentro il foglio
+- Limite: il corpo piccolo si legge bene solo zoomando; 54 non è 300; la prova a finestra nascosta non mostra il tema scuro dell'app aperta
+
+
+## Voce 076 — REV.3b addendum supervisione + prove Libreria
+- Problema: prove GUI artificiali; misura solo primi N; Theme; lock solo in misura; replay non autosufficiente
+- Data: 2026-12-14
+- Fonti: AGENTS 0a–0g; PROTOCOLLO §10; library_review; sanify punct_guard; Theme.qml; package/replay Must Review
+- Evidenza: unittest 21 OK; GUI misura n=792/lib=792 demo=False; 14 PNG hash-distinte; replay ZIP OK con morphit_min + project_min
+- Decisione: no demo_*; limit=0=full; mechanical≠pertinence; Lock/diritti in apply; TRACEGEN_DATA_DIR + TRACEGEN_SANIFY_MORPH
+- Implementazione: patch servizi/GUI/protocollo; ZIP `MustReview_FASE7_REV3_LibSanify_20261214_114813_HANDOVER.zip`
+- Limite: hold-out privato resta SUPERVISOR_ONLY; no CURRENT/LOCK
+
+## Voce 075 — Hang avvio Editorial Studio (Morph a boot nascosto)
+- Problema: finestra Non risponde all'avvio nonostante cache blacklist
+- Data: 2026-12-13
+- Fonti: VocabularyPage/VocabProfilesPanel/VocabRastrelloPanel/VocabDoorsPanel; vocab_pool.pool_counts; rastrello_cascade.cascade_counters; StackLayout boot
+- Evidenza empirica: vocab_stats/listVocabFiltered ~1.5-2s su UI thread; VocabProfilesPanel.onCompleted → listVocabFiltered anche con tab Schede nascosta; listRastrelloFilters → cascade_counters → VS.stats()
+- Metodi: profilo tempi GUI; instrument bridge_ops; StackLayout.isCurrentItem insufficiente (reparenting)
+- Decisione: lazy load su visible/bridge.station; cascade_counters usa solo peek_pool_counts; pool_counts senza sorted(165k); warm thread vocab_stats
+- Implementazione: patch QML + vocab_pool + rastrello_cascade + main.py
+- Test: first_pulse subito dopo list_phrases (~0.2s Libreria); 20 timer 50ms ~1.2s; no vocab_page a boot se station=1

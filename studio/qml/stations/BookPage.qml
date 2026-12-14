@@ -13,6 +13,7 @@ Item {
     property string feedback: ""
     property real zoom: 1.0
     property bool darkLeaves: true
+    property bool bootLoaded: false
 
     readonly property real spreadPad: 14
     readonly property real leafAspect: 340 / 480
@@ -61,8 +62,20 @@ Item {
         return Math.max(0, Math.floor(((book.pages || []).length - 1) / 2))
     }
 
+    readonly property real zoomMin: 0.5
+    readonly property real zoomMax: 4.0
+
     function nudgeZoom(delta) {
-        page.zoom = Math.max(0.6, Math.min(1.8, page.zoom + delta))
+        var next = Math.max(page.zoomMin, Math.min(page.zoomMax, page.zoom + delta))
+        if (next === page.zoom)
+            return
+        var vx = scroller.width > 0 ? (scroller.contentX + scroller.width / 2) / Math.max(1, scroller.contentWidth) : 0.5
+        var vy = scroller.height > 0 ? (scroller.contentY + scroller.height / 2) / Math.max(1, scroller.contentHeight) : 0.5
+        page.zoom = next
+        Qt.callLater(function () {
+            scroller.contentX = Math.max(0, vx * scroller.contentWidth - scroller.width / 2)
+            scroller.contentY = Math.max(0, vy * scroller.contentHeight - scroller.height / 2)
+        })
     }
 
     FileDialog {
@@ -86,9 +99,9 @@ Item {
         } else if (event.key === Qt.Key_Home) {
             spread = 0; event.accepted = true
         } else if (event.key === Qt.Key_Plus || event.key === Qt.Key_Equal) {
-            nudgeZoom(0.08); event.accepted = true
+            nudgeZoom(0.2); event.accepted = true
         } else if (event.key === Qt.Key_Minus) {
-            nudgeZoom(-0.08); event.accepted = true
+            nudgeZoom(-0.2); event.accepted = true
         }
     }
     focus: true
@@ -148,52 +161,58 @@ Item {
             }
         }
 
-        Item {
-            id: spreadHost
+        Flickable {
+            id: scroller
             Layout.fillWidth: true
             Layout.fillHeight: true
+            clip: true
+            boundsBehavior: Flickable.StopAtBounds
+            flickableDirection: Flickable.HorizontalAndVerticalFlick
+            contentWidth: Math.max(width, sheet.width)
+            contentHeight: Math.max(height, sheet.height)
 
             readonly property real pairGap: 20
             readonly property real leafH: Math.min(
                 height * 0.94,
-                (width - pairGap - spreadPad * 2) / (2 * leafAspect * zoom)
+                (width - pairGap - spreadPad * 2) / (2 * leafAspect)
             )
             readonly property real leafW: leafH * leafAspect
 
-            Row {
-                anchors.centerIn: parent
-                spacing: spreadHost.pairGap
-                scale: page.zoom
-                transformOrigin: Item.Center
-                BookLeaf {
-                    width: spreadHost.leafW
-                    height: spreadHost.leafH
-                    pageData: pageAt(spread * 2)
-                    outerRight: false
-                    darkMode: page.darkLeaves
-                    onWordChosen: (form) => choose(pageAt(spread * 2), form)
-                }
-                BookLeaf {
-                    width: spreadHost.leafW
-                    height: spreadHost.leafH
-                    pageData: pageAt(spread * 2 + 1)
-                    outerRight: true
-                    darkMode: page.darkLeaves
-                    onWordChosen: (form) => choose(pageAt(spread * 2 + 1), form)
+            Item {
+                id: sheet
+                width: Math.max(scroller.width, pair.width * page.zoom)
+                height: Math.max(scroller.height, pair.height * page.zoom)
+
+                Row {
+                    id: pair
+                    objectName: "bookPair"
+                    anchors.centerIn: parent
+                    spacing: scroller.pairGap
+                    scale: page.zoom
+                    transformOrigin: Item.Center
+                    BookLeaf {
+                        width: scroller.leafW
+                        height: scroller.leafH
+                        pageData: pageAt(spread * 2)
+                        outerRight: false
+                        darkMode: page.darkLeaves
+                        onWordChosen: (form) => choose(pageAt(spread * 2), form)
+                    }
+                    BookLeaf {
+                        width: scroller.leafW
+                        height: scroller.leafH
+                        pageData: pageAt(spread * 2 + 1)
+                        outerRight: true
+                        darkMode: page.darkLeaves
+                        onWordChosen: (form) => choose(pageAt(spread * 2 + 1), form)
+                    }
                 }
             }
 
-            MouseArea {
-                anchors.fill: parent
-                acceptedButtons: Qt.NoButton
-                onWheel: (w) => {
-                    if (w.modifiers & Qt.ControlModifier) {
-                        page.nudgeZoom(w.angleDelta.y > 0 ? 0.08 : -0.08)
-                        w.accepted = true
-                    } else {
-                        page.nudgeZoom(w.angleDelta.y > 0 ? 0.05 : -0.05)
-                        w.accepted = true
-                    }
+            WheelHandler {
+                onWheel: function (w) {
+                    var step = (w.modifiers & Qt.ControlModifier) ? 0.25 : 0.15
+                    page.nudgeZoom(w.angleDelta.y > 0 ? step : -step)
                 }
             }
         }
@@ -206,9 +225,9 @@ Item {
                 onClicked: spread = Math.max(0, spread - 1)
             }
             Slider {
-                from: 0.6; to: 1.8; value: page.zoom
-                Layout.preferredWidth: 100
-                onMoved: page.zoom = value
+                from: page.zoomMin; to: page.zoomMax; value: page.zoom
+                Layout.preferredWidth: 160
+                onMoved: page.nudgeZoom(value - page.zoom)
             }
             Text {
                 text: Math.round(page.zoom * 100) + "%"
@@ -246,19 +265,42 @@ Item {
 
         Text {
             text: "CURRENT hash: " + (book.current_hash || bridge.currentHash()).slice(0, 16)
-                  + "… · rotella = zoom · frecce = sfoglia · Backspace = annulla"
+                  + "… · rotella = zoom fino a 400% · trascina = sposta il foglio · frecce = sfoglia"
             color: Theme.textDim
             font.pixelSize: 10
         }
     }
 
+    onSpreadChanged: if (spread > maxSpread()) spread = maxSpread()
+
+    readonly property int stationIndex: 6
+
+    function isStationCurrent() {
+        return !!(bridge && bridge.station === page.stationIndex)
+    }
+
+    function ensureBootLoaded() {
+        if (page.bootLoaded || !isStationCurrent())
+            return
+        page.bootLoaded = true
+        refresh()
+    }
+
     Connections {
         target: bridge
-        function onDataChanged() { if (visible) refresh() }
+        function onDataChanged() {
+            if (isStationCurrent())
+                refresh()
+        }
+        function onStationChanged() {
+            if (isStationCurrent())
+                Qt.callLater(ensureBootLoaded)
+        }
         function onJobFinished(kind) {
-            if (kind === "mix") refresh()
+            if (kind === "mix")
+                refresh()
         }
     }
-    onSpreadChanged: if (spread > maxSpread()) spread = maxSpread()
-    Component.onCompleted: Qt.callLater(refresh)
+
+    Component.onCompleted: Qt.callLater(ensureBootLoaded)
 }
