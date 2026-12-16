@@ -189,3 +189,18 @@ def _choose_sense(result, hits, tokens):
         'subject_types': list(pat.get('subject_types') or []),
         'senses_seen': len(hits),
     }
+
+
+def elided(token: str) -> list[str]:
+    """l' si stacca sempre. d' si stacca solo se la forma intera non esiste e il resto e' nominale."""
+    if token.startswith("l'") and len(token) > 2:
+        return ["l", token[2:]]
+    if not (token.startswith("d'") and len(token) > 2):
+        return []
+    from studio.services.oracle_porte_verify import _morph
+    if _morph(token):
+        return []
+    rest = token[2:]
+    if any(row.get("upos") in {"NOUN", "PROPN", "ADJ"} for row in _morph(rest)):
+        return ["di", rest]
+    return []

@@ -13,6 +13,7 @@ from pathlib import Path
 from typing import Any
 
 from studio.services import oracle_porte_tpas as Cards
+from studio.services.porte_argument_shape import elided
 from studio.services.porte_verb_reading import lexical_verb, subject_number
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -53,11 +54,8 @@ def _tokens(text: str) -> list[str]:
         tok = raw.strip(".,:;!?")
         if not tok:
             continue
-        if tok.startswith("l'") and len(tok) > 2:
-            found.append("l")
-            found.append(tok[2:])
-        else:
-            found.append(tok)
+        parts = elided(tok)
+        found.extend(parts or [tok])
     return found
 
 

@@ -11,10 +11,26 @@ _OPENERS = {
 }
 
 
-@lru_cache(maxsize=1)
+_SOURCE = ""
+
+
+def contract_source(path: str = "") -> str:
+    """Vuoto: contratto canonico. Un percorso vale solo per una misura, non e' una promozione."""
+    global _SOURCE
+    previous = _SOURCE
+    _SOURCE = path
+    _load_contracts.cache_clear()
+    return previous
+
+
+@lru_cache(maxsize=4)
+def _load_contracts(path: str) -> dict:
+    target = Path(path) if path else Path(__file__).with_name("semantic_contracts.json")
+    return json.loads(target.read_text(encoding="utf-8"))
+
+
 def load_contracts() -> dict:
-    raw = Path(__file__).with_name("semantic_contracts.json").read_text(encoding="utf-8")
-    return json.loads(raw)
+    return _load_contracts(_SOURCE)
 
 
 def _feat(feats: str, name: str) -> str:

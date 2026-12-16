@@ -29,6 +29,14 @@ Non greenfield: ricollegare setaccio, schede LMP, cascata, Qualità su Tracegen 
 SHA256 `A05CBDDE0CE1ADA40FD5E26B3E065B5AAC394EC2343529BCD4A0530565FF81AB`  
 Storico. Il pacchetto ufficiale corrente è quello del 16/12/2026, sotto.
 
+## 16/12/2026 — TG-SCALE-09 / pack 008, PARZIALE
+Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. D04 non è aperto. Nessun LOCK e nessuna promozione a CURRENT.
+I tre verbi nuovi reggono i controlli indipendenti, ma restano una proposta: `tg-scale-09-candidate`. Non sono nel contratto ufficiale.
+Il cubo non è pieno. Manca una sola frase: «Un volto intravisto». Quella parola non è nel dizionario; il participio presente è «intraveduto». Per questo 100 combinazioni non si chiudono. Le altre 900, con la proposta, sono tipate. Sul contratto di prima, senza i tre verbi, 630 su 700.
+La porta stampata non è stata toccata. L'anteprima resta il PDF di SCALE-08. Ammesse 0. Vivo invariato. Nessun pensiero intero dei 6100 è stato ricopiato.
+PDF invariato: `Esperimenti/tg_scale_08/job/Oracolo_TG_SCALE_08.pdf`
+SHA256: `4662116e36fd643d2366b3e51524ef7c248e3db26b0bb2fb7988b2959c545835`
+
 ## 16/12/2026 — TG-SCALE-08 / casellario, PARZIALE
 Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. D01 e D02 non sono stati riaperti. D04 non è aperto. Nessun LOCK e nessuna promozione a CURRENT.
 Il pack 007 è stato misurato per intero: 1000 combinazioni, 960 con senso tipato, 40 rifiuti perché la stessa testa sta all'inizio e alla fine. Tre verbi con «può» ripetono un verbo già presente e non contano come centri nuovi. Il rettangolo che resta, 10×7×7, ha 490 prove e sono tutte tipate.

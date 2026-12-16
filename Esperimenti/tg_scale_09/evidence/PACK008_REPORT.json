@@ -1,0 +1,102 @@
+{
+  "schema": "tracegen_tg_scale_09_pack008_v1",
+  "status": "PARTIAL",
+  "cube_10": false,
+  "door_replaced": false,
+  "blocker": "Un volto intravisto: la forma intravisto non e' nel dizionario, il soggetto non si chiude.",
+  "frozen_10x7x10": {
+    "cells": 700,
+    "bad": 70,
+    "counts": {
+      "FORMAL_PASS/SEMANTIC_TYPED_PASS": 630,
+      "FORMAL_FAIL/SEMANTIC_UNKNOWN": 67,
+      "FORMAL_FAIL/SEMANTIC_FAIL": 3
+    }
+  },
+  "candidate_10x10x10": {
+    "cells": 1000,
+    "bad": 100,
+    "counts": {
+      "FORMAL_PASS/SEMANTIC_TYPED_PASS": 900,
+      "FORMAL_FAIL/SEMANTIC_UNKNOWN": 97,
+      "FORMAL_FAIL/SEMANTIC_FAIL": 3
+    },
+    "version": "tg-scale-09-candidate",
+    "promoted": false
+  },
+  "bad_ids": [
+    "P008-O01",
+    "P008-O02",
+    "P008-O03",
+    "P008-O04",
+    "P008-O05",
+    "P008-O06",
+    "P008-O07",
+    "P008-O08",
+    "P008-O09",
+    "P008-O10",
+    "P008-S04",
+    "P008-V01",
+    "P008-V02",
+    "P008-V03",
+    "P008-V04",
+    "P008-V05",
+    "P008-V06",
+    "P008-V07",
+    "P008-V08",
+    "P008-V09",
+    "P008-V10"
+  ],
+  "affinities": {
+    "racchiudere": "vicino a custodire e conservare: contenere in se",
+    "richiamare": "vicino a evocare e risvegliare: oggetto diretto, non richiamare a",
+    "rivelare": "vicino a restituire: rendere manifesto, non un concetto nuovo"
+  },
+  "distinct_sentences": 1000,
+  "whole_thought_collisions": [],
+  "historical_part_reuse": [
+    "conserva",
+    "custodisce",
+    "evoca",
+    "può risvegliare",
+    "racchiude",
+    "restituisce",
+    "riporta",
+    "rivela",
+    "trattiene"
+  ],
+  "printed_door_collisions": {
+    "E": [
+      "conserva",
+      "custodisce",
+      "evoca",
+      "può risvegliare",
+      "restituisce",
+      "riporta",
+      "trattiene",
+      "un istante di esitazione.",
+      "un istante felice.",
+      "un nome caro.",
+      "un ricordo di viaggio.",
+      "un ricordo estivo.",
+      "una lettera incompiuta",
+      "una scena di commiato.",
+      "una scena domestica."
+    ]
+  },
+  "internal_duplicates": 0,
+  "intravisto_participles": [
+    "intravedente",
+    "intravedenti",
+    "intraveduta",
+    "intravedute",
+    "intraveduti",
+    "intraveduto"
+  ],
+  "witnesses_missed": [],
+  "admitted": 0,
+  "editorial": "EDITORIAL_REVIEW",
+  "live_unchanged": true,
+  "marker": true,
+  "canonical_version": "tg-scale-08-1"
+}

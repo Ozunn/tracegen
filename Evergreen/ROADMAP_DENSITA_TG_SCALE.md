@@ -42,6 +42,8 @@ Gate: famiglie almeno 3×3×3 poi crescenti, nuove frasi multi-origine realmente
 
 Misure TG-SCALE-08, 16/12/2026. Il pack casellario 007 non è un cubo 10×10×10: 1000 combinazioni, 960 tipate, 40 giri a vuoto sulla stessa testa. I tre «può» che ripetono un verbo già presente non contano come centri nuovi. Il rettangolo onesto 10×7×7, 490 prove, è tutto tipato ed è la quinta porta, insieme alle quattro precedenti. Anteprima: 5 porte, 259 parole, 3,60 per pagina di testo, media forme 2,64, ammesse 0. La classe del soggetto è allargata e misurata a parte: i due pezzi proposti passano e non sono stati infilati nel cubo. D04 non è aperto.
 
+Misure TG-SCALE-09, 16/12/2026. Il pack 008 non sostituisce la porta E. Sul contratto ufficiale, 630 combinazioni su 700 sono tipate; le 70 che mancano usano «Un volto intravisto», parola assente dal dizionario. La proposta con tre verbi nuovi, non promossa, arriva a 900 su 1000: il buco è lo stesso soggetto. L'anteprima resta quella di SCALE-08. D04 non è aperto.
+
 ### D04 — Allocazione globale e crescita reale [TODO]
 - [ ] Ottimizzare 24 porte, non campioni fissi; usare l'intero pool eleggibile, non soltanto l'ultimo pack.
 - [ ] Scelta congiunta di tagli, frammenti, porte; non scartare tutto un pensiero non protetto se un suo pezzo è già usato. Conservare T esattamente.

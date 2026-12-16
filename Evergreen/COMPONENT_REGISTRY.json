@@ -86,6 +86,19 @@
       ]
     },
     {
+      "id": "tg_scale_09",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-16",
+      "note": "Pack 008 parziale. Proposta tg-scale-09-candidate non promossa. 900 tipate su 1000. Buco: intravisto assente dal dizionario. Porta E non sostituita. Vivo invariato. No CURRENT.",
+      "paths": [
+        "studio/services/porte_contract.py",
+        "studio/services/porte_argument_shape.py",
+        "studio/tests/test_tg_scale_09.py",
+        "Esperimenti/tg_scale_09/staging/semantic_contracts_candidate.json",
+        "Esperimenti/tg_scale_09/run_scale09.py"
+      ]
+    },
+    {
       "id": "tg_scale_08",
       "status": "TESTED_IN_DOMAIN",
       "date": "2026-12-16",

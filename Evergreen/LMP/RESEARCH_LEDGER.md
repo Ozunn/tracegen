@@ -982,5 +982,14 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Test: `studio/tests/test_tg_scale_08.py` insieme ai test di scala 02, 05, 06 e 07, 21 prove. Comando `Esperimenti/tg_scale_08/run_scale08.py`, 0,9 secondi. Stazione Libro fotografata, copertina «CASELLARIO · 5 porte».
 - Risultato: 1000 combinazioni, 960 tipate, 40 giri a vuoto. Rettangolo 10×7×7, 490 prove, tutte tipate. Libro: 5 porte, 259 parole, 3,60 per pagina di testo, media forme 2,64, ammesse 0. Profumo e canzone passano da soli e non sono nella porta. Non e' il libro.
 
+## 2026-12-16 — TG-SCALE-09 / tre verbi proposti, non promossi
+
+- Problema: il contratto ufficiale ha sette verbi e il pack ne propone dieci. Una forma, «intravisto», e la preposizione elisa «d'» potevano bucare il cubo per cause diverse.
+- Data: 2026-12-16
+- Fonti: Treccani racchiudere (https://www.treccani.it/vocabolario/racchiudere/), senso figurato «contenere in sé»; richiamare (https://www.treccani.it/vocabolario/richiamare/), accezione 2c, oggetto diretto di associazione, distinta da «richiamare a»; rivelare (https://www.treccani.it/vocabolario/rivelare/), «far conoscere» e «manifestare», con l'esempio «rivelare un nome». De Mauro conferma il figurato di racchiudere (https://dizionario.internazionale.it/parola/racchiudere). Non sono state copiate schede.
+- Decisione: i tre verbi stanno in una proposta versionata, non nel contratto ufficiale. Dieci lemmi non sono dieci concetti: racchiudere è vicino a custodire, richiamare a evocare, rivelare a restituire. «d'» si legge come «di» solo se il resto è una parola nominale nota. Una forma assente dal dizionario non si inventa.
+- Test: `studio/tests/test_tg_scale_09.py` insieme ai test di scala 02, 05, 06, 07 e 08, 24 prove. Comando `Esperimenti/tg_scale_09/run_scale09.py`. L'anteprima non è stata rigenerata.
+- Risultato: proposta 900 tipate su 1000. Contratto ufficiale 630 su 700. Il buco unico è «Un volto intravisto»; il dizionario ha «intraveduto», non «intravisto». Nessun pensiero intero dei 6100 è stato ricopiato. Porta E invariata. Ammesse 0. Non e' il libro.
+
 
 
