@@ -1,0 +1,39 @@
+{
+  "import": [
+    {
+      "lot": "TRACEGEN_PACK_001",
+      "ok": true,
+      "inserted": 1000,
+      "rows": 1000
+    },
+    {
+      "lot": "TRACEGEN_PACK_002",
+      "ok": true,
+      "inserted": 1100,
+      "rows": 1100
+    },
+    {
+      "lot": "PACK_003",
+      "ok": true,
+      "inserted": 1000,
+      "rows": 1000
+    }
+  ],
+  "undo": {
+    "TRACEGEN_PACK_001": 1000,
+    "PACK_003": 1000
+  },
+  "live": true,
+  "best": {
+    "layout": "C",
+    "words": 2147,
+    "doors": 15
+  },
+  "pdf": {
+    "sha256": "9f0a505f00f065bacc7c5c3ea0674a716f4ea0d826d1f1edde667893f675a41a",
+    "words": 2147,
+    "layout": "C",
+    "snapshot_id": "7fae2a09234888c751e64190b17492b6"
+  },
+  "seconds": 84.6
+}

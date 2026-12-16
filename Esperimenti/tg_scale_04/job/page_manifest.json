@@ -1,0 +1,6631 @@
+[
+  {
+    "page": 5,
+    "family": "A",
+    "kind": "choice",
+    "counts": [
+      20,
+      20,
+      16
+    ]
+  },
+  {
+    "page": 6,
+    "family": "B",
+    "kind": "choice",
+    "counts": [
+      20,
+      20,
+      16
+    ]
+  },
+  {
+    "page": 7,
+    "family": "C",
+    "kind": "choice",
+    "counts": [
+      20,
+      20,
+      15
+    ]
+  },
+  {
+    "page": 8,
+    "family": "D",
+    "kind": "choice",
+    "counts": [
+      20,
+      20,
+      14
+    ]
+  },
+  {
+    "page": 9,
+    "family": "E",
+    "kind": "choice",
+    "counts": [
+      20,
+      20,
+      15
+    ]
+  },
+  {
+    "page": 10,
+    "family": "F",
+    "kind": "choice",
+    "counts": [
+      20,
+      20,
+      19
+    ]
+  },
+  {
+    "page": 11,
+    "family": "G",
+    "kind": "choice",
+    "counts": [
+      20,
+      20,
+      12
+    ]
+  },
+  {
+    "page": 12,
+    "family": "H",
+    "kind": "choice",
+    "counts": [
+      20,
+      6,
+      19
+    ]
+  },
+  {
+    "page": 13,
+    "family": "J",
+    "kind": "choice",
+    "counts": [
+      20,
+      20,
+      13
+    ]
+  },
+  {
+    "page": 14,
+    "family": "K",
+    "kind": "choice",
+    "counts": [
+      10,
+      10,
+      4
+    ]
+  },
+  {
+    "page": 15,
+    "family": "L",
+    "kind": "choice",
+    "counts": [
+      10,
+      10,
+      9
+    ]
+  },
+  {
+    "page": 16,
+    "family": "M",
+    "kind": "choice",
+    "counts": [
+      10,
+      3,
+      10
+    ]
+  },
+  {
+    "page": 17,
+    "family": "N",
+    "kind": "choice",
+    "counts": [
+      20,
+      20,
+      17
+    ]
+  },
+  {
+    "page": 18,
+    "family": "P",
+    "kind": "choice",
+    "counts": [
+      20,
+      20,
+      13
+    ]
+  },
+  {
+    "page": 19,
+    "family": "Q",
+    "kind": "choice",
+    "counts": [
+      10,
+      10,
+      3
+    ]
+  },
+  {
+    "page": 20,
+    "family": "R",
+    "kind": "choice",
+    "counts": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 21,
+    "family": "S",
+    "kind": "choice",
+    "counts": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 22,
+    "family": "T",
+    "kind": "choice",
+    "counts": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 23,
+    "family": "U",
+    "kind": "choice",
+    "counts": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 24,
+    "family": "V",
+    "kind": "choice",
+    "counts": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 25,
+    "family": "W",
+    "kind": "choice",
+    "counts": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 26,
+    "family": "X",
+    "kind": "choice",
+    "counts": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 27,
+    "family": "Y",
+    "kind": "choice",
+    "counts": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 28,
+    "family": "Z",
+    "kind": "choice",
+    "counts": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 29,
+    "family": "A",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 8,
+    "words": 80,
+    "records": [
+      {
+        "n": 1,
+        "text": "Un'opportunità limitata richiede criteri",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 157.395
+      },
+      {
+        "n": 2,
+        "text": "Un'eredità di conoscenze",
+        "x": 209.08,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 100.118
+      },
+      {
+        "n": 3,
+        "text": "Le vecchie lettere riconsegnano la",
+        "x": 35,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 133.182
+      },
+      {
+        "n": 4,
+        "text": "I luoghi dell'infanzia riconsegnano le",
+        "x": 184.867,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 146.465
+      },
+      {
+        "n": 5,
+        "text": "Le storie di famiglia",
+        "x": 35,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 78.593
+      },
+      {
+        "n": 6,
+        "text": "I piccoli ritorni riaccendono un",
+        "x": 130.277,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 125.811
+      },
+      {
+        "n": 7,
+        "text": "Le stanze vuote",
+        "x": 272.773,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 61.625
+      },
+      {
+        "n": 8,
+        "text": "I racconti dei nonni rievocano l'atmosfera di un",
+        "x": 35,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 189.641
+      },
+      {
+        "n": 9,
+        "text": "Le stagioni della vita",
+        "x": 241.325,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 81.154
+      },
+      {
+        "n": 10,
+        "text": "I lutti",
+        "x": 339.164,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 22.89
+      },
+      {
+        "n": 11,
+        "text": "Le conversazioni tardive riordinano i",
+        "x": 35,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 146.559
+      },
+      {
+        "n": 12,
+        "text": "I viaggi di ritorno",
+        "x": 202.928,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 69.647
+      },
+      {
+        "n": 13,
+        "text": "Le testimonianze concordanti",
+        "x": 35,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 119.259
+      },
+      {
+        "n": 14,
+        "text": "I gesti di riconciliazione",
+        "x": 175.628,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 94.269
+      },
+      {
+        "n": 15,
+        "text": "Le fotografie senza",
+        "x": 291.267,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 74.907
+      },
+      {
+        "n": 16,
+        "text": "I",
+        "x": 35,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 3.57
+      },
+      {
+        "n": 17,
+        "text": "Le persone in pensione riscoprono",
+        "x": 59.939,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 137.75
+      },
+      {
+        "n": 18,
+        "text": "I lettori adulti",
+        "x": 219.058,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 55.682
+      },
+      {
+        "n": 19,
+        "text": "Le lettere mai spedite",
+        "x": 296.109,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 84.578
+      },
+      {
+        "n": 20,
+        "text": "I racconti serali ricapitolano gli",
+        "x": 35,
+        "y": 414.125,
+        "label_width": 13.369,
+        "text_width": 123.27
+      }
+    ]
+  },
+  {
+    "page": 30,
+    "family": "A",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 4,
+    "words": 20,
+    "records": [
+      {
+        "n": 1,
+        "text": "facciamo",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 36.204
+      },
+      {
+        "n": 2,
+        "text": "informano",
+        "x": 77.889,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 43.26
+      },
+      {
+        "n": 3,
+        "text": "avvertono",
+        "x": 137.833,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 40.226
+      },
+      {
+        "n": 4,
+        "text": "iniziano",
+        "x": 194.744,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 32.151
+      },
+      {
+        "n": 5,
+        "text": "abbiamo",
+        "x": 243.579,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 35.133
+      },
+      {
+        "n": 6,
+        "text": "hanno",
+        "x": 295.397,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 25.883
+      },
+      {
+        "n": 7,
+        "text": "avevamo",
+        "x": 337.964,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 35.038
+      },
+      {
+        "n": 8,
+        "text": "l'hanno",
+        "x": 25,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 30.503
+      },
+      {
+        "n": 9,
+        "text": "cercano",
+        "x": 72.187,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 31.08
+      },
+      {
+        "n": 10,
+        "text": "tollerano",
+        "x": 119.952,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 36.068
+      },
+      {
+        "n": 11,
+        "text": "scelgono",
+        "x": 177.389,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 34.787
+      },
+      {
+        "n": 12,
+        "text": "preferiscono",
+        "x": 233.545,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 50.169
+      },
+      {
+        "n": 13,
+        "text": "accettano",
+        "x": 305.083,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 38.357
+      },
+      {
+        "n": 14,
+        "text": "progettano",
+        "x": 25,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 44.342
+      },
+      {
+        "n": 15,
+        "text": "garantiscono",
+        "x": 90.711,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 51.471
+      },
+      {
+        "n": 16,
+        "text": "ammettono",
+        "x": 163.551,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 47.156
+      },
+      {
+        "n": 17,
+        "text": "ignoriamo",
+        "x": 232.076,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 41.517
+      },
+      {
+        "n": 18,
+        "text": "assumono",
+        "x": 294.962,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 40.614
+      },
+      {
+        "n": 19,
+        "text": "ignoravamo",
+        "x": 25,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 47.733
+      },
+      {
+        "n": 20,
+        "text": "intendiamo",
+        "x": 94.102,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 46.494
+      }
+    ]
+  },
+  {
+    "page": 31,
+    "family": "A",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 11,
+    "words": 88,
+    "records": [
+      {
+        "n": 1,
+        "text": "abitudine domestica può preservare un momento di tranquillità.",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 256.61
+      },
+      {
+        "n": 2,
+        "text": "abitudini che si influenzano reciprocamente.",
+        "x": 35,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 177.859
+      },
+      {
+        "n": 3,
+        "text": "abitudini di confronto.",
+        "x": 229.544,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 92.6
+      },
+      {
+        "n": 4,
+        "text": "anomalie può suggerire nuove direzioni.",
+        "x": 35,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 159.611
+      },
+      {
+        "n": 5,
+        "text": "approvazione interiorizza le richieste del gruppo.",
+        "x": 35,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 193.294
+      },
+      {
+        "n": 6,
+        "text": "approvazione, prova a nominare la scelta che faresti anche senza pubblico.",
+        "x": 35,
+        "y": 453.5,
+        "label_width": 8.685,
+        "text_width": 293.423
+      },
+      {
+        "n": 7,
+        "text": "attenzione ai diversi tempi di adattamento.",
+        "x": 35,
+        "y": 440.375,
+        "label_width": 8.685,
+        "text_width": 169.764
+      },
+      {
+        "n": 8,
+        "text": "attenzione alle differenze di partenza.",
+        "x": 221.449,
+        "y": 440.375,
+        "label_width": 8.685,
+        "text_width": 147.903
+      },
+      {
+        "n": 9,
+        "text": "attenzione alle voci più deboli.",
+        "x": 35,
+        "y": 427.25,
+        "label_width": 8.685,
+        "text_width": 121.233
+      },
+      {
+        "n": 10,
+        "text": "attenzione anche quando richiede una pausa.",
+        "x": 172.918,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 179.33
+      },
+      {
+        "n": 11,
+        "text": "attenzione per le decisioni espressive.",
+        "x": 35,
+        "y": 414.125,
+        "label_width": 13.369,
+        "text_width": 146.391
+      },
+      {
+        "n": 12,
+        "text": "autonomia intraprende un percorso incerto.",
+        "x": 202.76,
+        "y": 414.125,
+        "label_width": 13.369,
+        "text_width": 176.001
+      },
+      {
+        "n": 13,
+        "text": "autonomia progetta una diversa organizzazione della giornata.",
+        "x": 35,
+        "y": 401.0,
+        "label_width": 13.369,
+        "text_width": 246.194
+      },
+      {
+        "n": 14,
+        "text": "cambiamenti praticabili.",
+        "x": 35,
+        "y": 387.875,
+        "label_width": 13.369,
+        "text_width": 97.545
+      },
+      {
+        "n": 15,
+        "text": "cambiamenti rimuovono abitudini di spreco.",
+        "x": 153.914,
+        "y": 387.875,
+        "label_width": 13.369,
+        "text_width": 179.613
+      },
+      {
+        "n": 16,
+        "text": "chi altrimenti resterebbe solo.",
+        "x": 35,
+        "y": 374.75,
+        "label_width": 13.369,
+        "text_width": 117.936
+      }
+    ]
+  },
+  {
+    "page": 32,
+    "family": "B",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 6,
+    "words": 58,
+    "records": [
+      {
+        "n": 1,
+        "text": "Le date",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 29.222
+      },
+      {
+        "n": 2,
+        "text": "I chiarimenti tardivi",
+        "x": 70.906,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 80.02
+      },
+      {
+        "n": 3,
+        "text": "Le cure quotidiane",
+        "x": 167.611,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 75.632
+      },
+      {
+        "n": 4,
+        "text": "I gesti ripetuti",
+        "x": 259.928,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 56.018
+      },
+      {
+        "n": 5,
+        "text": "Le scelte generose",
+        "x": 25,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 70.592
+      },
+      {
+        "n": 6,
+        "text": "I cambiamenti imprevisti",
+        "x": 112.276,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 100.475
+      },
+      {
+        "n": 7,
+        "text": "Le partenze",
+        "x": 229.435,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 46.463
+      },
+      {
+        "n": 8,
+        "text": "I rituali serali",
+        "x": 292.583,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 52.238
+      },
+      {
+        "n": 9,
+        "text": "Le opere incompiute interrogano la nostra",
+        "x": 25,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 168.83
+      },
+      {
+        "n": 10,
+        "text": "I ricordi contraddittori",
+        "x": 210.514,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 91.791
+      },
+      {
+        "n": 11,
+        "text": "I bambini",
+        "x": 323.675,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 39.533
+      },
+      {
+        "n": 12,
+        "text": "Le persone riflessive",
+        "x": 25,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 79.79
+      },
+      {
+        "n": 13,
+        "text": "Le",
+        "x": 126.159,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 10.227
+      },
+      {
+        "n": 14,
+        "text": "Chi raccoglie ricordi racimola",
+        "x": 157.755,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 118.493
+      },
+      {
+        "n": 15,
+        "text": "Le famiglie separate racimolano",
+        "x": 25,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 126.126
+      },
+      {
+        "n": 16,
+        "text": "I testimoni anziani",
+        "x": 172.495,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 74.477
+      },
+      {
+        "n": 17,
+        "text": "Le sorelle adulte",
+        "x": 268.341,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 64.701
+      },
+      {
+        "n": 18,
+        "text": "I lettori",
+        "x": 25,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 30.156
+      },
+      {
+        "n": 19,
+        "text": "Le abitudini sane",
+        "x": 76.525,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 68.649
+      },
+      {
+        "n": 20,
+        "text": "I racconti",
+        "x": 166.544,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 38.525
+      }
+    ]
+  },
+  {
+    "page": 33,
+    "family": "B",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 4,
+    "words": 20,
+    "records": [
+      {
+        "n": 1,
+        "text": "consideriamo",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 54.023
+      },
+      {
+        "n": 2,
+        "text": "erano",
+        "x": 105.707,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 22.533
+      },
+      {
+        "n": 3,
+        "text": "compongono",
+        "x": 144.925,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 54.338
+      },
+      {
+        "n": 4,
+        "text": "legate",
+        "x": 215.947,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 22.764
+      },
+      {
+        "n": 5,
+        "text": "ripartiscono",
+        "x": 255.396,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 48.699
+      },
+      {
+        "n": 6,
+        "text": "date",
+        "x": 320.779,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 16.895
+      },
+      {
+        "n": 7,
+        "text": "danno",
+        "x": 354.359,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 25.788
+      },
+      {
+        "n": 8,
+        "text": "davanti",
+        "x": 35,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 29.705
+      },
+      {
+        "n": 9,
+        "text": "perdonano",
+        "x": 81.389,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 44.037
+      },
+      {
+        "n": 10,
+        "text": "adattano",
+        "x": 142.111,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 35.217
+      },
+      {
+        "n": 11,
+        "text": "ricavate",
+        "x": 198.697,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 30.723
+      },
+      {
+        "n": 12,
+        "text": "annotate",
+        "x": 250.79,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 35.354
+      },
+      {
+        "n": 13,
+        "text": "interrogano",
+        "x": 307.512,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 47.219
+      },
+      {
+        "n": 14,
+        "text": "ricavano",
+        "x": 35,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 34.073
+      },
+      {
+        "n": 15,
+        "text": "restituiscono",
+        "x": 90.442,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 51.87
+      },
+      {
+        "n": 16,
+        "text": "smascherano",
+        "x": 163.681,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 51.356
+      },
+      {
+        "n": 17,
+        "text": "riconoscono",
+        "x": 236.406,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 49.896
+      },
+      {
+        "n": 18,
+        "text": "dichiarate",
+        "x": 307.671,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 39.417
+      },
+      {
+        "n": 19,
+        "text": "rispecchiano",
+        "x": 35,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 50.474
+      },
+      {
+        "n": 20,
+        "text": "assecondano",
+        "x": 106.843,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 50.327
+      }
+    ]
+  },
+  {
+    "page": 34,
+    "family": "B",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 7,
+    "words": 72,
+    "records": [
+      {
+        "n": 1,
+        "text": "chi cerca tranquillità.",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 84.431
+      },
+      {
+        "n": 2,
+        "text": "chi deve scegliere.",
+        "x": 126.115,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 70.088
+      },
+      {
+        "n": 3,
+        "text": "chi di solito tace.",
+        "x": 212.887,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 66.885
+      },
+      {
+        "n": 4,
+        "text": "chi ha vissuto la solitudine.",
+        "x": 25,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 107.394
+      },
+      {
+        "n": 5,
+        "text": "chi l'ascolta.",
+        "x": 149.079,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 48.447
+      },
+      {
+        "n": 6,
+        "text": "chi ne subirà le conseguenze.",
+        "x": 214.21,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 114.219
+      },
+      {
+        "n": 7,
+        "text": "chi si sente escluso.",
+        "x": 25,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 75.758
+      },
+      {
+        "n": 8,
+        "text": "chi temeva di non riuscire.",
+        "x": 117.442,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 105.137
+      },
+      {
+        "n": 9,
+        "text": "chi temeva il peggio.",
+        "x": 239.263,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 80.955
+      },
+      {
+        "n": 10,
+        "text": "chi vive lontano.",
+        "x": 25,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 66.224
+      },
+      {
+        "n": 11,
+        "text": "chiarezza attraverso un esperimento limitato.",
+        "x": 112.593,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 178.542
+      },
+      {
+        "n": 12,
+        "text": "chiarezza preferisce una risposta verificabile.",
+        "x": 25,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 175.298
+      },
+      {
+        "n": 13,
+        "text": "ciò che dovrà rimanere disponibile agli altri.",
+        "x": 25,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 173.891
+      },
+      {
+        "n": 14,
+        "text": "ciò che merita di essere conservato.",
+        "x": 220.26,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 138.317
+      },
+      {
+        "n": 15,
+        "text": "ciò che possiamo riceverne.",
+        "x": 25,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 108.381
+      },
+      {
+        "n": 16,
+        "text": "ciò che potrebbe spiegare un errore futuro.",
+        "x": 154.75,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 170.552
+      }
+    ]
+  },
+  {
+    "page": 35,
+    "family": "C",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 8,
+    "words": 75,
+    "records": [
+      {
+        "n": 1,
+        "text": "Le nuove testimonianze",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 95.319
+      },
+      {
+        "n": 2,
+        "text": "I primi chiarimenti",
+        "x": 147.004,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 76.241
+      },
+      {
+        "n": 3,
+        "text": "Le scoperte inattese",
+        "x": 239.929,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 78.215
+      },
+      {
+        "n": 4,
+        "text": "Le visite reciproche",
+        "x": 35,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 77.333
+      },
+      {
+        "n": 5,
+        "text": "Le nuove prove",
+        "x": 129.017,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 62.244
+      },
+      {
+        "n": 6,
+        "text": "I gesti riparatori",
+        "x": 207.946,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 63.683
+      },
+      {
+        "n": 7,
+        "text": "I quaderni scolastici restituiscono la",
+        "x": 35,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 142.464
+      },
+      {
+        "n": 8,
+        "text": "Le reazioni alle critiche contraddistinguono",
+        "x": 194.149,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 173.639
+      },
+      {
+        "n": 9,
+        "text": "I gesti senza spettatori",
+        "x": 35,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 87.266
+      },
+      {
+        "n": 10,
+        "text": "I momenti di stanchezza smascherano le abitudini",
+        "x": 138.95,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 198.377
+      },
+      {
+        "n": 11,
+        "text": "Le risposte troppo rapide",
+        "x": 35,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 100.653
+      },
+      {
+        "n": 12,
+        "text": "Le aspettative rigide",
+        "x": 157.022,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 79.527
+      },
+      {
+        "n": 13,
+        "text": "I giudizi frettolosi travisano le",
+        "x": 257.919,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 118.577
+      },
+      {
+        "n": 14,
+        "text": "Le esperienze nuove",
+        "x": 35,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 80.199
+      },
+      {
+        "n": 15,
+        "text": "I conflitti interiori scompongono le",
+        "x": 136.568,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 141.792
+      },
+      {
+        "n": 16,
+        "text": "Gli amici sinceri riconoscono i",
+        "x": 35,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 121.349
+      },
+      {
+        "n": 17,
+        "text": "Le persone",
+        "x": 177.718,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 43.607
+      },
+      {
+        "n": 18,
+        "text": "I giovani adulti",
+        "x": 242.694,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 60.438
+      },
+      {
+        "n": 19,
+        "text": "I gesti consapevoli",
+        "x": 35,
+        "y": 414.125,
+        "label_width": 13.369,
+        "text_width": 72.723
+      },
+      {
+        "n": 20,
+        "text": "Le letture adulte",
+        "x": 129.092,
+        "y": 414.125,
+        "label_width": 13.369,
+        "text_width": 65.72
+      }
+    ]
+  },
+  {
+    "page": 36,
+    "family": "C",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 4,
+    "words": 20,
+    "records": [
+      {
+        "n": 1,
+        "text": "smentiscono",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 50.673
+      },
+      {
+        "n": 2,
+        "text": "contestano",
+        "x": 92.358,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 44.027
+      },
+      {
+        "n": 3,
+        "text": "ascoltate",
+        "x": 153.069,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 34.451
+      },
+      {
+        "n": 4,
+        "text": "dichiarano",
+        "x": 204.204,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 42.767
+      },
+      {
+        "n": 5,
+        "text": "sottolineano",
+        "x": 263.655,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 50.043
+      },
+      {
+        "n": 6,
+        "text": "adottano",
+        "x": 330.383,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 36.225
+      },
+      {
+        "n": 7,
+        "text": "condividono",
+        "x": 25,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 51.324
+      },
+      {
+        "n": 8,
+        "text": "confortano",
+        "x": 93.009,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 45.287
+      },
+      {
+        "n": 9,
+        "text": "avvicinano",
+        "x": 154.98,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 43.281
+      },
+      {
+        "n": 10,
+        "text": "ascoltano",
+        "x": 214.946,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 37.8
+      },
+      {
+        "n": 11,
+        "text": "comprendono",
+        "x": 274.115,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 57.488
+      },
+      {
+        "n": 12,
+        "text": "coinvolgono",
+        "x": 25,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 50.411
+      },
+      {
+        "n": 13,
+        "text": "concedono",
+        "x": 96.78,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 44.636
+      },
+      {
+        "n": 14,
+        "text": "allontanano",
+        "x": 162.785,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 47.933
+      },
+      {
+        "n": 15,
+        "text": "ospitano",
+        "x": 232.087,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 34.839
+      },
+      {
+        "n": 16,
+        "text": "sostituiscono",
+        "x": 288.295,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 52.857
+      },
+      {
+        "n": 17,
+        "text": "riconoscevano",
+        "x": 25,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 57.582
+      },
+      {
+        "n": 18,
+        "text": "esaminano",
+        "x": 103.951,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 42.893
+      },
+      {
+        "n": 19,
+        "text": "assegnano",
+        "x": 168.213,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 40.11
+      },
+      {
+        "n": 20,
+        "text": "organizzate",
+        "x": 229.693,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 45.077
+      }
+    ]
+  },
+  {
+    "page": 37,
+    "family": "C",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 9,
+    "words": 82,
+    "records": [
+      {
+        "n": 1,
+        "text": "ciò che senti da ciò che intendi fare.",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 141.225
+      },
+      {
+        "n": 2,
+        "text": "ciò che serve da ciò che distrae.",
+        "x": 192.91,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 122.21
+      },
+      {
+        "n": 3,
+        "text": "ciò che viene omesso.",
+        "x": 35,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 84.882
+      },
+      {
+        "n": 4,
+        "text": "ciò che è sostituibile da ciò che merita cura.",
+        "x": 136.567,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 171.633
+      },
+      {
+        "n": 5,
+        "text": "competenze ancora poco conosciute.",
+        "x": 35,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 147.284
+      },
+      {
+        "n": 6,
+        "text": "competenze ancora prive di un nome.",
+        "x": 198.968,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 150.181
+      },
+      {
+        "n": 7,
+        "text": "competenze nuove, scegli una risorsa che possa insegnartele concretamente.",
+        "x": 35,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 299.607
+      },
+      {
+        "n": 8,
+        "text": "comportamenti che possono essere verificati.",
+        "x": 35,
+        "y": 453.5,
+        "label_width": 8.685,
+        "text_width": 178.511
+      },
+      {
+        "n": 9,
+        "text": "comportamenti coerenti nel tempo.",
+        "x": 230.195,
+        "y": 453.5,
+        "label_width": 8.685,
+        "text_width": 142.621
+      },
+      {
+        "n": 10,
+        "text": "confusione, definiscila insieme a chi partecipa alla discussione.",
+        "x": 35,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 247.202
+      },
+      {
+        "n": 11,
+        "text": "connessioni difficili da programmare.",
+        "x": 35,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 149.163
+      },
+      {
+        "n": 12,
+        "text": "conseguenze anche senza intenzione.",
+        "x": 205.532,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 146.118
+      },
+      {
+        "n": 13,
+        "text": "conseguenze difficili da prevedere.",
+        "x": 35,
+        "y": 414.125,
+        "label_width": 13.369,
+        "text_width": 136.343
+      },
+      {
+        "n": 14,
+        "text": "continuità.",
+        "x": 192.712,
+        "y": 414.125,
+        "label_width": 13.369,
+        "text_width": 44.436
+      },
+      {
+        "n": 15,
+        "text": "contributi che possono essere contestati.",
+        "x": 35,
+        "y": 401.0,
+        "label_width": 13.369,
+        "text_width": 160.892
+      }
+    ]
+  },
+  {
+    "page": 38,
+    "family": "D",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 8,
+    "words": 80,
+    "records": [
+      {
+        "n": 1,
+        "text": "I cambiamenti di vita ridipingono le",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 143.745
+      },
+      {
+        "n": 2,
+        "text": "I desideri ricorrenti rispecchiano alcuni",
+        "x": 185.43,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 156.009
+      },
+      {
+        "n": 3,
+        "text": "Le risposte misurate",
+        "x": 25,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 80.084
+      },
+      {
+        "n": 4,
+        "text": "I piccoli atti di fiducia",
+        "x": 121.768,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 87.864
+      },
+      {
+        "n": 5,
+        "text": "Le reazioni diverse smentiscono",
+        "x": 226.317,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 126.41
+      },
+      {
+        "n": 6,
+        "text": "I gesti di autonomia contestano le",
+        "x": 25,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 134.411
+      },
+      {
+        "n": 7,
+        "text": "I cambiamenti del corpo",
+        "x": 176.095,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 97.902
+      },
+      {
+        "n": 8,
+        "text": "Le parole scelte con",
+        "x": 290.682,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 78.172
+      },
+      {
+        "n": 9,
+        "text": "I momenti di solitudine sottolineano la qualità del",
+        "x": 25,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 199.7
+      },
+      {
+        "n": 10,
+        "text": "Le persone consapevoli rifiutano i",
+        "x": 25,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 135.261
+      },
+      {
+        "n": 11,
+        "text": "I gruppi",
+        "x": 181.63,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 32.75
+      },
+      {
+        "n": 12,
+        "text": "Le circostanze nuove",
+        "x": 235.749,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 83.696
+      },
+      {
+        "n": 13,
+        "text": "I rapporti di fiducia",
+        "x": 25,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 78.719
+      },
+      {
+        "n": 14,
+        "text": "Le definizioni prudenti",
+        "x": 125.088,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 93.02
+      },
+      {
+        "n": 15,
+        "text": "I confini espliciti",
+        "x": 239.477,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 67.557
+      },
+      {
+        "n": 16,
+        "text": "Le esperienze indipendenti",
+        "x": 25,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 107.142
+      },
+      {
+        "n": 17,
+        "text": "I diritti riconosciuti",
+        "x": 153.511,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 78.834
+      },
+      {
+        "n": 18,
+        "text": "Le coppie attente",
+        "x": 253.715,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 69.279
+      },
+      {
+        "n": 19,
+        "text": "I vicini solidali",
+        "x": 25,
+        "y": 414.125,
+        "label_width": 13.369,
+        "text_width": 58.181
+      },
+      {
+        "n": 20,
+        "text": "Le comunità solidali",
+        "x": 104.55,
+        "y": 414.125,
+        "label_width": 13.369,
+        "text_width": 81.48
+      }
+    ]
+  },
+  {
+    "page": 39,
+    "family": "D",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 4,
+    "words": 20,
+    "records": [
+      {
+        "n": 1,
+        "text": "abbandonano",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 55.724
+      },
+      {
+        "n": 2,
+        "text": "invertono",
+        "x": 107.408,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 39.553
+      },
+      {
+        "n": 3,
+        "text": "aggirano",
+        "x": 163.646,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 34.335
+      },
+      {
+        "n": 4,
+        "text": "distribuiscono",
+        "x": 214.666,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 57.771
+      },
+      {
+        "n": 5,
+        "text": "rimuovono",
+        "x": 289.122,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 45.518
+      },
+      {
+        "n": 6,
+        "text": "sbloccano",
+        "x": 35,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 39.995
+      },
+      {
+        "n": 7,
+        "text": "ferite",
+        "x": 91.679,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 20.905
+      },
+      {
+        "n": 8,
+        "text": "percepiscono",
+        "x": 129.269,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 53.046
+      },
+      {
+        "n": 9,
+        "text": "soffocano",
+        "x": 199.0,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 39.669
+      },
+      {
+        "n": 10,
+        "text": "sorprendono",
+        "x": 255.354,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 51.944
+      },
+      {
+        "n": 11,
+        "text": "commuovono",
+        "x": 35,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 57.078
+      },
+      {
+        "n": 12,
+        "text": "inquietano",
+        "x": 113.447,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 44.027
+      },
+      {
+        "n": 13,
+        "text": "affaticano",
+        "x": 178.843,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 40.131
+      },
+      {
+        "n": 14,
+        "text": "esauriscono",
+        "x": 240.344,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 46.893
+      },
+      {
+        "n": 15,
+        "text": "contengono",
+        "x": 308.606,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 48.458
+      },
+      {
+        "n": 16,
+        "text": "rasserenano",
+        "x": 35,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 46.652
+      },
+      {
+        "n": 17,
+        "text": "verificano",
+        "x": 103.021,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 39.89
+      },
+      {
+        "n": 18,
+        "text": "distinguono",
+        "x": 164.28,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 48.731
+      },
+      {
+        "n": 19,
+        "text": "decifrano",
+        "x": 234.38,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 38.031
+      },
+      {
+        "n": 20,
+        "text": "approfondiscono",
+        "x": 293.78,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 69.363
+      }
+    ]
+  },
+  {
+    "page": 40,
+    "family": "D",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 7,
+    "words": 57,
+    "records": [
+      {
+        "n": 1,
+        "text": "contributi meritevoli.",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 86.342
+      },
+      {
+        "n": 2,
+        "text": "conversazioni importanti.",
+        "x": 128.026,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 102.953
+      },
+      {
+        "n": 3,
+        "text": "criteri comprensibili di accesso.",
+        "x": 247.663,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 124.509
+      },
+      {
+        "n": 4,
+        "text": "direzione, conserva ciò che hai imparato durante il tentativo precedente.",
+        "x": 25,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 286.367
+      },
+      {
+        "n": 5,
+        "text": "elementi prima considerati distanti.",
+        "x": 25,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 141.12
+      },
+      {
+        "n": 6,
+        "text": "energie destinate al presente.",
+        "x": 182.805,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 113.169
+      },
+      {
+        "n": 7,
+        "text": "energie per altre direzioni.",
+        "x": 25,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 103.184
+      },
+      {
+        "n": 8,
+        "text": "esperienze altrimenti isolate.",
+        "x": 144.868,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 112.445
+      },
+      {
+        "n": 9,
+        "text": "fenomeni sostanzialmente differenti.",
+        "x": 25,
+        "y": 453.5,
+        "label_width": 8.685,
+        "text_width": 146.297
+      },
+      {
+        "n": 10,
+        "text": "forme spesso prive di spettatori.",
+        "x": 187.981,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 126.441
+      },
+      {
+        "n": 11,
+        "text": "fotografia può trattenere una storia intera.",
+        "x": 25,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 168.042
+      },
+      {
+        "n": 12,
+        "text": "generazioni che non si incontrano.",
+        "x": 214.411,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 137.55
+      },
+      {
+        "n": 13,
+        "text": "gesti apparentemente insignificanti.",
+        "x": 25,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 142.107
+      },
+      {
+        "n": 14,
+        "text": "gesto concreto.",
+        "x": 188.476,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 60.449
+      }
+    ]
+  },
+  {
+    "page": 41,
+    "family": "E",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 9,
+    "words": 78,
+    "records": [
+      {
+        "n": 1,
+        "text": "I genitori attenti",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 65.415
+      },
+      {
+        "n": 2,
+        "text": "Le risposte coerenti",
+        "x": 117.1,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 77.91
+      },
+      {
+        "n": 3,
+        "text": "I gesti prevedibili rassicurano chi",
+        "x": 211.694,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 130.148
+      },
+      {
+        "n": 4,
+        "text": "Le scuse pertinenti",
+        "x": 35,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 75.086
+      },
+      {
+        "n": 5,
+        "text": "I compromessi equi riconciliano",
+        "x": 126.77,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 128.93
+      },
+      {
+        "n": 6,
+        "text": "Le aspirazioni semplici",
+        "x": 272.384,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 90.615
+      },
+      {
+        "n": 7,
+        "text": "I piccoli timori",
+        "x": 35,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 59.945
+      },
+      {
+        "n": 8,
+        "text": "I familiari presenti comprendono i",
+        "x": 111.629,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 137.613
+      },
+      {
+        "n": 9,
+        "text": "Le riparazioni tempestive risarciscono chi",
+        "x": 35,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 164.819
+      },
+      {
+        "n": 10,
+        "text": "I gesti responsabili",
+        "x": 216.503,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 73.532
+      },
+      {
+        "n": 11,
+        "text": "Gli amici riconciliati perdonano certe",
+        "x": 35,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 149.321
+      },
+      {
+        "n": 12,
+        "text": "Le comunità accoglienti ospitano chi",
+        "x": 205.69,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 147.599
+      },
+      {
+        "n": 13,
+        "text": "Le comunità attente raccolgono i",
+        "x": 35,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 132.258
+      },
+      {
+        "n": 14,
+        "text": "I compagni solidali raccolgono le richieste di chi non",
+        "x": 35,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 209.328
+      },
+      {
+        "n": 15,
+        "text": "Le scelte collettive",
+        "x": 265.697,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 72.566
+      },
+      {
+        "n": 16,
+        "text": "I problemi comuni",
+        "x": 35,
+        "y": 414.125,
+        "label_width": 13.369,
+        "text_width": 75.978
+      },
+      {
+        "n": 17,
+        "text": "Le chiacchiere ostili",
+        "x": 132.347,
+        "y": 414.125,
+        "label_width": 13.369,
+        "text_width": 78.645
+      },
+      {
+        "n": 18,
+        "text": "Le responsabilità",
+        "x": 232.362,
+        "y": 414.125,
+        "label_width": 13.369,
+        "text_width": 67.651
+      },
+      {
+        "n": 19,
+        "text": "I decisori responsabili",
+        "x": 35,
+        "y": 401.0,
+        "label_width": 13.369,
+        "text_width": 86.531
+      },
+      {
+        "n": 20,
+        "text": "Le persone indipendenti",
+        "x": 142.9,
+        "y": 401.0,
+        "label_width": 13.369,
+        "text_width": 97.619
+      }
+    ]
+  },
+  {
+    "page": 42,
+    "family": "E",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 4,
+    "words": 20,
+    "records": [
+      {
+        "n": 1,
+        "text": "interpretano",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 50.295
+      },
+      {
+        "n": 2,
+        "text": "classificano",
+        "x": 91.98,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 45.455
+      },
+      {
+        "n": 3,
+        "text": "collegano",
+        "x": 154.119,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 38.105
+      },
+      {
+        "n": 4,
+        "text": "improvvisano",
+        "x": 208.908,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 54.989
+      },
+      {
+        "n": 5,
+        "text": "costruiscono",
+        "x": 280.581,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 51.377
+      },
+      {
+        "n": 6,
+        "text": "consegnano",
+        "x": 25,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 47.544
+      },
+      {
+        "n": 7,
+        "text": "risolvono",
+        "x": 89.229,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 37.727
+      },
+      {
+        "n": 8,
+        "text": "semplificano",
+        "x": 143.64,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 51.314
+      },
+      {
+        "n": 9,
+        "text": "premiano",
+        "x": 211.638,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 38.724
+      },
+      {
+        "n": 10,
+        "text": "rispettano",
+        "x": 267.047,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 40.541
+      },
+      {
+        "n": 11,
+        "text": "sostengono",
+        "x": 25,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 45.423
+      },
+      {
+        "n": 12,
+        "text": "accolgono",
+        "x": 91.792,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 40.961
+      },
+      {
+        "n": 13,
+        "text": "includono",
+        "x": 154.122,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 41.696
+      },
+      {
+        "n": 14,
+        "text": "escludono",
+        "x": 217.187,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 41.066
+      },
+      {
+        "n": 15,
+        "text": "cambiano",
+        "x": 279.622,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 39.543
+      },
+      {
+        "n": 16,
+        "text": "liberano",
+        "x": 25,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 33.033
+      },
+      {
+        "n": 17,
+        "text": "celebrano",
+        "x": 79.402,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 38.829
+      },
+      {
+        "n": 18,
+        "text": "perseguono",
+        "x": 139.601,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 46.578
+      },
+      {
+        "n": 19,
+        "text": "maturate",
+        "x": 207.548,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 36.278
+      },
+      {
+        "n": 20,
+        "text": "adeguate",
+        "x": 265.195,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 35.28
+      }
+    ]
+  },
+  {
+    "page": 43,
+    "family": "E",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 7,
+    "words": 75,
+    "records": [
+      {
+        "n": 1,
+        "text": "gesto può produrre cambiamenti difficili da osservare subito.",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 242.382
+      },
+      {
+        "n": 2,
+        "text": "gli effetti che produce nei casi difficili.",
+        "x": 35,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 151.567
+      },
+      {
+        "n": 3,
+        "text": "gli effetti sugli assenti.",
+        "x": 203.252,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 87.476
+      },
+      {
+        "n": 4,
+        "text": "gli eventi secondo informazioni incomplete.",
+        "x": 35,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 175.266
+      },
+      {
+        "n": 5,
+        "text": "gli interlocutori attenti.",
+        "x": 226.951,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 93.681
+      },
+      {
+        "n": 6,
+        "text": "gli interlocutori diffidenti.",
+        "x": 35,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 105.347
+      },
+      {
+        "n": 7,
+        "text": "gli oggetti ciò che le parole hanno dimenticato.",
+        "x": 157.031,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 186.165
+      },
+      {
+        "n": 8,
+        "text": "i cambiamenti appena avvenuti.",
+        "x": 35,
+        "y": 453.5,
+        "label_width": 8.685,
+        "text_width": 127.113
+      },
+      {
+        "n": 9,
+        "text": "i cambiamenti di entrambe le persone.",
+        "x": 178.798,
+        "y": 453.5,
+        "label_width": 8.685,
+        "text_width": 152.05
+      },
+      {
+        "n": 10,
+        "text": "i contributi individuali.",
+        "x": 35,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 93.692
+      },
+      {
+        "n": 11,
+        "text": "i criteri di un giudizio.",
+        "x": 150.061,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 88.463
+      },
+      {
+        "n": 12,
+        "text": "i diritti delle persone.",
+        "x": 259.893,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 84.242
+      },
+      {
+        "n": 13,
+        "text": "i dubbi.",
+        "x": 35,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 31.322
+      },
+      {
+        "n": 14,
+        "text": "i gesti che dovrà rendere più semplici.",
+        "x": 87.691,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 148.848
+      },
+      {
+        "n": 15,
+        "text": "i gesti di chi la abita.",
+        "x": 257.908,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 79.916
+      }
+    ]
+  },
+  {
+    "page": 44,
+    "family": "F",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 7,
+    "words": 68,
+    "records": [
+      {
+        "n": 1,
+        "text": "Il tempo condiviso",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 75.159
+      },
+      {
+        "n": 2,
+        "text": "Una fotografia sbiadita risveglia un",
+        "x": 116.844,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 139.304
+      },
+      {
+        "n": 3,
+        "text": "La distanza dagli eventi ridimensiona il",
+        "x": 25,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 154.403
+      },
+      {
+        "n": 4,
+        "text": "Ogni",
+        "x": 196.087,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 20.696
+      },
+      {
+        "n": 5,
+        "text": "Un ricordo incompleto",
+        "x": 233.467,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 93.377
+      },
+      {
+        "n": 6,
+        "text": "La voce di ieri",
+        "x": 25,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 55.419
+      },
+      {
+        "n": 7,
+        "text": "La nostalgia seleziona i",
+        "x": 97.104,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 90.227
+      },
+      {
+        "n": 8,
+        "text": "Un oggetto ereditato",
+        "x": 204.015,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 83.276
+      },
+      {
+        "n": 9,
+        "text": "Il presente",
+        "x": 303.975,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 41.664
+      },
+      {
+        "n": 10,
+        "text": "La maturità",
+        "x": 25,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 47.177
+      },
+      {
+        "n": 11,
+        "text": "Una promessa mantenuta",
+        "x": 93.546,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 102.931
+      },
+      {
+        "n": 12,
+        "text": "Una lettera mai spedita trattiene un",
+        "x": 217.847,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 141.194
+      },
+      {
+        "n": 13,
+        "text": "La memoria del corpo",
+        "x": 25,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 88.074
+      },
+      {
+        "n": 14,
+        "text": "Un anniversario inatteso riporta alla",
+        "x": 134.443,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 143.325
+      },
+      {
+        "n": 15,
+        "text": "Il silenzio della sera",
+        "x": 25,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 76.062
+      },
+      {
+        "n": 16,
+        "text": "Una lunga attesa",
+        "x": 122.431,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 66.496
+      },
+      {
+        "n": 17,
+        "text": "La fretta quotidiana",
+        "x": 210.297,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 80.136
+      },
+      {
+        "n": 18,
+        "text": "Un luogo abbandonato",
+        "x": 25,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 93.986
+      },
+      {
+        "n": 19,
+        "text": "L'infanzia",
+        "x": 140.355,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 40.142
+      },
+      {
+        "n": 20,
+        "text": "Una strada familiare",
+        "x": 201.866,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 80.724
+      }
+    ]
+  },
+  {
+    "page": 45,
+    "family": "F",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 3,
+    "words": 20,
+    "records": [
+      {
+        "n": 1,
+        "text": "informa",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 32.519
+      },
+      {
+        "n": 2,
+        "text": "stai",
+        "x": 84.203,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 13.451
+      },
+      {
+        "n": 3,
+        "text": "passo",
+        "x": 114.338,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 21.62
+      },
+      {
+        "n": 4,
+        "text": "passi",
+        "x": 152.643,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 18.995
+      },
+      {
+        "n": 5,
+        "text": "inizia",
+        "x": 188.322,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 21.41
+      },
+      {
+        "n": 6,
+        "text": "iniziale",
+        "x": 226.416,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 28.025
+      },
+      {
+        "n": 7,
+        "text": "ritorno",
+        "x": 271.125,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 28.823
+      },
+      {
+        "n": 8,
+        "text": "ha",
+        "x": 316.632,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 9.597
+      },
+      {
+        "n": 9,
+        "text": "continua",
+        "x": 342.914,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 36.152
+      },
+      {
+        "n": 10,
+        "text": "continuo",
+        "x": 35,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 37.16
+      },
+      {
+        "n": 11,
+        "text": "l'ha",
+        "x": 93.529,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 14.217
+      },
+      {
+        "n": 12,
+        "text": "aveva",
+        "x": 129.115,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 21.672
+      },
+      {
+        "n": 13,
+        "text": "l'aveva",
+        "x": 172.157,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 26.292
+      },
+      {
+        "n": 14,
+        "text": "hai",
+        "x": 219.818,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 12.17
+      },
+      {
+        "n": 15,
+        "text": "avevi",
+        "x": 253.357,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 20.055
+      },
+      {
+        "n": 16,
+        "text": "suggerisce",
+        "x": 294.781,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 39.995
+      },
+      {
+        "n": 17,
+        "text": "cerchi",
+        "x": 356.145,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 24.129
+      },
+      {
+        "n": 18,
+        "text": "cerca",
+        "x": 35,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 20.338
+      },
+      {
+        "n": 19,
+        "text": "conto",
+        "x": 76.708,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 23.51
+      },
+      {
+        "n": 20,
+        "text": "mostra",
+        "x": 121.587,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 27.752
+      }
+    ]
+  },
+  {
+    "page": 46,
+    "family": "F",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 14,
+    "words": 107,
+    "records": [
+      {
+        "n": 1,
+        "text": "accogliere la compagnia di una persona fidata.",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 182.595
+      },
+      {
+        "n": 2,
+        "text": "accogliere le esigenze delle nuove generazioni.",
+        "x": 25,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 180.495
+      },
+      {
+        "n": 3,
+        "text": "accogliere un oggetto dal valore personale.",
+        "x": 25,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 167.622
+      },
+      {
+        "n": 4,
+        "text": "accogliere un'attività senza scopo produttivo.",
+        "x": 25,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 179.949
+      },
+      {
+        "n": 5,
+        "text": "alterare il significato di un dono.",
+        "x": 221.634,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 129.139
+      },
+      {
+        "n": 6,
+        "text": "alterare le priorità del lavoro.",
+        "x": 25,
+        "y": 453.5,
+        "label_width": 8.685,
+        "text_width": 114.261
+      },
+      {
+        "n": 7,
+        "text": "alternare ricerca e realizzazione senza fretta.",
+        "x": 155.946,
+        "y": 453.5,
+        "label_width": 8.685,
+        "text_width": 171.633
+      },
+      {
+        "n": 8,
+        "text": "ammettere un tentativo proporzionato alle risorse.",
+        "x": 25,
+        "y": 440.375,
+        "label_width": 8.685,
+        "text_width": 200.246
+      },
+      {
+        "n": 9,
+        "text": "ampliare la comprensione di una situazione.",
+        "x": 25,
+        "y": 427.25,
+        "label_width": 8.685,
+        "text_width": 174.857
+      },
+      {
+        "n": 10,
+        "text": "anticipare una revisione ancora necessaria.",
+        "x": 25,
+        "y": 414.125,
+        "label_width": 13.369,
+        "text_width": 167.496
+      },
+      {
+        "n": 11,
+        "text": "aprire una strada personale di conoscenza.",
+        "x": 25,
+        "y": 401.0,
+        "label_width": 13.369,
+        "text_width": 166.929
+      },
+      {
+        "n": 12,
+        "text": "aprire uno spazio di indagine.",
+        "x": 213.298,
+        "y": 401.0,
+        "label_width": 13.369,
+        "text_width": 117.453
+      },
+      {
+        "n": 13,
+        "text": "assumere.",
+        "x": 25,
+        "y": 387.875,
+        "label_width": 13.369,
+        "text_width": 38.787
+      },
+      {
+        "n": 14,
+        "text": "attendere il ritorno di maggiore calma.",
+        "x": 85.156,
+        "y": 387.875,
+        "label_width": 13.369,
+        "text_width": 152.355
+      },
+      {
+        "n": 15,
+        "text": "attendere la fine dell'entusiasmo iniziale.",
+        "x": 25,
+        "y": 374.75,
+        "label_width": 13.369,
+        "text_width": 160.461
+      },
+      {
+        "n": 16,
+        "text": "attenuare il risentimento senza cancellare la responsabilità.",
+        "x": 25,
+        "y": 361.625,
+        "label_width": 13.369,
+        "text_width": 231.557
+      },
+      {
+        "n": 17,
+        "text": "attenuare la tensione di un incontro.",
+        "x": 25,
+        "y": 348.5,
+        "label_width": 13.369,
+        "text_width": 145.204
+      },
+      {
+        "n": 18,
+        "text": "cambiare il significato di un fatto conosciuto.",
+        "x": 25,
+        "y": 335.375,
+        "label_width": 13.369,
+        "text_width": 180.789
+      },
+      {
+        "n": 19,
+        "text": "cambiare il valore di un riparo.",
+        "x": 227.158,
+        "y": 335.375,
+        "label_width": 13.369,
+        "text_width": 121.905
+      }
+    ]
+  },
+  {
+    "page": 47,
+    "family": "G",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 6,
+    "words": 63,
+    "records": [
+      {
+        "n": 1,
+        "text": "Il tempo",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 34.398
+      },
+      {
+        "n": 2,
+        "text": "Una data dimenticata non",
+        "x": 86.083,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 104.57
+      },
+      {
+        "n": 3,
+        "text": "La vecchiaia",
+        "x": 207.337,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 48.594
+      },
+      {
+        "n": 4,
+        "text": "Il diario personale",
+        "x": 272.616,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 71.631
+      },
+      {
+        "n": 5,
+        "text": "La fine dell'estate",
+        "x": 35,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 68.985
+      },
+      {
+        "n": 6,
+        "text": "La memoria selettiva",
+        "x": 120.67,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 82.478
+      },
+      {
+        "n": 7,
+        "text": "Un gesto consueto",
+        "x": 219.832,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 74.571
+      },
+      {
+        "n": 8,
+        "text": "La pazienza",
+        "x": 311.088,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 46.379
+      },
+      {
+        "n": 9,
+        "text": "Un cambiamento",
+        "x": 35,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 70.497
+      },
+      {
+        "n": 10,
+        "text": "Il ricordo di una scelta",
+        "x": 122.182,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 88.977
+      },
+      {
+        "n": 11,
+        "text": "Una conversazione ritrovata",
+        "x": 232.528,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 112.203
+      },
+      {
+        "n": 12,
+        "text": "Il tempo trascorso da soli",
+        "x": 35,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 99.834
+      },
+      {
+        "n": 13,
+        "text": "Una vecchia canzone",
+        "x": 156.203,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 83.895
+      },
+      {
+        "n": 14,
+        "text": "La ripetizione dei giorni",
+        "x": 261.468,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 95.424
+      },
+      {
+        "n": 15,
+        "text": "Un istante di",
+        "x": 35,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 51.765
+      },
+      {
+        "n": 16,
+        "text": "La fine di un'attesa",
+        "x": 108.134,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 75.695
+      },
+      {
+        "n": 17,
+        "text": "Una cicatrice",
+        "x": 205.198,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 52.637
+      },
+      {
+        "n": 18,
+        "text": "Il ricordo dei fallimenti",
+        "x": 279.204,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 92.757
+      },
+      {
+        "n": 19,
+        "text": "La prima neve",
+        "x": 35,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 56.742
+      },
+      {
+        "n": 20,
+        "text": "Un nome pronunciato",
+        "x": 113.111,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 90.804
+      }
+    ]
+  },
+  {
+    "page": 48,
+    "family": "G",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 3,
+    "words": 20,
+    "records": [
+      {
+        "n": 1,
+        "text": "lascia",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 21.137
+      },
+      {
+        "n": 2,
+        "text": "progetto",
+        "x": 62.821,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 34.608
+      },
+      {
+        "n": 3,
+        "text": "assume",
+        "x": 114.114,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 28.77
+      },
+      {
+        "n": 4,
+        "text": "dimostra",
+        "x": 159.569,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 35.637
+      },
+      {
+        "n": 5,
+        "text": "spiega",
+        "x": 211.89,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 24.266
+      },
+      {
+        "n": 6,
+        "text": "ignora",
+        "x": 252.84,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 25.578
+      },
+      {
+        "n": 7,
+        "text": "prova",
+        "x": 295.103,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 22.943
+      },
+      {
+        "n": 8,
+        "text": "garantisce",
+        "x": 334.73,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 39.627
+      },
+      {
+        "n": 9,
+        "text": "aiuto",
+        "x": 25,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 20.79
+      },
+      {
+        "n": 10,
+        "text": "considera",
+        "x": 62.475,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 38.084
+      },
+      {
+        "n": 11,
+        "text": "ammette",
+        "x": 121.928,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 35.312
+      },
+      {
+        "n": 12,
+        "text": "attese",
+        "x": 178.608,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 22.365
+      },
+      {
+        "n": 13,
+        "text": "incoraggia",
+        "x": 222.343,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 41.181
+      },
+      {
+        "n": 14,
+        "text": "attende",
+        "x": 284.893,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 29.831
+      },
+      {
+        "n": 15,
+        "text": "tollera",
+        "x": 336.093,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 25.326
+      },
+      {
+        "n": 16,
+        "text": "accetta",
+        "x": 25,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 27.615
+      },
+      {
+        "n": 17,
+        "text": "preferisce",
+        "x": 73.984,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 38.325
+      },
+      {
+        "n": 18,
+        "text": "consideri",
+        "x": 133.679,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 36.467
+      },
+      {
+        "n": 19,
+        "text": "invita",
+        "x": 191.515,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 22.774
+      },
+      {
+        "n": 20,
+        "text": "aiuto,",
+        "x": 235.658,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 23.205
+      }
+    ]
+  },
+  {
+    "page": 49,
+    "family": "G",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 6,
+    "words": 55,
+    "records": [
+      {
+        "n": 1,
+        "text": "i momenti di esposizione.",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 101.682
+      },
+      {
+        "n": 2,
+        "text": "i tempi di una risposta.",
+        "x": 153.367,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 91.119
+      },
+      {
+        "n": 3,
+        "text": "i valori nascosti nelle consuetudini.",
+        "x": 35,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 139.472
+      },
+      {
+        "n": 4,
+        "text": "i valori utilizzati.",
+        "x": 191.156,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 66.245
+      },
+      {
+        "n": 5,
+        "text": "i vantaggi.",
+        "x": 274.085,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 40.614
+      },
+      {
+        "n": 6,
+        "text": "il contributo dei singoli.",
+        "x": 35,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 95.981
+      },
+      {
+        "n": 7,
+        "text": "il contributo delle circostanze favorevoli.",
+        "x": 147.665,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 162.393
+      },
+      {
+        "n": 8,
+        "text": "il contributo di competenze diverse.",
+        "x": 35,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 143.367
+      },
+      {
+        "n": 9,
+        "text": "il criterio con cui intendi confrontare due possibilità.",
+        "x": 35,
+        "y": 453.5,
+        "label_width": 8.685,
+        "text_width": 210.756
+      },
+      {
+        "n": 10,
+        "text": "il desiderio dalle aspettative.",
+        "x": 262.441,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 110.975
+      },
+      {
+        "n": 11,
+        "text": "il desiderio di reciprocità.",
+        "x": 35,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 100.684
+      },
+      {
+        "n": 12,
+        "text": "il desiderio di sottrarsi agli sguardi.",
+        "x": 157.054,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 137.225
+      }
+    ]
+  },
+  {
+    "page": 50,
+    "family": "H",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 7,
+    "words": 70,
+    "records": [
+      {
+        "n": 1,
+        "text": "Le persone prudenti",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 81.018
+      },
+      {
+        "n": 2,
+        "text": "I decisori informati",
+        "x": 122.703,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 77.081
+      },
+      {
+        "n": 3,
+        "text": "Chi conosce i propri limiti",
+        "x": 216.468,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 105.767
+      },
+      {
+        "n": 4,
+        "text": "Le persone responsabili",
+        "x": 25,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 93.544
+      },
+      {
+        "n": 5,
+        "text": "I gruppi collaborativi",
+        "x": 135.229,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 84.892
+      },
+      {
+        "n": 6,
+        "text": "Le persone lungimiranti",
+        "x": 236.806,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 96.296
+      },
+      {
+        "n": 7,
+        "text": "I rapporti",
+        "x": 25,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 38.84
+      },
+      {
+        "n": 8,
+        "text": "Le persone sobrie preferiscono gli",
+        "x": 80.524,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 133.907
+      },
+      {
+        "n": 9,
+        "text": "Le persone fiduciose",
+        "x": 231.115,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 81.995
+      },
+      {
+        "n": 10,
+        "text": "I gruppi solidali",
+        "x": 25,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 63.126
+      },
+      {
+        "n": 11,
+        "text": "Chi cerca alternative",
+        "x": 109.495,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 81.879
+      },
+      {
+        "n": 12,
+        "text": "Le persone autonome",
+        "x": 212.744,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 86.93
+      },
+      {
+        "n": 13,
+        "text": "I gruppi democratici ridiscutono gli",
+        "x": 25,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 142.569
+      },
+      {
+        "n": 14,
+        "text": "Le persone esauste",
+        "x": 188.938,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 73.7
+      },
+      {
+        "n": 15,
+        "text": "I gruppi prudenti posticipano le",
+        "x": 25,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 128.111
+      },
+      {
+        "n": 16,
+        "text": "Le comunità responsabili revocano gli",
+        "x": 174.48,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 151.505
+      },
+      {
+        "n": 17,
+        "text": "I gruppi equi",
+        "x": 25,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 52.532
+      },
+      {
+        "n": 18,
+        "text": "I gruppi cauti",
+        "x": 98.901,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 54.716
+      },
+      {
+        "n": 19,
+        "text": "I ricordi felici",
+        "x": 174.986,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 54.086
+      },
+      {
+        "n": 20,
+        "text": "Le pause di riflessione",
+        "x": 250.441,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 87.297
+      }
+    ]
+  },
+  {
+    "page": 51,
+    "family": "H",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 2,
+    "words": 6,
+    "records": [
+      {
+        "n": 1,
+        "text": "conoscono",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 43.817
+      },
+      {
+        "n": 2,
+        "text": "difendiamo",
+        "x": 95.501,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 46.305
+      },
+      {
+        "n": 3,
+        "text": "conosciamo",
+        "x": 158.491,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 48.006
+      },
+      {
+        "n": 4,
+        "text": "aspettiamo",
+        "x": 223.182,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 43.848
+      },
+      {
+        "n": 5,
+        "text": "influenzano",
+        "x": 283.714,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 48.038
+      },
+      {
+        "n": 6,
+        "text": "comprendiamo",
+        "x": 35,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 61.677
+      }
+    ]
+  },
+  {
+    "page": 52,
+    "family": "H",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 12,
+    "words": 102,
+    "records": [
+      {
+        "n": 1,
+        "text": "capacità prima poco esercitate.",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 121.968
+      },
+      {
+        "n": 2,
+        "text": "chi attraversa una perdita.",
+        "x": 163.653,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 102.921
+      },
+      {
+        "n": 3,
+        "text": "complessità alla persona giudicata.",
+        "x": 25,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 136.563
+      },
+      {
+        "n": 4,
+        "text": "i rumori della città.",
+        "x": 178.248,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 76.041
+      },
+      {
+        "n": 5,
+        "text": "i tempi dell'altra persona.",
+        "x": 270.973,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 100.496
+      },
+      {
+        "n": 6,
+        "text": "il confine della disponibilità.",
+        "x": 25,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 113.61
+      },
+      {
+        "n": 7,
+        "text": "il desiderio di una risposta può oscurare altre possibilità.",
+        "x": 25,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 222.558
+      },
+      {
+        "n": 8,
+        "text": "il desiderio di una vita diversa.",
+        "x": 25,
+        "y": 453.5,
+        "label_width": 8.685,
+        "text_width": 119.543
+      },
+      {
+        "n": 9,
+        "text": "il diritto al dubbio.",
+        "x": 161.227,
+        "y": 453.5,
+        "label_width": 8.685,
+        "text_width": 75.705
+      },
+      {
+        "n": 10,
+        "text": "il diritto alla propria autonomia.",
+        "x": 25,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 128.846
+      },
+      {
+        "n": 11,
+        "text": "il diritto di esprimere una difficoltà senza risolverla subito.",
+        "x": 25,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 231.389
+      },
+      {
+        "n": 12,
+        "text": "il diritto di esprimere una difficoltà.",
+        "x": 25,
+        "y": 414.125,
+        "label_width": 13.369,
+        "text_width": 142.412
+      },
+      {
+        "n": 13,
+        "text": "il disinteresse per le sue esigenze.",
+        "x": 188.781,
+        "y": 414.125,
+        "label_width": 13.369,
+        "text_width": 128.279
+      },
+      {
+        "n": 14,
+        "text": "il funzionamento dell'insieme.",
+        "x": 25,
+        "y": 401.0,
+        "label_width": 13.369,
+        "text_width": 120.876
+      },
+      {
+        "n": 15,
+        "text": "il futuro, separa la previsione dalle informazioni di cui disponi.",
+        "x": 25,
+        "y": 387.875,
+        "label_width": 13.369,
+        "text_width": 249.092
+      },
+      {
+        "n": 16,
+        "text": "il gesto alla materia.",
+        "x": 25,
+        "y": 374.75,
+        "label_width": 13.369,
+        "text_width": 77.794
+      },
+      {
+        "n": 17,
+        "text": "il gesto dalla totalità della tua persona.",
+        "x": 124.164,
+        "y": 374.75,
+        "label_width": 13.369,
+        "text_width": 150.98
+      },
+      {
+        "n": 18,
+        "text": "il giudizio degli osservatori.",
+        "x": 25,
+        "y": 361.625,
+        "label_width": 13.369,
+        "text_width": 108.108
+      },
+      {
+        "n": 19,
+        "text": "il limite di una generalizzazione.",
+        "x": 154.477,
+        "y": 361.625,
+        "label_width": 13.369,
+        "text_width": 126.851
+      }
+    ]
+  },
+  {
+    "page": 53,
+    "family": "J",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 7,
+    "words": 72,
+    "records": [
+      {
+        "n": 1,
+        "text": "La scrittura quotidiana",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 91.98
+      },
+      {
+        "n": 2,
+        "text": "Il passato idealizzato",
+        "x": 143.665,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 81.26
+      },
+      {
+        "n": 3,
+        "text": "Una pausa imprevista",
+        "x": 241.609,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 86.279
+      },
+      {
+        "n": 4,
+        "text": "La distanza temporale",
+        "x": 35,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 87.497
+      },
+      {
+        "n": 5,
+        "text": "Il ricordo di un",
+        "x": 139.181,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 60.921
+      },
+      {
+        "n": 6,
+        "text": "La fine di un ciclo",
+        "x": 216.787,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 72.072
+      },
+      {
+        "n": 7,
+        "text": "Una giornata ordinaria",
+        "x": 35,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 91.34
+      },
+      {
+        "n": 8,
+        "text": "Il futuro immaginato",
+        "x": 143.024,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 85.166
+      },
+      {
+        "n": 9,
+        "text": "Un",
+        "x": 244.874,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 13.293
+      },
+      {
+        "n": 10,
+        "text": "La familiarità con il passato",
+        "x": 35,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 109.053
+      },
+      {
+        "n": 11,
+        "text": "Un pensiero ricorrente",
+        "x": 165.422,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 90.941
+      },
+      {
+        "n": 12,
+        "text": "La distanza di un anno",
+        "x": 277.732,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 90.615
+      },
+      {
+        "n": 13,
+        "text": "Una parola conservata",
+        "x": 35,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 89.019
+      },
+      {
+        "n": 14,
+        "text": "Il primo incontro non",
+        "x": 145.388,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 88.704
+      },
+      {
+        "n": 15,
+        "text": "La successione delle stagioni",
+        "x": 255.462,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 112.256
+      },
+      {
+        "n": 16,
+        "text": "Il ricordo di una risata",
+        "x": 35,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 88.358
+      },
+      {
+        "n": 17,
+        "text": "La memoria collettiva",
+        "x": 144.727,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 86.982
+      },
+      {
+        "n": 18,
+        "text": "Il tempo della convalescenza",
+        "x": 253.078,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 113.106
+      },
+      {
+        "n": 19,
+        "text": "Una promessa dimenticata",
+        "x": 35,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 106.586
+      },
+      {
+        "n": 20,
+        "text": "Il silenzio fra due epoche",
+        "x": 162.955,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 98.837
+      }
+    ]
+  },
+  {
+    "page": 54,
+    "family": "J",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 3,
+    "words": 20,
+    "records": [
+      {
+        "n": 1,
+        "text": "progetti",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 31.983
+      },
+      {
+        "n": 2,
+        "text": "lasci",
+        "x": 73.668,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 16.947
+      },
+      {
+        "n": 3,
+        "text": "pianta",
+        "x": 107.299,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 25.242
+      },
+      {
+        "n": 4,
+        "text": "va",
+        "x": 149.226,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 8.789
+      },
+      {
+        "n": 5,
+        "text": "discute",
+        "x": 174.699,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 28.476
+      },
+      {
+        "n": 6,
+        "text": "scrive",
+        "x": 219.86,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 22.439
+      },
+      {
+        "n": 7,
+        "text": "è",
+        "x": 258.983,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 4.095
+      },
+      {
+        "n": 8,
+        "text": "interessi",
+        "x": 279.763,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 32.466
+      },
+      {
+        "n": 9,
+        "text": "interessa",
+        "x": 328.913,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 34.083
+      },
+      {
+        "n": 10,
+        "text": "perde",
+        "x": 25,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 22.46
+      },
+      {
+        "n": 11,
+        "text": "compone",
+        "x": 68.829,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 37.926
+      },
+      {
+        "n": 12,
+        "text": "crepa",
+        "x": 128.124,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 21.515
+      },
+      {
+        "n": 13,
+        "text": "perdi",
+        "x": 171.008,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 20.937
+      },
+      {
+        "n": 14,
+        "text": "vive",
+        "x": 213.314,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 15.866
+      },
+      {
+        "n": 15,
+        "text": "gioco",
+        "x": 250.549,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 21.809
+      },
+      {
+        "n": 16,
+        "text": "corre",
+        "x": 293.727,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 20.58
+      },
+      {
+        "n": 17,
+        "text": "abita",
+        "x": 335.677,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 19.656
+      },
+      {
+        "n": 18,
+        "text": "meno",
+        "x": 25,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 23.006
+      },
+      {
+        "n": 19,
+        "text": "meno,",
+        "x": 69.375,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 25.421
+      },
+      {
+        "n": 20,
+        "text": "scopo",
+        "x": 116.165,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 23.51
+      }
+    ]
+  },
+  {
+    "page": 55,
+    "family": "J",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 7,
+    "words": 63,
+    "records": [
+      {
+        "n": 1,
+        "text": "il margine delle decisioni autonome.",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 143.85
+      },
+      {
+        "n": 2,
+        "text": "il modo di percepire un problema.",
+        "x": 195.535,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 136.427
+      },
+      {
+        "n": 3,
+        "text": "il mutamento di un luogo.",
+        "x": 35,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 105.378
+      },
+      {
+        "n": 4,
+        "text": "il paesaggio del passato.",
+        "x": 157.063,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 93.062
+      },
+      {
+        "n": 5,
+        "text": "il panorama delle alternative collettive.",
+        "x": 35,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 153.258
+      },
+      {
+        "n": 6,
+        "text": "il passaggio delle stagioni.",
+        "x": 204.943,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 101.199
+      },
+      {
+        "n": 7,
+        "text": "il passaggio fra due ritmi.",
+        "x": 35,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 99.519
+      },
+      {
+        "n": 8,
+        "text": "il patrimonio delle immagini interiori.",
+        "x": 151.204,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 151.368
+      },
+      {
+        "n": 9,
+        "text": "il repertorio dei gesti disponibili.",
+        "x": 35,
+        "y": 453.5,
+        "label_width": 8.685,
+        "text_width": 129.35
+      },
+      {
+        "n": 10,
+        "text": "il repertorio delle possibilità personali.",
+        "x": 181.034,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 151.904
+      },
+      {
+        "n": 11,
+        "text": "il repertorio di un artista.",
+        "x": 35,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 99.74
+      },
+      {
+        "n": 12,
+        "text": "il riconoscimento dei suoi presupposti.",
+        "x": 156.109,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 154.749
+      },
+      {
+        "n": 13,
+        "text": "il sacrificio alle necessità.",
+        "x": 35,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 97.871
+      }
+    ]
+  },
+  {
+    "page": 56,
+    "family": "K",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 5,
+    "words": 42,
+    "records": [
+      {
+        "n": 1,
+        "text": "La distanza da casa",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 74.624
+      },
+      {
+        "n": 2,
+        "text": "Una giornata senza programmi",
+        "x": 116.308,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 123.354
+      },
+      {
+        "n": 3,
+        "text": "L'attesa di una notizia",
+        "x": 256.347,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 87.476
+      },
+      {
+        "n": 4,
+        "text": "Una fotografia recente",
+        "x": 25,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 89.985
+      },
+      {
+        "n": 5,
+        "text": "Il ritorno alla normalità restituisce il",
+        "x": 131.67,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 143.136
+      },
+      {
+        "n": 6,
+        "text": "Una storia raccontata più volte",
+        "x": 25,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 123.26
+      },
+      {
+        "n": 7,
+        "text": "Il tempo dell'apprendimento",
+        "x": 164.944,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 115.469
+      },
+      {
+        "n": 8,
+        "text": "Una ricorrenza privata",
+        "x": 25,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 89.838
+      },
+      {
+        "n": 9,
+        "text": "Un inverno difficile ridefinisce la nostra",
+        "x": 131.523,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 158.561
+      },
+      {
+        "n": 10,
+        "text": "Una scelta di ieri",
+        "x": 25,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 66.181
+      }
+    ]
+  },
+  {
+    "page": 57,
+    "family": "K",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 2,
+    "words": 10,
+    "records": [
+      {
+        "n": 1,
+        "text": "ricuce",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 24.255
+      },
+      {
+        "n": 2,
+        "text": "parte",
+        "x": 75.94,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 20.538
+      },
+      {
+        "n": 3,
+        "text": "lavoro",
+        "x": 113.162,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 25.211
+      },
+      {
+        "n": 4,
+        "text": "peso",
+        "x": 155.058,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 18.134
+      },
+      {
+        "n": 5,
+        "text": "riduce",
+        "x": 189.876,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 25.295
+      },
+      {
+        "n": 6,
+        "text": "costo",
+        "x": 231.855,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 21.357
+      },
+      {
+        "n": 7,
+        "text": "espone",
+        "x": 269.897,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 27.773
+      },
+      {
+        "n": 8,
+        "text": "costi",
+        "x": 314.354,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 18.732
+      },
+      {
+        "n": 9,
+        "text": "invidia",
+        "x": 349.77,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 27.363
+      },
+      {
+        "n": 10,
+        "text": "dai",
+        "x": 35,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 12.075
+      }
+    ]
+  },
+  {
+    "page": 58,
+    "family": "K",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 2,
+    "words": 16,
+    "records": [
+      {
+        "n": 1,
+        "text": "il senso dell'isolamento.",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 94.049
+      },
+      {
+        "n": 2,
+        "text": "il senso di abbandono.",
+        "x": 135.733,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 89.303
+      },
+      {
+        "n": 3,
+        "text": "il senso di appartenenza.",
+        "x": 241.72,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 96.821
+      },
+      {
+        "n": 4,
+        "text": "il senso di continuità personale.",
+        "x": 25,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 125.423
+      }
+    ]
+  },
+  {
+    "page": 59,
+    "family": "L",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 3,
+    "words": 32,
+    "records": [
+      {
+        "n": 1,
+        "text": "Il",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 6.09
+      },
+      {
+        "n": 2,
+        "text": "La tua giornata",
+        "x": 57.775,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 60.606
+      },
+      {
+        "n": 3,
+        "text": "Il prossimo ricordo",
+        "x": 135.065,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 76.734
+      },
+      {
+        "n": 4,
+        "text": "Il tuo calendario",
+        "x": 228.484,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 65.72
+      },
+      {
+        "n": 5,
+        "text": "Una decisione affrettata",
+        "x": 35,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 95.477
+      },
+      {
+        "n": 6,
+        "text": "Una nuova abitudine può sostituire un",
+        "x": 147.161,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 155.684
+      },
+      {
+        "n": 7,
+        "text": "La tua attenzione",
+        "x": 35,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 69.332
+      },
+      {
+        "n": 8,
+        "text": "Una lettera personale",
+        "x": 121.016,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 84.672
+      },
+      {
+        "n": 9,
+        "text": "Il tuo",
+        "x": 222.373,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 22.218
+      },
+      {
+        "n": 10,
+        "text": "Il ricordo di un errore",
+        "x": 261.276,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 86.93
+      }
+    ]
+  },
+  {
+    "page": 60,
+    "family": "L",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 2,
+    "words": 10,
+    "records": [
+      {
+        "n": 1,
+        "text": "porta",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 21.641
+      },
+      {
+        "n": 2,
+        "text": "rinvia",
+        "x": 63.325,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 22.985
+      },
+      {
+        "n": 3,
+        "text": "perdona",
+        "x": 102.994,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 33.296
+      },
+      {
+        "n": 4,
+        "text": "adatto",
+        "x": 152.975,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 25.484
+      },
+      {
+        "n": 5,
+        "text": "adatta",
+        "x": 195.143,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 24.476
+      },
+      {
+        "n": 6,
+        "text": "corrisponde",
+        "x": 236.303,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 48.048
+      },
+      {
+        "n": 7,
+        "text": "cede",
+        "x": 301.036,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 17.777
+      },
+      {
+        "n": 8,
+        "text": "sottrae",
+        "x": 335.497,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 26.975
+      },
+      {
+        "n": 9,
+        "text": "dà",
+        "x": 25,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 9.503
+      },
+      {
+        "n": 10,
+        "text": "dette",
+        "x": 51.187,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 20.097
+      }
+    ]
+  },
+  {
+    "page": 61,
+    "family": "L",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 4,
+    "words": 46,
+    "records": [
+      {
+        "n": 1,
+        "text": "a chi riprenderà il lavoro.",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 99.341
+      },
+      {
+        "n": 2,
+        "text": "a definire il passaggio tra due spazi.",
+        "x": 151.025,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 138.348
+      },
+      {
+        "n": 3,
+        "text": "a definire il senso di un luogo.",
+        "x": 35,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 118.934
+      },
+      {
+        "n": 4,
+        "text": "a dimenticare ciò che è accaduto.",
+        "x": 170.618,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 130.914
+      },
+      {
+        "n": 5,
+        "text": "a modo proprio le speranze ricevute in eredità.",
+        "x": 35,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 184.065
+      },
+      {
+        "n": 6,
+        "text": "a mutare.",
+        "x": 235.75,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 37.495
+      },
+      {
+        "n": 7,
+        "text": "al gesto la necessità di essere ricambiato.",
+        "x": 35,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 157.668
+      },
+      {
+        "n": 8,
+        "text": "alla finzione.",
+        "x": 209.353,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 50.757
+      },
+      {
+        "n": 9,
+        "text": "alla maggioranza.",
+        "x": 276.794,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 68.586
+      }
+    ]
+  },
+  {
+    "page": 62,
+    "family": "M",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 4,
+    "words": 39,
+    "records": [
+      {
+        "n": 1,
+        "text": "Una revisione dei",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 69.237
+      },
+      {
+        "n": 2,
+        "text": "La prossima visita",
+        "x": 110.922,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 71.011
+      },
+      {
+        "n": 3,
+        "text": "Un ritorno al passato dovrebbe evitare il",
+        "x": 198.618,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 159.6
+      },
+      {
+        "n": 4,
+        "text": "Il tuo racconto di oggi può registrare un",
+        "x": 25,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 159.075
+      },
+      {
+        "n": 5,
+        "text": "Una convinzione ereditata",
+        "x": 200.76,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 105.336
+      },
+      {
+        "n": 6,
+        "text": "La vergogna nasconde un",
+        "x": 25,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 101.514
+      },
+      {
+        "n": 7,
+        "text": "Un talento trascurato",
+        "x": 143.199,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 86.016
+      },
+      {
+        "n": 8,
+        "text": "L'autenticità",
+        "x": 245.899,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 51.093
+      },
+      {
+        "n": 9,
+        "text": "Un ruolo sociale",
+        "x": 25,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 65.688
+      },
+      {
+        "n": 10,
+        "text": "La consapevolezza dei limiti",
+        "x": 107.373,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 110.964
+      }
+    ]
+  },
+  {
+    "page": 63,
+    "family": "M",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 1,
+    "words": 3,
+    "records": [
+      {
+        "n": 1,
+        "text": "punto",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 25.022
+      },
+      {
+        "n": 2,
+        "text": "forza",
+        "x": 76.706,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 20.192
+      },
+      {
+        "n": 3,
+        "text": "modifica",
+        "x": 113.582,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 35.627
+      }
+    ]
+  },
+  {
+    "page": 64,
+    "family": "M",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 4,
+    "words": 47,
+    "records": [
+      {
+        "n": 1,
+        "text": "discrezione anche dopo la fine di un rapporto.",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 183.32
+      },
+      {
+        "n": 2,
+        "text": "il linguaggio del proprio lavoro.",
+        "x": 225.004,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 125.759
+      },
+      {
+        "n": 3,
+        "text": "il linguaggio delle nostre scelte.",
+        "x": 25,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 122.987
+      },
+      {
+        "n": 4,
+        "text": "il linguaggio di una scena.",
+        "x": 164.671,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 102.386
+      },
+      {
+        "n": 5,
+        "text": "il mutamento della luce.",
+        "x": 25,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 96.359
+      },
+      {
+        "n": 6,
+        "text": "il nucleo di una preoccupazione.",
+        "x": 138.043,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 129.56
+      },
+      {
+        "n": 7,
+        "text": "il senso di impotenza.",
+        "x": 284.287,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 85.785
+      },
+      {
+        "n": 8,
+        "text": "il tempo a disposizione.",
+        "x": 25,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 93.461
+      },
+      {
+        "n": 9,
+        "text": "il tempo dell'incertezza.",
+        "x": 135.145,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 93.954
+      },
+      {
+        "n": 10,
+        "text": "il tempo della quiete.",
+        "x": 245.784,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 83.727
+      }
+    ]
+  },
+  {
+    "page": 65,
+    "family": "N",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 7,
+    "words": 68,
+    "records": [
+      {
+        "n": 1,
+        "text": "La curiosità verso se stessi rivela",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 125.255
+      },
+      {
+        "n": 2,
+        "text": "Una scelta indipendente",
+        "x": 176.939,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 96.884
+      },
+      {
+        "n": 3,
+        "text": "Il giudizio altrui non",
+        "x": 290.507,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 82.583
+      },
+      {
+        "n": 4,
+        "text": "Una",
+        "x": 35,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 17.483
+      },
+      {
+        "n": 5,
+        "text": "La conoscenza di sé",
+        "x": 69.167,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 77.658
+      },
+      {
+        "n": 6,
+        "text": "Un successo inatteso",
+        "x": 163.51,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 82.625
+      },
+      {
+        "n": 7,
+        "text": "La ricerca di approvazione",
+        "x": 262.819,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 104.874
+      },
+      {
+        "n": 8,
+        "text": "Un cambiamento di opinione testimonia",
+        "x": 35,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 163.181
+      },
+      {
+        "n": 9,
+        "text": "Il senso di appartenenza nutre alcuni",
+        "x": 214.865,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 146.213
+      },
+      {
+        "n": 10,
+        "text": "Una differenza visibile",
+        "x": 35,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 89.366
+      },
+      {
+        "n": 11,
+        "text": "Un confine dichiarato",
+        "x": 145.735,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 88.578
+      },
+      {
+        "n": 12,
+        "text": "La spontaneità interrompe il",
+        "x": 255.682,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 113.915
+      },
+      {
+        "n": 13,
+        "text": "Un nome scelto",
+        "x": 35,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 63.273
+      },
+      {
+        "n": 14,
+        "text": "L'autostima instabile",
+        "x": 119.642,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 83.759
+      },
+      {
+        "n": 15,
+        "text": "Una qualità misconosciuta",
+        "x": 224.77,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 107.069
+      },
+      {
+        "n": 16,
+        "text": "La coerenza interiore",
+        "x": 35,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 83.769
+      },
+      {
+        "n": 17,
+        "text": "La reputazione professionale",
+        "x": 140.138,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 114.45
+      },
+      {
+        "n": 18,
+        "text": "La",
+        "x": 275.958,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 10.322
+      },
+      {
+        "n": 19,
+        "text": "La vulnerabilità dichiarata",
+        "x": 35,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 104.58
+      },
+      {
+        "n": 20,
+        "text": "Il desiderio di piacere",
+        "x": 160.949,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 84.514
+      }
+    ]
+  },
+  {
+    "page": 66,
+    "family": "N",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 3,
+    "words": 20,
+    "records": [
+      {
+        "n": 1,
+        "text": "vale",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 15.404
+      },
+      {
+        "n": 2,
+        "text": "presto",
+        "x": 57.088,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 24.938
+      },
+      {
+        "n": 3,
+        "text": "riflette",
+        "x": 98.71,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 26.723
+      },
+      {
+        "n": 4,
+        "text": "ostacola",
+        "x": 142.118,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 32.256
+      },
+      {
+        "n": 5,
+        "text": "esprime",
+        "x": 191.058,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 31.28
+      },
+      {
+        "n": 6,
+        "text": "definisce",
+        "x": 239.022,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 35.196
+      },
+      {
+        "n": 7,
+        "text": "maschera",
+        "x": 290.903,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 37.223
+      },
+      {
+        "n": 8,
+        "text": "comprende",
+        "x": 25,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 45.644
+      },
+      {
+        "n": 9,
+        "text": "mette",
+        "x": 87.328,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 22.953
+      },
+      {
+        "n": 10,
+        "text": "consuma",
+        "x": 126.966,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 36.299
+      },
+      {
+        "n": 11,
+        "text": "l'incontro",
+        "x": 184.634,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 39.753
+      },
+      {
+        "n": 12,
+        "text": "aspetti",
+        "x": 245.756,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 26.292
+      },
+      {
+        "n": 13,
+        "text": "sfida",
+        "x": 293.417,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 18.806
+      },
+      {
+        "n": 14,
+        "text": "difende",
+        "x": 333.592,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 30.272
+      },
+      {
+        "n": 15,
+        "text": "controllo",
+        "x": 25,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 37.254
+      },
+      {
+        "n": 16,
+        "text": "collega",
+        "x": 83.623,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 27.363
+      },
+      {
+        "n": 17,
+        "text": "descrive",
+        "x": 132.356,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 31.847
+      },
+      {
+        "n": 18,
+        "text": "favorisce",
+        "x": 185.572,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 35.165
+      },
+      {
+        "n": 19,
+        "text": "altera",
+        "x": 242.105,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 21.798
+      },
+      {
+        "n": 20,
+        "text": "riconosce",
+        "x": 285.273,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 38.052
+      }
+    ]
+  },
+  {
+    "page": 67,
+    "family": "N",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 9,
+    "words": 89,
+    "records": [
+      {
+        "n": 1,
+        "text": "il tempo delle interpretazioni altrui.",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 141.677
+      },
+      {
+        "n": 2,
+        "text": "il tempo di scegliere le parole.",
+        "x": 193.361,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 116.792
+      },
+      {
+        "n": 3,
+        "text": "il valore complessivo di un'alternativa.",
+        "x": 35,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 151.935
+      },
+      {
+        "n": 4,
+        "text": "il valore dei contributi modesti.",
+        "x": 203.62,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 125.234
+      },
+      {
+        "n": 5,
+        "text": "il valore dei risultati raggiunti.",
+        "x": 35,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 119.228
+      },
+      {
+        "n": 6,
+        "text": "il valore del gesto che la mantiene.",
+        "x": 170.912,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 134.684
+      },
+      {
+        "n": 7,
+        "text": "il valore del lavoro svolto.",
+        "x": 35,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 101.357
+      },
+      {
+        "n": 8,
+        "text": "il valore del percorso condiviso.",
+        "x": 153.041,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 125.223
+      },
+      {
+        "n": 9,
+        "text": "il valore del percorso precedente.",
+        "x": 35,
+        "y": 453.5,
+        "label_width": 8.685,
+        "text_width": 130.326
+      },
+      {
+        "n": 10,
+        "text": "il valore dell'esperienza precedente.",
+        "x": 182.011,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 139.125
+      },
+      {
+        "n": 11,
+        "text": "il valore della sua utilità.",
+        "x": 35,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 95.75
+      },
+      {
+        "n": 12,
+        "text": "il valore delle competenze acquisite.",
+        "x": 152.119,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 142.139
+      },
+      {
+        "n": 13,
+        "text": "il valore delle cose consuete.",
+        "x": 35,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 110.943
+      },
+      {
+        "n": 14,
+        "text": "il valore delle presenze silenziose.",
+        "x": 167.312,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 130.032
+      },
+      {
+        "n": 15,
+        "text": "il valore di ciò che sappiamo già.",
+        "x": 35,
+        "y": 414.125,
+        "label_width": 13.369,
+        "text_width": 127.859
+      },
+      {
+        "n": 16,
+        "text": "il valore di un contributo.",
+        "x": 184.228,
+        "y": 414.125,
+        "label_width": 13.369,
+        "text_width": 102.806
+      },
+      {
+        "n": 17,
+        "text": "il valore di un percorso.",
+        "x": 35,
+        "y": 401.0,
+        "label_width": 13.369,
+        "text_width": 93.597
+      }
+    ]
+  },
+  {
+    "page": 68,
+    "family": "P",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 8,
+    "words": 75,
+    "records": [
+      {
+        "n": 1,
+        "text": "La dignità precede qualsiasi",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 109.347
+      },
+      {
+        "n": 2,
+        "text": "Una convinzione messa alla prova",
+        "x": 151.032,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 134.579
+      },
+      {
+        "n": 3,
+        "text": "Una scelta impopolare",
+        "x": 25,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 89.796
+      },
+      {
+        "n": 4,
+        "text": "Un gesto coerente",
+        "x": 131.481,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 72.145
+      },
+      {
+        "n": 5,
+        "text": "La paura del ridicolo",
+        "x": 220.311,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 82.572
+      },
+      {
+        "n": 6,
+        "text": "Il cambiamento del corpo",
+        "x": 25,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 103.047
+      },
+      {
+        "n": 7,
+        "text": "La fedeltà a un principio",
+        "x": 144.732,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 97.976
+      },
+      {
+        "n": 8,
+        "text": "Il desiderio di distinguersi",
+        "x": 259.392,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 102.69
+      },
+      {
+        "n": 9,
+        "text": "La sincerità selettiva",
+        "x": 25,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 80.02
+      },
+      {
+        "n": 10,
+        "text": "Un riconoscimento meritato",
+        "x": 121.705,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 114.65
+      },
+      {
+        "n": 11,
+        "text": "Il timore di cambiare",
+        "x": 257.724,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 83.517
+      },
+      {
+        "n": 12,
+        "text": "Un'abitudine linguistica",
+        "x": 25,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 97.052
+      },
+      {
+        "n": 13,
+        "text": "La libertà di espressione",
+        "x": 143.421,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 94.826
+      },
+      {
+        "n": 14,
+        "text": "Una scelta spontanea",
+        "x": 259.616,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 84.347
+      },
+      {
+        "n": 15,
+        "text": "La paura di deludere",
+        "x": 25,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 81.848
+      },
+      {
+        "n": 16,
+        "text": "Un valore praticato",
+        "x": 128.217,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 77.574
+      },
+      {
+        "n": 17,
+        "text": "La conoscenza dei propri",
+        "x": 227.16,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 99.95
+      },
+      {
+        "n": 18,
+        "text": "La dignità riconosciuta agli altri",
+        "x": 25,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 126.263
+      },
+      {
+        "n": 19,
+        "text": "Un piccolo atto autonomo",
+        "x": 172.632,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 107.384
+      },
+      {
+        "n": 20,
+        "text": "La tua prossima risposta",
+        "x": 25,
+        "y": 414.125,
+        "label_width": 13.369,
+        "text_width": 96.506
+      }
+    ]
+  },
+  {
+    "page": 69,
+    "family": "P",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 3,
+    "words": 20,
+    "records": [
+      {
+        "n": 1,
+        "text": "acquista",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 32.928
+      },
+      {
+        "n": 2,
+        "text": "richiede",
+        "x": 84.613,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 31.836
+      },
+      {
+        "n": 3,
+        "text": "conferma",
+        "x": 133.133,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 38.315
+      },
+      {
+        "n": 4,
+        "text": "frena",
+        "x": 188.133,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 20.675
+      },
+      {
+        "n": 5,
+        "text": "limita",
+        "x": 225.492,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 23.321
+      },
+      {
+        "n": 6,
+        "text": "influenza",
+        "x": 265.497,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 37.296
+      },
+      {
+        "n": 7,
+        "text": "protegge",
+        "x": 319.478,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 34.776
+      },
+      {
+        "n": 8,
+        "text": "conserva",
+        "x": 35,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 34.797
+      },
+      {
+        "n": 9,
+        "text": "comporta",
+        "x": 86.482,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 39.281
+      },
+      {
+        "n": 10,
+        "text": "ritarda",
+        "x": 142.447,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 26.576
+      },
+      {
+        "n": 11,
+        "text": "supera",
+        "x": 190.392,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 26.166
+      },
+      {
+        "n": 12,
+        "text": "sostiene",
+        "x": 237.927,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 31.584
+      },
+      {
+        "n": 13,
+        "text": "limiti",
+        "x": 290.88,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 21.704
+      },
+      {
+        "n": 14,
+        "text": "aspetto",
+        "x": 333.953,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 28.917
+      },
+      {
+        "n": 15,
+        "text": "possiedi",
+        "x": 35,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 31.983
+      },
+      {
+        "n": 16,
+        "text": "forma",
+        "x": 88.352,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 24.402
+      },
+      {
+        "n": 17,
+        "text": "ascolto",
+        "x": 134.124,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 28.067
+      },
+      {
+        "n": 18,
+        "text": "interrompe",
+        "x": 183.56,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 45.434
+      },
+      {
+        "n": 19,
+        "text": "ferisce",
+        "x": 250.362,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 25.274
+      },
+      {
+        "n": 20,
+        "text": "chiarisce",
+        "x": 297.005,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 34.282
+      }
+    ]
+  },
+  {
+    "page": 70,
+    "family": "P",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 7,
+    "words": 60,
+    "records": [
+      {
+        "n": 1,
+        "text": "il valore di un tentativo responsabile.",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 146.528
+      },
+      {
+        "n": 2,
+        "text": "il ventaglio delle possibilità.",
+        "x": 188.212,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 109.494
+      },
+      {
+        "n": 3,
+        "text": "il volume di una figura.",
+        "x": 25,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 92.883
+      },
+      {
+        "n": 4,
+        "text": "importanza a ciò che non richiede spiegazioni.",
+        "x": 134.568,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 183.33
+      },
+      {
+        "n": 5,
+        "text": "indifferenza alle occasioni.",
+        "x": 25,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 105.221
+      },
+      {
+        "n": 6,
+        "text": "informazioni apparentemente incompatibili.",
+        "x": 146.905,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 178.332
+      },
+      {
+        "n": 7,
+        "text": "informazioni per le scelte successive.",
+        "x": 25,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 144.133
+      },
+      {
+        "n": 8,
+        "text": "informazioni raccolte da più fonti.",
+        "x": 185.818,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 137.54
+      },
+      {
+        "n": 9,
+        "text": "informazioni sufficienti per rispondere.",
+        "x": 25,
+        "y": 453.5,
+        "label_width": 8.685,
+        "text_width": 157.332
+      },
+      {
+        "n": 10,
+        "text": "informazioni sulle alternative escluse.",
+        "x": 199.017,
+        "y": 453.5,
+        "label_width": 13.369,
+        "text_width": 148.344
+      },
+      {
+        "n": 11,
+        "text": "intensità quando smettiamo di immaginare alternative perfette.",
+        "x": 25,
+        "y": 440.375,
+        "label_width": 13.369,
+        "text_width": 251.696
+      },
+      {
+        "n": 12,
+        "text": "intervento alla volta.",
+        "x": 25,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 81.585
+      },
+      {
+        "n": 13,
+        "text": "l'affidabilità di un risultato.",
+        "x": 127.954,
+        "y": 427.25,
+        "label_width": 13.369,
+        "text_width": 109.305
+      }
+    ]
+  },
+  {
+    "page": 71,
+    "family": "Q",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 4,
+    "words": 39,
+    "records": [
+      {
+        "n": 1,
+        "text": "Una scelta personale dovrebbe distinguere il desiderio dal",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 227.22
+      },
+      {
+        "n": 2,
+        "text": "Il tuo giudizio su di te",
+        "x": 278.905,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 87.108
+      },
+      {
+        "n": 3,
+        "text": "Il tuo modo di presentarti",
+        "x": 35,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 103.226
+      },
+      {
+        "n": 4,
+        "text": "Un cambiamento desiderato",
+        "x": 154.91,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 113.568
+      },
+      {
+        "n": 5,
+        "text": "Il tuo dissenso",
+        "x": 285.163,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 57.215
+      },
+      {
+        "n": 6,
+        "text": "La prossima occasione",
+        "x": 35,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 89.124
+      },
+      {
+        "n": 7,
+        "text": "Il tuo prossimo",
+        "x": 140.809,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 61.194
+      },
+      {
+        "n": 8,
+        "text": "Una promessa a te stesso",
+        "x": 218.687,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 97.619
+      },
+      {
+        "n": 9,
+        "text": "L'ascolto",
+        "x": 332.991,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 36.299
+      },
+      {
+        "n": 10,
+        "text": "Un malinteso",
+        "x": 35,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 54.369
+      }
+    ]
+  },
+  {
+    "page": 72,
+    "family": "Q",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 2,
+    "words": 10,
+    "records": [
+      {
+        "n": 1,
+        "text": "distingue",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 36.887
+      },
+      {
+        "n": 2,
+        "text": "offre",
+        "x": 78.571,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 19.478
+      },
+      {
+        "n": 3,
+        "text": "alimenta",
+        "x": 114.733,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 34.577
+      },
+      {
+        "n": 4,
+        "text": "cancella",
+        "x": 165.995,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 31.605
+      },
+      {
+        "n": 5,
+        "text": "complica",
+        "x": 214.284,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 36.645
+      },
+      {
+        "n": 6,
+        "text": "impegno",
+        "x": 267.614,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 35.595
+      },
+      {
+        "n": 7,
+        "text": "esclude",
+        "x": 319.894,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 29.222
+      },
+      {
+        "n": 8,
+        "text": "accorcia",
+        "x": 25,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 32.477
+      },
+      {
+        "n": 9,
+        "text": "costruisce",
+        "x": 74.161,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 39.533
+      },
+      {
+        "n": 10,
+        "text": "distribuisce",
+        "x": 130.378,
+        "y": 492.875,
+        "label_width": 13.369,
+        "text_width": 45.927
+      }
+    ]
+  },
+  {
+    "page": 73,
+    "family": "Q",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 2,
+    "words": 10,
+    "records": [
+      {
+        "n": 1,
+        "text": "l'agitazione dell'attesa.",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 88.326
+      },
+      {
+        "n": 2,
+        "text": "l'aspirazione che l'ha preceduta.",
+        "x": 140.011,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 125.748
+      },
+      {
+        "n": 3,
+        "text": "l'asprezza di un rimprovero.",
+        "x": 35,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 110.838
+      }
+    ]
+  },
+  {
+    "page": 74,
+    "family": "R",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 75,
+    "family": "R",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 76,
+    "family": "R",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 77,
+    "family": "S",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 78,
+    "family": "S",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 79,
+    "family": "S",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 80,
+    "family": "T",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 81,
+    "family": "T",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 82,
+    "family": "T",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 83,
+    "family": "U",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 84,
+    "family": "U",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 85,
+    "family": "U",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 86,
+    "family": "V",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 87,
+    "family": "V",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 88,
+    "family": "V",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 89,
+    "family": "W",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 90,
+    "family": "W",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 91,
+    "family": "W",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 92,
+    "family": "X",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 93,
+    "family": "X",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 94,
+    "family": "X",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 95,
+    "family": "Y",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 96,
+    "family": "Y",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 97,
+    "family": "Y",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 98,
+    "family": "Z",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 99,
+    "family": "Z",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 100,
+    "family": "Z",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  }
+]

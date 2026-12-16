@@ -1,0 +1,21 @@
+{
+  "schema": "tracegen_pack_request_v1",
+  "pack_id": "PACK_REQUEST_004",
+  "production_allowed": false,
+  "human_approved": false,
+  "why": "Il libro diagnostico ha 15 porte e 29,82 parole per pagina di testo. Il riferimento sta intorno a 300. I tagli esistono. Manca materiale che il giudice attuale accetta.",
+  "measured": {
+    "printed_words": 2147,
+    "doors": 15,
+    "sample_primary_300": {"FORMAL_PASS": 130, "FORMAL_UNKNOWN": 150, "FORMAL_FAIL": 20},
+    "pack_cuts_to_classify": 42896,
+    "pack_cuts_supported_by_current_verb_reader": 73202
+  },
+  "ask": [
+    "Centri con un verbo finito, anche di piu' parole, che reggano lo stesso tipo di finale.",
+    "Finali con la preposizione richiesta dal verbo, non un nome nudo quando il verbo vuole una preposizione.",
+    "Non servono altre copie dello stesso pensiero. Servono pensieri distinti.",
+    "Un contract_id nuovo va etichettato come candidato, non come frase gia' approvata."
+  ],
+  "do_not_send": "Non inviare il testo del PDF di riferimento. Non certificare i candidati."
+}

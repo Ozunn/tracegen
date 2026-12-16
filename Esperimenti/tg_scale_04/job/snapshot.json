@@ -1,0 +1,138 @@
+{
+  "schema": "tracegen_tg_scale_04_snapshot_v1",
+  "snapshot_id": "7fae2a09234888c751e64190b17492b6",
+  "mode": "TG_SCALE_04_DIAGNOSTICO",
+  "footer": "Prova diagnostica TG-SCALE-04, non versione ufficiale.",
+  "diagnostic": true,
+  "production_allowed": false,
+  "certified": false,
+  "current": false,
+  "author": "ASSENTE",
+  "gpt": "ASSENTE",
+  "admitted": 0,
+  "rules_version": "tg-scale-02-reggenza-articolata",
+  "input_sha256": "156fd9241aeb73fea7c6174f3dbda562617917b4799aa36aa2541e1dde2d4166",
+  "pdf_sha256": "9f0a505f00f065bacc7c5c3ea0674a716f4ea0d826d1f1edde667893f675a41a",
+  "domains": [
+    {
+      "letter": "A",
+      "sizes": [
+        20,
+        20,
+        16
+      ]
+    },
+    {
+      "letter": "B",
+      "sizes": [
+        20,
+        20,
+        16
+      ]
+    },
+    {
+      "letter": "C",
+      "sizes": [
+        20,
+        20,
+        15
+      ]
+    },
+    {
+      "letter": "D",
+      "sizes": [
+        20,
+        20,
+        14
+      ]
+    },
+    {
+      "letter": "E",
+      "sizes": [
+        20,
+        20,
+        15
+      ]
+    },
+    {
+      "letter": "F",
+      "sizes": [
+        20,
+        20,
+        19
+      ]
+    },
+    {
+      "letter": "G",
+      "sizes": [
+        20,
+        20,
+        12
+      ]
+    },
+    {
+      "letter": "H",
+      "sizes": [
+        20,
+        6,
+        19
+      ]
+    },
+    {
+      "letter": "J",
+      "sizes": [
+        20,
+        20,
+        13
+      ]
+    },
+    {
+      "letter": "K",
+      "sizes": [
+        10,
+        10,
+        4
+      ]
+    },
+    {
+      "letter": "L",
+      "sizes": [
+        10,
+        10,
+        9
+      ]
+    },
+    {
+      "letter": "M",
+      "sizes": [
+        10,
+        3,
+        10
+      ]
+    },
+    {
+      "letter": "N",
+      "sizes": [
+        20,
+        20,
+        17
+      ]
+    },
+    {
+      "letter": "P",
+      "sizes": [
+        20,
+        20,
+        13
+      ]
+    },
+    {
+      "letter": "Q",
+      "sizes": [
+        10,
+        10,
+        3
+      ]
+    }
+  ]
+}

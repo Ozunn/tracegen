@@ -58,23 +58,34 @@ def import_rows(
         if row.get("locked") is True or str(row["id"]) in blocked:
             return {"ok": False, "reason": "lock_o_blacklist", "saved": False}
         prev = by_id.get(str(row["id"]))
-        if prev is not None and prev.get("text") != row.get("text"):
+        if prev is not None:
             return {"ok": False, "reason": "conflitto_id", "saved": False}
     made = []
+    kept = (
+        "intent", "concept_id", "origin_family_id", "provenance", "rights_state",
+        "parts", "alternative_cuts", "contract_id", "review_state",
+    )
     for row in rows:
         if str(row["id"]) in by_id:
             continue
-        made.append({
+        record = {
             "id": str(row["id"]),
+            "source_id": str(row.get("source_id") or row["id"]),
             "text": str(row["text"]),
             "text_sha256": _sha(str(row["text"])),
             "staging_lot": lot_id,
+            "lot_sha256": source_sha256,
             "status": "candidato",
+            "profile_state": "da_profilare",
             "productive": False,
             "human_approved": False,
             "locked": False,
             "production_allowed": False,
-        })
+        }
+        for key in kept:
+            if key in row:
+                record[key] = row[key]
+        made.append(record)
     journal.append({
         "lot_id": lot_id,
         "ids": ids,
@@ -105,15 +116,25 @@ def undo(proj: dict[str, Any], lot_id: str, data_dir: Path | None = None) -> dic
     if entry is None:
         return {"ok": False, "reason": "niente_da_annullare"}
     ids = set(entry["ids"])
-    rows = [row for row in proj.get("phrases") or [] if row.get("id") in ids]
-    if {row.get("id") for row in rows} != ids:
+    rows = [
+        row for row in proj.get("phrases") or []
+        if row.get("id") in ids and row.get("staging_lot") == lot_id
+    ]
+    foreign = [
+        row for row in proj.get("phrases") or []
+        if row.get("id") in ids and row.get("staging_lot") != lot_id
+    ]
+    if foreign or {row.get("id") for row in rows} != ids:
         return {"ok": False, "reason": "undo_conflict"}
     for row in rows:
         if (row.get("locked") is True or row.get("human_approved") is True
                 or row.get("text_sha256") != _sha(str(row.get("text") or ""))
                 or row.get("production_allowed") is True):
             return {"ok": False, "reason": "undo_conflict"}
-    proj["phrases"] = [row for row in proj["phrases"] if row.get("id") not in ids]
+    proj["phrases"] = [
+        row for row in proj["phrases"]
+        if not (row.get("id") in ids and row.get("staging_lot") == lot_id)
+    ]
     entry["undone"] = True
     proj["snapshot_id"] = None
     return {"ok": True, "removed": len(ids), "restored_snapshot": False, "snapshot_id": None}

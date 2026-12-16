@@ -86,7 +86,7 @@ Rileggere anche, se il task tocca rete/schede/vocabolario/cascata/scala libro:
 12. Max **399 righe** fisiche per sorgente proprietario; modularizzare.
 13. Niente emoji negli script; niente errori di indentazione.
 14. Nessun LLM/giudice neurale nel runtime Tracegen; Windows portable; no Docker non autorizzato.
-15. Git: commit/push solo se richiesto; no force push; no amend non autorizzato.
+15. Git: l'autore, il 16 dicembre 2026, ha autorizzato in modo permanente commit e push di codice e documentazione a ogni consegna. Niente force push. Niente dati privati, credenziali, manoscritti o risorse non redistribuibili.
 16. Must review: solo ZIP corrente + README esterno; formato e contenuti
     secondo `Evergreen/PROTOCOLLO_SUPERVISIONE_E_MUST_REVIEW.md` (v2).
 

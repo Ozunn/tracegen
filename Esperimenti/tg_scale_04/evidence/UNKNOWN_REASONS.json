@@ -1,0 +1,8 @@
+{
+  "sample_primary": 300,
+  "formal": {
+    "FORMAL_UNKNOWN": 150,
+    "FORMAL_PASS": 130,
+    "FORMAL_FAIL": 20
+  }
+}

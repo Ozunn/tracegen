@@ -86,6 +86,18 @@
       ]
     },
     {
+      "id": "tg_scale_04",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-16",
+      "note": "Tre pack su copia isolata. Tagli esatti in tre pezzi. 15 porte, 2147 parole, 29,82 per pagina di testo, media forme 21,25, ammesse 0. PDF 9f0a505f. Vivo invariato. No CURRENT.",
+      "paths": [
+        "studio/services/flex_split.py",
+        "studio/services/pack_intake.py",
+        "Esperimenti/tg_scale_04/run_d02.py",
+        "Esperimenti/tg_scale_04/job/snapshot.json"
+      ]
+    },
+    {
       "id": "tg_scale_03",
       "status": "TESTED_IN_DOMAIN",
       "date": "2026-12-16",

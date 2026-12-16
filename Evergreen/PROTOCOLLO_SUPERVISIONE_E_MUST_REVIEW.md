@@ -117,3 +117,8 @@ I nuovi controlli GUI rispettano il Theme scuro esistente (`Theme.qml`). Vietate
 
 ### 10.6 Replay autosufficiente
 Il pacchetto Must Review deve consentire replay del nucleo critico senza dipendere dal solo tree di lavoro non allegato: includere sotto `replay/` (o `sources/` + lessico) script, dipendenze dichiarate e lessico/fixture minimi necessari ai test privati/hold-out dichiarati. Se un test richiede Morph completo o Windows GUI, dichiararlo esplicitamente e separare evidenza locale.
+
+## 11. Git permanente (16 dicembre 2026)
+
+L'autore ha autorizzato commit e push di codice e documentazione a ogni consegna. Non si usa il force push. Non si pubblicano dati privati, credenziali, manoscritti o risorse non redistribuibili. Il commit pubblico è la fonte del codice e dei documenti. Il Must Review contiene le prove locali, non una seconda copia del programma.
+

@@ -44,12 +44,7 @@ def grow_verified(thoughts: list[dict[str, Any]], width: int, repairs: int = 6, 
         if start not in starts:
             starts[start] = subject_number(start, _tokens, _morph, _feat, _phrase_number, _ART_SG, _ART_PL, _SKIP)
         verb = _verb(middle, "Fin")
-        words = _tokens(middle)
         if verb is None or not verb.get("lemma") or not verb.get("number"):
-            continue
-        if len(words) > 2:
-            continue
-        if len(words) == 2 and verb.get("lemma") not in {"potere", "dovere", "volere", "sapere"}:
             continue
         slot = middles.setdefault(middle, {"lemma": verb["lemma"], "number": verb["number"], "surface": verb["token"]})
         slot.setdefault("ends", set()).add(end)

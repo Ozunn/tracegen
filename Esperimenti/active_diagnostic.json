@@ -1,9 +1,9 @@
 {
-  "pdf": "Esperimenti/tg_scale_03/job/Oracolo_TG_SCALE_03_DIAGNOSTICO.pdf",
-  "snapshot": "Esperimenti/tg_scale_03/job/snapshot.json",
-  "folder": "Esperimenti/tg_scale_03/job",
-  "snapshot_id": "68c6acacf2b2be5f37f026b7f6844a1a",
+  "pdf": "Esperimenti/tg_scale_04/job/Oracolo_TG_SCALE_04_DIAGNOSTICO.pdf",
+  "snapshot": "Esperimenti/tg_scale_04/job/snapshot.json",
+  "folder": "Esperimenti/tg_scale_04/job",
+  "snapshot_id": "7fae2a09234888c751e64190b17492b6",
   "rules_version": "tg-scale-02-reggenza-articolata",
-  "input_sha256": "d3b48a311f8d9c264f80a5a80de55fddd2c0ad579a365a766520d3493c6e89c9",
-  "pdf_sha256": "40337592c1db580532971abd0371c6dac78c4d41d631af8c0fc3c1e97000763d"
+  "input_sha256": "156fd9241aeb73fea7c6174f3dbda562617917b4799aa36aa2541e1dde2d4166",
+  "pdf_sha256": "9f0a505f00f065bacc7c5c3ea0674a716f4ea0d826d1f1edde667893f675a41a"
 }

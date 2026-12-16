@@ -937,5 +937,14 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Test: `studio/tests/test_page_fit.py`. Comando `Esperimenti/tg_scale_03/run_d01.py`, 23,6 secondi. Audit del PDF senza collisioni. Export uguale al file. Stazione Libro fotografata.
 - Risultato: 20, 50 e 80 tracce corte stanno a 10,5 punti. 100 stanno a 9,5 punti, gia' previsti dal renderer, su 37 righe. Il dominio reale sta a 10,5 punti. Libro: 4 porte, 1370 parole, 19,03 per pagina di testo, media forme 11,89, ammesse 0. Non e' il libro.
 
+## 2026-12-16 — TG-SCALE-04 / D02, patrimonio e tagli
+
+- Problema: i pack erano letti solo se il file si chiamava PACK 001, il giornale perdeva i metadati e poteva cancellare schede di un altro lotto, e la ricerca scartava i centri lunghi.
+- Data: 2026-12-16
+- Fonti: tokenizzazione italiana UD (https://universaldependencies.org/it/ e https://universaldependencies.org/u/overview/tokenization.html): il token sintattico puo' spezzare un clitico, per esempio dell' in di + il. Il testo stampato non va spezzato cosi'. SpaCy (https://spacy.io/usage/rule-based-matching/, MIT) e Grammatical Framework (https://www.grammaticalframework.org/lib/doc/rgl-tutorial/, LGPL/BSD per la risorsa) non sono stati installati: i servizi gia' presenti bastano per i confini ortografici. L'oracolo `split_reference.py` del pack 003 e' il controllo indipendente.
+- Decisione: un solo ingresso riconosce lo schema, non il nome del file. I tre pezzi si tagliano sugli spazi fra parole, apostrofo compreso nella parola. Un contratto nuovo resta candidato. La lunghezza non esclude un centro. Due pezzi annidati dello stesso pensiero non finiscono insieme nel libro.
+- Test: `studio/tests/test_tg_scale_04.py`. Comando `Esperimenti/tg_scale_04/run_d02.py`, 85 secondi. PACK 003: 50.508 tagli, uguale all'oracolo. PDF visto dalla stazione Libro.
+- Risultato: 3.100 pensieri dei pack, 116.098 tagli. Libro: 15 porte, 2.147 parole, 29,82 per pagina di testo, media forme 21,25, ammesse 0. Il patrimonio storico e' censito e non alza ancora la pagina. Non e' il libro.
+
 
 

@@ -26,12 +26,12 @@ PDF: 100 pagine; 6/24 porte, 18/72 pagine di testo popolate, 320/6700 frammenti,
 - [ ] Risolvere formalmente la distinzione tra densità visiva e requisito storico con l'autore (non impedisce benchmark diagnostici). Resta aperta: si misurano sia le parole stampate sia le forme distinte.
 Gate: capienza misurata e riproducibile. Il tetto di 8 porte e di 20 frammenti era della prova precedente, non della pagina. D02 non è aperto: attende la revisione. La voce autoriale sopra resta da decidere e non blocca il benchmark.
 
-### D02 — Patrimonio e tagli flessibili [TODO]
-- [ ] Import multilotto isolato generalizzato, P001/P002 e 72/122/1951/42 secondo eleggibilità, dedup, preservazione metadati e rollback. Difetto già visto, non corretto in D01: `pack_intake.load_pack` e il lotto sono fissi su PACK 001. PACK 002 è verificato e non importato.
-- [ ] Enumerare due confini di parola per testo: con n parole, al massimo C(n−1,2) tagli, filtrare per struttura e coerenza senza forzare lunghezza 1; profili di confine, multiword e tagli alternativi con ID. Nessuna moltiplicazione del conteggio dei pensieri.
-- [ ] Correggere separazione blacklist lessicale/lettura/scope, policy/diritti, veto umano; nessuna modifica silenziosa della blacklist.
-- [ ] Confronto resa con un taglio fisso vs più tagli; mappa disponibilità per posizione/struttura, deficit e richiesta GPT mirata.
-Gate: pool reale tracciabile, esattezza concatenazione e report prima/dopo; PDF da miglior snapshot. Non imporre una grammatica universale.
+### D02 — Patrimonio e tagli flessibili [PASS sul gate]
+- [x] Import multilotto isolato generalizzato, P001/P002 e 72/122/1951/42 secondo eleggibilità, dedup, preservazione metadati e rollback. Tre pack sulla stessa copia: 1000, 1100, 1000. Annullare il secondo lascia gli altri. Il vivo non cambia.
+- [x] Enumerare due confini di parola per testo: con n parole, al massimo C(n−1,2) tagli, filtrare per struttura e coerenza senza forzare lunghezza 1; profili di confine, multiword e tagli alternativi con ID. Nessuna moltiplicazione del conteggio dei pensieri. PACK 003: 50.508 tagli esatti, come l'oracolo. Sui tre pack: 116.098 tagli, 3.100 pensieri.
+- [ ] Correggere separazione blacklist lessicale/lettura/scope, policy/diritti, veto umano; nessuna modifica silenziosa della blacklist. Il lucchetto e l'elenco di ID bloccano ancora. Il setaccio del vocabolario resta solo contato, non è stato ridisegnato. Non blocca il gate e non apre D03.
+- [x] Confronto resa con un taglio fisso vs più tagli; mappa disponibilità per posizione/struttura, deficit e richiesta GPT mirata. A 1.174 parole, B 2.109, C 2.147 su 15 porte, D 1.330. Il libro stampato è C.
+Gate: pool tracciabile, ricomposizione esatta, PDF da 100 pagine. D03 non è aperto.
 
 ### D03 — Compatibilità linguistica fattorizzabile [TODO]
 - [ ] Baseline delle strutture utili osservate nel riferimento e nei nuovi pack; selezionare per resa, originalità, qualità e prove.
@@ -73,4 +73,4 @@ Gate: libro finale approvato; non prima.
 ## Registro aggiornamenti
 | Data | ID | Stato | PDF/parole | Evidenza | Prossimo |
 |---|---|---|---|---|---|
-| 16/12/2026 | D01 | PASS capienza | 4 porte, 1370 parole, 19,03/pagina | fixture 20/50/80/100 e dominio 50 stampato | D02 non aperto, attende revisione |
+| 16/12/2026 | D02 | PASS gate | 15 porte, 2147 parole, 29,82/pagina | tre pack e 116098 tagli | D03 non aperto |

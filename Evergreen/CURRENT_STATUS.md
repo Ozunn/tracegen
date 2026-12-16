@@ -29,6 +29,13 @@ Non greenfield: ricollegare setaccio, schede LMP, cascata, Qualità su Tracegen 
 SHA256 `A05CBDDE0CE1ADA40FD5E26B3E065B5AAC394EC2343529BCD4A0530565FF81AB`  
 Storico. Il pacchetto ufficiale corrente è quello del 16/12/2026, sotto.
 
+## 16/12/2026 — TG-SCALE-04 / D02
+Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. D01 non è stato riaperto. D03 non è aperto.
+Tre pack letti dallo stesso ingresso, solo su una copia. I tagli esatti di tre pezzi sono generati e ricompongono il testo.
+PDF diagnostico, 100 pagine, 15 porte, 2147 parole, 29,82 parole per pagina di testo, media forme 21,25. Ammesse 0. Non è il libro.
+Il risultato precedente (4 porte, 1370 parole) resta conservato. Questo ne stampa di più.
+Vivo invariato. Nessun LOCK.
+
 ## 16/12/2026 — TG-SCALE-03 / D01
 Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. Non è una roadmap R00–R10 nuova.
 La pagina tiene 100 frammenti corti e il dominio reale 50×50×44. PDF diagnostico, 100 pagine, 4 porte, 1370 parole, 19,03 parole per pagina di testo, media forme 11,89. Ammesse 0. Non è il libro.

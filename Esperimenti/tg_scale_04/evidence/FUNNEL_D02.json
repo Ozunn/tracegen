@@ -1,0 +1,60 @@
+{
+  "libreria": 2073,
+  "importate_senza_taglio": 1951,
+  "staging_122": 122,
+  "semi": 72,
+  "riserva": 42,
+  "stato": {
+    "imported": 1951,
+    "candidato": 122
+  },
+  "pack": [
+    {
+      "lot": "TRACEGEN_PACK_001",
+      "ok": true,
+      "inserted": 1000,
+      "rows": 1000
+    },
+    {
+      "lot": "TRACEGEN_PACK_002",
+      "ok": true,
+      "inserted": 1100,
+      "rows": 1100
+    },
+    {
+      "lot": "PACK_003",
+      "ok": true,
+      "inserted": 1000,
+      "rows": 1000
+    }
+  ],
+  "sovrapposizioni": {
+    "semi_in_libreria": 0,
+    "riserva_in_libreria": 0,
+    "pack3_in_pack1": 0,
+    "pack3_in_pack2": 0,
+    "nota": "Non sommare questi insiemi."
+  },
+  "import_copy": {
+    "inserted_before_undo": 3100,
+    "persisted_marker": 3100,
+    "undo_removed": 1100,
+    "remaining_lots": {
+      "TRACEGEN_PACK_001": 1000,
+      "PACK_003": 1000
+    }
+  },
+  "live_sha_before": "d1442a02876f23af9cf33177d4891845ba07c790525c9039611143009965d2dd",
+  "live_sha_after": "d1442a02876f23af9cf33177d4891845ba07c790525c9039611143009965d2dd",
+  "live_unchanged": true,
+  "admitted": 0,
+  "levels": {
+    "1_originale": 2073,
+    "2_importato_sulla_copia": 3100,
+    "3_candidato": 3100,
+    "4_profilato": 116098,
+    "5_evidenza_formale_campione": 130,
+    "6_semantico_verificato": 0,
+    "7_ammesso": 0
+  }
+}
