@@ -1,0 +1,39 @@
+{
+  "schema": "tracegen_pack_contract_v1",
+  "encoding": "utf-8",
+  "newline": "lf",
+  "file": "json",
+  "production_allowed": false,
+  "human_approved": false,
+  "auto_approve": false,
+  "required_fields": [
+    "id",
+    "text",
+    "intent",
+    "concept_id",
+    "origin_family_id",
+    "provenance",
+    "parts",
+    "contract_id",
+    "rights_state"
+  ],
+  "intent_values": ["RIFLESSIONE", "CONSIGLIO"],
+  "contract_id_supported_now": ["NP_V_OBJ"],
+  "contracts_not_forced": ["NP_V_A_INF", "IMP_BEFORE_INF"],
+  "parts": {
+    "count": 3,
+    "recompose": "text must equal parts joined by a single space",
+    "empty_forbidden": true
+  },
+  "length": {
+    "text_words_min": 5,
+    "text_words_max": 18,
+    "part_words_min": 1,
+    "part_words_max": 8
+  },
+  "duplicates": "same canonical text as an existing library, staging, seed or earlier pack row is a conflict, not a new thought",
+  "ids": "stable, unique inside the pack, never reused with a different text",
+  "import": "copy of the project only, staging, production_allowed false",
+  "rollback": "append-only journal undo of that lot id, snapshot not restored",
+  "live_project": "forbidden until an author GO"
+}

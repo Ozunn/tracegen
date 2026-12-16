@@ -163,12 +163,21 @@ def validate_choice(
 
 
 def load_oracle_book() -> dict[str, Any]:
+    from studio.services.scale_diagnostic import active_payload
+
+    active = active_payload()
+    if active is not None:
+        return active
     from studio.services.alias_b001_book_current import ensure
 
     return ensure()
 
 
 def export_oracle_pdf(path: str) -> dict[str, Any]:
+    from studio.services.scale_diagnostic import export_active, has_active
+
+    if has_active():
+        return export_active(path)
     from studio.services.alias_b001_book_current import export_current
 
     return export_current(path)

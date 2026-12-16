@@ -26,7 +26,14 @@ Non greenfield: ricollegare setaccio, schede LMP, cascata, Qualità su Tracegen 
 
 ## Must Review (ultimo ZIP 036)
 `Must review/MustReview_036_REVA_Pipeline_20261211_211320_PARTIAL.zip`  
-SHA256 `A05CBDDE0CE1ADA40FD5E26B3E065B5AAC394EC2343529BCD4A0530565FF81AB`
+SHA256 `A05CBDDE0CE1ADA40FD5E26B3E065B5AAC394EC2343529BCD4A0530565FF81AB`  
+Storico. Il pacchetto ufficiale corrente è quello del 16/12/2026, sotto.
+
+## 16/12/2026 — TG-SCALE-01
+Riallineamento operativo, non una fase R00–R10 nuova. Nessun LOCK, CURRENT non promosso.
+PDF diagnostico nuovo, 100 pagine, 3 porte di lavoro, ammesse 0. Circa 1,15 parole per pagina di testo. Il riferimento ricalcolato ha media 71,61 forme distinte per pagina di testo e 19.000.000 percorsi. Non è il libro.
+ZIP: `Must review/MustReview_TG_SCALE_01_20261216_115533.zip`
+SHA256: `598d9a0b55f8b9be6edef055494a4acfa5a0d3b890b464ddfe131e7825ecdfa2`
 
 ## Prossimo (rigoroso)
 Traccia: `Piani/05_Schede_Cascata_Libro/11_CHECKLIST_AVANZAMENTO.md`  

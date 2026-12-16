@@ -10,6 +10,9 @@ parser.add_argument("--out",type=pathlib.Path,required=True)
 parser.add_argument("--garamond",type=pathlib.Path,required=True)
 parser.add_argument("--noto",type=pathlib.Path,required=True)
 parser.add_argument("--seed",type=int,default=121526)
+parser.add_argument("--title",default="L’Oracolo delle tracce — B001.01 · DIAGNOSTICO")
+parser.add_argument("--cover",default="DIAGNOSTICO · 5 porte candidate")
+parser.add_argument("--gesture",default="Per questa prova apri una delle porte A–E. Le altre sono vuote: non fanno parte del collaudo.")
 args=parser.parse_args()
 ROOT=args.out.parent
 ROOT.mkdir(parents=True,exist_ok=True)
@@ -26,7 +29,7 @@ for name,filename in [('Num','NotoSans-Regular.ttf'),('NumBold','NotoSans-Bold.t
 W,H=A5; INK=HexColor('#292725'); MUTED=HexColor('#665e53'); GOLD=HexColor('#826c47'); LINE=HexColor('#c7bca9')
 P=args.out
 c=canvas.Canvas(str(P),pagesize=A5,pageCompression=1)
-c.setTitle('L’Oracolo delle tracce — B001.01 · DIAGNOSTICO')
+c.setTitle(args.title)
 c.setAuthor('Prototipo editoriale Tracegen')
 R=random.Random(args.seed)
 manifest=[]
@@ -67,9 +70,9 @@ def link(name,x1,y1,x2,y2):c.linkRect('',name,(x1,y1,x2,y2),relative=0,thickness
 c.bookmarkPage('front');c.addOutlineEntry('Inizio','front')
 for i in range(3):shape(W/2-36+i*36,420,i,20)
 t(W/2,360,'L’ORACOLO',35,'Body',INK,'center');t(W/2,322,'DELLE TRACCE',29,'Body',INK,'center');rule(95,289,W-95)
-t(W/2,258,'Ventiquattro porte',19,'Italic',GOLD,'center');t(W/2,77,'DIAGNOSTICO · 5 porte candidate',11,'Body',MUTED,'center');c.showPage()
+t(W/2,258,'Ventiquattro porte',19,'Italic',GOLD,'center');t(W/2,77,args.cover,11,'Body',MUTED,'center');c.showPage()
 heading(2,'IL GESTO','Tre scelte, un pensiero');l,r=margins(2);y=462
-for n,txt in [(1,'Per questa prova apri una delle porte A–E. Le altre sono vuote: non fanno parte del collaudo.'),(2,'Scegli un numero per il quadrato, uno per il triangolo e uno per il cerchio. Rimani nella stessa porta.'),(3,'Raggiungi le tre pagine indicate accanto ai simboli. Cerca ciascun numero: i frammenti sono in ordine crescente.'),(4,'Leggi i tre frammenti nell’ordine dei simboli. Non occorre sommare nulla, né scrivere le tue scelte.')]:
+for n,txt in [(1,args.gesture),(2,'Scegli un numero per il quadrato, uno per il triangolo e uno per il cerchio. Rimani nella stessa porta.'),(3,'Raggiungi le tre pagine indicate accanto ai simboli. Cerca ciascun numero: i frammenti sono in ordine crescente.'),(4,'Leggi i tre frammenti nell’ordine dei simboli. Non occorre sommare nulla, né scrivere le tue scelte.')]:
     t(l,y,str(n),20,'Bold',GOLD);y=paragraph(l+27,y,txt,r-l-27,13,19)-19
 paragraph(l,y-2,'Nel PDF puoi anche toccare direttamente un numero e tornare alla porta dal collegamento in fondo alla pagina.',r-l,11,16);footer(2);c.showPage()
 heading(3,'ESEMPIO','Un piccolo viaggio');l,r=margins(3);f=F[0];nums=[min(n,len(bank)) for n,bank in zip([7,12,23],f['banks'])];y=446

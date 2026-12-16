@@ -1,0 +1,33 @@
+{
+  "schema": "tracegen_pack_contract_v1",
+  "examples": [
+    {
+      "label": "positive_shape_only",
+      "production_allowed": false,
+      "human_approved": false,
+      "id": "example-pos-001",
+      "text": "La memoria custodisce una traccia.",
+      "intent": "RIFLESSIONE",
+      "concept_id": "example-memory",
+      "origin_family_id": "example-family-a",
+      "provenance": "example",
+      "parts": ["La memoria", "custodisce", "una traccia."],
+      "contract_id": "NP_V_OBJ",
+      "rights_state": "DECLARED_NOT_VERIFIED"
+    },
+    {
+      "label": "negative_government_not_a_pass",
+      "production_allowed": false,
+      "id": "example-neg-001",
+      "text": "Il coraggio dipende la volontà.",
+      "intent": "RIFLESSIONE",
+      "concept_id": "example-courage",
+      "origin_family_id": "example-family-b",
+      "provenance": "example",
+      "parts": ["Il coraggio", "dipende", "la volontà."],
+      "contract_id": "NP_V_OBJ",
+      "rights_state": "DECLARED_NOT_VERIFIED",
+      "expected_formal": "not FORMAL_PASS"
+    }
+  ]
+}

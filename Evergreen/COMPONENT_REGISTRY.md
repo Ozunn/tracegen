@@ -1,6 +1,6 @@
 # COMPONENT REGISTRY — Tracegen
 
-Aggiornato: 2026-12-15 (Porte misurate, non adottate).
+Aggiornato: 2026-12-16 (Sblocco B001.02 misurato, non è il libro).
 
 | id | stato | esito |
 |---|---|---|
@@ -14,7 +14,8 @@ Aggiornato: 2026-12-15 (Porte misurate, non adottate).
 | `alias_input_b001` | **TESTED_IN_DOMAIN** | Export Alias, 928 pensieri con diritti verificati. Non e' il libro. Non arriva a 1000. Leopardi solo nell'export. Zip `Esperimenti/alias_b001/Alias_Input_B001.zip`, SHA256 e7820b54… No CURRENT. |
 | `alias_b001_01_staging` | **TESTED_IN_DOMAIN** | 122 candidati in staging. Testi invariati. Veto: 0 ingressi nel pool anche con scheda approvata e Lock. Spezza propone tagli, contratto verificato 0. Undo sul progetto vivo non eseguito. Nessun libro. No CURRENT. |
 | `alias_b001_01_diagnostic` | **TESTED_IN_DOMAIN** | Ponte diagnostico. Macchina: 10 forma accettata, 0 rifiuti, 10 non decisi. Due accettazioni di prima sono tornate indecise: non e' un successo. Contratto annotato 20, decisione autore assente, 0 ammessi. PDF rigenerato, non copiato. Non e' il libro. No CURRENT. |
-| `alias_b001_02_reserve` | **TESTED_IN_DOMAIN** | 42 pensieri provati solo su copia: 122 invariati, 42 aggiunti, nessun duplicato, nessun permesso. Non importati nel vivo: il giornale di annullamento e' uno solo. Decisione autore assente. No CURRENT. |
+| `alias_b001_02_reserve` | **TESTED_IN_DOMAIN** | 42 pensieri provati solo su copia. Non importati nel vivo. Audit CONFERMATO. ZIP `MustReview_B001_02_SBLOCCO_20261216_112722.zip`, SHA256 5f3ff98b…. Ammesse 0. No CURRENT. |
+| `tg_scale_01` | **TESTED_IN_DOMAIN** | Job diagnostico sui 72 semi, non sul pilota. 3 porte, 81 percorsi, 24 forme accettate, 0 rifiuti, 57 non decise, ammesse 0. PDF `4e92c86b…`. Circa 1,15 parole per pagina di testo. Vivo invariato. No CURRENT. |
 | `stanza_probe_frase_intera` | **TESTED_IN_DOMAIN** | Confronto isolato. Errori 1 prima, 4 dopo. Modello non lecito nel prodotto. Nessuna patch. Visibile in Mix. No CURRENT. |
 | `library_pulizia_panel` | **IMPLEMENTED** | lista+dettaglio+bulk; salto da Frasi; Fase7 OCR compact |
 | `library_preview_binding_fix` | **IMPLEMENTED** | anteprima su selected/rows; icone azioni visibili |

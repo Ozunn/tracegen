@@ -77,12 +77,24 @@
       "id": "alias_b001_02_reserve",
       "status": "TESTED_IN_DOMAIN",
       "date": "2026-12-16",
-      "note": "42 pensieri provati su copia: 122 invariati, 42 inseriti, nessun duplicato, nessun permesso di produzione. Non importati nel vivo perche' import_lot sovrascrive l'unico alias_staging_undo. Decisione autore assente. No CURRENT.",
+      "note": "42 pensieri provati su copia. Non importati nel vivo: import_lot sovrascrive l'unico alias_staging_undo. Audit CONFERMATO. ZIP MustReview_B001_02_SBLOCCO_20261216_112722, 45 file. Ammesse 0. No CURRENT.",
       "paths": [
         "studio/services/alias_b001_staging.py",
         "studio/services/alias_b001_work_pool.py",
         "Esperimenti/alias_b001_02/evidence/reserve_42.json",
         "Esperimenti/alias_b001_02/CHECKPOINT.md"
+      ]
+    },
+    {
+      "id": "tg_scale_01",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-16",
+      "note": "Job diagnostico sui 72 semi. 3 porte, 81 percorsi, 24 FORMAL_PASS, 0 FAIL, 57 UNKNOWN, ammesse 0. PDF 4e92c86b. Circa 1,15 parole per pagina di testo. Vivo invariato. No CURRENT.",
+      "paths": [
+        "studio/services/scale_domain.py",
+        "studio/services/scale_diagnostic.py",
+        "studio/services/alias_lot_journal.py",
+        "Esperimenti/tg_scale_01/job/snapshot.json"
       ]
     },
     {

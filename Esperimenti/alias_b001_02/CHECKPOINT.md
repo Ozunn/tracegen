@@ -13,3 +13,5 @@ L'anteprima, l'esportazione e lo snapshot usano lo stesso PDF, rigenerato dal re
 In Qualità si leggono quattro cose distinte. La parola del vecchio motore «VALIDA» non è più sull'etichetta di questo pilota. Catture, tema scuro: `evidence/qualita_quattro_letture.png` e `evidence/libro_anteprima.png`. Le preferenze dello schermo sono tornate com'erano.
 
 File toccati: `alias_b001_quality_layers.py`, `alias_b001_work_pool.py`, `alias_b001_book_current.py`, `alias_b001_diagnostic.py`, `book_service.py`, `QualityPage.qml`, `studio/tests/test_b001_02_integrate.py`, il PDF e lo snapshot diagnostici, il registro componenti. Nessun CURRENT, nessun libro chiuso, Mescola non premuto.
+
+Audit indipendente, scritto da chi non ha fatto l'integrazione: CONFERMATO. Foglio `AUDIT_SBLOCCO.md`. Non è un PASS del libro. Pacchetto ufficiale: `Must review/MustReview_B001_02_SBLOCCO_20261216_112722.zip`, SHA256 5f3ff98b52d1ec42c2800af3cd85b0a4ec02bb531fe29716cc9915b3beafe2fc, 45 file. Il plico e il pacchetto precedente sono in archivio.

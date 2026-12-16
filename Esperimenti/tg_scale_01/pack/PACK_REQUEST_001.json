@@ -1,0 +1,20 @@
+{
+  "schema": "tracegen_pack_request_v1",
+  "request_id": "PACK_REQUEST_001",
+  "minimum_candidates": 1000,
+  "auto_approve": false,
+  "why": "Il diagnostico stampa 27 frammenti. Il riferimento ne stampa circa 6700. I 72 semi non bastano e le 1951 schede importate non hanno un taglio in tre pezzi.",
+  "deficit": [
+    {
+      "contract_id": "NP_V_OBJ",
+      "position": "all",
+      "candidates_requested": 1000,
+      "reason": "Su un griglia reale 10 per 10 per 10, 1000 combinazioni danno 54 forme accettate, 160 rifiuti e 786 non decise. Servono pensieri gia' scritti per un solo complemento oggetto, non frasi generiche da spezzare dopo."
+    }
+  ],
+  "do_not_send": [
+    "varianti ottenute cambiando una parola per gonfiare il numero",
+    "porte D ed E travestite da soggetto verbo oggetto",
+    "frasi gia' segnate come ammesse"
+  ]
+}

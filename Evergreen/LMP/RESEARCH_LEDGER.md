@@ -911,4 +911,13 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Decisione: chiamare `judge` su ogni tupla con la struttura N. Registrare il verdetto vero. Se la forma è accettata ma il senso è sconosciuto, la frase resta fuori dal libro.
 - Risultato: forma accettata 8, FAIL 4 (reggenza), UNKNOWN 8 (scheda assente o verbo non finito). Senso sconosciuto su tutte e 20. Ammesse: 0. Non è il libro.
 
+## 2026-12-16 — TG-SCALE-01, densità e mescolamento
+
+- Problema: le microcorrezioni non alzano la densità del libro. Bisogna misurare parole stampate e forme distinte sulla stessa pipeline, senza usare la provenienza come veto linguistico.
+- Data: 2026-12-16
+- Fonti: OR-Tools CP-SAT già nel progetto (Apache-2.0, https://developers.google.com/optimization/cp/cp_solver); T-PAS come scheda di reggenza già collegata (https://tpas.unipv.it/user-guide/); contratto `Evergreen/CONTRATTO_MIX_24_PORTE.md`; ledger precedente sul vincolo `x_a + x_b + x_c <= 2`. Nessuno strumento nuovo installato.
+- Decisione: un job esplicito sui 72 semi, non il pilota. Stampare solo domini senza rifiuti formali. La griglia 10×10×10 si misura e non si stampa, perché contiene 160 rifiuti. Il non deciso non diventa rifiuto né passaggio.
+- Risultato: 3 porte, 81 percorsi, 24 accettate, 0 rifiuti, 57 non decise, ammesse 0. Circa 1,15 parole per pagina di testo. Il riferimento ricalcolato: 19.000.000 percorsi, media 71,61 forme distinte per pagina di testo. Non è il libro.
+
+
 

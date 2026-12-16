@@ -1,0 +1,97 @@
+{
+  "live_project_sha256": "d1442a02876f23af9cf33177d4891845ba07c790525c9039611143009965d2dd",
+  "phrases": 2073,
+  "distinct_texts": 2073,
+  "status": {
+    "imported": 1951,
+    "candidato": 122
+  },
+  "rights_verified_true": 951,
+  "rights_declared_recheck": 122,
+  "staging_122": 122,
+  "imported_rest": 1951,
+  "recomposed_staging": 122,
+  "aliases": 1000,
+  "alias_status": {
+    "BOZZA": 1000
+  },
+  "tokens": 1979,
+  "vocabulary_blacklist": 165663,
+  "exclusion_registry": 166023,
+  "seeds": 72,
+  "reserve_42_rows": 42,
+  "overlap": {
+    "seeds_in_library_texts": 0,
+    "reserve_in_library_texts": 0,
+    "reserve_in_staging_texts": 0,
+    "seeds_in_staging_texts": 0,
+    "note": "Questi insiemi si sovrappongono. Non vanno sommati."
+  },
+  "admitted": 0,
+  "funnel": [
+    {
+      "step": "pensieri",
+      "input": 2073,
+      "output": 2073,
+      "dropped": 0,
+      "yield_percent": 100.0,
+      "cause": "tutte le schede della Libreria",
+      "recoverable": "nessuno scarto"
+    },
+    {
+      "step": "testi_distinti",
+      "input": 2073,
+      "output": 2073,
+      "dropped": 0,
+      "yield_percent": 100.0,
+      "cause": "stesso testo ripetuto",
+      "recoverable": "tenere una scheda"
+    },
+    {
+      "step": "diritti_verificati",
+      "input": 2073,
+      "output": 951,
+      "dropped": 1122,
+      "yield_percent": 45.88,
+      "cause": "rights_verified vero",
+      "recoverable": "verifica umana dei diritti"
+    },
+    {
+      "step": "staging_b001_01",
+      "input": 2073,
+      "output": 122,
+      "dropped": 1951,
+      "yield_percent": 5.89,
+      "cause": "solo il lotto vivo alias_b001_01",
+      "recoverable": "non sono il resto della Libreria"
+    },
+    {
+      "step": "tagli_che_ricompongono",
+      "input": 122,
+      "output": 122,
+      "dropped": 0,
+      "yield_percent": 100.0,
+      "cause": "parts_proposal di tre pezzi uguale al testo",
+      "recoverable": "taglio alternativo"
+    },
+    {
+      "step": "ammessi_al_libro",
+      "input": 2073,
+      "output": 0,
+      "dropped": 2073,
+      "yield_percent": 0.0,
+      "cause": "nessuna decisione umana e nessun permesso di stampa",
+      "recoverable": "decisione dell'autore, non un automatismo"
+    }
+  ],
+  "reference_not_adopted": {
+    "paths": 19000000,
+    "distinct_forms": 1768,
+    "forms_mean": 71.61111111111111,
+    "adopted": false
+  },
+  "not_measured": [
+    "frammenti eleggibili per contratto sull'intera Libreria: le 1951 schede importate non hanno un taglio in tre pezzi",
+    "candidati grammaticalmente profilati fuori dai 122: il campo formal_status non c'e' sulle schede importate"
+  ]
+}

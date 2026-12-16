@@ -46,5 +46,6 @@ studio/data_staging_036/project.json
 studio/data/snapshots/
 Esperimenti/r00_u01_k0_lo/p3c/data/morphit_048.sqlite
 studio/out/
+Esperimenti/tg_scale_01/job/sheets/
 *.sqlite-wal
 *.sqlite-shm
