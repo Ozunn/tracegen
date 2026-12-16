@@ -1,0 +1,23 @@
+{
+  "schema": "tracegen_tg_scale_10_snapshot_v1",
+  "snapshot_id": "59c1500ddb5be96c4731d7f45ab8ac01",
+  "mode": "TG_SCALE_10_CASELLARIO",
+  "footer": "Prova TG-SCALE-10. Nessuna approvazione umana. Non e' la versione ufficiale.",
+  "diagnostic": true,
+  "production_allowed": false,
+  "certified": false,
+  "current": false,
+  "author": "ASSENTE",
+  "gpt": "ASSENTE",
+  "admitted": 0,
+  "rules_version": "tg-scale-10-1",
+  "input_sha256": "c295369c0cb3923dfa4ca6efabfd37f12c183baca9b78e68b07cfb5fc1c2481c",
+  "pdf_sha256": "b3c5024b653243b9c9aec5a16237bd9900aba238467fa3342d95a4f9da113125",
+  "source_state": "RAW_READ",
+  "replaced_door": "E",
+  "rectangle": [
+    10,
+    10,
+    10
+  ]
+}

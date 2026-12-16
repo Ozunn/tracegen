@@ -44,6 +44,8 @@ Misure TG-SCALE-08, 16/12/2026. Il pack casellario 007 non è un cubo 10×10×10
 
 Misure TG-SCALE-09, 16/12/2026. Il pack 008 non sostituisce la porta E. Sul contratto ufficiale, 630 combinazioni su 700 sono tipate; le 70 che mancano usano «Un volto intravisto», parola assente dal dizionario. La proposta con tre verbi nuovi, non promossa, arriva a 900 su 1000: il buco è lo stesso soggetto. L'anteprima resta quella di SCALE-08. D04 non è aperto.
 
+Misure TG-SCALE-10, 16/12/2026. In copia, «Un volto intravisto» diventa «Un volto intraveduto». Il pack originale non è modificato. 700 su 700 col contratto di prima, poi 1000 su 1000 con la proposta. I tre verbi entrano nel contratto `tg-scale-10-1`. La porta E è sostituita: 5 porte, 278 parole, 3,86 per pagina di testo, media forme 2,88, ammesse 0. «intravisto» resta una lacuna del dizionario locale. D04 non è aperto.
+
 ### D04 — Allocazione globale e crescita reale [TODO]
 - [ ] Ottimizzare 24 porte, non campioni fissi; usare l'intero pool eleggibile, non soltanto l'ultimo pack.
 - [ ] Scelta congiunta di tagli, frammenti, porte; non scartare tutto un pensiero non protetto se un suo pezzo è già usato. Conservare T esattamente.

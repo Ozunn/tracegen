@@ -991,5 +991,14 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Test: `studio/tests/test_tg_scale_09.py` insieme ai test di scala 02, 05, 06, 07 e 08, 24 prove. Comando `Esperimenti/tg_scale_09/run_scale09.py`. L'anteprima non è stata rigenerata.
 - Risultato: proposta 900 tipate su 1000. Contratto ufficiale 630 su 700. Il buco unico è «Un volto intravisto»; il dizionario ha «intraveduto», non «intravisto». Nessun pensiero intero dei 6100 è stato ricopiato. Porta E invariata. Ammesse 0. Non e' il libro.
 
+## 2026-12-16 — TG-SCALE-10 / un participio al posto di una lacuna
+
+- Problema: il cubo si fermava su «intravisto», assente dal dizionario locale. Treccani attesta quella forma accanto a «intraveduto».
+- Data: 2026-12-16
+- Fonti: https://www.treccani.it/vocabolario/intravisto/ — participio passato di intravedere, accanto alla variante meno comune intraveduto. Non e' stata aggiunta una riga al dizionario.
+- Decisione: in copia si usa la forma che il dizionario gia' conosce. Il pack originale resta intatto. I tre verbi entrano nel contratto solo dopo 1000 celle tipate, e restano vicini ai verbi che c'erano gia'. La lacuna di «intravisto» e' un debito lessicale, non un nuovo lavoro.
+- Test: `studio/tests/test_tg_scale_10.py` insieme ai test di scala 02, 05, 06, 07, 08 e 09, 25 prove. Comandi `Esperimenti/tg_scale_10/run_scale10.py` e `publish_door.py`. Stazione Libro fotografata, fascia TG-SCALE-10, copertina «CASELLARIO · 5 porte».
+- Risultato: 700 su 700 prima del consolidamento, 1000 su 1000 dopo. Porte A–D invariate. Libro: 5 porte, 278 parole, 3,86 per pagina di testo, media forme 2,88, ammesse 0. Non e' il libro.
+
 
 

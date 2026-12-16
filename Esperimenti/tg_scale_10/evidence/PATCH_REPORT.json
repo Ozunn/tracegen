@@ -1,0 +1,43 @@
+{
+  "schema": "tracegen_tg_scale_10_patch_v1",
+  "status": "PASS",
+  "gate": true,
+  "pack_sha_ok": true,
+  "old_text": "Un volto intravisto",
+  "new_text": "Un volto intraveduto",
+  "official_700": 700,
+  "candidate_1000": 1000,
+  "official_bad": [],
+  "candidate_bad": [],
+  "intravisto_still_fails": true,
+  "whole_thought_collisions": [],
+  "door_collisions_except_e": {},
+  "distinct_sentences": 1000,
+  "shared_heads": [],
+  "verb_lemmas": [
+    "conservare",
+    "custodire",
+    "evocare",
+    "racchiudere",
+    "restituire",
+    "richiamare",
+    "riportare",
+    "risvegliare",
+    "rivelare",
+    "trattenere"
+  ],
+  "witnesses_missed": [],
+  "negative_typed": [
+    "SEMANTIC_FAIL",
+    "SEMANTIC_UNKNOWN",
+    "SEMANTIC_UNKNOWN",
+    "SEMANTIC_FAIL",
+    "SEMANTIC_UNKNOWN",
+    "SEMANTIC_UNKNOWN"
+  ],
+  "lexical_debt": "intravisto e' attestato da Treccani e manca nel dizionario locale",
+  "promoted": false,
+  "door_replaced": false,
+  "admitted": 0,
+  "live_unchanged": true
+}

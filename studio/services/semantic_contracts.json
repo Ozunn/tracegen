@@ -1,6 +1,6 @@
 {
-  "version": "tg-scale-08-1",
-  "note": "La porta e' una situazione, non otto parole. La classe si allarga con teste dello stesso tipo. La stessa testa non puo' stare insieme all'inizio e alla fine.",
+  "version": "tg-scale-10-1",
+  "note": "Dopo il cubo misurato, tre verbi transitivi entrano nella stessa situazione. Non sono tre idee nuove. intravisto resta una lacuna del dizionario.",
   "contracts": [
     {
       "id": "innaffiare_giardino",
@@ -42,12 +42,12 @@
       "id": "custodire_traccia",
       "family": "nominale",
       "structure": "N",
-      "provenance": "classe portatore di traccia: oggetto, immagine, voce, odore, canto, luogo, volto, gesto o silenzio che puo' riportare un ricordo. La stessa testa nei due posti e' un giro a vuoto.",
+      "provenance": "classe portatore di traccia. Racchiudere contiene in se, richiamare ha un oggetto diretto, rivelare rende manifesto: vicini a custodire, evocare e restituire. La stessa testa nei due posti e' un giro a vuoto.",
       "senses": [
         {
           "id": "custodire_ricordo",
           "subject": ["memoria", "ricordo", "silenzio", "voce", "lettera", "fotografia", "traccia", "immagine", "profumo", "canzone", "oggetto", "volto", "casa", "gesto", "diario", "ritratto", "biglietto"],
-          "predicate": ["custodire", "conservare", "trattenere", "restituire", "risvegliare", "evocare", "riportare"],
+          "predicate": ["custodire", "conservare", "trattenere", "restituire", "risvegliare", "evocare", "riportare", "racchiudere", "richiamare", "rivelare"],
           "object": ["ricordo", "traccia", "voce", "nome", "istante", "scena", "silenzio", "domanda", "immagine"]
         }
       ]

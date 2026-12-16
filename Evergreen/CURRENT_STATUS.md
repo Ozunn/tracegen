@@ -29,6 +29,15 @@ Non greenfield: ricollegare setaccio, schede LMP, cascata, Qualità su Tracegen 
 SHA256 `A05CBDDE0CE1ADA40FD5E26B3E065B5AAC394EC2343529BCD4A0530565FF81AB`  
 Storico. Il pacchetto ufficiale corrente è quello del 16/12/2026, sotto.
 
+## 16/12/2026 — TG-SCALE-10 / porta E piena nel suo perimetro
+Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. D04 non è aperto. Nessun LOCK e nessuna promozione a CURRENT.
+In una copia, non nel pack originale, «Un volto intravisto» è diventato «Un volto intraveduto». Le altre 29 frasi sono uguali. Il contratto è `tg-scale-10-1`: i tre verbi misurati prima ci sono entrati solo dopo il cubo pieno.
+Mille combinazioni, tutte tipate. Le porte A–D non sono cambiate. La porta E è stata sostituita nell'anteprima. Il PDF precedente resta sul disco.
+Anteprima: 5 porte, 278 parole, 3,86 per pagina di testo, media forme 2,88. Ammesse 0. Non è il libro: la pagina è ancora lontana da 300 parole. I dieci verbi sono dieci lemmi, non dieci idee diverse.
+«intravisto» è una forma italiana attestata e manca nel dizionario locale. Non è stata aggiunta. Vivo invariato.
+PDF: `Esperimenti/tg_scale_10/job/Oracolo_TG_SCALE_10.pdf`
+SHA256: `b3c5024b653243b9c9aec5a16237bd9900aba238467fa3342d95a4f9da113125`
+
 ## 16/12/2026 — TG-SCALE-09 / pack 008, PARZIALE
 Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. D04 non è aperto. Nessun LOCK e nessuna promozione a CURRENT.
 I tre verbi nuovi reggono i controlli indipendenti, ma restano una proposta: `tg-scale-09-candidate`. Non sono nel contratto ufficiale.

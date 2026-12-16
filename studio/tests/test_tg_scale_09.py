@@ -15,10 +15,12 @@ class ProposalTests(unittest.TestCase):
     def tearDown(self):
         contract_source("")
 
-    def test_canonical_does_not_accept_the_new_verbs(self):
-        row = judge("Una fotografia", "racchiude", "un ricordo.", "N")
+    def test_missing_participle_is_still_not_invented(self):
+        row = judge("Un volto intravisto", "custodisce", "un nome caro.", "N")
+        self.assertEqual(row["formal"], "FORMAL_FAIL")
         self.assertNotEqual(row["semantic"], "SEMANTIC_TYPED_PASS")
-        self.assertEqual(contract_source(""), "")
+        seen = judge("Un volto intraveduto", "racchiude", "un nome caro.", "N")
+        self.assertEqual(seen["semantic"], "SEMANTIC_TYPED_PASS")
 
     def test_elided_preposition_is_di(self):
         row = judge("Una lettera", "custodisce", "una voce d'addio.", "N")

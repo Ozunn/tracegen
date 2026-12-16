@@ -86,6 +86,19 @@
       ]
     },
     {
+      "id": "tg_scale_10",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-16",
+      "note": "Soggetto corretto in copia. Cubo 10x10x10, 1000 tipate. Porta E sostituita. 5 porte, 278 parole, 3,86 per pagina, media forme 2,88. PDF b3c5024b. Lacuna intravisto. Vivo invariato. No CURRENT.",
+      "paths": [
+        "studio/services/semantic_contracts.json",
+        "studio/tests/test_tg_scale_10.py",
+        "Esperimenti/tg_scale_10/run_scale10.py",
+        "Esperimenti/tg_scale_10/publish_door.py",
+        "Esperimenti/tg_scale_10/job/snapshot.json"
+      ]
+    },
+    {
       "id": "tg_scale_09",
       "status": "TESTED_IN_DOMAIN",
       "date": "2026-12-16",
