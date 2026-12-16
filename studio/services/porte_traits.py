@@ -83,10 +83,12 @@ def agreement_state(tokens, morph) -> str:
             return "FAIL"
         if adj_g and head_g and adj_g.isdisjoint(head_g):
             return "FAIL"
-        if ("ADJ" in _tags(token, morph)) and (not adj_n or not adj_g):
-            return ""
+        if adj_g and article_g and adj_g.isdisjoint(article_g):
+            return "FAIL"
     if article_n and not head_n:
         return ""
+    if head_n and not head_g and (not article_n or article_n.intersection(head_n)):
+        return "PASS"
     if head_n and head_g and (not article_n or article_n) and (not article_g or head_g):
         if not article_n or article_n.intersection(head_n):
             if not article_g or article_g.intersection(head_g):

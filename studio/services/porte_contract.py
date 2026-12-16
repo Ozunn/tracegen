@@ -171,6 +171,8 @@ def apply_sense(structure: str, sense: dict, square: str, triangle: str, circle:
         sub_l, obj_l = head_lemma(subject, morph), head_lemma(obj, morph)
         if not _listed(sub_l, sense.get("subject")):
             return "MISS"
+        if sub_l and obj_l and sub_l == obj_l:
+            return "INCOMPATIBLE"
         if not _numbers_agree(subject, predicate, morph):
             return "MISS"
         if _unbound_clitic(obj, morph):

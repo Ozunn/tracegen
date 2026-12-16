@@ -44,6 +44,18 @@ def _adj(token, morph):
     return "ADJ" in tags and "VERB" not in tags
 
 
+def _post_adj(token, morph):
+    """Dopo il nome, anche un participio o un aggettivo che e' pure verbo."""
+    if _adj(token, morph):
+        return True
+    tags = {row.get("upos") for row in morph(token)}
+    if "NOUN" in tags or "PROPN" in tags:
+        return False
+    if "ADJ" in tags:
+        return True
+    return any(row.get("upos") == "VERB" and "VerbForm=Part" in (row.get("feats") or "") for row in morph(token))
+
+
 def _can_prenominal(tokens, index, morph):
     """Aggettivo prima del nome. Se la parola e' anche un nome, lo e' solo se segue un nome."""
     tags = {row.get("upos") for row in morph(tokens[index])}
@@ -91,10 +103,10 @@ def np_end(tokens, start, morph, flex):
         return None
     i += 1
     while i < n:
-        if _adj(tokens[i], morph):
+        if _post_adj(tokens[i], morph):
             i += 1
             continue
-        if _adv(tokens[i], morph) and i + 1 < n and _adj(tokens[i + 1], morph):
+        if _adv(tokens[i], morph) and i + 1 < n and _post_adj(tokens[i + 1], morph):
             i += 2
             continue
         if tokens[i] in _PREPS or tokens[i] in _FUSED:

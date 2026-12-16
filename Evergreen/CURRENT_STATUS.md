@@ -29,6 +29,16 @@ Non greenfield: ricollegare setaccio, schede LMP, cascata, Qualità su Tracegen 
 SHA256 `A05CBDDE0CE1ADA40FD5E26B3E065B5AAC394EC2343529BCD4A0530565FF81AB`  
 Storico. Il pacchetto ufficiale corrente è quello del 16/12/2026, sotto.
 
+## 16/12/2026 — TG-SCALE-08 / casellario, PARZIALE
+Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. D01 e D02 non sono stati riaperti. D04 non è aperto. Nessun LOCK e nessuna promozione a CURRENT.
+Il pack 007 è stato misurato per intero: 1000 combinazioni, 960 con senso tipato, 40 rifiuti perché la stessa testa sta all'inizio e alla fine. Tre verbi con «può» ripetono un verbo già presente e non contano come centri nuovi. Il rettangolo che resta, 10×7×7, ha 490 prove e sono tutte tipate.
+L'anteprima tiene le quattro porte di prima e aggiunge questa: 5 porte, 259 parole, 3,60 per pagina di testo, media forme 2,64. Ammesse 0. Non è il libro.
+La classe «portatore di traccia» è la versione tg-scale-08-1. I due pezzi proposti, profumo e canzone, passano da soli e non sono stati messi nella porta per far tornare i conti. PACK 007 non è importato. Vivo invariato.
+PDF: `Esperimenti/tg_scale_08/job/Oracolo_TG_SCALE_08.pdf`
+SHA256: `4662116e36fd643d2366b3e51524ef7c248e3db26b0bb2fb7988b2959c545835`
+ZIP: `Must review/MustReview_TG_SCALE_08_20261216_195500.zip`
+SHA256 ZIP: `dd08b9e5ed9be82ebd4840555d9fe9f3330ffc349d47d981e733a33efd0ba3e7`
+
 ## 16/12/2026 — TG-SCALE-07 / D03 PASS del perimetro
 Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. D01 e D02 non sono stati riaperti. D04 non è aperto. Nessun LOCK e nessuna promozione a CURRENT.
 Il senso tipato arriva solo da un contratto dichiarativo. Quattro famiglie hanno un cubo 3×3×3 verificato per intero, con pezzi di lotti diversi. Il consiglio ha anche un cubo 10×10×10, 1000 combinazioni, tutte passate.

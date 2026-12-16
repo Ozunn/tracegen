@@ -1,0 +1,490 @@
+{"parts": ["Una fotografia scolastica", "custodisce", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "custodisce", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "custodisce", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "custodisce", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "custodisce", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "custodisce", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "custodisce", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "conserva", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "conserva", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "conserva", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "conserva", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "conserva", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "conserva", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "conserva", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "trattiene", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "trattiene", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "trattiene", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "trattiene", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "trattiene", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "trattiene", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "trattiene", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "restituisce", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "restituisce", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "restituisce", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "restituisce", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "restituisce", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "restituisce", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "restituisce", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "evoca", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "evoca", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "evoca", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "evoca", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "evoca", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "evoca", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "evoca", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "riporta", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "riporta", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "riporta", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "riporta", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "riporta", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "riporta", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "riporta", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "può risvegliare", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "può risvegliare", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "può risvegliare", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "può risvegliare", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "può risvegliare", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "può risvegliare", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia scolastica", "può risvegliare", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "custodisce", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "custodisce", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "custodisce", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "custodisce", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "custodisce", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "custodisce", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "custodisce", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "conserva", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "conserva", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "conserva", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "conserva", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "conserva", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "conserva", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "conserva", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "trattiene", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "trattiene", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "trattiene", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "trattiene", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "trattiene", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "trattiene", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "trattiene", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "restituisce", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "restituisce", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "restituisce", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "restituisce", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "restituisce", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "restituisce", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "restituisce", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "evoca", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "evoca", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "evoca", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "evoca", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "evoca", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "evoca", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "evoca", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "riporta", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "riporta", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "riporta", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "riporta", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "riporta", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "riporta", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "riporta", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "può risvegliare", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "può risvegliare", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "può risvegliare", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "può risvegliare", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "può risvegliare", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "può risvegliare", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera incompiuta", "può risvegliare", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "custodisce", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "custodisce", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "custodisce", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "custodisce", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "custodisce", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "custodisce", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "custodisce", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "conserva", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "conserva", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "conserva", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "conserva", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "conserva", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "conserva", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "conserva", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "trattiene", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "trattiene", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "trattiene", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "trattiene", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "trattiene", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "trattiene", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "trattiene", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "restituisce", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "restituisce", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "restituisce", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "restituisce", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "restituisce", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "restituisce", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "restituisce", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "evoca", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "evoca", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "evoca", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "evoca", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "evoca", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "evoca", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "evoca", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "riporta", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "riporta", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "riporta", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "riporta", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "riporta", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "riporta", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "riporta", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "può risvegliare", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "può risvegliare", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "può risvegliare", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "può risvegliare", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "può risvegliare", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "può risvegliare", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce distante", "può risvegliare", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "custodisce", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "custodisce", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "custodisce", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "custodisce", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "custodisce", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "custodisce", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "custodisce", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "conserva", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "conserva", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "conserva", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "conserva", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "conserva", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "conserva", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "conserva", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "trattiene", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "trattiene", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "trattiene", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "trattiene", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "trattiene", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "trattiene", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "trattiene", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "restituisce", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "restituisce", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "restituisce", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "restituisce", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "restituisce", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "restituisce", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "restituisce", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "evoca", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "evoca", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "evoca", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "evoca", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "evoca", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "evoca", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "evoca", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "riporta", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "riporta", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "riporta", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "riporta", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "riporta", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "riporta", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "riporta", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "può risvegliare", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "può risvegliare", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "può risvegliare", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "può risvegliare", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "può risvegliare", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "può risvegliare", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Il silenzio serale", "può risvegliare", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "custodisce", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "custodisce", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "custodisce", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "custodisce", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "custodisce", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "custodisce", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "custodisce", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "conserva", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "conserva", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "conserva", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "conserva", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "conserva", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "conserva", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "conserva", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "trattiene", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "trattiene", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "trattiene", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "trattiene", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "trattiene", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "trattiene", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "trattiene", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "restituisce", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "restituisce", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "restituisce", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "restituisce", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "restituisce", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "restituisce", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "restituisce", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "evoca", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "evoca", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "evoca", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "evoca", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "evoca", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "evoca", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "evoca", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "riporta", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "riporta", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "riporta", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "riporta", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "riporta", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "riporta", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "riporta", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "può risvegliare", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "può risvegliare", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "può risvegliare", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "può risvegliare", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "può risvegliare", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "può risvegliare", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["La memoria infantile", "può risvegliare", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "custodisce", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "custodisce", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "custodisce", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "custodisce", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "custodisce", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "custodisce", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "custodisce", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "conserva", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "conserva", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "conserva", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "conserva", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "conserva", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "conserva", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "conserva", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "trattiene", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "trattiene", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "trattiene", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "trattiene", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "trattiene", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "trattiene", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "trattiene", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "restituisce", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "restituisce", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "restituisce", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "restituisce", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "restituisce", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "restituisce", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "restituisce", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "evoca", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "evoca", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "evoca", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "evoca", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "evoca", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "evoca", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "evoca", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "riporta", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "riporta", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "riporta", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "riporta", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "riporta", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "riporta", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "riporta", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "può risvegliare", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "può risvegliare", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "può risvegliare", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "può risvegliare", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "può risvegliare", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "può risvegliare", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una traccia sulla carta", "può risvegliare", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "custodisce", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "custodisce", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "custodisce", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "custodisce", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "custodisce", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "custodisce", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "custodisce", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "conserva", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "conserva", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "conserva", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "conserva", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "conserva", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "conserva", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "conserva", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "trattiene", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "trattiene", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "trattiene", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "trattiene", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "trattiene", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "trattiene", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "trattiene", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "restituisce", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "restituisce", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "restituisce", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "restituisce", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "restituisce", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "restituisce", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "restituisce", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "evoca", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "evoca", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "evoca", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "evoca", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "evoca", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "evoca", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "evoca", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "riporta", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "riporta", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "riporta", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "riporta", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "riporta", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "riporta", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "riporta", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "può risvegliare", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "può risvegliare", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "può risvegliare", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "può risvegliare", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "può risvegliare", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "può risvegliare", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["L'immagine riflessa", "può risvegliare", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "custodisce", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "custodisce", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "custodisce", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "custodisce", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "custodisce", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "custodisce", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "custodisce", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "conserva", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "conserva", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "conserva", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "conserva", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "conserva", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "conserva", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "conserva", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "trattiene", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "trattiene", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "trattiene", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "trattiene", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "trattiene", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "trattiene", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "trattiene", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "restituisce", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "restituisce", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "restituisce", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "restituisce", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "restituisce", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "restituisce", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "restituisce", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "evoca", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "evoca", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "evoca", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "evoca", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "evoca", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "evoca", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "evoca", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "riporta", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "riporta", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "riporta", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "riporta", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "riporta", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "riporta", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "riporta", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "può risvegliare", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "può risvegliare", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "può risvegliare", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "può risvegliare", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "può risvegliare", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "può risvegliare", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una fotografia nuziale", "può risvegliare", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "custodisce", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "custodisce", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "custodisce", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "custodisce", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "custodisce", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "custodisce", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "custodisce", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "conserva", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "conserva", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "conserva", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "conserva", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "conserva", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "conserva", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "conserva", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "trattiene", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "trattiene", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "trattiene", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "trattiene", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "trattiene", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "trattiene", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "trattiene", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "restituisce", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "restituisce", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "restituisce", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "restituisce", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "restituisce", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "restituisce", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "restituisce", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "evoca", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "evoca", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "evoca", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "evoca", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "evoca", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "evoca", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "evoca", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "riporta", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "riporta", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "riporta", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "riporta", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "riporta", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "riporta", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "riporta", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "può risvegliare", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "può risvegliare", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "può risvegliare", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "può risvegliare", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "può risvegliare", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "può risvegliare", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una lettera ingiallita", "può risvegliare", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "custodisce", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "custodisce", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "custodisce", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "custodisce", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "custodisce", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "custodisce", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "custodisce", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "conserva", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "conserva", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "conserva", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "conserva", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "conserva", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "conserva", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "conserva", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "trattiene", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "trattiene", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "trattiene", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "trattiene", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "trattiene", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "trattiene", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "trattiene", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "restituisce", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "restituisce", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "restituisce", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "restituisce", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "restituisce", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "restituisce", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "restituisce", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "evoca", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "evoca", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "evoca", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "evoca", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "evoca", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "evoca", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "evoca", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "riporta", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "riporta", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "riporta", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "riporta", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "riporta", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "riporta", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "riporta", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "può risvegliare", "un istante felice."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "può risvegliare", "una scena domestica."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "può risvegliare", "un ricordo estivo."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "può risvegliare", "un nome caro."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "può risvegliare", "una scena di commiato."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "può risvegliare", "un istante di esitazione."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}
+{"parts": ["Una voce materna", "può risvegliare", "un ricordo di viaggio."], "formal": "FORMAL_PASS", "semantic": "SEMANTIC_TYPED_PASS", "ok": true}

@@ -973,5 +973,14 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Test: `studio/tests/test_tg_scale_07.py` piu' i test di scala 02, 05 e 06. Comando `Esperimenti/tg_scale_07/run_scale07.py`, 4,0 secondi. 1.108 prove di combinazione, nessuna fallita dentro i domini dichiarati.
 - Risultato: quattro famiglie 3×3×3 con lotti diversi e un consiglio 10×10×10 da 1.000 combinazioni. Libro tipato: 4 porte, 197 parole, 2,74 per pagina di testo, media forme 2,04, ammesse 0. Il gate del senso e' soddisfatto. La pagina resta lontana da 300 parole. Non e' il libro.
 
+## 2026-12-16 — TG-SCALE-08 / casellario, classe e non lista
+
+- Problema: una porta con otto teste resta vuota, e un pezzo che ripete la stessa testa all'inizio e alla fine veniva contato come senso. Un participio dopo il nome, e un nome senza genere nel dizionario, bloccavano pezzi giusti.
+- Data: 2026-12-16
+- Fonti: FrameNet, lo slot accetta una classe e non una lista chiusa di otto nomi (https://berkeleyfn.framenetbr.ufjf.br/WhatIsFrameNet). Oulipo, i pezzi si scrivono per essere scambiati nello stesso posto (https://www.oulipo.net/fr/exhibercacher). UD italiano per participio e tratti (https://universaldependencies.org/it/). Le due pagine sono il metodo, non una fonte di testo.
+- Decisione: la versione tg-scale-08-1 definisce il soggetto come portatore di traccia. Le teste nuove hanno una ragione di appartenenza e si misurano fuori dal cubo del pack. La stessa testa nei due posti e' un rifiuto. Un «puo'» sullo stesso verbo non e' un centro nuovo. Il participio dopo il nome, se non e' anche un nome, chiude il gruppo. Se il nome non ha genere, articolo e aggettivo che concordano bastano; un contrasto resta un rifiuto.
+- Test: `studio/tests/test_tg_scale_08.py` insieme ai test di scala 02, 05, 06 e 07, 21 prove. Comando `Esperimenti/tg_scale_08/run_scale08.py`, 0,9 secondi. Stazione Libro fotografata, copertina «CASELLARIO · 5 porte».
+- Risultato: 1000 combinazioni, 960 tipate, 40 giri a vuoto. Rettangolo 10×7×7, 490 prove, tutte tipate. Libro: 5 porte, 259 parole, 3,60 per pagina di testo, media forme 2,64, ammesse 0. Profumo e canzone passano da soli e non sono nella porta. Non e' il libro.
+
 
 

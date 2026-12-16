@@ -86,6 +86,21 @@
       ]
     },
     {
+      "id": "tg_scale_08",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-16",
+      "note": "Casellario parziale. 960 tipate su 1000. Rettangolo 10x7x7, 490 prove. Libro 5 porte, 259 parole, 3,60 per pagina, media forme 2,64. PDF 4662116e. PACK 007 non importato. Vivo invariato. No CURRENT.",
+      "paths": [
+        "studio/services/porte_contract.py",
+        "studio/services/porte_traits.py",
+        "studio/services/porte_constituent.py",
+        "studio/services/semantic_contracts.json",
+        "studio/tests/test_tg_scale_08.py",
+        "Esperimenti/tg_scale_08/run_scale08.py",
+        "Esperimenti/tg_scale_08/job/snapshot.json"
+      ]
+    },
+    {
       "id": "tg_scale_07",
       "status": "TESTED_IN_DOMAIN",
       "date": "2026-12-16",

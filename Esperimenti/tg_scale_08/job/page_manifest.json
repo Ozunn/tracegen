@@ -1,0 +1,1697 @@
+[
+  {
+    "page": 5,
+    "family": "A",
+    "kind": "choice",
+    "counts": [
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "page": 6,
+    "family": "B",
+    "kind": "choice",
+    "counts": [
+      3,
+      3,
+      3
+    ]
+  },
+  {
+    "page": 7,
+    "family": "C",
+    "kind": "choice",
+    "counts": [
+      3,
+      3,
+      3
+    ]
+  },
+  {
+    "page": 8,
+    "family": "D",
+    "kind": "choice",
+    "counts": [
+      3,
+      3,
+      3
+    ]
+  },
+  {
+    "page": 9,
+    "family": "E",
+    "kind": "choice",
+    "counts": [
+      10,
+      7,
+      7
+    ]
+  },
+  {
+    "page": 10,
+    "family": "F",
+    "kind": "choice",
+    "counts": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 11,
+    "family": "G",
+    "kind": "choice",
+    "counts": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 12,
+    "family": "H",
+    "kind": "choice",
+    "counts": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 13,
+    "family": "J",
+    "kind": "choice",
+    "counts": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 14,
+    "family": "K",
+    "kind": "choice",
+    "counts": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 15,
+    "family": "L",
+    "kind": "choice",
+    "counts": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 16,
+    "family": "M",
+    "kind": "choice",
+    "counts": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 17,
+    "family": "N",
+    "kind": "choice",
+    "counts": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 18,
+    "family": "P",
+    "kind": "choice",
+    "counts": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 19,
+    "family": "Q",
+    "kind": "choice",
+    "counts": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 20,
+    "family": "R",
+    "kind": "choice",
+    "counts": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 21,
+    "family": "S",
+    "kind": "choice",
+    "counts": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 22,
+    "family": "T",
+    "kind": "choice",
+    "counts": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 23,
+    "family": "U",
+    "kind": "choice",
+    "counts": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 24,
+    "family": "V",
+    "kind": "choice",
+    "counts": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 25,
+    "family": "W",
+    "kind": "choice",
+    "counts": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 26,
+    "family": "X",
+    "kind": "choice",
+    "counts": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 27,
+    "family": "Y",
+    "kind": "choice",
+    "counts": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 28,
+    "family": "Z",
+    "kind": "choice",
+    "counts": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "page": 29,
+    "family": "A",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 4,
+    "words": 42,
+    "records": [
+      {
+        "n": 1,
+        "text": "Nel disordine di un trasloco,",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 113.789
+      },
+      {
+        "n": 2,
+        "text": "In una vecchia lettera,",
+        "x": 165.473,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 87.507
+      },
+      {
+        "n": 3,
+        "text": "Quando puoi,",
+        "x": 269.665,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 57.057
+      },
+      {
+        "n": 4,
+        "text": "Al ritorno in un luogo noto,",
+        "x": 35,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 112.97
+      },
+      {
+        "n": 5,
+        "text": "A distanza di molti anni,",
+        "x": 164.654,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 98.028
+      },
+      {
+        "n": 6,
+        "text": "Quando un ricordo ritorna,",
+        "x": 35,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 110.964
+      },
+      {
+        "n": 7,
+        "text": "Prima di giudicare,",
+        "x": 162.649,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 75.359
+      },
+      {
+        "n": 8,
+        "text": "Sfogliando un vecchio album,",
+        "x": 254.692,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 119.354
+      },
+      {
+        "n": 9,
+        "text": "Durante una notte insonne,",
+        "x": 35,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 111.384
+      },
+      {
+        "n": 10,
+        "text": "Prima di giudicare il passato,",
+        "x": 163.069,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 113.757
+      }
+    ]
+  },
+  {
+    "page": 30,
+    "family": "A",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 3,
+    "words": 26,
+    "records": [
+      {
+        "n": 1,
+        "text": "considera",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 38.084
+      },
+      {
+        "n": 2,
+        "text": "rispetta senza inseguire",
+        "x": 79.768,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 91.056
+      },
+      {
+        "n": 3,
+        "text": "considera la possibilità di",
+        "x": 187.509,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 99.54
+      },
+      {
+        "n": 4,
+        "text": "chiedi",
+        "x": 303.734,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 24.234
+      },
+      {
+        "n": 5,
+        "text": "considera con attenzione",
+        "x": 25,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 99.089
+      },
+      {
+        "n": 6,
+        "text": "chiedi di precisare",
+        "x": 140.773,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 71.4
+      },
+      {
+        "n": 7,
+        "text": "proteggi anche",
+        "x": 228.858,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 58.863
+      },
+      {
+        "n": 8,
+        "text": "ascolta senza svalutare",
+        "x": 25,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 87.759
+      },
+      {
+        "n": 9,
+        "text": "considera con serenità",
+        "x": 129.444,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 87.99
+      },
+      {
+        "n": 10,
+        "text": "considera con realismo",
+        "x": 234.118,
+        "y": 479.75,
+        "label_width": 13.369,
+        "text_width": 90.941
+      }
+    ]
+  },
+  {
+    "page": 31,
+    "family": "A",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 4,
+    "words": 44,
+    "records": [
+      {
+        "n": 1,
+        "text": "un bisogno di riconoscimento.",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 122.388
+      },
+      {
+        "n": 2,
+        "text": "le ragioni di una scelta.",
+        "x": 174.073,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 90.5
+      },
+      {
+        "n": 3,
+        "text": "il bisogno di uno spazio personale.",
+        "x": 35,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 136.794
+      },
+      {
+        "n": 4,
+        "text": "il bisogno di giustizia.",
+        "x": 188.479,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 86.226
+      },
+      {
+        "n": 5,
+        "text": "il tempo della lavorazione.",
+        "x": 35,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 104.223
+      },
+      {
+        "n": 6,
+        "text": "il bisogno di autonomia.",
+        "x": 155.908,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 97.461
+      },
+      {
+        "n": 7,
+        "text": "la distanza delle formalità.",
+        "x": 270.053,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 103.404
+      },
+      {
+        "n": 8,
+        "text": "il proprio spazio di parola.",
+        "x": 35,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 104.486
+      },
+      {
+        "n": 9,
+        "text": "le ragioni del disaccordo.",
+        "x": 156.17,
+        "y": 466.625,
+        "label_width": 8.685,
+        "text_width": 98.637
+      },
+      {
+        "n": 10,
+        "text": "la distanza fra esperienze.",
+        "x": 271.492,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 99.719
+      }
+    ]
+  },
+  {
+    "page": 32,
+    "family": "B",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 1,
+    "words": 10,
+    "records": [
+      {
+        "n": 1,
+        "text": "Dopo un lungo distacco,",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 99.425
+      },
+      {
+        "n": 2,
+        "text": "Nel ritorno a casa,",
+        "x": 141.109,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 72.702
+      },
+      {
+        "n": 3,
+        "text": "Nel dubbio,",
+        "x": 230.496,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 48.878
+      }
+    ]
+  },
+  {
+    "page": 33,
+    "family": "B",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 1,
+    "words": 10,
+    "records": [
+      {
+        "n": 1,
+        "text": "una piccola fotografia",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 87.339
+      },
+      {
+        "n": 2,
+        "text": "una domanda",
+        "x": 139.024,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 55.283
+      },
+      {
+        "n": 3,
+        "text": "il ricordo di una voce",
+        "x": 210.991,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 84.378
+      }
+    ]
+  },
+  {
+    "page": 34,
+    "family": "B",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 2,
+    "words": 12,
+    "records": [
+      {
+        "n": 1,
+        "text": "può sorprendere ancora.",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 97.398
+      },
+      {
+        "n": 2,
+        "text": "può acquistare un nuovo valore.",
+        "x": 139.083,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 128.782
+      },
+      {
+        "n": 3,
+        "text": "può riemergere con nitidezza.",
+        "x": 25,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 117.621
+      }
+    ]
+  },
+  {
+    "page": 35,
+    "family": "C",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 1,
+    "words": 9,
+    "records": [
+      {
+        "n": 1,
+        "text": "Una domanda onesta",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 85.312
+      },
+      {
+        "n": 2,
+        "text": "Una domanda inattesa",
+        "x": 136.997,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 90.174
+      },
+      {
+        "n": 3,
+        "text": "Una domanda indiretta",
+        "x": 243.856,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 93.986
+      }
+    ]
+  },
+  {
+    "page": 36,
+    "family": "C",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 1,
+    "words": 8,
+    "records": [
+      {
+        "n": 1,
+        "text": "può indurci a",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 53.886
+      },
+      {
+        "n": 2,
+        "text": "può aiutarci a",
+        "x": 95.571,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 54.705
+      },
+      {
+        "n": 3,
+        "text": "contribuisce a",
+        "x": 166.96,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 55.955
+      }
+    ]
+  },
+  {
+    "page": 37,
+    "family": "C",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 2,
+    "words": 10,
+    "records": [
+      {
+        "n": 1,
+        "text": "rivedere un'abitudine mentale.",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 122.01
+      },
+      {
+        "n": 2,
+        "text": "riconoscere un luogo sicuro.",
+        "x": 173.695,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 112.938
+      },
+      {
+        "n": 3,
+        "text": "considerare spiegazioni diverse.",
+        "x": 35,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 123.984
+      }
+    ]
+  },
+  {
+    "page": 38,
+    "family": "D",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 1,
+    "words": 10,
+    "records": [
+      {
+        "n": 1,
+        "text": "I ricordi contraddittori",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 91.791
+      },
+      {
+        "n": 2,
+        "text": "Le fotografie di strada",
+        "x": 133.476,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 87.602
+      },
+      {
+        "n": 3,
+        "text": "I silenzi volontari",
+        "x": 237.762,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 69.048
+      }
+    ]
+  },
+  {
+    "page": 39,
+    "family": "D",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 1,
+    "words": 4,
+    "records": [
+      {
+        "n": 1,
+        "text": "restituiscono",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 51.87
+      },
+      {
+        "n": 2,
+        "text": "possono custodire",
+        "x": 103.555,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 72.65
+      },
+      {
+        "n": 3,
+        "text": "custodiscono",
+        "x": 192.889,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 53.183
+      }
+    ]
+  },
+  {
+    "page": 40,
+    "family": "D",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 1,
+    "words": 12,
+    "records": [
+      {
+        "n": 1,
+        "text": "le tracce della giornata.",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 90.668
+      },
+      {
+        "n": 2,
+        "text": "i ricordi di un conflitto.",
+        "x": 132.352,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 94.532
+      },
+      {
+        "n": 3,
+        "text": "una domanda complessa.",
+        "x": 243.568,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 100.475
+      }
+    ]
+  },
+  {
+    "page": 41,
+    "family": "E",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 4,
+    "words": 30,
+    "records": [
+      {
+        "n": 1,
+        "text": "Una fotografia scolastica",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 98.375
+      },
+      {
+        "n": 2,
+        "text": "Una lettera incompiuta",
+        "x": 150.059,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 93.482
+      },
+      {
+        "n": 3,
+        "text": "Una voce distante",
+        "x": 260.225,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 71.547
+      },
+      {
+        "n": 4,
+        "text": "Il silenzio serale",
+        "x": 35,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 61.94
+      },
+      {
+        "n": 5,
+        "text": "La memoria infantile",
+        "x": 113.624,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 84.095
+      },
+      {
+        "n": 6,
+        "text": "Una traccia sulla carta",
+        "x": 214.403,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 87.696
+      },
+      {
+        "n": 7,
+        "text": "L'immagine riflessa",
+        "x": 35,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 77.217
+      },
+      {
+        "n": 8,
+        "text": "Una fotografia nuziale",
+        "x": 128.902,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 89.492
+      },
+      {
+        "n": 9,
+        "text": "Una lettera ingiallita",
+        "x": 235.078,
+        "y": 479.75,
+        "label_width": 8.685,
+        "text_width": 81.228
+      },
+      {
+        "n": 10,
+        "text": "Una voce materna",
+        "x": 35,
+        "y": 466.625,
+        "label_width": 13.369,
+        "text_width": 72.839
+      }
+    ]
+  },
+  {
+    "page": 42,
+    "family": "E",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 2,
+    "words": 8,
+    "records": [
+      {
+        "n": 1,
+        "text": "custodisce",
+        "x": 25,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 41.339
+      },
+      {
+        "n": 2,
+        "text": "conserva",
+        "x": 83.023,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 34.797
+      },
+      {
+        "n": 3,
+        "text": "trattiene",
+        "x": 134.505,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 33.894
+      },
+      {
+        "n": 4,
+        "text": "restituisce",
+        "x": 185.084,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 40.026
+      },
+      {
+        "n": 5,
+        "text": "evoca",
+        "x": 241.794,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 22.355
+      },
+      {
+        "n": 6,
+        "text": "riporta",
+        "x": 280.833,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 27.72
+      },
+      {
+        "n": 7,
+        "text": "può risvegliare",
+        "x": 25,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 57.897
+      }
+    ]
+  },
+  {
+    "page": 43,
+    "family": "E",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 2,
+    "words": 24,
+    "records": [
+      {
+        "n": 1,
+        "text": "un istante felice.",
+        "x": 35,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 64.974
+      },
+      {
+        "n": 2,
+        "text": "una scena domestica.",
+        "x": 116.659,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 83.874
+      },
+      {
+        "n": 3,
+        "text": "un ricordo estivo.",
+        "x": 217.217,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 70.413
+      },
+      {
+        "n": 4,
+        "text": "un nome caro.",
+        "x": 304.315,
+        "y": 506,
+        "label_width": 8.685,
+        "text_width": 57.866
+      },
+      {
+        "n": 5,
+        "text": "una scena di commiato.",
+        "x": 35,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 94.427
+      },
+      {
+        "n": 6,
+        "text": "un istante di esitazione.",
+        "x": 146.111,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 92.978
+      },
+      {
+        "n": 7,
+        "text": "un ricordo di viaggio.",
+        "x": 255.773,
+        "y": 492.875,
+        "label_width": 8.685,
+        "text_width": 85.512
+      }
+    ]
+  },
+  {
+    "page": 44,
+    "family": "F",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 45,
+    "family": "F",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 46,
+    "family": "F",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 47,
+    "family": "G",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 48,
+    "family": "G",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 49,
+    "family": "G",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 50,
+    "family": "H",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 51,
+    "family": "H",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 52,
+    "family": "H",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 53,
+    "family": "J",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 54,
+    "family": "J",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 55,
+    "family": "J",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 56,
+    "family": "K",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 57,
+    "family": "K",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 58,
+    "family": "K",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 59,
+    "family": "L",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 60,
+    "family": "L",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 61,
+    "family": "L",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 62,
+    "family": "M",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 63,
+    "family": "M",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 64,
+    "family": "M",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 65,
+    "family": "N",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 66,
+    "family": "N",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 67,
+    "family": "N",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 68,
+    "family": "P",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 69,
+    "family": "P",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 70,
+    "family": "P",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 71,
+    "family": "Q",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 72,
+    "family": "Q",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 73,
+    "family": "Q",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 74,
+    "family": "R",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 75,
+    "family": "R",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 76,
+    "family": "R",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 77,
+    "family": "S",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 78,
+    "family": "S",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 79,
+    "family": "S",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 80,
+    "family": "T",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 81,
+    "family": "T",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 82,
+    "family": "T",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 83,
+    "family": "U",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 84,
+    "family": "U",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 85,
+    "family": "U",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 86,
+    "family": "V",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 87,
+    "family": "V",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 88,
+    "family": "V",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 89,
+    "family": "W",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 90,
+    "family": "W",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 91,
+    "family": "W",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 92,
+    "family": "X",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 93,
+    "family": "X",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 94,
+    "family": "X",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 95,
+    "family": "Y",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 96,
+    "family": "Y",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 97,
+    "family": "Y",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 98,
+    "family": "Z",
+    "kind": "text",
+    "role": 0,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 99,
+    "family": "Z",
+    "kind": "text",
+    "role": 1,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  },
+  {
+    "page": 100,
+    "family": "Z",
+    "kind": "text",
+    "role": 2,
+    "font_pt": 10.5,
+    "leading": 13.125,
+    "line_count": 0,
+    "words": 0,
+    "records": []
+  }
+]
