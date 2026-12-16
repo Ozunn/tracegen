@@ -35,6 +35,9 @@ Tre pack letti dallo stesso ingresso, solo su una copia. I tagli esatti di tre p
 PDF diagnostico, 100 pagine, 15 porte, 2147 parole, 29,82 parole per pagina di testo, media forme 21,25. Ammesse 0. Non è il libro.
 Il risultato precedente (4 porte, 1370 parole) resta conservato. Questo ne stampa di più.
 Vivo invariato. Nessun LOCK.
+Commit: `7c6cb214c5985c6f03b9543b4abe9cb641ca369e`
+ZIP: `Must review/MustReview_TG_SCALE_04_20261216_134007.zip`
+SHA256: `d1c70d99db0227a025d5f78b0bc0f1feb1ba817402fe2cc9ebf4bb23e362af75`
 
 ## 16/12/2026 — TG-SCALE-03 / D01
 Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. Non è una roadmap R00–R10 nuova.

@@ -1,14 +1,14 @@
 # Must review — pacchetto corrente
 
-Tappa: TG-SCALE-03 / D01. Il libro non è finito. Nessuna frase è ammessa.
+Tappa: TG-SCALE-04 / D02. Il libro non è finito. Nessuna frase è ammessa.
 
-- ZIP: `MustReview_TG_SCALE_03_20261216_130812.zip`
-- SHA256: `feac0c8a641c2c4ad6359a3cf2183b284067402c5ac2bf82090009cbab4881c4`
+- ZIP: `MustReview_TG_SCALE_04_20261216_134007.zip`
+- SHA256: `d1c70d99db0227a025d5f78b0bc0f1feb1ba817402fe2cc9ebf4bb23e362af75`
 - File nello ZIP: 19
-- Commit: `d19076b33cd909719ae7e67deab071dc11cbeb3f`
-- PDF: 100 pagine, impronta `40337592c1db580532971abd0371c6dac78c4d41d631af8c0fc3c1e97000763d`
-- 4 porte, 1370 parole, 19,03 parole per pagina di testo, media forme 11,89.
-- Il benchmark sperimentale resta circa 300 parole per pagina. La distinzione con le 300 forme storiche non è stata decisa.
+- Commit: `7c6cb214c5985c6f03b9543b4abe9cb641ca369e`
+- PDF: 100 pagine, impronta `9f0a505f00f065bacc7c5c3ea0674a716f4ea0d826d1f1edde667893f675a41a`
+- 15 porte, 2147 parole, 29,82 parole per pagina di testo, media forme 21,25.
+- Il benchmark sperimentale resta circa 300 parole per pagina.
 - Progetto vivo invariato.
 
 I pacchetti precedenti e i pack ricevuti sono in `Evergreen/archive_must_review/`.

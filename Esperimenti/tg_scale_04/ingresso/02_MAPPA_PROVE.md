@@ -1,6 +1,7 @@
 # Mappa delle prove
 
 Baseline: `bcc9b936198ec66c8ba3e633ec52dd7eedf0a23e`.
+Commit di questa consegna: `7c6cb214c5985c6f03b9543b4abe9cb641ca369e`.
 
 | Prova | Percorso | Funzione | Comando |
 |---|---|---|---|
