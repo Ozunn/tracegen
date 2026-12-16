@@ -7,7 +7,4 @@ TG-SCALE-09. Il cubo del pack 008 non è pieno: 900 combinazioni tipate su 1000.
 
 14 file regolari. Aprire prima `00_LEGGIMI.md`.
 
-Il pack 008 e il corpus dei sei pack non sono in questo ZIP e non sono su Git.
-Il corpus, se va ricaricato a parte, è accanto: `TRACEGEN_CORPUS_CUMULATIVO_P001_P006.zip`.
-
-File sciolto, da girare al supervisore, non è un secondo pacchetto: `NOTA_PER_GPT_DOPO_PACK_008.md`.
+In questa cartella restano solo questo ZIP, questo foglio e `da smistare`, vuota. Lì si mettono i file che arrivano da GPT.

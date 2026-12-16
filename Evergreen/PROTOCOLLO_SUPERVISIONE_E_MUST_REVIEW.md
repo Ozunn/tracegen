@@ -40,7 +40,7 @@ Ogni fase deve lasciare una funzionalità, un esperimento o una diagnostica real
 Per ogni criterio: ID stabile, definizione, soglia, metodo, input, output misurato, stato PASS/FAIL/PARTIAL/UNKNOWN/BLOCKED/NOT_TESTED, comando esatto (cwd, ambiente, versioni, seed), riferimento all'evidenza, limiti. Se un risultato è euristico o stimato, dichiararlo anche nella GUI. Proteggere CURRENT, annotazioni e progetti con hash e prove non distruttive; nessuna sovrascrittura silenziosa. File proprietari nuovi/modificati max 399 righe, portable Windows offline, nessun LLM nel runtime, rispetto AGENTS.md.
 
 ## 6. Struttura Must Review v2 — consegna selettiva
-In `Must review/` resta solo lo ZIP ufficiale corrente e README.md. Conservare la storia e le evidenze complete in percorsi di lavoro/archivio della repo, non cancellarle. Nome ZIP coerente con ID fase, data/ora e revisione. README esterno: nome, SHA256 esatto, numero file regolari (directory escluse), fase, baseline, stato e istruzioni di apertura. Nessun hash autoreferenziale dello ZIP interno allo ZIP.
+In `Must review/` resta solo lo ZIP ufficiale corrente, README.md e la cartella vuota `da smistare`, dove l'autore deposita il materiale arrivato da GPT. Dopo lo smistamento quella cartella torna vuota. Conservare la storia e le evidenze complete in percorsi di lavoro/archivio della repo, non cancellarle. Nome ZIP coerente con ID fase, data/ora e revisione. README esterno: nome, SHA256 esatto, numero file regolari (directory escluse), fase, baseline, stato e istruzioni di apertura. Nessun hash autoreferenziale dello ZIP interno allo ZIP.
 
 Struttura logica (nomi fissi; percorsi originali dei sorgenti preservati):
 
