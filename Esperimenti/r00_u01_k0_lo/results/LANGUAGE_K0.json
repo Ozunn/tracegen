@@ -1,0 +1,149 @@
+{
+  "version": "k0.4",
+  "L_CANDIDATE": [
+    "cambia dentro quiete",
+    "cambia oggi tutto",
+    "cambia quiete dentro",
+    "cambia tutto oggi",
+    "dentro cambia quiete",
+    "dentro dura quiete",
+    "dentro nasce quiete",
+    "dentro quiete cambia",
+    "dentro quiete dura",
+    "dentro quiete nasce",
+    "dura dentro quiete",
+    "dura oggi tutto",
+    "dura quiete dentro",
+    "dura tutto oggi",
+    "nasce dentro quiete",
+    "nasce oggi tutto",
+    "nasce quiete dentro",
+    "nasce tutto oggi",
+    "oggi cambia tutto",
+    "oggi dura tutto",
+    "oggi nasce tutto",
+    "oggi tutto cambia",
+    "oggi tutto dura",
+    "oggi tutto nasce",
+    "quiete cambia dentro",
+    "quiete dentro cambia",
+    "quiete dentro dura",
+    "quiete dentro nasce",
+    "quiete dura dentro",
+    "quiete nasce dentro",
+    "tutto cambia oggi",
+    "tutto dura oggi",
+    "tutto nasce oggi",
+    "tutto oggi cambia",
+    "tutto oggi dura",
+    "tutto oggi nasce"
+  ],
+  "L_CLOSED": [
+    "cambia oggi tutto",
+    "cambia tutto oggi",
+    "dentro nasce quiete",
+    "dentro quiete nasce",
+    "dura oggi tutto",
+    "dura tutto oggi",
+    "nasce dentro quiete",
+    "nasce oggi tutto",
+    "nasce quiete dentro",
+    "nasce tutto oggi",
+    "oggi cambia tutto",
+    "oggi dura tutto",
+    "oggi nasce tutto",
+    "oggi tutto cambia",
+    "oggi tutto dura",
+    "oggi tutto nasce",
+    "quiete dentro nasce",
+    "quiete nasce dentro",
+    "tutto cambia oggi",
+    "tutto dura oggi",
+    "tutto nasce oggi",
+    "tutto oggi cambia",
+    "tutto oggi dura",
+    "tutto oggi nasce"
+  ],
+  "L_UNKNOWN": [],
+  "n_candidate": 36,
+  "n_closed": 24,
+  "surfaces": [
+    "cambia oggi tutto",
+    "cambia tutto oggi",
+    "dentro nasce quiete",
+    "dentro quiete nasce",
+    "dura oggi tutto",
+    "dura tutto oggi",
+    "nasce dentro quiete",
+    "nasce oggi tutto",
+    "nasce quiete dentro",
+    "nasce tutto oggi",
+    "oggi cambia tutto",
+    "oggi dura tutto",
+    "oggi nasce tutto",
+    "oggi tutto cambia",
+    "oggi tutto dura",
+    "oggi tutto nasce",
+    "quiete dentro nasce",
+    "quiete nasce dentro",
+    "tutto cambia oggi",
+    "tutto dura oggi",
+    "tutto nasce oggi",
+    "tutto oggi cambia",
+    "tutto oggi dura",
+    "tutto oggi nasce"
+  ],
+  "n": 24,
+  "FIRST": [
+    "cambia",
+    "dentro",
+    "dura",
+    "nasce",
+    "oggi",
+    "quiete",
+    "tutto"
+  ],
+  "inventory": {
+    "FLEX": {
+      "INDEF": [
+        "tutto"
+      ],
+      "V1": [
+        "cambia",
+        "dura",
+        "nasce"
+      ],
+      "ADV": [
+        "oggi"
+      ]
+    },
+    "LOC": {
+      "N": [
+        "quiete"
+      ],
+      "V1": [
+        "cambia",
+        "dura",
+        "nasce"
+      ],
+      "LOC_ADV": [
+        "dentro"
+      ]
+    }
+  },
+  "families": {
+    "SUBJECT": [
+      "quiete",
+      "tutto"
+    ],
+    "VERB": [
+      "cambia",
+      "dura",
+      "nasce"
+    ],
+    "ADVERBIAL": [
+      "dentro",
+      "oggi"
+    ]
+  }
+}

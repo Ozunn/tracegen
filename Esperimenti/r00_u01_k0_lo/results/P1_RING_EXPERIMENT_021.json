@@ -1,0 +1,43 @@
+{
+  "invariant": {
+    "claim": "ogni finestra 4 pagine (anello ABCD) contiene esattamente una famiglia A,B,C,D per direzione",
+    "forward_ok": true,
+    "backward_ok": true,
+    "why_M4_horizon4": "IMP e sempre in famiglia A; se A nelle prime 3 scelte -> R_IMP_2ADV; se A solo alla 4 -> R_IMP_3ADV con IMP finale",
+    "independent_of_total_pages": true,
+    "requires": "anello periodico ABCD compatibile; non disposizione arbitraria"
+  },
+  "by_pages": {
+    "100": {
+      "match_gpt": true,
+      "stats": {
+        "paths": 4800,
+        "first_close_3": 3600,
+        "first_close_4": 1200,
+        "failed": 0,
+        "B": 4,
+        "first_surfaces_n": 136,
+        "sense_cores_n": 68,
+        "n_occurrences": 250
+      },
+      "export_dir": "architecture\\book_p1_100"
+    },
+    "200": {
+      "match_gpt": true,
+      "stats": {
+        "paths": 9600,
+        "first_close_3": 7200,
+        "first_close_4": 2400,
+        "failed": 0,
+        "B": 4,
+        "first_surfaces_n": 136,
+        "sense_cores_n": 68,
+        "n_occurrences": 500
+      },
+      "export_dir": "architecture\\book_p1_200"
+    }
+  },
+  "surfaces_136": true,
+  "cores_68": true,
+  "all_gpt_reproduced": true
+}

@@ -1,0 +1,246 @@
+{
+  "pages": [
+    {
+      "page_id": "s01_square_0",
+      "symbol": "square",
+      "form_set": [
+        "cerchi",
+        "desideri"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_square_1",
+      "symbol": "square",
+      "form_set": [
+        "cerchi",
+        "mandi"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_square_2",
+      "symbol": "square",
+      "form_set": [
+        "cerchi",
+        "meriti"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_square_3",
+      "symbol": "square",
+      "form_set": [
+        "desideri",
+        "mandi"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_square_4",
+      "symbol": "square",
+      "form_set": [
+        "desideri",
+        "meriti"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_square_5",
+      "symbol": "square",
+      "form_set": [
+        "mandi",
+        "meriti"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_triangle_0",
+      "symbol": "triangle",
+      "form_set": [
+        "ancora",
+        "certo"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_triangle_1",
+      "symbol": "triangle",
+      "form_set": [
+        "ancora",
+        "davvero"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_triangle_2",
+      "symbol": "triangle",
+      "form_set": [
+        "ancora",
+        "sempre"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_triangle_3",
+      "symbol": "triangle",
+      "form_set": [
+        "certo",
+        "davvero"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_triangle_4",
+      "symbol": "triangle",
+      "form_set": [
+        "certo",
+        "sempre"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_triangle_5",
+      "symbol": "triangle",
+      "form_set": [
+        "davvero",
+        "sempre"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_rhombus_0",
+      "symbol": "rhombus",
+      "form_set": [
+        "diverse",
+        "migliori"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_rhombus_1",
+      "symbol": "rhombus",
+      "form_set": [
+        "diverse",
+        "nuove"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_rhombus_2",
+      "symbol": "rhombus",
+      "form_set": [
+        "diverse",
+        "salutari"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_rhombus_3",
+      "symbol": "rhombus",
+      "form_set": [
+        "migliori",
+        "nuove"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_rhombus_4",
+      "symbol": "rhombus",
+      "form_set": [
+        "migliori",
+        "salutari"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_rhombus_5",
+      "symbol": "rhombus",
+      "form_set": [
+        "nuove",
+        "salutari"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_circle_0",
+      "symbol": "circle",
+      "form_set": [
+        "occasionali",
+        "occasioni"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_circle_1",
+      "symbol": "circle",
+      "form_set": [
+        "occasionali",
+        "possibilità"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_circle_2",
+      "symbol": "circle",
+      "form_set": [
+        "occasionali",
+        "prospettive"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_circle_3",
+      "symbol": "circle",
+      "form_set": [
+        "occasioni",
+        "possibilità"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_circle_4",
+      "symbol": "circle",
+      "form_set": [
+        "occasioni",
+        "prospettive"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_circle_5",
+      "symbol": "circle",
+      "form_set": [
+        "possibilità",
+        "prospettive"
+      ],
+      "experimental": true
+    }
+  ],
+  "lexica": {
+    "square": [
+      "meriti",
+      "desideri",
+      "cerchi",
+      "mandi"
+    ],
+    "triangle": [
+      "davvero",
+      "ancora",
+      "sempre",
+      "certo"
+    ],
+    "rhombus": [
+      "nuove",
+      "diverse",
+      "migliori",
+      "salutari"
+    ],
+    "circle": [
+      "occasioni",
+      "possibilità",
+      "prospettive",
+      "occasionali"
+    ]
+  }
+}

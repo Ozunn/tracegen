@@ -1,0 +1,522 @@
+[
+  {
+    "concept_id": "C01",
+    "surface": "non lo sguardo nasconde la distanza",
+    "status_source": "EQUIVALENT_INTERPRETATION",
+    "g1": {
+      "status": "VERIFIED_IN_DOMAIN",
+      "kind": "NEG_V2",
+      "semantics": [
+        "NOT",
+        "NASCONDE",
+        "SGUARDO",
+        "DISTANZA"
+      ],
+      "tokens": [
+        "non",
+        "lo",
+        "sguardo",
+        "nasconde",
+        "la",
+        "distanza"
+      ]
+    },
+    "g2": {
+      "g2_status": "WELL_FORMED",
+      "typecheck": {
+        "ok": true,
+        "polarity": "NEG",
+        "inner": {
+          "ok": true,
+          "pred": "NASCONDE",
+          "args": [
+            "SGUARDO",
+            "DISTANZA"
+          ],
+          "types": [
+            "ENTITY",
+            "ENTITY"
+          ]
+        }
+      },
+      "reading_class": {
+        "class": "A_EQUIVALENT_TO_SOURCE_INTERPRETATION",
+        "concept_id": "C01",
+        "formal_target": "NOT(HIDE(GAZE, DISTANCE))"
+      },
+      "g3": {
+        "PASS_POLICY_FORMAL": true,
+        "reason": "ok",
+        "PROFONDITA_LETTERARIA_DIMOSTRATA": false
+      },
+      "surface": "non lo sguardo nasconde la distanza",
+      "semantics": [
+        "NOT",
+        "NASCONDE",
+        "SGUARDO",
+        "DISTANZA"
+      ]
+    }
+  },
+  {
+    "concept_id": "C02",
+    "surface": "ogni distanza trova la strada",
+    "status_source": "PARTIAL_INTERPRETATION",
+    "g1": {
+      "status": "VERIFIED_IN_DOMAIN",
+      "kind": "V2",
+      "semantics": [
+        "TROVA",
+        "DISTANZA",
+        "STRADA"
+      ],
+      "tokens": [
+        "ogni",
+        "distanza",
+        "trova",
+        "la",
+        "strada"
+      ]
+    },
+    "g2": {
+      "g2_status": "WELL_FORMED",
+      "typecheck": {
+        "ok": true,
+        "pred": "TROVA",
+        "args": [
+          "DISTANZA",
+          "STRADA"
+        ],
+        "types": [
+          "ENTITY",
+          "ENTITY"
+        ]
+      },
+      "reading_class": {
+        "class": "A_PARTIAL_SOURCE_INTERPRETATION",
+        "concept_id": "C02",
+        "formal_target": "FIND(DISTANCE, PATH)"
+      },
+      "g3": {
+        "PASS_POLICY_FORMAL": true,
+        "reason": "ok",
+        "PROFONDITA_LETTERARIA_DIMOSTRATA": false
+      },
+      "surface": "ogni distanza trova la strada",
+      "semantics": [
+        "TROVA",
+        "DISTANZA",
+        "STRADA"
+      ]
+    }
+  },
+  {
+    "concept_id": "C03",
+    "surface": "non la memoria nasconde il dubbio",
+    "status_source": "PARTIAL_INTERPRETATION",
+    "g1": {
+      "status": "VERIFIED_IN_DOMAIN",
+      "kind": "NEG_V2",
+      "semantics": [
+        "NOT",
+        "NASCONDE",
+        "MEMORIA",
+        "DUBBIO"
+      ],
+      "tokens": [
+        "non",
+        "la",
+        "memoria",
+        "nasconde",
+        "il",
+        "dubbio"
+      ]
+    },
+    "g2": {
+      "g2_status": "WELL_FORMED",
+      "typecheck": {
+        "ok": true,
+        "polarity": "NEG",
+        "inner": {
+          "ok": true,
+          "pred": "NASCONDE",
+          "args": [
+            "MEMORIA",
+            "DUBBIO"
+          ],
+          "types": [
+            "ENTITY",
+            "ENTITY"
+          ]
+        }
+      },
+      "reading_class": {
+        "class": "A_PARTIAL_SOURCE_INTERPRETATION",
+        "concept_id": "C03",
+        "formal_target": "NOT(HIDE(MEMORY, DOUBT))"
+      },
+      "g3": {
+        "PASS_POLICY_FORMAL": true,
+        "reason": "ok",
+        "PROFONDITA_LETTERARIA_DIMOSTRATA": false
+      },
+      "surface": "non la memoria nasconde il dubbio",
+      "semantics": [
+        "NOT",
+        "NASCONDE",
+        "MEMORIA",
+        "DUBBIO"
+      ]
+    }
+  },
+  {
+    "concept_id": "C04",
+    "surface": "la quiete cura la ferita",
+    "status_source": "PARTIAL_INTERPRETATION",
+    "g1": {
+      "status": "VERIFIED_IN_DOMAIN",
+      "kind": "V2",
+      "semantics": [
+        "CURA",
+        "QUIETE",
+        "FERITA"
+      ],
+      "tokens": [
+        "la",
+        "quiete",
+        "cura",
+        "la",
+        "ferita"
+      ]
+    },
+    "g2": {
+      "g2_status": "WELL_FORMED",
+      "typecheck": {
+        "ok": true,
+        "pred": "CURA",
+        "args": [
+          "QUIETE",
+          "FERITA"
+        ],
+        "types": [
+          "ENTITY",
+          "ENTITY"
+        ]
+      },
+      "reading_class": {
+        "class": "A_PARTIAL_SOURCE_INTERPRETATION",
+        "concept_id": "C04",
+        "formal_target": "HEAL(QUIET, WOUND)"
+      },
+      "g3": {
+        "PASS_POLICY_FORMAL": true,
+        "reason": "ok",
+        "PROFONDITA_LETTERARIA_DIMOSTRATA": false
+      },
+      "surface": "la quiete cura la ferita",
+      "semantics": [
+        "CURA",
+        "QUIETE",
+        "FERITA"
+      ]
+    }
+  },
+  {
+    "concept_id": "C05",
+    "surface": "non ogni paura cambia il tempo",
+    "status_source": "PARTIAL_INTERPRETATION",
+    "g1": {
+      "status": "VERIFIED_IN_DOMAIN",
+      "kind": "NEG_V2",
+      "semantics": [
+        "NOT",
+        "CAMBIA",
+        "PAURA",
+        "TEMPO"
+      ],
+      "tokens": [
+        "non",
+        "ogni",
+        "paura",
+        "cambia",
+        "il",
+        "tempo"
+      ]
+    },
+    "g2": {
+      "g2_status": "ILL_TYPED",
+      "typecheck": {
+        "ok": false,
+        "polarity": "NEG",
+        "inner": {
+          "ok": false,
+          "reason": "arity"
+        }
+      },
+      "class": "D_INCOMPATIBLE",
+      "g3": {
+        "PASS_POLICY_FORMAL": true,
+        "reason": "ok",
+        "PROFONDITA_LETTERARIA_DIMOSTRATA": false
+      }
+    }
+  },
+  {
+    "concept_id": "C06",
+    "surface": "il pensiero diventa la strada",
+    "status_source": "EQUIVALENT_INTERPRETATION",
+    "g1": {
+      "status": "VERIFIED_IN_DOMAIN",
+      "kind": "V2",
+      "semantics": [
+        "DIVENTA",
+        "PENSIERO",
+        "STRADA"
+      ],
+      "tokens": [
+        "il",
+        "pensiero",
+        "diventa",
+        "la",
+        "strada"
+      ]
+    },
+    "g2": {
+      "g2_status": "WELL_FORMED",
+      "typecheck": {
+        "ok": true,
+        "pred": "DIVENTA",
+        "args": [
+          "PENSIERO",
+          "STRADA"
+        ],
+        "types": [
+          "ENTITY",
+          "ENTITY"
+        ]
+      },
+      "reading_class": {
+        "class": "A_EQUIVALENT_TO_SOURCE_INTERPRETATION",
+        "concept_id": "C06",
+        "formal_target": "BECOME(THOUGHT, PATH)"
+      },
+      "g3": {
+        "PASS_POLICY_FORMAL": true,
+        "reason": "ok",
+        "PROFONDITA_LETTERARIA_DIMOSTRATA": false
+      },
+      "surface": "il pensiero diventa la strada",
+      "semantics": [
+        "DIVENTA",
+        "PENSIERO",
+        "STRADA"
+      ]
+    }
+  },
+  {
+    "concept_id": "C07",
+    "surface": "la mente lascia il pensiero",
+    "status_source": "EQUIVALENT_INTERPRETATION",
+    "g1": {
+      "status": "VERIFIED_IN_DOMAIN",
+      "kind": "V2",
+      "semantics": [
+        "LASCIA",
+        "MENTE",
+        "PENSIERO"
+      ],
+      "tokens": [
+        "la",
+        "mente",
+        "lascia",
+        "il",
+        "pensiero"
+      ]
+    },
+    "g2": {
+      "g2_status": "WELL_FORMED",
+      "typecheck": {
+        "ok": true,
+        "pred": "LASCIA",
+        "args": [
+          "MENTE",
+          "PENSIERO"
+        ],
+        "types": [
+          "ENTITY",
+          "ENTITY"
+        ]
+      },
+      "reading_class": {
+        "class": "A_EQUIVALENT_TO_SOURCE_INTERPRETATION",
+        "concept_id": "C07",
+        "formal_target": "DETACH(MIND, THOUGHT)"
+      },
+      "g3": {
+        "PASS_POLICY_FORMAL": true,
+        "reason": "ok",
+        "PROFONDITA_LETTERARIA_DIMOSTRATA": false
+      },
+      "surface": "la mente lascia il pensiero",
+      "semantics": [
+        "LASCIA",
+        "MENTE",
+        "PENSIERO"
+      ]
+    }
+  },
+  {
+    "concept_id": "C08",
+    "surface": "la mente ascolta nel silenzio",
+    "status_source": "EQUIVALENT_INTERPRETATION",
+    "g1": {
+      "status": "VERIFIED_IN_DOMAIN",
+      "kind": "V1_PP",
+      "semantics": [
+        "ASCOLTA",
+        "MENTE",
+        "IN",
+        "SILENZIO"
+      ],
+      "tokens": [
+        "la",
+        "mente",
+        "ascolta",
+        "nel",
+        "silenzio"
+      ]
+    },
+    "g2": {
+      "g2_status": "WELL_FORMED",
+      "typecheck": {
+        "ok": true,
+        "pred": "ASCOLTA",
+        "args": [
+          "MENTE",
+          "IN",
+          "SILENZIO"
+        ],
+        "types": [
+          "ENTITY",
+          "REL",
+          "ENTITY"
+        ]
+      },
+      "reading_class": {
+        "class": "A_EQUIVALENT_TO_SOURCE_INTERPRETATION",
+        "concept_id": "C08",
+        "formal_target": "ATTEND(MIND, IN(SILENCE))"
+      },
+      "g3": {
+        "PASS_POLICY_FORMAL": true,
+        "reason": "ok",
+        "PROFONDITA_LETTERARIA_DIMOSTRATA": false
+      },
+      "surface": "la mente ascolta nel silenzio",
+      "semantics": [
+        "ASCOLTA",
+        "MENTE",
+        "IN",
+        "SILENZIO"
+      ]
+    }
+  },
+  {
+    "concept_id": "C09",
+    "surface": "il cielo dura",
+    "status_source": "EQUIVALENT_INTERPRETATION",
+    "g1": {
+      "status": "VERIFIED_IN_DOMAIN",
+      "kind": "V1",
+      "semantics": [
+        "DURA",
+        "CIELO"
+      ],
+      "tokens": [
+        "il",
+        "cielo",
+        "dura"
+      ]
+    },
+    "g2": {
+      "g2_status": "WELL_FORMED",
+      "typecheck": {
+        "ok": true,
+        "pred": "DURA",
+        "args": [
+          "CIELO"
+        ],
+        "types": [
+          "ENTITY"
+        ]
+      },
+      "reading_class": {
+        "class": "A_EQUIVALENT_TO_SOURCE_INTERPRETATION",
+        "concept_id": "C09",
+        "formal_target": "LAST(SKY)"
+      },
+      "g3": {
+        "PASS_POLICY_FORMAL": true,
+        "reason": "ok",
+        "PROFONDITA_LETTERARIA_DIMOSTRATA": false
+      },
+      "surface": "il cielo dura",
+      "semantics": [
+        "DURA",
+        "CIELO"
+      ]
+    }
+  },
+  {
+    "concept_id": "C10",
+    "surface": "lo sguardo lascia il mondo",
+    "status_source": "EQUIVALENT_INTERPRETATION",
+    "g1": {
+      "status": "VERIFIED_IN_DOMAIN",
+      "kind": "V2",
+      "semantics": [
+        "LASCIA",
+        "SGUARDO",
+        "MONDO"
+      ],
+      "tokens": [
+        "lo",
+        "sguardo",
+        "lascia",
+        "il",
+        "mondo"
+      ]
+    },
+    "g2": {
+      "g2_status": "WELL_FORMED",
+      "typecheck": {
+        "ok": true,
+        "pred": "LASCIA",
+        "args": [
+          "SGUARDO",
+          "MONDO"
+        ],
+        "types": [
+          "ENTITY",
+          "ENTITY"
+        ]
+      },
+      "reading_class": {
+        "class": "A_EQUIVALENT_TO_SOURCE_INTERPRETATION",
+        "concept_id": "C10",
+        "formal_target": "DETACH(GAZE, WORLD)"
+      },
+      "g3": {
+        "PASS_POLICY_FORMAL": true,
+        "reason": "ok",
+        "PROFONDITA_LETTERARIA_DIMOSTRATA": false
+      },
+      "surface": "lo sguardo lascia il mondo",
+      "semantics": [
+        "LASCIA",
+        "SGUARDO",
+        "MONDO"
+      ]
+    }
+  }
+]

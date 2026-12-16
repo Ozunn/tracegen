@@ -1,0 +1,29 @@
+{
+  "EDITORIAL_LIBRARY_n": 100,
+  "CANDIDATE_CATALOG_n": 88,
+  "ACTIVE_BOOK_CATALOG": "derived_by_y_when_feasible",
+  "layers": [
+    "EDITORIAL_LIBRARY",
+    "CANDIDATE_CATALOG",
+    "ACTIVE_BOOK_CATALOG"
+  ],
+  "A_all_start_joint_select": {
+    "status": "INFEASIBLE",
+    "note": "y[t] + use[w] + cover cont sets + use subset starts"
+  },
+  "B_natural_start_M_EXACT": 267,
+  "product_target": {
+    "pages": 100,
+    "density": 60,
+    "occ": 6000
+  },
+  "B_vs_density_60": {
+    "M_EXACT": 267,
+    "feasible_single_page_if_density_ge_M": false,
+    "verdict": "INFEASIBLE_AT_DENSITY_60"
+  },
+  "C_D_window": "requires ZIP Tracegen_prova_finestre_030",
+  "LOCK": false,
+  "EDITORIALLY_APPROVED": false,
+  "P3C_STRICT": false
+}

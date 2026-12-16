@@ -1,0 +1,132 @@
+{
+  "rows": [
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\book_studio\\bundles\\feasible_026_book100.json",
+      "title": "Candidato blocchi SAT 026 — 100 pagine (CEGIS+MDD)",
+      "BOOK_M4_GLOBAL": "BOOK_M4_FALSE",
+      "metrics": {
+        "n_pages": 100,
+        "n_occ": 321,
+        "distinct_forms": 10,
+        "form_counts": {
+          "ancora": 50,
+          "ascolta": 50,
+          "forse": 44,
+          "sempre": 42,
+          "dentro": 41,
+          "lento": 41,
+          "oggi": 41,
+          "ora": 5,
+          "piano": 4,
+          "qui": 3
+        },
+        "copies_excess_first": 311,
+        "excess_ratio": 0.9688,
+        "density_mean": 3.21,
+        "PAGE_LOCAL_PROPERTY": {
+          "distinct_page_multisets": 100,
+          "all_pages_distinct": true
+        },
+        "roles": {
+          "n": 321,
+          "count_IMP": 50,
+          "count_ADV": 271,
+          "count_other": 0,
+          "distinct_forms": [
+            "ancora",
+            "ascolta",
+            "dentro",
+            "forse",
+            "lento",
+            "oggi",
+            "ora",
+            "piano",
+            "qui",
+            "sempre"
+          ],
+          "distinct_IMP": [
+            "ascolta"
+          ],
+          "distinct_ADV": [
+            "ancora",
+            "dentro",
+            "forse",
+            "lento",
+            "oggi",
+            "ora",
+            "piano",
+            "qui",
+            "sempre"
+          ],
+          "distinct_n": 10
+        }
+      }
+    },
+    {
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\book_studio\\bundles\\feasible_026_book200.json",
+      "title": "Candidato blocchi SAT 026 — 200 pagine (CEGIS+MDD)",
+      "BOOK_M4_GLOBAL": "BOOK_M4_FALSE",
+      "metrics": {
+        "n_pages": 200,
+        "n_occ": 646,
+        "distinct_forms": 11,
+        "form_counts": {
+          "ancora": 91,
+          "forse": 86,
+          "sempre": 84,
+          "ascolta": 75,
+          "dentro": 57,
+          "lento": 51,
+          "oggi": 50,
+          "ora": 41,
+          "piano": 41,
+          "qui": 41,
+          "cambia": 29
+        },
+        "copies_excess_first": 635,
+        "excess_ratio": 0.983,
+        "density_mean": 3.23,
+        "PAGE_LOCAL_PROPERTY": {
+          "distinct_page_multisets": 200,
+          "all_pages_distinct": true
+        },
+        "roles": {
+          "n": 646,
+          "count_IMP": 104,
+          "count_ADV": 542,
+          "count_other": 0,
+          "distinct_forms": [
+            "ancora",
+            "ascolta",
+            "cambia",
+            "dentro",
+            "forse",
+            "lento",
+            "oggi",
+            "ora",
+            "piano",
+            "qui",
+            "sempre"
+          ],
+          "distinct_IMP": [
+            "ascolta",
+            "cambia"
+          ],
+          "distinct_ADV": [
+            "ancora",
+            "dentro",
+            "forse",
+            "lento",
+            "oggi",
+            "ora",
+            "piano",
+            "qui",
+            "sempre"
+          ],
+          "distinct_n": 11
+        }
+      }
+    }
+  ],
+  "LOCK": false
+}

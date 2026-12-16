@@ -1,0 +1,25 @@
+test_blank_id (__main__.PatchTests.test_blank_id) ... ok
+test_case_and_lock (__main__.PatchTests.test_case_and_lock) ... ok
+test_changed_source_hash (__main__.PatchTests.test_changed_source_hash) ... ok
+test_corrupt_index_no_write (__main__.PatchTests.test_corrupt_index_no_write) ... ok
+test_cross_project_duplicate (__main__.PatchTests.test_cross_project_duplicate) ... ok
+test_duplicate_text (__main__.PatchTests.test_duplicate_text) ... ok
+test_exact_batch (__main__.PatchTests.test_exact_batch) ... ok
+test_fake_rights (__main__.PatchTests.test_fake_rights) ... ok
+test_malformed_row_no_write (__main__.PatchTests.test_malformed_row_no_write) ... ok
+test_missing_decision (__main__.PatchTests.test_missing_decision) ... ok
+test_missing_provenance (__main__.PatchTests.test_missing_provenance) ... ok
+test_source_cannot_be_bypassed (__main__.PatchTests.test_source_cannot_be_bypassed) ... ok
+test_wrong_link (__main__.PatchTests.test_wrong_link) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.067s
+
+OK
+test_baseline_false_pass_and_guard (__main__.MetroTests.test_baseline_false_pass_and_guard) ... ok
+test_positive_does_not_promote (__main__.MetroTests.test_positive_does_not_promote) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+OK

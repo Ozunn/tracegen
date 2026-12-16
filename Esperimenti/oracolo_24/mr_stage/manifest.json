@@ -1,0 +1,87 @@
+{
+  "schema": "must-review-v2",
+  "mandate": "ventiquattro_porte_2026-12-15",
+  "status": "PARTIAL",
+  "approved": false,
+  "certified": false,
+  "current": false,
+  "lock": false,
+  "files": [
+    {
+      "path": "00_LEGGIMI.md",
+      "bytes": 1274,
+      "sha256": "3e96165e55578b881eeb5397fde56f3e06f0befa05772a65ed858b1dc1f0d5b9"
+    },
+    {
+      "path": "01_HANDOVER_TEMP.md",
+      "bytes": 5656,
+      "sha256": "d41f8945ae9e53c5888e935d1f808e5dc673f1401588c658fb57426a4d80cce8"
+    },
+    {
+      "path": "02_MAPPA_PROVE.md",
+      "bytes": 2868,
+      "sha256": "5211bf18b0ef89a8e9710be3429af55844677983d91ee9074dd050b7a09b3d44"
+    },
+    {
+      "path": "03_AUTORE_COLLAUDO.md",
+      "bytes": 1325,
+      "sha256": "145afff76463ca672a5a7e69295971abe48c1e3c58e28897fe2b2599b7b5af46"
+    },
+    {
+      "path": "checks.json",
+      "bytes": 1399,
+      "sha256": "e9b9cd39bf0fbd9bba9a9e0bb697fc9d6ab2bc7519fe02f04d287a593ba6c322"
+    },
+    {
+      "path": "evidence/libreria_semi.png",
+      "bytes": 147078,
+      "sha256": "163cc517d3a20cf916d33ba0eae6cf1f861a7716b25567816cd9fc281219bc30"
+    },
+    {
+      "path": "evidence/libro_copertina.png",
+      "bytes": 121028,
+      "sha256": "5359bdf88f22451887b4c7ea62d2316943409b890210e57986d09df9f0651063"
+    },
+    {
+      "path": "evidence/libro_porte.png",
+      "bytes": 97922,
+      "sha256": "b8fe1778f2f2bf71284199e718cf0ad0286cbf5f4838aa3b59f2931ff5e96df3"
+    },
+    {
+      "path": "evidence/libro_richiesta.png",
+      "bytes": 138053,
+      "sha256": "0713e8f8a16dbade2cfd20c5c8f20297701ef44e9877cab2a8e4397fc8e2a4ef"
+    },
+    {
+      "path": "evidence/mix_candidati.png",
+      "bytes": 191204,
+      "sha256": "826203b43adc642e3ace3c3a882ab47efaa9da12bcc7b812963e9c427a4b218c"
+    },
+    {
+      "path": "evidence/qualita_simili.png",
+      "bytes": 70995,
+      "sha256": "7a014470524c3d0a00601a089b1add0e24ff69ed2617e57d4233a7babd1957aa"
+    },
+    {
+      "path": "replay/deficit.jsonl",
+      "bytes": 130435,
+      "sha256": "8f5bcfd4667f9773c686e4865f94fae373e287775102354fb9b2871be0bffd4e"
+    },
+    {
+      "path": "replay/Oracolo_diagnostico_A5.pdf",
+      "bytes": 146386,
+      "sha256": "d59516a23d8764ee88dbd06cf603ca4ad284d5702d2bdd5c3b92633110afab0b"
+    },
+    {
+      "path": "replay/richiesta_mix.jsonl",
+      "bytes": 2036,
+      "sha256": "7bd3142e62bdc3f44227698f1efa80cb2e03b52a41bb60154ad73b0e0af6a9f6"
+    }
+  ],
+  "excluded": [
+    "schede T-PAS",
+    "font",
+    "serbatoio 6700",
+    "PDF modello del supervisore"
+  ]
+}

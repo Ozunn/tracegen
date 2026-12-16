@@ -1,0 +1,89 @@
+{
+  "frozen_max_clique": 4,
+  "frozen_self_compatible": 0,
+  "N5_configs": 8568,
+  "N5_SAT": 0,
+  "capacity_beyond_N4": false,
+  "reason": "clique massima 4 e 0 self-compatible su L unione frozen",
+  "hypothetical_bridge": [
+    {
+      "fifth": "cambia",
+      "hypo_surfaces_n": 8,
+      "max_clique_after": 5,
+      "sat_target_plus_fifth": false,
+      "note": "ipotetico; richiede legittimazione linguistica prima di accettare"
+    },
+    {
+      "fifth": "dura",
+      "hypo_surfaces_n": 8,
+      "max_clique_after": 5,
+      "sat_target_plus_fifth": false,
+      "note": "ipotetico; richiede legittimazione linguistica prima di accettare"
+    },
+    {
+      "fifth": "nasce",
+      "hypo_surfaces_n": 8,
+      "max_clique_after": 5,
+      "sat_target_plus_fifth": false,
+      "note": "ipotetico; richiede legittimazione linguistica prima di accettare"
+    },
+    {
+      "fifth": "oggi",
+      "hypo_surfaces_n": 8,
+      "max_clique_after": 5,
+      "sat_target_plus_fifth": false,
+      "note": "ipotetico; richiede legittimazione linguistica prima di accettare"
+    },
+    {
+      "fifth": "ora",
+      "hypo_surfaces_n": 8,
+      "max_clique_after": 5,
+      "sat_target_plus_fifth": false,
+      "note": "ipotetico; richiede legittimazione linguistica prima di accettare"
+    },
+    {
+      "fifth": "osserva",
+      "hypo_surfaces_n": 8,
+      "max_clique_after": 5,
+      "sat_target_plus_fifth": false,
+      "note": "ipotetico; richiede legittimazione linguistica prima di accettare"
+    },
+    {
+      "fifth": "qui",
+      "hypo_surfaces_n": 8,
+      "max_clique_after": 5,
+      "sat_target_plus_fifth": false,
+      "note": "ipotetico; richiede legittimazione linguistica prima di accettare"
+    },
+    {
+      "fifth": "quiete",
+      "hypo_surfaces_n": 8,
+      "max_clique_after": 5,
+      "sat_target_plus_fifth": false,
+      "note": "ipotetico; richiede legittimazione linguistica prima di accettare"
+    },
+    {
+      "fifth": "respira",
+      "hypo_surfaces_n": 8,
+      "max_clique_after": 5,
+      "sat_target_plus_fifth": false,
+      "note": "ipotetico; richiede legittimazione linguistica prima di accettare"
+    },
+    {
+      "fifth": "tutto",
+      "hypo_surfaces_n": 8,
+      "max_clique_after": 5,
+      "sat_target_plus_fifth": false,
+      "note": "ipotetico; richiede legittimazione linguistica prima di accettare"
+    }
+  ],
+  "lexdb_imp_closed_n": 552,
+  "lexdb_ablated_n": 0,
+  "product_distance": {
+    "target_pages": "100-200",
+    "verified_P3_universal_N": 4,
+    "gap": "servono grammatiche che aumentino clique/self-compat senza inventare archi"
+  },
+  "EDITORIALLY_APPROVED": false,
+  "G0_G3_FORMALLY_VALIDATED": false
+}

@@ -1,0 +1,40 @@
+{
+  "config_id": "iter3_minimal_sky",
+  "pages": [
+    {
+      "page_id": "p1",
+      "occurrences": [
+        {
+          "occ_id": "o0",
+          "form": "il"
+        }
+      ]
+    },
+    {
+      "page_id": "p2",
+      "occurrences": [
+        {
+          "occ_id": "o1",
+          "form": "cielo"
+        }
+      ]
+    },
+    {
+      "page_id": "p3",
+      "occurrences": [
+        {
+          "occ_id": "o2",
+          "form": "dura"
+        }
+      ]
+    }
+  ],
+  "target_surfaces": [
+    "il cielo dura"
+  ],
+  "forms_multiset": [
+    "il",
+    "cielo",
+    "dura"
+  ]
+}

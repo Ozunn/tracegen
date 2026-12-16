@@ -1,0 +1,53 @@
+{
+  "run_A": {
+    "codes": {
+      "allstart_proof_030.py": 0,
+      "exact_cover_cpsat_030.py": 0,
+      "families_editorial_030.py": 0,
+      "profiles_operative_030.py": 0,
+      "compare_profiles_030.py": 0,
+      "alter_tests_030.py": 0,
+      "verify_independent_030.py": 0
+    },
+    "hashes": {
+      "ALLSTART_PROOF_030.json": "8bd3010a8a77d9770d30990ecc587aa936941fc5f2a25581e2abafded0474efe",
+      "EXACT_COVER_030.json": "213a0d60a61a1ab90e01af82423f0a9835ebcff0cb60dd2ddbaf3f9ac2cf99b5",
+      "FAMILIES_EDITORIAL_030.json": "3c9e90055ba98856ea5e1e251b43dcdc60199254af0d7a058d83df4a5a4f5689",
+      "PROFILES_OPERATIVE_030.json": "6af21abff9358c8513f70fb0069989a3fc57c207a6e5ad4d650c905c02339e6e",
+      "COMPARE_PROFILES_030.json": "119d3ef043d6f5260f2c707d69305bff1e32b94facbc87fb0ca5645f98c57cb1",
+      "ALTER_TESTS_030.json": "6b109c2fa4741b0eff118f8f425b1575f472ff6399bd3be2bd824828b6168c8b",
+      "VERIFY_INDEPENDENT_030.json": "821c8c594fe281400cac2a8ef7d7b0973f0c5fb951512528f9e59ede147e8c53"
+    }
+  },
+  "run_B": {
+    "codes": {
+      "allstart_proof_030.py": 0,
+      "exact_cover_cpsat_030.py": 0,
+      "families_editorial_030.py": 0,
+      "profiles_operative_030.py": 0,
+      "compare_profiles_030.py": 0,
+      "alter_tests_030.py": 0,
+      "verify_independent_030.py": 0
+    },
+    "hashes": {
+      "ALLSTART_PROOF_030.json": "8bd3010a8a77d9770d30990ecc587aa936941fc5f2a25581e2abafded0474efe",
+      "EXACT_COVER_030.json": "213a0d60a61a1ab90e01af82423f0a9835ebcff0cb60dd2ddbaf3f9ac2cf99b5",
+      "FAMILIES_EDITORIAL_030.json": "3c9e90055ba98856ea5e1e251b43dcdc60199254af0d7a058d83df4a5a4f5689",
+      "PROFILES_OPERATIVE_030.json": "6af21abff9358c8513f70fb0069989a3fc57c207a6e5ad4d650c905c02339e6e",
+      "COMPARE_PROFILES_030.json": "119d3ef043d6f5260f2c707d69305bff1e32b94facbc87fb0ca5645f98c57cb1",
+      "ALTER_TESTS_030.json": "6b109c2fa4741b0eff118f8f425b1575f472ff6399bd3be2bd824828b6168c8b",
+      "VERIFY_INDEPENDENT_030.json": "821c8c594fe281400cac2a8ef7d7b0973f0c5fb951512528f9e59ede147e8c53"
+    }
+  },
+  "content_stable": {
+    "EXACT_COVER_030.json": true,
+    "COMPARE_PROFILES_030.json": true,
+    "ALLSTART_PROOF_030.json": true,
+    "ALTER_TESTS_030.json": true,
+    "FAMILIES_EDITORIAL_030.json": true,
+    "VERIFY_INDEPENDENT_030.json": true,
+    "PROFILES_OPERATIVE_030.json": true
+  },
+  "all_content_stable": true,
+  "NOTE": "Confronto SHA artefatti rigenerati (non copie statiche)."
+}

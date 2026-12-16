@@ -1,0 +1,12 @@
+{
+  "at": 1797247605.562991,
+  "n_flagged": 11,
+  "visible_flagged": 1,
+  "hidden_flagged": 10,
+  "flag_counts": {
+    "ocr_residue": 7,
+    "dialogue_bundle": 2,
+    "bracket_mark": 2,
+    "glyph_noise": 2
+  }
+}

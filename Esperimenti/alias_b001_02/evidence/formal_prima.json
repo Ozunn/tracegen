@@ -1,0 +1,182 @@
+[
+  {
+    "porta": "A",
+    "coordinate": [
+      1,
+      1,
+      1
+    ],
+    "formal": "FORMAL_PASS"
+  },
+  {
+    "porta": "A",
+    "coordinate": [
+      1,
+      1,
+      2
+    ],
+    "formal": "FORMAL_PASS"
+  },
+  {
+    "porta": "A",
+    "coordinate": [
+      2,
+      1,
+      1
+    ],
+    "formal": "FORMAL_PASS"
+  },
+  {
+    "porta": "A",
+    "coordinate": [
+      2,
+      1,
+      2
+    ],
+    "formal": "FORMAL_PASS"
+  },
+  {
+    "porta": "B",
+    "coordinate": [
+      1,
+      1,
+      1
+    ],
+    "formal": "FORMAL_FAIL"
+  },
+  {
+    "porta": "B",
+    "coordinate": [
+      1,
+      1,
+      2
+    ],
+    "formal": "FORMAL_PASS"
+  },
+  {
+    "porta": "B",
+    "coordinate": [
+      2,
+      1,
+      1
+    ],
+    "formal": "FORMAL_FAIL"
+  },
+  {
+    "porta": "B",
+    "coordinate": [
+      2,
+      1,
+      2
+    ],
+    "formal": "FORMAL_PASS"
+  },
+  {
+    "porta": "C",
+    "coordinate": [
+      1,
+      1,
+      1
+    ],
+    "formal": "FORMAL_PASS"
+  },
+  {
+    "porta": "C",
+    "coordinate": [
+      1,
+      1,
+      2
+    ],
+    "formal": "FORMAL_FAIL"
+  },
+  {
+    "porta": "C",
+    "coordinate": [
+      2,
+      1,
+      1
+    ],
+    "formal": "FORMAL_PASS"
+  },
+  {
+    "porta": "C",
+    "coordinate": [
+      2,
+      1,
+      2
+    ],
+    "formal": "FORMAL_FAIL"
+  },
+  {
+    "porta": "D",
+    "coordinate": [
+      1,
+      1,
+      1
+    ],
+    "formal": "FORMAL_UNKNOWN"
+  },
+  {
+    "porta": "D",
+    "coordinate": [
+      1,
+      1,
+      2
+    ],
+    "formal": "FORMAL_UNKNOWN"
+  },
+  {
+    "porta": "D",
+    "coordinate": [
+      2,
+      1,
+      1
+    ],
+    "formal": "FORMAL_UNKNOWN"
+  },
+  {
+    "porta": "D",
+    "coordinate": [
+      2,
+      1,
+      2
+    ],
+    "formal": "FORMAL_UNKNOWN"
+  },
+  {
+    "porta": "E",
+    "coordinate": [
+      1,
+      1,
+      1
+    ],
+    "formal": "FORMAL_UNKNOWN"
+  },
+  {
+    "porta": "E",
+    "coordinate": [
+      1,
+      1,
+      2
+    ],
+    "formal": "FORMAL_UNKNOWN"
+  },
+  {
+    "porta": "E",
+    "coordinate": [
+      2,
+      1,
+      1
+    ],
+    "formal": "FORMAL_UNKNOWN"
+  },
+  {
+    "porta": "E",
+    "coordinate": [
+      2,
+      1,
+      2
+    ],
+    "formal": "FORMAL_UNKNOWN"
+  }
+]

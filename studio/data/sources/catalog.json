@@ -25,6 +25,17 @@
       "description": "Versi contemplativi Tao Te Ching; pilastro artistico."
     },
     {
+      "id": "guicciardini_ricordi",
+      "title": "Guicciardini — Ricordi (1528/1530, serie prima e seconda)",
+      "path": "studio/data/sources/curated/guicciardini_ricordi.jsonl",
+      "rights": "ADMISSIBLE",
+      "validated": true,
+      "provenance": "Wikisource Ricordi (Guicciardini), copia Palmarocchi 1933 BEIC; solo testo dell'autore, note del curatore escluse. Lettura 2026-12-15.",
+      "source_url": "https://it.wikisource.org/wiki/Ricordi_(Guicciardini)",
+      "split_sentences": false,
+      "description": "Ricordi in italiano originale. Ricordi (1530) e il redirect alla serie seconda."
+    },
+    {
       "id": "leonardo_aforismi",
       "title": "Leonardo — Aforismi (Wikisource PD)",
       "path": "studio/data/sources/curated/leonardo_aforismi.jsonl",
@@ -45,6 +56,19 @@
       "source_url": "",
       "split_sentences": false,
       "description": "Tono ispirativo libro; copre gap Gibran IT non acquisito."
+    },
+    {
+      "id": "P001",
+      "title": "P001 — mille pensieri (pack)",
+      "path": "Esperimenti/p001_corpus_chiuso/input/P001_symboli.csv",
+      "txt": "Esperimenti/p001_corpus_chiuso/input/P001.txt",
+      "rights": "author_owned",
+      "validated": false,
+      "kind": "symbol_pack",
+      "provenance": "pack P001, autore, candidato non approvato",
+      "source_url": "",
+      "split_sentences": false,
+      "description": "Pack dell'autore. Stessa libreria delle altre fonti, origine distinta. I filtri restano accesi. Non e' un'approvazione."
     }
   ],
   "removed_from_productive": [

@@ -1,0 +1,62 @@
+{
+  "claim_checks": {
+    "forms_42": true,
+    "formulations_390": true,
+    "cont_sets_incl_root": 24,
+    "singletons_12": true,
+    "singletons": [
+      "aiutare",
+      "ancora",
+      "cambiare",
+      "con",
+      "cura",
+      "la",
+      "ora",
+      "pace",
+      "posso",
+      "scelta",
+      "senso",
+      "vera"
+    ],
+    "verso_needed": true,
+    "continuation_sets_including_root": 23,
+    "sets_23": true
+  },
+  "compatible_enumerated": 433,
+  "gpt_claimed_compatible": 433,
+  "status": "OPTIMAL",
+  "unique_selected": 100,
+  "verification": {
+    "ok": true,
+    "failures_n": 0,
+    "failures_sample": [],
+    "n_pages": 100,
+    "distinct_layouts": 100,
+    "duplicate_pages": false,
+    "distinct_forms_global": 42,
+    "n_occ": 4000
+  },
+  "K_EFFECTIVE": 1,
+  "stats": {
+    "D": 42,
+    "M_min_cover_heuristic": 14,
+    "S_n": 12,
+    "S_singletons": [
+      "aiutare",
+      "ancora",
+      "cambiare",
+      "con",
+      "cura",
+      "la",
+      "ora",
+      "pace",
+      "posso",
+      "scelta",
+      "senso",
+      "vera"
+    ],
+    "continuation_sets_n": 23
+  },
+  "NOTE": "Controllo combinatorio, NON candidato editoriale.",
+  "EDITORIALLY_APPROVED": false
+}

@@ -1,0 +1,84 @@
+{
+  "version": "k0.6-expansion-019",
+  "steps": [
+    {
+      "mod": "mcheck/test_m2_m3_018.py",
+      "rc": 0
+    },
+    {
+      "mod": "mcheck/test_preflight_019.py",
+      "rc": 0
+    },
+    {
+      "mod": "mcheck/abstract_n4_019.py",
+      "rc": 0
+    },
+    {
+      "mod": "certificate/certifier_v6.py",
+      "rc": 0
+    },
+    {
+      "mod": "lexobj/ablation_017.py",
+      "rc": 0
+    },
+    {
+      "mod": "mcheck/math_suite_015.py",
+      "rc": 0
+    },
+    {
+      "mod": "semantics/source_k04.py",
+      "rc": 0
+    },
+    {
+      "mod": "expansion/search_n4.py",
+      "rc": 0
+    },
+    {
+      "mod": "book/build_micro_book_expansion.py",
+      "rc": 0
+    },
+    {
+      "mod": "mcheck/state_table_k04.py",
+      "rc": 0
+    },
+    {
+      "mod": "book/build_micro_book_k03.py",
+      "rc": 0
+    }
+  ],
+  "all_rc0": true,
+  "preflight": {
+    "passed": 10,
+    "n": 10
+  },
+  "math_control": "MATH_CONTROL_PASS",
+  "expansion_sat": 24,
+  "examined": 24,
+  "best_forms": [
+    "respira",
+    "qui",
+    "ora",
+    "piano"
+  ],
+  "best_by_k": {
+    "3": 18,
+    "4": 6
+  },
+  "best_B": 4,
+  "claims": {
+    "MATH_CONTROL_PASS": true,
+    "EXPANSION_MODEL_PASS": true,
+    "LINGUISTIC_CANDIDATE": true,
+    "SOURCE_PIPELINE_CANDIDATE": false,
+    "AUTHORIAL_PIPELINE_CANDIDATE": true,
+    "EDITORIAL_APPROVAL": false
+  },
+  "cert_fail_closed": true,
+  "book_certified_k0": true,
+  "editorial": "PENDING",
+  "LEVEL_B_FULL": false,
+  "LEVEL_C": false,
+  "LOCK": false,
+  "K1_official": false,
+  "CLAIM": "EXPANSION_PROBE_PARTIAL"
+}

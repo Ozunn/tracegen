@@ -7,6 +7,13 @@ from typing import Any
 # Gutter dipende dal page count.
 
 _PRESETS: list[dict[str, Any]] = [
+    # A5 ISO 148x210 mm = 5.83" x 8.27" (mandato 036 / contratto pipeline)
+    {
+        "id": "kdp_a5",
+        "label": "A5 148 x 210 mm (5.83\" x 8.27\")",
+        "w_in": 5.83,
+        "h_in": 8.27,
+    },
     {"id": "kdp_5x8", "label": "5\" x 8\" (12.7 x 20.3 cm)", "w_in": 5.0, "h_in": 8.0},
     {"id": "kdp_5_06x7_81", "label": "5.06\" x 7.81\"", "w_in": 5.06, "h_in": 7.81},
     {"id": "kdp_5_25x8", "label": "5.25\" x 8\"", "w_in": 5.25, "h_in": 8.0},
@@ -47,7 +54,8 @@ def estimate_budget(
     line_spacing: float = 1.15,
     bleed: bool = False,
 ) -> dict[str, Any]:
-    preset = next((p for p in _PRESETS if p["id"] == preset_id), None)
+    pid = (preset_id or "kdp_a5").strip() or "kdp_a5"
+    preset = next((p for p in _PRESETS if p["id"] == pid), None)
     if not preset:
         return {"ok": False, "reason": "unknown_preset", "allowed": [p["id"] for p in _PRESETS]}
     pages = max(4, min(200, int(n_pages or 4)))

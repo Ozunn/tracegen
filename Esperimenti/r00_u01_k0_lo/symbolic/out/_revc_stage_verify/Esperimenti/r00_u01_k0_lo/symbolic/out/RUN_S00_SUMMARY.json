@@ -1,0 +1,152 @@
+{
+  "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+  "status": "CANDIDATE",
+  "seed": 32001,
+  "n_pages": 12,
+  "n_occ": 24,
+  "product_n": 81,
+  "machine_pass_n": 81,
+  "preflight_pass": true,
+  "negatives_all_detected": true,
+  "physical_paths_n": 1296,
+  "physical_all_closed": true,
+  "pdf": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\MICRO_ORACOLO_S00_A6.pdf",
+  "pdf_audit": {
+    "pdf": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\MICRO_ORACOLO_S00_A6.pdf",
+    "page_count": 13,
+    "load_status": "Error.None_",
+    "pages": [
+      {
+        "index": 0,
+        "png": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\pdf_render_pages\\page_00.png",
+        "text_len": 0
+      },
+      {
+        "index": 1,
+        "png": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\pdf_render_pages\\page_01.png",
+        "text_len": 0
+      },
+      {
+        "index": 2,
+        "png": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\pdf_render_pages\\page_02.png",
+        "text_len": 0
+      },
+      {
+        "index": 3,
+        "png": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\pdf_render_pages\\page_03.png",
+        "text_len": 0
+      },
+      {
+        "index": 4,
+        "png": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\pdf_render_pages\\page_04.png",
+        "text_len": 0
+      },
+      {
+        "index": 5,
+        "png": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\pdf_render_pages\\page_05.png",
+        "text_len": 0
+      },
+      {
+        "index": 6,
+        "png": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\pdf_render_pages\\page_06.png",
+        "text_len": 0
+      },
+      {
+        "index": 7,
+        "png": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\pdf_render_pages\\page_07.png",
+        "text_len": 0
+      },
+      {
+        "index": 8,
+        "png": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\pdf_render_pages\\page_08.png",
+        "text_len": 0
+      },
+      {
+        "index": 9,
+        "png": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\pdf_render_pages\\page_09.png",
+        "text_len": 0
+      },
+      {
+        "index": 10,
+        "png": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\pdf_render_pages\\page_10.png",
+        "text_len": 0
+      },
+      {
+        "index": 11,
+        "png": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\pdf_render_pages\\page_11.png",
+        "text_len": 0
+      },
+      {
+        "index": 12,
+        "png": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\pdf_render_pages\\page_12.png",
+        "text_len": 0
+      }
+    ],
+    "forms_n": 12,
+    "draw_log_missing": [],
+    "extract_missing": [
+      "ancora",
+      "cerchi",
+      "davvero",
+      "desideri",
+      "diverse",
+      "meriti",
+      "migliori",
+      "nuove",
+      "occasioni",
+      "possibilità",
+      "prospettive",
+      "sempre"
+    ],
+    "accent_ok_in_draw_log": true,
+    "no_page_ids_in_draw_log": true,
+    "vector_symbols": true,
+    "PASS_DRAW_LOG": true
+  },
+  "morph_fixture": {
+    "resource": "Morph-it!",
+    "version": "0.4.8",
+    "authors": "Marco Baroni, Eros Zanchetta",
+    "license": "CC BY-SA 2.0 / LGPL",
+    "attribution_url": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
+    "source_db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+    "subset_forms": [
+      "ancora",
+      "cerchi",
+      "davvero",
+      "desideri",
+      "diverse",
+      "mangia",
+      "merita",
+      "meritano",
+      "meriti",
+      "migliori",
+      "nuove",
+      "nuovi",
+      "occasioni",
+      "orizzonti",
+      "possibilità",
+      "prospettive",
+      "sempre",
+      "tavolo"
+    ],
+    "rows_n": 52,
+    "fixture_db": "symbolic\\fixtures\\morphit_s00\\morphit_s00_min.sqlite",
+    "sha256": "7AC71239C19B7D0347F7B45B6B382D812B97DDB66A31CDD282F1192728A61E88",
+    "bytes": 8192,
+    "note": "Subset ridotto per test S00; non sostituisce Morph-it completo"
+  },
+  "paths": {
+    "bundle": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\book_studio\\bundles\\CURRENT_BOOK.json",
+    "editorial": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\TRACES_81_EDITORIAL.jsonl"
+  },
+  "CERTIFIED": false,
+  "R00": "PARTIAL",
+  "gate": "S00_REVC",
+  "LOCK": false,
+  "S01": false,
+  "negatives_n": 15,
+  "current_sha256_before_revc_refresh": "902C7218B73784F3A70BFF8392DB76DB35257FE33FE59D68CD7FCA5C016D9A1F",
+  "current_sha256_after_revc_refresh": "902C7218B73784F3A70BFF8392DB76DB35257FE33FE59D68CD7FCA5C016D9A1F",
+  "current_unchanged": true
+}

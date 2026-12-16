@@ -1,0 +1,14 @@
+{
+  "zip": "MustReview_R00_20261210_2032_K0.zip",
+  "sha256": "95bbf4cce93d2bbfb87d603e6528cd11aecb13c0e007f434ac5f48557c352662",
+  "files_in_manifest": 539,
+  "files_extracted": 539,
+  "match": true,
+  "dual_stable": {
+    "morph": true,
+    "policy": true,
+    "cpsat": "OPTIMAL"
+  },
+  "morph_in_zip": false,
+  "morph_manifest": true
+}

@@ -6,7 +6,10 @@ import sys
 from pathlib import Path
 from typing import Any
 
-from studio.services.identity_pool import alias_eligible_for_productive_pool
+from studio.services.identity_pool import (
+    alias_eligible_for_productive_pool,
+    staging_pool_reason,
+)
 from studio.services.project_store import load_project, save_project
 
 _LAB = Path(__file__).resolve().parents[2] / "Esperimenti" / "r00_u01_k0_lo"
@@ -70,8 +73,18 @@ def rebuild_tokens(
     skipped_draft = 0
     skipped_bl = 0
     skipped_identity = 0
+    skipped_staging: dict[str, int] = {}
+    aliases = proj.get("aliases") if isinstance(proj.get("aliases"), dict) else {}
     for p in proj["phrases"]:
-        a = proj["aliases"].get(p["id"]) or {}
+        if not isinstance(p, dict):
+            continue
+        raw_card = aliases.get(p.get("id"))
+        a = raw_card if isinstance(raw_card, dict) else {}
+        # Prima del Lock sulla scheda: il genitore persistito puo' essere in staging.
+        reason = staging_pool_reason(a, p)
+        if reason:
+            skipped_staging[reason] = skipped_staging.get(reason, 0) + 1
+            continue
         alias = (a.get("alias") or "").strip()
         if not alias:
             continue
@@ -138,6 +151,7 @@ def rebuild_tokens(
                     "lmp_upos": lmp.get("lmp_upos") or [],
                     "lmp_note": lmp.get("lmp_note") or "",
                     "lmp_doors_morph": lmp.get("lmp_doors_morph") or {},
+                    "lmp_valence": lmp.get("lmp_valence") or {},
                 }
             )
     proj["tokens"] = tokens
@@ -162,6 +176,7 @@ def rebuild_tokens(
         "ambiguous": ambig,
         "skipped_non_approved": skipped_draft,
         "skipped_identity_unreviewed": skipped_identity,
+        "skipped_staging": skipped_staging,
         "skipped_blacklist": skipped_bl,
         "lmp_ready_n": lmp_ready_n,
         "lmp_not_ready_n": len(tokens) - lmp_ready_n,
@@ -190,6 +205,11 @@ def list_split_panels(query: str = "") -> dict[str, Any]:
     bl = EX.active_form_keys(proj)
     q = (query or "").lower().strip()
     tokens = list(proj.get("tokens") or [])
+    staging_ids = {
+        str(row.get("id"))
+        for row in (proj.get("phrases") or [])
+        if isinstance(row, dict) and row.get("staging_lot")
+    }
     phrases: dict[str, dict[str, Any]] = {}
     forms: dict[str, dict[str, Any]] = {}
     for t in tokens:
@@ -200,6 +220,8 @@ def list_split_panels(query: str = "") -> dict[str, Any]:
         if q and q not in fk and q not in str(t.get("alias") or "").lower():
             continue
         pid = str(t.get("phrase_id") or "")
+        if pid in staging_ids:
+            continue
         if pid not in phrases:
             phrases[pid] = {
                 "id": pid,
@@ -226,10 +248,21 @@ def list_split_panels(query: str = "") -> dict[str, Any]:
             card["count"] = int(card.get("count") or 0) + 1
             if t.get("lmp_ready"):
                 card["lmp_ready"] = True
+    from studio.services.alias_b001_staging import split_preview_rows
+
+    extra = split_preview_rows(proj, q)
     phrase_rows = sorted(
         phrases.values(),
         key=lambda r: int(r.get("n") or 0),
     )
+    if extra:
+        seen = {str(row.get("id")) for row in extra}
+        phrase_rows = extra + [row for row in phrase_rows if str(row.get("id")) not in seen]
+    from studio.services.alias_b001_diagnostic import split_bank_rows
+
+    banks = split_bank_rows(q)
+    if banks:
+        phrase_rows = banks + phrase_rows
     for pr in phrase_rows:
         pr["tokens"] = sorted(pr["tokens"], key=lambda x: int(x.get("pos") or 0))
         pr["tokens_line"] = " · ".join(x["form"] for x in pr["tokens"])

@@ -1,0 +1,1185 @@
+{
+  "report": {
+    "letter": "A",
+    "target": 60,
+    "sizes": [
+      60,
+      60,
+      60
+    ],
+    "added": 145,
+    "examined": {
+      "SQUARE": 48,
+      "TRIANGLE": 93,
+      "CIRCLE": 755
+    },
+    "fail": 0,
+    "unknown": 0,
+    "passed": 216000,
+    "reached": true,
+    "approved": false,
+    "zip_found": false
+  },
+  "added": [
+    {
+      "id": "grow-A-CIRCLE-165",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 265,
+      "text": "a volte può affinarsi.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-166",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 266,
+      "text": "matura a volte.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-167",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 267,
+      "text": "cambia a volte.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-171",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 271,
+      "text": "si trasforma a volte.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-174",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 274,
+      "text": "riaffiora a volte.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-175",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 275,
+      "text": "emerge a volte.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-176",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 276,
+      "text": "si rinnova a volte.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-179",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 279,
+      "text": "a volte può ridefinirsi.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-180",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 280,
+      "text": "si consolida a volte.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-185",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 285,
+      "text": "si affina a volte.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-493",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 593,
+      "text": "si articola a volte.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-501",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 601,
+      "text": "a volte può ravvivarsi.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-503",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 603,
+      "text": "si risveglia a volte.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-504",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 604,
+      "text": "a volte può riaffiorare.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-511",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 611,
+      "text": "si attenua a volte.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-516",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 616,
+      "text": "si ricompone a volte.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-517",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 617,
+      "text": "si ridefinisce a volte.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-537",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 637,
+      "text": "si alimenta a volte.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-543",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 643,
+      "text": "si chiarisce a volte.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-550",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 650,
+      "text": "si ridesta a volte.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-551",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 651,
+      "text": "si dispiega a volte.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-552",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 652,
+      "text": "a volte può trasfigurarsi.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-556",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 656,
+      "text": "affiora a volte.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-577",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 677,
+      "text": "si ridimensiona a volte.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-579",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 679,
+      "text": "si manifesta a volte.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-581",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 681,
+      "text": "si sviluppa a volte.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-584",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 684,
+      "text": "ritorna a volte.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-585",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 685,
+      "text": "si rivela a volte.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-601",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 701,
+      "text": "si stempera a volte.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-616",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 716,
+      "text": "si rinsalda a volte.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-622",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 722,
+      "text": "si precisa a volte.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-657",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 757,
+      "text": "si dilata a volte.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-664",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 764,
+      "text": "si approfondisce a volte.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-670",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 770,
+      "text": "a volte può ridestarsi.",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-pl-742",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 842,
+      "text": "le vocazioni.",
+      "source": "ADAPTED_PLURAL_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-pl-743",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 843,
+      "text": "i volti.",
+      "source": "ADAPTED_PLURAL_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-pl-744",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 844,
+      "text": "le fisionomie.",
+      "source": "ADAPTED_PLURAL_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-pl-745",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 845,
+      "text": "le prospettive.",
+      "source": "ADAPTED_PLURAL_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-pl-746",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 846,
+      "text": "i talenti.",
+      "source": "ADAPTED_PLURAL_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-pl-747",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 847,
+      "text": "i pensieri.",
+      "source": "ADAPTED_PLURAL_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-pl-748",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 848,
+      "text": "i vissuti.",
+      "source": "ADAPTED_PLURAL_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-pl-749",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 849,
+      "text": "i ricordi.",
+      "source": "ADAPTED_PLURAL_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-pl-750",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 850,
+      "text": "i temperamenti.",
+      "source": "ADAPTED_PLURAL_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-pl-751",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 851,
+      "text": "i cambiamenti.",
+      "source": "ADAPTED_PLURAL_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-pl-752",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 852,
+      "text": "le scelte.",
+      "source": "ADAPTED_PLURAL_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-pl-753",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 853,
+      "text": "le biografie.",
+      "source": "ADAPTED_PLURAL_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-pl-754",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 854,
+      "text": "le memorie.",
+      "source": "ADAPTED_PLURAL_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-CIRCLE-pl-755",
+      "letter": "A",
+      "role": "CIRCLE",
+      "number": 855,
+      "text": "i cammini.",
+      "source": "ADAPTED_PLURAL_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-1",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 101,
+      "text": "La vocazione",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-2",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 102,
+      "text": "Anche la consapevolezza tenace",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-3",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 103,
+      "text": "Anche la vocazione indelebile",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-4",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 104,
+      "text": "La volontà",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-5",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 105,
+      "text": "La somiglianza singolare",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-6",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 106,
+      "text": "Il volto",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-7",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 107,
+      "text": "Anche la coscienza personale",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-8",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 108,
+      "text": "La fisionomia",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-9",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 109,
+      "text": "Anche la memoria antica",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-10",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 110,
+      "text": "La traccia",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-11",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 111,
+      "text": "Anche il nome antico",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-12",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 112,
+      "text": "Anche il ritratto profondo",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-13",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 113,
+      "text": "Anche la biografia silenziosa",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-14",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 114,
+      "text": "Il retaggio irrisolto",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-15",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 115,
+      "text": "La coscienza ambivalente",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-16",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 116,
+      "text": "La prospettiva",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-17",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 117,
+      "text": "Anche la testimonianza incerta",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-18",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 118,
+      "text": "La sensibilità ambivalente",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-19",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 119,
+      "text": "Il talento",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-20",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 120,
+      "text": "Il pensiero",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-21",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 121,
+      "text": "Il vissuto",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-22",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 122,
+      "text": "Anche il gesto sincero",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-23",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 123,
+      "text": "Il talento profondo",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-24",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 124,
+      "text": "Il ricordo",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-25",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 125,
+      "text": "Il temperamento",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-26",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 126,
+      "text": "Anche il vissuto contraddittorio",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-27",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 127,
+      "text": "Il volto antico",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-28",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 128,
+      "text": "Anche la cicatrice sincera",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-29",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 129,
+      "text": "Il cambiamento",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-30",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 130,
+      "text": "Anche il limite ambivalente",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-31",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 131,
+      "text": "La scelta",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-32",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 132,
+      "text": "Il nome indelebile",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-33",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 133,
+      "text": "La biografia",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-34",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 134,
+      "text": "La contraddizione sfuggente",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-35",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 135,
+      "text": "Anche il limite segreto",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-36",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 136,
+      "text": "Anche il volto ricorrente",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-37",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 137,
+      "text": "La memoria",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-38",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 138,
+      "text": "Il cammino",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-39",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 139,
+      "text": "Anche il carattere singolare",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-40",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 140,
+      "text": "La scelta tenace",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-41",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 141,
+      "text": "La cicatrice",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-42",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 142,
+      "text": "Il desiderio",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-43",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 143,
+      "text": "La coscienza",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-44",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 144,
+      "text": "La consapevolezza",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-45",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 145,
+      "text": "Anche il retaggio silenzioso",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-46",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 146,
+      "text": "La fragilità incerta",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-47",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 147,
+      "text": "Il desiderio sincero",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-SQUARE-48",
+      "letter": "A",
+      "role": "SQUARE",
+      "number": 148,
+      "text": "La sensibilità profonda",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-1",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 101,
+      "text": "Il volto",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-2",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 102,
+      "text": "La traccia",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-8",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 108,
+      "text": "Il ricordo",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-10",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 110,
+      "text": "Il volto antico",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-14",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 114,
+      "text": "Anche il volto ricorrente",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-23",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 123,
+      "text": "Anche la traccia sincera",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-33",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 133,
+      "text": "Anche il ricordo incerto",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-35",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 135,
+      "text": "richiama a volte",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-36",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 136,
+      "text": "può gradualmente mettere in risalto",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-38",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 138,
+      "text": "può talvolta mettere in risalto",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-42",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 142,
+      "text": "a volte può risvegliare",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-45",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 145,
+      "text": "a volte può indicare",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-46",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 146,
+      "text": "riesce a mettere in risalto",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-47",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 147,
+      "text": "a volte può lasciare intravedere",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-48",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 148,
+      "text": "a volte può mettere in risalto",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-49",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 149,
+      "text": "mette in risalto lentamente",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-50",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 150,
+      "text": "riesce a far intuire",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-51",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 151,
+      "text": "può talvolta portare alla luce",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-53",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 153,
+      "text": "racconta a volte",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-54",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 154,
+      "text": "indica",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-55",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 155,
+      "text": "mette in risalto a volte",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-56",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 156,
+      "text": "interpreta",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-57",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 157,
+      "text": "a volte può suggerire",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-59",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 159,
+      "text": "a volte può richiamare",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-60",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 160,
+      "text": "può gradualmente far emergere",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-62",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 162,
+      "text": "riesce a portare alla luce",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-64",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 164,
+      "text": "può ancora mettere in risalto",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-65",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 165,
+      "text": "a volte può rispecchiare",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-66",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 166,
+      "text": "restituisce a volte",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-67",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 167,
+      "text": "a volte può lasciare affiorare",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-68",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 168,
+      "text": "può ancora portare alla luce",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-69",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 169,
+      "text": "riflette a volte",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-70",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 170,
+      "text": "a volte può portare alla luce",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-72",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 172,
+      "text": "lascia intravedere a volte",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-73",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 173,
+      "text": "a volte può mostrare",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-74",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 174,
+      "text": "mostra a volte",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-75",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 175,
+      "text": "a volte può far emergere",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-76",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 176,
+      "text": "conserva a volte",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-77",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 177,
+      "text": "può talvolta lasciare affiorare",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-78",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 178,
+      "text": "a volte può riflettere",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-80",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 180,
+      "text": "a volte può rivelare",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-81",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 181,
+      "text": "può gradualmente portare alla luce",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-82",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 182,
+      "text": "forse porta alla luce",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-83",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 183,
+      "text": "rispecchia",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-84",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 184,
+      "text": "riesce a far emergere",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-88",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 188,
+      "text": "a volte può interpretare",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-91",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 191,
+      "text": "a volte può esprimere",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-92",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 192,
+      "text": "può talvolta lasciare intravedere",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    },
+    {
+      "id": "grow-A-TRIANGLE-93",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "number": 193,
+      "text": "a volte può conservare",
+      "source": "PROTOTYPE_PDF_NOT_APPROVED"
+    }
+  ]
+}

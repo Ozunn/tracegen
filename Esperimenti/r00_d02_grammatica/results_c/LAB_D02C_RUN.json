@@ -1,0 +1,47 @@
+{
+  "elapsed_s": 12.04,
+  "steps": [
+    {
+      "step": "regressions",
+      "rc": 0,
+      "seconds": 2.01,
+      "stdout_tail": "{\n  \"n\": 17,\n  \"tp\": 9,\n  \"tn\": 8,\n  \"fp\": 0,\n  \"fn\": 0,\n  \"other\": 0\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "step": "gf_batch",
+      "rc": 0,
+      "seconds": 1.68,
+      "stdout_tail": "{\n  \"n_trees\": 312,\n  \"n_unique_surfaces\": 312,\n  \"pgf_sha256\": \"51990c586f039b7177596f6d26f9f64186e19fb4ad206eaa7513a1dbc80800df\",\n  \"sample\": [\n    \"il tempo cambia\",\n    \"il tempo nasce\",\n    \"il tempo pesa\",\n    \"il silenzio cambia\",\n    \"il silenzio nasce\",\n    \"il silenzio pesa\",\n    \"la memoria cambia\",\n    \"la memoria nasce\",\n    \"la memoria pesa\",\n    \"il dubbio cambia\",\n    \"il dubbio nasce\",\n    \"il dubbio pesa\"\n  ]\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "step": "mutations",
+      "rc": 0,
+      "seconds": 1.98,
+      "stdout_tail": "{\n  \"n\": 16,\n  \"ok\": 16,\n  \"by_class\": {\n    \"VIOLATION\": {\n      \"n\": 11,\n      \"ok\": 11\n    },\n    \"OUT_OF_DOMAIN\": {\n      \"n\": 1,\n      \"ok\": 1\n    },\n    \"VALID_TRANSFORM\": {\n      \"n\": 4,\n      \"ok\": 4\n    }\n  }\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "step": "composition",
+      "rc": 0,
+      "seconds": 2.06,
+      "stdout_tail": "{\n  \"n\": 7,\n  \"supported\": 6\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "step": "literary",
+      "rc": 0,
+      "seconds": 1.95,
+      "stdout_tail": "{\n  \"n_units\": 35,\n  \"units_fully_verified\": 0,\n  \"sentences_total\": 43,\n  \"sentences_verified\": 0,\n  \"cause_histogram\": {\n    \"ORTHOGRAPHIC_PROBLEM\": 41,\n    \"MISSING_LEXEME\": 2\n  },\n  \"profile\": \"FULL_RESOURCE\",\n  \"note\": \"Unita completa != singola proposizione; cause sulle frasi segmentate\"\n}\n",
+      "stderr_tail": ""
+    }
+  ],
+  "gf_g1_sample": {
+    "n": 80,
+    "verified": 77,
+    "rejected": 3,
+    "ood": 0
+  },
+  "execution_success": true
+}

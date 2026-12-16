@@ -1,0 +1,97 @@
+[
+  {
+    "click": "74",
+    "ok": true,
+    "via": "segnale_del_pulsante"
+  },
+  {
+    "click": "2",
+    "ok": true,
+    "via": "segnale_del_pulsante"
+  },
+  {
+    "click": "oracleSave",
+    "ok": true,
+    "window": "Tracegen — Editorial Studio"
+  },
+  {
+    "shot": "oracolo_d1_chiave.png",
+    "bytes": 95936,
+    "verdict": "Chiave 742. Cerca 0742 e poi 1742.",
+    "fragments": "",
+    "card": "",
+    "mode": "D1. Due aree di numeri. Poi due indirizzi, in ordine.",
+    "report": "Edizione congelata P001-D-20261214. Scegli i numeri prima di vedere le parole. A, B e C restano esperimenti. Questa non è la regola del libro."
+  },
+  {
+    "click": "oracleSeek",
+    "ok": true,
+    "window": "Tracegen — Editorial Studio"
+  },
+  {
+    "shot": "oracolo_d1_frase.png",
+    "bytes": 101054,
+    "verdict": "Chiave 742. Cerca 0742, poi 1742. Concediti una parentesi per ascoltarti.",
+    "fragments": "Concediti una  |  parentesi per ascoltarti.",
+    "card": "",
+    "mode": "D1. Due aree di numeri. Poi due indirizzi, in ordine.",
+    "report": "Edizione congelata P001-D-20261214. Scegli i numeri prima di vedere le parole. A, B e C restano esperimenti. Questa non è la regola del libro."
+  },
+  {
+    "click": "oracleModeD3",
+    "ok": true,
+    "window": "Tracegen — Editorial Studio"
+  },
+  {
+    "click": "scheda 11",
+    "ok": true,
+    "via": "segnale_del_pulsante"
+  },
+  {
+    "click": "A1",
+    "ok": true,
+    "via": "segnale_del_pulsante"
+  },
+  {
+    "click": "B1",
+    "ok": true,
+    "via": "segnale_del_pulsante"
+  },
+  {
+    "shot": "oracolo_d3_prima.png",
+    "bytes": 74937,
+    "verdict": "",
+    "fragments": "",
+    "card": "",
+    "mode": "D3. Tre numeri, prima di vedere la scheda.",
+    "report": "Edizione congelata P001-D-20261214. Scegli i numeri prima di vedere le parole. A, B e C restano esperimenti. Questa non è la regola del libro."
+  },
+  {
+    "click": "oracleOpenCard",
+    "ok": true,
+    "window": "Tracegen — Editorial Studio"
+  },
+  {
+    "shot": "oracolo_d3_dopo.png",
+    "bytes": 83817,
+    "verdict": "Scheda 11, A 1, B 1. Ascoltare richiede attenzione.",
+    "fragments": "",
+    "card": "[A] richiede [B].\nAscoltare richiede attenzione.",
+    "mode": "D3. Tre numeri, prima di vedere la scheda.",
+    "report": "Edizione congelata P001-D-20261214. Scegli i numeri prima di vedere le parole. A, B e C restano esperimenti. Questa non è la regola del libro."
+  },
+  {
+    "click": "oracleModeD2",
+    "ok": true,
+    "window": "Tracegen — Editorial Studio"
+  },
+  {
+    "shot": "oracolo_d2.png",
+    "bytes": 55382,
+    "verdict": "",
+    "fragments": "",
+    "card": "",
+    "mode": "D2. Indice e dizionario, solo come confronto.",
+    "report": "Indice di 1000 righe e 291 forme. Sulle parole servono circa 5.0 ricerche, sui pezzi 3. D1 ne chiede 2, D3 ne chiede 3 sulla stessa scheda. D2 non è la regola."
+  }
+]

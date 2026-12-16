@@ -1,0 +1,2101 @@
+{
+  "iterations": [
+    {
+      "iter": 0,
+      "config": "iter0_control",
+      "profile": "P3",
+      "result": {
+        "profile": "P3",
+        "n_occurrences": 8,
+        "states_seen": 30012,
+        "closed_hits": 10,
+        "M0_integrity": true,
+        "M2_targets_reachable": false,
+        "unreachable_targets": [
+          "il cielo dura",
+          "il pensiero diventa strada",
+          "la mente ascolta nel silenzio",
+          "la mente lascia il pensiero",
+          "la quiete cura la ferita"
+        ],
+        "M3_recoverability_from_starts": true,
+        "M4_inevitable_closure": false,
+        "B_worst_first_closure": 2,
+        "dead_prefixes_sample": [
+          {
+            "forms": [
+              "la",
+              "distanza",
+              "quiete",
+              "cambia",
+              "memoria",
+              "nasce",
+              "paura",
+              "ferita"
+            ],
+            "reason": "no_moves_not_closed"
+          },
+          {
+            "forms": [
+              "la",
+              "distanza",
+              "quiete",
+              "cambia",
+              "memoria",
+              "nasce",
+              "paura"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "la",
+              "distanza",
+              "quiete",
+              "cambia",
+              "memoria",
+              "nasce",
+              "ferita",
+              "paura"
+            ],
+            "reason": "no_moves_not_closed"
+          },
+          {
+            "forms": [
+              "la",
+              "distanza",
+              "quiete",
+              "cambia",
+              "memoria",
+              "nasce",
+              "ferita"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "la",
+              "distanza",
+              "quiete",
+              "cambia",
+              "memoria",
+              "nasce"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "la",
+              "distanza",
+              "quiete",
+              "cambia",
+              "memoria",
+              "ferita",
+              "nasce",
+              "paura"
+            ],
+            "reason": "no_moves_not_closed"
+          },
+          {
+            "forms": [
+              "la",
+              "distanza",
+              "quiete",
+              "cambia",
+              "memoria",
+              "ferita",
+              "nasce"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "la",
+              "distanza",
+              "quiete",
+              "cambia",
+              "memoria",
+              "ferita",
+              "paura",
+              "nasce"
+            ],
+            "reason": "no_moves_not_closed"
+          },
+          {
+            "forms": [
+              "la",
+              "distanza",
+              "quiete",
+              "cambia",
+              "memoria",
+              "ferita",
+              "paura"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "la",
+              "distanza",
+              "quiete",
+              "cambia",
+              "memoria",
+              "ferita"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "la",
+              "distanza",
+              "quiete",
+              "cambia",
+              "memoria",
+              "paura",
+              "nasce",
+              "ferita"
+            ],
+            "reason": "no_moves_not_closed"
+          },
+          {
+            "forms": [
+              "la",
+              "distanza",
+              "quiete",
+              "cambia",
+              "memoria",
+              "paura",
+              "nasce"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "la",
+              "distanza",
+              "quiete",
+              "cambia",
+              "memoria",
+              "paura",
+              "ferita",
+              "nasce"
+            ],
+            "reason": "no_moves_not_closed"
+          },
+          {
+            "forms": [
+              "la",
+              "distanza",
+              "quiete",
+              "cambia",
+              "memoria",
+              "paura",
+              "ferita"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "la",
+              "distanza",
+              "quiete",
+              "cambia",
+              "memoria",
+              "paura"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "la",
+              "distanza",
+              "quiete",
+              "cambia",
+              "memoria"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "la",
+              "distanza",
+              "quiete",
+              "cambia",
+              "ferita",
+              "memoria",
+              "nasce",
+              "paura"
+            ],
+            "reason": "no_moves_not_closed"
+          },
+          {
+            "forms": [
+              "la",
+              "distanza",
+              "quiete",
+              "cambia",
+              "ferita",
+              "memoria",
+              "nasce"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "la",
+              "distanza",
+              "quiete",
+              "cambia",
+              "ferita",
+              "memoria",
+              "paura",
+              "nasce"
+            ],
+            "reason": "no_moves_not_closed"
+          },
+          {
+            "forms": [
+              "la",
+              "distanza",
+              "quiete",
+              "cambia",
+              "ferita",
+              "memoria",
+              "paura"
+            ],
+            "reason": "all_extensions_fail"
+          }
+        ],
+        "n_dead_prefix_events": 29984,
+        "counterexamples": [
+          {
+            "start": "paura",
+            "property": "M4",
+            "profile": "P3"
+          },
+          {
+            "start": "memoria",
+            "property": "M4",
+            "profile": "P3"
+          },
+          {
+            "start": "distanza",
+            "property": "M4",
+            "profile": "P3"
+          },
+          {
+            "start": "quiete",
+            "property": "M4",
+            "profile": "P3"
+          },
+          {
+            "start": "ferita",
+            "property": "M4",
+            "profile": "P3"
+          },
+          {
+            "start": "cambia",
+            "property": "M4",
+            "profile": "P3"
+          },
+          {
+            "start": "nasce",
+            "property": "M4",
+            "profile": "P3"
+          }
+        ],
+        "brute_len3": {
+          "len3_sequences": 336,
+          "len3_accepted": 10,
+          "len3_target_hits": 0
+        },
+        "verification_status": "TIMEOUT",
+        "note": "M4 richiede che ogni scelta iniziale ammissibile possa chiudere; P3 usa qualsiasi occorrenza."
+      },
+      "cause": "molti nomi / pochi verbi; prefissi avversariali"
+    },
+    {
+      "iter": 1,
+      "config": "iter1_two_sentences",
+      "profile": "P3",
+      "result": {
+        "profile": "P3",
+        "n_occurrences": 6,
+        "states_seen": 1896,
+        "closed_hits": 4,
+        "M0_integrity": true,
+        "M2_targets_reachable": true,
+        "unreachable_targets": [],
+        "M3_recoverability_from_starts": true,
+        "M4_inevitable_closure": false,
+        "B_worst_first_closure": 2,
+        "dead_prefixes_sample": [
+          {
+            "forms": [
+              "il",
+              "la",
+              "dura",
+              "cielo",
+              "mente",
+              "ascolta"
+            ],
+            "reason": "no_moves_not_closed"
+          },
+          {
+            "forms": [
+              "il",
+              "la",
+              "dura",
+              "cielo",
+              "mente"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "il",
+              "la",
+              "dura",
+              "cielo",
+              "ascolta",
+              "mente"
+            ],
+            "reason": "no_moves_not_closed"
+          },
+          {
+            "forms": [
+              "il",
+              "la",
+              "dura",
+              "cielo",
+              "ascolta"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "il",
+              "la",
+              "dura",
+              "cielo"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "il",
+              "la",
+              "dura",
+              "mente",
+              "cielo",
+              "ascolta"
+            ],
+            "reason": "no_moves_not_closed"
+          },
+          {
+            "forms": [
+              "il",
+              "la",
+              "dura",
+              "mente",
+              "cielo"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "il",
+              "la",
+              "dura",
+              "mente",
+              "ascolta",
+              "cielo"
+            ],
+            "reason": "no_moves_not_closed"
+          },
+          {
+            "forms": [
+              "il",
+              "la",
+              "dura",
+              "mente",
+              "ascolta"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "il",
+              "la",
+              "dura",
+              "mente"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "il",
+              "la",
+              "dura",
+              "ascolta",
+              "cielo",
+              "mente"
+            ],
+            "reason": "no_moves_not_closed"
+          },
+          {
+            "forms": [
+              "il",
+              "la",
+              "dura",
+              "ascolta",
+              "cielo"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "il",
+              "la",
+              "dura",
+              "ascolta",
+              "mente",
+              "cielo"
+            ],
+            "reason": "no_moves_not_closed"
+          },
+          {
+            "forms": [
+              "il",
+              "la",
+              "dura",
+              "ascolta",
+              "mente"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "il",
+              "la",
+              "dura",
+              "ascolta"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "il",
+              "la",
+              "dura"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "il",
+              "la",
+              "mente",
+              "dura",
+              "cielo",
+              "ascolta"
+            ],
+            "reason": "no_moves_not_closed"
+          },
+          {
+            "forms": [
+              "il",
+              "la",
+              "mente",
+              "dura",
+              "cielo"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "il",
+              "la",
+              "mente",
+              "dura",
+              "ascolta",
+              "cielo"
+            ],
+            "reason": "no_moves_not_closed"
+          },
+          {
+            "forms": [
+              "il",
+              "la",
+              "mente",
+              "dura",
+              "ascolta"
+            ],
+            "reason": "all_extensions_fail"
+          }
+        ],
+        "n_dead_prefix_events": 1888,
+        "counterexamples": [
+          {
+            "start": "cielo",
+            "property": "M4",
+            "profile": "P3"
+          },
+          {
+            "start": "dura",
+            "property": "M4",
+            "profile": "P3"
+          },
+          {
+            "start": "mente",
+            "property": "M4",
+            "profile": "P3"
+          },
+          {
+            "start": "ascolta",
+            "property": "M4",
+            "profile": "P3"
+          }
+        ],
+        "brute_len3": {
+          "len3_sequences": 120,
+          "len3_accepted": 4,
+          "len3_target_hits": 2
+        },
+        "verification_status": "SAT_PARTIAL",
+        "note": "M4 richiede che ogni scelta iniziale ammissibile possa chiudere; P3 usa qualsiasi occorrenza."
+      },
+      "cause": "mescolanza tra due frasi crea prefissi non SVO"
+    },
+    {
+      "iter": 2,
+      "config": "iter2_ring_p1",
+      "profile": "P1",
+      "result": {
+        "profile": "P1",
+        "n_occurrences": 8,
+        "states_seen": 118,
+        "closed_hits": 2,
+        "M0_integrity": true,
+        "M2_targets_reachable": false,
+        "unreachable_targets": [
+          "la mente ascolta nel silenzio"
+        ],
+        "M3_recoverability_from_starts": true,
+        "M4_inevitable_closure": false,
+        "B_worst_first_closure": 2,
+        "dead_prefixes_sample": [
+          {
+            "forms": [
+              "cielo",
+              "dura",
+              "la",
+              "mente",
+              "ascolta",
+              "nel",
+              "silenzio",
+              "il"
+            ],
+            "reason": "no_moves_not_closed"
+          },
+          {
+            "forms": [
+              "cielo",
+              "dura",
+              "la",
+              "mente",
+              "ascolta",
+              "nel",
+              "silenzio"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "cielo",
+              "dura",
+              "la",
+              "mente",
+              "ascolta",
+              "nel"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "cielo",
+              "dura",
+              "la",
+              "mente",
+              "ascolta"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "cielo",
+              "dura",
+              "la",
+              "mente"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "cielo",
+              "dura",
+              "la"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "cielo",
+              "dura"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "cielo"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "dura",
+              "la",
+              "mente",
+              "ascolta",
+              "nel",
+              "silenzio",
+              "il",
+              "cielo"
+            ],
+            "reason": "no_moves_not_closed"
+          },
+          {
+            "forms": [
+              "dura",
+              "la",
+              "mente",
+              "ascolta",
+              "nel",
+              "silenzio",
+              "il"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "dura",
+              "la",
+              "mente",
+              "ascolta",
+              "nel",
+              "silenzio"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "dura",
+              "la",
+              "mente",
+              "ascolta",
+              "nel"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "dura",
+              "la",
+              "mente",
+              "ascolta"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "dura",
+              "la",
+              "mente"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "dura",
+              "la"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "dura"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "mente",
+              "ascolta",
+              "nel",
+              "silenzio",
+              "il",
+              "cielo",
+              "dura",
+              "la"
+            ],
+            "reason": "no_moves_not_closed"
+          },
+          {
+            "forms": [
+              "mente",
+              "ascolta",
+              "nel",
+              "silenzio",
+              "il",
+              "cielo",
+              "dura"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "mente",
+              "ascolta",
+              "nel",
+              "silenzio",
+              "il",
+              "cielo"
+            ],
+            "reason": "all_extensions_fail"
+          },
+          {
+            "forms": [
+              "mente",
+              "ascolta",
+              "nel",
+              "silenzio",
+              "il"
+            ],
+            "reason": "all_extensions_fail"
+          }
+        ],
+        "n_dead_prefix_events": 112,
+        "counterexamples": [
+          {
+            "start": "cielo",
+            "property": "M4",
+            "profile": "P1"
+          }
+        ],
+        "brute_len3": null,
+        "verification_status": "SAT_PARTIAL",
+        "note": "M4 richiede che ogni scelta iniziale ammissibile possa chiudere; P3 usa qualsiasi occorrenza."
+      },
+      "constraint_applied": "navigazione direzionale; una parola per pagina"
+    },
+    {
+      "iter": 3,
+      "config": "iter3_minimal_sky",
+      "results_by_profile": {
+        "P0": {
+          "profile": "P0",
+          "n_occurrences": 3,
+          "states_seen": 3,
+          "closed_hits": 1,
+          "M0_integrity": true,
+          "M2_targets_reachable": true,
+          "unreachable_targets": [],
+          "M3_recoverability_from_starts": true,
+          "M4_inevitable_closure": true,
+          "B_worst_first_closure": 2,
+          "dead_prefixes_sample": [],
+          "n_dead_prefix_events": 0,
+          "counterexamples": [],
+          "brute_len3": null,
+          "verification_status": "SAT_PARTIAL",
+          "note": "M4 richiede che ogni scelta iniziale ammissibile possa chiudere; P3 usa qualsiasi occorrenza."
+        },
+        "P1": {
+          "profile": "P1",
+          "n_occurrences": 3,
+          "states_seen": 18,
+          "closed_hits": 1,
+          "M0_integrity": true,
+          "M2_targets_reachable": true,
+          "unreachable_targets": [],
+          "M3_recoverability_from_starts": true,
+          "M4_inevitable_closure": false,
+          "B_worst_first_closure": 2,
+          "dead_prefixes_sample": [
+            {
+              "forms": [
+                "cielo",
+                "dura",
+                "il"
+              ],
+              "reason": "no_moves_not_closed"
+            },
+            {
+              "forms": [
+                "cielo",
+                "dura"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "cielo"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "dura",
+                "il",
+                "cielo"
+              ],
+              "reason": "no_moves_not_closed"
+            },
+            {
+              "forms": [
+                "dura",
+                "il"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "dura"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "il",
+                "dura",
+                "cielo"
+              ],
+              "reason": "no_moves_not_closed"
+            },
+            {
+              "forms": [
+                "il",
+                "dura"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "il"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "cielo",
+                "il",
+                "dura"
+              ],
+              "reason": "no_moves_not_closed"
+            },
+            {
+              "forms": [
+                "cielo",
+                "il"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "cielo"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "dura",
+                "cielo",
+                "il"
+              ],
+              "reason": "no_moves_not_closed"
+            },
+            {
+              "forms": [
+                "dura",
+                "cielo"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "dura"
+              ],
+              "reason": "all_extensions_fail"
+            }
+          ],
+          "n_dead_prefix_events": 15,
+          "counterexamples": [
+            {
+              "start": "cielo",
+              "property": "M4",
+              "profile": "P1"
+            }
+          ],
+          "brute_len3": null,
+          "verification_status": "SAT_PARTIAL",
+          "note": "M4 richiede che ogni scelta iniziale ammissibile possa chiudere; P3 usa qualsiasi occorrenza."
+        },
+        "P2": {
+          "profile": "P2",
+          "n_occurrences": 3,
+          "states_seen": 15,
+          "closed_hits": 1,
+          "M0_integrity": true,
+          "M2_targets_reachable": true,
+          "unreachable_targets": [],
+          "M3_recoverability_from_starts": true,
+          "M4_inevitable_closure": false,
+          "B_worst_first_closure": 2,
+          "dead_prefixes_sample": [
+            {
+              "forms": [
+                "il",
+                "dura",
+                "cielo"
+              ],
+              "reason": "no_moves_not_closed"
+            },
+            {
+              "forms": [
+                "il",
+                "dura"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "cielo",
+                "il",
+                "dura"
+              ],
+              "reason": "no_moves_not_closed"
+            },
+            {
+              "forms": [
+                "cielo",
+                "il"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "cielo",
+                "dura",
+                "il"
+              ],
+              "reason": "no_moves_not_closed"
+            },
+            {
+              "forms": [
+                "cielo",
+                "dura"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "cielo"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "dura",
+                "cielo",
+                "il"
+              ],
+              "reason": "no_moves_not_closed"
+            },
+            {
+              "forms": [
+                "dura",
+                "cielo"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "dura",
+                "il",
+                "cielo"
+              ],
+              "reason": "no_moves_not_closed"
+            },
+            {
+              "forms": [
+                "dura",
+                "il"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "dura"
+              ],
+              "reason": "all_extensions_fail"
+            }
+          ],
+          "n_dead_prefix_events": 12,
+          "counterexamples": [
+            {
+              "start": "cielo",
+              "property": "M4",
+              "profile": "P2"
+            },
+            {
+              "start": "dura",
+              "property": "M4",
+              "profile": "P2"
+            }
+          ],
+          "brute_len3": null,
+          "verification_status": "SAT_PARTIAL",
+          "note": "M4 richiede che ogni scelta iniziale ammissibile possa chiudere; P3 usa qualsiasi occorrenza."
+        },
+        "P3": {
+          "profile": "P3",
+          "n_occurrences": 3,
+          "states_seen": 15,
+          "closed_hits": 1,
+          "M0_integrity": true,
+          "M2_targets_reachable": true,
+          "unreachable_targets": [],
+          "M3_recoverability_from_starts": true,
+          "M4_inevitable_closure": false,
+          "B_worst_first_closure": 2,
+          "dead_prefixes_sample": [
+            {
+              "forms": [
+                "il",
+                "dura",
+                "cielo"
+              ],
+              "reason": "no_moves_not_closed"
+            },
+            {
+              "forms": [
+                "il",
+                "dura"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "cielo",
+                "dura",
+                "il"
+              ],
+              "reason": "no_moves_not_closed"
+            },
+            {
+              "forms": [
+                "cielo",
+                "dura"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "cielo",
+                "il",
+                "dura"
+              ],
+              "reason": "no_moves_not_closed"
+            },
+            {
+              "forms": [
+                "cielo",
+                "il"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "cielo"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "dura",
+                "cielo",
+                "il"
+              ],
+              "reason": "no_moves_not_closed"
+            },
+            {
+              "forms": [
+                "dura",
+                "cielo"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "dura",
+                "il",
+                "cielo"
+              ],
+              "reason": "no_moves_not_closed"
+            },
+            {
+              "forms": [
+                "dura",
+                "il"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "dura"
+              ],
+              "reason": "all_extensions_fail"
+            }
+          ],
+          "n_dead_prefix_events": 12,
+          "counterexamples": [
+            {
+              "start": "cielo",
+              "property": "M4",
+              "profile": "P3"
+            },
+            {
+              "start": "dura",
+              "property": "M4",
+              "profile": "P3"
+            }
+          ],
+          "brute_len3": {
+            "len3_sequences": 6,
+            "len3_accepted": 1,
+            "len3_target_hits": 1
+          },
+          "verification_status": "SAT_PARTIAL",
+          "note": "M4 richiede che ogni scelta iniziale ammissibile possa chiudere; P3 usa qualsiasi occorrenza."
+        }
+      },
+      "constraint_applied": "multinsieme = esattamente una chiusura L"
+    },
+    {
+      "iter": 4,
+      "config": "iter4_two_lasts_p1",
+      "results_by_profile": {
+        "P0": {
+          "profile": "P0",
+          "n_occurrences": 6,
+          "states_seen": 3,
+          "closed_hits": 1,
+          "M0_integrity": true,
+          "M2_targets_reachable": false,
+          "unreachable_targets": [
+            "la terra dura"
+          ],
+          "M3_recoverability_from_starts": true,
+          "M4_inevitable_closure": true,
+          "B_worst_first_closure": 2,
+          "dead_prefixes_sample": [],
+          "n_dead_prefix_events": 0,
+          "counterexamples": [],
+          "brute_len3": null,
+          "verification_status": "SAT_PARTIAL",
+          "note": "M4 richiede che ogni scelta iniziale ammissibile possa chiudere; P3 usa qualsiasi occorrenza."
+        },
+        "P1": {
+          "profile": "P1",
+          "n_occurrences": 6,
+          "states_seen": 66,
+          "closed_hits": 2,
+          "M0_integrity": true,
+          "M2_targets_reachable": true,
+          "unreachable_targets": [],
+          "M3_recoverability_from_starts": true,
+          "M4_inevitable_closure": false,
+          "B_worst_first_closure": 2,
+          "dead_prefixes_sample": [
+            {
+              "forms": [
+                "cielo",
+                "dura",
+                "la",
+                "terra",
+                "dura",
+                "il"
+              ],
+              "reason": "no_moves_not_closed"
+            },
+            {
+              "forms": [
+                "cielo",
+                "dura",
+                "la",
+                "terra",
+                "dura"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "cielo",
+                "dura",
+                "la",
+                "terra"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "cielo",
+                "dura",
+                "la"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "cielo",
+                "dura"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "cielo"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "dura",
+                "la",
+                "terra",
+                "dura",
+                "il",
+                "cielo"
+              ],
+              "reason": "no_moves_not_closed"
+            },
+            {
+              "forms": [
+                "dura",
+                "la",
+                "terra",
+                "dura",
+                "il"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "dura",
+                "la",
+                "terra",
+                "dura"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "dura",
+                "la",
+                "terra"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "dura",
+                "la"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "dura"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "terra",
+                "dura",
+                "il",
+                "cielo",
+                "dura",
+                "la"
+              ],
+              "reason": "no_moves_not_closed"
+            },
+            {
+              "forms": [
+                "terra",
+                "dura",
+                "il",
+                "cielo",
+                "dura"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "terra",
+                "dura",
+                "il",
+                "cielo"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "terra",
+                "dura",
+                "il"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "terra",
+                "dura"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "terra"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "dura",
+                "il",
+                "cielo",
+                "dura",
+                "la",
+                "terra"
+              ],
+              "reason": "no_moves_not_closed"
+            },
+            {
+              "forms": [
+                "dura",
+                "il",
+                "cielo",
+                "dura",
+                "la"
+              ],
+              "reason": "all_extensions_fail"
+            }
+          ],
+          "n_dead_prefix_events": 60,
+          "counterexamples": [
+            {
+              "start": "cielo",
+              "property": "M4",
+              "profile": "P1"
+            }
+          ],
+          "brute_len3": null,
+          "verification_status": "SAT_PARTIAL",
+          "note": "M4 richiede che ogni scelta iniziale ammissibile possa chiudere; P3 usa qualsiasi occorrenza."
+        },
+        "P3": {
+          "profile": "P3",
+          "n_occurrences": 6,
+          "states_seen": 1896,
+          "closed_hits": 4,
+          "M0_integrity": true,
+          "M2_targets_reachable": true,
+          "unreachable_targets": [],
+          "M3_recoverability_from_starts": true,
+          "M4_inevitable_closure": false,
+          "B_worst_first_closure": 2,
+          "dead_prefixes_sample": [
+            {
+              "forms": [
+                "il",
+                "la",
+                "dura",
+                "cielo",
+                "terra",
+                "dura"
+              ],
+              "reason": "no_moves_not_closed"
+            },
+            {
+              "forms": [
+                "il",
+                "la",
+                "dura",
+                "cielo",
+                "terra"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "il",
+                "la",
+                "dura",
+                "cielo",
+                "dura",
+                "terra"
+              ],
+              "reason": "no_moves_not_closed"
+            },
+            {
+              "forms": [
+                "il",
+                "la",
+                "dura",
+                "cielo",
+                "dura"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "il",
+                "la",
+                "dura",
+                "cielo"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "il",
+                "la",
+                "dura",
+                "terra",
+                "cielo",
+                "dura"
+              ],
+              "reason": "no_moves_not_closed"
+            },
+            {
+              "forms": [
+                "il",
+                "la",
+                "dura",
+                "terra",
+                "cielo"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "il",
+                "la",
+                "dura",
+                "terra",
+                "dura",
+                "cielo"
+              ],
+              "reason": "no_moves_not_closed"
+            },
+            {
+              "forms": [
+                "il",
+                "la",
+                "dura",
+                "terra",
+                "dura"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "il",
+                "la",
+                "dura",
+                "terra"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "il",
+                "la",
+                "dura",
+                "dura",
+                "cielo",
+                "terra"
+              ],
+              "reason": "no_moves_not_closed"
+            },
+            {
+              "forms": [
+                "il",
+                "la",
+                "dura",
+                "dura",
+                "cielo"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "il",
+                "la",
+                "dura",
+                "dura",
+                "terra",
+                "cielo"
+              ],
+              "reason": "no_moves_not_closed"
+            },
+            {
+              "forms": [
+                "il",
+                "la",
+                "dura",
+                "dura",
+                "terra"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "il",
+                "la",
+                "dura",
+                "dura"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "il",
+                "la",
+                "dura"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "il",
+                "la",
+                "terra",
+                "dura",
+                "cielo",
+                "dura"
+              ],
+              "reason": "no_moves_not_closed"
+            },
+            {
+              "forms": [
+                "il",
+                "la",
+                "terra",
+                "dura",
+                "cielo"
+              ],
+              "reason": "all_extensions_fail"
+            },
+            {
+              "forms": [
+                "il",
+                "la",
+                "terra",
+                "dura",
+                "dura",
+                "cielo"
+              ],
+              "reason": "no_moves_not_closed"
+            },
+            {
+              "forms": [
+                "il",
+                "la",
+                "terra",
+                "dura",
+                "dura"
+              ],
+              "reason": "all_extensions_fail"
+            }
+          ],
+          "n_dead_prefix_events": 1888,
+          "counterexamples": [
+            {
+              "start": "cielo",
+              "property": "M4",
+              "profile": "P3"
+            },
+            {
+              "start": "dura",
+              "property": "M4",
+              "profile": "P3"
+            },
+            {
+              "start": "terra",
+              "property": "M4",
+              "profile": "P3"
+            },
+            {
+              "start": "dura",
+              "property": "M4",
+              "profile": "P3"
+            }
+          ],
+          "brute_len3": {
+            "len3_sequences": 120,
+            "len3_accepted": 4,
+            "len3_target_hits": 4
+          },
+          "verification_status": "SAT_PARTIAL",
+          "note": "M4 richiede che ogni scelta iniziale ammissibile possa chiudere; P3 usa qualsiasi occorrenza."
+        }
+      }
+    }
+  ],
+  "best_candidate": {
+    "config_id": "iter3_minimal_sky",
+    "pages": [
+      {
+        "page_id": "p1",
+        "occurrences": [
+          {
+            "occ_id": "o0",
+            "form": "il"
+          }
+        ]
+      },
+      {
+        "page_id": "p2",
+        "occurrences": [
+          {
+            "occ_id": "o1",
+            "form": "cielo"
+          }
+        ]
+      },
+      {
+        "page_id": "p3",
+        "occurrences": [
+          {
+            "occ_id": "o2",
+            "form": "dura"
+          }
+        ]
+      }
+    ],
+    "target_surfaces": [
+      "il cielo dura"
+    ],
+    "forms_multiset": [
+      "il",
+      "cielo",
+      "dura"
+    ]
+  },
+  "best_profile_results": {
+    "P0": {
+      "profile": "P0",
+      "n_occurrences": 3,
+      "states_seen": 3,
+      "closed_hits": 1,
+      "M0_integrity": true,
+      "M2_targets_reachable": true,
+      "unreachable_targets": [],
+      "M3_recoverability_from_starts": true,
+      "M4_inevitable_closure": true,
+      "B_worst_first_closure": 2,
+      "dead_prefixes_sample": [],
+      "n_dead_prefix_events": 0,
+      "counterexamples": [],
+      "brute_len3": null,
+      "verification_status": "SAT_PARTIAL",
+      "note": "M4 richiede che ogni scelta iniziale ammissibile possa chiudere; P3 usa qualsiasi occorrenza."
+    },
+    "P1": {
+      "profile": "P1",
+      "n_occurrences": 3,
+      "states_seen": 18,
+      "closed_hits": 1,
+      "M0_integrity": true,
+      "M2_targets_reachable": true,
+      "unreachable_targets": [],
+      "M3_recoverability_from_starts": true,
+      "M4_inevitable_closure": false,
+      "B_worst_first_closure": 2,
+      "dead_prefixes_sample": [
+        {
+          "forms": [
+            "cielo",
+            "dura",
+            "il"
+          ],
+          "reason": "no_moves_not_closed"
+        },
+        {
+          "forms": [
+            "cielo",
+            "dura"
+          ],
+          "reason": "all_extensions_fail"
+        },
+        {
+          "forms": [
+            "cielo"
+          ],
+          "reason": "all_extensions_fail"
+        },
+        {
+          "forms": [
+            "dura",
+            "il",
+            "cielo"
+          ],
+          "reason": "no_moves_not_closed"
+        },
+        {
+          "forms": [
+            "dura",
+            "il"
+          ],
+          "reason": "all_extensions_fail"
+        },
+        {
+          "forms": [
+            "dura"
+          ],
+          "reason": "all_extensions_fail"
+        },
+        {
+          "forms": [
+            "il",
+            "dura",
+            "cielo"
+          ],
+          "reason": "no_moves_not_closed"
+        },
+        {
+          "forms": [
+            "il",
+            "dura"
+          ],
+          "reason": "all_extensions_fail"
+        },
+        {
+          "forms": [
+            "il"
+          ],
+          "reason": "all_extensions_fail"
+        },
+        {
+          "forms": [
+            "cielo",
+            "il",
+            "dura"
+          ],
+          "reason": "no_moves_not_closed"
+        },
+        {
+          "forms": [
+            "cielo",
+            "il"
+          ],
+          "reason": "all_extensions_fail"
+        },
+        {
+          "forms": [
+            "cielo"
+          ],
+          "reason": "all_extensions_fail"
+        },
+        {
+          "forms": [
+            "dura",
+            "cielo",
+            "il"
+          ],
+          "reason": "no_moves_not_closed"
+        },
+        {
+          "forms": [
+            "dura",
+            "cielo"
+          ],
+          "reason": "all_extensions_fail"
+        },
+        {
+          "forms": [
+            "dura"
+          ],
+          "reason": "all_extensions_fail"
+        }
+      ],
+      "n_dead_prefix_events": 15,
+      "counterexamples": [
+        {
+          "start": "cielo",
+          "property": "M4",
+          "profile": "P1"
+        }
+      ],
+      "brute_len3": null,
+      "verification_status": "SAT_PARTIAL",
+      "note": "M4 richiede che ogni scelta iniziale ammissibile possa chiudere; P3 usa qualsiasi occorrenza."
+    },
+    "P2": {
+      "profile": "P2",
+      "n_occurrences": 3,
+      "states_seen": 15,
+      "closed_hits": 1,
+      "M0_integrity": true,
+      "M2_targets_reachable": true,
+      "unreachable_targets": [],
+      "M3_recoverability_from_starts": true,
+      "M4_inevitable_closure": false,
+      "B_worst_first_closure": 2,
+      "dead_prefixes_sample": [
+        {
+          "forms": [
+            "il",
+            "dura",
+            "cielo"
+          ],
+          "reason": "no_moves_not_closed"
+        },
+        {
+          "forms": [
+            "il",
+            "dura"
+          ],
+          "reason": "all_extensions_fail"
+        },
+        {
+          "forms": [
+            "cielo",
+            "il",
+            "dura"
+          ],
+          "reason": "no_moves_not_closed"
+        },
+        {
+          "forms": [
+            "cielo",
+            "il"
+          ],
+          "reason": "all_extensions_fail"
+        },
+        {
+          "forms": [
+            "cielo",
+            "dura",
+            "il"
+          ],
+          "reason": "no_moves_not_closed"
+        },
+        {
+          "forms": [
+            "cielo",
+            "dura"
+          ],
+          "reason": "all_extensions_fail"
+        },
+        {
+          "forms": [
+            "cielo"
+          ],
+          "reason": "all_extensions_fail"
+        },
+        {
+          "forms": [
+            "dura",
+            "cielo",
+            "il"
+          ],
+          "reason": "no_moves_not_closed"
+        },
+        {
+          "forms": [
+            "dura",
+            "cielo"
+          ],
+          "reason": "all_extensions_fail"
+        },
+        {
+          "forms": [
+            "dura",
+            "il",
+            "cielo"
+          ],
+          "reason": "no_moves_not_closed"
+        },
+        {
+          "forms": [
+            "dura",
+            "il"
+          ],
+          "reason": "all_extensions_fail"
+        },
+        {
+          "forms": [
+            "dura"
+          ],
+          "reason": "all_extensions_fail"
+        }
+      ],
+      "n_dead_prefix_events": 12,
+      "counterexamples": [
+        {
+          "start": "cielo",
+          "property": "M4",
+          "profile": "P2"
+        },
+        {
+          "start": "dura",
+          "property": "M4",
+          "profile": "P2"
+        }
+      ],
+      "brute_len3": null,
+      "verification_status": "SAT_PARTIAL",
+      "note": "M4 richiede che ogni scelta iniziale ammissibile possa chiudere; P3 usa qualsiasi occorrenza."
+    },
+    "P3": {
+      "profile": "P3",
+      "n_occurrences": 3,
+      "states_seen": 15,
+      "closed_hits": 1,
+      "M0_integrity": true,
+      "M2_targets_reachable": true,
+      "unreachable_targets": [],
+      "M3_recoverability_from_starts": true,
+      "M4_inevitable_closure": false,
+      "B_worst_first_closure": 2,
+      "dead_prefixes_sample": [
+        {
+          "forms": [
+            "il",
+            "dura",
+            "cielo"
+          ],
+          "reason": "no_moves_not_closed"
+        },
+        {
+          "forms": [
+            "il",
+            "dura"
+          ],
+          "reason": "all_extensions_fail"
+        },
+        {
+          "forms": [
+            "cielo",
+            "dura",
+            "il"
+          ],
+          "reason": "no_moves_not_closed"
+        },
+        {
+          "forms": [
+            "cielo",
+            "dura"
+          ],
+          "reason": "all_extensions_fail"
+        },
+        {
+          "forms": [
+            "cielo",
+            "il",
+            "dura"
+          ],
+          "reason": "no_moves_not_closed"
+        },
+        {
+          "forms": [
+            "cielo",
+            "il"
+          ],
+          "reason": "all_extensions_fail"
+        },
+        {
+          "forms": [
+            "cielo"
+          ],
+          "reason": "all_extensions_fail"
+        },
+        {
+          "forms": [
+            "dura",
+            "cielo",
+            "il"
+          ],
+          "reason": "no_moves_not_closed"
+        },
+        {
+          "forms": [
+            "dura",
+            "cielo"
+          ],
+          "reason": "all_extensions_fail"
+        },
+        {
+          "forms": [
+            "dura",
+            "il",
+            "cielo"
+          ],
+          "reason": "no_moves_not_closed"
+        },
+        {
+          "forms": [
+            "dura",
+            "il"
+          ],
+          "reason": "all_extensions_fail"
+        },
+        {
+          "forms": [
+            "dura"
+          ],
+          "reason": "all_extensions_fail"
+        }
+      ],
+      "n_dead_prefix_events": 12,
+      "counterexamples": [
+        {
+          "start": "cielo",
+          "property": "M4",
+          "profile": "P3"
+        },
+        {
+          "start": "dura",
+          "property": "M4",
+          "profile": "P3"
+        }
+      ],
+      "brute_len3": {
+        "len3_sequences": 6,
+        "len3_accepted": 1,
+        "len3_target_hits": 1
+      },
+      "verification_status": "SAT_PARTIAL",
+      "note": "M4 richiede che ogni scelta iniziale ammissibile possa chiudere; P3 usa qualsiasi occorrenza."
+    }
+  },
+  "general_constraints_learned": [
+    "P3+SVO: ogni permutazione del multinsieme deve avere un prefisso in L; con piu frasi mescolate fallisce facilmente",
+    "Se Q occorrenze non-chiudenti possono essere scelte per prime, B >= Q+1 e M4 puo fallire",
+    "Una sola frase di 3 token distinti: su P3 le 6 permutazioni — solo 1 e CLOSED a len3; M4 fallisce",
+    "P1 con una parola/pagina nell'ordine della frase puo rendere raggiungibile la chiusura in direzione corretta"
+  ]
+}

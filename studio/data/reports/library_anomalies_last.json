@@ -1,0 +1,231 @@
+{
+  "ok": true,
+  "at": 1797248614.3865223,
+  "n_phrases": 951,
+  "n_anomalies": 11,
+  "kind_counts": {
+    "ocr": 9,
+    "dialogo": 2
+  },
+  "rows": [
+    {
+      "id": "ph_a48fcf8cbafb",
+      "n": 139,
+      "text": "“ Chi mi spinge avanti a mo’di fato ? ” “L'io che m’incalza alle spalle.”",
+      "text_preview": "“ Chi mi spinge avanti a mo’di fato ? ” “L'io che m’incalza alle spalle.”",
+      "flags": [
+        "dialogue_bundle"
+      ],
+      "kind": "dialogo",
+      "black_hits": [
+        "avanti",
+        "che"
+      ],
+      "has_library_lock": false,
+      "screen_ok": true,
+      "cascade_hidden": true,
+      "provenance": "Tagore Uccelli migranti (unita ITALIAN_LIBRARY)",
+      "rights": "ADMISSIBLE_PENDING_REVIEW",
+      "source_path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\studio\\data\\sources\\curated\\tagore_uccelli_migranti.jsonl"
+    },
+    {
+      "id": "ph_b074d52366cf",
+      "n": 904,
+      "text": "“ Chi mi spinge avanti a mo’ di fato ? ” “L'io che m’incalza alle spalle.”",
+      "text_preview": "“ Chi mi spinge avanti a mo’ di fato ? ” “L'io che m’incalza alle spalle.”",
+      "flags": [
+        "dialogue_bundle"
+      ],
+      "kind": "dialogo",
+      "black_hits": [
+        "avanti",
+        "che"
+      ],
+      "has_library_lock": false,
+      "screen_ok": true,
+      "cascade_hidden": true,
+      "provenance": "Tagore Uccelli migranti Taglialatela 1918",
+      "rights": "ADMISSIBLE",
+      "source_path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\studio\\data\\sources\\curated\\tagore_uccelli_migranti.jsonl"
+    },
+    {
+      "id": "ph_6e3e8ff4ee89",
+      "n": 18,
+      "text": "La castità è ricchezza che deriva da esu beranza d’amore",
+      "text_preview": "La castità è ricchezza che deriva da esu beranza d’amore",
+      "flags": [
+        "ocr_residue"
+      ],
+      "kind": "ocr",
+      "black_hits": [
+        "che",
+        "deriva"
+      ],
+      "has_library_lock": false,
+      "screen_ok": true,
+      "cascade_hidden": true,
+      "provenance": "Tagore Uccelli migranti (unita ITALIAN_LIBRARY)",
+      "rights": "ADMISSIBLE_PENDING_REVIEW",
+      "source_path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\studio\\data\\sources\\curated\\tagore_uccelli_migranti.jsonl"
+    },
+    {
+      "id": "ph_3228b3055856",
+      "n": 46,
+      "text": "Lo strepito del momento irride alla mu sica dell’Eterno",
+      "text_preview": "Lo strepito del momento irride alla mu sica dell’Eterno",
+      "flags": [
+        "ocr_residue"
+      ],
+      "kind": "ocr",
+      "black_hits": [
+        "sica"
+      ],
+      "has_library_lock": false,
+      "screen_ok": true,
+      "cascade_hidden": true,
+      "provenance": "Tagore Uccelli migranti (unita ITALIAN_LIBRARY)",
+      "rights": "ADMISSIBLE_PENDING_REVIEW",
+      "source_path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\studio\\data\\sources\\curated\\tagore_uccelli_migranti.jsonl"
+    },
+    {
+      "id": "ph_a22a1deac42a",
+      "n": 150,
+      "text": "A sera, rinverde in aureo frutto di ri cordanza",
+      "text_preview": "A sera, rinverde in aureo frutto di ri cordanza",
+      "flags": [
+        "ocr_residue"
+      ],
+      "kind": "ocr",
+      "black_hits": [
+        "sera"
+      ],
+      "has_library_lock": false,
+      "screen_ok": true,
+      "cascade_hidden": true,
+      "provenance": "Tagore Uccelli migranti (unita ITALIAN_LIBRARY)",
+      "rights": "ADMISSIBLE_PENDING_REVIEW",
+      "source_path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\studio\\data\\sources\\curated\\tagore_uccelli_migranti.jsonl"
+    },
+    {
+      "id": "ph_6675fb2b2c07",
+      "n": 230,
+      "text": "1 rova, o cuore, la tua bellezza nel mo vimento del mondo, come la barca ha gra zia dal vento e dall’onda",
+      "text_preview": "1 rova, o cuore, la tua bellezza nel mo vimento del mondo, come la barca ha gra zia dal vento e dall’onda",
+      "flags": [
+        "ocr_residue"
+      ],
+      "kind": "ocr",
+      "black_hits": [
+        "cuore"
+      ],
+      "has_library_lock": false,
+      "screen_ok": true,
+      "cascade_hidden": true,
+      "provenance": "Tagore Uccelli migranti (unita ITALIAN_LIBRARY)",
+      "rights": "ADMISSIBLE_PENDING_REVIEW",
+      "source_path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\studio\\data\\sources\\curated\\tagore_uccelli_migranti.jsonl"
+    },
+    {
+      "id": "ph_343c602918f5",
+      "n": 284,
+      "text": "Tu attraversi le lande deserte degli ari di anni per raggiungere l’istante del com pimento",
+      "text_preview": "Tu attraversi le lande deserte degli ari di anni per raggiungere l’istante del com pimento",
+      "flags": [
+        "ocr_residue"
+      ],
+      "kind": "ocr",
+      "black_hits": [
+        "attraversi",
+        "ari"
+      ],
+      "has_library_lock": false,
+      "screen_ok": true,
+      "cascade_hidden": true,
+      "provenance": "Tagore Uccelli migranti (unita ITALIAN_LIBRARY)",
+      "rights": "ADMISSIBLE_PENDING_REVIEW",
+      "source_path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\studio\\data\\sources\\curated\\tagore_uccelli_migranti.jsonl"
+    },
+    {
+      "id": "ph_5d026b54a1ba",
+      "n": 676,
+      "text": "Quando Fortuna vin, prendila [a] man salva, dinanti dico, perché direto è calva..",
+      "text_preview": "Quando Fortuna vin, prendila [a] man salva, dinanti dico, perché direto è calva..",
+      "flags": [
+        "ocr_residue",
+        "bracket_mark"
+      ],
+      "kind": "ocr",
+      "black_hits": [
+        "man",
+        "salva"
+      ],
+      "has_library_lock": false,
+      "screen_ok": true,
+      "cascade_hidden": true,
+      "provenance": "sealed:leonardo_aforismi.jsonl",
+      "rights": "ADMISSIBLE_PENDING_REVIEW",
+      "source_path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\studio\\data\\sources\\curated\\leonardo_aforismi.jsonl"
+    },
+    {
+      "id": "ph_2223d5144601",
+      "n": 697,
+      "text": "L’anima mai si può corrompe[re] nella curuzzion del corpo, ma sta nel corpo a similitudine del vento ch’è causa del sono de l’organo, che guastandosi una cana no’resultava per quella, del vento buono effetto.",
+      "text_preview": "L’anima mai si può corrompe[re] nella curuzzion del corpo, ma sta nel corpo a similitudine del vento ch’è causa del sono de l’organo, che guastandosi una cana no’resultava per quella, del vento buono effetto.",
+      "flags": [
+        "ocr_residue",
+        "bracket_mark"
+      ],
+      "kind": "ocr",
+      "black_hits": [
+        "sta",
+        "causa",
+        "de",
+        "che"
+      ],
+      "has_library_lock": false,
+      "screen_ok": true,
+      "cascade_hidden": true,
+      "provenance": "sealed:leonardo_aforismi.jsonl",
+      "rights": "ADMISSIBLE_PENDING_REVIEW",
+      "source_path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\studio\\data\\sources\\curated\\leonardo_aforismi.jsonl"
+    },
+    {
+      "id": "ph_b9329466cc97",
+      "n": 826,
+      "text": "^, er 6ua vita è fuor di rischio",
+      "text_preview": "^, er 6ua vita è fuor di rischio",
+      "flags": [
+        "glyph_noise"
+      ],
+      "kind": "ocr",
+      "black_hits": [],
+      "has_library_lock": false,
+      "screen_ok": true,
+      "cascade_hidden": false,
+      "provenance": "Laozi Regola celeste Castellani (capitoli)",
+      "rights": "ADMISSIBLE",
+      "source_path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\studio\\data\\sources\\curated\\laozi_castellani_capitoli.jsonl"
+    },
+    {
+      "id": "ph_8e5ce518db4a",
+      "n": 947,
+      "text": "nel mondo tutti sanno che il leggiadro è leg2 e perciò sanno il brutto [giadro",
+      "text_preview": "nel mondo tutti sanno che il leggiadro è leg2 e perciò sanno il brutto [giadro",
+      "flags": [
+        "glyph_noise"
+      ],
+      "kind": "ocr",
+      "black_hits": [
+        "che"
+      ],
+      "has_library_lock": false,
+      "screen_ok": true,
+      "cascade_hidden": true,
+      "provenance": "Laozi Regola celeste Castellani (capitoli)",
+      "rights": "ADMISSIBLE",
+      "source_path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\studio\\data\\sources\\curated\\laozi_castellani_capitoli.jsonl"
+    }
+  ],
+  "note": "Anomalie meccaniche/OCR/rastrello. Non e' giudizio artistico. Decidi caso per caso o in selezione multipla.",
+  "policy": "library_anomaly_scan_v1"
+}

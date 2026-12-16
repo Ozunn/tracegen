@@ -1,0 +1,245 @@
+{
+  "fixtures": [
+    {
+      "id": "block_sat_n6",
+      "expect": "SAT",
+      "python": {
+        "status": "SAT",
+        "engine": "python_sat_multiset_L",
+        "time_s": 0.0028,
+        "peak_mem_B": 99882
+      },
+      "ortools": {
+        "status": "SAT",
+        "engine": "ortools_cpsat_wrapper+python_predicate",
+        "cpsat_status": 4,
+        "cex": null,
+        "note": "Predicato closed_expand non encoding nativo; CP-SAT utile per vincoli m, non per closed grezzo",
+        "time_s": 1.5407,
+        "peak_mem_B": 35836389
+      },
+      "z3": {
+        "status": "SAT",
+        "engine": "z3_auxiliary+python_enum",
+        "z3_check": "sat",
+        "closed_prefixes_n": 420,
+        "cex": null,
+        "note": "Z3 non supera enum Python su predicato opaco; utile per tagli su m",
+        "time_s": 0.9782,
+        "peak_mem_B": 3810831
+      },
+      "automaton_reduced_states": 55,
+      "correct_vs_expect_python": true,
+      "backends_agree_or_skip": true
+    },
+    {
+      "id": "two_imp_bad",
+      "expect": "UNSAT",
+      "python": {
+        "status": "UNSAT",
+        "engine": "python_bfs",
+        "cex": {
+          "forms": [
+            "ancora",
+            "ascolta",
+            "ascolta"
+          ],
+          "reason": "exhausted_without_closure"
+        },
+        "time_s": 0.0007,
+        "peak_mem_B": 3304
+      },
+      "ortools": {
+        "status": "UNSAT",
+        "engine": "ortools_cpsat_wrapper+python_predicate",
+        "cpsat_status": 4,
+        "cex": {
+          "forms": [
+            "ascolta",
+            "ascolta",
+            "ancora"
+          ]
+        },
+        "note": "Predicato closed_expand non encoding nativo; CP-SAT utile per vincoli m, non per closed grezzo",
+        "time_s": 0.0181,
+        "peak_mem_B": 7640
+      },
+      "z3": {
+        "status": "UNSAT",
+        "engine": "z3_auxiliary+python_enum",
+        "z3_check": "sat",
+        "closed_prefixes_n": 0,
+        "cex": {
+          "forms": [
+            "ascolta",
+            "ascolta",
+            "ancora"
+          ]
+        },
+        "note": "Z3 non supera enum Python su predicato opaco; utile per tagli su m",
+        "time_s": 0.0008,
+        "peak_mem_B": 4847
+      },
+      "automaton_reduced_states": null,
+      "correct_vs_expect_python": true,
+      "backends_agree_or_skip": true
+    },
+    {
+      "id": "seven_adv_bad",
+      "expect": "UNSAT",
+      "python": {
+        "status": "UNSAT",
+        "engine": "python_bfs",
+        "cex": {
+          "forms": [
+            "ancora",
+            "dentro",
+            "forse",
+            "lento",
+            "oggi",
+            "ora",
+            "sempre"
+          ],
+          "reason": "no_closure_within_H"
+        },
+        "time_s": 0.939,
+        "peak_mem_B": 4421872
+      },
+      "ortools": {
+        "status": "UNSAT",
+        "engine": "ortools_cpsat_wrapper+python_predicate",
+        "cpsat_status": 4,
+        "cex": {
+          "forms": [
+            "ancora",
+            "dentro",
+            "forse",
+            "lento",
+            "oggi",
+            "sempre",
+            "ora"
+          ]
+        },
+        "note": "Predicato closed_expand non encoding nativo; CP-SAT utile per vincoli m, non per closed grezzo",
+        "time_s": 0.0192,
+        "peak_mem_B": 10232
+      },
+      "z3": {
+        "status": "UNSAT",
+        "engine": "z3_auxiliary+python_enum",
+        "z3_check": "sat",
+        "closed_prefixes_n": 0,
+        "cex": {
+          "forms": [
+            "ancora",
+            "dentro",
+            "forse",
+            "lento",
+            "oggi",
+            "sempre",
+            "ora"
+          ]
+        },
+        "note": "Z3 non supera enum Python su predicato opaco; utile per tagli su m",
+        "time_s": 0.591,
+        "peak_mem_B": 5239
+      },
+      "automaton_reduced_states": null,
+      "correct_vs_expect_python": true,
+      "backends_agree_or_skip": true
+    },
+    {
+      "id": "dup_interleaved_unsat",
+      "expect": "UNSAT",
+      "python": {
+        "status": "UNSAT",
+        "engine": "python_bfs",
+        "cex": {
+          "forms": [
+            "piano",
+            "ascolta",
+            "piano"
+          ],
+          "reason": "exhausted_without_closure"
+        },
+        "time_s": 0.0005,
+        "peak_mem_B": 2704
+      },
+      "ortools": {
+        "status": "UNSAT",
+        "engine": "ortools_cpsat_wrapper+python_predicate",
+        "cpsat_status": 4,
+        "cex": {
+          "forms": [
+            "piano",
+            "ascolta",
+            "piano"
+          ]
+        },
+        "note": "Predicato closed_expand non encoding nativo; CP-SAT utile per vincoli m, non per closed grezzo",
+        "time_s": 0.0148,
+        "peak_mem_B": 7533
+      },
+      "z3": {
+        "status": "UNSAT",
+        "engine": "z3_auxiliary+python_enum",
+        "z3_check": "sat",
+        "closed_prefixes_n": 0,
+        "cex": {
+          "forms": [
+            "piano",
+            "ascolta",
+            "piano"
+          ]
+        },
+        "note": "Z3 non supera enum Python su predicato opaco; utile per tagli su m",
+        "time_s": 0.0007,
+        "peak_mem_B": 2016
+      },
+      "automaton_reduced_states": null,
+      "correct_vs_expect_python": true,
+      "backends_agree_or_skip": true
+    },
+    {
+      "id": "block_sat_n5",
+      "expect": "SAT",
+      "python": {
+        "status": "SAT",
+        "engine": "python_sat_multiset_L",
+        "time_s": 0.0003,
+        "peak_mem_B": 10704
+      },
+      "ortools": {
+        "status": "SAT",
+        "engine": "ortools_cpsat_wrapper+python_predicate",
+        "cpsat_status": 4,
+        "cex": null,
+        "note": "Predicato closed_expand non encoding nativo; CP-SAT utile per vincoli m, non per closed grezzo",
+        "time_s": 0.0229,
+        "peak_mem_B": 8312
+      },
+      "z3": {
+        "status": "SAT",
+        "engine": "z3_auxiliary+python_enum",
+        "z3_check": "sat",
+        "closed_prefixes_n": 108,
+        "cex": null,
+        "note": "Z3 non supera enum Python su predicato opaco; utile per tagli su m",
+        "time_s": 0.0262,
+        "peak_mem_B": 38569
+      },
+      "automaton_reduced_states": 33,
+      "correct_vs_expect_python": true,
+      "backends_agree_or_skip": true
+    }
+  ],
+  "decision": {
+    "python_reference": "KEEP — predicato opaque; source of truth",
+    "ortools": "USE for multiplicity cuts / inventory CEGIS encoding; NOT as native closed_expand replacement without table constraints",
+    "z3": "OPTIONAL for cut algebra; no win on opaque predicate enum",
+    "reduced_automaton": "USE for compression + BOOK search when alphabet small",
+    "install": "local venv only; versions pinned in requirements-solvers-027.txt"
+  },
+  "all_python_correct": true,
+  "EDITORIALLY_APPROVED": false
+}

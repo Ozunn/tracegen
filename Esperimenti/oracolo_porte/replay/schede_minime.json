@@ -1,0 +1,294 @@
+{
+  "license": "CC BY-NC 4.0",
+  "source": "T-PAS FBK, copia locale gia autorizzata il 2026-12-12",
+  "scope": "Solo i verbi citati dal controllo. Non e il database intero.",
+  "verbs": {
+    "rivelare": {
+      "found": true,
+      "patterns": [
+        {
+          "slots": [
+            {
+              "slot": "predic_compl",
+              "preps": [],
+              "types": [
+                "Anything"
+              ],
+              "optional": false
+            }
+          ],
+          "text": "[Anything1] rivelarsi [Anything2]"
+        },
+        {
+          "slots": [
+            {
+              "slot": "object",
+              "preps": [],
+              "types": [
+                "Anything"
+              ],
+              "optional": false
+            },
+            {
+              "slot": "clausals",
+              "preps": [],
+              "types": [
+                "Proposition"
+              ],
+              "optional": false
+            }
+          ],
+          "text": "[Anything1] rivelare [Anything2] | che [Proposition]"
+        },
+        {
+          "slots": [
+            {
+              "slot": "prep_compl",
+              "preps": [
+                "a"
+              ],
+              "types": [
+                "Human"
+              ],
+              "optional": true
+            },
+            {
+              "slot": "clausals",
+              "preps": [],
+              "types": [
+                "Proposition"
+              ],
+              "optional": false
+            }
+          ],
+          "text": "[Animate] | [Information] rivelare (a [Human]) che | di [Proposition]"
+        }
+      ]
+    },
+    "ritrovare": {
+      "found": true,
+      "patterns": [
+        {
+          "slots": [
+            {
+              "slot": "object",
+              "preps": [],
+              "types": [
+                "Artifact",
+                "Animate"
+              ],
+              "optional": false
+            }
+          ],
+          "text": "[Human] ritrovare [Artifact] | [Animate]"
+        },
+        {
+          "slots": [
+            {
+              "slot": "object",
+              "preps": [],
+              "types": [
+                "Inanimate"
+              ],
+              "optional": false
+            }
+          ],
+          "text": "[Human] ritrovare [Inanimate]"
+        },
+        {
+          "slots": [
+            {
+              "slot": "object",
+              "preps": [],
+              "types": [
+                "Artifact"
+              ],
+              "optional": false
+            }
+          ],
+          "text": "[Human] ritrovare [Artifact]"
+        },
+        {
+          "slots": [
+            {
+              "slot": "object",
+              "preps": [],
+              "types": [
+                "Human"
+              ],
+              "optional": false
+            }
+          ],
+          "text": "[Human1] ritrovare [Human2]"
+        }
+      ]
+    },
+    "mettere": {
+      "found": true,
+      "patterns": [
+        {
+          "slots": [
+            {
+              "slot": "object",
+              "preps": [],
+              "types": [
+                "Artifact"
+              ],
+              "optional": false
+            },
+            {
+              "slot": "prep_compl",
+              "preps": [
+                "in",
+                "in"
+              ],
+              "types": [
+                "Location",
+                "Container"
+              ],
+              "optional": false
+            }
+          ],
+          "text": "[Human] mettere [Artifact] in [Location] | in [Container]"
+        },
+        {
+          "slots": [
+            {
+              "slot": "object",
+              "preps": [],
+              "types": [
+                "Emotion"
+              ],
+              "optional": false
+            },
+            {
+              "slot": "prep_compl",
+              "preps": [
+                "a"
+              ],
+              "types": [
+                "Human"
+              ],
+              "optional": false
+            }
+          ],
+          "text": "[Anything] mettere [Emotion] a [Human]"
+        },
+        {
+          "slots": [
+            {
+              "slot": "clausals",
+              "preps": [],
+              "types": [
+                "Activity"
+              ],
+              "optional": false
+            }
+          ],
+          "text": "[Animate] mettersi a [Activity]"
+        },
+        {
+          "slots": [
+            {
+              "slot": "prep_compl",
+              "preps": [],
+              "types": [],
+              "optional": false
+            },
+            {
+              "slot": "object",
+              "preps": [],
+              "types": [
+                "Concept",
+                "Property",
+                "Eventuality"
+              ],
+              "optional": false
+            }
+          ],
+          "text": "[Human] | [Activity] | [Document] mettere in {luce} [Concept] | [Property] | [Eventuality]"
+        }
+      ]
+    },
+    "gettare": {
+      "found": true,
+      "patterns": [
+        {
+          "slots": [
+            {
+              "slot": "object",
+              "preps": [],
+              "types": [
+                "Human",
+                "Inanimate"
+              ],
+              "optional": false
+            }
+          ],
+          "text": "[Human1] gettare [Human2] | [Inanimate]"
+        },
+        {
+          "slots": [
+            {
+              "slot": "object",
+              "preps": [],
+              "types": [
+                "Artifact"
+              ],
+              "optional": false
+            }
+          ],
+          "text": "[Human] gettare (via) [Artifact {spazzatura}]"
+        },
+        {
+          "slots": [
+            {
+              "slot": "object",
+              "preps": [],
+              "types": [
+                "Sound"
+              ],
+              "optional": false
+            }
+          ],
+          "text": "[Animate] gettare [Sound {grido | urlo | fischio}]"
+        },
+        {
+          "slots": [
+            {
+              "slot": "prep_compl",
+              "preps": [
+                "su",
+                "contro",
+                "in",
+                "su",
+                "contro",
+                "su",
+                "contro",
+                "tra",
+                "in"
+              ],
+              "types": [
+                "Location",
+                "Human",
+                "Human Group"
+              ],
+              "optional": true
+            },
+            {
+              "slot": "prep_compl",
+              "preps": [
+                "da"
+              ],
+              "types": [
+                "Location"
+              ],
+              "optional": true
+            }
+          ],
+          "text": "[Human1] gettarsi (su|contro|in [Location1] | su|contro [Human2] | su|contro|tra|in [Human Group]) (da [Location2])"
+        }
+      ]
+    }
+  }
+}

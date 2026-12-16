@@ -1,0 +1,78 @@
+{
+  "source_sha256": "125fd5d2add65f25f39a6da7c379ac5191f81f833cd77ab83f0798f267caed67",
+  "seed": 20261214,
+  "D1": {
+    "valid_keys": 1000,
+    "unique_outputs": 1000,
+    "intruders": 0,
+    "missing": 0,
+    "types": {
+      "CONSIGLIO_DIRETTO": 200,
+      "RIFLESSIONE": 800
+    },
+    "chunk_entries": 2000,
+    "unique_chunks_A": 173,
+    "unique_chunks_B": 278
+  },
+  "D2_dictionary": {
+    "forms": 291,
+    "word_refs": 4000,
+    "index_rows": 1000
+  },
+  "D3_factorized": {
+    "keys": 1000,
+    "unique_outputs": 1000,
+    "intruders": 0,
+    "missing": 0,
+    "groups": 40,
+    "domain_word_refs": 480,
+    "dictionary_forms": 291,
+    "types": {
+      "CONSIGLIO_DIRETTO": 200,
+      "RIFLESSIONE": 800
+    }
+  },
+  "examples": [
+    {
+      "code": "074",
+      "id": "P001-0098",
+      "tipo": "RIFLESSIONE",
+      "text": "Ritorni ridisegnano prospettive.",
+      "a": "Ritorni",
+      "b": "ridisegnano prospettive.",
+      "a_code": "0074",
+      "b_code": "1074"
+    },
+    {
+      "code": "427",
+      "id": "P001-0575",
+      "tipo": "RIFLESSIONE",
+      "text": "Certi rimpianti nascondono fragilità.",
+      "a": "Certi rimpianti",
+      "b": "nascondono fragilità.",
+      "a_code": "0427",
+      "b_code": "1427"
+    },
+    {
+      "code": "742",
+      "id": "P001-0993",
+      "tipo": "CONSIGLIO_DIRETTO",
+      "text": "Concediti una parentesi per ascoltarti.",
+      "a": "Concediti una",
+      "b": "parentesi per ascoltarti.",
+      "a_code": "0742",
+      "b_code": "1742"
+    },
+    {
+      "code": "999",
+      "id": "P001-0095",
+      "tipo": "RIFLESSIONE",
+      "text": "Addii ridisegnano priorità.",
+      "a": "Addii",
+      "b": "ridisegnano priorità.",
+      "a_code": "0999",
+      "b_code": "1999"
+    }
+  ],
+  "status": "EXPERIMENTAL_CANDIDATES_ONLY"
+}

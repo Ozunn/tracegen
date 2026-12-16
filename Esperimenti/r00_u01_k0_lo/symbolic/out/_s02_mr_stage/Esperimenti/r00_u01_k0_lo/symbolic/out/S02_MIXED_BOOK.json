@@ -1,0 +1,414 @@
+{
+  "ok": true,
+  "pages_n": 24,
+  "families": [
+    "S0_SUPERVISOR_V2S_ADJFP",
+    "S02_ADV_VFUT_ADJ_N"
+  ],
+  "paths": {
+    "A": [
+      "square",
+      "triangle",
+      "rhombus",
+      "circle"
+    ],
+    "B": [
+      "square",
+      "rhombus",
+      "triangle",
+      "circle"
+    ]
+  },
+  "id_collisions": [],
+  "family_fail_traces": [],
+  "dead_ends": [],
+  "pages": [
+    {
+      "page_id": "pg_da3a4beb97c9",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "form": "meriti",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "path_label": "A_square_triangle_rhombus_circle",
+      "schema_name": "V.ind.pres.2s + ADV + ADJ.fp + NOUN.fp",
+      "miniature": "S0_SUPERVISOR_V2S_ADJFP:square",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_3a929360c787",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "form": "desideri",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "path_label": "A_square_triangle_rhombus_circle",
+      "schema_name": "V.ind.pres.2s + ADV + ADJ.fp + NOUN.fp",
+      "miniature": "S0_SUPERVISOR_V2S_ADJFP:square",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_712fcb668dbb",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "form": "cerchi",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "path_label": "A_square_triangle_rhombus_circle",
+      "schema_name": "V.ind.pres.2s + ADV + ADJ.fp + NOUN.fp",
+      "miniature": "S0_SUPERVISOR_V2S_ADJFP:square",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_37292ae0a1b3",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "form": "davvero",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "path_label": "A_square_triangle_rhombus_circle",
+      "schema_name": "V.ind.pres.2s + ADV + ADJ.fp + NOUN.fp",
+      "miniature": "S0_SUPERVISOR_V2S_ADJFP:triangle",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_498d17906da4",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "form": "ancora",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "path_label": "A_square_triangle_rhombus_circle",
+      "schema_name": "V.ind.pres.2s + ADV + ADJ.fp + NOUN.fp",
+      "miniature": "S0_SUPERVISOR_V2S_ADJFP:triangle",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_c2b64f571d79",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "form": "sempre",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "path_label": "A_square_triangle_rhombus_circle",
+      "schema_name": "V.ind.pres.2s + ADV + ADJ.fp + NOUN.fp",
+      "miniature": "S0_SUPERVISOR_V2S_ADJFP:triangle",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_a8d6e8317c92",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "form": "nuove",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "path_label": "A_square_triangle_rhombus_circle",
+      "schema_name": "V.ind.pres.2s + ADV + ADJ.fp + NOUN.fp",
+      "miniature": "S0_SUPERVISOR_V2S_ADJFP:rhombus",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_541ce672ff06",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "form": "diverse",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "path_label": "A_square_triangle_rhombus_circle",
+      "schema_name": "V.ind.pres.2s + ADV + ADJ.fp + NOUN.fp",
+      "miniature": "S0_SUPERVISOR_V2S_ADJFP:rhombus",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_65e8bc7028fd",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "form": "migliori",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "path_label": "A_square_triangle_rhombus_circle",
+      "schema_name": "V.ind.pres.2s + ADV + ADJ.fp + NOUN.fp",
+      "miniature": "S0_SUPERVISOR_V2S_ADJFP:rhombus",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_4ee31f63191b",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "form": "occasioni",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "path_label": "A_square_triangle_rhombus_circle",
+      "schema_name": "V.ind.pres.2s + ADV + ADJ.fp + NOUN.fp",
+      "miniature": "S0_SUPERVISOR_V2S_ADJFP:circle",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_91d7be651e95",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "form": "possibilità",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "path_label": "A_square_triangle_rhombus_circle",
+      "schema_name": "V.ind.pres.2s + ADV + ADJ.fp + NOUN.fp",
+      "miniature": "S0_SUPERVISOR_V2S_ADJFP:circle",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_9ee94c3d664f",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "form": "prospettive",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "path_label": "A_square_triangle_rhombus_circle",
+      "schema_name": "V.ind.pres.2s + ADV + ADJ.fp + NOUN.fp",
+      "miniature": "S0_SUPERVISOR_V2S_ADJFP:circle",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_1b087029f52e",
+      "family_id": "S02_ADV_VFUT_ADJ_N",
+      "symbol": "square",
+      "form": "domani",
+      "path": [
+        "square",
+        "rhombus",
+        "triangle",
+        "circle"
+      ],
+      "path_label": "B_square_rhombus_triangle_circle",
+      "schema_name": "ADV + V.ind.fut.2s + ADJ.fp + NOUN.fp",
+      "miniature": "S02_ADV_VFUT_ADJ_N:square",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_2811a9818bb0",
+      "family_id": "S02_ADV_VFUT_ADJ_N",
+      "symbol": "square",
+      "form": "presto",
+      "path": [
+        "square",
+        "rhombus",
+        "triangle",
+        "circle"
+      ],
+      "path_label": "B_square_rhombus_triangle_circle",
+      "schema_name": "ADV + V.ind.fut.2s + ADJ.fp + NOUN.fp",
+      "miniature": "S02_ADV_VFUT_ADJ_N:square",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_947464072bdf",
+      "family_id": "S02_ADV_VFUT_ADJ_N",
+      "symbol": "square",
+      "form": "oggi",
+      "path": [
+        "square",
+        "rhombus",
+        "triangle",
+        "circle"
+      ],
+      "path_label": "B_square_rhombus_triangle_circle",
+      "schema_name": "ADV + V.ind.fut.2s + ADJ.fp + NOUN.fp",
+      "miniature": "S02_ADV_VFUT_ADJ_N:square",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_6a92034a1809",
+      "family_id": "S02_ADV_VFUT_ADJ_N",
+      "symbol": "rhombus",
+      "form": "scoprirai",
+      "path": [
+        "square",
+        "rhombus",
+        "triangle",
+        "circle"
+      ],
+      "path_label": "B_square_rhombus_triangle_circle",
+      "schema_name": "ADV + V.ind.fut.2s + ADJ.fp + NOUN.fp",
+      "miniature": "S02_ADV_VFUT_ADJ_N:rhombus",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_efa1733d6bf9",
+      "family_id": "S02_ADV_VFUT_ADJ_N",
+      "symbol": "rhombus",
+      "form": "troverai",
+      "path": [
+        "square",
+        "rhombus",
+        "triangle",
+        "circle"
+      ],
+      "path_label": "B_square_rhombus_triangle_circle",
+      "schema_name": "ADV + V.ind.fut.2s + ADJ.fp + NOUN.fp",
+      "miniature": "S02_ADV_VFUT_ADJ_N:rhombus",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_d8010cef48de",
+      "family_id": "S02_ADV_VFUT_ADJ_N",
+      "symbol": "rhombus",
+      "form": "vedrai",
+      "path": [
+        "square",
+        "rhombus",
+        "triangle",
+        "circle"
+      ],
+      "path_label": "B_square_rhombus_triangle_circle",
+      "schema_name": "ADV + V.ind.fut.2s + ADJ.fp + NOUN.fp",
+      "miniature": "S02_ADV_VFUT_ADJ_N:rhombus",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_4615fbc12b2e",
+      "family_id": "S02_ADV_VFUT_ADJ_N",
+      "symbol": "triangle",
+      "form": "nuove",
+      "path": [
+        "square",
+        "rhombus",
+        "triangle",
+        "circle"
+      ],
+      "path_label": "B_square_rhombus_triangle_circle",
+      "schema_name": "ADV + V.ind.fut.2s + ADJ.fp + NOUN.fp",
+      "miniature": "S02_ADV_VFUT_ADJ_N:triangle",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_39cd74cc90b8",
+      "family_id": "S02_ADV_VFUT_ADJ_N",
+      "symbol": "triangle",
+      "form": "diverse",
+      "path": [
+        "square",
+        "rhombus",
+        "triangle",
+        "circle"
+      ],
+      "path_label": "B_square_rhombus_triangle_circle",
+      "schema_name": "ADV + V.ind.fut.2s + ADJ.fp + NOUN.fp",
+      "miniature": "S02_ADV_VFUT_ADJ_N:triangle",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_e36d6795af8e",
+      "family_id": "S02_ADV_VFUT_ADJ_N",
+      "symbol": "triangle",
+      "form": "migliori",
+      "path": [
+        "square",
+        "rhombus",
+        "triangle",
+        "circle"
+      ],
+      "path_label": "B_square_rhombus_triangle_circle",
+      "schema_name": "ADV + V.ind.fut.2s + ADJ.fp + NOUN.fp",
+      "miniature": "S02_ADV_VFUT_ADJ_N:triangle",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_4d4a3ed67d25",
+      "family_id": "S02_ADV_VFUT_ADJ_N",
+      "symbol": "circle",
+      "form": "occasioni",
+      "path": [
+        "square",
+        "rhombus",
+        "triangle",
+        "circle"
+      ],
+      "path_label": "B_square_rhombus_triangle_circle",
+      "schema_name": "ADV + V.ind.fut.2s + ADJ.fp + NOUN.fp",
+      "miniature": "S02_ADV_VFUT_ADJ_N:circle",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_20beb60eb0dc",
+      "family_id": "S02_ADV_VFUT_ADJ_N",
+      "symbol": "circle",
+      "form": "possibilità",
+      "path": [
+        "square",
+        "rhombus",
+        "triangle",
+        "circle"
+      ],
+      "path_label": "B_square_rhombus_triangle_circle",
+      "schema_name": "ADV + V.ind.fut.2s + ADJ.fp + NOUN.fp",
+      "miniature": "S02_ADV_VFUT_ADJ_N:circle",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_ddd7cff96388",
+      "family_id": "S02_ADV_VFUT_ADJ_N",
+      "symbol": "circle",
+      "form": "prospettive",
+      "path": [
+        "square",
+        "rhombus",
+        "triangle",
+        "circle"
+      ],
+      "path_label": "B_square_rhombus_triangle_circle",
+      "schema_name": "ADV + V.ind.fut.2s + ADJ.fp + NOUN.fp",
+      "miniature": "S02_ADV_VFUT_ADJ_N:circle",
+      "experimental": true
+    }
+  ],
+  "note": "pagine miste; scelta iniziale = square della famiglia; sequenza sulla pagina di partenza; nessun filtro lessicale",
+  "CERTIFIED": false,
+  "touches_current": false
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "TRACEGEN_D4_DIRECT_V1",
+  "status": "AI_PROPOSED_NOT_APPROVED",
+  "seed": 20261214,
+  "banks": [
+    {"role":"inizio", "reflection":[
+      "La libertà si coltiva così:", "La maturità è anche questo:", "Anche questo è coraggio:", "La saggezza ha gesti discreti:", "Il cambiamento ha molte vie:", "La cura comincia anche così:", "La lucidità si allena:", "L’equilibrio ha radici quotidiane:", "La gentilezza ha molte forme:", "La forza non sempre fa rumore:", "L’autonomia si costruisce anche così:", "La crescita non ha un’unica strada:", "La presenza ha piccoli rituali:", "L’esperienza si trasforma anche così:", "La comprensione passa anche da qui:", "La dignità ha gesti silenziosi:"
+    ], "advice":["Prova a", "Puoi scegliere di", "Concediti di", "Prenditi il tempo per"]},
+    {"role":"nucleo", "items":[
+      "riconoscere una paura", "rivedere una certezza", "ascoltare un’opinione diversa", "accettare un limite", "ammettere un errore", "esaminare una scelta", "custodire un ricordo", "valorizzare un piccolo progresso", "riconoscere un bisogno", "considerare un’alternativa", "rispettare una differenza", "accogliere una domanda", "osservare le proprie abitudini", "comprendere un disaccordo", "riconoscere un cambiamento", "dare spazio alla curiosità", "riscoprire un interesse", "apprezzare una pausa", "riconoscere la propria fragilità", "rileggere un’esperienza", "cercare un confronto", "esprimere un’incertezza", "immaginare una possibilità", "riconoscere una risorsa", "distinguere desideri e necessità"
+    ]},
+    {"role":"conclusione", "items":[
+      "senza pretendere risposte immediate.", "senza cercare una certezza assoluta.", "senza trasformare il dubbio in colpa.", "senza confondere la fretta con l’urgenza.", "senza rincorrere l’approvazione altrui.", "senza negare ciò che è stato.", "senza perdere rispetto per sé e per gli altri.", "senza esigere la perfezione.", "senza forzare il ritmo delle cose.", "senza sminuire il cammino percorso.", "senza scambiare il disagio per un fallimento.", "senza imporre conclusioni agli altri.", "senza dimenticare la complessità delle cose.", "senza misurare tutto in risultati.", "senza rinunciare alla possibilità di cambiare.", "anche quando il futuro appare incerto.", "anche quando le risposte tardano.", "anche quando il passato pesa sul presente.", "anche quando le aspettative cambiano.", "anche quando il percorso sembra lento.", "anche quando prevale la stanchezza.", "anche quando manca un consenso unanime.", "anche quando le emozioni sono contrastanti.", "anche quando la strada non è evidente.", "anche quando il risultato resta incerto.", "anche quando il silenzio sembra più semplice.", "con il rispetto dovuto alle proprie possibilità.", "con la delicatezza riservata alle cose fragili.", "con attenzione alle conseguenze delle proprie azioni.", "con la disponibilità a imparare ancora."
+    ]}
+  ]
+}

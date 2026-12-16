@@ -1,0 +1,19 @@
+{
+  "pdf_pages": 100,
+  "pdf_hash": "54fd5e8ede984085ae61db2d1822c34dc662d66e773828e0ec246ebc1f29721a",
+  "fragments": 25,
+  "number_links_destination_page_and_label": 25,
+  "header_links": 72,
+  "tuples": 20,
+  "matching_snapshot_judgments": true,
+  "originals_recovered": 10,
+  "formal_counts_reported": {
+    "FORMAL_PASS": 8,
+    "FORMAL_FAIL": 4,
+    "FORMAL_UNKNOWN": 8
+  },
+  "populated_text_pages": 15,
+  "printed_words_whitespace": 95,
+  "max_words_per_text_page": 13,
+  "scope": "independent extraction and link page checks; not renderer or LMP replay"
+}

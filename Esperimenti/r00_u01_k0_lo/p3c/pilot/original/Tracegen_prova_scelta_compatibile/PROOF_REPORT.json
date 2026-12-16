@@ -1,0 +1,53 @@
+{
+  "50": {
+    "pages": 50,
+    "occurrences": 500,
+    "distinct_forms": 32,
+    "repeated_occurrences_beyond_first": 468,
+    "unique_pages": 50,
+    "within_page_duplicates": 0,
+    "live_prefix_page_checks": 6750,
+    "reachable_surfaces": 390,
+    "compatible_policy_max_words": 4,
+    "P3_all_words": "FALSE",
+    "P3_counterexample": [
+      "puoi",
+      "potresti"
+    ],
+    "editorial_status": "PENDING"
+  },
+  "100": {
+    "pages": 100,
+    "occurrences": 1000,
+    "distinct_forms": 32,
+    "repeated_occurrences_beyond_first": 968,
+    "unique_pages": 100,
+    "within_page_duplicates": 0,
+    "live_prefix_page_checks": 13500,
+    "reachable_surfaces": 390,
+    "compatible_policy_max_words": 4,
+    "P3_all_words": "FALSE",
+    "P3_counterexample": [
+      "puoi",
+      "potresti"
+    ],
+    "editorial_status": "PENDING"
+  },
+  "200": {
+    "pages": 200,
+    "occurrences": 2000,
+    "distinct_forms": 32,
+    "repeated_occurrences_beyond_first": 1968,
+    "unique_pages": 200,
+    "within_page_duplicates": 0,
+    "live_prefix_page_checks": 27000,
+    "reachable_surfaces": 390,
+    "compatible_policy_max_words": 4,
+    "P3_all_words": "FALSE",
+    "P3_counterexample": [
+      "puoi",
+      "potresti"
+    ],
+    "editorial_status": "PENDING"
+  }
+}

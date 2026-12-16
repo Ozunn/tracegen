@@ -1,0 +1,450 @@
+{
+  "snapshot_id": "snap_20261211_220939_940dc0",
+  "created": 1797023379.1081765,
+  "experimental": true,
+  "kind": "editorial_mix",
+  "seed": 36,
+  "mix": {
+    "n_pages": 16,
+    "density": 4,
+    "verb_bias": 33,
+    "adv_bias": 17,
+    "adj_bias": 17,
+    "noun_bias": 33,
+    "family_balance": 100,
+    "locks": {},
+    "words_per_page": 4,
+    "max_occ": 5,
+    "kdp_preset": "kdp_a5"
+  },
+  "lexica": {
+    "A": {
+      "square": [
+        "apri",
+        "custodisci",
+        "mandi",
+        "puoi",
+        "segui",
+        "trovi"
+      ],
+      "triangle": [
+        "allora",
+        "anche",
+        "così",
+        "dentro",
+        "dunque",
+        "fuori",
+        "intorno",
+        "lì",
+        "non",
+        "più",
+        "qui",
+        "sempre"
+      ],
+      "rhombus": [
+        "altre",
+        "antiche",
+        "certe",
+        "chiare",
+        "diverse",
+        "inedite",
+        "lontane",
+        "mentali",
+        "nitide",
+        "ogni",
+        "segrete"
+      ],
+      "circle": [
+        "attività",
+        "comunità",
+        "felicità",
+        "memorie",
+        "ossa",
+        "parole",
+        "quattro",
+        "radici",
+        "sensazioni",
+        "soglie",
+        "tracce"
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_id": "pg_A_square_0_0",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "apri",
+        "custodisci",
+        "mandi",
+        "puoi"
+      ],
+      "set_index": 0,
+      "occurrence_id": "occ_A_square_0",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_0_1",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "allora",
+        "anche",
+        "così",
+        "dentro"
+      ],
+      "set_index": 0,
+      "occurrence_id": "occ_A_triangle_0",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_0_2",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "altre",
+        "antiche",
+        "certe",
+        "chiare"
+      ],
+      "set_index": 0,
+      "occurrence_id": "occ_A_rhombus_0",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_0_3",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "attività",
+        "comunità",
+        "felicità",
+        "memorie"
+      ],
+      "set_index": 0,
+      "occurrence_id": "occ_A_circle_0",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_1_4",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "segui",
+        "trovi",
+        "apri",
+        "custodisci"
+      ],
+      "set_index": 1,
+      "occurrence_id": "occ_A_square_1",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_1_5",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "dunque",
+        "fuori",
+        "intorno",
+        "lì"
+      ],
+      "set_index": 1,
+      "occurrence_id": "occ_A_triangle_1",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_1_6",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "diverse",
+        "inedite",
+        "lontane",
+        "mentali"
+      ],
+      "set_index": 1,
+      "occurrence_id": "occ_A_rhombus_1",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_1_7",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "ossa",
+        "parole",
+        "quattro",
+        "radici"
+      ],
+      "set_index": 1,
+      "occurrence_id": "occ_A_circle_1",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_2_8",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "mandi",
+        "puoi",
+        "segui",
+        "trovi"
+      ],
+      "set_index": 2,
+      "occurrence_id": "occ_A_square_2",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_2_9",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "non",
+        "più",
+        "qui",
+        "sempre"
+      ],
+      "set_index": 2,
+      "occurrence_id": "occ_A_triangle_2",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_2_10",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "nitide",
+        "ogni",
+        "segrete",
+        "altre"
+      ],
+      "set_index": 2,
+      "occurrence_id": "occ_A_rhombus_2",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_2_11",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "sensazioni",
+        "soglie",
+        "tracce",
+        "attività"
+      ],
+      "set_index": 2,
+      "occurrence_id": "occ_A_circle_2",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_3_12",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "apri",
+        "custodisci",
+        "mandi",
+        "segui"
+      ],
+      "set_index": 3,
+      "occurrence_id": "occ_A_square_3",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_3_13",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "allora",
+        "anche",
+        "così",
+        "dunque"
+      ],
+      "set_index": 3,
+      "occurrence_id": "occ_A_triangle_3",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_3_14",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "antiche",
+        "certe",
+        "chiare",
+        "diverse"
+      ],
+      "set_index": 3,
+      "occurrence_id": "occ_A_rhombus_3",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_3_15",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "comunità",
+        "felicità",
+        "memorie",
+        "ossa"
+      ],
+      "set_index": 3,
+      "occurrence_id": "occ_A_circle_3",
+      "experimental": true
+    }
+  ],
+  "pages_n": 16,
+  "checks": [
+    {
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "theoretical": 8712,
+      "checked": 81,
+      "coverage": "sampled",
+      "pass_machine": 81,
+      "fail": 0,
+      "other": 0,
+      "fail_samples": [],
+      "status": "PARTIAL",
+      "integral": false,
+      "note": "campione: non equivale a PASS integrale"
+    }
+  ],
+  "book_valid": false,
+  "status": "PARTIAL",
+  "feasibility": {
+    "ok": true,
+    "possible": true,
+    "plan": {
+      "possible": true,
+      "family_pages": {
+        "A": 16,
+        "B": 0
+      },
+      "sets_a": 4,
+      "sets_b": 0,
+      "balance": 100
+    },
+    "note": "POS=preferenza editoriale; simboli da famiglia; no ripetizioni",
+    "pools": {
+      "VERB": 66,
+      "ADV": 12,
+      "ADJ": 26,
+      "NOUN": 44
+    },
+    "n_pages": 16,
+    "density_requested": 4,
+    "family_balance": 100,
+    "density": 4,
+    "density_effective_target": 4,
+    "max_occ": 5,
+    "typographic_capacity_est": 1139,
+    "density_soft_warn": false
+  },
+  "blacklist_conflict": {
+    "ok": true,
+    "conflict": false,
+    "hits": [],
+    "n_hits": 0,
+    "message": "Nessun conflitto blacklist."
+  },
+  "touches_current": false,
+  "CERTIFIED": false
+}

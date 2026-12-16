@@ -16,7 +16,10 @@ ApplicationWindow {
     font.family: Theme.uiFont
     font.pixelSize: 13
 
-    property int station: 0
+    // Radice hang avvio: NON partire da 0 e poi leggere prefs.
+    // Bridge ha gia' la stazione da ui_prefs; se StackLayout apre Vocabolario
+    // per un attimo, Morph+165k blacklist congelano la GUI (~1.5s+).
+    property int station: (bridge && bridge.station !== undefined) ? bridge.station : 0
     property bool settingsOpen: false
     property var api: bridge
     readonly property var stationNames: [
@@ -31,14 +34,6 @@ ApplicationWindow {
 
     function openSettings() { win.settingsOpen = true }
     function closeSettings() { win.settingsOpen = false }
-
-    Component.onCompleted: {
-        if (!win.api) return
-        try {
-            var prefs = JSON.parse(win.api.getUiPrefs()).ui_prefs || {}
-            if (prefs.station !== undefined) win.station = prefs.station
-        } catch (e) {}
-    }
 
     Shortcut {
         sequences: ["Esc"]
@@ -155,6 +150,8 @@ ApplicationWindow {
         function onNavigateTo(i, phraseId) {
             win.settingsOpen = false
             win.station = i
+            if (win.api)
+                win.api.setStation(i)
         }
     }
 }

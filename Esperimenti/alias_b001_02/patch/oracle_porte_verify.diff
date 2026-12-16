@@ -1,0 +1,73 @@
+--- a/studio/services/oracle_porte_verify.py
++++ b/studio/services/oracle_porte_verify.py
+@@ -190,14 +190,8 @@
+ 
+ 
+ def _slot_fits(slot: dict[str, Any], text: str) -> bool:
+-    tokens = _tokens(text)
+-    if slot["slot"] == "prep_compl":
+-        return bool(tokens) and tokens[0] in set(slot["preps"])
+-    if slot["slot"] == "clausals":
+-        return _infinitive(text) or _clean(text).casefold().startswith("che ")
+-    if slot["slot"] == "predic_compl":
+-        return bool(tokens) and tokens[0] not in _ART_SG and tokens[0] not in _ART_PL
+-    return bool(tokens) and not _infinitive(text)
++    from studio.services.porte_argument_shape import slot_fits
++    return slot_fits(slot, _tokens(text), _morph, _flex)
+ 
+ 
+ def _reflexive(pattern: str, lemma: str) -> bool:
+@@ -206,37 +200,8 @@
+ 
+ 
+ def _government(lemma: str, complement: str, surface: str) -> dict[str, Any]:
+-    card = Cards.verb_card(lemma)
+-    if not card["found"]:
+-        return {"state": "UNKNOWN", "patterns": 0, "types": []}
+-    fits = []
+-    preps: set[str] = set()
+-    only_clause = True
+-    for pattern in card["patterns"]:
+-        if _reflexive(pattern["text"], lemma) and not surface.endswith("si"):
+-            continue
+-        slots = [slot for slot in pattern["slots"] if not slot["optional"]]
+-        if not slots:
+-            slots = list(pattern["slots"])
+-        if any(slot["slot"] != "clausals" for slot in slots):
+-            only_clause = False
+-        for slot in slots:
+-            preps.update(slot["preps"])
+-        if slots and any(_slot_fits(slot, complement) for slot in slots):
+-            fits.append(pattern)
+-    if fits:
+-        types: list[str] = []
+-        for pattern in fits:
+-            for slot in pattern["slots"]:
+-                if _slot_fits(slot, complement):
+-                    types.extend(slot["types"])
+-        return {"state": "PASS", "patterns": len(card["patterns"]), "types": types}
+-    tokens = _tokens(complement)
+-    if preps and (not tokens or tokens[0] not in preps) and not _infinitive(complement):
+-        return {"state": "PREP", "patterns": len(card["patterns"]), "types": []}
+-    if only_clause:
+-        return {"state": "CLAUSE", "patterns": len(card["patterns"]), "types": []}
+-    return {"state": "NONE", "patterns": len(card["patterns"]), "types": []}
++    from studio.services.porte_argument_shape import government
++    return government(Cards.verb_card(lemma), _tokens(complement), surface, lemma, _morph, _flex, _reflexive)
+ 
+ 
+ def _semantic(complement: str, types: list[str]) -> str:
+@@ -316,10 +281,10 @@
+             complement = " ".join(rest)
+         governed = _government(verb["lemma"], complement, verb["token"])
+         cards["patterns"] = int(governed["patterns"])
+-        if not _tokens(complement) and governed["state"] != "PASS":
++        if governed["state"] == "UNKNOWN":
++            unknown.append("scheda_o_reggenza")
++        elif not _tokens(complement) and governed["state"] != "PASS":
+             reasons.append("incompleto" if governed["state"] == "CLAUSE" else "oggetto")
+-        elif governed["state"] == "UNKNOWN":
+-            unknown.append("scheda")
+         elif governed["state"] == "PREP":
+             reasons.append("reggenza")
+         elif governed["state"] == "CLAUSE":

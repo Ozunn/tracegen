@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "reasons": [],
+  "sizes": [
+    42,
+    18,
+    29
+  ],
+  "product": 21924,
+  "distinct_texts": 21924,
+  "distinct_equals_product": true,
+  "formal": {
+    "FORMAL_PASS": 21924,
+    "FORMAL_FAIL": 0,
+    "FORMAL_UNKNOWN": 0
+  },
+  "semantic": {
+    "SEMANTIC_PASS": 0,
+    "SEMANTIC_FAIL": 0,
+    "SEMANTIC_UNKNOWN": 21924
+  },
+  "admitted": 21924,
+  "snapshot_sha256": "9b6097415fbbe79d88643771462cb256885a80725f03b4b3f251b401e606b180",
+  "judgment_sha256": "d73099b2323345b57d96272b18d2b0ed9c262296ab2a43f592f4fadbbc773b59",
+  "counterexamples": [
+    {
+      "text": "Un dubbio sincero Il volto le nostre priorità.",
+      "formal": "FORMAL_FAIL",
+      "admitted": false
+    },
+    {
+      "text": "Un dubbio sincero Il ricordo le nostre priorità.",
+      "formal": "FORMAL_FAIL",
+      "admitted": false
+    },
+    {
+      "text": "può gradualmente mettere in risalto Il volto a volte può affinarsi.",
+      "formal": "FORMAL_FAIL",
+      "admitted": false
+    },
+    {
+      "text": "Un dubbio sincero può mettere in discussione a volte può affinarsi.",
+      "formal": "FORMAL_FAIL",
+      "admitted": false
+    },
+    {
+      "text": "Un dubbio sincero un aspetto del carattere. le nostre priorità.",
+      "formal": "FORMAL_FAIL",
+      "admitted": false
+    }
+  ],
+  "morph": {
+    "forms": 108,
+    "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\oracolo_porte\\serbatoio\\morfologia_revf.json"
+  },
+  "diversity": {
+    "words": 205,
+    "distinct_forms": 109,
+    "triangles_with_a_volte": 10,
+    "triangles": 18,
+    "target_300_words": false,
+    "target_300_forms": false
+  },
+  "missing_cards": [
+    "abbozzare",
+    "adombrare",
+    "affiorare",
+    "contraddistinguere",
+    "custodire",
+    "delineare",
+    "dischiudere",
+    "disvelare",
+    "documentare",
+    "illuminare",
+    "racchiudere",
+    "testimoniare",
+    "tratteggiare"
+  ],
+  "approved": false,
+  "philosophy_certified": false,
+  "pdf_extracted": false
+}

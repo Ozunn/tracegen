@@ -1,0 +1,75 @@
+{
+  "CLAIM": "LINGUISTIC_EXPANSION_RESEARCH_024",
+  "R00": "PARTIAL",
+  "U01": "PARTIAL",
+  "LOCK": false,
+  "K0": "CERTIFICATE_PROPOSED",
+  "EXE_READY": false,
+  "ok": true,
+  "steps": [
+    {
+      "cmd": [
+        "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\.venv_tracegen\\Scripts\\python.exe",
+        "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\book_studio\\compile_studio_bundle.py"
+      ],
+      "rc": 0,
+      "tail": "{\n  \"configs\": 9,\n  \"ids\": [\n    \"k0_s08\",\n    \"architecture/diverse_books/diverse_mono_4\",\n    \"architecture/diverse_books/diverse_mono_8\",\n    \"architecture/diverse_books/diverse_mono_16\",\n    \"architecture/diverse_books/diverse_mono_26\",\n    \"architecture/diverse_books/diverse_mixed_4_d3\",\n    \"architecture/diverse_books/diverse_mixed_8_d2\",\n    \"architecture/book_p1_100\",\n    \"architecture/book_p1_200\"\n  ]\n}\n"
+    },
+    {
+      "cmd": [
+        "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\.venv_tracegen\\Scripts\\python.exe",
+        "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\app\\tests\\test_engine_parity_024.py"
+      ],
+      "rc": 0,
+      "tail": "{\n  \"passed\": 19,\n  \"n\": 19\n}\n"
+    },
+    {
+      "cmd": [
+        "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\.venv_tracegen\\Scripts\\python.exe",
+        "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\lexobj\\integrate_lex_imp_024.py"
+      ],
+      "rc": 0,
+      "tail": "{\n  \"added\": {\n    \"forms\": 0,\n    \"readings\": 0,\n    \"lexemes\": 0,\n    \"senses\": 0,\n    \"frames\": 0,\n    \"evidence\": 0\n  },\n  \"k0_ok\": true,\n  \"lex_closed\": 552\n}\n"
+    },
+    {
+      "cmd": [
+        "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\.venv_tracegen\\Scripts\\python.exe",
+        "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\mcheck\\frozen_union_024.py"
+      ],
+      "rc": 0,
+      "tail": "{\n  \"gpt_match\": true,\n  \"union\": 576,\n  \"forms\": 14,\n  \"sat\": [\n    [\n      3,\n      560,\n      48,\n      true\n    ],\n    [\n      4,\n      2380,\n      24,\n      true\n    ],\n    [\n      5,\n      8568,\n      0,\n      true\n    ]\n  ]\n}\n"
+    },
+    {
+      "cmd": [
+        "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\.venv_tracegen\\Scripts\\python.exe",
+        "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\mcheck\\compat_graph_024.py"
+      ],
+      "rc": 0,
+      "tail": "{\n  \"gpt_match\": true,\n  \"pairs\": 91,\n  \"compat\": 44,\n  \"incompat\": 47,\n  \"self\": 0,\n  \"max_clique\": 4,\n  \"max_cliques_n\": 24,\n  \"N_le_4\": true\n}\n"
+    },
+    {
+      "cmd": [
+        "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\.venv_tracegen\\Scripts\\python.exe",
+        "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\mcheck\\linguistic_diagnosis_024.py"
+      ],
+      "rc": 0,
+      "tail": "{\n  \"conflicts\": 47,\n  \"top_families\": [\n    [\n      \"ADV|N_K0\",\n      10\n    ],\n    [\n      \"ADV|V1_K0\",\n      9\n    ],\n    [\n      \"IMP|V1_K0\",\n      8\n    ],\n    [\n      \"IMP|N_K0\",\n      7\n    ],\n    [\n      \"IMP|IMP\",\n      6\n    ]\n  ]\n}\n"
+    },
+    {
+      "cmd": [
+        "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\.venv_tracegen\\Scripts\\python.exe",
+        "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\mcheck\\capacity_probe_024.py"
+      ],
+      "rc": 0,
+      "tail": "{\n  \"N5_SAT\": 0,\n  \"max_clique\": 4,\n  \"beyond_N4\": false,\n  \"lexdb_closed\": 552\n}\n"
+    },
+    {
+      "cmd": [
+        "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\.venv_tracegen\\Scripts\\python.exe",
+        "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\catalog\\expand_thoughts_024.py"
+      ],
+      "rc": 0,
+      "tail": "{\n  \"concepts\": 25,\n  \"formulations\": 30,\n  \"AUTH03_validated\": false,\n  \"summary\": {\n    \"ORIGINAL\": 15,\n    \"SOURCE_DERIVED\": 10,\n    \"MODEL_VALIDATED_concepts\": 5,\n    \"G0_G3_FORMALLY_VALIDATED_concepts\": 1,\n    \"BOOK_REACHABLE_concepts\": 5,\n    \"EDITORIALLY_APPROVED\": 0,\n    \"AUTH03_not_validated\": true\n  }\n}\n{\n  \"added_authorial\": 0,\n  \"authorial_total\": 10,\n  \"build_rc\": 0,\n  \"note\": \"esempi prompt non inseriti come whitelist di superfici\"\n}\n"
+    }
+  ]
+}

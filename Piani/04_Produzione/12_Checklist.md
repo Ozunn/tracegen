@@ -16,13 +16,17 @@
   - [x] **D01-E** Italian-only spike + ingestione (storico; pipeline traduzione poi abbandonata)
   - [x] **D01-F** consolidamento Italian-only + fonti IT (Must review D01-F; preflight correttivo assorbito in D02)
   - [ ] **D02** GF RGL + G1 (Must review D02; supervisione: PARTIAL; G1 blacklist INVALIDATED)
-  - [ ] **D02-B** G1 rigoroso + Feature Grammar + paradigmi + generalizzazione (Must review D02-B; attende supervisione; NON auto-approvato)
-  - [ ] D03 Semantica simbolica e concetti
-  - [ ] D04 Automi dei prefissi e verifica universale
-  - [ ] D05 Sintesi combinatoria e micro-libro
+  - [ ] **D02-B** G1 rigoroso (supervisione: progressi + limiti; INVALIDATED punti B–L)
+  - [ ] **D02-C** CNL espressivo + articoli + copertura input + GF reale + letterario (Must review D02-C; attende supervisione; NON auto-approvato)
+  - [ ] **U01** Micro-universo 001 verticale (PARTIAL; Must review U01; NON LOCKED)
+  - [ ] **K0/LO** LO concluso; K0 CERTIFICATE_PROPOSED; Book Studio ricerca 022 (NON LOCKED; EDITORIAL PENDING; attende supervisione GPT)
+  - [ ] D03 Semantica (filone negli universi; non fase chiusa)
+  - [ ] D04 Verifica matematica (filone negli universi; non fase chiusa)
+  - [ ] D05 Sintesi combinatoria (filone negli universi; non fase chiusa)
   - [ ] D06 Conclusioni e contratto R00
   - [ ] GO chiusura R00 (attende supervisione)
 - [ ] R01: biblioteca autorizzata massiva, lessico, concetti, benchmark, licenze e snapshot.
 - [ ] R02–R10: invariati rispetto alla roadmap.
 
-Non segnare R00 completata senza GO. Must review: un solo ZIP recente. D02 non auto-approvata.
+Non segnare R00 completata senza GO. Must review: un solo ZIP recente. U01 non LOCKED. D02 non auto-approvata.
+

@@ -1,0 +1,414 @@
+{
+  "method": "NetworkX_max_clique + SAT_filter + Pareto_hub",
+  "max_clique": 11,
+  "self_compatible": [
+    "lento",
+    "ora",
+    "piano"
+  ],
+  "sat_blocks_ranked_n": 192,
+  "pareto_front_n": 1,
+  "pareto_front": [
+    {
+      "block": [
+        "ancora",
+        "cambia",
+        "forse",
+        "ora",
+        "piano",
+        "qui",
+        "sempre"
+      ],
+      "N": 7,
+      "mean_degree_in_block": 6.0,
+      "role_diversity": 8,
+      "self_compatible_in_block": 2,
+      "depth_proxy": 1,
+      "pareto_key": [
+        7,
+        1,
+        8,
+        2,
+        6.0
+      ]
+    }
+  ],
+  "top10": [
+    {
+      "block": [
+        "ancora",
+        "cambia",
+        "forse",
+        "ora",
+        "piano",
+        "qui",
+        "sempre"
+      ],
+      "N": 7,
+      "mean_degree_in_block": 6.0,
+      "role_diversity": 8,
+      "self_compatible_in_block": 2,
+      "depth_proxy": 1,
+      "pareto_key": [
+        7,
+        1,
+        8,
+        2,
+        6.0
+      ]
+    },
+    {
+      "block": [
+        "ancora",
+        "cambia",
+        "dentro",
+        "forse",
+        "lento",
+        "oggi",
+        "sempre"
+      ],
+      "N": 7,
+      "mean_degree_in_block": 6.0,
+      "role_diversity": 8,
+      "self_compatible_in_block": 1,
+      "depth_proxy": 1,
+      "pareto_key": [
+        7,
+        1,
+        8,
+        1,
+        6.0
+      ]
+    },
+    {
+      "block": [
+        "ancora",
+        "ascolta",
+        "forse",
+        "ora",
+        "piano",
+        "qui",
+        "sempre"
+      ],
+      "N": 7,
+      "mean_degree_in_block": 6.0,
+      "role_diversity": 7,
+      "self_compatible_in_block": 2,
+      "depth_proxy": 1,
+      "pareto_key": [
+        7,
+        1,
+        7,
+        2,
+        6.0
+      ]
+    },
+    {
+      "block": [
+        "ancora",
+        "forse",
+        "ora",
+        "osserva",
+        "piano",
+        "qui",
+        "sempre"
+      ],
+      "N": 7,
+      "mean_degree_in_block": 6.0,
+      "role_diversity": 7,
+      "self_compatible_in_block": 2,
+      "depth_proxy": 1,
+      "pareto_key": [
+        7,
+        1,
+        7,
+        2,
+        6.0
+      ]
+    },
+    {
+      "block": [
+        "ancora",
+        "forse",
+        "ora",
+        "piano",
+        "qui",
+        "respira",
+        "sempre"
+      ],
+      "N": 7,
+      "mean_degree_in_block": 6.0,
+      "role_diversity": 7,
+      "self_compatible_in_block": 2,
+      "depth_proxy": 1,
+      "pareto_key": [
+        7,
+        1,
+        7,
+        2,
+        6.0
+      ]
+    },
+    {
+      "block": [
+        "ancora",
+        "ascolta",
+        "dentro",
+        "forse",
+        "lento",
+        "oggi",
+        "sempre"
+      ],
+      "N": 7,
+      "mean_degree_in_block": 6.0,
+      "role_diversity": 7,
+      "self_compatible_in_block": 1,
+      "depth_proxy": 1,
+      "pareto_key": [
+        7,
+        1,
+        7,
+        1,
+        6.0
+      ]
+    },
+    {
+      "block": [
+        "ancora",
+        "dentro",
+        "forse",
+        "lento",
+        "oggi",
+        "osserva",
+        "sempre"
+      ],
+      "N": 7,
+      "mean_degree_in_block": 6.0,
+      "role_diversity": 7,
+      "self_compatible_in_block": 1,
+      "depth_proxy": 1,
+      "pareto_key": [
+        7,
+        1,
+        7,
+        1,
+        6.0
+      ]
+    },
+    {
+      "block": [
+        "ancora",
+        "dentro",
+        "forse",
+        "lento",
+        "oggi",
+        "respira",
+        "sempre"
+      ],
+      "N": 7,
+      "mean_degree_in_block": 6.0,
+      "role_diversity": 7,
+      "self_compatible_in_block": 1,
+      "depth_proxy": 1,
+      "pareto_key": [
+        7,
+        1,
+        7,
+        1,
+        6.0
+      ]
+    },
+    {
+      "block": [
+        "ancora",
+        "cambia",
+        "forse",
+        "ora",
+        "piano",
+        "qui"
+      ],
+      "N": 6,
+      "mean_degree_in_block": 5.0,
+      "role_diversity": 7,
+      "self_compatible_in_block": 2,
+      "depth_proxy": 1,
+      "pareto_key": [
+        6,
+        1,
+        7,
+        2,
+        5.0
+      ]
+    },
+    {
+      "block": [
+        "ancora",
+        "cambia",
+        "forse",
+        "ora",
+        "piano",
+        "sempre"
+      ],
+      "N": 6,
+      "mean_degree_in_block": 5.0,
+      "role_diversity": 7,
+      "self_compatible_in_block": 2,
+      "depth_proxy": 1,
+      "pareto_key": [
+        6,
+        1,
+        7,
+        2,
+        5.0
+      ]
+    }
+  ],
+  "features_sample": [
+    {
+      "form": "ancora",
+      "roles": [
+        "ADV_ASPECT"
+      ],
+      "is_imp": false,
+      "is_adv": true,
+      "is_n": false,
+      "is_mod": false,
+      "sense": "STILL",
+      "register": null
+    },
+    {
+      "form": "ascolta",
+      "roles": [
+        "IMP"
+      ],
+      "is_imp": true,
+      "is_adv": false,
+      "is_n": false,
+      "is_mod": false,
+      "sense": "LISTEN",
+      "register": "contemplative_invite"
+    },
+    {
+      "form": "ascoltare",
+      "roles": [
+        "INF"
+      ],
+      "is_imp": false,
+      "is_adv": false,
+      "is_n": false,
+      "is_mod": false,
+      "sense": "LISTEN_INF",
+      "register": null
+    },
+    {
+      "form": "cambia",
+      "roles": [
+        "IMP",
+        "V1"
+      ],
+      "is_imp": true,
+      "is_adv": false,
+      "is_n": false,
+      "is_mod": false,
+      "sense": "CHANGE",
+      "register": "contemplative"
+    },
+    {
+      "form": "cambiare",
+      "roles": [
+        "INF"
+      ],
+      "is_imp": false,
+      "is_adv": false,
+      "is_n": false,
+      "is_mod": false,
+      "sense": "CHANGE_INF",
+      "register": null
+    },
+    {
+      "form": "dentro",
+      "roles": [
+        "ADV_LOC"
+      ],
+      "is_imp": false,
+      "is_adv": true,
+      "is_n": false,
+      "is_mod": false,
+      "sense": "INSIDE",
+      "register": null
+    },
+    {
+      "form": "dura",
+      "roles": [
+        "V1"
+      ],
+      "is_imp": false,
+      "is_adv": false,
+      "is_n": false,
+      "is_mod": false,
+      "sense": "LAST",
+      "register": null
+    },
+    {
+      "form": "forse",
+      "roles": [
+        "ADV_EPI"
+      ],
+      "is_imp": false,
+      "is_adv": true,
+      "is_n": false,
+      "is_mod": false,
+      "sense": "MAYBE",
+      "register": "epistemic_plain"
+    },
+    {
+      "form": "giudizio",
+      "roles": [
+        "N_ABS"
+      ],
+      "is_imp": false,
+      "is_adv": false,
+      "is_n": true,
+      "is_mod": false,
+      "sense": "JUDGMENT",
+      "register": null
+    },
+    {
+      "form": "lento",
+      "roles": [
+        "ADV_MANNER"
+      ],
+      "is_imp": false,
+      "is_adv": true,
+      "is_n": false,
+      "is_mod": false,
+      "sense": "SLOWLY",
+      "register": null
+    },
+    {
+      "form": "nasce",
+      "roles": [
+        "V1"
+      ],
+      "is_imp": false,
+      "is_adv": false,
+      "is_n": false,
+      "is_mod": false,
+      "sense": "ARISE",
+      "register": null
+    },
+    {
+      "form": "oggi",
+      "roles": [
+        "ADV_DAY"
+      ],
+      "is_imp": false,
+      "is_adv": true,
+      "is_n": false,
+      "is_mod": false,
+      "sense": "TODAY",
+      "register": null
+    }
+  ],
+  "EDITORIALLY_APPROVED": false
+}

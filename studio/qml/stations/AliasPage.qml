@@ -15,6 +15,8 @@ Item {
     property string draftInfo: ""
     property string previewBody: "Seleziona una riga"
     property string cascadeMsg: ""
+    property bool bootLoaded: false
+    property var cross: ({})
 
     function persist() {
         if (!bridge) return
@@ -212,6 +214,15 @@ Item {
             font.pixelSize: 12
         }
         Text {
+            Layout.fillWidth: true
+            wrapMode: Text.WordWrap
+            color: Theme.warn
+            font.pixelSize: 13
+            text: cross.crossed
+                  ? ("I semi non sono alias. Non è ammesso: " + cross.crossed)
+                  : ""
+        }
+        Text {
             visible: page.draftInfo.length > 0
             text: page.draftInfo
             color: Theme.warn
@@ -313,9 +324,29 @@ Item {
         }
     }
 
+    readonly property int stationIndex: 2
+
+    function isStationCurrent() {
+        return !!(bridge && bridge.station === page.stationIndex)
+    }
+
+    function ensureBootLoaded() {
+        if (page.bootLoaded || !isStationCurrent())
+            return
+        page.bootLoaded = true
+        refresh()
+    }
+
     Connections {
         target: bridge
-        function onDataChanged() { if (visible) refresh() }
+        function onDataChanged() {
+            if (isStationCurrent())
+                refresh()
+        }
+        function onStationChanged() {
+            if (isStationCurrent())
+                Qt.callLater(ensureBootLoaded)
+        }
         function onNavigateTo(i, phraseId) {
             if (i !== 2) return
             refresh()
@@ -324,13 +355,15 @@ Item {
             }
         }
     }
+
     Component.onCompleted: {
         if (bridge) {
             try {
                 var prefs = (JSON.parse(bridge.getUiPrefs()).ui_prefs || {}).alias || {}
                 if (prefs.search) search.text = prefs.search
             } catch (e) {}
+            cross = JSON.parse(bridge.pipelineOp("oracle_24_cross", "{}"))
         }
-        Qt.callLater(refresh)
+        Qt.callLater(ensureBootLoaded)
     }
 }

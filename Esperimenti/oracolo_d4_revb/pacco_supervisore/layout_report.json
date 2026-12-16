@@ -1,0 +1,20 @@
+{
+  "1": {
+    "entries": 300,
+    "words": 300,
+    "lines_required": 52,
+    "lines_available": 39,
+    "fits_one_page": false,
+    "font_pt": 10.5,
+    "note": "Layout-only; 300 distinct forms from prior dictionary, randomized, triples not meaningful."
+  },
+  "3": {
+    "entries": 100,
+    "words": 300,
+    "lines_required": 45,
+    "lines_available": 39,
+    "fits_one_page": false,
+    "font_pt": 10.5,
+    "note": "Layout-only; 300 distinct forms from prior dictionary, randomized, triples not meaningful."
+  }
+}

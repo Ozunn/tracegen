@@ -1,0 +1,34 @@
+{
+  "candidates": 180,
+  "kept": 177,
+  "approved": false,
+  "printable": false,
+  "semantic": "SEMANTIC_UNKNOWN",
+  "blocked": [
+    {
+      "id": "GPT-RD-A-TRIANGLE-07",
+      "letter": "A",
+      "role": "TRIANGLE",
+      "text": "ridimensiona",
+      "passed": 0,
+      "seen": 144
+    },
+    {
+      "id": "GPT-RD-D-TRIANGLE-07",
+      "letter": "D",
+      "role": "TRIANGLE",
+      "text": "non presuppone di dover",
+      "passed": 0,
+      "seen": 144
+    },
+    {
+      "id": "GPT-RD-D-TRIANGLE-08",
+      "letter": "D",
+      "role": "TRIANGLE",
+      "text": "non implica necessariamente",
+      "passed": 0,
+      "seen": 144
+    }
+  ],
+  "note": "I tre pezzi escono dal dominio perche il verbo non e nella scheda T-PAS. I candidati originali restano nel file. REV.C non e stato toccato."
+}

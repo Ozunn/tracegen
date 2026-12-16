@@ -1,0 +1,18 @@
+{
+  "config_id": "k0_s08_dentro_nasce_quiete",
+  "profile": "P3",
+  "min_len": 3,
+  "concept_id": "K0-C-S08-QUIET-ARISE",
+  "source_id": "U01-S08",
+  "pages": [
+    {"page_id": "p1", "occurrences": [{"occ_id": "o0", "form": "dentro"}]},
+    {"page_id": "p2", "occurrences": [{"occ_id": "o1", "form": "nasce"}]},
+    {"page_id": "p3", "occurrences": [{"occ_id": "o2", "form": "quiete"}]}
+  ],
+  "B": 3.0,
+  "historic_regression": {
+    "config_id": "k0_flex_tutto_cambia_oggi",
+    "forms": ["tutto", "cambia", "oggi"],
+    "status": "MATHEMATICAL_KERNEL_ONLY"
+  }
+}

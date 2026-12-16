@@ -1,0 +1,92 @@
+{
+  "pdf": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\MICRO_ORACOLO_S00_A6.pdf",
+  "page_count": 13,
+  "load_status": "Error.None_",
+  "pages": [
+    {
+      "index": 0,
+      "png": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\pdf_render_pages\\page_00.png",
+      "text_len": 0
+    },
+    {
+      "index": 1,
+      "png": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\pdf_render_pages\\page_01.png",
+      "text_len": 0
+    },
+    {
+      "index": 2,
+      "png": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\pdf_render_pages\\page_02.png",
+      "text_len": 0
+    },
+    {
+      "index": 3,
+      "png": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\pdf_render_pages\\page_03.png",
+      "text_len": 0
+    },
+    {
+      "index": 4,
+      "png": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\pdf_render_pages\\page_04.png",
+      "text_len": 0
+    },
+    {
+      "index": 5,
+      "png": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\pdf_render_pages\\page_05.png",
+      "text_len": 0
+    },
+    {
+      "index": 6,
+      "png": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\pdf_render_pages\\page_06.png",
+      "text_len": 0
+    },
+    {
+      "index": 7,
+      "png": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\pdf_render_pages\\page_07.png",
+      "text_len": 0
+    },
+    {
+      "index": 8,
+      "png": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\pdf_render_pages\\page_08.png",
+      "text_len": 0
+    },
+    {
+      "index": 9,
+      "png": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\pdf_render_pages\\page_09.png",
+      "text_len": 0
+    },
+    {
+      "index": 10,
+      "png": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\pdf_render_pages\\page_10.png",
+      "text_len": 0
+    },
+    {
+      "index": 11,
+      "png": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\pdf_render_pages\\page_11.png",
+      "text_len": 0
+    },
+    {
+      "index": 12,
+      "png": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\pdf_render_pages\\page_12.png",
+      "text_len": 0
+    }
+  ],
+  "forms_n": 12,
+  "draw_log_missing": [],
+  "extract_missing": [
+    "ancora",
+    "cerchi",
+    "davvero",
+    "desideri",
+    "diverse",
+    "meriti",
+    "migliori",
+    "nuove",
+    "occasioni",
+    "possibilità",
+    "prospettive",
+    "sempre"
+  ],
+  "accent_ok_in_draw_log": true,
+  "no_page_ids_in_draw_log": true,
+  "vector_symbols": true,
+  "PASS_DRAW_LOG": true
+}

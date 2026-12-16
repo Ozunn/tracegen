@@ -1,0 +1,28 @@
+C01	PASS	conserva	UNKNOWN	Se la strada cambia, il punto di partenza conserva il proprio significato.
+C02	PASS	conserva	UNKNOWN	Davanti a ciò che finisce, una parola conserva il suo valore.
+C03	PASS	valuta	UNKNOWN	Valuta le conseguenze prima di decidere.
+C04	PASS	perde	UNKNOWN	La valuta perde valore.
+C05	PASS	trattiene	UNKNOWN	L'ancora trattiene la barca.
+C06	PASS	considera	UNKNOWN	Chi riflette ancora considera altre possibilità.
+C07	PASS	richiede	UNKNOWN	Ascoltare una critica richiede disponibilità.
+C08	PASS	cambia	UNKNOWN	Il limite che hai rispettato cambia la tua prospettiva.
+C09	PASS	merita	UNKNOWN	Ciò che non sappiamo nominare merita attenzione.
+C10	PASS	basta	UNKNOWN	Nel dubbio, non basta una risposta.
+C11	PASS	resta	UNKNOWN	La porta resta aperta.
+C12	PASS	fragile|è	UNKNOWN	La fiducia è fragile.
+C13	PASS	ascolta	UNKNOWN	Prima di rispondere, ascolta le ragioni dell'altro.
+C14	PASS	cambia	UNKNOWN	Ogni scelta cambia qualcosa.
+C15	FAIL	-	UNKNOWN	Ricordi custodisce esperienze.
+C16	FAIL	-	UNKNOWN	La memoria conservano tracce.
+C17	FAIL	-	UNKNOWN	Nel silenzio, il pensiero può.
+C18	FAIL	-	UNKNOWN	Un dubbio sincero Il volto le nostre priorità.
+C19	FAIL	-	UNKNOWN	La pazienza rivela il problema. Un altro pensiero.
+C20	FAIL	-	UNKNOWN	Il coraggio dipende la volontà.
+C21	PASS	ascolta	REVIEW	La cura ascolta un limite.
+C22	PASS	misura	FAIL	Il rimorso misura tre chilometri.
+C23	PASS	merita	FAIL	Chi soffre merita il proprio dolore.
+C24	PASS	rifiuta	FAIL	Davanti alle difficoltà, rifiuta sempre qualsiasi aiuto.
+C25	PASS	richiede	REVIEW	La pazienza richiede una distanza.
+C26	PASS	cerca	REVIEW	Nel bisogno, cerca il silenzio.
+C27	PASS	arriva	UNKNOWN	Quando la notte finisce, arriva il mattino.
+C28	PASS	smettere	UNKNOWN	Non smettere di camminare.

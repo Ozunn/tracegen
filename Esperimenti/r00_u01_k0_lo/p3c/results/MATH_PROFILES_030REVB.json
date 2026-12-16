@@ -1,0 +1,753 @@
+{
+  "D": 319,
+  "L": 88,
+  "starts_n": 33,
+  "singletons_n": 251,
+  "capacity": {
+    "P": 100,
+    "d": 60,
+    "r": 25,
+    "K": 1,
+    "occurrences": 6000,
+    "D_min_necessary": 240,
+    "alternatives_per_open_context_min": 4,
+    "example_note": "P=100, r=25: K=1 => 4 alt; K=2 => 8 alt; D_min=240",
+    "sufficient": false,
+    "NOTE": "necessarie non sufficienti"
+  },
+  "contexts_violating_n": 292,
+  "contexts_violating_sample": [
+    {
+      "successors": [
+        "custodisce"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "domande",
+        "ricordi",
+        "segreti"
+      ],
+      "n": 3,
+      "need": 4
+    },
+    {
+      "successors": [
+        "che"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "non"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "chiedono"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "voce"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "senza"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "giudicarli"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "ancora"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "risposta"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "cambiare",
+        "restare"
+      ],
+      "n": 2,
+      "need": 4
+    },
+    {
+      "successors": [
+        "direzione",
+        "ritmo"
+      ],
+      "n": 2,
+      "need": 4
+    },
+    {
+      "successors": [
+        "tradire"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "chi"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "sono"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "quando"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "il"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "corpo"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "chiede"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "ascolto"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "qui"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "dover"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "spiegare"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "tutto"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "fedele",
+        "fragile",
+        "qui"
+      ],
+      "n": 3,
+      "need": 4
+    },
+    {
+      "successors": [
+        "con"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "cura",
+        "pazienza"
+      ],
+      "n": 2,
+      "need": 4
+    },
+    {
+      "successors": [
+        "per"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "farmi"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "violenza"
+      ],
+      "n": 1,
+      "need": 4
+    }
+  ],
+  "cards_sample": {
+    "a": {
+      "form": "a",
+      "intrinsic_vs_catalog": "catalog_dependent",
+      "start_paths": 0,
+      "start_concepts": 0,
+      "start_successors": [],
+      "middle_paths": 10,
+      "end_paths": 0,
+      "end_concepts": 0,
+      "predecessors": [
+        "arriva",
+        "continuo",
+        "fiducia",
+        "imparo",
+        "mentire",
+        "serve",
+        "spazio"
+      ],
+      "successors": [
+        "camminare",
+        "chi",
+        "costruire",
+        "mattoni",
+        "me",
+        "non",
+        "ogni",
+        "passi",
+        "perdere",
+        "ricevere"
+      ],
+      "contextual_successors": {
+        "accetto il tempo che serve": [
+          "a"
+        ],
+        "imparo": [
+          "a"
+        ],
+        "lascio spazio": [
+          "a"
+        ],
+        "la consapevolezza arriva": [
+          "a"
+        ],
+        "ho paura e continuo": [
+          "a"
+        ],
+        "oggi basta non mentire": [
+          "a"
+        ],
+        "resto fragile e continuo": [
+          "a"
+        ],
+        "nella notte imparo": [
+          "a"
+        ],
+        "costruisco fiducia": [
+          "a"
+        ]
+      },
+      "semantic_diversity": 0,
+      "grammatical_flexibility": null,
+      "required_dependencies": [
+        [
+          "accetto",
+          "il",
+          "tempo",
+          "che",
+          "serve"
+        ],
+        [
+          "imparo"
+        ],
+        [
+          "lascio",
+          "spazio"
+        ],
+        [
+          "la",
+          "consapevolezza",
+          "arriva"
+        ],
+        [
+          "ho",
+          "paura",
+          "e",
+          "continuo"
+        ],
+        [
+          "oggi",
+          "basta",
+          "non",
+          "mentire"
+        ],
+        [
+          "resto",
+          "fragile",
+          "e",
+          "continuo"
+        ],
+        [
+          "nella",
+          "notte",
+          "imparo"
+        ],
+        [
+          "costruisco",
+          "fiducia"
+        ]
+      ],
+      "alternative_dependencies": [],
+      "singleton_contexts": [
+        [
+          "accetto",
+          "il",
+          "tempo",
+          "che",
+          "serve"
+        ],
+        [
+          "imparo"
+        ],
+        [
+          "lascio",
+          "spazio"
+        ],
+        [
+          "la",
+          "consapevolezza",
+          "arriva"
+        ],
+        [
+          "ho",
+          "paura",
+          "e",
+          "continuo"
+        ],
+        [
+          "oggi",
+          "basta",
+          "non",
+          "mentire"
+        ],
+        [
+          "resto",
+          "fragile",
+          "e",
+          "continuo"
+        ],
+        [
+          "nella",
+          "notte",
+          "imparo"
+        ],
+        [
+          "costruisco",
+          "fiducia"
+        ]
+      ],
+      "bottleneck_contexts": [
+        {
+          "prefix": [
+            "accetto",
+            "il",
+            "tempo",
+            "che",
+            "serve"
+          ],
+          "n": 1
+        },
+        {
+          "prefix": [
+            "imparo"
+          ],
+          "n": 1
+        },
+        {
+          "prefix": [
+            "lascio",
+            "spazio"
+          ],
+          "n": 1
+        },
+        {
+          "prefix": [
+            "la",
+            "consapevolezza",
+            "arriva"
+          ],
+          "n": 1
+        },
+        {
+          "prefix": [
+            "ho",
+            "paura",
+            "e",
+            "continuo"
+          ],
+          "n": 1
+        },
+        {
+          "prefix": [
+            "oggi",
+            "basta",
+            "non",
+            "mentire"
+          ],
+          "n": 1
+        },
+        {
+          "prefix": [
+            "resto",
+            "fragile",
+            "e",
+            "continuo"
+          ],
+          "n": 1
+        },
+        {
+          "prefix": [
+            "nella",
+            "notte",
+            "imparo"
+          ],
+          "n": 1
+        },
+        {
+          "prefix": [
+            "costruisco",
+            "fiducia"
+          ],
+          "n": 1
+        }
+      ],
+      "is_valid_start": false,
+      "minimum_required_frequency": 100,
+      "distribution_constraints": {
+        "reason": "singleton_continuation",
+        "must_appear_on_every_page": true,
+        "cap_r": 25,
+        "conflict_if_r_lt_P": true
+      }
+    },
+    "accetto": {
+      "form": "accetto",
+      "intrinsic_vs_catalog": "catalog_dependent",
+      "start_paths": 2,
+      "start_concepts": 2,
+      "start_successors": [
+        "i",
+        "il"
+      ],
+      "middle_paths": 0,
+      "end_paths": 0,
+      "end_concepts": 0,
+      "predecessors": [],
+      "successors": [
+        "i",
+        "il"
+      ],
+      "contextual_successors": {
+        "<ROOT>": [
+          "accetto",
+          "amo",
+          "ancora",
+          "ascolto",
+          "cambio",
+          "cammino",
+          "chiedo",
+          "costruisco",
+          "credo",
+          "divento",
+          "guardo",
+          "ho",
+          "il",
+          "imparo",
+          "l'identità",
+          "l'impermanenza",
+          "la",
+          "lascio",
+          "mi",
+          "nel",
+          "nella",
+          "niente",
+          "non",
+          "oggi",
+          "ogni",
+          "perdono",
+          "porto",
+          "posso",
+          "resto",
+          "scelgo",
+          "smetto",
+          "tra",
+          "trovo"
+        ]
+      },
+      "semantic_diversity": 2,
+      "grammatical_flexibility": null,
+      "required_dependencies": [],
+      "alternative_dependencies": [
+        {
+          "prefix": [],
+          "alternatives": [
+            "accetto",
+            "amo",
+            "ancora",
+            "ascolto",
+            "cambio",
+            "cammino",
+            "chiedo",
+            "costruisco",
+            "credo",
+            "divento",
+            "guardo",
+            "ho",
+            "il",
+            "imparo",
+            "l'identità",
+            "l'impermanenza",
+            "la",
+            "lascio",
+            "mi",
+            "nel",
+            "nella",
+            "niente",
+            "non",
+            "oggi",
+            "ogni",
+            "perdono",
+            "porto",
+            "posso",
+            "resto",
+            "scelgo",
+            "smetto",
+            "tra",
+            "trovo"
+          ]
+        }
+      ],
+      "singleton_contexts": [],
+      "bottleneck_contexts": [],
+      "is_valid_start": true,
+      "minimum_required_frequency": null,
+      "distribution_constraints": {
+        "alts_min_global": 4,
+        "cap_r": 25
+      }
+    },
+    "adulto": {
+      "form": "adulto",
+      "intrinsic_vs_catalog": "catalog_dependent",
+      "start_paths": 0,
+      "start_concepts": 0,
+      "start_successors": [],
+      "middle_paths": 2,
+      "end_paths": 0,
+      "end_concepts": 0,
+      "predecessors": [
+        "divento"
+      ],
+      "successors": [
+        "quando"
+      ],
+      "contextual_successors": {
+        "divento": [
+          "adulto"
+        ]
+      },
+      "semantic_diversity": 0,
+      "grammatical_flexibility": null,
+      "required_dependencies": [
+        [
+          "divento"
+        ]
+      ],
+      "alternative_dependencies": [],
+      "singleton_contexts": [
+        [
+          "divento"
+        ]
+      ],
+      "bottleneck_contexts": [
+        {
+          "prefix": [
+            "divento"
+          ],
+          "n": 1
+        }
+      ],
+      "is_valid_start": false,
+      "minimum_required_frequency": 100,
+      "distribution_constraints": {
+        "reason": "singleton_continuation",
+        "must_appear_on_every_page": true,
+        "cap_r": 25,
+        "conflict_if_r_lt_P": true
+      }
+    },
+    "agli": {
+      "form": "agli",
+      "intrinsic_vs_catalog": "catalog_dependent",
+      "start_paths": 0,
+      "start_concepts": 0,
+      "start_successors": [],
+      "middle_paths": 1,
+      "end_paths": 0,
+      "end_concepts": 0,
+      "predecessors": [
+        "concedo"
+      ],
+      "successors": [
+        "altri"
+      ],
+      "contextual_successors": {
+        "chiedo tempo e lo concedo": [
+          "agli"
+        ]
+      },
+      "semantic_diversity": 0,
+      "grammatical_flexibility": null,
+      "required_dependencies": [
+        [
+          "chiedo",
+          "tempo",
+          "e",
+          "lo",
+          "concedo"
+        ]
+      ],
+      "alternative_dependencies": [],
+      "singleton_contexts": [
+        [
+          "chiedo",
+          "tempo",
+          "e",
+          "lo",
+          "concedo"
+        ]
+      ],
+      "bottleneck_contexts": [
+        {
+          "prefix": [
+            "chiedo",
+            "tempo",
+            "e",
+            "lo",
+            "concedo"
+          ],
+          "n": 1
+        }
+      ],
+      "is_valid_start": false,
+      "minimum_required_frequency": 100,
+      "distribution_constraints": {
+        "reason": "singleton_continuation",
+        "must_appear_on_every_page": true,
+        "cap_r": 25,
+        "conflict_if_r_lt_P": true
+      }
+    },
+    "ai": {
+      "form": "ai",
+      "intrinsic_vs_catalog": "catalog_dependent",
+      "start_paths": 0,
+      "start_concepts": 0,
+      "start_successors": [],
+      "middle_paths": 1,
+      "end_paths": 0,
+      "end_concepts": 0,
+      "predecessors": [
+        "fedele"
+      ],
+      "successors": [
+        "valori"
+      ],
+      "contextual_successors": {
+        "resto fedele": [
+          "ai"
+        ]
+      },
+      "semantic_diversity": 0,
+      "grammatical_flexibility": null,
+      "required_dependencies": [
+        [
+          "resto",
+          "fedele"
+        ]
+      ],
+      "alternative_dependencies": [],
+      "singleton_contexts": [
+        [
+          "resto",
+          "fedele"
+        ]
+      ],
+      "bottleneck_contexts": [
+        {
+          "prefix": [
+            "resto",
+            "fedele"
+          ],
+          "n": 1
+        }
+      ],
+      "is_valid_start": false,
+      "minimum_required_frequency": 100,
+      "distribution_constraints": {
+        "reason": "singleton_continuation",
+        "must_appear_on_every_page": true,
+        "cap_r": 25,
+        "conflict_if_r_lt_P": true
+      }
+    }
+  }
+}

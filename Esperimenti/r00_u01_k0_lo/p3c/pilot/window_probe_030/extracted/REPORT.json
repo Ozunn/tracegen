@@ -1,0 +1,34 @@
+{
+  "status": "EXPLORATORY_WINDOW_ONLY_NOT_P3C_STRICT",
+  "n_pages": 100,
+  "density": 60,
+  "vocabulary": 281,
+  "formulations": 76,
+  "starts": 32,
+  "minimum_core": 233,
+  "window": 4,
+  "window_checks": 36569,
+  "windows": 97,
+  "distinct_pages": 100,
+  "max_frequency": 25,
+  "min_frequency": 3,
+  "min_starts_per_page": 2,
+  "distance_distribution": {
+    "0": 9838,
+    "1": 18597,
+    "2": 9078,
+    "3": 187
+  },
+  "max_nearest_page_distance": 3,
+  "first_closure_targets": 76,
+  "no_internal_duplicate": true,
+  "editorial_approval": false,
+  "profile_complete": false,
+  "notes": [
+    "All compatible prefixes and every contiguous window of four pages, no circular wrap.",
+    "Any page may be opened; starting word must be a catalog start.",
+    "If the chosen page has no successor, browse nearby pages.",
+    "No claim about arbitrary first word or arbitrary next word.",
+    "No repeated form within each sentence."
+  ]
+}

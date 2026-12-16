@@ -1,0 +1,111 @@
+{
+  "version": "expansion_025",
+  "status": "MODEL_CANDIDATE_NOT_EDITORIAL",
+  "min_len": 3,
+  "evidence": [
+    "Treccani enunciati nominali (Ferrari 2011)",
+    "Treccani infinito / infinito sostantivato",
+    "Rocci 2005: può epistemico / ridotti contemplativi",
+    "Riduplicazione avverbiale italiana (piano piano)",
+    "Probe 019 R_IMP_* preservato e esteso"
+  ],
+  "forms": {
+    "respira": {"roles": ["IMP"], "sense": "BREATHE", "register": "contemplative_invite"},
+    "ascolta": {"roles": ["IMP"], "sense": "LISTEN", "register": "contemplative_invite"},
+    "osserva": {"roles": ["IMP"], "sense": "OBSERVE", "register": "contemplative_invite"},
+    "cambia": {"roles": ["IMP", "V1"], "sense": "CHANGE", "register": "contemplative"},
+    "qui": {"roles": ["ADV_LOC"], "sense": "HERE"},
+    "ora": {"roles": ["ADV_TEMP"], "sense": "NOW"},
+    "piano": {"roles": ["ADV_MANNER"], "sense": "SOFTLY"},
+    "ancora": {"roles": ["ADV_ASPECT"], "sense": "STILL", "note": "ancora aspettuale distinto da ora/oggi temporali"},
+    "dentro": {"roles": ["ADV_LOC"], "sense": "INSIDE", "loc_domain": "mental_interior"},
+    "oggi": {"roles": ["ADV_DAY"], "sense": "TODAY", "note": "deittico giornaliero distinto da ora"},
+    "forse": {"roles": ["ADV_EPI"], "sense": "MAYBE", "register": "epistemic_plain", "evidence": "Rocci/Treccani avverbi epistemici"},
+    "sempre": {"roles": ["ADV_FREQ"], "sense": "ALWAYS", "note": "frequenziale distinto da temporali puntuali"},
+    "lento": {"roles": ["ADV_MANNER"], "sense": "SLOWLY"},
+    "quiete": {"roles": ["N_ABS"], "sense": "QUIET", "register": "contemplative_bare_n"},
+    "silenzio": {"roles": ["N_ABS"], "sense": "SILENCE", "register": "contemplative_bare_n"},
+    "tutto": {"roles": ["N_ABS", "INDEF"], "sense": "EVERYTHING"},
+    "pazienza": {"roles": ["N_ABS"], "sense": "PATIENCE"},
+    "puo": {"roles": ["MOD"], "sense": "CAN_IMPERS", "surface_note": "forma ortografica puo senza accento stampabile", "evidence": "impersonale/epistemico ridotto"},
+    "serve": {"roles": ["MOD"], "sense": "NEED_IMPERS", "evidence": "Zanichelli servire intransitivo occorrere"},
+    "cambiare": {"roles": ["INF"], "sense": "CHANGE_INF"},
+    "ascoltare": {"roles": ["INF"], "sense": "LISTEN_INF"},
+    "osservare": {"roles": ["INF"], "sense": "OBSERVE_INF"},
+    "respirare": {"roles": ["INF"], "sense": "BREATHE_INF"},
+    "senza": {"roles": ["PREP_NEG"], "sense": "WITHOUT"},
+    "giudizio": {"roles": ["N_ABS"], "sense": "JUDGMENT"},
+    "nasce": {"roles": ["V1"], "sense": "ARISE"},
+    "dura": {"roles": ["V1"], "sense": "LAST"}
+  },
+  "rules": {
+    "R_IMP_2ADV": {
+      "len": 3,
+      "need_imp": 1,
+      "need_adv": 2,
+      "adv_distinct_types": true,
+      "imp_positions": [0, 1, 2],
+      "note": "estensione 019: ADV include ADV_EPI"
+    },
+    "R_IMP_3ADV": {
+      "len": 4,
+      "need_imp": 1,
+      "need_adv": 3,
+      "adv_distinct_types": true,
+      "imp_positions": [0, 3]
+    },
+    "R_NOM_CIRC": {
+      "len": 3,
+      "pattern": ["N_ABS", "ADV_LOC", "ADV_TIMEISH"],
+      "any_order_roles": false,
+      "positions_licensed": [
+        ["N_ABS", "ADV_LOC", "ADV_TEMP"],
+        ["N_ABS", "ADV_TEMP", "ADV_LOC"],
+        ["ADV_LOC", "N_ABS", "ADV_TEMP"],
+        ["ADV_TEMP", "N_ABS", "ADV_LOC"],
+        ["N_ABS", "ADV_LOC", "ADV_DAY"],
+        ["N_ABS", "ADV_DAY", "ADV_LOC"],
+        ["ADV_LOC", "N_ABS", "ADV_DAY"],
+        ["ADV_DAY", "N_ABS", "ADV_LOC"],
+        ["N_ABS", "ADV_LOC", "ADV_ASPECT"],
+        ["N_ABS", "ADV_ASPECT", "ADV_LOC"],
+        ["ADV_LOC", "N_ABS", "ADV_ASPECT"],
+        ["ADV_ASPECT", "N_ABS", "ADV_LOC"]
+      ],
+      "evidence": "Treccani enunciati nominali + circostanze spazio-tempo"
+    },
+    "R_N_IMP_ADV": {
+      "len": 3,
+      "need": {"N_ABS": 1, "IMP": 1, "ADV": 1},
+      "imp_positions": [0, 1],
+      "n_positions": [0, 1],
+      "evidence": "tema nominale + imperativo contemplativo (registro marcato documentato)",
+      "register": "MARKED_CONTEMPLATIVE"
+    },
+    "R_MOD_INF_ADV": {
+      "len": 3,
+      "need": {"MOD": 1, "INF": 1, "ADV": 1},
+      "mod_positions": [0, 1],
+      "evidence": "modale/impersonale + infinito + avverbio (Rocci/Zanichelli)"
+    },
+    "R_ADV_DUP_IMP": {
+      "len": 3,
+      "pattern": "ADV_same + ADV_same + IMP | IMP + ADV_same + ADV_same",
+      "adv_types_allowed": ["ADV_MANNER", "ADV_TEMP"],
+      "evidence": "riduplicazione avverbiale italiana (piano piano, ancora ancora marcato)"
+    },
+    "R_IMP_SENZA_N": {
+      "len": 3,
+      "pattern": ["IMP", "PREP_NEG", "N_ABS"],
+      "positions": [
+        ["IMP", "PREP_NEG", "N_ABS"]
+      ],
+      "evidence": "imperativo + senza + nome astratto"
+    },
+    "R_V1_N_ADV": {
+      "len": 3,
+      "need": {"V1": 1, "N_ABS": 1, "ADV": 1},
+      "evidence": "pattern K0-like N/V1/ADV esteso a ADV 025"
+    }
+  }
+}

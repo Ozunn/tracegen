@@ -1,0 +1,139 @@
+{
+  "run_a_rc": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "run_b_rc": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "scripts": [
+    "theorem_imp_adv_027.py",
+    "book_global_m4.py",
+    "cegis_inventory_027.py",
+    "mdd_reduced_027.py",
+    "ling_diagnosis_027.py",
+    "solver_bench_027.py",
+    "relabel_026_027.py",
+    "book_global_lab_027.py"
+  ],
+  "match_stable_claims": {
+    "book100_m4": "BOOK_M4_FALSE",
+    "book200_m4": "BOOK_M4_FALSE",
+    "cegis_cycles": 13,
+    "solver_ok": true,
+    "premises": true
+  },
+  "run_a": [
+    {
+      "script": "theorem_imp_adv_027.py",
+      "rc": 0,
+      "stdout_tail": "{\n  \"premises_hold\": true,\n  \"bound_N\": 7,\n  \"sample_violates\": true,\n  \"adv_hits\": 0,\n  \"imp_hits\": 0\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "book_global_m4.py",
+      "rc": 0,
+      "stdout_tail": "{\n  \"feasible_026_book100.json\": {\n    \"BOOK_M4_GLOBAL\": \"BOOK_M4_FALSE\",\n    \"P3_BOOK_M4_TRUE\": false,\n    \"distinct_forms\": 10,\n    \"excess\": 311,\n    \"gpt_fails\": [\n      \"gpt_ascolta_ascolta\",\n      \"gpt_seven_adv\"\n    ]\n  },\n  \"feasible_026_book200.json\": {\n    \"BOOK_M4_GLOBAL\": \"BOOK_M4_FALSE\",\n    \"P3_BOOK_M4_TRUE\": false,\n    \"distinct_forms\": 11,\n    \"excess\": 635,\n    \"gpt_fails\": [\n      \"gpt_ascolta_ascolta\",\n      \"gpt_seven_adv\"\n    ]\n  }\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "cegis_inventory_027.py",
+      "rc": 0,
+      "stdout_tail": "{\n  \"ok\": true,\n  \"cycles\": 13,\n  \"n7\": \"SAT\",\n  \"n5\": \"SAT\",\n  \"cuts7\": 6\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "mdd_reduced_027.py",
+      "rc": 0,
+      "stdout_tail": "{\n  \"hubs\": 2,\n  \"reductions\": [\n    {\n      \"hub_n\": 6,\n      \"raw\": 758,\n      \"reduced\": 55,\n      \"prefix_nodes\": 697,\n      \"parity\": true\n    },\n    {\n      \"hub_n\": 7,\n      \"raw\": 4101,\n      \"reduced\": 94,\n      \"prefix_nodes\": 3980,\n      \"parity\": true\n    }\n  ]\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "ling_diagnosis_027.py",
+      "rc": 0,
+      "stdout_tail": "{\n  \"true_n\": 6,\n  \"all_true\": true,\n  \"L_status\": \"L_SOUND_SUBSET\",\n  \"gaps\": 3,\n  \"G0_G3\": false\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "solver_bench_027.py",
+      "rc": 0,
+      "stdout_tail": "{\n  \"all_python_correct\": true,\n  \"rows\": [\n    {\n      \"id\": \"block_sat_n6\",\n      \"py\": \"SAT\",\n      \"or\": \"SAT\",\n      \"z3\": \"SAT\",\n      \"t_py\": 0.0031\n    },\n    {\n      \"id\": \"two_imp_bad\",\n      \"py\": \"UNSAT\",\n      \"or\": \"UNSAT\",\n      \"z3\": \"UNSAT\",\n      \"t_py\": 0.0007\n    },\n    {\n      \"id\": \"seven_adv_bad\",\n      \"py\": \"UNSAT\",\n      \"or\": \"UNSAT\",\n      \"z3\": \"UNSAT\",\n      \"t_py\": 0.9419\n    },\n    {\n      \"id\": \"dup_interleaved_unsat\",\n      \"py\": \"UNSAT\",\n      \"or\": \"UNSAT\",\n      \"z3\": \"UNSAT\",\n      \"t_py\": 0.0005\n    },\n    {\n      \"id\": \"block_sat_n5\",\n      \"py\": \"SAT\",\n      \"or\": \"SAT\",\n      \"z3\": \"SAT\",\n      \"t_py\": 0.0003\n    }\n  ]\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "relabel_026_027.py",
+      "rc": 0,
+      "stdout_tail": "{\n  \"relabeled\": 2,\n  \"ids\": [\n    \"feasible_026_book100\",\n    \"feasible_026_book200\"\n  ]\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "book_global_lab_027.py",
+      "rc": 0,
+      "stdout_tail": "{\n  \"books\": {\n    \"feasible_026_book100.json\": {\n      \"BOOK_M4_GLOBAL\": \"BOOK_M4_FALSE\",\n      \"P3_BOOK_M4_TRUE\": false,\n      \"gpt_cex\": [\n        \"gpt_ascolta_ascolta\",\n        \"gpt_seven_adv\"\n      ]\n    },\n    \"feasible_026_book200.json\": {\n      \"BOOK_M4_GLOBAL\": \"BOOK_M4_FALSE\",\n      \"P3_BOOK_M4_TRUE\": false,\n      \"gpt_cex\": [\n        \"gpt_ascolta_ascolta\",\n        \"gpt_seven_adv\"\n      ]\n    }\n  },\n  \"synth\": \"SAT\",\n  \"max_certified_N\": 5,\n  \"block_max\": 7\n}\n",
+      "stderr_tail": ""
+    }
+  ],
+  "run_b": [
+    {
+      "script": "theorem_imp_adv_027.py",
+      "rc": 0,
+      "stdout_tail": "{\n  \"premises_hold\": true,\n  \"bound_N\": 7,\n  \"sample_violates\": true,\n  \"adv_hits\": 0,\n  \"imp_hits\": 0\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "book_global_m4.py",
+      "rc": 0,
+      "stdout_tail": "{\n  \"feasible_026_book100.json\": {\n    \"BOOK_M4_GLOBAL\": \"BOOK_M4_FALSE\",\n    \"P3_BOOK_M4_TRUE\": false,\n    \"distinct_forms\": 10,\n    \"excess\": 311,\n    \"gpt_fails\": [\n      \"gpt_ascolta_ascolta\",\n      \"gpt_seven_adv\"\n    ]\n  },\n  \"feasible_026_book200.json\": {\n    \"BOOK_M4_GLOBAL\": \"BOOK_M4_FALSE\",\n    \"P3_BOOK_M4_TRUE\": false,\n    \"distinct_forms\": 11,\n    \"excess\": 635,\n    \"gpt_fails\": [\n      \"gpt_ascolta_ascolta\",\n      \"gpt_seven_adv\"\n    ]\n  }\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "cegis_inventory_027.py",
+      "rc": 0,
+      "stdout_tail": "{\n  \"ok\": true,\n  \"cycles\": 13,\n  \"n7\": \"SAT\",\n  \"n5\": \"SAT\",\n  \"cuts7\": 6\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "mdd_reduced_027.py",
+      "rc": 0,
+      "stdout_tail": "{\n  \"hubs\": 2,\n  \"reductions\": [\n    {\n      \"hub_n\": 6,\n      \"raw\": 758,\n      \"reduced\": 55,\n      \"prefix_nodes\": 697,\n      \"parity\": true\n    },\n    {\n      \"hub_n\": 7,\n      \"raw\": 4101,\n      \"reduced\": 94,\n      \"prefix_nodes\": 3980,\n      \"parity\": true\n    }\n  ]\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "ling_diagnosis_027.py",
+      "rc": 0,
+      "stdout_tail": "{\n  \"true_n\": 6,\n  \"all_true\": true,\n  \"L_status\": \"L_SOUND_SUBSET\",\n  \"gaps\": 3,\n  \"G0_G3\": false\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "solver_bench_027.py",
+      "rc": 0,
+      "stdout_tail": "{\n  \"all_python_correct\": true,\n  \"rows\": [\n    {\n      \"id\": \"block_sat_n6\",\n      \"py\": \"SAT\",\n      \"or\": \"SAT\",\n      \"z3\": \"SAT\",\n      \"t_py\": 0.0028\n    },\n    {\n      \"id\": \"two_imp_bad\",\n      \"py\": \"UNSAT\",\n      \"or\": \"UNSAT\",\n      \"z3\": \"UNSAT\",\n      \"t_py\": 0.0007\n    },\n    {\n      \"id\": \"seven_adv_bad\",\n      \"py\": \"UNSAT\",\n      \"or\": \"UNSAT\",\n      \"z3\": \"UNSAT\",\n      \"t_py\": 0.939\n    },\n    {\n      \"id\": \"dup_interleaved_unsat\",\n      \"py\": \"UNSAT\",\n      \"or\": \"UNSAT\",\n      \"z3\": \"UNSAT\",\n      \"t_py\": 0.0005\n    },\n    {\n      \"id\": \"block_sat_n5\",\n      \"py\": \"SAT\",\n      \"or\": \"SAT\",\n      \"z3\": \"SAT\",\n      \"t_py\": 0.0003\n    }\n  ]\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "relabel_026_027.py",
+      "rc": 0,
+      "stdout_tail": "{\n  \"relabeled\": 2,\n  \"ids\": [\n    \"feasible_026_book100\",\n    \"feasible_026_book200\"\n  ]\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "book_global_lab_027.py",
+      "rc": 0,
+      "stdout_tail": "{\n  \"books\": {\n    \"feasible_026_book100.json\": {\n      \"BOOK_M4_GLOBAL\": \"BOOK_M4_FALSE\",\n      \"P3_BOOK_M4_TRUE\": false,\n      \"gpt_cex\": [\n        \"gpt_ascolta_ascolta\",\n        \"gpt_seven_adv\"\n      ]\n    },\n    \"feasible_026_book200.json\": {\n      \"BOOK_M4_GLOBAL\": \"BOOK_M4_FALSE\",\n      \"P3_BOOK_M4_TRUE\": false,\n      \"gpt_cex\": [\n        \"gpt_ascolta_ascolta\",\n        \"gpt_seven_adv\"\n      ]\n    }\n  },\n  \"synth\": \"SAT\",\n  \"max_certified_N\": 5,\n  \"block_max\": 7\n}\n",
+      "stderr_tail": ""
+    }
+  ]
+}

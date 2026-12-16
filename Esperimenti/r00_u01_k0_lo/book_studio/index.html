@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>TRACEGEN — BOOK STUDIO</title>
+  <link rel="stylesheet" href="studio.css"/>
+</head>
+<body>
+  <div class="topbar">
+    <h1>TRACEGEN — BOOK STUDIO</h1>
+    <div class="sub">Visualizzatore permanente di ricerca · non GUI R04 · offline</div>
+  </div>
+  <div class="layout">
+    <aside class="panel" id="left">
+      <h2>Controlli</h2>
+      <label>Libro / configurazione
+        <select id="cfg"></select>
+      </label>
+      <label>Modalita
+        <select id="mode"><option value="reader">Lettore</option><option value="lab">Laboratorio</option></select>
+      </label>
+      <label>Direzione (P1)
+        <select id="dir"><option value="1">avanti</option><option value="-1">indietro</option></select>
+      </label>
+      <p><strong>Profilo:</strong> <span id="profileInfo">—</span></p>
+      <p class="warn" id="genInfo">—</p>
+      <button type="button" id="reset">Nuova traccia / Reset</button>
+      <button type="button" id="export">Esporta traccia</button>
+      <button type="button" id="playPath">Apri percorso catalogo (Lab)</button>
+      <p class="warn">Sfogliare non aggiunge parole. Solo il click sulla parola aggiorna la traccia.</p>
+    </aside>
+    <main class="panel book-stage">
+      <div id="bookScale" class="spread" aria-label="Libro a doppia pagina">
+        <div class="page left" id="pageL"></div>
+        <div class="page right" id="pageR"></div>
+      </div>
+      <div class="navrow">
+        <button class="row" type="button" id="prev">Precedente</button>
+        <button class="row" type="button" id="next">Successiva</button>
+        <button class="row" type="button" id="rand">Apertura casuale</button>
+        <input id="gotoNum" type="number" min="1" style="width:4.5rem" placeholder="pag"/>
+        <button class="row" type="button" id="goto">Vai</button>
+        <button class="row" type="button" id="zoomOut">Zoom -</button>
+        <button class="row" type="button" id="zoomIn">Zoom +</button>
+      </div>
+      <div id="spreadLabel" class="sub"></div>
+    </main>
+    <aside class="panel" id="right">
+      <h2>Traccia</h2>
+      <div class="trace" id="trace">(vuota)</div>
+      <div id="flags"></div>
+      <div class="lab hidden" id="lab"></div>
+    </aside>
+  </div>
+  <script src="studio.js"></script>
+</body>
+</html>

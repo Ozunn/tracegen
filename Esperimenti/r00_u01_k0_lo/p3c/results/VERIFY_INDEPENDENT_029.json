@@ -1,0 +1,60 @@
+{
+  "results": [
+    {
+      "bundle": "p3c_original_pilot_200.json",
+      "verdict": "PASS",
+      "verification": {
+        "ok": true,
+        "failures_n": 0,
+        "failures_sample": [],
+        "n_pages": 200,
+        "distinct_layouts": 200,
+        "duplicate_pages": false,
+        "distinct_forms_global": 32,
+        "n_occ": 2000
+      },
+      "structural": {
+        "exact_density": true,
+        "density": 10,
+        "no_internal_dups": true,
+        "distinct_contents": true,
+        "engine_is_p3c_catalog": true
+      },
+      "catalog_source": "pilot/original FORMULATIONS.csv"
+    },
+    {
+      "bundle": "p3c_rebuilt_d40_100distinct.json",
+      "verdict": "PASS",
+      "verification": {
+        "ok": true,
+        "failures_n": 0,
+        "failures_sample": [],
+        "n_pages": 100,
+        "distinct_layouts": 100,
+        "duplicate_pages": false,
+        "distinct_forms_global": 42,
+        "n_occ": 4000
+      },
+      "structural": {
+        "exact_density": true,
+        "density": 40,
+        "no_internal_dups": true,
+        "distinct_contents": true,
+        "engine_is_p3c_catalog": true
+      },
+      "catalog_source": "pilot_corpus_028.json"
+    },
+    {
+      "bundle": "p3c_editorial_catalog_029.json",
+      "verdict": "NOT_RUN",
+      "reason": "no_pages",
+      "catalog_n": 88,
+      "engine": "p3c_catalog",
+      "catalog_source": "FORMULATIONS_EDITORIAL_029.jsonl"
+    }
+  ],
+  "PASS": 2,
+  "FAIL": 0,
+  "NOT_RUN": 1,
+  "EDITORIALLY_APPROVED": false
+}

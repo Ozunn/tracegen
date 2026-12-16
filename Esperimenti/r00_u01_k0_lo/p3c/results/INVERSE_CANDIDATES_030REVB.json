@@ -1,0 +1,607 @@
+{
+  "bottleneck_non_starts": [
+    {
+      "parola": "a",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 9,
+        "predecessors_n": 7
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "adulto",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "agli",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "ai",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "aiuto",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "al",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 2,
+        "predecessors_n": 2
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "altri",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 3,
+        "predecessors_n": 2
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "altrui",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 2,
+        "predecessors_n": 2
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "anche",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 4,
+        "predecessors_n": 4
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "andarsene",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "applauso",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "apre",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "arriva",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 2
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "assenza",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "attraverso",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "avanti",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "aver",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "basta",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "bisogno",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "buio",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "buttare",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "cadute",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "cambiamento",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "camminare",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "cancellare",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 2,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "carico",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "certezza",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "certezze",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "che",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 15,
+        "predecessors_n": 12
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "chi",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 3,
+        "predecessors_n": 3
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "chiarezza",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "chiede",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 2,
+        "predecessors_n": 3
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "chiedere",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "chiedono",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "ci",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "ciò",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 5,
+        "predecessors_n": 5
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "colpa",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "coltivare",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "comfort",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    },
+    {
+      "parola": "comunque",
+      "perche_selezionata": "unica continuazione di almeno un contesto (bottleneck)",
+      "proprieta": {
+        "is_valid_start": false,
+        "required_dependencies_n": 1,
+        "predecessors_n": 1
+      },
+      "costruzioni_permessi": "IPOTESI LINGUISTICA: una formulazione naturale che INIZIA con questa forma",
+      "concetti": "non assegnati automaticamente",
+      "incompatibilita_risolve": "rende la forma utilizzabile sotto all-start",
+      "nuovi_vincoli": "serve evidenza editoriale documentata; non inventare frase",
+      "status": "IPOTESI_LINGUISTICA",
+      "evidenza_verificata": "EVIDENZA VERIFICATA: forma presente nel catalogo ma assente dagli inizi"
+    }
+  ],
+  "starts_by_category_sample": {},
+  "NOTE": "qualita editoriale > combinatoria; non eliminare categorie; non riempire pagine con parole inutili",
+  "ALL_START_REQUIREMENT": true
+}

@@ -1,0 +1,11 @@
+{
+  "zip": "MustReview_R00_20261210_1138_D02C_cnl.zip",
+  "sha256": "8e48b4a2e978123cfc73e2f5c86b2331c0c931cb939ede2f2900801f96423846",
+  "bytes": 466909,
+  "smoke": {
+    "rc": 0,
+    "stdout_tail": "{\n  \"n\": 17,\n  \"tp\": 9,\n  \"tn\": 8,\n  \"fp\": 0,\n  \"fn\": 0,\n  \"other\": 0\n}\n",
+    "stderr_tail": ""
+  },
+  "diff_bytes": 283018
+}

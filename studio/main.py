@@ -37,14 +37,36 @@ from studio.bridge import StudioBridge
 from studio.theme_colors import ThemeColors
 
 _LOCK = "TracegenEditorialStudio_035c"
+_LOCK_FH = None
+
+
+def _acquire_file_lock() -> bool:
+    """Lock file Windows: evita orfani pythonw se il socket Qt non chiude in tempo."""
+    global _LOCK_FH
+    path = STUDIO / "data" / "studio_single_instance.lock"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fh = open(path, "a+b")
+    try:
+        import msvcrt
+
+        msvcrt.locking(fh.fileno(), msvcrt.LK_NBLCK, 1)
+    except OSError:
+        fh.close()
+        return False
+    fh.seek(0)
+    fh.truncate()
+    fh.write(str(os.getpid()).encode("ascii", errors="ignore"))
+    fh.flush()
+    _LOCK_FH = fh
+    return True
 
 
 def _already_running() -> bool:
     sock = QLocalSocket()
     sock.connectToServer(_LOCK)
-    if sock.waitForConnected(250):
+    if sock.waitForConnected(200):
         sock.write(b"RAISE")
-        sock.waitForBytesWritten(250)
+        sock.flush()
         sock.disconnectFromServer()
         return True
     return False
@@ -77,18 +99,47 @@ def main() -> int:
     QGuiApplication.setHighDpiScaleFactorRoundingPolicy(
         Qt.HighDpiScaleFactorRoundingPolicy.PassThrough
     )
+    owned = _acquire_file_lock()
     app = QGuiApplication(sys.argv)
     app.setApplicationName("Tracegen Editorial Studio")
     app.setOrganizationName("AlterEco")
     app.setQuitOnLastWindowClosed(True)
 
-    if _already_running():
-        return 0
+    if not owned:
+        _already_running()  # best-effort: alza la finestra gia' aperta
+        os._exit(0)
 
     bridge = StudioBridge()
     theme = ThemeColors()
     engine = QQmlApplicationEngine()
     _server = _listen_raise(app, engine)
+
+    # Scalda blacklist + vista Libreria fuori dal thread GUI (avvio non deve congelare).
+    def _warm_startup_caches() -> None:
+        try:
+            from studio.services.rastrello_cascade import black_keys
+
+            black_keys()
+        except Exception:  # noqa: BLE001
+            pass
+        try:
+            from studio.services.library_phrase_view import list_phrases_view
+
+            list_phrases_view("", visibility="active")
+        except Exception:  # noqa: BLE001
+            pass
+        try:
+            from studio import bridge_ops as BOP
+
+            BOP.vocab_stats()
+        except Exception:  # noqa: BLE001
+            pass
+
+    import threading
+
+    threading.Thread(
+        target=_warm_startup_caches, daemon=True, name="warm_startup"
+    ).start()
 
     qml_dir = STUDIO / "qml"
     engine.addImportPath(str(qml_dir))

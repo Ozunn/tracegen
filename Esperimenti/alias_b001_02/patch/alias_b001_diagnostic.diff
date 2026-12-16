@@ -1,0 +1,69 @@
+--- a/studio/services/alias_b001_diagnostic.py
++++ b/studio/services/alias_b001_diagnostic.py
+@@ -6,7 +6,6 @@
+ from typing import Any
+ 
+ LOT = "alias_b001_01"
+-STRUCTURE = "N"
+ _ROOT = Path(__file__).resolve().parents[2]
+ PACK = _ROOT / "Esperimenti" / "alias_b001_01" / "prova_positiva"
+ PILOT = PACK / "data" / "pilot.json"
+@@ -133,26 +132,30 @@
+ 
+ def judgments() -> list[dict[str, Any]]:
+     from studio.services.oracle_porte_verify import judge
+-
++    from studio.services.porte_contract_evidence import audit
++
++    evidence = json.loads((PACK / "data" / "contract_evidence.json").read_text(encoding="utf-8"))
++    reviewed = audit(pilot(), evidence)["rows"]
+     rows = []
+-    for item in pilot().get("tuples") or []:
+-        pieces = _pieces(item)
+-        verdict = judge(pieces[0], pieces[1], pieces[2], STRUCTURE)
+-        formal = str(verdict.get("formal") or "FORMAL_UNKNOWN")
+-        rows.append({
+-            "porta": item.get("door"),
+-            "coordinate": list(item.get("coordinates") or []),
+-            "testo": item.get("text"),
+-            "formal": formal,
+-            "semantic": verdict.get("semantic"),
+-            "reasons": list(verdict.get("formal_reasons") or []),
+-            "unknown": list(verdict.get("unknown_reasons") or []),
+-            "production_allowed": False,
+-            "spiegazione": explain(verdict, pieces),
+-            "struttura": STRUCTURE,
+-            "lemma": verdict.get("lemma") or "",
+-            "printable": False,
+-        })
++    for item in reviewed:
++        pieces = _pieces({"door": item["porta"], "coordinates": item["coordinate"]})
++        if item["contract_frame"] == "NP_V_OBJ":
++            verdict = judge(*pieces, "N")
++        else:
++            # The legacy machine judge has no suitable frame; never force N.
++            verdict = {"formal": "FORMAL_UNKNOWN", "semantic": "SEMANTIC_UNKNOWN",
++                       "unknown_reasons": ["frame_non_coperto_dal_motore"]}
++        rows.append({**item, "formal": verdict.get("formal", "FORMAL_UNKNOWN"),
++                     "semantic": "SEMANTIC_UNKNOWN", "semantic_modeled": verdict.get("semantic"),
++                     "reasons": verdict.get("formal_reasons", []),
++                     "unknown": verdict.get("unknown_reasons", []),
++                     "struttura": item["contract_frame"], "lemma": verdict.get("lemma", ""),
++                     "spiegazione": ("Motore: " + verdict.get("formal", "FORMAL_UNKNOWN")
++                                     + " | Contratto annotato: " + item["contract_evidence"]
++                                     + " | Revisione GPT: " + item["editorial_recommendation"]
++                                     + " | " + item["review_reason"]
++                                     + " | Decisione autore e diritti separati. Non ammessa."),
++                     "printable": False, "production_allowed": False})
+     return rows
+ 
+ 
+@@ -259,7 +262,7 @@
+ def quality_view() -> dict[str, Any]:
+     rows = judgments()
+     counts = {"FORMAL_PASS": 0, "FORMAL_FAIL": 0, "FORMAL_UNKNOWN": 0}
+-    lines = ["Giudizio vero sulla struttura soggetto-verbo-complemento. Ammesse: 0."]
++    lines = ["Motore e contratti annotati distinti. Ammesse: 0."]
+     for row in rows:
+         counts[str(row["formal"])] = counts.get(str(row["formal"]), 0) + 1
+         coords = "-".join(str(n) for n in row["coordinate"])

@@ -1,0 +1,78 @@
+{
+  "PASS": 9,
+  "FAIL": 0,
+  "tests": [
+    {
+      "name": "valid_prefix_root",
+      "verdict": "PASS",
+      "starts_n": 32
+    },
+    {
+      "name": "valid_closure",
+      "verdict": "PASS",
+      "sentence": [
+        "adesso",
+        "potresti",
+        "ascoltare"
+      ]
+    },
+    {
+      "name": "out_of_catalog_choice",
+      "verdict": "PASS",
+      "state": "OUT_OF_CATALOG"
+    },
+    {
+      "name": "bundle_switch",
+      "verdict": "PASS"
+    },
+    {
+      "name": "revisit_open",
+      "verdict": "PASS",
+      "state": "OPEN_COMPATIBLE",
+      "continuations": [
+        "ascoltare",
+        "aspettare",
+        "cambiare",
+        "camminare",
+        "crescere",
+        "dubitare",
+        "esplorare",
+        "immaginare",
+        "imparare",
+        "leggere",
+        "osservare",
+        "parlare",
+        "provare",
+        "rallentare",
+        "respirare",
+        "ricominciare",
+        "riflettere",
+        "riposare",
+        "scegliere",
+        "scrivere",
+        "sorridere"
+      ]
+    },
+    {
+      "name": "undo",
+      "verdict": "PASS"
+    },
+    {
+      "name": "missing_catalog",
+      "verdict": "PASS",
+      "note": "engine_registry restituisce status UNKNOWN senza active_catalog_L"
+    },
+    {
+      "name": "delete_transition",
+      "verdict": "PASS",
+      "still_closed": false
+    },
+    {
+      "name": "reader_no_forced_suggestions",
+      "verdict": "PASS",
+      "note": "GUI Lettore non evidenzia continuazioni; Laboratorio si"
+    }
+  ],
+  "engine": "p3c_catalog",
+  "catalog_n": 390
+}

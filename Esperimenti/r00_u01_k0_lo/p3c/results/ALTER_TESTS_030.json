@@ -1,0 +1,48 @@
+{
+  "tests": [
+    {
+      "test": "custodisce_not_start",
+      "before": true,
+      "verdict": "PASS"
+    },
+    {
+      "test": "remove_singleton_breaks_cover",
+      "before_cover_heuristic": true,
+      "after_still_covers_all": false,
+      "verdict": "PASS",
+      "word": "a"
+    },
+    {
+      "test": "banned_word",
+      "verdict": "PASS"
+    },
+    {
+      "test": "horizon_incoherence_detected",
+      "long9_n": 4,
+      "verdict": "PASS",
+      "note": "engine horizon must be >= max formulation length"
+    },
+    {
+      "test": "window_positive_then_mutation",
+      "before_ok": true,
+      "after_ok": false,
+      "before_single": false,
+      "verdict": "PASS",
+      "before_failures": [
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 0,
+          "n": 4
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 1,
+          "n": 5
+        }
+      ]
+    }
+  ],
+  "PASS": 5,
+  "FAIL": 0,
+  "NOT_RUN": 0
+}

@@ -1,0 +1,84 @@
+{
+  "PASS": 8,
+  "FAIL": 0,
+  "tests": [
+    {
+      "test": "fields_173",
+      "verdict": "PASS",
+      "n": 173,
+      "by_area": {
+        "editorial": 10,
+        "ergonomics": 20,
+        "identity": 12,
+        "mathematics": 34,
+        "morphology": 24,
+        "semantics": 25,
+        "syntax": 25,
+        "usage": 23
+      }
+    },
+    {
+      "test": "sources_not_empty",
+      "verdict": "PASS",
+      "n": 45
+    },
+    {
+      "test": "registry_written",
+      "verdict": "PASS",
+      "by_state": {
+        "ENGINE_CONNECTED": 3,
+        "STUDIED": 27,
+        "ACQUIRED": 1,
+        "METHOD_STUDIED": 15
+      }
+    },
+    {
+      "test": "math_example_LMP_SPEC",
+      "verdict": "PASS",
+      "got": {
+        "D": 240,
+        "b1": 4,
+        "F1": 3840,
+        "b2": 8,
+        "F2": 15360
+      }
+    },
+    {
+      "test": "math_fixture_small",
+      "verdict": "PASS",
+      "bounds": {
+        "P": 4,
+        "d": 2,
+        "r": 2,
+        "r_effective": 2,
+        "K": 1,
+        "m": 3,
+        "D_min_necessary": 4,
+        "b_alternatives_min": 2,
+        "F_min_necessary": 16,
+        "sufficient": false,
+        "NOTE": "F e' formulazioni distinte raggiungibili come prima chiusura; non equivale a significati distinti; non generare F frasi a mano",
+        "proof_sketch": "D>=ceil(P*d/r) per conteggio occorrenze; ogni contesto aperto richiede P*K uscite, ciascuna parola copre <=r pagine => b; da ogni inizio, alberi di profondita m-1 con branching >=b => F>=D*b^(m-1)"
+      }
+    },
+    {
+      "test": "unifier_cura_multiple_readings",
+      "verdict": "PASS",
+      "readings_n": 3,
+      "different_outcomes": true
+    },
+    {
+      "test": "every_candidate_sheet_file",
+      "verdict": "PASS",
+      "sheets_n": 1011
+    },
+    {
+      "test": "lmp_docs_imported",
+      "verdict": "PASS",
+      "zip_match_expected": false,
+      "NOTE": "SHA zip atteso puo' differire se ZIP originale non presente; file content importati"
+    }
+  ],
+  "LOCK": false,
+  "LMP_AUTO_APPROVED": false
+}

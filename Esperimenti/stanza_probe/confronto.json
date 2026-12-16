@@ -1,0 +1,779 @@
+{
+  "definition_sha256": "be69a3b0d5f1cf81a0a1e14eca7ad357229c536c9f5571c80be87baadfbfcd9c",
+  "patched": false,
+  "patch_candidate": false,
+  "patch_note": "Grammatica, taglio, ruolo e semantica restano separati. Un taglio chiuso non e' un giudizio formale. Nessuna patch del parser.",
+  "prima": {
+    "non_ricompone": 0,
+    "ruolo_scambiato": 0,
+    "controesempio_noto_fallito": 1,
+    "errori_totali": 0,
+    "astensioni_pezzi": 46,
+    "astensioni_ruolo": 21,
+    "astensioni_taglio": 0,
+    "astensioni_controesempio": 8,
+    "frasi_intere_non_lette": 71,
+    "deboli_non_errore": 0,
+    "semantici_non_formali": 1
+  },
+  "dopo": {
+    "non_ricompone": 0,
+    "ruolo_scambiato": 2,
+    "controesempio_noto_fallito": 1,
+    "errori_totali": 0,
+    "astensioni_pezzi": 0,
+    "astensioni_ruolo": 7,
+    "astensioni_taglio": 38,
+    "astensioni_controesempio": 8,
+    "frasi_intere_non_lette": 0,
+    "deboli_non_errore": 0,
+    "semantici_non_formali": 1
+  },
+  "assi_prima": {
+    "grammatica": {
+      "errori": 1,
+      "astensioni": 125
+    },
+    "taglio": {
+      "non_ricompone": 0,
+      "astensioni": 0
+    },
+    "ruolo": {
+      "scambi": 0,
+      "astensioni": 21
+    },
+    "semantica": {
+      "non_formali": 1
+    }
+  },
+  "assi_dopo": {
+    "grammatica": {
+      "errori": 1,
+      "astensioni": 8
+    },
+    "taglio": {
+      "non_ricompone": 0,
+      "astensioni": 38
+    },
+    "ruolo": {
+      "scambi": 2,
+      "astensioni": 7
+    },
+    "semantica": {
+      "non_formali": 1
+    }
+  },
+  "semi": 72,
+  "segnali_taglio_semi": {
+    "oggetto_assente": 6,
+    "copertura": 8,
+    "chiuso": 34,
+    "manca_soggetto": 19,
+    "radice_non_verbale": 5
+  },
+  "ram_pct_stanza": 59,
+  "righe_semi": [
+    {
+      "id": "GPT-SEM-A-01",
+      "prima": [],
+      "dopo": [],
+      "segnale": "oggetto_assente",
+      "funzioni_prima": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-A-02",
+      "prima": [],
+      "dopo": [],
+      "segnale": "copertura",
+      "funzioni_prima": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-D-01",
+      "prima": [],
+      "dopo": [],
+      "segnale": "manca_soggetto",
+      "funzioni_prima": [
+        "predicate",
+        "nominal",
+        "unknown"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-D-02",
+      "prima": [],
+      "dopo": [],
+      "segnale": "manca_soggetto",
+      "funzioni_prima": [
+        "unknown",
+        "nominal",
+        "unknown"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-D-03",
+      "prima": [],
+      "dopo": [],
+      "segnale": "manca_soggetto",
+      "funzioni_prima": [
+        "unknown",
+        "nominal",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-E-02",
+      "prima": [],
+      "dopo": [],
+      "segnale": "oggetto_assente",
+      "funzioni_prima": [
+        "broken",
+        "nominal",
+        "unknown"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-F-01",
+      "prima": [],
+      "dopo": [],
+      "segnale": "copertura",
+      "funzioni_prima": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-G-01",
+      "prima": [],
+      "dopo": [],
+      "segnale": "radice_non_verbale",
+      "funzioni_prima": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-H-03",
+      "prima": [],
+      "dopo": [],
+      "segnale": "copertura",
+      "funzioni_prima": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-J-01",
+      "prima": [],
+      "dopo": [],
+      "segnale": "oggetto_assente",
+      "funzioni_prima": [
+        "broken",
+        "nominal",
+        "predicate"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-J-02",
+      "prima": [],
+      "dopo": [
+        "ruolo_scambiato"
+      ],
+      "segnale": "chiuso",
+      "funzioni_prima": [
+        "broken",
+        "nominal",
+        "predicate"
+      ],
+      "pezzi_dopo": [
+        "Se la strada cambia, il punto di partenza",
+        "conserva",
+        "il proprio significato."
+      ],
+      "etichette_dopo": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ]
+    },
+    {
+      "id": "GPT-SEM-K-02",
+      "prima": [],
+      "dopo": [],
+      "segnale": "radice_non_verbale",
+      "funzioni_prima": [
+        "nominal",
+        "unknown",
+        "unknown"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-K-03",
+      "prima": [],
+      "dopo": [],
+      "segnale": "copertura",
+      "funzioni_prima": [
+        "unknown",
+        "unknown",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-L-01",
+      "prima": [],
+      "dopo": [],
+      "segnale": "copertura",
+      "funzioni_prima": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-L-03",
+      "prima": [],
+      "dopo": [],
+      "segnale": "oggetto_assente",
+      "funzioni_prima": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-M-01",
+      "prima": [],
+      "dopo": [],
+      "segnale": "copertura",
+      "funzioni_prima": [
+        "nominal",
+        "unknown",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-N-02",
+      "prima": [],
+      "dopo": [],
+      "segnale": "radice_non_verbale",
+      "funzioni_prima": [
+        "broken",
+        "nominal",
+        "predicate"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-Q-01",
+      "prima": [],
+      "dopo": [],
+      "segnale": "manca_soggetto",
+      "funzioni_prima": [
+        "unknown",
+        "nominal",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-Q-02",
+      "prima": [],
+      "dopo": [],
+      "segnale": "radice_non_verbale",
+      "funzioni_prima": [
+        "predicate",
+        "nominal",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-Q-03",
+      "prima": [],
+      "dopo": [],
+      "segnale": "oggetto_assente",
+      "funzioni_prima": [
+        "unknown",
+        "nominal",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-S-01",
+      "prima": [],
+      "dopo": [],
+      "segnale": "oggetto_assente",
+      "funzioni_prima": [
+        "broken",
+        "nominal",
+        "predicate"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-S-02",
+      "prima": [],
+      "dopo": [
+        "ruolo_scambiato"
+      ],
+      "segnale": "chiuso",
+      "funzioni_prima": [
+        "broken",
+        "nominal",
+        "predicate"
+      ],
+      "pezzi_dopo": [
+        "Davanti a ciò che finisce, una parola",
+        "conserva",
+        "il suo valore."
+      ],
+      "etichette_dopo": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ]
+    },
+    {
+      "id": "GPT-SEM-S-03",
+      "prima": [],
+      "dopo": [],
+      "segnale": "radice_non_verbale",
+      "funzioni_prima": [
+        "broken",
+        "nominal",
+        "predicate"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-U-01",
+      "prima": [],
+      "dopo": [],
+      "segnale": "copertura",
+      "funzioni_prima": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-U-02",
+      "prima": [],
+      "dopo": [],
+      "segnale": "copertura",
+      "funzioni_prima": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-V-01",
+      "prima": [],
+      "dopo": [],
+      "segnale": "manca_soggetto",
+      "funzioni_prima": [
+        "broken",
+        "predicate",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-V-02",
+      "prima": [],
+      "dopo": [],
+      "segnale": "manca_soggetto",
+      "funzioni_prima": [
+        "broken",
+        "predicate",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-V-03",
+      "prima": [],
+      "dopo": [],
+      "segnale": "manca_soggetto",
+      "funzioni_prima": [
+        "broken",
+        "predicate",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-W-01",
+      "prima": [],
+      "dopo": [],
+      "segnale": "manca_soggetto",
+      "funzioni_prima": [
+        "broken",
+        "predicate",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-W-02",
+      "prima": [],
+      "dopo": [],
+      "segnale": "manca_soggetto",
+      "funzioni_prima": [
+        "broken",
+        "predicate",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-W-03",
+      "prima": [],
+      "dopo": [],
+      "segnale": "manca_soggetto",
+      "funzioni_prima": [
+        "broken",
+        "ambiguous",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-X-01",
+      "prima": [],
+      "dopo": [],
+      "segnale": "manca_soggetto",
+      "funzioni_prima": [
+        "broken",
+        "ambiguous",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-X-02",
+      "prima": [],
+      "dopo": [],
+      "segnale": "manca_soggetto",
+      "funzioni_prima": [
+        "broken",
+        "predicate",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-X-03",
+      "prima": [],
+      "dopo": [],
+      "segnale": "manca_soggetto",
+      "funzioni_prima": [
+        "broken",
+        "predicate",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-Y-01",
+      "prima": [],
+      "dopo": [],
+      "segnale": "manca_soggetto",
+      "funzioni_prima": [
+        "broken",
+        "predicate",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-Y-02",
+      "prima": [],
+      "dopo": [],
+      "segnale": "manca_soggetto",
+      "funzioni_prima": [
+        "broken",
+        "predicate",
+        "unknown"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-Y-03",
+      "prima": [],
+      "dopo": [],
+      "segnale": "manca_soggetto",
+      "funzioni_prima": [
+        "broken",
+        "predicate",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-Z-01",
+      "prima": [],
+      "dopo": [],
+      "segnale": "manca_soggetto",
+      "funzioni_prima": [
+        "broken",
+        "predicate",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-Z-02",
+      "prima": [],
+      "dopo": [],
+      "segnale": "manca_soggetto",
+      "funzioni_prima": [
+        "broken",
+        "predicate",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    },
+    {
+      "id": "GPT-SEM-Z-03",
+      "prima": [],
+      "dopo": [],
+      "segnale": "manca_soggetto",
+      "funzioni_prima": [
+        "broken",
+        "predicate",
+        "nominal"
+      ],
+      "pezzi_dopo": [],
+      "etichette_dopo": []
+    }
+  ],
+  "righe_controesempi": [
+    {
+      "id": "jsonl-1",
+      "kind": "accordo",
+      "prima": "ok",
+      "dopo": "ok",
+      "formal": "FORMAL_FAIL",
+      "segnale": "chiuso"
+    },
+    {
+      "id": "jsonl-2",
+      "kind": "oggetto",
+      "prima": "ok",
+      "dopo": "ok",
+      "formal": "FORMAL_FAIL",
+      "segnale": "oggetto_assente"
+    },
+    {
+      "id": "jsonl-3",
+      "kind": "due_frasi",
+      "prima": "ok",
+      "dopo": "ok",
+      "formal": "FORMAL_FAIL",
+      "segnale": "due_frasi"
+    },
+    {
+      "id": "jsonl-4",
+      "kind": "modale",
+      "prima": "ok",
+      "dopo": "ok",
+      "formal": "FORMAL_FAIL",
+      "segnale": "modale_senza_infinito"
+    },
+    {
+      "id": "jsonl-5",
+      "kind": "semantic",
+      "prima": "ok",
+      "dopo": "ok",
+      "formal": "FORMAL_PASS",
+      "segnale": "chiuso"
+    },
+    {
+      "id": "jsonl-6",
+      "kind": "fail_or_unknown",
+      "prima": "errore",
+      "dopo": "errore",
+      "formal": "FORMAL_PASS",
+      "segnale": "chiuso"
+    },
+    {
+      "id": "silenzio",
+      "kind": "oggetto",
+      "prima": "ok",
+      "dopo": "ok",
+      "formal": "FORMAL_FAIL",
+      "segnale": "oggetto_assente"
+    },
+    {
+      "id": "revf-0",
+      "kind": "ruolo",
+      "prima": "ok",
+      "dopo": "ok",
+      "formal": "FORMAL_FAIL",
+      "segnale": "radice_non_verbale"
+    },
+    {
+      "id": "revf-1",
+      "kind": "ruolo",
+      "prima": "ok",
+      "dopo": "ok",
+      "formal": "FORMAL_FAIL",
+      "segnale": "radice_non_verbale"
+    },
+    {
+      "id": "revf-2",
+      "kind": "ruolo",
+      "prima": "ok",
+      "dopo": "ok",
+      "formal": "FORMAL_FAIL",
+      "segnale": "manca_soggetto"
+    },
+    {
+      "id": "revf-3",
+      "kind": "ruolo",
+      "prima": "ok",
+      "dopo": "ok",
+      "formal": "FORMAL_FAIL",
+      "segnale": "oggetto_assente"
+    },
+    {
+      "id": "revf-4",
+      "kind": "ruolo",
+      "prima": "ok",
+      "dopo": "ok",
+      "formal": "FORMAL_FAIL",
+      "segnale": "due_frasi"
+    },
+    {
+      "id": "debole-0",
+      "kind": "debole",
+      "prima": "astensione",
+      "dopo": "astensione",
+      "formal": null,
+      "segnale": "chiuso"
+    },
+    {
+      "id": "debole-1",
+      "kind": "debole",
+      "prima": "astensione",
+      "dopo": "astensione",
+      "formal": null,
+      "segnale": "chiuso"
+    },
+    {
+      "id": "debole-2",
+      "kind": "debole",
+      "prima": "astensione",
+      "dopo": "astensione",
+      "formal": null,
+      "segnale": "chiuso"
+    },
+    {
+      "id": "debole-3",
+      "kind": "debole",
+      "prima": "astensione",
+      "dopo": "astensione",
+      "formal": null,
+      "segnale": "chiuso"
+    },
+    {
+      "id": "debole-4",
+      "kind": "debole",
+      "prima": "astensione",
+      "dopo": "astensione",
+      "formal": null,
+      "segnale": "manca_soggetto"
+    },
+    {
+      "id": "debole-5",
+      "kind": "debole",
+      "prima": "astensione",
+      "dopo": "astensione",
+      "formal": null,
+      "segnale": "manca_soggetto"
+    },
+    {
+      "id": "debole-6",
+      "kind": "debole",
+      "prima": "astensione",
+      "dopo": "astensione",
+      "formal": null,
+      "segnale": "manca_soggetto"
+    },
+    {
+      "id": "debole-7",
+      "kind": "debole",
+      "prima": "astensione",
+      "dopo": "astensione",
+      "formal": null,
+      "segnale": "manca_soggetto"
+    }
+  ]
+}

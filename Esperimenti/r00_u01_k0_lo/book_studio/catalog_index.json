@@ -1,0 +1,28 @@
+{
+  "version": "single_active_book_032_s00_revb",
+  "policy": "SINGLE_ACTIVE_BOOK",
+  "default_id": "CURRENT",
+  "configs": [
+    {
+      "id": "CURRENT",
+      "title": "Micro-oracolo simbolico S00 · 12 pagine (CANDIDATE)",
+      "short": "Oracolo simbolico S00",
+      "profile": "SYMBOLIC_PATH",
+      "tags": [
+        "symbolic",
+        "s00",
+        "current",
+        "revb"
+      ],
+      "bundle": "bundles/CURRENT_BOOK.json",
+      "n_pages": 12,
+      "n_occ": 24,
+      "words_per_page": 2,
+      "user_label": "Micro-gate S00 REV.B. Compatibilita' integrale candidate. Non certificato. Target 100x60 non dimostrato.",
+      "certified": false,
+      "editorial_status": "EDITORIAL_PENDING",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP"
+    }
+  ],
+  "archive_note": "CURRENT precedente (P3C) archiviato in book_studio/archive/. All-start/P3C misto: storici in Evergreen/archive_contracts/."
+}

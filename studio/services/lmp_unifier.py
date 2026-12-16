@@ -67,8 +67,24 @@ def transition(state: dict[str, Any], word: str, readings: list[dict[str, Any]])
             if "needs_noun" in new_obs:
                 new_obs.remove("needs_noun")
                 closed.append("needs_noun")
+            if "needs_object" in new_obs:
+                new_obs.remove("needs_object")
+                closed.append("needs_object")
         if upos in {"VERB", "AUX"} and mood == "Ind":
             opened.append("indicative_clause")
+        # Valenza T-PAS (solo VALIDATED): apre obblighi; UNKNOWN non inventa
+        if upos in {"VERB", "AUX"}:
+            val = state.get("lmp_valence")
+            if not isinstance(val, dict) and r.get("lemma"):
+                from studio.services import lmp_valence as LVAL
+
+                val = LVAL.valence_for_lemma(str(r.get("lemma") or ""))
+            if isinstance(val, dict) and val.get("status") == "VALIDATED_SOURCE":
+                for ob in val.get("obligations_open") or []:
+                    ob_s = str(ob)
+                    if ob_s and ob_s not in new_obs:
+                        new_obs.append(ob_s)
+                        opened.append(ob_s)
         produced.append(
             {
                 "word": word,
@@ -110,3 +126,74 @@ def token_fits_role(token: dict[str, Any], role: str) -> bool:
     rs = readings_from_tags(tags, lemmas)
     out = transition({"require_upos": upos}, str(token.get("form") or ""), rs)
     return bool(out.get("ok"))
+
+
+def compose_path(steps: list[dict[str, Any]]) -> dict[str, Any]:
+    """Unifica un percorso Spezza/Mix (ruoli in ordine): obblighi residui = FAIL.
+
+    UNKNOWN valenza non apre obblighi. Solo VALIDATED (es. needs_object) vincola.
+    """
+    state: dict[str, Any] = {"obligations": []}
+    trace: list[dict[str, Any]] = []
+    for i, step in enumerate(steps or []):
+        role = str(step.get("role") or "").upper()
+        upos = _ROLE_UPOS.get(role)
+        if not upos:
+            return {
+                "ok": False,
+                "reason": "unknown_role",
+                "step": i,
+                "role": role,
+                "trace": trace,
+                "obligations_residual": list(state.get("obligations") or []),
+            }
+        form = str(step.get("form") or "")
+        tags = [str(t) for t in (step.get("tags") or []) if t]
+        lemmas = list(step.get("lemmas") or [])
+        if tags:
+            rs = readings_from_tags(tags, lemmas)
+        else:
+            # lettura sintetica da lmp_upos dichiarato
+            declared = step.get("lmp_upos") or [upos]
+            if isinstance(declared, str):
+                declared = [declared]
+            rs = [
+                {
+                    "reading_id": f"decl:{form}",
+                    "lemma": lemmas[0] if lemmas else form,
+                    "tag": "",
+                    "traits": {"morphology.upos": declared[0] if declared else upos},
+                }
+            ]
+        st = {
+            "obligations": list(state.get("obligations") or []),
+            "require_upos": upos,
+            "lmp_valence": step.get("lmp_valence"),
+        }
+        out = transition(st, form, rs)
+        if not out.get("ok"):
+            return {
+                "ok": False,
+                "reason": "no_compatible_reading",
+                "step": i,
+                "form": form,
+                "role": role,
+                "excluded": out.get("excluded_readings") or [],
+                "trace": trace,
+                "obligations_residual": list(state.get("obligations") or []),
+            }
+        produced = list(out.get("transitions") or [])
+        best = min(
+            produced,
+            key=lambda t: len(t.get("obligations_residual") or []),
+        )
+        state = {"obligations": list(best.get("obligations_residual") or [])}
+        trace.append(best)
+    residual = list(state.get("obligations") or [])
+    return {
+        "ok": len(residual) == 0,
+        "reason": "" if not residual else "obligations_residual",
+        "obligations_residual": residual,
+        "trace": trace,
+        "steps_n": len(trace),
+    }

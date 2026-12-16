@@ -37,8 +37,8 @@ Rectangle {
             IconButton {
                 iconName: page.selected >= 0 && page.rows[page.selected].locked ? "lock" : "lock-open"
                 tip: page.selected >= 0 && page.rows[page.selected].locked
-                     ? "Sblocca (puo' essere rigenerato)"
-                     : "Blocca: non toccare in rigenerazione; usa nelle fasi successive"
+                     ? "Togli Lock Alias (puo' essere rigenerato / rastrello di nuovo attivo)"
+                     : "Lock Alias: cosi' com'e' verso Mix e libro; rastrello non lo sospende"
                 enabled: page.selected >= 0
                 primary: page.selected >= 0 && page.rows[page.selected].locked
                 onClicked: page.toggleLock()

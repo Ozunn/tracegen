@@ -1,0 +1,61 @@
+{
+  "version": "architecture-021",
+  "all_rc0": true,
+  "steps": [
+    {
+      "mod": "mcheck/test_compact_021.py",
+      "rc": 0
+    },
+    {
+      "mod": "mcheck/bad_h_enumerate_021.py",
+      "rc": 0
+    },
+    {
+      "mod": "architecture/p1_ring_experiment.py",
+      "rc": 0
+    },
+    {
+      "mod": "architecture/navigation_profiles_021.py",
+      "rc": 0
+    },
+    {
+      "mod": "architecture/density_studies_021.py",
+      "rc": 0
+    },
+    {
+      "mod": "catalog/build_thought_catalog.py",
+      "rc": 0
+    },
+    {
+      "mod": "architecture/build_probe_html.py",
+      "rc": 0
+    },
+    {
+      "mod": "certificate/certifier_v6.py",
+      "rc": 0
+    },
+    {
+      "mod": "mcheck/fix_019_metrics.py",
+      "rc": 0
+    }
+  ],
+  "AUTHORIAL_case_ok": true,
+  "zip_case_note": "ZIP 020 poteva fallire su FS case-sensitive; nome canonico AUTHORIAL_THOUGHTS.jsonl",
+  "P1_reproduced": true,
+  "BAD_H_match": true,
+  "catalog": {
+    "ORIGINAL": 15,
+    "SOURCE_DERIVED": 10,
+    "MODEL_VALIDATED_concepts": 5,
+    "G0_G3_FORMALLY_VALIDATED_concepts": 1,
+    "BOOK_REACHABLE_concepts": 5,
+    "EDITORIALLY_APPROVED": 0,
+    "AUTH03_not_validated": true,
+    "concepts_n": 25,
+    "formulations_n": 30,
+    "cores": 4
+  },
+  "LOCK": false,
+  "K1_official": false,
+  "CLAIM": "ARCHITECTURE_RESEARCH_PARTIAL"
+}

@@ -1,0 +1,15 @@
+test_bare_inf_not_np (__main__.Test.test_bare_inf_not_np) ... ok
+test_empty_article (__main__.Test.test_empty_article) ... ok
+test_free_relative (__main__.Test.test_free_relative) ... ok
+test_missing_object (__main__.Test.test_missing_object) ... ok
+test_multiarg_not_one (__main__.Test.test_multiarg_not_one) ... ok
+test_nested_inf_not_clause (__main__.Test.test_nested_inf_not_clause) ... ok
+test_no_match_unknown (__main__.Test.test_no_match_unknown) ... ok
+test_nominal_nested_inf (__main__.Test.test_nominal_nested_inf) ... ok
+test_preposition_and_inf (__main__.Test.test_preposition_and_inf) ... ok
+test_unknown_not_obj (__main__.Test.test_unknown_not_obj) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.000s
+
+OK

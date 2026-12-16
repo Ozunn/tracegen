@@ -1,0 +1,75 @@
+{
+  "steps": [
+    {
+      "script": "audit_gate028_029.py",
+      "code": 0,
+      "stdout_tail": "{\n  \"thoughts_distinct\": 45,\n  \"forms_distinct\": 85,\n  \"template_n\": 270,\n  \"unk_frame\": 710,\n  \"identical_top\": [\n    \"posso ancora cambiare ora\",\n    330\n  ]\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "import_original_pilot_029.py",
+      "code": 0,
+      "stdout_tail": "{\n  \"ok\": true,\n  \"forms_32\": true,\n  \"formulations_390\": true,\n  \"open_134\": true,\n  \"succ_open_7\": true,\n  \"succ_all_8\": true,\n  \"mandatory_pair\": true,\n  \"pages_200_pass\": true,\n  \"checks\": 27000\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "thoughts_editorial_029.py",
+      "code": 0,
+      "stdout_tail": "{\n  \"texts\": 100,\n  \"semantics\": 100,\n  \"formulations\": 100,\n  \"forms\": 352,\n  \"families_branching\": 35\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "profiles_matrix_029.py",
+      "code": 0,
+      "stdout_tail": "{\n  \"D\": 319,\n  \"complete\": 0,\n  \"singletons\": 251,\n  \"M\": 267,\n  \"branching_families\": 19\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "policy_engine_029.py",
+      "code": 0,
+      "stdout_tail": "{\n  \"PASS\": 4,\n  \"FAIL\": 0,\n  \"UNKNOWN\": 1,\n  \"blacklist_n\": 5,\n  \"restrictions_n\": 3\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "reproduce_gpt_d40_029.py",
+      "code": 0,
+      "stdout_tail": "{\n  \"status\": \"OPTIMAL\",\n  \"compat\": 433,\n  \"unique\": 100,\n  \"verify_ok\": true,\n  \"sets\": 23,\n  \"singletons\": 12\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "cpsat_book_029.py",
+      "code": 0,
+      "stdout_tail": "{\n  \"n_runs\": 5,\n  \"rebuilt_d40\": {\n    \"status\": \"OPTIMAL\",\n    \"compat\": 433,\n    \"unique\": 100,\n    \"verify\": true,\n    \"M\": 14,\n    \"D\": 42\n  },\n  \"density_gt_D\": \"INFEASIBLE\"\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "scale_analysis_029.py",
+      "code": 0,
+      "stdout_tail": "{\n  \"D\": 319,\n  \"M\": 267,\n  \"S\": 251,\n  \"d40\": \"INFEASIBLE\",\n  \"d60\": \"INFEASIBLE\",\n  \"d80\": \"INFEASIBLE\"\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "alter_tests_029.py",
+      "code": 0,
+      "stdout_tail": "{\n  \"PASS\": 8,\n  \"FAIL\": 0,\n  \"UNKNOWN\": 3,\n  \"NOT_RUN\": 0,\n  \"catalog_n\": 88\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "test_p3c_catalog_029.py",
+      "code": 0,
+      "stdout_tail": "{\n  \"PASS\": 9,\n  \"FAIL\": 0\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "verify_independent_029.py",
+      "code": 0,
+      "stdout_tail": "{\n  \"PASS\": 2,\n  \"FAIL\": 0,\n  \"NOT_RUN\": 1\n}\n",
+      "stderr_tail": ""
+    }
+  ],
+  "all_zero": true,
+  "LOCK": false,
+  "EDITORIALLY_APPROVED": false,
+  "P3_UNIVERSAL": "SUSPENDED",
+  "PLAN_B": "NOT_ACTIVATED"
+}

@@ -1,0 +1,1798 @@
+{
+  "license_morphud": "CC-BY-SA 2.0 Morph-it. Estratto delle sole forme usate.",
+  "license_flexit": "MIT. Estratto delle sole forme usate.",
+  "tpas": "NON INCLUSO. CC BY-NC 4.0, non redistribuito.",
+  "forms": {
+    "la": {
+      "morphud": [
+        {
+          "lemma": "il",
+          "upos": "DET",
+          "feats": "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+        },
+        {
+          "lemma": "la",
+          "upos": "PRON",
+          "feats": "Clitic=Yes|Gender=Fem|Number=Sing|Person=3|PronType=Prs"
+        }
+      ],
+      "flexit": []
+    },
+    "biografia": {
+      "morphud": [
+        {
+          "lemma": "biografia",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "biografia",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "il": {
+      "morphud": [
+        {
+          "lemma": "il",
+          "upos": "DET",
+          "feats": "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+        }
+      ],
+      "flexit": []
+    },
+    "cambiamento": {
+      "morphud": [
+        {
+          "lemma": "cambiamento",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "cambiamento",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "cammino": {
+      "morphud": [
+        {
+          "lemma": "camminare",
+          "upos": "VERB",
+          "feats": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+        },
+        {
+          "lemma": "cammino",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "cammino",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "capacità": {
+      "morphud": [
+        {
+          "lemma": "capacità",
+          "upos": "NOUN",
+          "feats": "Gender=Fem"
+        }
+      ],
+      "flexit": []
+    },
+    "carattere": {
+      "morphud": [
+        {
+          "lemma": "carattere",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "carattere",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "cicatrice": {
+      "morphud": [
+        {
+          "lemma": "cicatrice",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "cicatrice",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "consapevolezza": {
+      "morphud": [
+        {
+          "lemma": "consapevolezza",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "consapevolezza",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "contegno": {
+      "morphud": [
+        {
+          "lemma": "contegno",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "contegno",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "contraddizione": {
+      "morphud": [
+        {
+          "lemma": "contraddizione",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "contraddizione",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "coscienza": {
+      "morphud": [
+        {
+          "lemma": "coscienza",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "coscienza",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "desiderio": {
+      "morphud": [
+        {
+          "lemma": "desiderio",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "desiderio",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "disposizione": {
+      "morphud": [
+        {
+          "lemma": "disposizione",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "disposizione",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "dubbio": {
+      "morphud": [
+        {
+          "lemma": "dubbio",
+          "upos": "ADJ",
+          "feats": "Gender=Masc|Number=Sing"
+        },
+        {
+          "lemma": "dubbio",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "dubbio",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        },
+        {
+          "lemma": "dubbio",
+          "pos": "ms",
+          "number": "sing"
+        }
+      ]
+    },
+    "fisionomia": {
+      "morphud": [
+        {
+          "lemma": "fisionomia",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "fisionomia",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "fragilità": {
+      "morphud": [
+        {
+          "lemma": "fragilità",
+          "upos": "NOUN",
+          "feats": "Gender=Fem"
+        }
+      ],
+      "flexit": []
+    },
+    "gesto": {
+      "morphud": [
+        {
+          "lemma": "gesto",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "gesto",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        },
+        {
+          "lemma": "gesto",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        },
+        {
+          "lemma": "gesto",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "limite": {
+      "morphud": [
+        {
+          "lemma": "limite",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "limite",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "maturità": {
+      "morphud": [
+        {
+          "lemma": "maturità",
+          "upos": "NOUN",
+          "feats": "Gender=Fem"
+        }
+      ],
+      "flexit": []
+    },
+    "memoria": {
+      "morphud": [
+        {
+          "lemma": "memoria",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "memoria",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "nome": {
+      "morphud": [
+        {
+          "lemma": "nome",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "nome",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "passato": {
+      "morphud": [
+        {
+          "lemma": "passare",
+          "upos": "VERB",
+          "feats": "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+        },
+        {
+          "lemma": "passato",
+          "upos": "ADJ",
+          "feats": "Gender=Masc|Number=Sing"
+        },
+        {
+          "lemma": "passato",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "passato",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        },
+        {
+          "lemma": "passato",
+          "pos": "ms",
+          "number": "sing"
+        }
+      ]
+    },
+    "pensiero": {
+      "morphud": [
+        {
+          "lemma": "pensiero",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "pensiero",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "personalità": {
+      "morphud": [
+        {
+          "lemma": "personalità",
+          "upos": "NOUN",
+          "feats": "Gender=Fem"
+        }
+      ],
+      "flexit": []
+    },
+    "prospettiva": {
+      "morphud": [
+        {
+          "lemma": "prospettiva",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        },
+        {
+          "lemma": "prospettivo",
+          "upos": "ADJ",
+          "feats": "Gender=Fem|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "prospettiva",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        },
+        {
+          "lemma": "prospettivo",
+          "pos": "fs",
+          "number": "sing"
+        }
+      ]
+    },
+    "pudore": {
+      "morphud": [
+        {
+          "lemma": "pudore",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "pudore",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "retaggio": {
+      "morphud": [
+        {
+          "lemma": "retaggio",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "retaggio",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "ricordo": {
+      "morphud": [
+        {
+          "lemma": "ricordare",
+          "upos": "VERB",
+          "feats": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+        },
+        {
+          "lemma": "ricordo",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "ricordo",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "ritratto": {
+      "morphud": [
+        {
+          "lemma": "ritrarre",
+          "upos": "VERB",
+          "feats": "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+        },
+        {
+          "lemma": "ritrattare",
+          "upos": "VERB",
+          "feats": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+        },
+        {
+          "lemma": "ritratto",
+          "upos": "ADJ",
+          "feats": "Gender=Masc|Number=Sing"
+        },
+        {
+          "lemma": "ritratto",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "ritratto",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        },
+        {
+          "lemma": "ritratto",
+          "pos": "ms",
+          "number": "sing"
+        }
+      ]
+    },
+    "scelta": {
+      "morphud": [
+        {
+          "lemma": "scegliere",
+          "upos": "VERB",
+          "feats": "Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part"
+        },
+        {
+          "lemma": "scelta",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        },
+        {
+          "lemma": "scelto",
+          "upos": "ADJ",
+          "feats": "Gender=Fem|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "scelta",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "sensibilità": {
+      "morphud": [
+        {
+          "lemma": "sensibilità",
+          "upos": "NOUN",
+          "feats": "Gender=Fem"
+        }
+      ],
+      "flexit": []
+    },
+    "somiglianza": {
+      "morphud": [
+        {
+          "lemma": "somiglianza",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "somiglianza",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "spontaneità": {
+      "morphud": [
+        {
+          "lemma": "spontaneità",
+          "upos": "NOUN",
+          "feats": "Gender=Fem"
+        }
+      ],
+      "flexit": []
+    },
+    "storia": {
+      "morphud": [
+        {
+          "lemma": "storia",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "storia",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "talento": {
+      "morphud": [
+        {
+          "lemma": "talentare",
+          "upos": "VERB",
+          "feats": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+        },
+        {
+          "lemma": "talento",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "talento",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "temperamento": {
+      "morphud": [
+        {
+          "lemma": "temperamento",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "temperamento",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "testimonianza": {
+      "morphud": [
+        {
+          "lemma": "testimonianza",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "testimonianza",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "traccia": {
+      "morphud": [
+        {
+          "lemma": "traccia",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        },
+        {
+          "lemma": "tracciare",
+          "upos": "VERB",
+          "feats": "Mood=Imp|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin"
+        },
+        {
+          "lemma": "tracciare",
+          "upos": "VERB",
+          "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "traccia",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "vissuto": {
+      "morphud": [
+        {
+          "lemma": "vissuto",
+          "upos": "ADJ",
+          "feats": "Gender=Masc|Number=Sing"
+        },
+        {
+          "lemma": "vissuto",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        },
+        {
+          "lemma": "vivere",
+          "upos": "VERB",
+          "feats": "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "vissuto",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        },
+        {
+          "lemma": "vissuto",
+          "pos": "ms",
+          "number": "sing"
+        }
+      ]
+    },
+    "vocazione": {
+      "morphud": [
+        {
+          "lemma": "vocazione",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "vocazione",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "voce": {
+      "morphud": [
+        {
+          "lemma": "voce",
+          "upos": "NOUN",
+          "feats": "Number=Sing"
+        },
+        {
+          "lemma": "voce",
+          "upos": "PROPN",
+          "feats": "_"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "voce",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "volontà": {
+      "morphud": [
+        {
+          "lemma": "volontà",
+          "upos": "NOUN",
+          "feats": "Gender=Fem"
+        }
+      ],
+      "flexit": []
+    },
+    "volto": {
+      "morphud": [
+        {
+          "lemma": "volgere",
+          "upos": "VERB",
+          "feats": "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+        },
+        {
+          "lemma": "voltare",
+          "upos": "VERB",
+          "feats": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+        },
+        {
+          "lemma": "volto",
+          "upos": "ADJ",
+          "feats": "Gender=Masc|Number=Sing"
+        },
+        {
+          "lemma": "volto",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "volto",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "conserva": {
+      "morphud": [
+        {
+          "lemma": "conserva",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        },
+        {
+          "lemma": "conservare",
+          "upos": "VERB",
+          "feats": "Mood=Imp|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin"
+        },
+        {
+          "lemma": "conservare",
+          "upos": "VERB",
+          "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "conserva",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "a": {
+      "morphud": [
+        {
+          "lemma": "a",
+          "upos": "ADP",
+          "feats": "_"
+        }
+      ],
+      "flexit": []
+    },
+    "volte": {
+      "morphud": [
+        {
+          "lemma": "volgere",
+          "upos": "VERB",
+          "feats": "Gender=Fem|Number=Plur|Tense=Past|VerbForm=Part"
+        },
+        {
+          "lemma": "volta",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Plur"
+        },
+        {
+          "lemma": "volto",
+          "upos": "ADJ",
+          "feats": "Gender=Fem|Number=Plur"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "volta",
+          "pos": "NOUN-F:p",
+          "number": "plur"
+        },
+        {
+          "lemma": "volto",
+          "pos": "fp",
+          "number": "plur"
+        }
+      ]
+    },
+    "riesce": {
+      "morphud": [
+        {
+          "lemma": "riuscire",
+          "upos": "VERB",
+          "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+        }
+      ],
+      "flexit": []
+    },
+    "far": {
+      "morphud": [
+        {
+          "lemma": "far",
+          "upos": "PROPN",
+          "feats": "_"
+        },
+        {
+          "lemma": "fare",
+          "upos": "VERB",
+          "feats": "VerbForm=Inf"
+        }
+      ],
+      "flexit": []
+    },
+    "emergere": {
+      "morphud": [
+        {
+          "lemma": "emergere",
+          "upos": "VERB",
+          "feats": "VerbForm=Inf"
+        }
+      ],
+      "flexit": []
+    },
+    "esprime": {
+      "morphud": [
+        {
+          "lemma": "esprimere",
+          "upos": "VERB",
+          "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+        }
+      ],
+      "flexit": []
+    },
+    "indica": {
+      "morphud": [
+        {
+          "lemma": "indicare",
+          "upos": "VERB",
+          "feats": "Mood=Imp|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin"
+        },
+        {
+          "lemma": "indicare",
+          "upos": "VERB",
+          "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+        },
+        {
+          "lemma": "indico",
+          "upos": "ADJ",
+          "feats": "Gender=Fem|Number=Sing"
+        },
+        {
+          "lemma": "indire",
+          "upos": "VERB",
+          "feats": "Mood=Sub|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+        },
+        {
+          "lemma": "indire",
+          "upos": "VERB",
+          "feats": "Mood=Sub|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin"
+        },
+        {
+          "lemma": "indire",
+          "upos": "VERB",
+          "feats": "Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "indico",
+          "pos": "fs",
+          "number": "sing"
+        }
+      ]
+    },
+    "interpreta": {
+      "morphud": [
+        {
+          "lemma": "interpretare",
+          "upos": "VERB",
+          "feats": "Mood=Imp|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin"
+        },
+        {
+          "lemma": "interpretare",
+          "upos": "VERB",
+          "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+        }
+      ],
+      "flexit": []
+    },
+    "lasciare": {
+      "morphud": [
+        {
+          "lemma": "lasciare",
+          "upos": "VERB",
+          "feats": "VerbForm=Inf"
+        }
+      ],
+      "flexit": []
+    },
+    "intravedere": {
+      "morphud": [
+        {
+          "lemma": "intravedere",
+          "upos": "VERB",
+          "feats": "VerbForm=Inf"
+        }
+      ],
+      "flexit": []
+    },
+    "intuire": {
+      "morphud": [
+        {
+          "lemma": "intuire",
+          "upos": "VERB",
+          "feats": "VerbForm=Inf"
+        }
+      ],
+      "flexit": []
+    },
+    "mettere": {
+      "morphud": [
+        {
+          "lemma": "mettere",
+          "upos": "VERB",
+          "feats": "VerbForm=Inf"
+        }
+      ],
+      "flexit": []
+    },
+    "in": {
+      "morphud": [
+        {
+          "lemma": "in",
+          "upos": "ADP",
+          "feats": "_"
+        }
+      ],
+      "flexit": []
+    },
+    "risalto": {
+      "morphud": [
+        {
+          "lemma": "risaltare",
+          "upos": "VERB",
+          "feats": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+        },
+        {
+          "lemma": "risalto",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "risalto",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "mostra": {
+      "morphud": [
+        {
+          "lemma": "mostra",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        },
+        {
+          "lemma": "mostrare",
+          "upos": "VERB",
+          "feats": "Mood=Imp|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin"
+        },
+        {
+          "lemma": "mostrare",
+          "upos": "VERB",
+          "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "mostra",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "portare": {
+      "morphud": [
+        {
+          "lemma": "portare",
+          "upos": "VERB",
+          "feats": "VerbForm=Inf"
+        }
+      ],
+      "flexit": []
+    },
+    "alla": {
+      "morphud": [
+        {
+          "lemma": "alla",
+          "upos": "ADP",
+          "feats": "_"
+        }
+      ],
+      "flexit": []
+    },
+    "luce": {
+      "morphud": [
+        {
+          "lemma": "luce",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        },
+        {
+          "lemma": "luce",
+          "upos": "PROPN",
+          "feats": "_"
+        },
+        {
+          "lemma": "lucere",
+          "upos": "VERB",
+          "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "luce",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "racconta": {
+      "morphud": [
+        {
+          "lemma": "raccontare",
+          "upos": "VERB",
+          "feats": "Mood=Imp|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin"
+        },
+        {
+          "lemma": "raccontare",
+          "upos": "VERB",
+          "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+        }
+      ],
+      "flexit": []
+    },
+    "restituisce": {
+      "morphud": [
+        {
+          "lemma": "restituire",
+          "upos": "VERB",
+          "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+        }
+      ],
+      "flexit": []
+    },
+    "richiama": {
+      "morphud": [
+        {
+          "lemma": "richiamare",
+          "upos": "VERB",
+          "feats": "Mood=Imp|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin"
+        },
+        {
+          "lemma": "richiamare",
+          "upos": "VERB",
+          "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+        }
+      ],
+      "flexit": []
+    },
+    "riflette": {
+      "morphud": [
+        {
+          "lemma": "riflettere",
+          "upos": "VERB",
+          "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+        }
+      ],
+      "flexit": []
+    },
+    "rispecchia": {
+      "morphud": [
+        {
+          "lemma": "rispecchiare",
+          "upos": "VERB",
+          "feats": "Mood=Imp|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin"
+        },
+        {
+          "lemma": "rispecchiare",
+          "upos": "VERB",
+          "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+        }
+      ],
+      "flexit": []
+    },
+    "risveglia": {
+      "morphud": [
+        {
+          "lemma": "risvegliare",
+          "upos": "VERB",
+          "feats": "Mood=Imp|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin"
+        },
+        {
+          "lemma": "risvegliare",
+          "upos": "VERB",
+          "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+        }
+      ],
+      "flexit": []
+    },
+    "rivela": {
+      "morphud": [
+        {
+          "lemma": "rivelare",
+          "upos": "VERB",
+          "feats": "Mood=Imp|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin"
+        },
+        {
+          "lemma": "rivelare",
+          "upos": "VERB",
+          "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+        }
+      ],
+      "flexit": []
+    },
+    "suggerisce": {
+      "morphud": [
+        {
+          "lemma": "suggerire",
+          "upos": "VERB",
+          "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+        }
+      ],
+      "flexit": []
+    },
+    "affinità": {
+      "morphud": [
+        {
+          "lemma": "affinità",
+          "upos": "NOUN",
+          "feats": "Gender=Fem"
+        }
+      ],
+      "flexit": []
+    },
+    "un": {
+      "morphud": [
+        {
+          "lemma": "uno",
+          "upos": "DET",
+          "feats": "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+        }
+      ],
+      "flexit": []
+    },
+    "aspetto": {
+      "morphud": [
+        {
+          "lemma": "aspettare",
+          "upos": "VERB",
+          "feats": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+        },
+        {
+          "lemma": "aspetto",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "aspetto",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "del": {
+      "morphud": [
+        {
+          "lemma": "del",
+          "upos": "ADP",
+          "feats": "_"
+        }
+      ],
+      "flexit": []
+    },
+    "attitudine": {
+      "morphud": [
+        {
+          "lemma": "attitudine",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "attitudine",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "bisogno": {
+      "morphud": [
+        {
+          "lemma": "bisognare",
+          "upos": "VERB",
+          "feats": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+        },
+        {
+          "lemma": "bisogno",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "bisogno",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "una": {
+      "morphud": [
+        {
+          "lemma": "una",
+          "upos": "PRON",
+          "feats": "Gender=Fem|Number=Sing|PronType=Ind"
+        },
+        {
+          "lemma": "uno",
+          "upos": "DET",
+          "feats": "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+        }
+      ],
+      "flexit": []
+    },
+    "complessità": {
+      "morphud": [
+        {
+          "lemma": "complessità",
+          "upos": "NOUN",
+          "feats": "Gender=Fem"
+        }
+      ],
+      "flexit": []
+    },
+    "differenza": {
+      "morphud": [
+        {
+          "lemma": "differenza",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "differenza",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "disaccordo": {
+      "morphud": [
+        {
+          "lemma": "disaccordo",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "disaccordo",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "interiore": {
+      "morphud": [
+        {
+          "lemma": "interiore",
+          "upos": "ADJ",
+          "feats": "Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "interiore",
+          "pos": "fs",
+          "number": "sing"
+        }
+      ]
+    },
+    "eredità": {
+      "morphud": [
+        {
+          "lemma": "eredità",
+          "upos": "NOUN",
+          "feats": "Gender=Fem"
+        }
+      ],
+      "flexit": []
+    },
+    "frammento": {
+      "morphud": [
+        {
+          "lemma": "frammentare",
+          "upos": "VERB",
+          "feats": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+        },
+        {
+          "lemma": "frammento",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "frammento",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "di": {
+      "morphud": [
+        {
+          "lemma": "di",
+          "upos": "ADP",
+          "feats": "_"
+        }
+      ],
+      "flexit": []
+    },
+    "verità": {
+      "morphud": [
+        {
+          "lemma": "verità",
+          "upos": "NOUN",
+          "feats": "Gender=Fem"
+        }
+      ],
+      "flexit": []
+    },
+    "inclinazione": {
+      "morphud": [
+        {
+          "lemma": "inclinazione",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "inclinazione",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "indole": {
+      "morphud": [
+        {
+          "lemma": "indole",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "indole",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "intenzione": {
+      "morphud": [
+        {
+          "lemma": "intenzione",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "intenzione",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "interrogativo": {
+      "morphud": [
+        {
+          "lemma": "interrogativo",
+          "upos": "ADJ",
+          "feats": "Gender=Masc|Number=Sing"
+        },
+        {
+          "lemma": "interrogativo",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "interrogativo",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        },
+        {
+          "lemma": "interrogativo",
+          "pos": "ms",
+          "number": "sing"
+        }
+      ]
+    },
+    "orientamento": {
+      "morphud": [
+        {
+          "lemma": "orientamento",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "orientamento",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "orma": {
+      "morphud": [
+        {
+          "lemma": "orma",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "orma",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "parte": {
+      "morphud": [
+        {
+          "lemma": "parte",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        },
+        {
+          "lemma": "partire",
+          "upos": "VERB",
+          "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "parte",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        },
+        {
+          "lemma": "parte",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "noi": {
+      "morphud": [
+        {
+          "lemma": "noi",
+          "upos": "PRON",
+          "feats": "Number=Plur|Person=1|PronType=Prs"
+        }
+      ],
+      "flexit": []
+    },
+    "peculiarità": {
+      "morphud": [
+        {
+          "lemma": "peculiarità",
+          "upos": "NOUN",
+          "feats": "Gender=Fem"
+        }
+      ],
+      "flexit": []
+    },
+    "possibilità": {
+      "morphud": [
+        {
+          "lemma": "possibilità",
+          "upos": "NOUN",
+          "feats": "Gender=Fem"
+        }
+      ],
+      "flexit": []
+    },
+    "preferenza": {
+      "morphud": [
+        {
+          "lemma": "preferenza",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "preferenza",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "propensione": {
+      "morphud": [
+        {
+          "lemma": "propensione",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "propensione",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "qualità": {
+      "morphud": [
+        {
+          "lemma": "qualità",
+          "upos": "NOUN",
+          "feats": "Gender=Fem"
+        }
+      ],
+      "flexit": []
+    },
+    "riserva": {
+      "morphud": [
+        {
+          "lemma": "riserva",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        },
+        {
+          "lemma": "riservare",
+          "upos": "VERB",
+          "feats": "Mood=Imp|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin"
+        },
+        {
+          "lemma": "riservare",
+          "upos": "VERB",
+          "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "riserva",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "risorsa": {
+      "morphud": [
+        {
+          "lemma": "risorsa",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "risorsa",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "sfumatura": {
+      "morphud": [
+        {
+          "lemma": "sfumatura",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "sfumatura",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "significato": {
+      "morphud": [
+        {
+          "lemma": "significare",
+          "upos": "VERB",
+          "feats": "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+        },
+        {
+          "lemma": "significato",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "significato",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "tensione": {
+      "morphud": [
+        {
+          "lemma": "tensione",
+          "upos": "NOUN",
+          "feats": "Gender=Fem|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "tensione",
+          "pos": "NOUN-F:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "timore": {
+      "morphud": [
+        {
+          "lemma": "timore",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "timore",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "tratto": {
+      "morphud": [
+        {
+          "lemma": "trarre",
+          "upos": "VERB",
+          "feats": "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+        },
+        {
+          "lemma": "trattare",
+          "upos": "VERB",
+          "feats": "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+        },
+        {
+          "lemma": "tratto",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "tratto",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        }
+      ]
+    },
+    "inatteso": {
+      "morphud": [
+        {
+          "lemma": "inatteso",
+          "upos": "ADJ",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "inatteso",
+          "pos": "ms",
+          "number": "sing"
+        }
+      ]
+    },
+    "valore": {
+      "morphud": [
+        {
+          "lemma": "valore",
+          "upos": "NOUN",
+          "feats": "Gender=Masc|Number=Sing"
+        }
+      ],
+      "flexit": [
+        {
+          "lemma": "valore",
+          "pos": "NOUN-M:s",
+          "number": "sing"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1255 @@
+{
+  "declared_space": {
+    "space": "1 IMP x LOC x TEMP x MANNER from expansion/lex_tags.json",
+    "N": [
+      3,
+      4
+    ],
+    "rules": [
+      "R_IMP_2ADV",
+      "R_IMP_3ADV"
+    ],
+    "min_len": 3,
+    "method": "exact_enumeration",
+    "limits": "factorial N<=4"
+  },
+  "baseline_disjoint_SVA": {
+    "3": {
+      "M4": "M4_TRUE",
+      "paths": 6,
+      "with": 6
+    },
+    "4": {
+      "M4": "M4_FALSE",
+      "paths": 24,
+      "with": 12
+    }
+  },
+  "n3_sample": {
+    "forms": [
+      "respira",
+      "qui",
+      "ora"
+    ],
+    "M4": "M4_TRUE",
+    "M3": "M3_TRUE",
+    "M2_BEFORE": true,
+    "M5": "M5_EXISTS_FALSE",
+    "B": 3,
+    "B_kind": "EXACT",
+    "by_k": {
+      "3": 6,
+      "4": 0
+    },
+    "no_closure": 0,
+    "targets_n": 6,
+    "distinct_formulas": [
+      "IMP(BREATHE)+ADV_LOC(HERE)+ADV_TEMP(NOW)",
+      "IMP(BREATHE)+ADV_TEMP(NOW)+ADV_LOC(HERE)"
+    ],
+    "n_formulas": 2,
+    "status": "SAT"
+  },
+  "candidates_examined": 24,
+  "sat_count": 24,
+  "best": {
+    "forms": [
+      "respira",
+      "qui",
+      "ora",
+      "piano"
+    ],
+    "M4": "M4_TRUE",
+    "M3": "M3_TRUE",
+    "M2_BEFORE": false,
+    "M5": "M5_EXISTS_TRUE",
+    "B": 4,
+    "B_kind": "EXACT",
+    "by_k": {
+      "3": 18,
+      "4": 6
+    },
+    "no_closure": 0,
+    "targets_n": 30,
+    "distinct_formulas": [
+      "IMP(BREATHE)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+      "IMP(BREATHE)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)",
+      "IMP(BREATHE)+ADV_LOC(HERE)+ADV_TEMP(NOW)",
+      "IMP(BREATHE)+ADV_LOC(HERE)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)",
+      "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)",
+      "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)+ADV_TEMP(NOW)",
+      "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)",
+      "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)+ADV_LOC(HERE)",
+      "IMP(BREATHE)+ADV_TEMP(NOW)+ADV_LOC(HERE)",
+      "IMP(BREATHE)+ADV_TEMP(NOW)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+      "IMP(BREATHE)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)",
+      "IMP(BREATHE)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)"
+    ],
+    "n_formulas": 12,
+    "status": "SAT"
+  },
+  "sat_sample": [
+    {
+      "forms": [
+        "respira",
+        "qui",
+        "ora",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(BREATHE)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(BREATHE)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)",
+        "IMP(BREATHE)+ADV_LOC(HERE)+ADV_TEMP(NOW)",
+        "IMP(BREATHE)+ADV_LOC(HERE)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)",
+        "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)",
+        "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)+ADV_TEMP(NOW)",
+        "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)",
+        "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)+ADV_LOC(HERE)",
+        "IMP(BREATHE)+ADV_TEMP(NOW)+ADV_LOC(HERE)",
+        "IMP(BREATHE)+ADV_TEMP(NOW)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(BREATHE)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)",
+        "IMP(BREATHE)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "ascolta",
+        "dentro",
+        "ancora",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(LISTEN)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)",
+        "IMP(LISTEN)+ADV_LOC(INSIDE)+ADV_TEMP(STILL)",
+        "IMP(LISTEN)+ADV_LOC(INSIDE)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)+ADV_TEMP(STILL)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)+ADV_LOC(INSIDE)",
+        "IMP(LISTEN)+ADV_TEMP(STILL)+ADV_LOC(INSIDE)",
+        "IMP(LISTEN)+ADV_TEMP(STILL)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "ascolta",
+        "dentro",
+        "oggi",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(LISTEN)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)",
+        "IMP(LISTEN)+ADV_LOC(INSIDE)+ADV_TEMP(TODAY)",
+        "IMP(LISTEN)+ADV_LOC(INSIDE)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)+ADV_TEMP(TODAY)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)+ADV_LOC(INSIDE)",
+        "IMP(LISTEN)+ADV_TEMP(TODAY)+ADV_LOC(INSIDE)",
+        "IMP(LISTEN)+ADV_TEMP(TODAY)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "ascolta",
+        "dentro",
+        "ora",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(LISTEN)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)",
+        "IMP(LISTEN)+ADV_LOC(INSIDE)+ADV_TEMP(NOW)",
+        "IMP(LISTEN)+ADV_LOC(INSIDE)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)+ADV_TEMP(NOW)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)+ADV_LOC(INSIDE)",
+        "IMP(LISTEN)+ADV_TEMP(NOW)+ADV_LOC(INSIDE)",
+        "IMP(LISTEN)+ADV_TEMP(NOW)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "ascolta",
+        "qui",
+        "ancora",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(LISTEN)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)",
+        "IMP(LISTEN)+ADV_LOC(HERE)+ADV_TEMP(STILL)",
+        "IMP(LISTEN)+ADV_LOC(HERE)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)+ADV_TEMP(STILL)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)+ADV_LOC(HERE)",
+        "IMP(LISTEN)+ADV_TEMP(STILL)+ADV_LOC(HERE)",
+        "IMP(LISTEN)+ADV_TEMP(STILL)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "ascolta",
+        "qui",
+        "oggi",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(LISTEN)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)",
+        "IMP(LISTEN)+ADV_LOC(HERE)+ADV_TEMP(TODAY)",
+        "IMP(LISTEN)+ADV_LOC(HERE)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)+ADV_TEMP(TODAY)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)+ADV_LOC(HERE)",
+        "IMP(LISTEN)+ADV_TEMP(TODAY)+ADV_LOC(HERE)",
+        "IMP(LISTEN)+ADV_TEMP(TODAY)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "ascolta",
+        "qui",
+        "ora",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(LISTEN)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)",
+        "IMP(LISTEN)+ADV_LOC(HERE)+ADV_TEMP(NOW)",
+        "IMP(LISTEN)+ADV_LOC(HERE)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)+ADV_TEMP(NOW)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)+ADV_LOC(HERE)",
+        "IMP(LISTEN)+ADV_TEMP(NOW)+ADV_LOC(HERE)",
+        "IMP(LISTEN)+ADV_TEMP(NOW)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "cambia",
+        "dentro",
+        "ancora",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(CHANGE)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(CHANGE)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)",
+        "IMP(CHANGE)+ADV_LOC(INSIDE)+ADV_TEMP(STILL)",
+        "IMP(CHANGE)+ADV_LOC(INSIDE)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)",
+        "IMP(CHANGE)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)",
+        "IMP(CHANGE)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)+ADV_TEMP(STILL)",
+        "IMP(CHANGE)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)",
+        "IMP(CHANGE)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)+ADV_LOC(INSIDE)",
+        "IMP(CHANGE)+ADV_TEMP(STILL)+ADV_LOC(INSIDE)",
+        "IMP(CHANGE)+ADV_TEMP(STILL)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(CHANGE)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)",
+        "IMP(CHANGE)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    }
+  ],
+  "all_results": [
+    {
+      "forms": [
+        "respira",
+        "qui",
+        "ora",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(BREATHE)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(BREATHE)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)",
+        "IMP(BREATHE)+ADV_LOC(HERE)+ADV_TEMP(NOW)",
+        "IMP(BREATHE)+ADV_LOC(HERE)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)",
+        "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)",
+        "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)+ADV_TEMP(NOW)",
+        "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)",
+        "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)+ADV_LOC(HERE)",
+        "IMP(BREATHE)+ADV_TEMP(NOW)+ADV_LOC(HERE)",
+        "IMP(BREATHE)+ADV_TEMP(NOW)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(BREATHE)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)",
+        "IMP(BREATHE)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "respira",
+        "qui",
+        "ancora",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(BREATHE)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(BREATHE)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)",
+        "IMP(BREATHE)+ADV_LOC(HERE)+ADV_TEMP(STILL)",
+        "IMP(BREATHE)+ADV_LOC(HERE)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)",
+        "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)",
+        "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)+ADV_TEMP(STILL)",
+        "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)",
+        "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)+ADV_LOC(HERE)",
+        "IMP(BREATHE)+ADV_TEMP(STILL)+ADV_LOC(HERE)",
+        "IMP(BREATHE)+ADV_TEMP(STILL)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(BREATHE)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)",
+        "IMP(BREATHE)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "respira",
+        "qui",
+        "oggi",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(BREATHE)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(BREATHE)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)",
+        "IMP(BREATHE)+ADV_LOC(HERE)+ADV_TEMP(TODAY)",
+        "IMP(BREATHE)+ADV_LOC(HERE)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)",
+        "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)",
+        "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)+ADV_TEMP(TODAY)",
+        "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)",
+        "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)+ADV_LOC(HERE)",
+        "IMP(BREATHE)+ADV_TEMP(TODAY)+ADV_LOC(HERE)",
+        "IMP(BREATHE)+ADV_TEMP(TODAY)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(BREATHE)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)",
+        "IMP(BREATHE)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "respira",
+        "dentro",
+        "ora",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(BREATHE)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(BREATHE)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)",
+        "IMP(BREATHE)+ADV_LOC(INSIDE)+ADV_TEMP(NOW)",
+        "IMP(BREATHE)+ADV_LOC(INSIDE)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)",
+        "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)",
+        "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)+ADV_TEMP(NOW)",
+        "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)",
+        "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)+ADV_LOC(INSIDE)",
+        "IMP(BREATHE)+ADV_TEMP(NOW)+ADV_LOC(INSIDE)",
+        "IMP(BREATHE)+ADV_TEMP(NOW)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(BREATHE)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)",
+        "IMP(BREATHE)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "respira",
+        "dentro",
+        "ancora",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(BREATHE)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(BREATHE)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)",
+        "IMP(BREATHE)+ADV_LOC(INSIDE)+ADV_TEMP(STILL)",
+        "IMP(BREATHE)+ADV_LOC(INSIDE)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)",
+        "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)",
+        "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)+ADV_TEMP(STILL)",
+        "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)",
+        "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)+ADV_LOC(INSIDE)",
+        "IMP(BREATHE)+ADV_TEMP(STILL)+ADV_LOC(INSIDE)",
+        "IMP(BREATHE)+ADV_TEMP(STILL)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(BREATHE)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)",
+        "IMP(BREATHE)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "respira",
+        "dentro",
+        "oggi",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(BREATHE)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(BREATHE)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)",
+        "IMP(BREATHE)+ADV_LOC(INSIDE)+ADV_TEMP(TODAY)",
+        "IMP(BREATHE)+ADV_LOC(INSIDE)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)",
+        "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)",
+        "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)+ADV_TEMP(TODAY)",
+        "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)",
+        "IMP(BREATHE)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)+ADV_LOC(INSIDE)",
+        "IMP(BREATHE)+ADV_TEMP(TODAY)+ADV_LOC(INSIDE)",
+        "IMP(BREATHE)+ADV_TEMP(TODAY)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(BREATHE)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)",
+        "IMP(BREATHE)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "ascolta",
+        "qui",
+        "ora",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(LISTEN)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)",
+        "IMP(LISTEN)+ADV_LOC(HERE)+ADV_TEMP(NOW)",
+        "IMP(LISTEN)+ADV_LOC(HERE)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)+ADV_TEMP(NOW)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)+ADV_LOC(HERE)",
+        "IMP(LISTEN)+ADV_TEMP(NOW)+ADV_LOC(HERE)",
+        "IMP(LISTEN)+ADV_TEMP(NOW)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "ascolta",
+        "qui",
+        "ancora",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(LISTEN)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)",
+        "IMP(LISTEN)+ADV_LOC(HERE)+ADV_TEMP(STILL)",
+        "IMP(LISTEN)+ADV_LOC(HERE)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)+ADV_TEMP(STILL)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)+ADV_LOC(HERE)",
+        "IMP(LISTEN)+ADV_TEMP(STILL)+ADV_LOC(HERE)",
+        "IMP(LISTEN)+ADV_TEMP(STILL)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "ascolta",
+        "qui",
+        "oggi",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(LISTEN)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)",
+        "IMP(LISTEN)+ADV_LOC(HERE)+ADV_TEMP(TODAY)",
+        "IMP(LISTEN)+ADV_LOC(HERE)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)+ADV_TEMP(TODAY)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)+ADV_LOC(HERE)",
+        "IMP(LISTEN)+ADV_TEMP(TODAY)+ADV_LOC(HERE)",
+        "IMP(LISTEN)+ADV_TEMP(TODAY)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "ascolta",
+        "dentro",
+        "ora",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(LISTEN)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)",
+        "IMP(LISTEN)+ADV_LOC(INSIDE)+ADV_TEMP(NOW)",
+        "IMP(LISTEN)+ADV_LOC(INSIDE)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)+ADV_TEMP(NOW)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)+ADV_LOC(INSIDE)",
+        "IMP(LISTEN)+ADV_TEMP(NOW)+ADV_LOC(INSIDE)",
+        "IMP(LISTEN)+ADV_TEMP(NOW)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "ascolta",
+        "dentro",
+        "ancora",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(LISTEN)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)",
+        "IMP(LISTEN)+ADV_LOC(INSIDE)+ADV_TEMP(STILL)",
+        "IMP(LISTEN)+ADV_LOC(INSIDE)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)+ADV_TEMP(STILL)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)+ADV_LOC(INSIDE)",
+        "IMP(LISTEN)+ADV_TEMP(STILL)+ADV_LOC(INSIDE)",
+        "IMP(LISTEN)+ADV_TEMP(STILL)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "ascolta",
+        "dentro",
+        "oggi",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(LISTEN)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)",
+        "IMP(LISTEN)+ADV_LOC(INSIDE)+ADV_TEMP(TODAY)",
+        "IMP(LISTEN)+ADV_LOC(INSIDE)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)+ADV_TEMP(TODAY)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)",
+        "IMP(LISTEN)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)+ADV_LOC(INSIDE)",
+        "IMP(LISTEN)+ADV_TEMP(TODAY)+ADV_LOC(INSIDE)",
+        "IMP(LISTEN)+ADV_TEMP(TODAY)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)",
+        "IMP(LISTEN)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "osserva",
+        "qui",
+        "ora",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(OBSERVE)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(OBSERVE)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)",
+        "IMP(OBSERVE)+ADV_LOC(HERE)+ADV_TEMP(NOW)",
+        "IMP(OBSERVE)+ADV_LOC(HERE)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)",
+        "IMP(OBSERVE)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)",
+        "IMP(OBSERVE)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)+ADV_TEMP(NOW)",
+        "IMP(OBSERVE)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)",
+        "IMP(OBSERVE)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)+ADV_LOC(HERE)",
+        "IMP(OBSERVE)+ADV_TEMP(NOW)+ADV_LOC(HERE)",
+        "IMP(OBSERVE)+ADV_TEMP(NOW)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(OBSERVE)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)",
+        "IMP(OBSERVE)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "osserva",
+        "qui",
+        "ancora",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(OBSERVE)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(OBSERVE)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)",
+        "IMP(OBSERVE)+ADV_LOC(HERE)+ADV_TEMP(STILL)",
+        "IMP(OBSERVE)+ADV_LOC(HERE)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)",
+        "IMP(OBSERVE)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)",
+        "IMP(OBSERVE)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)+ADV_TEMP(STILL)",
+        "IMP(OBSERVE)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)",
+        "IMP(OBSERVE)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)+ADV_LOC(HERE)",
+        "IMP(OBSERVE)+ADV_TEMP(STILL)+ADV_LOC(HERE)",
+        "IMP(OBSERVE)+ADV_TEMP(STILL)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(OBSERVE)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)",
+        "IMP(OBSERVE)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "osserva",
+        "qui",
+        "oggi",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(OBSERVE)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(OBSERVE)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)",
+        "IMP(OBSERVE)+ADV_LOC(HERE)+ADV_TEMP(TODAY)",
+        "IMP(OBSERVE)+ADV_LOC(HERE)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)",
+        "IMP(OBSERVE)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)",
+        "IMP(OBSERVE)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)+ADV_TEMP(TODAY)",
+        "IMP(OBSERVE)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)",
+        "IMP(OBSERVE)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)+ADV_LOC(HERE)",
+        "IMP(OBSERVE)+ADV_TEMP(TODAY)+ADV_LOC(HERE)",
+        "IMP(OBSERVE)+ADV_TEMP(TODAY)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(OBSERVE)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)",
+        "IMP(OBSERVE)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "osserva",
+        "dentro",
+        "ora",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(OBSERVE)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(OBSERVE)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)",
+        "IMP(OBSERVE)+ADV_LOC(INSIDE)+ADV_TEMP(NOW)",
+        "IMP(OBSERVE)+ADV_LOC(INSIDE)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)",
+        "IMP(OBSERVE)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)",
+        "IMP(OBSERVE)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)+ADV_TEMP(NOW)",
+        "IMP(OBSERVE)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)",
+        "IMP(OBSERVE)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)+ADV_LOC(INSIDE)",
+        "IMP(OBSERVE)+ADV_TEMP(NOW)+ADV_LOC(INSIDE)",
+        "IMP(OBSERVE)+ADV_TEMP(NOW)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(OBSERVE)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)",
+        "IMP(OBSERVE)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "osserva",
+        "dentro",
+        "ancora",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(OBSERVE)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(OBSERVE)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)",
+        "IMP(OBSERVE)+ADV_LOC(INSIDE)+ADV_TEMP(STILL)",
+        "IMP(OBSERVE)+ADV_LOC(INSIDE)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)",
+        "IMP(OBSERVE)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)",
+        "IMP(OBSERVE)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)+ADV_TEMP(STILL)",
+        "IMP(OBSERVE)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)",
+        "IMP(OBSERVE)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)+ADV_LOC(INSIDE)",
+        "IMP(OBSERVE)+ADV_TEMP(STILL)+ADV_LOC(INSIDE)",
+        "IMP(OBSERVE)+ADV_TEMP(STILL)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(OBSERVE)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)",
+        "IMP(OBSERVE)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "osserva",
+        "dentro",
+        "oggi",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(OBSERVE)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(OBSERVE)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)",
+        "IMP(OBSERVE)+ADV_LOC(INSIDE)+ADV_TEMP(TODAY)",
+        "IMP(OBSERVE)+ADV_LOC(INSIDE)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)",
+        "IMP(OBSERVE)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)",
+        "IMP(OBSERVE)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)+ADV_TEMP(TODAY)",
+        "IMP(OBSERVE)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)",
+        "IMP(OBSERVE)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)+ADV_LOC(INSIDE)",
+        "IMP(OBSERVE)+ADV_TEMP(TODAY)+ADV_LOC(INSIDE)",
+        "IMP(OBSERVE)+ADV_TEMP(TODAY)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(OBSERVE)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)",
+        "IMP(OBSERVE)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "cambia",
+        "qui",
+        "ora",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(CHANGE)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(CHANGE)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)",
+        "IMP(CHANGE)+ADV_LOC(HERE)+ADV_TEMP(NOW)",
+        "IMP(CHANGE)+ADV_LOC(HERE)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)",
+        "IMP(CHANGE)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)",
+        "IMP(CHANGE)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)+ADV_TEMP(NOW)",
+        "IMP(CHANGE)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)",
+        "IMP(CHANGE)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)+ADV_LOC(HERE)",
+        "IMP(CHANGE)+ADV_TEMP(NOW)+ADV_LOC(HERE)",
+        "IMP(CHANGE)+ADV_TEMP(NOW)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(CHANGE)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)",
+        "IMP(CHANGE)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "cambia",
+        "qui",
+        "ancora",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(CHANGE)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(CHANGE)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)",
+        "IMP(CHANGE)+ADV_LOC(HERE)+ADV_TEMP(STILL)",
+        "IMP(CHANGE)+ADV_LOC(HERE)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)",
+        "IMP(CHANGE)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)",
+        "IMP(CHANGE)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)+ADV_TEMP(STILL)",
+        "IMP(CHANGE)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)",
+        "IMP(CHANGE)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)+ADV_LOC(HERE)",
+        "IMP(CHANGE)+ADV_TEMP(STILL)+ADV_LOC(HERE)",
+        "IMP(CHANGE)+ADV_TEMP(STILL)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(CHANGE)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)",
+        "IMP(CHANGE)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "cambia",
+        "qui",
+        "oggi",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(CHANGE)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(CHANGE)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)",
+        "IMP(CHANGE)+ADV_LOC(HERE)+ADV_TEMP(TODAY)",
+        "IMP(CHANGE)+ADV_LOC(HERE)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)",
+        "IMP(CHANGE)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)",
+        "IMP(CHANGE)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)+ADV_TEMP(TODAY)",
+        "IMP(CHANGE)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)",
+        "IMP(CHANGE)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)+ADV_LOC(HERE)",
+        "IMP(CHANGE)+ADV_TEMP(TODAY)+ADV_LOC(HERE)",
+        "IMP(CHANGE)+ADV_TEMP(TODAY)+ADV_LOC(HERE)+ADV_MANNER(SOFTLY)",
+        "IMP(CHANGE)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)",
+        "IMP(CHANGE)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)+ADV_LOC(HERE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "cambia",
+        "dentro",
+        "ora",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(CHANGE)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(CHANGE)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)",
+        "IMP(CHANGE)+ADV_LOC(INSIDE)+ADV_TEMP(NOW)",
+        "IMP(CHANGE)+ADV_LOC(INSIDE)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)",
+        "IMP(CHANGE)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)",
+        "IMP(CHANGE)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)+ADV_TEMP(NOW)",
+        "IMP(CHANGE)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)",
+        "IMP(CHANGE)+ADV_MANNER(SOFTLY)+ADV_TEMP(NOW)+ADV_LOC(INSIDE)",
+        "IMP(CHANGE)+ADV_TEMP(NOW)+ADV_LOC(INSIDE)",
+        "IMP(CHANGE)+ADV_TEMP(NOW)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(CHANGE)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)",
+        "IMP(CHANGE)+ADV_TEMP(NOW)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "cambia",
+        "dentro",
+        "ancora",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(CHANGE)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(CHANGE)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)",
+        "IMP(CHANGE)+ADV_LOC(INSIDE)+ADV_TEMP(STILL)",
+        "IMP(CHANGE)+ADV_LOC(INSIDE)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)",
+        "IMP(CHANGE)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)",
+        "IMP(CHANGE)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)+ADV_TEMP(STILL)",
+        "IMP(CHANGE)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)",
+        "IMP(CHANGE)+ADV_MANNER(SOFTLY)+ADV_TEMP(STILL)+ADV_LOC(INSIDE)",
+        "IMP(CHANGE)+ADV_TEMP(STILL)+ADV_LOC(INSIDE)",
+        "IMP(CHANGE)+ADV_TEMP(STILL)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(CHANGE)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)",
+        "IMP(CHANGE)+ADV_TEMP(STILL)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    },
+    {
+      "forms": [
+        "cambia",
+        "dentro",
+        "oggi",
+        "piano"
+      ],
+      "M4": "M4_TRUE",
+      "M3": "M3_TRUE",
+      "M2_BEFORE": false,
+      "M5": "M5_EXISTS_TRUE",
+      "B": 4,
+      "B_kind": "EXACT",
+      "by_k": {
+        "3": 18,
+        "4": 6
+      },
+      "no_closure": 0,
+      "targets_n": 30,
+      "distinct_formulas": [
+        "IMP(CHANGE)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(CHANGE)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)",
+        "IMP(CHANGE)+ADV_LOC(INSIDE)+ADV_TEMP(TODAY)",
+        "IMP(CHANGE)+ADV_LOC(INSIDE)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)",
+        "IMP(CHANGE)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)",
+        "IMP(CHANGE)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)+ADV_TEMP(TODAY)",
+        "IMP(CHANGE)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)",
+        "IMP(CHANGE)+ADV_MANNER(SOFTLY)+ADV_TEMP(TODAY)+ADV_LOC(INSIDE)",
+        "IMP(CHANGE)+ADV_TEMP(TODAY)+ADV_LOC(INSIDE)",
+        "IMP(CHANGE)+ADV_TEMP(TODAY)+ADV_LOC(INSIDE)+ADV_MANNER(SOFTLY)",
+        "IMP(CHANGE)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)",
+        "IMP(CHANGE)+ADV_TEMP(TODAY)+ADV_MANNER(SOFTLY)+ADV_LOC(INSIDE)"
+      ],
+      "n_formulas": 12,
+      "status": "SAT"
+    }
+  ],
+  "claims": {
+    "MATH_CONTROL_PASS": true,
+    "EXPANSION_MODEL_PASS": true,
+    "LINGUISTIC_CANDIDATE": true,
+    "SOURCE_PIPELINE_CANDIDATE": false,
+    "AUTHORIAL_PIPELINE_CANDIDATE": true,
+    "EDITORIAL_APPROVAL": false
+  }
+}

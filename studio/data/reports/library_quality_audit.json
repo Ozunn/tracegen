@@ -1,0 +1,41 @@
+{
+  "total": 792,
+  "by_source": {
+    "tagore_uccelli_migranti.jsonl": 306,
+    "laozi_castellani_capitoli.jsonl": 315,
+    "leonardo_aforismi.jsonl": 131,
+    "oracolo_riflessioni.jsonl": 40
+  },
+  "by_author": {
+    "Rabindranath Tagore": 306,
+    "Laozi": 315,
+    "Leonardo da Vinci": 131,
+    "Oracolo Tracegen": 40
+  },
+  "ocr_defect_n": 0,
+  "ocr_samples": [],
+  "split_pair_n": 0,
+  "split_samples": [],
+  "black_hide": 628,
+  "screen_hide": 0,
+  "would_be_visible": 164,
+  "view_visible": 164,
+  "view_hidden": 628,
+  "screen_status": {
+    "AMMESSA_MECCANICA": 792
+  },
+  "honesty": {
+    "downloaded_thousands_psych": false,
+    "sources_actual": [
+      "Tagore curated from existing ITALIAN_LIBRARY jsonl (313)",
+      "Laozi Castellani OCR chapters (393)",
+      "Leonardo Wikisource seed (131)",
+      "Oracolo author_owned reflections (40)"
+    ],
+    "not_done": [
+      "no bulk download of thousands of psych/aphorism libraries",
+      "OCR defects not cleaned before import",
+      "Tagore units often already pre-split in source jsonl"
+    ]
+  }
+}

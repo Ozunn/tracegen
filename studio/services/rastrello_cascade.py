@@ -1,4 +1,4 @@
-"""Cascata rastrello: black nasconde e blocca; passport frase; alias DERIVATA."""
+"""Cascata rastrello: black nasconde e blocca; lock Libreria; alias DERIVATA."""
 from __future__ import annotations
 
 import re
@@ -7,48 +7,82 @@ import uuid
 from typing import Any
 
 from studio.services import exclusion_registry as EX
+from studio.services.library_lock import (
+    grant_passport,
+    passport_phrase_ids,
+    revoke_passport,
+)
 from studio.services.project_store import load_project, save_project
 
 _TOKEN = re.compile(r"[A-Za-zÀ-ÖØ-öø-ÿ']+")
-_PASSPORT_REASON = "passport"
 _SUSPEND_STATUS = "SOSPESO_BLACK"
 _SUSPEND_REASON = "black_form_in_alias"
 
 
+def _canon_apos(s: str) -> str:
+    """Unifica apostrofi tipografici: L'anima e L'anima → stesso token."""
+    return (s or "").replace("\u2019", "'").replace("\u2018", "'").replace("\u02bc", "'")
+
+
+def _fold_token(tok: str) -> str:
+    return _canon_apos(tok).casefold()
+
+# Re-export per test/bridge storici.
+__all__ = [
+    "tokenize",
+    "black_keys",
+    "text_hits",
+    "passport_phrase_ids",
+    "grant_passport",
+    "revoke_passport",
+]
+
+
 def tokenize(text: str) -> list[str]:
-    return _TOKEN.findall(text or "")
+    return _TOKEN.findall(_canon_apos(text or ""))
 
 
-def black_keys() -> set[str]:
-    return EX.active_form_keys()
+# Cache: blacklist ~165k forme. NON invalidare per mtime project.json
+# (lock/QA/import riscrivono il file senza cambiare le forme black).
+_black_cache: frozenset[str] | None = None
 
 
-def text_hits(text: str, black: set[str] | None = None) -> list[str]:
+def invalidate_black_cache() -> None:
+    global _black_cache
+    _black_cache = None
+    try:
+        from studio.services.library_phrase_view import invalidate_view_cache
+
+        invalidate_view_cache()
+    except Exception:  # noqa: BLE001
+        pass
+
+
+def black_keys() -> frozenset[str]:
+    """Chiavi folded; cache fino a invalidate_black_cache() (cambio forme)."""
+    global _black_cache
+    if _black_cache is not None:
+        return _black_cache
+    folded = frozenset(_fold_token(k) for k in EX.active_form_keys() if k)
+    _black_cache = folded
+    return folded
+
+
+def text_hits(
+    text: str, black: set[str] | frozenset[str] | None = None
+) -> list[str]:
+    """Hit blacklist. Non ricostruire il set folded a ogni chiamata."""
     bl = black if black is not None else black_keys()
     hits: list[str] = []
     seen: set[str] = set()
     for tok in tokenize(text):
-        ck = tok.casefold()
+        if not any(c.isalpha() for c in tok):
+            continue
+        ck = _fold_token(tok)
         if ck in bl and ck not in seen:
             seen.add(ck)
             hits.append(tok)
     return hits
-
-
-def passport_phrase_ids(proj: dict[str, Any] | None = None) -> set[str]:
-    p = proj if proj is not None else load_project()
-    reg = p.get("exclusion_registry")
-    if not isinstance(reg, list):
-        return set()
-    out: set[str] = set()
-    for r in reg:
-        if (
-            r.get("status") == "ACTIVE"
-            and r.get("object_type") == "frase"
-            and (r.get("reason_code") or "") == _PASSPORT_REASON
-        ):
-            out.add(str(r.get("key") or ""))
-    return {x for x in out if x}
 
 
 def estimate_impact(extra_black: set[str] | None = None) -> dict[str, Any]:
@@ -94,98 +128,23 @@ def estimate_impact(extra_black: set[str] | None = None) -> dict[str, Any]:
     }
 
 
+def _normalize_visibility(visibility: str | None, show_hidden: bool) -> str:
+    """active = solo attive (default); hidden = solo non attive; all = entrambe."""
+    mode = (visibility or "").strip().lower()
+    if mode in {"active", "hidden", "all"}:
+        return mode
+    return "all" if show_hidden else "active"
+
+
 def list_phrases_view(
     query: str = "",
     *,
     show_hidden: bool = False,
+    visibility: str | None = None,
 ) -> dict[str, Any]:
-    from studio.services import phrase_library as PL
+    from studio.services.library_phrase_view import list_phrases_view as _lpv
 
-    proj = load_project()
-    black = black_keys()
-    passports = passport_phrase_ids(proj)
-    all_rows = PL.list_phrases(query)
-    visible: list[dict[str, Any]] = []
-    hidden: list[dict[str, Any]] = []
-    screen_hidden = 0
-    for p in all_rows:
-        hits = text_hits(str(p.get("text") or ""), black)
-        pid = str(p.get("id") or "")
-        row = dict(p)
-        scr = p.get("screen") if isinstance(p.get("screen"), dict) else {}
-        st = str(scr.get("status") or "")
-        row["black_hits"] = hits
-        row["has_passport"] = pid in passports
-        row["screen_status"] = st or "UNKNOWN"
-        row["screen_ok"] = bool(scr.get("ok_mechanical")) if scr else False
-        black_hide = bool(hits) and pid not in passports
-        # Default: mostra principalmente AMMESSA_MECCANICA
-        screen_hide = bool(scr) and not bool(scr.get("ok_mechanical"))
-        row["cascade_hidden"] = black_hide or screen_hide
-        if screen_hide and not black_hide:
-            screen_hidden += 1
-        if row["cascade_hidden"]:
-            hidden.append(row)
-            if show_hidden:
-                visible.append(row)
-        else:
-            visible.append(row)
-    return {
-        "ok": True,
-        "rows": visible,
-        "hidden_n": len(hidden),
-        "hidden_rows": hidden[:50],
-        "show_hidden": show_hidden,
-        "blacklist_n": len(black),
-        "screen_hidden_n": screen_hidden,
-        "message": (
-            f"{len(hidden)} frasi nascoste "
-            f"(blacklist o non ammesse meccanicamente; "
-            f"screen={screen_hidden})"
-            if hidden
-            else "Nessuna frase nascosta (ammesse meccaniche in vista)"
-        ),
-    }
-
-
-def grant_passport(phrase_id: str) -> dict[str, Any]:
-    pid = (phrase_id or "").strip()
-    if not pid:
-        return {"ok": False, "reason": "phrase_id_empty"}
-    proj = load_project()
-    ids = {str(p.get("id") or "") for p in (proj.get("phrases") or [])}
-    if pid not in ids:
-        return {"ok": False, "reason": "phrase_not_found"}
-    return EX.add_exclusion(
-        object_type="frase",
-        key=pid,
-        reason_code=_PASSPORT_REASON,
-        reason_text="Passport frase: eccezione puntuale (non riapre la forma)",
-        origin="MANUALE",
-        rule="rastrello_cascade.passport",
-        evidence="author_gui",
-    )
-
-
-def revoke_passport(phrase_id: str) -> dict[str, Any]:
-    pid = (phrase_id or "").strip()
-    proj = load_project()
-    reg = proj.get("exclusion_registry")
-    if not isinstance(reg, list):
-        return {"ok": False, "reason": "no_registry"}
-    found_id = ""
-    for r in reg:
-        if (
-            r.get("status") == "ACTIVE"
-            and r.get("object_type") == "frase"
-            and str(r.get("key") or "") == pid
-            and (r.get("reason_code") or "") == _PASSPORT_REASON
-        ):
-            found_id = str(r.get("id") or "")
-            break
-    if not found_id:
-        return {"ok": False, "reason": "passport_not_found"}
-    return EX.restore_exclusion(found_id)
+    return _lpv(query, show_hidden=show_hidden, visibility=visibility)
 
 
 def suspend_aliases_for_black(
@@ -211,6 +170,9 @@ def suspend_aliases_for_black(
         alias_txt = str(a.get("alias") or "")
         if not alias_txt:
             continue
+        if a.get("locked"):
+            # Lock Alias: resta cosi' com'e' verso Mix/libro.
+            continue
         hits = text_hits(alias_txt, black)
         if not hits and not text_hits(str(p.get("text") or ""), black):
             continue
@@ -227,7 +189,6 @@ def suspend_aliases_for_black(
         aliases[pid] = a
         suspended += 1
         cause = hits[0].casefold() if hits else ""
-        # DERIVATA sul registro (una per alias)
         already = any(
             r.get("status") == "ACTIVE"
             and r.get("object_type") == "alias"
@@ -276,20 +237,23 @@ def list_pairs_view(
         hits_o = text_hits(str(row.get("original") or ""), black)
         hits_a = text_hits(str(row.get("alias") or ""), black)
         suspended = (row.get("status") or "") == _SUSPEND_STATUS
-        hide = suspended or (
-            (hits_o or hits_a) and pid not in passports
+        locked = bool(row.get("locked"))
+        # Lock Libreria o Lock Alias: l'autore ha salvato il pezzo.
+        hide = (not locked) and (
+            suspended
+            or ((hits_o or hits_a) and pid not in passports)
         )
         row = dict(row)
         row["black_hits"] = list(dict.fromkeys(hits_o + hits_a))
         row["cascade_hidden"] = hide
         row["suspended_black"] = suspended
+        row["has_library_lock"] = pid in passports
         if hide:
             hidden_n += 1
             if show_hidden:
                 visible.append(row)
         else:
-            if not hide:
-                visible.append(row)
+            visible.append(row)
     return {
         "ok": True,
         "rows": visible,
@@ -377,14 +341,17 @@ def cascade_counters() -> dict[str, Any]:
         for a in (proj.get("aliases") or {}).values()
         if (a or {}).get("status") == _SUSPEND_STATUS
     )
+    # Mai VS.stats() qui: apre Morph + TEMP su ~165k blacklist e congela la GUI
+    # (listRastrelloFilters a boot). Usa solo cache pool se gia' calda.
     morph_n = 0
     remaining_n = 0
     try:
-        from studio.services import vocab_service as VS
+        from studio.services import vocab_pool as VP
 
-        st = VS.stats()
-        morph_n = int(st.get("forms_distinct") or 0)
-        remaining_n = int(st.get("remaining_n") or 0)
+        peek = VP.peek_pool_counts()
+        if peek:
+            morph_n = int(peek.get("italian_pool_n") or 0)
+            remaining_n = int(peek.get("remaining_n") or 0)
     except Exception:  # noqa: BLE001
         morph_n = 0
         remaining_n = 0

@@ -1,0 +1,13 @@
+{
+  "batch_id": "B000_seal_tagore",
+  "source_id": "tagore_uccelli_italib_jsonl",
+  "sha256": "0aee9b79a8632b30a805c233615d2806e6b3af1e637b976d89f8ad6d72fd2649",
+  "n_raw": 313,
+  "n_units_after_merge": 306,
+  "n_kept": 306,
+  "n_rejected": 0,
+  "ocr_rejected": 0,
+  "elapsed_s": 0.05,
+  "policy": "fail_closed_screen_and_ocr",
+  "certified_path": "studio\\data\\corpus\\batches\\B000_seal_tagore\\50_certified\\library_ready.jsonl"
+}

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5.1",
+  "schema_version": "2.5.3",
   "policy_id": "rastrello_oracolo_v2",
   "manifesto": "Evergreen/RASTRELLO_MANIFESTO.md",
   "editorial_policy": "Evergreen/EDITORIAL_POLICY.md",
@@ -19,7 +19,7 @@
     {"filter_id": "structural_non_italian", "label_it": "Grafie non italiane", "tree_path": ["Rumore e grafia", "Non IT"], "tool": "category", "effect": "hard_exclude", "default_enabled": true, "implemented": true, "category_id": "non_italian", "letter": "G"},
     {"filter_id": "morph_tag_noise", "label_it": "Tag Morph rumore (ABL/PON/SYM/SENT/SMI)", "tree_path": ["Rumore e grafia", "Tag Morph"], "tool": "morph_markers", "effect": "hard_exclude", "default_enabled": true, "implemented": true, "morph_markers": ["ABL", "PON", "SYM", "SENT", "SMI"], "letter": "T"},
     {"filter_id": "hyphen_compounds", "label_it": "Parole con trattino", "tree_path": ["Rumore e grafia", "Trattini"], "tool": "hyphen", "effect": "hard_exclude", "default_enabled": true, "implemented": true, "letter": "P"},
-    {"filter_id": "morph_truncated", "label_it": "Forme tronche / incomplete (abbondan, mangiar…)", "tree_path": ["Rumore e grafia", "Troncamenti"], "tool": "truncated", "morph_kind": "truncated", "effect": "hard_exclude", "default_enabled": true, "implemented": true, "limit": 50000, "letter": "T", "manifesto_ref": "troncamento/apocope: non finite per il libro-oracolo"},
+    {"filter_id": "morph_truncated", "label_it": "Forme tronche / incomplete (abbondan, mangiar…)", "tree_path": ["Rumore e grafia", "Troncamenti"], "tool": "truncated", "morph_kind": "truncated", "effect": "hard_exclude", "default_enabled": true, "implemented": true, "limit": 60000, "letter": "T", "manifesto_ref": "troncamento/apocope: non finite per il libro-oracolo"},
 
     {"filter_id": "proper_names", "label_it": "Nomi propri (NPR)", "tree_path": ["Nomi e prestiti", "Nomi propri"], "tool": "category", "effect": "hard_exclude", "default_enabled": true, "implemented": true, "category_id": "proper_names", "letter": "N"},
     {"filter_id": "english_ish", "label_it": "Prestiti / finali inglesi", "tree_path": ["Nomi e prestiti", "Anglicismi"], "tool": "category", "effect": "hard_exclude", "default_enabled": true, "implemented": true, "category_id": "english_ish", "letter": "A"},
@@ -42,7 +42,8 @@
     {"filter_id": "doc_keep_future", "label_it": "Futuro (conservato — non è esclusione)", "tree_path": ["Forme verbali", "Tempi conservati", "Futuro"], "tool": "none", "effect": "documented_only", "default_enabled": false, "implemented": false, "blocked_reason_it": "Invariante: non si esclude. Solo informativo.", "letter": "F"},
 
     {"filter_id": "morph_adj_comparative", "label_it": "Aggettivi comparativi", "tree_path": ["Aggettivi", "Grado", "Comparativo"], "tool": "morph_tag", "tag_include": ["ADJ:comp"], "effect": "hard_exclude", "default_enabled": false, "implemented": true, "letter": "C"},
-    {"filter_id": "morph_adj_superlative", "label_it": "Aggettivi superlativi", "tree_path": ["Aggettivi", "Grado", "Superlativo"], "tool": "morph_tag", "tag_include": ["ADJ:sup"], "effect": "hard_exclude", "default_enabled": false, "implemented": true, "letter": "S"},
+    {"filter_id": "morph_adj_superlative", "label_it": "Aggettivi superlativi (-issimo)", "tree_path": ["Aggettivi", "Grado", "Superlativo"], "tool": "morph_tag", "morph_kind": "tag", "tag_include": ["ADJ:sup"], "effect": "hard_exclude", "default_enabled": true, "implemented": true, "limit": 40000, "letter": "S", "manifesto_ref": "superlativo assoluto: fuori registro oracolo"},
+    {"filter_id": "morph_adj_esco", "label_it": "Aggettivi in -esco/-eschi (andreottesco…)", "tree_path": ["Aggettivi", "Relazione", "In -esco"], "tool": "adj_esco", "morph_kind": "adj_esco", "effect": "hard_exclude", "default_enabled": true, "implemented": true, "limit": 20000, "letter": "E", "manifesto_ref": "aggettivi da nomi/cognomi o relazione -esco"},
 
     {"filter_id": "doc_adv_manner_ban", "label_it": "Avverbi di modo (lista chiusa)", "tree_path": ["Altre parti del discorso", "Avverbi"], "tool": "none_yet", "effect": "documented_only", "default_enabled": false, "implemented": false, "blocked_reason_it": "Serve lista editoriale; non Morph puro.", "letter": "A"},
     {"filter_id": "doc_foreign_scripts", "label_it": "Alfabeti non latini", "tree_path": ["Altre parti del discorso", "Script"], "tool": "none_yet", "effect": "documented_only", "default_enabled": false, "implemented": false, "blocked_reason_it": "Parzialmente coperto da grafie non IT.", "letter": "A"},

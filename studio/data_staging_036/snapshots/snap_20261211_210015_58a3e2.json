@@ -1,0 +1,2100 @@
+{
+  "snapshot_id": "snap_20261211_210015_58a3e2",
+  "created": 1797019215.5224535,
+  "experimental": true,
+  "kind": "editorial_mix",
+  "seed": 36,
+  "mix": {
+    "n_pages": 104,
+    "density": 2,
+    "verb_bias": 33,
+    "adv_bias": 17,
+    "adj_bias": 17,
+    "noun_bias": 33,
+    "family_balance": 100,
+    "locks": {},
+    "words_per_page": 60,
+    "max_occ": 5,
+    "kdp_preset": "kdp_a5"
+  },
+  "lexica": {
+    "A": {
+      "square": [
+        "metti",
+        "senti",
+        "adopri",
+        "occupi",
+        "stai",
+        "hai",
+        "vuoi",
+        "imprendi",
+        "puoi",
+        "mandi",
+        "rappresenti",
+        "custodisci",
+        "segui",
+        "vedi",
+        "allontani",
+        "apprezzi",
+        "veni",
+        "vieni",
+        "spegni",
+        "basti",
+        "apri",
+        "sembri",
+        "ari",
+        "conservi",
+        "fai",
+        "avversi",
+        "sei"
+      ],
+      "triangle": [
+        "eppure",
+        "segretamente",
+        "così",
+        "mo",
+        "seriamente",
+        "acutamente",
+        "frequentemente",
+        "addirittura",
+        "storicamente",
+        "indietro",
+        "poi",
+        "spontaneamente",
+        "anzi",
+        "disparte",
+        "sempre",
+        "dunque",
+        "praticamente",
+        "volentieri",
+        "già",
+        "ufficialmente",
+        "però",
+        "integralmente",
+        "intimamente",
+        "perfettamente",
+        "quasi",
+        "nemmeno",
+        "internamente"
+      ],
+      "rhombus": [
+        "indifferenti",
+        "proprie",
+        "on",
+        "cosmiche",
+        "troppe",
+        "bell",
+        "qual",
+        "volitive",
+        "alte",
+        "grammaticali",
+        "brevi",
+        "molte",
+        "personali",
+        "stente",
+        "lontane",
+        "piccole",
+        "qualsiasi",
+        "tangibili",
+        "delicate",
+        "indispensabili",
+        "individuali",
+        "cristiane",
+        "strane",
+        "misteriose",
+        "etniche",
+        "confuciane",
+        "funebri"
+      ],
+      "circle": [
+        "genti",
+        "catene",
+        "posture",
+        "vacuità",
+        "esistenze",
+        "attività",
+        "traduzioni",
+        "femmine",
+        "trinità",
+        "lezioni",
+        "gare",
+        "baldorie",
+        "pm",
+        "analisi",
+        "occupazioni",
+        "antichità",
+        "operazioni",
+        "affinità",
+        "conserve",
+        "metro",
+        "vie",
+        "cavalle",
+        "fasi",
+        "dimostrazioni",
+        "superficialità",
+        "deità",
+        "fonti"
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_id": "pg_A_square_0_0",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "metti",
+        "senti"
+      ],
+      "set_index": 0,
+      "occurrence_id": "occ_A_square_0",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_0_1",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "eppure",
+        "segretamente"
+      ],
+      "set_index": 0,
+      "occurrence_id": "occ_A_triangle_0",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_0_2",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "indifferenti",
+        "proprie"
+      ],
+      "set_index": 0,
+      "occurrence_id": "occ_A_rhombus_0",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_0_3",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "genti",
+        "catene"
+      ],
+      "set_index": 0,
+      "occurrence_id": "occ_A_circle_0",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_1_4",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "metti",
+        "adopri"
+      ],
+      "set_index": 1,
+      "occurrence_id": "occ_A_square_1",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_1_5",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "eppure",
+        "così"
+      ],
+      "set_index": 1,
+      "occurrence_id": "occ_A_triangle_1",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_1_6",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "indifferenti",
+        "on"
+      ],
+      "set_index": 1,
+      "occurrence_id": "occ_A_rhombus_1",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_1_7",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "genti",
+        "posture"
+      ],
+      "set_index": 1,
+      "occurrence_id": "occ_A_circle_1",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_2_8",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "metti",
+        "occupi"
+      ],
+      "set_index": 2,
+      "occurrence_id": "occ_A_square_2",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_2_9",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "eppure",
+        "mo"
+      ],
+      "set_index": 2,
+      "occurrence_id": "occ_A_triangle_2",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_2_10",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "indifferenti",
+        "cosmiche"
+      ],
+      "set_index": 2,
+      "occurrence_id": "occ_A_rhombus_2",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_2_11",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "genti",
+        "vacuità"
+      ],
+      "set_index": 2,
+      "occurrence_id": "occ_A_circle_2",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_3_12",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "metti",
+        "stai"
+      ],
+      "set_index": 3,
+      "occurrence_id": "occ_A_square_3",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_3_13",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "eppure",
+        "seriamente"
+      ],
+      "set_index": 3,
+      "occurrence_id": "occ_A_triangle_3",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_3_14",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "indifferenti",
+        "troppe"
+      ],
+      "set_index": 3,
+      "occurrence_id": "occ_A_rhombus_3",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_3_15",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "genti",
+        "esistenze"
+      ],
+      "set_index": 3,
+      "occurrence_id": "occ_A_circle_3",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_4_16",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "metti",
+        "hai"
+      ],
+      "set_index": 4,
+      "occurrence_id": "occ_A_square_4",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_4_17",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "eppure",
+        "acutamente"
+      ],
+      "set_index": 4,
+      "occurrence_id": "occ_A_triangle_4",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_4_18",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "indifferenti",
+        "bell"
+      ],
+      "set_index": 4,
+      "occurrence_id": "occ_A_rhombus_4",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_4_19",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "genti",
+        "attività"
+      ],
+      "set_index": 4,
+      "occurrence_id": "occ_A_circle_4",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_5_20",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "metti",
+        "vuoi"
+      ],
+      "set_index": 5,
+      "occurrence_id": "occ_A_square_5",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_5_21",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "eppure",
+        "frequentemente"
+      ],
+      "set_index": 5,
+      "occurrence_id": "occ_A_triangle_5",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_5_22",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "indifferenti",
+        "qual"
+      ],
+      "set_index": 5,
+      "occurrence_id": "occ_A_rhombus_5",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_5_23",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "genti",
+        "traduzioni"
+      ],
+      "set_index": 5,
+      "occurrence_id": "occ_A_circle_5",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_6_24",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "metti",
+        "imprendi"
+      ],
+      "set_index": 6,
+      "occurrence_id": "occ_A_square_6",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_6_25",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "eppure",
+        "addirittura"
+      ],
+      "set_index": 6,
+      "occurrence_id": "occ_A_triangle_6",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_6_26",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "indifferenti",
+        "volitive"
+      ],
+      "set_index": 6,
+      "occurrence_id": "occ_A_rhombus_6",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_6_27",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "genti",
+        "femmine"
+      ],
+      "set_index": 6,
+      "occurrence_id": "occ_A_circle_6",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_7_28",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "metti",
+        "puoi"
+      ],
+      "set_index": 7,
+      "occurrence_id": "occ_A_square_7",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_7_29",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "eppure",
+        "storicamente"
+      ],
+      "set_index": 7,
+      "occurrence_id": "occ_A_triangle_7",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_7_30",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "indifferenti",
+        "alte"
+      ],
+      "set_index": 7,
+      "occurrence_id": "occ_A_rhombus_7",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_7_31",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "genti",
+        "trinità"
+      ],
+      "set_index": 7,
+      "occurrence_id": "occ_A_circle_7",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_8_32",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "metti",
+        "mandi"
+      ],
+      "set_index": 8,
+      "occurrence_id": "occ_A_square_8",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_8_33",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "eppure",
+        "indietro"
+      ],
+      "set_index": 8,
+      "occurrence_id": "occ_A_triangle_8",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_8_34",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "indifferenti",
+        "grammaticali"
+      ],
+      "set_index": 8,
+      "occurrence_id": "occ_A_rhombus_8",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_8_35",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "genti",
+        "lezioni"
+      ],
+      "set_index": 8,
+      "occurrence_id": "occ_A_circle_8",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_9_36",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "metti",
+        "rappresenti"
+      ],
+      "set_index": 9,
+      "occurrence_id": "occ_A_square_9",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_9_37",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "eppure",
+        "poi"
+      ],
+      "set_index": 9,
+      "occurrence_id": "occ_A_triangle_9",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_9_38",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "indifferenti",
+        "brevi"
+      ],
+      "set_index": 9,
+      "occurrence_id": "occ_A_rhombus_9",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_9_39",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "genti",
+        "gare"
+      ],
+      "set_index": 9,
+      "occurrence_id": "occ_A_circle_9",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_10_40",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "metti",
+        "custodisci"
+      ],
+      "set_index": 10,
+      "occurrence_id": "occ_A_square_10",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_10_41",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "eppure",
+        "spontaneamente"
+      ],
+      "set_index": 10,
+      "occurrence_id": "occ_A_triangle_10",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_10_42",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "indifferenti",
+        "molte"
+      ],
+      "set_index": 10,
+      "occurrence_id": "occ_A_rhombus_10",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_10_43",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "genti",
+        "baldorie"
+      ],
+      "set_index": 10,
+      "occurrence_id": "occ_A_circle_10",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_11_44",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "metti",
+        "segui"
+      ],
+      "set_index": 11,
+      "occurrence_id": "occ_A_square_11",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_11_45",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "eppure",
+        "anzi"
+      ],
+      "set_index": 11,
+      "occurrence_id": "occ_A_triangle_11",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_11_46",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "indifferenti",
+        "personali"
+      ],
+      "set_index": 11,
+      "occurrence_id": "occ_A_rhombus_11",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_11_47",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "genti",
+        "pm"
+      ],
+      "set_index": 11,
+      "occurrence_id": "occ_A_circle_11",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_12_48",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "metti",
+        "vedi"
+      ],
+      "set_index": 12,
+      "occurrence_id": "occ_A_square_12",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_12_49",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "eppure",
+        "disparte"
+      ],
+      "set_index": 12,
+      "occurrence_id": "occ_A_triangle_12",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_12_50",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "indifferenti",
+        "stente"
+      ],
+      "set_index": 12,
+      "occurrence_id": "occ_A_rhombus_12",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_12_51",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "genti",
+        "analisi"
+      ],
+      "set_index": 12,
+      "occurrence_id": "occ_A_circle_12",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_13_52",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "metti",
+        "allontani"
+      ],
+      "set_index": 13,
+      "occurrence_id": "occ_A_square_13",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_13_53",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "eppure",
+        "sempre"
+      ],
+      "set_index": 13,
+      "occurrence_id": "occ_A_triangle_13",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_13_54",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "indifferenti",
+        "lontane"
+      ],
+      "set_index": 13,
+      "occurrence_id": "occ_A_rhombus_13",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_13_55",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "genti",
+        "occupazioni"
+      ],
+      "set_index": 13,
+      "occurrence_id": "occ_A_circle_13",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_14_56",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "metti",
+        "apprezzi"
+      ],
+      "set_index": 14,
+      "occurrence_id": "occ_A_square_14",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_14_57",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "eppure",
+        "dunque"
+      ],
+      "set_index": 14,
+      "occurrence_id": "occ_A_triangle_14",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_14_58",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "indifferenti",
+        "piccole"
+      ],
+      "set_index": 14,
+      "occurrence_id": "occ_A_rhombus_14",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_14_59",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "genti",
+        "antichità"
+      ],
+      "set_index": 14,
+      "occurrence_id": "occ_A_circle_14",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_15_60",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "metti",
+        "veni"
+      ],
+      "set_index": 15,
+      "occurrence_id": "occ_A_square_15",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_15_61",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "eppure",
+        "praticamente"
+      ],
+      "set_index": 15,
+      "occurrence_id": "occ_A_triangle_15",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_15_62",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "indifferenti",
+        "qualsiasi"
+      ],
+      "set_index": 15,
+      "occurrence_id": "occ_A_rhombus_15",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_15_63",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "genti",
+        "operazioni"
+      ],
+      "set_index": 15,
+      "occurrence_id": "occ_A_circle_15",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_16_64",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "metti",
+        "vieni"
+      ],
+      "set_index": 16,
+      "occurrence_id": "occ_A_square_16",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_16_65",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "eppure",
+        "volentieri"
+      ],
+      "set_index": 16,
+      "occurrence_id": "occ_A_triangle_16",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_16_66",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "indifferenti",
+        "tangibili"
+      ],
+      "set_index": 16,
+      "occurrence_id": "occ_A_rhombus_16",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_16_67",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "genti",
+        "affinità"
+      ],
+      "set_index": 16,
+      "occurrence_id": "occ_A_circle_16",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_17_68",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "metti",
+        "spegni"
+      ],
+      "set_index": 17,
+      "occurrence_id": "occ_A_square_17",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_17_69",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "eppure",
+        "già"
+      ],
+      "set_index": 17,
+      "occurrence_id": "occ_A_triangle_17",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_17_70",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "indifferenti",
+        "delicate"
+      ],
+      "set_index": 17,
+      "occurrence_id": "occ_A_rhombus_17",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_17_71",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "genti",
+        "conserve"
+      ],
+      "set_index": 17,
+      "occurrence_id": "occ_A_circle_17",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_18_72",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "metti",
+        "basti"
+      ],
+      "set_index": 18,
+      "occurrence_id": "occ_A_square_18",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_18_73",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "eppure",
+        "ufficialmente"
+      ],
+      "set_index": 18,
+      "occurrence_id": "occ_A_triangle_18",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_18_74",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "indifferenti",
+        "indispensabili"
+      ],
+      "set_index": 18,
+      "occurrence_id": "occ_A_rhombus_18",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_18_75",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "genti",
+        "metro"
+      ],
+      "set_index": 18,
+      "occurrence_id": "occ_A_circle_18",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_19_76",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "metti",
+        "apri"
+      ],
+      "set_index": 19,
+      "occurrence_id": "occ_A_square_19",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_19_77",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "eppure",
+        "però"
+      ],
+      "set_index": 19,
+      "occurrence_id": "occ_A_triangle_19",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_19_78",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "indifferenti",
+        "individuali"
+      ],
+      "set_index": 19,
+      "occurrence_id": "occ_A_rhombus_19",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_19_79",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "genti",
+        "vie"
+      ],
+      "set_index": 19,
+      "occurrence_id": "occ_A_circle_19",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_20_80",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "metti",
+        "sembri"
+      ],
+      "set_index": 20,
+      "occurrence_id": "occ_A_square_20",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_20_81",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "eppure",
+        "integralmente"
+      ],
+      "set_index": 20,
+      "occurrence_id": "occ_A_triangle_20",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_20_82",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "indifferenti",
+        "cristiane"
+      ],
+      "set_index": 20,
+      "occurrence_id": "occ_A_rhombus_20",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_20_83",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "genti",
+        "cavalle"
+      ],
+      "set_index": 20,
+      "occurrence_id": "occ_A_circle_20",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_21_84",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "metti",
+        "ari"
+      ],
+      "set_index": 21,
+      "occurrence_id": "occ_A_square_21",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_21_85",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "eppure",
+        "intimamente"
+      ],
+      "set_index": 21,
+      "occurrence_id": "occ_A_triangle_21",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_21_86",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "indifferenti",
+        "strane"
+      ],
+      "set_index": 21,
+      "occurrence_id": "occ_A_rhombus_21",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_21_87",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "genti",
+        "fasi"
+      ],
+      "set_index": 21,
+      "occurrence_id": "occ_A_circle_21",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_22_88",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "metti",
+        "conservi"
+      ],
+      "set_index": 22,
+      "occurrence_id": "occ_A_square_22",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_22_89",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "eppure",
+        "perfettamente"
+      ],
+      "set_index": 22,
+      "occurrence_id": "occ_A_triangle_22",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_22_90",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "indifferenti",
+        "misteriose"
+      ],
+      "set_index": 22,
+      "occurrence_id": "occ_A_rhombus_22",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_22_91",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "genti",
+        "dimostrazioni"
+      ],
+      "set_index": 22,
+      "occurrence_id": "occ_A_circle_22",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_23_92",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "metti",
+        "fai"
+      ],
+      "set_index": 23,
+      "occurrence_id": "occ_A_square_23",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_23_93",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "eppure",
+        "quasi"
+      ],
+      "set_index": 23,
+      "occurrence_id": "occ_A_triangle_23",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_23_94",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "indifferenti",
+        "etniche"
+      ],
+      "set_index": 23,
+      "occurrence_id": "occ_A_rhombus_23",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_23_95",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "genti",
+        "superficialità"
+      ],
+      "set_index": 23,
+      "occurrence_id": "occ_A_circle_23",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_24_96",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "metti",
+        "avversi"
+      ],
+      "set_index": 24,
+      "occurrence_id": "occ_A_square_24",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_24_97",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "eppure",
+        "nemmeno"
+      ],
+      "set_index": 24,
+      "occurrence_id": "occ_A_triangle_24",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_24_98",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "indifferenti",
+        "confuciane"
+      ],
+      "set_index": 24,
+      "occurrence_id": "occ_A_rhombus_24",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_24_99",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "genti",
+        "deità"
+      ],
+      "set_index": 24,
+      "occurrence_id": "occ_A_circle_24",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_25_100",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "metti",
+        "sei"
+      ],
+      "set_index": 25,
+      "occurrence_id": "occ_A_square_25",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_25_101",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "eppure",
+        "internamente"
+      ],
+      "set_index": 25,
+      "occurrence_id": "occ_A_triangle_25",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_25_102",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "indifferenti",
+        "funebri"
+      ],
+      "set_index": 25,
+      "occurrence_id": "occ_A_rhombus_25",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_25_103",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "genti",
+        "fonti"
+      ],
+      "set_index": 25,
+      "occurrence_id": "occ_A_circle_25",
+      "experimental": true
+    }
+  ],
+  "pages_n": 104,
+  "checks": [
+    {
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "theoretical": 531441,
+      "checked": 81,
+      "coverage": "sampled",
+      "pass_machine": 72,
+      "fail": 9,
+      "other": 0,
+      "fail_samples": [
+        {
+          "surface": "vieni eppure indifferenti genti",
+          "valence": "FAIL"
+        },
+        {
+          "surface": "vieni indietro indifferenti genti",
+          "valence": "FAIL"
+        },
+        {
+          "surface": "vieni già indifferenti genti",
+          "valence": "FAIL"
+        },
+        {
+          "surface": "sembri eppure indifferenti genti",
+          "valence": "FAIL"
+        },
+        {
+          "surface": "sembri indietro indifferenti genti",
+          "valence": "FAIL"
+        },
+        {
+          "surface": "sembri già indifferenti genti",
+          "valence": "FAIL"
+        },
+        {
+          "surface": "sei eppure indifferenti genti",
+          "valence": "FAIL"
+        },
+        {
+          "surface": "sei indietro indifferenti genti",
+          "valence": "FAIL"
+        }
+      ],
+      "status": "PARTIAL",
+      "integral": false,
+      "note": "campione: non equivale a PASS integrale"
+    }
+  ],
+  "book_valid": false,
+  "status": "PARTIAL",
+  "feasibility": {
+    "ok": true,
+    "possible": true,
+    "plan": {
+      "possible": true,
+      "family_pages": {
+        "A": 104,
+        "B": 0
+      },
+      "sets_a": 26,
+      "sets_b": 0,
+      "balance": 100
+    },
+    "note": "POS=preferenza editoriale; simboli da famiglia; no ripetizioni",
+    "pools": {
+      "VERB": 1207,
+      "ADV": 101,
+      "ADJ": 462,
+      "NOUN": 930
+    },
+    "n_pages": 104,
+    "density_requested": 2,
+    "family_balance": 100,
+    "density": 2,
+    "max_occ": 5
+  },
+  "blacklist_conflict": {
+    "ok": true,
+    "conflict": false,
+    "hits": [],
+    "n_hits": 0,
+    "message": "Nessun conflitto blacklist."
+  },
+  "touches_current": false,
+  "CERTIFIED": false
+}

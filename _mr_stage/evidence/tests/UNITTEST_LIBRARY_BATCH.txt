@@ -1,0 +1,30 @@
+
+test_alias_lock_skips_suspend_and_stays_visible (studio.tests.test_library_lock_qa.TestLibraryLockQa.test_alias_lock_skips_suspend_and_stays_visible) ... ok
+test_good_rami_not_flagged_as_ocr (studio.tests.test_library_lock_qa.TestLibraryLockQa.test_good_rami_not_flagged_as_ocr) ... ok
+test_library_lock_shows_black_phrase (studio.tests.test_library_lock_qa.TestLibraryLockQa.test_library_lock_shows_black_phrase) ... ok
+test_ocr_residue_detected (studio.tests.test_library_lock_qa.TestLibraryLockQa.test_ocr_residue_detected) ... ok
+test_punct_not_hit (studio.tests.test_library_lock_qa.TestLibraryLockQa.test_punct_not_hit) ... ok
+test_son_not_black_hit (studio.tests.test_library_lock_qa.TestLibraryLockQa.test_son_not_black_hit) ... ok
+test_toggle_revoke (studio.tests.test_library_lock_qa.TestLibraryLockQa.test_toggle_revoke) ... ok
+test_true_ocr_splits (studio.tests.test_library_lock_qa.TestLibraryLockQa.test_true_ocr_splits) ... ok
+test_visibility_modes (studio.tests.test_library_lock_qa.TestLibraryLockQa.test_visibility_modes) ... ok
+test_passport_shows_phrase (studio.tests.test_rastrello_cascade.TestRastrelloCascade.test_passport_shows_phrase) ... ok
+test_phrase_hidden_by_default (studio.tests.test_rastrello_cascade.TestRastrelloCascade.test_phrase_hidden_by_default) ... ok
+test_preview_confirm_flag (studio.tests.test_rastrello_cascade.TestRastrelloCascade.test_preview_confirm_flag) ... ok
+test_restore_form_resumes_alias (studio.tests.test_rastrello_cascade.TestRastrelloCascade.test_restore_form_resumes_alias) ... ok
+test_suspend_alias (studio.tests.test_rastrello_cascade.TestRastrelloCascade.test_suspend_alias) ... ok
+test_catalog_has_no_bilara (studio.tests.test_library_curation_fase7.LibraryCurationTests.test_catalog_has_no_bilara) ... ok
+test_curated_files_exist_and_sane (studio.tests.test_library_curation_fase7.LibraryCurationTests.test_curated_files_exist_and_sane) ... ok
+test_list_view_prefers_mechanical (studio.tests.test_library_curation_fase7.LibraryCurationTests.test_list_view_prefers_mechanical) ... ok
+test_screen_rejects_bilara_fragment (studio.tests.test_library_curation_fase7.LibraryCurationTests.test_screen_rejects_bilara_fragment) ... ok
+test_screen_rejects_np_fragment (studio.tests.test_library_curation_fase7.LibraryCurationTests.test_screen_rejects_np_fragment) ... ok
+test_merge_incomplete_pair (studio.tests.test_corpus_seal_b000.CorpusSealTests.test_merge_incomplete_pair) ... ok
+test_ocr_fixes_tagore_artifacts (studio.tests.test_corpus_seal_b000.CorpusSealTests.test_ocr_fixes_tagore_artifacts) ... ok
+test_registry_rejects_florio_proverbs (studio.tests.test_corpus_seal_b000.CorpusSealTests.test_registry_rejects_florio_proverbs) ... ok
+test_registry_rejects_leopardi (studio.tests.test_corpus_seal_b000.CorpusSealTests.test_registry_rejects_leopardi) ... ok
+test_screen_rejects_residual_ocr (studio.tests.test_corpus_seal_b000.CorpusSealTests.test_screen_rejects_residual_ocr) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.385s
+
+OK

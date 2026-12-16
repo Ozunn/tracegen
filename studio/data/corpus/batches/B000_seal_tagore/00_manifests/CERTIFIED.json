@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "batch_id": "B000_seal_tagore",
+  "certified": true,
+  "n_kept": 306,
+  "n_rejected": 0,
+  "sha256_source": "0aee9b79a8632b30a805c233615d2806e6b3af1e637b976d89f8ad6d72fd2649",
+  "policy": "corpus_certify_v1"
+}

@@ -1,0 +1,36 @@
+{
+  "kind": "DIVERSE_PAGES_EXPERIMENTAL",
+  "config_id": "diverse_mono_26",
+  "profile": "P3_STUDY",
+  "n_pages": 26,
+  "n_occurrences": 49,
+  "REPETITION_OF_PRINTED_CONTENT": false,
+  "metrics": {
+    "n_pages": 26,
+    "n_occurrences": 49,
+    "distinct_forms": 10,
+    "distinct_lemmas_proxy": 10,
+    "density_mean": 1.885,
+    "duplicate_pages": 0,
+    "within_page_duplicates": 0,
+    "global_form_duplicates": 9,
+    "mixed_pages": 0,
+    "mixed_page_pct": 0.0,
+    "thoughts_n": 552,
+    "semantic_cores_n": 68,
+    "verification": {
+      "profile_eval": "P3_BOUNDED_EXISTS_ONLY",
+      "M4": "M4_NOT_EVALUATED",
+      "B": null,
+      "B_kind": "UNKNOWN",
+      "paths": null,
+      "EXISTS_CLOSE": "TRUE",
+      "n_occ": 49,
+      "note": "n>6: niente enum fattoriale; EXISTS da chiusure trovate"
+    },
+    "editorial_status": "PENDING",
+    "kind_note": "contenuti distinti; non ripetizione ABCD stampata"
+  },
+  "linguistic_claim": "MODEL_019_PARTIAL",
+  "editorial_claim": "NOT_APPROVED"
+}

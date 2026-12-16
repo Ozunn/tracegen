@@ -129,6 +129,13 @@ def add_exclusion(
             proj["pipeline"] = pipe
     if persist:
         save_project(proj)
+    if ot == "forma":
+        try:
+            from studio.services.rastrello_cascade import invalidate_black_cache
+
+            invalidate_black_cache()
+        except Exception:  # noqa: BLE001
+            pass
     return {"ok": True, "row": row, "n": len(reg)}
 
 
@@ -245,6 +252,7 @@ def restore_exclusion(exclusion_id: str, *, persist: bool = True) -> dict[str, A
         try:
             from studio.services import rastrello_cascade as RC
 
+            RC.invalidate_black_cache()
             cascade_resume = RC.resume_aliases_not_hit_by_black(persist=persist)
         except Exception as exc:  # noqa: BLE001
             cascade_resume = {"ok": False, "reason": str(exc)}
@@ -293,6 +301,13 @@ def sync_blacklist_from_registry(
     proj["exclusion_registry"] = reg
     if persist:
         save_project(proj)
+    if added:
+        try:
+            from studio.services.rastrello_cascade import invalidate_black_cache
+
+            invalidate_black_cache()
+        except Exception:  # noqa: BLE001
+            pass
     return {
         "ok": True,
         "added_blacklist": added,
@@ -305,3 +320,52 @@ def sync_blacklist_from_registry(
             }
         ),
     }
+
+
+def restore_stale_reason_forms(
+    reason_code: str,
+    keep_forms: set[str] | list[str],
+    *,
+    project: dict[str, Any] | None = None,
+    persist: bool = True,
+) -> dict[str, Any]:
+    """RESTORED per forme ACTIVE con reason_code non piu' nel set del filtro."""
+    proj = project if isinstance(project, dict) else load_project()
+    reg = _ensure(proj)
+    keep = {str(x).casefold() for x in keep_forms if str(x).strip()}
+    code = str(reason_code or "").strip()
+    restored = 0
+    keys_out: list[str] = []
+    now = time.time()
+    for r in reg:
+        if r.get("status") != "ACTIVE" or r.get("object_type") != "forma":
+            continue
+        if str(r.get("reason_code") or "") != code:
+            continue
+        k = str(r.get("key") or "").strip()
+        if not k or k.casefold() in keep:
+            continue
+        r["status"] = "RESTORED"
+        r["restored_at"] = now
+        r["restored_reason"] = "stale_filter_engine"
+        restored += 1
+        keys_out.append(k)
+    if restored:
+        drop = {k.casefold() for k in keys_out}
+        still = {
+            str(r.get("key") or "").casefold()
+            for r in reg
+            if r.get("status") == "ACTIVE" and r.get("object_type") == "forma"
+        }
+        vb = dict(proj.get("vocabulary") or {})
+        bl = [
+            x
+            for x in (vb.get("blacklist") or [])
+            if str(x).casefold() not in drop or str(x).casefold() in still
+        ]
+        vb["blacklist"] = bl
+        proj["vocabulary"] = vb
+    proj["exclusion_registry"] = reg
+    if persist:
+        save_project(proj)
+    return {"ok": True, "restored": restored, "sample": keys_out[:20]}

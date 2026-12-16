@@ -1,0 +1,24 @@
+{
+  "method": "GF_LINEARIZATION",
+  "gf": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_lingua\\gf\\core\\gf.exe",
+  "pgf": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d02_grammatica\\gf\\TracegenGram.pgf",
+  "compile_rc": 0,
+  "pgf_exists": true,
+  "pgf_sha256": "51990c586f039b7177596f6d26f9f64186e19fb4ad206eaa7513a1dbc80800df",
+  "n_trees": 312,
+  "n_unique_surfaces": 312,
+  "sample": [
+    "il tempo cambia",
+    "il tempo nasce",
+    "il tempo pesa",
+    "il silenzio cambia",
+    "il silenzio nasce",
+    "il silenzio pesa",
+    "la memoria cambia",
+    "la memoria nasce",
+    "la memoria pesa",
+    "il dubbio cambia",
+    "il dubbio nasce",
+    "il dubbio pesa"
+  ]
+}

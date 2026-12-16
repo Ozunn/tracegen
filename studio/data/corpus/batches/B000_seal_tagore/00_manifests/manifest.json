@@ -1,0 +1,16 @@
+{
+  "batch_id": "B000_seal_tagore",
+  "sources": [
+    "tagore_uccelli_italib_jsonl"
+  ],
+  "zones": [
+    "00_manifests",
+    "10_raw",
+    "20_normalized",
+    "30_units",
+    "40_screened",
+    "50_certified"
+  ],
+  "ok": true,
+  "n_certified": 306
+}

@@ -1,0 +1,30 @@
+{
+  "batch": "P000-GPT01",
+  "n": 100,
+  "roles": {
+    "RIFLESSIONE": 80,
+    "CONSIGLIO_DIRETTO": 20
+  },
+  "themes": {
+    "Identità": 10,
+    "Tempo": 10,
+    "Trasformazione": 10,
+    "Dolore": 10,
+    "Paura": 10,
+    "Libertà": 10,
+    "Relazioni": 10,
+    "Conoscenza": 10,
+    "Equilibrio": 10,
+    "Natura e mistero": 10
+  },
+  "normalized_exact_duplicates": 0,
+  "raw_distinct_word_forms_approx": 498,
+  "sha256_jsonl": "ab70d8cb9e146329477c8a38c64dd080fbeddd9dfef3c699b1e766c7ed36263c",
+  "status": "AI_PROPOSED / STAGING_ONLY",
+  "limitations": [
+    "Nessuna revisione indipendente o autoriale",
+    "Nessuna garanzia di originalità assoluta o diritti",
+    "Nessun test Morph-it, whitelist, valenza, compatibilità, 80/20 delle tracce o somiglianza con Gold",
+    "Conteggio forme grezze: non misura il patrimonio stampabile"
+  ]
+}

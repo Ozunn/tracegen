@@ -1,0 +1,19 @@
+{"lemma": "curare", "frame_id": "curare_tr", "syntactic_category": "V2", "required_arguments": ["NP"], "optional_arguments": [], "preposition_constraints": [], "verification_status": "VERIFIED_IN_DOMAIN"}
+{"lemma": "aprire", "frame_id": "aprire_tr", "syntactic_category": "V2", "required_arguments": ["NP"], "optional_arguments": [], "preposition_constraints": [], "verification_status": "VERIFIED_IN_DOMAIN"}
+{"lemma": "custodire", "frame_id": "custodire_tr", "syntactic_category": "V2", "required_arguments": ["NP"], "optional_arguments": [], "preposition_constraints": [], "verification_status": "VERIFIED_IN_DOMAIN"}
+{"lemma": "trasformare", "frame_id": "trasformare_tr", "syntactic_category": "V2", "required_arguments": ["NP"], "optional_arguments": [], "preposition_constraints": [], "verification_status": "VERIFIED_IN_DOMAIN"}
+{"lemma": "nascondere", "frame_id": "nascondere_tr", "syntactic_category": "V2", "required_arguments": ["NP"], "optional_arguments": [], "preposition_constraints": [], "verification_status": "VERIFIED_IN_DOMAIN"}
+{"lemma": "ascoltare", "frame_id": "ascoltare_tr", "syntactic_category": "V2", "required_arguments": ["NP"], "optional_arguments": [], "preposition_constraints": [], "verification_status": "TESTED"}
+{"lemma": "ascoltare", "frame_id": "ascoltare_intr", "syntactic_category": "V1", "required_arguments": [], "optional_arguments": [], "preposition_constraints": [], "verification_status": "TESTED"}
+{"lemma": "cambiare", "frame_id": "cambiare_intr", "syntactic_category": "V1", "required_arguments": [], "optional_arguments": [], "preposition_constraints": [], "verification_status": "VERIFIED_IN_DOMAIN"}
+{"lemma": "cambiare", "frame_id": "cambiare_tr", "syntactic_category": "V2", "required_arguments": ["NP"], "optional_arguments": [], "preposition_constraints": [], "verification_status": "VERIFIED_IN_DOMAIN"}
+{"lemma": "nascere", "frame_id": "nascere_intr", "syntactic_category": "V1", "required_arguments": [], "optional_arguments": [], "preposition_constraints": [], "verification_status": "VERIFIED_IN_DOMAIN"}
+{"lemma": "nascere", "frame_id": "nascere_loc", "syntactic_category": "V1_PP", "required_arguments": ["PP"], "optional_arguments": [], "preposition_constraints": ["in", "nel", "nella", "nelle"], "verification_status": "TESTED"}
+{"lemma": "pesare", "frame_id": "pesare_intr", "syntactic_category": "V1", "required_arguments": [], "optional_arguments": [], "preposition_constraints": [], "verification_status": "TESTED"}
+{"lemma": "vivere", "frame_id": "vivere_loc", "syntactic_category": "V1_PP", "required_arguments": ["PP"], "optional_arguments": [], "preposition_constraints": ["in", "nel", "nella", "nelle"], "verification_status": "TESTED"}
+{"lemma": "essere", "frame_id": "essere_cop", "syntactic_category": "COP", "required_arguments": ["NP_OR_AP"], "optional_arguments": [], "preposition_constraints": [], "verification_status": "VERIFIED_IN_DOMAIN"}
+{"lemma": "potere", "frame_id": "potere_modal_inf", "syntactic_category": "MOD_INF", "required_arguments": ["INF"], "optional_arguments": [], "preposition_constraints": [], "verification_status": "TESTED"}
+{"lemma": "durare", "frame_id": "durare_intr", "syntactic_category": "V1", "required_arguments": [], "optional_arguments": [], "preposition_constraints": [], "verification_status": "TESTED"}
+{"lemma": "giovare", "frame_id": "giovare_intr", "syntactic_category": "V1", "required_arguments": [], "optional_arguments": [], "preposition_constraints": [], "verification_status": "TESTED"}
+{"lemma": "pensare", "frame_id": "pensare_intr", "syntactic_category": "V1", "required_arguments": [], "optional_arguments": [], "preposition_constraints": [], "verification_status": "HYPOTHETICAL"}
+{"lemma": "diventare", "frame_id": "diventare_cop", "syntactic_category": "COP", "required_arguments": ["NP_OR_AP"], "optional_arguments": [], "preposition_constraints": [], "verification_status": "HYPOTHETICAL"}

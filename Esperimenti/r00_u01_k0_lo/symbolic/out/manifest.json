@@ -1,0 +1,109 @@
+{
+  "schema": "tracegen_manifest_v2",
+  "mandate": "035_PIPELINE_GUI_DRAFT",
+  "baseline": {
+    "id": "S02_034_20261211_1331",
+    "zip": "Must review/MustReview_R00_20261211_1331_K0_034_S02.zip",
+    "note": "motore S02 consegnato; questo ZIP e' mandato UX non codice",
+    "current_book_sha256": "902C7218B73784F3A70BFF8392DB76DB35257FE33FE59D68CD7FCA5C016D9A1F"
+  },
+  "zip_name": "MustReview_R00_20261211_1415_K0_035_MANDATO_GUI.zip",
+  "n_files": 18,
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "5FD490979C5E0F677BCC9A820A4C4B3C513613FE6172C65532257D8668C9D3D4",
+      "bytes": 5964
+    },
+    {
+      "path": "Evergreen/PROTOCOLLO_SUPERVISIONE_E_MUST_REVIEW.md",
+      "sha256": "0DF3C0FC3833113139946BBDE6CB7B1C23022BCA6ECF45E9AE128E3FEEDD4AFD",
+      "bytes": 13905
+    },
+    {
+      "path": "Evergreen/MANDATO_035_PIPELINE_GUI.md",
+      "sha256": "F91F1286444D12EE50181A8FA54F84CD0B4D51A818D863A523E9DE1514357247",
+      "bytes": 10362
+    },
+    {
+      "path": "Evergreen/CURRENT_STATUS.md",
+      "sha256": "BB9380C5F1D390686362C9F7D3FF9E2514685994A8D0B63FBDEAA2DD977766DD",
+      "bytes": 715
+    },
+    {
+      "path": "Evergreen/SINGLE_ACTIVE_BOOK.md",
+      "sha256": "06F165AD6B93D62CB87A33BF2D73FDA72AC2D694F3C13B46F22B6BFC172C2EE7",
+      "bytes": 857
+    },
+    {
+      "path": "Evergreen/SYMBOLIC_PATH_CONTRACT.md",
+      "sha256": "875B7CAF9DDF0B6169A0AD2DEB572E9BACC951AA8654250D49FEC0B94F2FA984",
+      "bytes": 1116
+    },
+    {
+      "path": "Evergreen/S02_CHECKPOINT.md",
+      "sha256": "A8D4AC2E4D70A176BC6746F95A39531D371D7B92E119229C1CDEE87BC7ECFD84",
+      "bytes": 833
+    },
+    {
+      "path": "Evergreen/LMP/RESEARCH_LEDGER.md",
+      "sha256": "0F6014028EE15162A7F251390483D535B887BCE1181726466530EB8F32F1C328",
+      "bytes": 11651
+    },
+    {
+      "path": "Evergreen/LMP/RESEARCH_LEDGER.jsonl",
+      "sha256": "74067C44190F5E49D366307E915763CC8787181F75A43C95F5FF32442805EE04",
+      "bytes": 5236
+    },
+    {
+      "path": "Piani/00_INDICE.md",
+      "sha256": "9642F47C42BAFA7EB900E71AF521BC2D88A09573ADED0A836FDCB8FA74157536",
+      "bytes": 1627
+    },
+    {
+      "path": "Piani/03_Tecnica/15_GUI_portable.md",
+      "sha256": "03CC39ECCF372F1B49E75C25B0AE383D447823973B3877ACE99B5354980C7D11",
+      "bytes": 5334
+    },
+    {
+      "path": "Esperimenti/r00_u01_k0_lo/symbolic/out/00_LEGGIMI.md",
+      "sha256": "4BDCDA0CE721DCEB29035E56DD1D84B2E4C0085C376B7EAF71228CC2F228C6F1",
+      "bytes": 762
+    },
+    {
+      "path": "Esperimenti/r00_u01_k0_lo/symbolic/out/01_HANDOVER_TEMP.md",
+      "sha256": "4F7C39187DC29F69344DE4D069598D98021393183BD0FBC2B4B13549D85CF90C",
+      "bytes": 2095
+    },
+    {
+      "path": "Esperimenti/r00_u01_k0_lo/symbolic/out/02_MAPPA_PROVE.md",
+      "sha256": "BC81F2E74745566231A9C635B2729D4E84F4B75B3813E679673A571F5A7A61C4",
+      "bytes": 850
+    },
+    {
+      "path": "Esperimenti/r00_u01_k0_lo/symbolic/out/03_AUTORE_COLLAUDO.md",
+      "sha256": "FEE349ADCB956ED49E3500F2161822AFF27EE2A89911EDCABA7D92A94E5DE306",
+      "bytes": 589
+    },
+    {
+      "path": "Esperimenti/r00_u01_k0_lo/symbolic/out/checks.json",
+      "sha256": "EE26E8C46016A0274C02EBE2475062E4D9E6849A6BCDE1D3B2FD5F4965FFC563",
+      "bytes": 1014
+    },
+    {
+      "path": "Esperimenti/r00_u01_k0_lo/symbolic/out/MANDATO_035_DESIGN_NOTES.md",
+      "sha256": "CDD2B1F308CAD77D90E940DDC252C525D78DDBD4B1762E2A38078A9243E05512",
+      "bytes": 780
+    },
+    {
+      "path": "Esperimenti/r00_u01_k0_lo/symbolic/package_must_review_035_mandate.py",
+      "sha256": "ADAE5F7F7108CADFC6F16983103ED59176BBA2FA5CFA0FB34BB463115172AD34",
+      "bytes": 5640
+    }
+  ],
+  "status": "DRAFT_FOR_GPT_REVIEW",
+  "implementation": false,
+  "LOCK": false,
+  "S03": false,
+  "R00": "PARTIAL"
+}

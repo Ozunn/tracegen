@@ -1,0 +1,83 @@
+{
+  "ok": true,
+  "batch": {
+    "batch_id": "B000_seal_tagore",
+    "source_id": "tagore_uccelli_italib_jsonl",
+    "sha256": "0aee9b79a8632b30a805c233615d2806e6b3af1e637b976d89f8ad6d72fd2649",
+    "n_raw": 313,
+    "n_units_after_merge": 306,
+    "n_kept": 306,
+    "n_rejected": 0,
+    "ocr_rejected": 0,
+    "elapsed_s": 0.05,
+    "policy": "fail_closed_screen_and_ocr",
+    "certified_path": "studio\\data\\corpus\\batches\\B000_seal_tagore\\50_certified\\library_ready.jsonl"
+  },
+  "certify": {
+    "ok": true,
+    "batch_id": "B000_seal_tagore",
+    "certified": true,
+    "n_kept": 306,
+    "n_rejected": 0,
+    "sha256_source": "0aee9b79a8632b30a805c233615d2806e6b3af1e637b976d89f8ad6d72fd2649",
+    "policy": "corpus_certify_v1"
+  },
+  "promoted": {
+    "tagore": 306,
+    "laozi": 315,
+    "leonardo": 131,
+    "oracolo": 40,
+    "laozi_extract": {
+      "ok": true,
+      "n": 344,
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\studio\\data\\sources\\curated\\laozi_castellani_capitoli.jsonl"
+    }
+  },
+  "cleared": {
+    "ok": true,
+    "removed_phrases": 877,
+    "removed_aliases": 877,
+    "removed_tokens": 8104,
+    "removed_passports": 0,
+    "kept_vocab": true,
+    "kept_blacklist": true
+  },
+  "imported": {
+    "ok": true,
+    "added": 792,
+    "total": 792,
+    "details": [
+      {
+        "id": "tagore_uccelli_migranti",
+        "added": 306,
+        "total": 306
+      },
+      {
+        "id": "laozi_castellani_capitoli",
+        "added": 315,
+        "total": 621
+      },
+      {
+        "id": "leonardo_aforismi",
+        "added": 131,
+        "total": 752
+      },
+      {
+        "id": "oracolo_riflessioni",
+        "added": 40,
+        "total": 792
+      }
+    ]
+  },
+  "screened": {
+    "AMMESSA_MECCANICA": 792
+  },
+  "library_total": 792,
+  "visible": 164,
+  "hidden": 628,
+  "agents": {
+    "no_llm_runtime": true,
+    "empirical": true,
+    "fail_closed_registry": true
+  }
+}

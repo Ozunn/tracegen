@@ -110,5 +110,8 @@ Item {
         }
     }
 
-    Component.onCompleted: Qt.callLater(refreshDoors)
+    onVisibleChanged: {
+        if (visible)
+            Qt.callLater(refreshDoors)
+    }
 }

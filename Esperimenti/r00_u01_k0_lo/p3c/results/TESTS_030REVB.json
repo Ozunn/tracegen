@@ -1,0 +1,90 @@
+{
+  "PASS": 10,
+  "FAIL": 0,
+  "NOT_RUN": 0,
+  "tests": [
+    {
+      "test": "detect_non_start_word",
+      "verdict": "PASS",
+      "blocked_n": 286,
+      "sample": [
+        "a",
+        "adulto",
+        "agli",
+        "ai",
+        "aiuto"
+      ]
+    },
+    {
+      "test": "preflight_029_zero",
+      "verdict": "PASS",
+      "survivors": 0,
+      "iters": 1
+    },
+    {
+      "test": "add_continuation_changes_metrics",
+      "verdict": "PASS",
+      "before": [
+        "gamma"
+      ],
+      "after": [
+        "delta",
+        "gamma"
+      ],
+      "cont_sets_before": 3,
+      "cont_sets_after": 3
+    },
+    {
+      "test": "delete_formulation_changes_directions",
+      "verdict": "PASS",
+      "beta_succ_full": [
+        "delta",
+        "gamma"
+      ],
+      "beta_succ_reduced": [
+        "gamma"
+      ]
+    },
+    {
+      "test": "identify_required_dependencies",
+      "verdict": "PASS",
+      "n": 251
+    },
+    {
+      "test": "banned_not_operational",
+      "verdict": "PASS"
+    },
+    {
+      "test": "binding_property_changes_preflight",
+      "verdict": "PASS",
+      "removed_start": "il"
+    },
+    {
+      "test": "reject_page_with_non_start",
+      "verdict": "PASS",
+      "note": "all-start: pagina con non-inizio e' incompatibile"
+    },
+    {
+      "test": "capacity_small_domain",
+      "verdict": "PASS",
+      "got": {
+        "P": 4,
+        "d": 2,
+        "r": 2,
+        "K": 1,
+        "occurrences": 8,
+        "D_min_necessary": 4,
+        "alternatives_per_open_context_min": 2,
+        "example_note": "P=4, r=2: K=1 => 2 alt; K=2 => 4 alt; D_min=4",
+        "sufficient": false,
+        "NOTE": "necessarie non sufficienti"
+      }
+    },
+    {
+      "test": "positive_core_triangle",
+      "verdict": "PASS",
+      "survivors": 3
+    }
+  ],
+  "LOCK": false
+}

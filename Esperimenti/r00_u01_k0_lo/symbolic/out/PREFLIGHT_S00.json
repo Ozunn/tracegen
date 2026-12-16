@@ -1,0 +1,218 @@
+{
+  "symbols": {
+    "square": {
+      "N": 3,
+      "d": 2,
+      "P_symbol": 3,
+      "P_max": 3,
+      "r_max": 2,
+      "N_required_by_r": 3,
+      "checks_theoretical": {
+        "N_ge_d": true,
+        "P_le_Pmax": true,
+        "N_ge_ceil_Pd_r": true
+      },
+      "checks_actual_pages": {
+        "no_duplicate_page_sets": true,
+        "no_internal_duplicates": true,
+        "density_equals_d": true,
+        "no_forms_outside_vocab": true,
+        "max_freq_le_r_max": true,
+        "printed_subset_of_declared": true
+      },
+      "checks": {
+        "N_ge_d": true,
+        "P_le_Pmax": true,
+        "N_ge_ceil_Pd_r": true,
+        "no_duplicate_page_sets": true,
+        "no_internal_duplicates": true,
+        "density_equals_d": true,
+        "no_forms_outside_vocab": true,
+        "max_freq_le_r_max": true,
+        "printed_subset_of_declared": true
+      },
+      "all_necessary_ok": true,
+      "duplicate_page_sets": 0,
+      "internal_duplicates": false,
+      "wrong_density": false,
+      "forms_outside_vocab": [],
+      "undeclared_printed": [],
+      "unused_declared_vocab": [],
+      "freq_per_form": {
+        "cerchi": 2,
+        "desideri": 2,
+        "meriti": 2
+      },
+      "max_freq": 2,
+      "jaccard_pairs": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "jaccard_mean": 0.3333333333333333,
+      "jaccard_max": 0.3333333333333333,
+      "NOTE": "bound teorici != validazione pagine; max_freq reale deve rispettare r_max"
+    },
+    "triangle": {
+      "N": 3,
+      "d": 2,
+      "P_symbol": 3,
+      "P_max": 3,
+      "r_max": 2,
+      "N_required_by_r": 3,
+      "checks_theoretical": {
+        "N_ge_d": true,
+        "P_le_Pmax": true,
+        "N_ge_ceil_Pd_r": true
+      },
+      "checks_actual_pages": {
+        "no_duplicate_page_sets": true,
+        "no_internal_duplicates": true,
+        "density_equals_d": true,
+        "no_forms_outside_vocab": true,
+        "max_freq_le_r_max": true,
+        "printed_subset_of_declared": true
+      },
+      "checks": {
+        "N_ge_d": true,
+        "P_le_Pmax": true,
+        "N_ge_ceil_Pd_r": true,
+        "no_duplicate_page_sets": true,
+        "no_internal_duplicates": true,
+        "density_equals_d": true,
+        "no_forms_outside_vocab": true,
+        "max_freq_le_r_max": true,
+        "printed_subset_of_declared": true
+      },
+      "all_necessary_ok": true,
+      "duplicate_page_sets": 0,
+      "internal_duplicates": false,
+      "wrong_density": false,
+      "forms_outside_vocab": [],
+      "undeclared_printed": [],
+      "unused_declared_vocab": [],
+      "freq_per_form": {
+        "ancora": 2,
+        "sempre": 2,
+        "davvero": 2
+      },
+      "max_freq": 2,
+      "jaccard_pairs": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "jaccard_mean": 0.3333333333333333,
+      "jaccard_max": 0.3333333333333333,
+      "NOTE": "bound teorici != validazione pagine; max_freq reale deve rispettare r_max"
+    },
+    "rhombus": {
+      "N": 3,
+      "d": 2,
+      "P_symbol": 3,
+      "P_max": 3,
+      "r_max": 2,
+      "N_required_by_r": 3,
+      "checks_theoretical": {
+        "N_ge_d": true,
+        "P_le_Pmax": true,
+        "N_ge_ceil_Pd_r": true
+      },
+      "checks_actual_pages": {
+        "no_duplicate_page_sets": true,
+        "no_internal_duplicates": true,
+        "density_equals_d": true,
+        "no_forms_outside_vocab": true,
+        "max_freq_le_r_max": true,
+        "printed_subset_of_declared": true
+      },
+      "checks": {
+        "N_ge_d": true,
+        "P_le_Pmax": true,
+        "N_ge_ceil_Pd_r": true,
+        "no_duplicate_page_sets": true,
+        "no_internal_duplicates": true,
+        "density_equals_d": true,
+        "no_forms_outside_vocab": true,
+        "max_freq_le_r_max": true,
+        "printed_subset_of_declared": true
+      },
+      "all_necessary_ok": true,
+      "duplicate_page_sets": 0,
+      "internal_duplicates": false,
+      "wrong_density": false,
+      "forms_outside_vocab": [],
+      "undeclared_printed": [],
+      "unused_declared_vocab": [],
+      "freq_per_form": {
+        "migliori": 2,
+        "nuove": 2,
+        "diverse": 2
+      },
+      "max_freq": 2,
+      "jaccard_pairs": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "jaccard_mean": 0.3333333333333333,
+      "jaccard_max": 0.3333333333333333,
+      "NOTE": "bound teorici != validazione pagine; max_freq reale deve rispettare r_max"
+    },
+    "circle": {
+      "N": 3,
+      "d": 2,
+      "P_symbol": 3,
+      "P_max": 3,
+      "r_max": 2,
+      "N_required_by_r": 3,
+      "checks_theoretical": {
+        "N_ge_d": true,
+        "P_le_Pmax": true,
+        "N_ge_ceil_Pd_r": true
+      },
+      "checks_actual_pages": {
+        "no_duplicate_page_sets": true,
+        "no_internal_duplicates": true,
+        "density_equals_d": true,
+        "no_forms_outside_vocab": true,
+        "max_freq_le_r_max": true,
+        "printed_subset_of_declared": true
+      },
+      "checks": {
+        "N_ge_d": true,
+        "P_le_Pmax": true,
+        "N_ge_ceil_Pd_r": true,
+        "no_duplicate_page_sets": true,
+        "no_internal_duplicates": true,
+        "density_equals_d": true,
+        "no_forms_outside_vocab": true,
+        "max_freq_le_r_max": true,
+        "printed_subset_of_declared": true
+      },
+      "all_necessary_ok": true,
+      "duplicate_page_sets": 0,
+      "internal_duplicates": false,
+      "wrong_density": false,
+      "forms_outside_vocab": [],
+      "undeclared_printed": [],
+      "unused_declared_vocab": [],
+      "freq_per_form": {
+        "possibilità": 2,
+        "prospettive": 2,
+        "occasioni": 2
+      },
+      "max_freq": 2,
+      "jaccard_pairs": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "jaccard_mean": 0.3333333333333333,
+      "jaccard_max": 0.3333333333333333,
+      "NOTE": "bound teorici != validazione pagine; max_freq reale deve rispettare r_max"
+    }
+  },
+  "product_theoretical": 81,
+  "preflight_pass": true
+}

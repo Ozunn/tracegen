@@ -1,0 +1,10 @@
+{
+  "zip": "MustReview_R00_20261210_1534_K0.zip",
+  "sha256": "f1f9ead8b7016243d92ee49a5b1bd13c652a6ac72372695db4ae6eb627b36efd",
+  "bytes": 256577,
+  "smoke": {
+    "rc": 0,
+    "tail": "lexobj/rebuild_k02.py rc= 0\nmcheck/math_suite_015.py rc= 0\nsemantics/g2_typed.py rc= 0\nlexobj/ablation_015.py rc= 0\nsearch/multiset_015.py rc= 0\nsemantics/source_k02.py rc= 0\ncertificate/certifier_v2.py rc= 0\nmcheck/state_table_k02.py rc= 0\nbook/build_micro_book_k02.py rc= 0\ntools/parity_ui_engine.py rc= 0\n{\n  \"all_rc0\": true,\n  \"LEVEL\": \"KERNEL_PASS / SOURCE_PIPELINE_PARTIAL\",\n  \"M4\": true,\n  \"B\": 3.0,\n  \"LOCK\": false\n}\n",
+    "err": ""
+  }
+}

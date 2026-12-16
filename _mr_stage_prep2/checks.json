@@ -1,0 +1,21 @@
+{
+  "mandate": "FASE7_PREP2_SANIFICAZIONE",
+  "spike_returncode": 0,
+  "calib_n": 111,
+  "B2_exact_vs_ref": 63,
+  "B2_n_with_ref": 85,
+  "B2_exact_repairable": 48,
+  "B2_n_repairable": 69,
+  "B2_mean_cer": 0.0044,
+  "B2_false_repair_on_abstain": 0,
+  "library_live_modified": false,
+  "b000_modified": false,
+  "blacklist_modified": false,
+  "lock_modified": false,
+  "alias_implemented": false,
+  "gui_modified": false,
+  "lock_phase": false,
+  "current_promoted": false,
+  "ratio_book": "80_riflessioni_20_consigli_diretti",
+  "status": "STOP_SUPERVISIONE_PREP2"
+}

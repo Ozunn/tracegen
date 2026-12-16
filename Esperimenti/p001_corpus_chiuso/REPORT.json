@@ -1,0 +1,1435 @@
+{
+  "summary": {
+    "ok": true,
+    "n": 1000,
+    "validation": {
+      "ok": true,
+      "n": 1000,
+      "roles": {
+        "RIFLESSIONE": 800,
+        "CONSIGLIO_DIRETTO": 200
+      },
+      "issues": [],
+      "issues_n": 0
+    },
+    "roles": {
+      "unique_sentences": 1000,
+      "riflessioni": 800,
+      "consigli": 200,
+      "riflessioni_pct": 80.0,
+      "consigli_pct": 20.0,
+      "matches_80_20": true
+    },
+    "lengths": {
+      "3": 200,
+      "4": 600,
+      "5": 200,
+      "other": 0
+    },
+    "without_rectangle": 800,
+    "with_rectangle": 200,
+    "five_word_roles": {
+      "RIFLESSIONE": 150,
+      "CONSIGLIO_DIRETTO": 50
+    },
+    "blocks": {
+      "blocks_n": 40,
+      "closed_n": 40,
+      "open_n": 0
+    },
+    "best_closed_sentences": 25,
+    "best_closed_exhaustive": true,
+    "witness": [
+      "ascoltare",
+      "comporta",
+      "attenzione"
+    ],
+    "collisions": {
+      "duplicate_tuples": 0,
+      "forms_shared_across_blocks": 73,
+      "shared_form_examples": [
+        "circle:pazienza",
+        "circle:attenzione",
+        "circle:misura",
+        "circle:incertezza",
+        "circle:sorprese",
+        "circle:bisogni",
+        "circle:fragilità",
+        "circle:priorità"
+      ]
+    },
+    "density": {
+      "max_forme_su_un_simbolo": 90,
+      "target_forme_per_pagina": 300,
+      "target_pagine": 100,
+      "premessa_300_soddisfatta": false,
+      "product_300_3": 27000000,
+      "product_300_4": 8100000000,
+      "product_300_5": 2430000000000,
+      "note": "Il prodotto 300^k non descrive P001: nessun simbolo ha 300 forme. Il target 100 pagine per circa 300 forme resta invariato e non e' dimostrato da questo pack."
+    },
+    "profiles": {
+      "occurrences_n": 4000,
+      "forms_n": 291,
+      "not_in_morph": [
+        "concediti",
+        "empatia"
+      ],
+      "not_in_morph_n": 2,
+      "upos_unknown_forms": [
+        "empatia"
+      ],
+      "upos_unknown_n": 1,
+      "imperative_forms": [
+        "accogli",
+        "annulla",
+        "calma",
+        "coltiva",
+        "comporta",
+        "conserva",
+        "considera",
+        "cura",
+        "custodisci",
+        "determina",
+        "domanda",
+        "esamina",
+        "esplora",
+        "fatica",
+        "ferite",
+        "interroga",
+        "lascia",
+        "legami",
+        "misura",
+        "modifica",
+        "nutri",
+        "ombra",
+        "osserva",
+        "proteggi",
+        "prova",
+        "racconta",
+        "riconosci",
+        "riconsidera",
+        "ridimensiona",
+        "rifletti",
+        "rinuncia",
+        "riscopri",
+        "rispetta",
+        "rivedi",
+        "scegli",
+        "significa",
+        "sosta",
+        "spiega",
+        "torna",
+        "verifica"
+      ],
+      "imperative_forms_n": 40,
+      "consigli_with_imperative_form": 165,
+      "derived_note": "Nel programma lo stato DERIVED non viene assegnato: i fatti ricavati da un'altra fonte escono come VALIDATED_SOURCE.",
+      "profiled": true
+    },
+    "door": {
+      "form": "accogli",
+      "role": "VERB",
+      "door_id": "morphology.upos",
+      "door_status": "OBSERVED",
+      "door_value": "VERB",
+      "admitted_before": true,
+      "admitted_after_alter": false,
+      "alter_changes_result": true,
+      "inert_door_same_result": true,
+      "compose_one_step_ok": false,
+      "compose_reason": "obligations_residual",
+      "producer_flag_read": false,
+      "doors_mix_actually_reads": [
+        "morphology.upos",
+        "lmp_valence"
+      ],
+      "doors_not_applied_as_invisible_filter": true
+    },
+    "paths": {
+      "frase_del_corpus": {
+        "ok": true,
+        "reason": "",
+        "text": "ascoltare richiede pazienza"
+      },
+      "frase_estranea": {
+        "ok": true,
+        "reason": "",
+        "text": "accogli comporta abitudini"
+      }
+    },
+    "blacklist_hits": [
+      "accogli",
+      "annulla",
+      "bisogni",
+      "bosco",
+      "calma",
+      "coltiva",
+      "comporta",
+      "confini",
+      "conserva",
+      "considera",
+      "contrasti",
+      "cura",
+      "custodisci",
+      "desideri",
+      "determina",
+      "domanda",
+      "equilibri",
+      "esamina",
+      "esplora",
+      "fatica",
+      "ferite",
+      "interroga",
+      "lascia",
+      "legami",
+      "misura",
+      "modifica",
+      "nutri",
+      "ombra",
+      "osserva",
+      "pazienza",
+      "proteggi",
+      "prova",
+      "racconta",
+      "radice",
+      "riconosci",
+      "riconsidera",
+      "ridimensiona",
+      "rifletti",
+      "rinuncia",
+      "riscopri",
+      "rispetta",
+      "riva",
+      "rivedi",
+      "scegli",
+      "segni",
+      "significa",
+      "sosta",
+      "spiega",
+      "torna",
+      "verifica"
+    ],
+    "sandbox": {
+      "ok": true,
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\p001_corpus_chiuso\\sandbox",
+      "split_tokens": 4000,
+      "snapshot_closed": "snap_20261214_135005_c2cfff",
+      "closed_block": "P001-B01",
+      "fused_block": "P001-B02"
+    },
+    "original_report_json": "ASSENTE_NEL_PACCHETTO",
+    "certified": false,
+    "current_touched": false,
+    "live_library_written": false,
+    "p002": [
+      "Il gruppo piu' grande senza frasi estranee copre 25 frasi, non 1000.",
+      "P002 non deve aggiungere sinonimi. Servono strutture intere, non parole sparse.",
+      "Se due blocchi condividono un simbolo, la loro unione non e' piu' chiusa.",
+      "Il rettangolo resta un candidato da laboratorio, non un simbolo del libro.",
+      "Forme assenti da Morph-it: concediti, empatia",
+      "Il filtro imperativo, lasciato acceso, nasconderebbe forme dentro 165 consigli. Nel collaudo non e' stato spento sulla libreria: i consigli restano nel corpus di prova.",
+      "Gia' in blacklist, non rimosse: accogli, annulla, bisogni, bosco, calma, coltiva, comporta, confini, conserva, considera, contrasti, cura",
+      "Forma massima su un simbolo: 90. Per 300 forme a pagina questo pack non basta."
+    ],
+    "door_line": "Porta morphology.upos: prima entra, dopo la modifica non entra.",
+    "path_line": "Percorso linguistico della prima frase: regge. Percorso della frase estranea: regge lo stesso.",
+    "plain": "Frasi candidate: 1000. Riflessioni 800, consigli 200.\nBlocchi: 40. Chiusi da soli: 40. Aperti da soli: 0.\nIl numero del blocco non e' stampato sul libro, quindi il lettore vede i blocchi fusi.\nFrase estranea di esempio: ascoltare comporta attenzione\nSenza estranee si coprono al massimo 25 frasi, non mille.\nSenza rettangolo restano 800 frasi. Le 200 da cinque parole restano in archivio ma fuori da quel perimetro.\nQuei due gruppi non sono i consigli: i consigli sono sparsi nelle frasi da 3, 4 e 5 parole.\nLe porte Mix usate davvero sono la categoria della parola e la valenza del verbo.\nLe altre porte della scheda non vengono usate come filtro invisibile.\nPorta morphology.upos: prima entra, dopo la modifica non entra.\nPercorso linguistico della prima frase: regge. Percorso della frase estranea: regge lo stesso.\nTarget 100 pagine per circa 300 forme: non dimostrato. Nessuna certificazione."
+  },
+  "oracle": {
+    "roles": {
+      "unique_sentences": 1000,
+      "riflessioni": 800,
+      "consigli": 200,
+      "riflessioni_pct": 80.0,
+      "consigli_pct": 20.0,
+      "matches_80_20": true
+    },
+    "lengths": {
+      "3": 200,
+      "4": 600,
+      "5": 200,
+      "other": 0
+    },
+    "blocks": {
+      "blocks_n": 40,
+      "closed_n": 40,
+      "open_n": 0,
+      "blocks": [
+        {
+          "block_id": "P001-B01",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B02",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B03",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B04",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B05",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B06",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B07",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B08",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B09",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B10",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B11",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B12",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B13",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B14",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B15",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B16",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B17",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B18",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B19",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B20",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B21",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B22",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B23",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B24",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B25",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B26",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B27",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            5,
+            1,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rectangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B28",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            5,
+            1,
+            5,
+            1
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rectangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B29",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            5,
+            1,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rectangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B30",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            5,
+            1,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rectangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B31",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            5,
+            1,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rectangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B32",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            5,
+            1,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rectangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B33",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B34",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B35",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            1,
+            5,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B36",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            5,
+            1,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B37",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            5,
+            1,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B38",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            1,
+            5,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B39",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            1,
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rectangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        },
+        {
+          "block_id": "P001-B40",
+          "n": 25,
+          "product": 25,
+          "intruder_n": 0,
+          "missing_n": 0,
+          "closed": true,
+          "domain_sizes": [
+            1,
+            1,
+            5,
+            1,
+            5
+          ],
+          "signature": [
+            "square",
+            "triangle",
+            "rectangle",
+            "rhombus",
+            "circle"
+          ],
+          "witness": null
+        }
+      ]
+    },
+    "signatures": [
+      {
+        "n": 200,
+        "rows_n": 200,
+        "product": 11840,
+        "intruder_n": 11640,
+        "missing_n": 0,
+        "closed": false,
+        "reason": "aperto",
+        "witness": [
+          "accogli",
+          "comporta",
+          "abitudini"
+        ],
+        "missing_example": null,
+        "domain_sizes": [
+          40,
+          8,
+          37
+        ],
+        "signature": [
+          "square",
+          "triangle",
+          "circle"
+        ],
+        "sentences_n": 200
+      },
+      {
+        "n": 200,
+        "rows_n": 200,
+        "product": 1161216,
+        "intruder_n": 1161016,
+        "missing_n": 0,
+        "closed": false,
+        "reason": "aperto",
+        "witness": [
+          "anche",
+          "a",
+          "accogliere",
+          "annulla",
+          "aperture"
+        ],
+        "missing_example": null,
+        "domain_sizes": [
+          6,
+          32,
+          14,
+          12,
+          36
+        ],
+        "signature": [
+          "square",
+          "triangle",
+          "rectangle",
+          "rhombus",
+          "circle"
+        ],
+        "sentences_n": 200
+      },
+      {
+        "n": 600,
+        "rows_n": 600,
+        "product": 5702400,
+        "intruder_n": 5701800,
+        "missing_n": 0,
+        "closed": false,
+        "reason": "aperto",
+        "witness": [
+          "alcune",
+          "abitudini",
+          "apre",
+          "abitudini"
+        ],
+        "missing_example": null,
+        "domain_sizes": [
+          24,
+          90,
+          30,
+          88
+        ],
+        "signature": [
+          "square",
+          "triangle",
+          "rhombus",
+          "circle"
+        ],
+        "sentences_n": 600
+      }
+    ],
+    "collisions": {
+      "duplicate_tuples": 0,
+      "forms_shared_across_blocks": 73,
+      "shared_form_examples": [
+        "circle:pazienza",
+        "circle:attenzione",
+        "circle:misura",
+        "circle:incertezza",
+        "circle:sorprese",
+        "circle:bisogni",
+        "circle:fragilità",
+        "circle:priorità"
+      ]
+    },
+    "best_closed": {
+      "sentences": 25,
+      "blocks": [
+        "P001-B01"
+      ],
+      "signature": [
+        "square",
+        "triangle",
+        "circle"
+      ],
+      "exhaustive": true,
+      "product": 25,
+      "proof": "sottoinsiemi",
+      "per_signature": [
+        {
+          "signature": [
+            "square",
+            "triangle",
+            "circle"
+          ],
+          "blocks_available": 8,
+          "sentences": 25,
+          "blocks_used": 1,
+          "exhaustive": true,
+          "proof": "sottoinsiemi"
+        },
+        {
+          "signature": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "blocks_available": 24,
+          "sentences": 25,
+          "blocks_used": 1,
+          "exhaustive": true,
+          "proof": "ogni_coppia_ha_un_intruso_che_nessun_altro_blocco_riempie"
+        },
+        {
+          "signature": [
+            "square",
+            "triangle",
+            "rectangle",
+            "rhombus",
+            "circle"
+          ],
+          "blocks_available": 8,
+          "sentences": 25,
+          "blocks_used": 1,
+          "exhaustive": true,
+          "proof": "sottoinsiemi"
+        }
+      ]
+    },
+    "modes": {
+      "quattro_simboli": {
+        "in_perimetro": 800,
+        "fuori_perimetro_conservate": 200,
+        "firme": [
+          {
+            "n": 200,
+            "rows_n": 200,
+            "product": 11840,
+            "intruder_n": 11640,
+            "missing_n": 0,
+            "closed": false,
+            "reason": "aperto",
+            "witness": [
+              "accogli",
+              "comporta",
+              "abitudini"
+            ],
+            "missing_example": null,
+            "domain_sizes": [
+              40,
+              8,
+              37
+            ],
+            "signature": [
+              "square",
+              "triangle",
+              "circle"
+            ],
+            "sentences_n": 200
+          },
+          {
+            "n": 600,
+            "rows_n": 600,
+            "product": 5702400,
+            "intruder_n": 5701800,
+            "missing_n": 0,
+            "closed": false,
+            "reason": "aperto",
+            "witness": [
+              "alcune",
+              "abitudini",
+              "apre",
+              "abitudini"
+            ],
+            "missing_example": null,
+            "domain_sizes": [
+              24,
+              90,
+              30,
+              88
+            ],
+            "signature": [
+              "square",
+              "triangle",
+              "rhombus",
+              "circle"
+            ],
+            "sentences_n": 600
+          }
+        ]
+      },
+      "cinque_simboli_sandbox": {
+        "in_perimetro": 1000,
+        "firme": [
+          {
+            "n": 200,
+            "rows_n": 200,
+            "product": 11840,
+            "intruder_n": 11640,
+            "missing_n": 0,
+            "closed": false,
+            "reason": "aperto",
+            "witness": [
+              "accogli",
+              "comporta",
+              "abitudini"
+            ],
+            "missing_example": null,
+            "domain_sizes": [
+              40,
+              8,
+              37
+            ],
+            "signature": [
+              "square",
+              "triangle",
+              "circle"
+            ],
+            "sentences_n": 200
+          },
+          {
+            "n": 200,
+            "rows_n": 200,
+            "product": 1161216,
+            "intruder_n": 1161016,
+            "missing_n": 0,
+            "closed": false,
+            "reason": "aperto",
+            "witness": [
+              "anche",
+              "a",
+              "accogliere",
+              "annulla",
+              "aperture"
+            ],
+            "missing_example": null,
+            "domain_sizes": [
+              6,
+              32,
+              14,
+              12,
+              36
+            ],
+            "signature": [
+              "square",
+              "triangle",
+              "rectangle",
+              "rhombus",
+              "circle"
+            ],
+            "sentences_n": 200
+          },
+          {
+            "n": 600,
+            "rows_n": 600,
+            "product": 5702400,
+            "intruder_n": 5701800,
+            "missing_n": 0,
+            "closed": false,
+            "reason": "aperto",
+            "witness": [
+              "alcune",
+              "abitudini",
+              "apre",
+              "abitudini"
+            ],
+            "missing_example": null,
+            "domain_sizes": [
+              24,
+              90,
+              30,
+              88
+            ],
+            "signature": [
+              "square",
+              "triangle",
+              "rhombus",
+              "circle"
+            ],
+            "sentences_n": 600
+          }
+        ]
+      }
+    },
+    "density": {
+      "max_forme_su_un_simbolo": 90,
+      "target_forme_per_pagina": 300,
+      "target_pagine": 100,
+      "premessa_300_soddisfatta": false,
+      "product_300_3": 27000000,
+      "product_300_4": 8100000000,
+      "product_300_5": 2430000000000,
+      "note": "Il prodotto 300^k non descrive P001: nessun simbolo ha 300 forme. Il target 100 pagine per circa 300 forme resta invariato e non e' dimostrato da questo pack."
+    }
+  },
+  "p002": [
+    "Il gruppo piu' grande senza frasi estranee copre 25 frasi, non 1000.",
+    "P002 non deve aggiungere sinonimi. Servono strutture intere, non parole sparse.",
+    "Se due blocchi condividono un simbolo, la loro unione non e' piu' chiusa.",
+    "Il rettangolo resta un candidato da laboratorio, non un simbolo del libro.",
+    "Forme assenti da Morph-it: concediti, empatia",
+    "Il filtro imperativo, lasciato acceso, nasconderebbe forme dentro 165 consigli. Nel collaudo non e' stato spento sulla libreria: i consigli restano nel corpus di prova.",
+    "Gia' in blacklist, non rimosse: accogli, annulla, bisogni, bosco, calma, coltiva, comporta, confini, conserva, considera, contrasti, cura",
+    "Forma massima su un simbolo: 90. Per 300 forme a pagina questo pack non basta."
+  ]
+}

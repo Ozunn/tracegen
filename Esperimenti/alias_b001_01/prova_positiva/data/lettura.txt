@@ -1,0 +1,20 @@
+A 1-1-1 [ORIGINALE] La presenza di molte persone non garantisce un senso di appartenenza.
+A 1-1-2 [INCROCIO NUOVO] La presenza di molte persone non garantisce un luogo in cui sentirsi a casa.
+A 2-1-1 [INCROCIO NUOVO] Una posizione prestigiosa non garantisce un senso di appartenenza.
+A 2-1-2 [ORIGINALE] Una posizione prestigiosa non garantisce un luogo in cui sentirsi a casa.
+B 1-1-1 [ORIGINALE] La prontezza dell'ingegno non sostituisce la capacità di giudicare.
+B 1-1-2 [INCROCIO NUOVO] La prontezza dell'ingegno non sostituisce la cura del modo in cui trattiamo gli altri.
+B 2-1-1 [INCROCIO NUOVO] L'impegno a fare del bene non sostituisce la capacità di giudicare.
+B 2-1-2 [ORIGINALE] L'impegno a fare del bene non sostituisce la cura del modo in cui trattiamo gli altri.
+C 1-1-1 [ORIGINALE] La sola logica non esaurisce la complessità dell'esperienza umana.
+C 1-1-2 [INCROCIO NUOVO] La sola logica non esaurisce ciò che resta da scoprire.
+C 2-1-1 [INCROCIO NUOVO] Il mondo conosciuto non esaurisce la complessità dell'esperienza umana.
+C 2-1-2 [ORIGINALE] Il mondo conosciuto non esaurisce ciò che resta da scoprire.
+D 1-1-1 [ORIGINALE] Un confine riconoscibile contribuisce a definire la forma di una cosa.
+D 1-1-2 [INCROCIO NUOVO] Un confine riconoscibile contribuisce a costruire una conoscenza più solida.
+D 2-1-1 [INCROCIO NUOVO] L'esperienza riflettuta contribuisce a definire la forma di una cosa.
+D 2-1-2 [ORIGINALE] L'esperienza riflettuta contribuisce a costruire una conoscenza più solida.
+E 1-1-1 [ORIGINALE] Chiedi prove concrete prima di affidarti a una teoria.
+E 1-1-2 [INCROCIO NUOVO] Chiedi prove concrete prima di trarne una conclusione definitiva.
+E 2-1-1 [INCROCIO NUOVO] Ripeti un'osservazione importante prima di affidarti a una teoria.
+E 2-1-2 [ORIGINALE] Ripeti un'osservazione importante prima di trarne una conclusione definitiva.

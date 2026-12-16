@@ -1,0 +1,747 @@
+[
+  {
+    "surface": "adesso",
+    "lemma": "adesso",
+    "roles": [
+      "T"
+    ],
+    "morphology": "avverbio temporale",
+    "frame": "circostanziale temporale",
+    "rules": [
+      "R1",
+      "R2"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "ADV",
+      "scope": "TEMP"
+    },
+    "frame_kind": "TEMPORAL",
+    "semantic_class": "TIME",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "aiutare",
+    "lemma": "aiutare",
+    "roles": [
+      "H"
+    ],
+    "morphology": "verbo, infinito presente",
+    "frame": "uso assoluto di aiutare o infinitiva soggetto",
+    "rules": [
+      "R3",
+      "R6"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "VERB",
+      "mood": "INF"
+    },
+    "frame_kind": "HELP_ABSOLUTE",
+    "semantic_class": "HELP",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "ascoltare",
+    "lemma": "ascoltare",
+    "roles": [
+      "I"
+    ],
+    "morphology": "verbo, infinito presente",
+    "frame": "uso assoluto o intransitivo nel dominio pilota",
+    "rules": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "VERB",
+      "mood": "INF"
+    },
+    "frame_kind": "ABSOLUTE",
+    "semantic_class": "PRACTICE",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "aspettare",
+    "lemma": "aspettare",
+    "roles": [
+      "I"
+    ],
+    "morphology": "verbo, infinito presente",
+    "frame": "uso assoluto o intransitivo nel dominio pilota",
+    "rules": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "VERB",
+      "mood": "INF"
+    },
+    "frame_kind": "ABSOLUTE",
+    "semantic_class": "PRACTICE",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "cambiare",
+    "lemma": "cambiare",
+    "roles": [
+      "I",
+      "C"
+    ],
+    "morphology": "verbo, infinito presente",
+    "frame": "uso assoluto o intransitivo nel dominio pilota",
+    "rules": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R6"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "VERB",
+      "mood": "INF"
+    },
+    "frame_kind": "CHANGE_ABSOLUTE",
+    "semantic_class": "CHANGE",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "camminare",
+    "lemma": "camminare",
+    "roles": [
+      "I"
+    ],
+    "morphology": "verbo, infinito presente",
+    "frame": "uso assoluto o intransitivo nel dominio pilota",
+    "rules": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "VERB",
+      "mood": "INF"
+    },
+    "frame_kind": "ABSOLUTE",
+    "semantic_class": "PRACTICE",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "crescere",
+    "lemma": "crescere",
+    "roles": [
+      "I"
+    ],
+    "morphology": "verbo, infinito presente",
+    "frame": "uso assoluto o intransitivo nel dominio pilota",
+    "rules": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "VERB",
+      "mood": "INF"
+    },
+    "frame_kind": "ABSOLUTE",
+    "semantic_class": "PRACTICE",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "domani",
+    "lemma": "domani",
+    "roles": [
+      "T"
+    ],
+    "morphology": "avverbio temporale",
+    "frame": "circostanziale temporale",
+    "rules": [
+      "R1",
+      "R2"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "ADV",
+      "scope": "TEMP"
+    },
+    "frame_kind": "TEMPORAL",
+    "semantic_class": "TIME",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "dubitare",
+    "lemma": "dubitare",
+    "roles": [
+      "I"
+    ],
+    "morphology": "verbo, infinito presente",
+    "frame": "uso assoluto o intransitivo nel dominio pilota",
+    "rules": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "VERB",
+      "mood": "INF"
+    },
+    "frame_kind": "ABSOLUTE",
+    "semantic_class": "PRACTICE",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "esplorare",
+    "lemma": "esplorare",
+    "roles": [
+      "I"
+    ],
+    "morphology": "verbo, infinito presente",
+    "frame": "uso assoluto o intransitivo nel dominio pilota",
+    "rules": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "VERB",
+      "mood": "INF"
+    },
+    "frame_kind": "ABSOLUTE",
+    "semantic_class": "PRACTICE",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "immaginare",
+    "lemma": "immaginare",
+    "roles": [
+      "I"
+    ],
+    "morphology": "verbo, infinito presente",
+    "frame": "uso assoluto o intransitivo nel dominio pilota",
+    "rules": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "VERB",
+      "mood": "INF"
+    },
+    "frame_kind": "ABSOLUTE",
+    "semantic_class": "PRACTICE",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "imparare",
+    "lemma": "imparare",
+    "roles": [
+      "I"
+    ],
+    "morphology": "verbo, infinito presente",
+    "frame": "uso assoluto o intransitivo nel dominio pilota",
+    "rules": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "VERB",
+      "mood": "INF"
+    },
+    "frame_kind": "ABSOLUTE",
+    "semantic_class": "PRACTICE",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "leggere",
+    "lemma": "leggere",
+    "roles": [
+      "I"
+    ],
+    "morphology": "verbo, infinito presente",
+    "frame": "uso assoluto o intransitivo nel dominio pilota",
+    "rules": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "VERB",
+      "mood": "INF"
+    },
+    "frame_kind": "ABSOLUTE",
+    "semantic_class": "PRACTICE",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "oggi",
+    "lemma": "oggi",
+    "roles": [
+      "T"
+    ],
+    "morphology": "avverbio temporale",
+    "frame": "circostanziale temporale",
+    "rules": [
+      "R1",
+      "R2"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "ADV",
+      "scope": "TEMP"
+    },
+    "frame_kind": "TEMPORAL",
+    "semantic_class": "TIME",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "ora",
+    "lemma": "ora",
+    "roles": [
+      "T"
+    ],
+    "morphology": "avverbio temporale",
+    "frame": "circostanziale temporale",
+    "rules": [
+      "R1",
+      "R2"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "ADV",
+      "scope": "TEMP"
+    },
+    "frame_kind": "TEMPORAL",
+    "semantic_class": "TIME",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "osservare",
+    "lemma": "osservare",
+    "roles": [
+      "I"
+    ],
+    "morphology": "verbo, infinito presente",
+    "frame": "uso assoluto o intransitivo nel dominio pilota",
+    "rules": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "VERB",
+      "mood": "INF"
+    },
+    "frame_kind": "ABSOLUTE",
+    "semantic_class": "PRACTICE",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "parlare",
+    "lemma": "parlare",
+    "roles": [
+      "I"
+    ],
+    "morphology": "verbo, infinito presente",
+    "frame": "uso assoluto o intransitivo nel dominio pilota",
+    "rules": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "VERB",
+      "mood": "INF"
+    },
+    "frame_kind": "ABSOLUTE",
+    "semantic_class": "PRACTICE",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "potrebbe",
+    "lemma": "potere",
+    "roles": [
+      "M3"
+    ],
+    "morphology": "verbo modale, terza persona singolare, condizionale presente",
+    "frame": "modale + infinito; soggetto singolare o infinitiva soggetto",
+    "rules": [
+      "R3",
+      "R4",
+      "R5",
+      "R6"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "MOD",
+      "person": 3,
+      "number": "SG",
+      "mood": "COND"
+    },
+    "frame_kind": "MOD_INF",
+    "semantic_class": "POSSIBILITY",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "potresti",
+    "lemma": "potere",
+    "roles": [
+      "M2"
+    ],
+    "morphology": "verbo modale, seconda persona singolare, condizionale presente",
+    "frame": "modale + infinito; soggetto sottinteso tu",
+    "rules": [
+      "R1",
+      "R2"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "MOD",
+      "person": 2,
+      "number": "SG",
+      "mood": "COND"
+    },
+    "frame_kind": "MOD_INF",
+    "semantic_class": "POSSIBILITY",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "provare",
+    "lemma": "provare",
+    "roles": [
+      "I"
+    ],
+    "morphology": "verbo, infinito presente",
+    "frame": "uso assoluto o intransitivo nel dominio pilota",
+    "rules": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "VERB",
+      "mood": "INF"
+    },
+    "frame_kind": "ABSOLUTE",
+    "semantic_class": "PRACTICE",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "puoi",
+    "lemma": "potere",
+    "roles": [
+      "M2"
+    ],
+    "morphology": "verbo modale, seconda persona singolare, indicativo presente",
+    "frame": "modale + infinito; soggetto sottinteso tu",
+    "rules": [
+      "R1",
+      "R2"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "MOD",
+      "person": 2,
+      "number": "SG",
+      "mood": "IND"
+    },
+    "frame_kind": "MOD_INF",
+    "semantic_class": "POSSIBILITY",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "può",
+    "lemma": "potere",
+    "roles": [
+      "M3"
+    ],
+    "morphology": "verbo modale, terza persona singolare, indicativo presente",
+    "frame": "modale + infinito; soggetto singolare o infinitiva soggetto",
+    "rules": [
+      "R3",
+      "R4",
+      "R5",
+      "R6"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "MOD",
+      "person": 3,
+      "number": "SG",
+      "mood": "IND"
+    },
+    "frame_kind": "MOD_INF",
+    "semantic_class": "POSSIBILITY",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "qualcosa",
+    "lemma": "qualcosa",
+    "roles": [
+      "S"
+    ],
+    "morphology": "pronome indefinito, singolare",
+    "frame": "soggetto singolare o soggetto posposto di cambiare",
+    "rules": [
+      "R4",
+      "R5",
+      "R6"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "PRON",
+      "person": 3,
+      "number": "SG"
+    },
+    "frame_kind": "INDEF_SUBJECT",
+    "semantic_class": "INDEFINITE",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "rallentare",
+    "lemma": "rallentare",
+    "roles": [
+      "I"
+    ],
+    "morphology": "verbo, infinito presente",
+    "frame": "uso assoluto o intransitivo nel dominio pilota",
+    "rules": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "VERB",
+      "mood": "INF"
+    },
+    "frame_kind": "ABSOLUTE",
+    "semantic_class": "PRACTICE",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "respirare",
+    "lemma": "respirare",
+    "roles": [
+      "I"
+    ],
+    "morphology": "verbo, infinito presente",
+    "frame": "uso assoluto o intransitivo nel dominio pilota",
+    "rules": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "VERB",
+      "mood": "INF"
+    },
+    "frame_kind": "ABSOLUTE",
+    "semantic_class": "PRACTICE",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "ricominciare",
+    "lemma": "ricominciare",
+    "roles": [
+      "I"
+    ],
+    "morphology": "verbo, infinito presente",
+    "frame": "uso assoluto o intransitivo nel dominio pilota",
+    "rules": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "VERB",
+      "mood": "INF"
+    },
+    "frame_kind": "ABSOLUTE",
+    "semantic_class": "PRACTICE",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "riflettere",
+    "lemma": "riflettere",
+    "roles": [
+      "I"
+    ],
+    "morphology": "verbo, infinito presente",
+    "frame": "uso assoluto o intransitivo nel dominio pilota",
+    "rules": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "VERB",
+      "mood": "INF"
+    },
+    "frame_kind": "ABSOLUTE",
+    "semantic_class": "PRACTICE",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "riposare",
+    "lemma": "riposare",
+    "roles": [
+      "I"
+    ],
+    "morphology": "verbo, infinito presente",
+    "frame": "uso assoluto o intransitivo nel dominio pilota",
+    "rules": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "VERB",
+      "mood": "INF"
+    },
+    "frame_kind": "ABSOLUTE",
+    "semantic_class": "PRACTICE",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "scegliere",
+    "lemma": "scegliere",
+    "roles": [
+      "I"
+    ],
+    "morphology": "verbo, infinito presente",
+    "frame": "uso assoluto o intransitivo nel dominio pilota",
+    "rules": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "VERB",
+      "mood": "INF"
+    },
+    "frame_kind": "ABSOLUTE",
+    "semantic_class": "PRACTICE",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "scrivere",
+    "lemma": "scrivere",
+    "roles": [
+      "I"
+    ],
+    "morphology": "verbo, infinito presente",
+    "frame": "uso assoluto o intransitivo nel dominio pilota",
+    "rules": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "VERB",
+      "mood": "INF"
+    },
+    "frame_kind": "ABSOLUTE",
+    "semantic_class": "PRACTICE",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "sorridere",
+    "lemma": "sorridere",
+    "roles": [
+      "I"
+    ],
+    "morphology": "verbo, infinito presente",
+    "frame": "uso assoluto o intransitivo nel dominio pilota",
+    "rules": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "VERB",
+      "mood": "INF"
+    },
+    "frame_kind": "ABSOLUTE",
+    "semantic_class": "PRACTICE",
+    "editorial_status": "PENDING"
+  },
+  {
+    "surface": "tutto",
+    "lemma": "tutto",
+    "roles": [
+      "S"
+    ],
+    "morphology": "pronome indefinito, singolare",
+    "frame": "soggetto singolare o soggetto posposto di cambiare",
+    "rules": [
+      "R4",
+      "R5",
+      "R6"
+    ],
+    "status": "PILOT_SELECTED",
+    "notes": "Lettura selezionata per il pilota. Ruoli, feature, frame_kind, semantic_class e stato sono vincolanti; descrizioni testuali illustrative. Nessuna certificazione G0-G3 o approvazione editoriale.",
+    "features": {
+      "category": "PRON",
+      "person": 3,
+      "number": "SG"
+    },
+    "frame_kind": "INDEF_SUBJECT",
+    "semantic_class": "INDEFINITE",
+    "editorial_status": "PENDING"
+  }
+]

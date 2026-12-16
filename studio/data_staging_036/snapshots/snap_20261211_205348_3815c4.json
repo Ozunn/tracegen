@@ -1,0 +1,267 @@
+{
+  "snapshot_id": "snap_20261211_205348_3815c4",
+  "created": 1797018828.0744069,
+  "experimental": true,
+  "kind": "editorial_mix",
+  "seed": 36,
+  "mix": {
+    "n_pages": 8,
+    "density": 2,
+    "verb_bias": 33,
+    "adv_bias": 17,
+    "adj_bias": 17,
+    "noun_bias": 33,
+    "family_balance": 50,
+    "locks": {},
+    "words_per_page": 60,
+    "max_occ": 1
+  },
+  "lexica": {
+    "A": {
+      "square": [
+        "mandi",
+        "puoi"
+      ],
+      "triangle": [
+        "ecco",
+        "esternamente"
+      ],
+      "rhombus": [
+        "inferiori",
+        "qualsiasi"
+      ],
+      "circle": [
+        "ossa",
+        "persone"
+      ]
+    },
+    "B": {
+      "square": [
+        "così",
+        "oltre"
+      ],
+      "rhombus": [
+        "scoprirai",
+        "vedrai"
+      ],
+      "triangle": [
+        "salutari",
+        "diverse"
+      ],
+      "circle": [
+        "forme",
+        "cavalle"
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_id": "pg_A_square_0_0",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "mandi",
+        "puoi"
+      ],
+      "set_index": 0,
+      "occurrence_id": "occ_A_square_0",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_B_square_0_4",
+      "family_id": "S02_ADV_VFUT_ADJ_N",
+      "symbol": "square",
+      "path": [
+        "square",
+        "rhombus",
+        "triangle",
+        "circle"
+      ],
+      "forms": [
+        "così",
+        "oltre"
+      ],
+      "set_index": 0,
+      "occurrence_id": "occ_B_square_0",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_0_1",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "ecco",
+        "esternamente"
+      ],
+      "set_index": 0,
+      "occurrence_id": "occ_A_triangle_0",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_B_rhombus_0_5",
+      "family_id": "S02_ADV_VFUT_ADJ_N",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "rhombus",
+        "triangle",
+        "circle"
+      ],
+      "forms": [
+        "scoprirai",
+        "vedrai"
+      ],
+      "set_index": 0,
+      "occurrence_id": "occ_B_rhombus_0",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_0_2",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "inferiori",
+        "qualsiasi"
+      ],
+      "set_index": 0,
+      "occurrence_id": "occ_A_rhombus_0",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_B_triangle_0_6",
+      "family_id": "S02_ADV_VFUT_ADJ_N",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "rhombus",
+        "triangle",
+        "circle"
+      ],
+      "forms": [
+        "salutari",
+        "diverse"
+      ],
+      "set_index": 0,
+      "occurrence_id": "occ_B_triangle_0",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_0_3",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "ossa",
+        "persone"
+      ],
+      "set_index": 0,
+      "occurrence_id": "occ_A_circle_0",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_B_circle_0_7",
+      "family_id": "S02_ADV_VFUT_ADJ_N",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "rhombus",
+        "triangle",
+        "circle"
+      ],
+      "forms": [
+        "forme",
+        "cavalle"
+      ],
+      "set_index": 0,
+      "occurrence_id": "occ_B_circle_0",
+      "experimental": true
+    }
+  ],
+  "pages_n": 8,
+  "checks": [
+    {
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "theoretical": 16,
+      "checked": 16,
+      "coverage": "full",
+      "pass_machine": 16,
+      "fail": 0,
+      "other": 0,
+      "fail_samples": [],
+      "status": "PASS",
+      "integral": true
+    },
+    {
+      "family_id": "S02_ADV_VFUT_ADJ_N",
+      "theoretical": 16,
+      "checked": 16,
+      "coverage": "full",
+      "pass_machine": 16,
+      "fail": 0,
+      "other": 0,
+      "fail_samples": [],
+      "status": "PASS",
+      "integral": true
+    }
+  ],
+  "book_valid": true,
+  "status": "PASS",
+  "feasibility": {
+    "ok": true,
+    "possible": true,
+    "plan": {
+      "possible": true,
+      "family_pages": {
+        "A": 4,
+        "B": 4
+      },
+      "sets_a": 1,
+      "sets_b": 1,
+      "balance": 50
+    },
+    "note": "POS=preferenza editoriale; simboli da famiglia; no ripetizioni",
+    "pools": {
+      "VERB": 191,
+      "ADV": 27,
+      "ADJ": 67,
+      "NOUN": 149
+    },
+    "n_pages": 8,
+    "density_requested": 2,
+    "family_balance": 50,
+    "density": 2,
+    "max_occ": 1
+  },
+  "blacklist_conflict": {
+    "ok": true,
+    "conflict": false,
+    "hits": [],
+    "n_hits": 0,
+    "message": "Nessun conflitto blacklist."
+  },
+  "touches_current": false,
+  "CERTIFIED": false
+}

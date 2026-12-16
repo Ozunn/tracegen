@@ -1,0 +1,145 @@
+{
+  "version": "k0.2",
+  "steps": [
+    {
+      "mod": "lexobj/rebuild_k02.py",
+      "rc": 0
+    },
+    {
+      "mod": "mcheck/math_suite_015.py",
+      "rc": 0
+    },
+    {
+      "mod": "semantics/g2_typed.py",
+      "rc": 0
+    },
+    {
+      "mod": "lexobj/ablation_015.py",
+      "rc": 0
+    },
+    {
+      "mod": "search/multiset_015.py",
+      "rc": 0
+    },
+    {
+      "mod": "semantics/source_k02.py",
+      "rc": 0
+    },
+    {
+      "mod": "certificate/certifier_v2.py",
+      "rc": 0
+    },
+    {
+      "mod": "mcheck/state_table_k02.py",
+      "rc": 0
+    },
+    {
+      "mod": "book/build_micro_book_k02.py",
+      "rc": 0
+    },
+    {
+      "mod": "tools/parity_ui_engine.py",
+      "rc": 0
+    }
+  ],
+  "all_rc0": true,
+  "properties": {
+    "M0": true,
+    "M1": "MATHEMATICAL_KERNEL_ONLY",
+    "M2": true,
+    "M3": true,
+    "M4": true,
+    "M4_status": "M4_TRUE",
+    "M5": "NO_POST_CLOSURE_MOVES",
+    "B": 3.0,
+    "paths": 6,
+    "paths_with_closure": 6,
+    "language_n": 24,
+    "six_perms": [
+      {
+        "forms": [
+          "tutto",
+          "cambia",
+          "oggi"
+        ],
+        "mark": "UNMARKED",
+        "formula": "AT(TODAY, CHANGE(EVERYTHING))",
+        "status": "PASS_IN_DOMAIN"
+      },
+      {
+        "forms": [
+          "tutto",
+          "oggi",
+          "cambia"
+        ],
+        "mark": "MARKED_BUT_LICENSED",
+        "formula": "AT(TODAY, CHANGE(EVERYTHING))",
+        "status": "PASS_IN_DOMAIN"
+      },
+      {
+        "forms": [
+          "cambia",
+          "tutto",
+          "oggi"
+        ],
+        "mark": "MARKED_BUT_LICENSED",
+        "formula": "AT(TODAY, CHANGE(EVERYTHING))",
+        "status": "PASS_IN_DOMAIN"
+      },
+      {
+        "forms": [
+          "cambia",
+          "oggi",
+          "tutto"
+        ],
+        "mark": "MARKED_BUT_LICENSED",
+        "formula": "AT(TODAY, CHANGE(EVERYTHING))",
+        "status": "PASS_IN_DOMAIN"
+      },
+      {
+        "forms": [
+          "oggi",
+          "tutto",
+          "cambia"
+        ],
+        "mark": "MARKED_BUT_LICENSED",
+        "formula": "AT(TODAY, CHANGE(EVERYTHING))",
+        "status": "PASS_IN_DOMAIN"
+      },
+      {
+        "forms": [
+          "oggi",
+          "cambia",
+          "tutto"
+        ],
+        "mark": "MARKED_BUT_LICENSED",
+        "formula": "AT(TODAY, CHANGE(EVERYTHING))",
+        "status": "PASS_IN_DOMAIN"
+      }
+    ]
+  },
+  "level": {
+    "A": true,
+    "B": false,
+    "B_partial": true,
+    "C": false,
+    "note": "LEVEL B linguistico parziale (profili+composizione+cert fail-closed); non FULL; C no",
+    "B_components": {
+      "profiles_drive_engine": true,
+      "fail_closed_cert": true,
+      "parity": true,
+      "M4_TRUE": true,
+      "compositional_distinct_verbs": true
+    },
+    "distinct_verb_formulas": {
+      "cambia": "AT(TODAY, CHANGE(EVERYTHING))",
+      "nasce": "AT(TODAY, ARISE(EVERYTHING))",
+      "dura": "AT(TODAY, LAST(EVERYTHING))"
+    },
+    "B_linguistic_kernel": true,
+    "LEVEL_CLAIM": "KERNEL_PASS / SOURCE_PIPELINE_PARTIAL"
+  },
+  "LOCK": false,
+  "LO": "CLOSED_TECHNICAL_BRANCH",
+  "roadmap": "R00 PARTIAL / U01 PARTIAL / K0 CANDIDATE"
+}

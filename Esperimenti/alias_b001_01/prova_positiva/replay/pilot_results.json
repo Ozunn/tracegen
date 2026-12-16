@@ -1,0 +1,16 @@
+{
+  "pages": 100,
+  "populated_doors": 5,
+  "populated_text_pages": 15,
+  "empty_text_pages": 57,
+  "printed_fragments": 25,
+  "verified_number_links": 25,
+  "distinct_fragments": 25,
+  "distinct_texts": 20,
+  "originals_preserved": 10,
+  "reflections": 16,
+  "advice": 4,
+  "linguistic_contract": "UNKNOWN",
+  "editorial_approval": "NONE",
+  "production": false
+}

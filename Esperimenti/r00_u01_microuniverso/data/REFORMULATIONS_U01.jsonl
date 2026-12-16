@@ -1,0 +1,10 @@
+{"concept_id":"C01","surface":"non lo sguardo nasconde la distanza","formal":"NOT(HIDE(GAZE, DISTANCE))","status":"EQUIVALENT_INTERPRETATION","notes":"Riformulazione: apparenza non nasconde distanza/identita"}
+{"concept_id":"C02","surface":"ogni distanza trova la strada","formal":"FIND(DISTANCE, PATH)","status":"PARTIAL_INTERPRETATION","notes":"Avvicinamento via percorso; HUMILITY assente nel lessico U01"}
+{"concept_id":"C03","surface":"non la memoria nasconde il dubbio","formal":"NOT(HIDE(MEMORY, DOUBT))","status":"PARTIAL_INTERPRETATION","notes":"Contrasta riduzione; lotta-nella-storia non rappresentata"}
+{"concept_id":"C04","surface":"la quiete cura la ferita","formal":"HEAL(QUIET, WOUND)","status":"PARTIAL_INTERPRETATION","notes":"Relazione cura; non ORNAMENT(PERFECTION)"}
+{"concept_id":"C05","surface":"non ogni paura cambia il tempo","formal":"NOT(CHANGE(EVERY(FEAR), TIME))","status":"PARTIAL_INTERPRETATION","notes":"Polarita su paura; voce dell'eterno NOT_REPRESENTABLE"}
+{"concept_id":"C06","surface":"il pensiero diventa la strada","formal":"BECOME(THOUGHT, PATH)","status":"EQUIVALENT_INTERPRETATION","notes":"Abitudine→percorso"}
+{"concept_id":"C07","surface":"la mente lascia il pensiero","formal":"DETACH(MIND, THOUGHT)","status":"EQUIVALENT_INTERPRETATION","notes":"Abbandono del pensiero"}
+{"concept_id":"C08","surface":"la mente ascolta nel silenzio","formal":"ATTEND(MIND, IN(SILENCE))","status":"EQUIVALENT_INTERPRETATION","notes":"Placarsi come ascolto nel silenzio"}
+{"concept_id":"C09","surface":"il cielo dura","formal":"LAST(SKY)","status":"EQUIVALENT_INTERPRETATION","notes":"Allineato all'estratto autentico"}
+{"concept_id":"C10","surface":"lo sguardo lascia il mondo","formal":"DETACH(GAZE, WORLD)","status":"EQUIVALENT_INTERPRETATION","notes":"Distacco dal mondo"}

@@ -1,0 +1,110 @@
+{
+  "requirements": {
+    "predicate": "ARISE",
+    "subject_sort": "ABSTRACT_STATE",
+    "loc_sort": "MENTAL_INTERIOR",
+    "formal": "AT(INSIDE, ARISE(QUIET))"
+  },
+  "sense_forms": {
+    "ARISE": [
+      "nasce"
+    ],
+    "QUIET": [
+      "quiete"
+    ],
+    "INSIDE": [
+      "dentro"
+    ]
+  },
+  "derived_candidates": [
+    {
+      "forms": [
+        "quiete",
+        "nasce",
+        "dentro"
+      ],
+      "M4_status": "M4_TRUE",
+      "B": 3.0,
+      "B_kind": "EXACT",
+      "n_pass": 6,
+      "perms": {
+        "quiete nasce dentro": "PASS_IN_DOMAIN",
+        "quiete dentro nasce": "PASS_IN_DOMAIN",
+        "nasce quiete dentro": "PASS_IN_DOMAIN",
+        "nasce dentro quiete": "PASS_IN_DOMAIN",
+        "dentro quiete nasce": "PASS_IN_DOMAIN",
+        "dentro nasce quiete": "PASS_IN_DOMAIN"
+      },
+      "score": [
+        1,
+        6,
+        -0.0
+      ],
+      "formula_sample": "AT(INSIDE, ARISE(QUIET))"
+    }
+  ],
+  "best": {
+    "forms": [
+      "quiete",
+      "nasce",
+      "dentro"
+    ],
+    "M4_status": "M4_TRUE",
+    "B": 3.0,
+    "B_kind": "EXACT",
+    "n_pass": 6,
+    "perms": {
+      "quiete nasce dentro": "PASS_IN_DOMAIN",
+      "quiete dentro nasce": "PASS_IN_DOMAIN",
+      "nasce quiete dentro": "PASS_IN_DOMAIN",
+      "nasce dentro quiete": "PASS_IN_DOMAIN",
+      "dentro quiete nasce": "PASS_IN_DOMAIN",
+      "dentro nasce quiete": "PASS_IN_DOMAIN"
+    },
+    "score": [
+      1,
+      6,
+      -0.0
+    ],
+    "formula_sample": "AT(INSIDE, ARISE(QUIET))"
+  },
+  "all_M4_triples_from_L": [
+    {
+      "forms": [
+        "tutto",
+        "oggi",
+        "cambia"
+      ],
+      "B": 3.0,
+      "construction": "FLEX"
+    },
+    {
+      "forms": [
+        "quiete",
+        "nasce",
+        "dentro"
+      ],
+      "B": 3.0,
+      "construction": "LOC"
+    },
+    {
+      "forms": [
+        "tutto",
+        "oggi",
+        "dura"
+      ],
+      "B": 3.0,
+      "construction": "FLEX"
+    },
+    {
+      "forms": [
+        "tutto",
+        "oggi",
+        "nasce"
+      ],
+      "B": 3.0,
+      "construction": "FLEX"
+    }
+  ],
+  "method": "sense_requirements -> forms -> multisets -> verify perms/M4"
+}

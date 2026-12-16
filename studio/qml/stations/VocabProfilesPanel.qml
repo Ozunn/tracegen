@@ -97,7 +97,11 @@ Item {
             loadForm(searchField.text.trim())
     }
 
-    Component.onCompleted: Qt.callLater(refreshList)
+    // Come Rastrello: non caricare Morph a boot se la tab Schede non e' attiva.
+    onVisibleChanged: {
+        if (visible && rows.length === 0)
+            Qt.callLater(refreshList)
+    }
 
     ColumnLayout {
         anchors.fill: parent

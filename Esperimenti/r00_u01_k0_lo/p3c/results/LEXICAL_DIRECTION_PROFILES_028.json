@@ -1,0 +1,2470 @@
+{
+  "profiles": [
+    {
+      "form": "accetto",
+      "predecessors": [],
+      "successors": [
+        "ancora",
+        "chi",
+        "cura",
+        "e",
+        "la",
+        "lento",
+        "limite",
+        "ora",
+        "pace",
+        "paura",
+        "qui",
+        "senso"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 34,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 34
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "accolgo",
+      "predecessors": [],
+      "successors": [
+        "fragilita"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 1,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "accompagnio",
+      "predecessors": [],
+      "successors": [
+        "il"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 1,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "adesso",
+      "predecessors": [
+        "chiaro"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 1,
+      "positions_hist": {
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "aiutare",
+      "predecessors": [
+        "ancora",
+        "cura",
+        "di",
+        "lento",
+        "ora",
+        "pace",
+        "poi",
+        "posso",
+        "qui",
+        "scelgo",
+        "senso",
+        "verso"
+      ],
+      "successors": [
+        "con"
+      ],
+      "can_start": true,
+      "can_close": true,
+      "start_n": 2,
+      "close_n": 192,
+      "positions_hist": {
+        "0": 2,
+        "2": 190,
+        "3": 2
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "aiuto",
+      "predecessors": [
+        "chiedere"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 1,
+      "positions_hist": {
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "al",
+      "predecessors": [
+        "torno"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": false,
+      "start_n": 0,
+      "close_n": 0,
+      "positions_hist": {
+        "1": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "ancora",
+      "predecessors": [
+        "accetto",
+        "apro",
+        "ascolto",
+        "calmo",
+        "cerco",
+        "chiedo",
+        "chiudo",
+        "devo",
+        "guardo",
+        "imparo",
+        "lascio",
+        "nutro",
+        "offro",
+        "osare",
+        "porta",
+        "posso",
+        "proteggo",
+        "resto",
+        "ricordo",
+        "scelgo",
+        "scelta",
+        "seguo",
+        "sento",
+        "tengo",
+        "trovo",
+        "vedo",
+        "voglio"
+      ],
+      "successors": [
+        "posso",
+        "verso"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 3,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 3,
+        "1": 59
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "apro",
+      "predecessors": [],
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 14,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 14
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "ascoltare",
+      "predecessors": [
+        "ancora",
+        "di"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 2,
+      "positions_hist": {
+        "2": 2
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "ascolto",
+      "predecessors": [],
+      "successors": [
+        "ancora",
+        "con",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 15,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 15
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "attenzione",
+      "predecessors": [
+        "in",
+        "la"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 2,
+      "positions_hist": {
+        "2": 2
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "attesa",
+      "predecessors": [
+        "in",
+        "la"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 2,
+      "positions_hist": {
+        "2": 2
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "calmo",
+      "predecessors": [],
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 14,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 14
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "cambiamento",
+      "predecessors": [
+        "il"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 1,
+      "positions_hist": {
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "cambiare",
+      "predecessors": [
+        "ancora",
+        "cura",
+        "di",
+        "lento",
+        "ora",
+        "pace",
+        "poi",
+        "posso",
+        "qui",
+        "scelgo",
+        "senso",
+        "verso"
+      ],
+      "successors": [
+        "con"
+      ],
+      "can_start": true,
+      "can_close": true,
+      "start_n": 2,
+      "close_n": 190,
+      "positions_hist": {
+        "0": 2,
+        "2": 189,
+        "3": 2
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "cambio",
+      "predecessors": [
+        "e"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 1,
+      "positions_hist": {
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "cerco",
+      "predecessors": [],
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 14,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 14
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "chi",
+      "predecessors": [
+        "accetto",
+        "resto"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": false,
+      "start_n": 0,
+      "close_n": 0,
+      "positions_hist": {
+        "1": 2
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "chiaro",
+      "predecessors": [
+        "vedo"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": false,
+      "start_n": 0,
+      "close_n": 0,
+      "positions_hist": {
+        "1": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "chiedere",
+      "predecessors": [
+        "osare"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": false,
+      "start_n": 0,
+      "close_n": 0,
+      "positions_hist": {
+        "1": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "chiedo",
+      "predecessors": [],
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 14,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 14
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "chiudo",
+      "predecessors": [],
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 14,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 14
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "ciclo",
+      "predecessors": [
+        "in",
+        "la"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 2,
+      "positions_hist": {
+        "2": 2
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "comanda",
+      "predecessors": [
+        "non"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 1,
+      "positions_hist": {
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "con",
+      "predecessors": [
+        "aiutare",
+        "ascolto",
+        "cambiare"
+      ],
+      "successors": [
+        "cura",
+        "pace"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 2,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 2,
+        "1": 5
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "condanna",
+      "predecessors": [
+        "senza"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 1,
+      "positions_hist": {
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "confine",
+      "predecessors": [
+        "in",
+        "la"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 2,
+      "positions_hist": {
+        "2": 2
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "continuo",
+      "predecessors": [
+        "e"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 1,
+      "positions_hist": {
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "coraggio",
+      "predecessors": [
+        "in",
+        "la"
+      ],
+      "successors": [
+        "e"
+      ],
+      "can_start": true,
+      "can_close": true,
+      "start_n": 1,
+      "close_n": 2,
+      "positions_hist": {
+        "0": 1,
+        "2": 2
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "costruisco",
+      "predecessors": [],
+      "successors": [
+        "fiducia"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 1,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "crescere",
+      "predecessors": [
+        "ancora",
+        "di"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 2,
+      "positions_hist": {
+        "2": 2
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "cura",
+      "predecessors": [
+        "accetto",
+        "apro",
+        "ascolto",
+        "calmo",
+        "cerco",
+        "chiedo",
+        "chiudo",
+        "con",
+        "devo",
+        "e",
+        "guardo",
+        "imparo",
+        "la",
+        "lascio",
+        "nutro",
+        "offro",
+        "osare",
+        "per",
+        "porta",
+        "posso",
+        "proteggo",
+        "resto",
+        "ricordo",
+        "scelgo",
+        "seguo",
+        "sento",
+        "tengo",
+        "trovo",
+        "vedo",
+        "vera",
+        "voglio"
+      ],
+      "successors": [
+        "porta",
+        "verso"
+      ],
+      "can_start": true,
+      "can_close": true,
+      "start_n": 3,
+      "close_n": 7,
+      "positions_hist": {
+        "0": 3,
+        "1": 53,
+        "2": 7
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "devo",
+      "predecessors": [],
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 14,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 14
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "di",
+      "predecessors": [
+        "scelgo"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": false,
+      "start_n": 0,
+      "close_n": 0,
+      "positions_hist": {
+        "1": 6
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "dire",
+      "predecessors": [
+        "posso"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": false,
+      "start_n": 0,
+      "close_n": 0,
+      "positions_hist": {
+        "1": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "direzione",
+      "predecessors": [
+        "in",
+        "la"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 2,
+      "positions_hist": {
+        "2": 2
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "domanda",
+      "predecessors": [
+        "in",
+        "la"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 2,
+      "positions_hist": {
+        "2": 2
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "e",
+      "predecessors": [
+        "accetto",
+        "coraggio",
+        "fragile",
+        "noto",
+        "oggi",
+        "presenza",
+        "resto"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": false,
+      "start_n": 0,
+      "close_n": 0,
+      "positions_hist": {
+        "1": 7
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "essere",
+      "predecessors": [
+        "osare"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": false,
+      "start_n": 0,
+      "close_n": 0,
+      "positions_hist": {
+        "1": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "ferita",
+      "predecessors": [
+        "in",
+        "la"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 2,
+      "positions_hist": {
+        "2": 2
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "fermo",
+      "predecessors": [
+        "resta"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 1,
+      "positions_hist": {
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "fido",
+      "predecessors": [
+        "mi"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": false,
+      "start_n": 0,
+      "close_n": 0,
+      "positions_hist": {
+        "1": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "fiducia",
+      "predecessors": [
+        "costruisco",
+        "in",
+        "la",
+        "scelgo"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 2,
+      "positions_hist": {
+        "1": 2,
+        "2": 2
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "fragile",
+      "predecessors": [
+        "resto"
+      ],
+      "successors": [
+        "e"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 1,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 1,
+        "1": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "fragilita",
+      "predecessors": [
+        "accolgo"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": false,
+      "start_n": 0,
+      "close_n": 0,
+      "positions_hist": {
+        "1": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "garanzia",
+      "predecessors": [
+        "senza"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 1,
+      "positions_hist": {
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "guardo",
+      "predecessors": [],
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 14,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 14
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "il",
+      "predecessors": [
+        "accompagnio"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": false,
+      "start_n": 0,
+      "close_n": 0,
+      "positions_hist": {
+        "1": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "imparo",
+      "predecessors": [],
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 14,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 14
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "in",
+      "predecessors": [
+        "resto"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": false,
+      "start_n": 0,
+      "close_n": 0,
+      "positions_hist": {
+        "1": 15
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "incertezza",
+      "predecessors": [
+        "nell"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 1,
+      "positions_hist": {
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "la",
+      "predecessors": [
+        "accetto",
+        "nomino",
+        "verso"
+      ],
+      "successors": [
+        "vera"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 1,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 1,
+        "1": 17
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "lascio",
+      "predecessors": [],
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "passare",
+        "qui",
+        "senso"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 16,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 16
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "lenta",
+      "predecessors": [
+        "fiducia"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 1,
+      "positions_hist": {
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "lento",
+      "predecessors": [
+        "accetto",
+        "apro",
+        "ascolto",
+        "calmo",
+        "cerco",
+        "chiedo",
+        "chiudo",
+        "devo",
+        "guardo",
+        "imparo",
+        "lascio",
+        "nutro",
+        "offro",
+        "osare",
+        "posso",
+        "proteggo",
+        "resto",
+        "ricordo",
+        "scelgo",
+        "seguo",
+        "sento",
+        "tengo",
+        "trovo",
+        "vedo",
+        "voglio"
+      ],
+      "successors": [
+        "scelgo",
+        "verso"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 3,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 3,
+        "1": 51
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "libero",
+      "predecessors": [
+        "essere"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 1,
+      "positions_hist": {
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "limite",
+      "predecessors": [
+        "accetto"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": false,
+      "start_n": 0,
+      "close_n": 0,
+      "positions_hist": {
+        "1": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "memoria",
+      "predecessors": [
+        "tengo"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": false,
+      "start_n": 0,
+      "close_n": 0,
+      "positions_hist": {
+        "1": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "mi",
+      "predecessors": [],
+      "successors": [
+        "fido"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 1,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "mia",
+      "predecessors": [
+        "fragilita"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 1,
+      "positions_hist": {
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "mio",
+      "predecessors": [
+        "limite"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 1,
+      "positions_hist": {
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "misura",
+      "predecessors": [
+        "in",
+        "la"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 2,
+      "positions_hist": {
+        "2": 2
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "nel",
+      "predecessors": [
+        "resto"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": false,
+      "start_n": 0,
+      "close_n": 0,
+      "positions_hist": {
+        "1": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "nell",
+      "predecessors": [
+        "procedo"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": false,
+      "start_n": 0,
+      "close_n": 0,
+      "positions_hist": {
+        "1": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "no",
+      "predecessors": [
+        "dire"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 1,
+      "positions_hist": {
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "nomino",
+      "predecessors": [],
+      "successors": [
+        "la"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 1,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "non",
+      "predecessors": [
+        "paura"
+      ],
+      "successors": [
+        "so"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 1,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 1,
+        "1": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "noto",
+      "predecessors": [],
+      "successors": [
+        "e"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 1,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "nulla",
+      "predecessors": [],
+      "successors": [
+        "resta"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 1,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "nutro",
+      "predecessors": [],
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 14,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 14
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "offro",
+      "predecessors": [],
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 14,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 14
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "oggi",
+      "predecessors": [
+        "fiducia"
+      ],
+      "successors": [
+        "e"
+      ],
+      "can_start": true,
+      "can_close": true,
+      "start_n": 1,
+      "close_n": 1,
+      "positions_hist": {
+        "0": 1,
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "oltre",
+      "predecessors": [
+        "vedo"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": false,
+      "start_n": 0,
+      "close_n": 0,
+      "positions_hist": {
+        "1": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "ora",
+      "predecessors": [
+        "accetto",
+        "apro",
+        "ascolto",
+        "calmo",
+        "cambiare",
+        "cerco",
+        "chiedo",
+        "chiudo",
+        "cura",
+        "devo",
+        "guardo",
+        "imparo",
+        "lascio",
+        "lento",
+        "nutro",
+        "offro",
+        "osare",
+        "paura",
+        "posso",
+        "proteggo",
+        "qui",
+        "resto",
+        "ricordo",
+        "scelgo",
+        "scelta",
+        "seguo",
+        "sento",
+        "tengo",
+        "trovo",
+        "vedo",
+        "voglio"
+      ],
+      "successors": [
+        "posso",
+        "verso"
+      ],
+      "can_start": true,
+      "can_close": true,
+      "start_n": 3,
+      "close_n": 5,
+      "positions_hist": {
+        "0": 3,
+        "1": 51,
+        "2": 5,
+        "3": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "osare",
+      "predecessors": [],
+      "successors": [
+        "ancora",
+        "chiedere",
+        "cura",
+        "essere",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 16,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 16
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "pace",
+      "predecessors": [
+        "accetto",
+        "apro",
+        "ascolto",
+        "calmo",
+        "cerco",
+        "chiedo",
+        "chiudo",
+        "con",
+        "devo",
+        "guardo",
+        "imparo",
+        "lascio",
+        "nutro",
+        "offro",
+        "osare",
+        "porta",
+        "posso",
+        "proteggo",
+        "resto",
+        "ricordo",
+        "scelgo",
+        "seguo",
+        "sento",
+        "tengo",
+        "trovo",
+        "vedo",
+        "voglio"
+      ],
+      "successors": [
+        "porta",
+        "verso"
+      ],
+      "can_start": true,
+      "can_close": true,
+      "start_n": 3,
+      "close_n": 2,
+      "positions_hist": {
+        "0": 3,
+        "1": 52,
+        "2": 2
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "parole",
+      "predecessors": [
+        "scelgo"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": false,
+      "start_n": 0,
+      "close_n": 0,
+      "positions_hist": {
+        "1": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "passare",
+      "predecessors": [
+        "lascio"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": false,
+      "start_n": 0,
+      "close_n": 0,
+      "positions_hist": {
+        "1": 2
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "passo",
+      "predecessors": [
+        "fido"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 1,
+      "positions_hist": {
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "paura",
+      "predecessors": [
+        "accetto",
+        "la"
+      ],
+      "successors": [
+        "non"
+      ],
+      "can_start": true,
+      "can_close": true,
+      "start_n": 1,
+      "close_n": 1,
+      "positions_hist": {
+        "0": 1,
+        "1": 1,
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "per",
+      "predecessors": [],
+      "successors": [
+        "cura",
+        "senso"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 2,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 2
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "perdonare",
+      "predecessors": [
+        "ancora",
+        "di"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 2,
+      "positions_hist": {
+        "2": 2
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "peso",
+      "predecessors": [
+        "passare"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 1,
+      "positions_hist": {
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "poi",
+      "predecessors": [
+        "ancora",
+        "pace"
+      ],
+      "successors": [
+        "posso"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 1,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 1,
+        "2": 3
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "porta",
+      "predecessors": [
+        "cura",
+        "pace",
+        "senso"
+      ],
+      "successors": [
+        "ancora"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 1,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 1,
+        "1": 3
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "posso",
+      "predecessors": [
+        "ancora",
+        "ora",
+        "poi"
+      ],
+      "successors": [
+        "ancora",
+        "cura",
+        "dire",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 21,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 21,
+        "1": 3
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "presente",
+      "predecessors": [
+        "nel",
+        "resto"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 1,
+      "positions_hist": {
+        "1": 1,
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "presenza",
+      "predecessors": [],
+      "successors": [
+        "e"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 1,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "procedo",
+      "predecessors": [],
+      "successors": [
+        "nell"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 1,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "proteggo",
+      "predecessors": [],
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 14,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 14
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "quando",
+      "predecessors": [
+        "resto"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": false,
+      "start_n": 0,
+      "close_n": 0,
+      "positions_hist": {
+        "1": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "questo",
+      "predecessors": [
+        "scelgo"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": false,
+      "start_n": 0,
+      "close_n": 0,
+      "positions_hist": {
+        "1": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "qui",
+      "predecessors": [
+        "accetto",
+        "apro",
+        "ascolto",
+        "calmo",
+        "cerco",
+        "chiedo",
+        "chiudo",
+        "devo",
+        "guardo",
+        "imparo",
+        "lascio",
+        "nutro",
+        "offro",
+        "osare",
+        "posso",
+        "presente",
+        "proteggo",
+        "resto",
+        "ricordo",
+        "scelgo",
+        "seguo",
+        "sento",
+        "tengo",
+        "trovo",
+        "vedo",
+        "voglio"
+      ],
+      "successors": [
+        "scelgo",
+        "verso"
+      ],
+      "can_start": true,
+      "can_close": true,
+      "start_n": 3,
+      "close_n": 1,
+      "positions_hist": {
+        "0": 3,
+        "1": 51,
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "quiete",
+      "predecessors": [
+        "in",
+        "la"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 2,
+      "positions_hist": {
+        "2": 2
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "respiro",
+      "predecessors": [
+        "al"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 1,
+      "positions_hist": {
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "resta",
+      "predecessors": [
+        "nulla"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": false,
+      "start_n": 0,
+      "close_n": 0,
+      "positions_hist": {
+        "1": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "restare",
+      "predecessors": [
+        "ancora",
+        "di",
+        "e"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 3,
+      "positions_hist": {
+        "2": 3
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "resto",
+      "predecessors": [],
+      "successors": [
+        "ancora",
+        "chi",
+        "cura",
+        "e",
+        "fragile",
+        "in",
+        "lento",
+        "nel",
+        "ora",
+        "pace",
+        "presente",
+        "quando",
+        "qui",
+        "senso",
+        "vicino"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 37,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 37
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "ricordo",
+      "predecessors": [],
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso",
+        "senza"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 15,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 15
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "ruolo",
+      "predecessors": [
+        "oltre"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 1,
+      "positions_hist": {
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "scelgo",
+      "predecessors": [
+        "e",
+        "lento",
+        "qui"
+      ],
+      "successors": [
+        "ancora",
+        "cura",
+        "di",
+        "fiducia",
+        "lento",
+        "ora",
+        "pace",
+        "parole",
+        "questo",
+        "qui",
+        "senso",
+        "senza"
+      ],
+      "can_start": true,
+      "can_close": true,
+      "start_n": 26,
+      "close_n": 1,
+      "positions_hist": {
+        "0": 26,
+        "1": 2,
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "scelta",
+      "predecessors": [
+        "vera"
+      ],
+      "successors": [
+        "ancora",
+        "ora"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 2,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 2,
+        "1": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "seguo",
+      "predecessors": [],
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 14,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 14
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "senso",
+      "predecessors": [
+        "accetto",
+        "apro",
+        "ascolto",
+        "calmo",
+        "cerco",
+        "chiedo",
+        "chiudo",
+        "con",
+        "devo",
+        "guardo",
+        "imparo",
+        "lascio",
+        "nutro",
+        "offro",
+        "osare",
+        "per",
+        "porta",
+        "posso",
+        "proteggo",
+        "resto",
+        "ricordo",
+        "scelgo",
+        "seguo",
+        "sento",
+        "tengo",
+        "trovo",
+        "vedo",
+        "voglio"
+      ],
+      "successors": [
+        "porta",
+        "verso"
+      ],
+      "can_start": true,
+      "can_close": true,
+      "start_n": 3,
+      "close_n": 2,
+      "positions_hist": {
+        "0": 3,
+        "1": 51,
+        "2": 2
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "sento",
+      "predecessors": [],
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 14,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 14
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "senza",
+      "predecessors": [
+        "ricordo",
+        "scelgo",
+        "vicino"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 1,
+      "positions_hist": {
+        "1": 2,
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "so",
+      "predecessors": [
+        "non"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": false,
+      "start_n": 0,
+      "close_n": 0,
+      "positions_hist": {
+        "1": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "sono",
+      "predecessors": [
+        "chi"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 2,
+      "positions_hist": {
+        "2": 2
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "storia",
+      "predecessors": [
+        "in",
+        "la"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 2,
+      "positions_hist": {
+        "2": 2
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "sufficiente",
+      "predecessors": [
+        "e"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 1,
+      "positions_hist": {
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "tempo",
+      "predecessors": [
+        "questo"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 1,
+      "positions_hist": {
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "tenerezza",
+      "predecessors": [
+        "in",
+        "la"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 2,
+      "positions_hist": {
+        "2": 2
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "tengo",
+      "predecessors": [],
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "memoria",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 15,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 15
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "torno",
+      "predecessors": [],
+      "successors": [
+        "al"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 1,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "traccia",
+      "predecessors": [
+        "in",
+        "la"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 2,
+      "positions_hist": {
+        "2": 2
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "trema",
+      "predecessors": [
+        "quando"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 1,
+      "positions_hist": {
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "tremore",
+      "predecessors": [
+        "in",
+        "la"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 2,
+      "positions_hist": {
+        "2": 2
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "trovo",
+      "predecessors": [],
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 14,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 14
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "tutto",
+      "predecessors": [
+        "passare",
+        "so"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 2,
+      "positions_hist": {
+        "2": 2
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "umano",
+      "predecessors": [
+        "e"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 1,
+      "positions_hist": {
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "vedo",
+      "predecessors": [],
+      "successors": [
+        "ancora",
+        "chiaro",
+        "cura",
+        "lento",
+        "oltre",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 16,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 16
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "vera",
+      "predecessors": [
+        "la"
+      ],
+      "successors": [
+        "scelta"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 1,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 1,
+        "1": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "vere",
+      "predecessors": [
+        "parole"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 1,
+      "positions_hist": {
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "vero",
+      "predecessors": [
+        "fragile"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 1,
+      "positions_hist": {
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "verso",
+      "predecessors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "successors": [
+        "la"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 1,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 1,
+        "1": 14
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "vicino",
+      "predecessors": [
+        "resto"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": false,
+      "start_n": 0,
+      "close_n": 0,
+      "positions_hist": {
+        "1": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "viva",
+      "predecessors": [
+        "memoria"
+      ],
+      "successors": [],
+      "can_start": false,
+      "can_close": true,
+      "start_n": 0,
+      "close_n": 1,
+      "positions_hist": {
+        "2": 1
+      },
+      "multiplicity_hint": 1
+    },
+    {
+      "form": "voglio",
+      "predecessors": [],
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "can_start": true,
+      "can_close": false,
+      "start_n": 15,
+      "close_n": 0,
+      "positions_hist": {
+        "0": 15
+      },
+      "multiplicity_hint": 1
+    }
+  ],
+  "forms_n": 129
+}

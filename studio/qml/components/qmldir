@@ -9,3 +9,7 @@ BookLeaf 1.0 BookLeaf.qml
 StatusChip 1.0 StatusChip.qml
 CompactMixControl 1.0 CompactMixControl.qml
 FeasibilityPanel 1.0 FeasibilityPanel.qml
+MixOracleCensus 1.0 MixOracleCensus.qml
+MixThoughtShuffle 1.0 MixThoughtShuffle.qml
+LibrarySeedBanner 1.0 LibrarySeedBanner.qml
+QualityB001Panel 1.0 QualityB001Panel.qml

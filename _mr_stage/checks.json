@@ -1,0 +1,46 @@
+{
+  "schema": "tracegen_must_review_checks_v2",
+  "mandate": "FASE7_LibReview_GoldPrep",
+  "revision": "20261212_192325",
+  "status": "HANDOVER",
+  "environment": {
+    "os": "win32",
+    "python": "3.11.9"
+  },
+  "tests": {
+    "command": "python -m unittest studio.tests.test_library_lock_qa studio.tests.test_rastrello_cascade studio.tests.test_library_curation_fase7 studio.tests.test_corpus_seal_b000 -v",
+    "total": 24,
+    "pass": 24,
+    "fail": 0,
+    "skip": 0,
+    "error": 0,
+    "ok": true,
+    "log": "evidence/tests/UNITTEST_LIBRARY_BATCH.txt"
+  },
+  "criteria": [
+    {
+      "id": "C1_library_visibility_modes",
+      "status": "PASS",
+      "note": "active/hidden/all + lock tests in test_library_lock_qa"
+    },
+    {
+      "id": "C2_no_book_lock",
+      "status": "PASS",
+      "note": "Nessuna certificazione libro / CURRENT in questo pacchetto"
+    },
+    {
+      "id": "C3_gold_set_pending",
+      "status": "PENDING_GPT",
+      "note": "Gold >=500 richiesto; schema draft in evidence/reports/GOLD_SET_SPEC_DRAFT.md"
+    },
+    {
+      "id": "C4_review_tool_not_implemented",
+      "status": "NOT_STARTED",
+      "note": "Revisione funzionale proposta in handover; scanner residui da supersedere"
+    }
+  ],
+  "author_windows": {
+    "status": "NOT_TESTED_IN_PACKAGE",
+    "see": "03_AUTORE_COLLAUDO.md"
+  }
+}

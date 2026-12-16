@@ -1,0 +1,14 @@
+{
+  "zip": "MustReview_R00_20261210_1948_K0.zip",
+  "sha256": "9c5b61c6757c13445e4fc8d9b395d08c7e99ed36c4b931af1f9a3ca515d70251",
+  "files_in_manifest": 489,
+  "files_extracted": 489,
+  "match": true,
+  "dual": {
+    "book100_m4": "BOOK_M4_FALSE",
+    "book200_m4": "BOOK_M4_FALSE",
+    "cegis_cycles": 13,
+    "solver_ok": true,
+    "premises": true
+  }
+}

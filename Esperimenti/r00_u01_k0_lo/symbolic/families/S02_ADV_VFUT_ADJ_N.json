@@ -1,0 +1,128 @@
+{
+  "family_id": "S02_ADV_VFUT_ADJ_N",
+  "schema_version": "1.0",
+  "schema_name": "ADV + V.ind.fut.2s + ADJ.fp + NOUN.fp",
+  "path_label": "B_square_rhombus_triangle_circle",
+  "symbol_path": [
+    "square",
+    "rhombus",
+    "triangle",
+    "circle"
+  ],
+  "linguistic_roles": {
+    "square": {
+      "pos": "ADV",
+      "label": "ADV"
+    },
+    "rhombus": {
+      "pos": "VER",
+      "mood": "ind",
+      "tense": "fut",
+      "person": "2",
+      "number": "s",
+      "forbid_clitics": true,
+      "label": "V.ind.fut.2s"
+    },
+    "triangle": {
+      "pos": "ADJ",
+      "degree": "pos",
+      "gender": "f",
+      "number": "p",
+      "label": "ADJ.pos.f.p"
+    },
+    "circle": {
+      "pos": "NOUN-F",
+      "number": "p",
+      "label": "NOUN-F.p"
+    }
+  },
+  "locks": {
+    "square": {
+      "role": "ADV",
+      "require_tag_substr": [
+        "ADV"
+      ],
+      "role_spec": {
+        "pos": "ADV",
+        "label": "ADV"
+      },
+      "disable_global_role_spec": true
+    },
+    "rhombus": {
+      "role": "V",
+      "require_tag_substr": [
+        "VER:ind+fut+2+s"
+      ],
+      "role_spec": {
+        "pos": "VER",
+        "mood": "ind",
+        "tense": "fut",
+        "person": "2",
+        "number": "s",
+        "forbid_clitics": true,
+        "label": "V.ind.fut.2s"
+      },
+      "disable_global_role_spec": true
+    },
+    "triangle": {
+      "role": "ADJ",
+      "require_tag_substr": [
+        "ADJ:pos+f+p"
+      ],
+      "role_spec": {
+        "pos": "ADJ",
+        "degree": "pos",
+        "gender": "f",
+        "number": "p",
+        "label": "ADJ.pos.f.p"
+      },
+      "disable_global_role_spec": true
+    },
+    "circle": {
+      "role": "NOUN",
+      "require_tag_substr": [
+        "NOUN-F:p"
+      ],
+      "role_spec": {
+        "pos": "NOUN-F",
+        "number": "p",
+        "label": "NOUN-F.p"
+      },
+      "disable_global_role_spec": true
+    }
+  },
+  "lexica": {
+    "square": [
+      "domani",
+      "presto",
+      "oggi"
+    ],
+    "rhombus": [
+      "scoprirai",
+      "troverai",
+      "vedrai"
+    ],
+    "triangle": [
+      "nuove",
+      "diverse",
+      "migliori"
+    ],
+    "circle": [
+      "occasioni",
+      "possibilità",
+      "prospettive"
+    ]
+  },
+  "valence_frame": {
+    "slot": "rhombus",
+    "kind": "FUTURE_OD_HEURISTIC",
+    "rule_module": "valence_rules_s02",
+    "note": "valenza sul verbo futuro (non sulla prima parola ADV)"
+  },
+  "evidence_provenance": "Morph-it; regole originali S02",
+  "limits": [
+    "schema distinto da S00",
+    "qualita editoriale UNKNOWN",
+    "non certificazione semantica"
+  ]
+}

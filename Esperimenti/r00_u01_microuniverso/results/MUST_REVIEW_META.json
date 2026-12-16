@@ -1,0 +1,9 @@
+{
+  "zip": "MustReview_R00_20261210_1205_U01_microuniverso.zip",
+  "sha256": "8447b94591c67ba5086393134e02320c9dd81f65325b3a3392b853b4808ff3ed",
+  "bytes": 103504,
+  "smoke": {
+    "rc": 0,
+    "tail": "{\n  \"len3_sequences\": 336,\n  \"expected_336\": 336,\n  \"len3_accepted_g1_u01\": 10,\n  \"target_hits_among_accepted\": 10\n}\n{\n  \"best\": \"iter3_minimal_sky\",\n  \"P3_M4\": false,\n  \"P1_M4\": false,\n  \"P0_M4\": true\n}\nwrote D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\u01_zip_raavk1uu\\r00_u01_microuniverso\\MICRO_BOOK_U01.html bytes 20713\n{\n  \"n_L\": 16920,\n  \"refs_ok\": 10,\n  \"copula_ok\": true,\n  \"P0_M4\": true,\n  \"P3_M4\": false,\n  \"elapsed_s\": 0.324,\n  \"status\": \"PARTIAL\"\n}\n"
+  }
+}

@@ -1,0 +1,4 @@
+{"id":"CE_F1","forms":["A","C","B"],"property":"M4","note":"permutazione fuori dalle chiusure ABC/BCA/CAB"}
+{"id":"CE_SVO_FIRST","forms":["cielo","il","dura"],"property":"T1","note":"nome non in FIRST del G1 U01 SVO"}
+{"id":"CE_THREE_VERBS","forms":["cambia","nasce","dura"],"property":"M4","note":"CEGIS iter0: categorie non {INDEF,V1,ADV}"}
+{"id":"CE_G2_BOGUS","formula":"BOGUS(XYZ)","property":"G2","note":"fail-closed"}

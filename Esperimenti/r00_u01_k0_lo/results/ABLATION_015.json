@@ -1,0 +1,66 @@
+{
+  "baseline": {
+    "status": "PASS_IN_DOMAIN",
+    "formula": "AT(TODAY, CHANGE(EVERYTHING))"
+  },
+  "rows": [
+    {
+      "id": "A_remove_v1_reading",
+      "base": "PASS_IN_DOMAIN",
+      "new": "OUT_OF_DOMAIN",
+      "changed": true
+    },
+    {
+      "id": "B_verb_number_Pl",
+      "base": "PASS_IN_DOMAIN",
+      "new": "REJECTED_IN_DOMAIN",
+      "changed": true
+    },
+    {
+      "id": "C_verb_person_1",
+      "base": "PASS_IN_DOMAIN",
+      "new": "REJECTED_IN_DOMAIN",
+      "changed": true
+    },
+    {
+      "id": "D_remove_F_V1",
+      "base": "PASS_IN_DOMAIN",
+      "new": "OUT_OF_DOMAIN",
+      "changed": true
+    },
+    {
+      "id": "E_disable_VS",
+      "sv_ok": true,
+      "vs_ok": false,
+      "changed": true
+    },
+    {
+      "id": "F_adv_sense",
+      "base_formula": "AT(TODAY, CHANGE(EVERYTHING))",
+      "new_formula": "AT(UNKNOWN_TIME, CHANGE(EVERYTHING))",
+      "new_status": "PASS_IN_DOMAIN",
+      "changed": true
+    },
+    {
+      "id": "G_feature_UNKNOWN",
+      "new": "UNKNOWN",
+      "changed": true
+    },
+    {
+      "id": "H_new_lemma_lexical_only",
+      "status": "PASS_IN_DOMAIN",
+      "formula": "AT(TODAY, ARISE(EVERYTHING))",
+      "new_surfaces": [
+        "oggi svanisce tutto",
+        "oggi tutto svanisce",
+        "svanisce oggi tutto",
+        "svanisce tutto oggi",
+        "tutto oggi svanisce",
+        "tutto svanisce oggi"
+      ],
+      "changed": true
+    }
+  ],
+  "all_changed": true,
+  "profiles_drive_engine": true
+}

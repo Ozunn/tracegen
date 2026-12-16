@@ -1,0 +1,1074 @@
+{
+  "updated": "2026-12-11",
+  "mandate": "032_S00_REVC",
+  "states_allowed": [
+    "BLOCKED",
+    "DATA_AVAILABLE",
+    "DOCUMENTED_ONLY",
+    "HISTORICAL",
+    "IMPLEMENTED",
+    "MISSING",
+    "PROTOTYPE",
+    "TESTED_IN_DOMAIN",
+    "VALIDATED"
+  ],
+  "components": [
+    {
+      "component_id": "biblioteca_italiana",
+      "description": "Corpus/biblioteca fonti italiane",
+      "state": "DATA_AVAILABLE",
+      "paths": [
+        "Esperimenti/r00_d01_biblioteca"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_d01_biblioteca"
+      ],
+      "version": "028",
+      "dependencies": [],
+      "quantities": {},
+      "data_origin": "D01",
+      "licenses": "progetto / vedi path",
+      "tests": [],
+      "last_test": "",
+      "outcome": "",
+      "limits": "non e' LexDB",
+      "missing_work": "",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "morphit_dictionary",
+      "description": "Morph-it! morfologico integrale",
+      "state": "DATA_AVAILABLE",
+      "paths": [
+        "Esperimenti/r00_lingua/.cache/current_version/morph-it_048.txt",
+        "Esperimenti/r00_u01_k0_lo/p3c/data/morphit_048.sqlite",
+        "Esperimenti/r00_u01_k0_lo/p3c/data/MORPHIT_MANIFEST.json"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_lingua/.cache/current_version/morph-it_048.txt",
+        "Esperimenti/r00_u01_k0_lo/p3c/data/morphit_048.sqlite",
+        "Esperimenti/r00_u01_k0_lo/p3c/data/MORPHIT_MANIFEST.json"
+      ],
+      "version": "028",
+      "dependencies": [],
+      "quantities": {
+        "rows": 505072,
+        "forms": 405399,
+        "lemmas": 35056
+      },
+      "data_origin": "Morph-it 048",
+      "licenses": "CC BY-SA 2.0 / note LGPL",
+      "tests": [],
+      "last_test": "",
+      "outcome": "",
+      "limits": "non semantica completa",
+      "missing_work": "redistribuzione ZIP vietata se troppo grande",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "lexdb",
+      "description": "LexDB forme/letture/sensi/frame",
+      "state": "IMPLEMENTED",
+      "paths": [
+        "Esperimenti/r00_u01_k0_lo/lexobj/data"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_u01_k0_lo/lexobj/data"
+      ],
+      "version": "028",
+      "dependencies": [],
+      "quantities": {
+        "FORMS": 45,
+        "LEXEMES": 44,
+        "READINGS": 55,
+        "SENSES": 18,
+        "FRAMES": 14
+      },
+      "data_origin": "",
+      "licenses": "progetto / vedi path",
+      "tests": [],
+      "last_test": "",
+      "outcome": "",
+      "limits": "",
+      "missing_work": "scalare candidati 500-1000 con schede complete",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "candidates_p3c",
+      "description": "Parole candidate con schede",
+      "state": "PROTOTYPE",
+      "paths": [
+        "Esperimenti/r00_u01_k0_lo/p3c/candidates"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_u01_k0_lo/p3c/candidates"
+      ],
+      "version": "028",
+      "dependencies": [],
+      "quantities": {},
+      "data_origin": "",
+      "licenses": "progetto / vedi path",
+      "tests": [],
+      "last_test": "",
+      "outcome": "",
+      "limits": "",
+      "missing_work": "profilazione progressiva",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "blacklist_policy",
+      "description": "Blacklist e restrizioni semantiche",
+      "state": "PROTOTYPE",
+      "paths": [
+        "Esperimenti/r00_u01_k0_lo/p3c/policy"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_u01_k0_lo/p3c/policy"
+      ],
+      "version": "028",
+      "dependencies": [],
+      "quantities": {},
+      "data_origin": "",
+      "licenses": "progetto / vedi path",
+      "tests": [],
+      "last_test": "",
+      "outcome": "",
+      "limits": "",
+      "missing_work": "test alterazione",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "thought_catalog_legacy",
+      "description": "Catalogo pensieri storico",
+      "state": "HISTORICAL",
+      "paths": [
+        "Esperimenti/r00_u01_k0_lo/catalog"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_u01_k0_lo/catalog"
+      ],
+      "version": "028",
+      "dependencies": [],
+      "quantities": {
+        "thoughts": 35,
+        "formulations": 30
+      },
+      "data_origin": "",
+      "licenses": "progetto / vedi path",
+      "tests": [],
+      "last_test": "",
+      "outcome": "",
+      "limits": "",
+      "missing_work": "",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "thought_catalog_p3c",
+      "description": "Nuovo patrimonio pensieri P3C",
+      "state": "PROTOTYPE",
+      "paths": [
+        "Esperimenti/r00_u01_k0_lo/p3c/thoughts"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_u01_k0_lo/p3c/thoughts"
+      ],
+      "version": "030",
+      "dependencies": [],
+      "quantities": {
+        "thoughts_library": 100,
+        "active_formulations": 88,
+        "forms_active": 319,
+        "starts": 33,
+        "singletons": 251,
+        "S_not_start": 236,
+        "M_EXACT": 267,
+        "all_start_full_cover": "INFEASIBLE"
+      },
+      "data_origin": "handwritten_029 THOUGHTS_EDITORIAL_029",
+      "licenses": "progetto / vedi path",
+      "tests": [
+        "p3c/thoughts_editorial_029.py"
+      ],
+      "last_test": "",
+      "outcome": "M_EXACT=267 CP-SAT OPTIMAL; witness custodisce",
+      "limits": "all-start+cover impossibile; semantic_key euristica; ZIP finestre mancante",
+      "missing_work": "",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "grammars_d02",
+      "description": "Laboratorio grammatica D02",
+      "state": "PROTOTYPE",
+      "paths": [
+        "Esperimenti/r00_d02_grammatica"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_d02_grammatica"
+      ],
+      "version": "028",
+      "dependencies": [],
+      "quantities": {},
+      "data_origin": "",
+      "licenses": "progetto / vedi path",
+      "tests": [],
+      "last_test": "",
+      "outcome": "",
+      "limits": "",
+      "missing_work": "",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "solvers_027",
+      "description": "Bench OR-Tools/Z3 storici",
+      "state": "HISTORICAL",
+      "paths": [
+        "Esperimenti/r00_u01_k0_lo/results/SOLVER_BENCH_027.json"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_u01_k0_lo/results/SOLVER_BENCH_027.json"
+      ],
+      "version": "028",
+      "dependencies": [],
+      "quantities": {},
+      "data_origin": "",
+      "licenses": "progetto / vedi path",
+      "tests": [],
+      "last_test": "",
+      "outcome": "",
+      "limits": "wrapper/enum; non solutore nativo libro",
+      "missing_work": "",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "cpsat_p3c",
+      "description": "Sintesi pagine CP-SAT P3C",
+      "state": "PROTOTYPE",
+      "paths": [
+        "Esperimenti/r00_u01_k0_lo/p3c/cpsat_book_029.py",
+        "Esperimenti/r00_u01_k0_lo/p3c/cpsat_book_028.py"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_u01_k0_lo/p3c/cpsat_book_029.py",
+        "Esperimenti/r00_u01_k0_lo/p3c/cpsat_book_028.py"
+      ],
+      "version": "029",
+      "dependencies": [],
+      "quantities": {
+        "rebuilt_d40_compatible": 433,
+        "rebuilt_d40_pages": 100,
+        "editorial_d40": "INFEASIBLE"
+      },
+      "data_origin": "",
+      "licenses": "progetto / vedi path",
+      "tests": [],
+      "last_test": "",
+      "outcome": "GPT dens40 riprodotto; dens>D -> INFEASIBLE",
+      "limits": "K_STRICT vs K_PREFERRED distinti; no silent density clamp",
+      "missing_work": "",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "verifier_p3_global_027",
+      "description": "Verificatore BOOK_M4 globale",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "Esperimenti/r00_u01_k0_lo/mcheck/book_global_m4.py"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_u01_k0_lo/mcheck/book_global_m4.py"
+      ],
+      "version": "028",
+      "dependencies": [],
+      "quantities": {},
+      "data_origin": "",
+      "licenses": "progetto / vedi path",
+      "tests": [],
+      "last_test": "",
+      "outcome": "",
+      "limits": "UNKNOWN vs FALSE da correggere; P3 sospeso",
+      "missing_work": "",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "verifier_p3c",
+      "description": "Verificatore indipendente P3C",
+      "state": "PROTOTYPE",
+      "paths": [
+        "Esperimenti/r00_u01_k0_lo/p3c/verify_independent_029.py",
+        "Esperimenti/r00_u01_k0_lo/p3c/p3c_core_029.py"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_u01_k0_lo/p3c/verify_independent_029.py",
+        "Esperimenti/r00_u01_k0_lo/p3c/p3c_core_029.py"
+      ],
+      "version": "029",
+      "dependencies": [],
+      "quantities": {},
+      "data_origin": "",
+      "licenses": "progetto / vedi path",
+      "tests": [],
+      "last_test": "",
+      "outcome": "",
+      "limits": "",
+      "missing_work": "",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "matrix_p3c",
+      "description": "PREFIX_SUCCESSOR_MATRIX",
+      "state": "PROTOTYPE",
+      "paths": [
+        "Esperimenti/r00_u01_k0_lo/p3c/profiles_matrix_029.py",
+        "Esperimenti/r00_u01_k0_lo/p3c/results/PREFIX_SUCCESSOR_MATRIX_029.json"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_u01_k0_lo/p3c/profiles_matrix_029.py",
+        "Esperimenti/r00_u01_k0_lo/p3c/results/PREFIX_SUCCESSOR_MATRIX_029.json"
+      ],
+      "version": "029",
+      "dependencies": [],
+      "quantities": {
+        "D": 319,
+        "S": 251,
+        "M": 267,
+        "profiles_complete": 0
+      },
+      "data_origin": "",
+      "licenses": "progetto / vedi path",
+      "tests": [],
+      "last_test": "",
+      "outcome": "",
+      "limits": "",
+      "missing_work": "",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "page_generator",
+      "description": "Generatore pagine / book bundles",
+      "state": "IMPLEMENTED",
+      "paths": [
+        "Esperimenti/r00_u01_k0_lo/architecture",
+        "Esperimenti/r00_u01_k0_lo/book_studio/bundles"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_u01_k0_lo/architecture",
+        "Esperimenti/r00_u01_k0_lo/book_studio/bundles"
+      ],
+      "version": "028",
+      "dependencies": [],
+      "quantities": {},
+      "data_origin": "",
+      "licenses": "progetto / vedi path",
+      "tests": [],
+      "last_test": "",
+      "outcome": "",
+      "limits": "",
+      "missing_work": "",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "gui_desktop",
+      "description": "Desktop Research Studio",
+      "state": "IMPLEMENTED",
+      "paths": [
+        "app",
+        "Avvia_Tracegen.vbs",
+        "Avvia_Tracegen.pyw"
+      ],
+      "paths_existing": [
+        "app",
+        "Avvia_Tracegen.vbs",
+        "Avvia_Tracegen.pyw"
+      ],
+      "version": "029",
+      "dependencies": [],
+      "quantities": {},
+      "data_origin": "",
+      "licenses": "progetto / vedi path",
+      "tests": [
+        "app/tests"
+      ],
+      "last_test": "",
+      "outcome": "launcher .cmd rimosso",
+      "limits": "avvio senza CMD via VBS+pythonw",
+      "missing_work": "",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "book_studio",
+      "description": "Sezione Book Studio",
+      "state": "IMPLEMENTED",
+      "paths": [
+        "app/views/book_studio.py"
+      ],
+      "paths_existing": [
+        "app/views/book_studio.py"
+      ],
+      "version": "028",
+      "dependencies": [],
+      "quantities": {},
+      "data_origin": "",
+      "licenses": "progetto / vedi path",
+      "tests": [],
+      "last_test": "",
+      "outcome": "",
+      "limits": "",
+      "missing_work": "",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "exports",
+      "description": "Esportazione tracce/JSON",
+      "state": "PROTOTYPE",
+      "paths": [
+        "app/views/book_studio.py"
+      ],
+      "paths_existing": [
+        "app/views/book_studio.py"
+      ],
+      "version": "028",
+      "dependencies": [],
+      "quantities": {},
+      "data_origin": "",
+      "licenses": "progetto / vedi path",
+      "tests": [],
+      "last_test": "",
+      "outcome": "",
+      "limits": "",
+      "missing_work": "pipeline tipografica PDF",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "pilot_gpt_zip",
+      "description": "ZIP GPT prova_scelta_compatibile",
+      "state": "MISSING",
+      "paths": [
+        "Esperimenti/r00_u01_k0_lo/p3c/pilot/Tracegen_prova_scelta_compatibile.zip"
+      ],
+      "paths_existing": [],
+      "version": "028",
+      "dependencies": [],
+      "quantities": {},
+      "data_origin": "",
+      "licenses": "progetto / vedi path",
+      "tests": [],
+      "last_test": "",
+      "outcome": "",
+      "limits": "",
+      "missing_work": "fornire ZIP originale in p3c/pilot/",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "p3_universal_research",
+      "description": "Ricerca P3 universale 024-027",
+      "state": "HISTORICAL",
+      "paths": [
+        "Esperimenti/r00_u01_k0_lo/results",
+        "Evergreen/BOOK_GLOBAL_SYNTHESIS_CONTRACT.md"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_u01_k0_lo/results",
+        "Evergreen/BOOK_GLOBAL_SYNTHESIS_CONTRACT.md"
+      ],
+      "version": "028",
+      "dependencies": [],
+      "quantities": {},
+      "data_origin": "",
+      "licenses": "progetto / vedi path",
+      "tests": [],
+      "last_test": "",
+      "outcome": "",
+      "limits": "",
+      "missing_work": "",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "pilot_original_gpt_zip",
+      "description": "Pilota originale Tracegen_prova_scelta_compatibile",
+      "state": "VALIDATED",
+      "paths": [
+        "Esperimenti/r00_u01_k0_lo/p3c/pilot/Tracegen_prova_scelta_compatibile.zip",
+        "Esperimenti/r00_u01_k0_lo/p3c/pilot/pilot_original_029.json"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_u01_k0_lo/p3c/pilot/Tracegen_prova_scelta_compatibile.zip",
+        "Esperimenti/r00_u01_k0_lo/p3c/pilot/pilot_original_029.json"
+      ],
+      "version": "029",
+      "dependencies": [],
+      "quantities": {
+        "forms": 32,
+        "formulations": 390,
+        "pages": 200,
+        "words_per_page": 10,
+        "checks": 27000
+      },
+      "data_origin": "ZIP GPT SHA d8a03d52...",
+      "licenses": "progetto",
+      "tests": [
+        "import_original_pilot_029.py"
+      ],
+      "last_test": "2026-12-10",
+      "outcome": "PASS metriche attese",
+      "limits": "demo combinatoria non libro editoriale",
+      "missing_work": "",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "engine_p3c_catalog",
+      "description": "Motore navigazione trie catalogo P3C",
+      "state": "IMPLEMENTED",
+      "paths": [
+        "Esperimenti/r00_u01_k0_lo/engines/p3c_catalog.py",
+        "app/services/engine_registry.py"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_u01_k0_lo/engines/p3c_catalog.py",
+        "app/services/engine_registry.py"
+      ],
+      "version": "030",
+      "dependencies": [
+        "thought_catalog_p3c"
+      ],
+      "quantities": {},
+      "data_origin": "bundle.active_catalog_L",
+      "licenses": "progetto",
+      "tests": [
+        "p3c/test_p3c_catalog_029.py"
+      ],
+      "last_test": "2026-12-10",
+      "outcome": "PASS stati OPEN/CLOSED/OUT",
+      "limits": "engine_id sconosciuto non inferito dai tag",
+      "missing_work": "",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "p3c_window_contract",
+      "description": "Contratto sperimentale copertura a finestre (NON prodotto)",
+      "state": "HISTORICAL",
+      "paths": [
+        "Esperimenti/r00_u01_k0_lo/p3c/window_contract_030.py"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_u01_k0_lo/p3c/window_contract_030.py"
+      ],
+      "version": "030",
+      "dependencies": [
+        "engine_p3c_catalog"
+      ],
+      "quantities": {
+        "window4_checks": 36569,
+        "window5_checks": 36192,
+        "pages": 100,
+        "density": 60,
+        "forms": 281,
+        "thoughts": 76
+      },
+      "data_origin": "Prompt 030",
+      "licenses": "progetto",
+      "tests": [
+        "alter_tests_030.py"
+      ],
+      "last_test": "2026-12-10",
+      "outcome": "archiviato; NON contratto prodotto (030 REV.B)",
+      "limits": "NON P3C_STRICT; non adottato",
+      "missing_work": "",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "exact_cover_cpsat",
+      "description": "Hitting set minimo esatto CP-SAT",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "Esperimenti/r00_u01_k0_lo/p3c/exact_cover_cpsat_030.py",
+        "Esperimenti/r00_u01_k0_lo/p3c/results/EXACT_COVER_030.json"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_u01_k0_lo/p3c/exact_cover_cpsat_030.py",
+        "Esperimenti/r00_u01_k0_lo/p3c/results/EXACT_COVER_030.json"
+      ],
+      "version": "030",
+      "dependencies": [],
+      "quantities": {
+        "M_EXACT": 267,
+        "M_UPPER_greedy": 267,
+        "M_LOWER_singletons": 251
+      },
+      "data_origin": "catalogo attivo 029",
+      "licenses": "progetto",
+      "tests": [
+        "exact_cover_cpsat_030.py"
+      ],
+      "last_test": "2026-12-10",
+      "outcome": "OPTIMAL 267",
+      "limits": "ignora all-start",
+      "missing_work": "",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "lexmath_lab",
+      "description": "Laboratorio profilazione lessicale-matematica",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "Esperimenti/r00_u01_k0_lo/lexmath"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_u01_k0_lo/lexmath"
+      ],
+      "version": "030REVB",
+      "dependencies": [
+        "thought_catalog_p3c",
+        "morphit_dictionary",
+        "lexdb"
+      ],
+      "quantities": {
+        "preflight_survivors": 0,
+        "D": 319,
+        "starts": 33,
+        "matrix_rows": 524
+      },
+      "data_origin": "catalogo 029",
+      "licenses": "progetto",
+      "tests": [
+        "lexmath/tests_030revb.py"
+      ],
+      "last_test": "2026-12-10",
+      "outcome": "PASS 10/10; match_gpt_zero",
+      "limits": "non certifica fattibilita pagine",
+      "missing_work": "patrimonio editoriale all-start",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "all_start_core_preflight",
+      "description": "Preflight nucleo all-start a punto fisso",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "Esperimenti/r00_u01_k0_lo/lexmath/all_start_core.py",
+        "Evergreen/MATHEMATICAL_PREFLIGHT.md"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_u01_k0_lo/lexmath/all_start_core.py",
+        "Evergreen/MATHEMATICAL_PREFLIGHT.md"
+      ],
+      "version": "030REVB",
+      "dependencies": [],
+      "quantities": {
+        "survivors_029": 0
+      },
+      "data_origin": "algoritmo GPT riprodotto",
+      "licenses": "progetto",
+      "tests": [
+        "lexmath/tests_030revb.py"
+      ],
+      "last_test": "2026-12-10",
+      "outcome": "0 survivors; fixture triangle PASS",
+      "limits": "necessario non sufficiente",
+      "missing_work": "",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "math_linguistic_profiles",
+      "description": "Schede matematiche e linguistiche per forma",
+      "state": "PROTOTYPE",
+      "paths": [
+        "Esperimenti/r00_u01_k0_lo/lexmath/math_profiles.py",
+        "Esperimenti/r00_u01_k0_lo/lexmath/linguistic_profiles.py",
+        "Evergreen/LEXICAL_MATHEMATICAL_PROFILES.md"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_u01_k0_lo/lexmath/math_profiles.py",
+        "Esperimenti/r00_u01_k0_lo/lexmath/linguistic_profiles.py",
+        "Evergreen/LEXICAL_MATHEMATICAL_PROFILES.md"
+      ],
+      "version": "030REVB",
+      "dependencies": [
+        "lexdb",
+        "morphit_dictionary"
+      ],
+      "quantities": {},
+      "data_origin": "catalogo + Morph-it/LexDB",
+      "licenses": "progetto",
+      "tests": [
+        "lexmath/tests_030revb.py"
+      ],
+      "last_test": "2026-12-10",
+      "outcome": "metriche derivate; UNKNOWN non validate",
+      "limits": "grammatical_flexibility null se non documentata",
+      "missing_work": "",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "context_next_matrix",
+      "description": "Matrice sparsa CONTESTO x parola successiva",
+      "state": "PROTOTYPE",
+      "paths": [
+        "Esperimenti/r00_u01_k0_lo/lexmath/context_matrix.py"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_u01_k0_lo/lexmath/context_matrix.py"
+      ],
+      "version": "030REVB",
+      "dependencies": [
+        "lexmath_lab"
+      ],
+      "quantities": {
+        "rows": 524
+      },
+      "data_origin": "formulazioni attive",
+      "licenses": "progetto",
+      "tests": [],
+      "last_test": "2026-12-10",
+      "outcome": "matrix_rows=524",
+      "limits": "non enumera permutazioni libro",
+      "missing_work": "",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "joint_allstart_cpsat",
+      "description": "Sintesi congiunta CP-SAT con all-start",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "Esperimenti/r00_u01_k0_lo/lexmath/joint_allstart_030revb.py"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_u01_k0_lo/lexmath/joint_allstart_030revb.py"
+      ],
+      "version": "030REVB",
+      "dependencies": [
+        "all_start_core_preflight",
+        "exact_cover_cpsat"
+      ],
+      "quantities": {},
+      "data_origin": "dominio no doppioni interni",
+      "licenses": "progetto",
+      "tests": [
+        "lexmath/joint_allstart_030revb.py"
+      ],
+      "last_test": "2026-12-10",
+      "outcome": "INFEASIBLE all_start_core_empty (onesto)",
+      "limits": "non avvia pagine se preflight vuoto",
+      "missing_work": "patrimonio con nucleo non vuoto",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "single_active_book",
+      "description": "Book Studio un solo libro corrente",
+      "state": "IMPLEMENTED",
+      "paths": [
+        "Evergreen/SINGLE_ACTIVE_BOOK.md",
+        "Esperimenti/r00_u01_k0_lo/book_studio/catalog_index.json"
+      ],
+      "paths_existing": [
+        "Evergreen/SINGLE_ACTIVE_BOOK.md",
+        "Esperimenti/r00_u01_k0_lo/book_studio/catalog_index.json"
+      ],
+      "version": "030REVB",
+      "dependencies": [
+        "book_studio"
+      ],
+      "quantities": {
+        "selectable_books": 1
+      },
+      "data_origin": "decisione autoriale",
+      "licenses": "progetto",
+      "tests": [
+        "app/tests/test_screenshots_030revb.py"
+      ],
+      "last_test": "2026-12-10",
+      "outcome": "indice solo CURRENT; non certificato",
+      "limits": "no promozione senza verifica",
+      "missing_work": "",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "integral_profiling",
+      "description": "Profilazione integrale candidati con letture multiple",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "Esperimenti/r00_u01_k0_lo/lexmath/integral_profile.py",
+        "Esperimenti/r00_u01_k0_lo/p3c/candidates/INTEGRAL_CARDS.jsonl",
+        "Evergreen/INTEGRAL_PROFILING_CONTRACT.md"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_u01_k0_lo/lexmath/integral_profile.py",
+        "Esperimenti/r00_u01_k0_lo/p3c/candidates/INTEGRAL_CARDS.jsonl",
+        "Evergreen/INTEGRAL_PROFILING_CONTRACT.md"
+      ],
+      "version": "030REVB+",
+      "dependencies": [
+        "morphit_dictionary",
+        "lexdb",
+        "lexmath_lab"
+      ],
+      "quantities": {
+        "candidates": 1011,
+        "profiled": 1011,
+        "validated": 1004,
+        "readings": 4524
+      },
+      "data_origin": "Morph-it + LexDB + candidati",
+      "licenses": "progetto / Morph-it CC BY-SA",
+      "tests": [
+        "lexmath/tests_integral_addendum.py"
+      ],
+      "last_test": "2026-12-10",
+      "outcome": "100% schede candidate; cura N/V/IMP",
+      "limits": "UNKNOWN props non validate; LexDB piccolo",
+      "missing_work": "ampliare LexDB/frame; T-PAS",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "bidirectional_engine",
+      "description": "Motore pensiero<->profili/costruzioni",
+      "state": "PROTOTYPE",
+      "paths": [
+        "Esperimenti/r00_u01_k0_lo/lexmath/bidirectional.py"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_u01_k0_lo/lexmath/bidirectional.py"
+      ],
+      "version": "030REVB+",
+      "dependencies": [
+        "integral_profiling"
+      ],
+      "quantities": {
+        "auto_approved": 0
+      },
+      "data_origin": "profili + ipotesi costruzioni",
+      "licenses": "progetto",
+      "tests": [
+        "lexmath/tests_integral_addendum.py"
+      ],
+      "last_test": "2026-12-10",
+      "outcome": "ipotesi vs evidenza distinte",
+      "limits": "non auto-approva frasi",
+      "missing_work": "verifica editoriale costruzioni",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "discovery_cpsat",
+      "description": "Scoperta configurazione libro via CP-SAT",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "Esperimenti/r00_u01_k0_lo/lexmath/discovery_cpsat.py"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_u01_k0_lo/lexmath/discovery_cpsat.py"
+      ],
+      "version": "030REVB+",
+      "dependencies": [
+        "all_start_core_preflight"
+      ],
+      "quantities": {},
+      "data_origin": "OR-Tools CP-SAT",
+      "licenses": "progetto",
+      "tests": [
+        "lexmath/tests_integral_addendum.py"
+      ],
+      "last_test": "2026-12-10",
+      "outcome": "INFEASIBLE 029; OPTIMAL mini-demo",
+      "limits": "nessuna soluzione hardcoded",
+      "missing_work": "patrimonio all-start non vuoto",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "resource_audit",
+      "description": "Audit Morph-it LexDB GF T-PAS",
+      "state": "IMPLEMENTED",
+      "paths": [
+        "Esperimenti/r00_u01_k0_lo/lexmath/resource_audit.py",
+        "Esperimenti/r00_u01_k0_lo/p3c/results/RESOURCE_AUDIT_INTEGRAL.json"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_u01_k0_lo/lexmath/resource_audit.py",
+        "Esperimenti/r00_u01_k0_lo/p3c/results/RESOURCE_AUDIT_INTEGRAL.json"
+      ],
+      "version": "030REVB+",
+      "dependencies": [],
+      "quantities": {},
+      "data_origin": "filesystem locale",
+      "licenses": "varie",
+      "tests": [],
+      "last_test": "2026-12-10",
+      "outcome": "T-PAS dichiarato non integrato",
+      "limits": "GF non runtime pagine",
+      "missing_work": "",
+      "roadmap_ref": "R00/U01"
+    },
+    {
+      "component_id": "handover_gpt_pack",
+      "description": "Dossier + ZIP Must review temporaneo per nuovo GPT (contesto, non implementazione)",
+      "state": "DOCUMENTED_ONLY",
+      "paths": [
+        "Evergreen/HANDOVER_GPT_NUOVO_20261210.md",
+        "Must review/MustReview_R00_20261210_2327_HANDOVER_GPT.zip",
+        "Must review/LEGGI_PRIMA_HANDOVER_GPT.md",
+        "Esperimenti/r00_u01_k0_lo/p3c/results/HANDOVER_INDEX_GPT.md"
+      ],
+      "paths_existing": [
+        "Evergreen/HANDOVER_GPT_NUOVO_20261210.md",
+        "Must review/MustReview_R00_20261210_2327_HANDOVER_GPT.zip",
+        "Must review/LEGGI_PRIMA_HANDOVER_GPT.md",
+        "Esperimenti/r00_u01_k0_lo/p3c/results/HANDOVER_INDEX_GPT.md"
+      ],
+      "version": "handover-20261210",
+      "dependencies": ["lmp_spec_evergreen", "all_start_requirement"],
+      "quantities": {},
+      "data_origin": "Cursor handover post-dialogo scientifico",
+      "licenses": "progetto",
+      "tests": [],
+      "last_test": "",
+      "outcome": "pacchetto contesto per continuita GPT",
+      "limits": "temporaneo; non autorizza Prompt 032 / LOCK",
+      "missing_work": "dopo supervisione ripristinare Must review tecnico 031 se richiesto",
+      "roadmap_ref": "R00/supervisione"
+    },
+    {
+      "component_id": "lmp_spec_evergreen",
+      "description": "Specifica LMP permanente Evergreen/LMP",
+      "state": "IMPLEMENTED",
+      "paths": [
+        "Evergreen/LMP/LMP_SPEC.md",
+        "Evergreen/LMP/LMP_FIELDS.json",
+        "Evergreen/LMP/LMP_SOURCES.md"
+      ],
+      "paths_existing": [
+        "Evergreen/LMP/LMP_SPEC.md",
+        "Evergreen/LMP/LMP_FIELDS.json",
+        "Evergreen/LMP/LMP_SOURCES.md"
+      ],
+      "version": "031",
+      "dependencies": [],
+      "quantities": {"fields": 173},
+      "data_origin": "Tracegen_LMP_Evergreen",
+      "licenses": "progetto",
+      "tests": ["lmp/tests_lmp_031.py"],
+      "last_test": "2026-12-10",
+      "outcome": "originali importati non ridotti",
+      "limits": "ZIP SHA atteso non trovato; file content SHA registrati",
+      "missing_work": "",
+      "roadmap_ref": "R00/LMP"
+    },
+    {
+      "component_id": "lmp_resource_registry",
+      "description": "Inventario risorse LMP con stati verificabili",
+      "state": "IMPLEMENTED",
+      "paths": [
+        "Evergreen/LMP/LMP_RESOURCE_REGISTRY.jsonl",
+        "Esperimenti/r00_u01_k0_lo/lmp/resource_inventory.py"
+      ],
+      "paths_existing": [
+        "Evergreen/LMP/LMP_RESOURCE_REGISTRY.jsonl",
+        "Esperimenti/r00_u01_k0_lo/lmp/resource_inventory.py"
+      ],
+      "version": "031",
+      "dependencies": ["lmp_spec_evergreen"],
+      "quantities": {"resources": 46},
+      "data_origin": "LMP_SOURCES",
+      "licenses": "varie",
+      "tests": ["lmp/tests_lmp_031.py"],
+      "last_test": "2026-12-10",
+      "outcome": "nessuna riga SOURCES ignorata",
+      "limits": "STUDIED != ACQUIRED",
+      "missing_work": "G2 acquisizioni autorizzate",
+      "roadmap_ref": "R00/LMP"
+    },
+    {
+      "component_id": "lmp_unifier",
+      "description": "Unificazione multi-lettura",
+      "state": "PROTOTYPE",
+      "paths": ["Esperimenti/r00_u01_k0_lo/lmp/unifier.py"],
+      "paths_existing": ["Esperimenti/r00_u01_k0_lo/lmp/unifier.py"],
+      "version": "031",
+      "dependencies": ["morphit_dictionary"],
+      "quantities": {},
+      "data_origin": "Morph-it",
+      "licenses": "progetto",
+      "tests": ["lmp/tests_lmp_031.py"],
+      "last_test": "2026-12-10",
+      "outcome": "cura letture multiple esiti diversi",
+      "limits": "non grammatica italiana completa",
+      "missing_work": "G4 estensione fenomeni",
+      "roadmap_ref": "R00/LMP"
+    },
+    {
+      "component_id": "lmp_capacity_F",
+      "description": "Limite F>=D*b^(m-1)",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": ["Esperimenti/r00_u01_k0_lo/lmp/capacity_lmp.py"],
+      "paths_existing": ["Esperimenti/r00_u01_k0_lo/lmp/capacity_lmp.py"],
+      "version": "031",
+      "dependencies": [],
+      "quantities": {"F_min_K1": 3840, "F_min_K2": 15360},
+      "data_origin": "LMP_SPEC",
+      "licenses": "progetto",
+      "tests": ["lmp/tests_lmp_031.py"],
+      "last_test": "2026-12-10",
+      "outcome": "match esempio 100/60/25",
+      "limits": "necessario non sufficiente",
+      "missing_work": "",
+      "roadmap_ref": "R00/LMP"
+    },
+    {
+      "component_id": "tpas",
+      "description": "T-PAS pattern argomentali IT (subset S00 via HTTPS Sketch Engine)",
+      "state": "ENGINE_CONNECTED",
+      "paths": [
+        "Esperimenti/r00_u01_k0_lo/data/tpas/tpas_s00_frames.json",
+        "Esperimenti/r00_u01_k0_lo/data/tpas/ATTRIBUTION.md",
+        "Esperimenti/r00_u01_k0_lo/symbolic/tpas_valence.py",
+        "Esperimenti/r00_u01_k0_lo/symbolic/fetch_tpas_https.py",
+        "Evergreen/TPAS_LICENSE_REPORT_REVC.md"
+      ],
+      "paths_existing": [
+        "Esperimenti/r00_u01_k0_lo/data/tpas/tpas_s00_frames.json",
+        "Esperimenti/r00_u01_k0_lo/data/tpas/ATTRIBUTION.md",
+        "Esperimenti/r00_u01_k0_lo/symbolic/tpas_valence.py",
+        "Esperimenti/r00_u01_k0_lo/symbolic/fetch_tpas_https.py",
+        "Evergreen/TPAS_LICENSE_REPORT_REVC.md"
+      ],
+      "version": "032-REVC",
+      "dependencies": ["factorizable_family_s00"],
+      "quantities": {
+        "lemmas_s00": 3,
+        "archive_bytes": 36578209,
+        "archive_verbs_n": 1165
+      },
+      "data_origin": "https://tpas.sketchengine.eu/tpas.cgi/download_archive?corpname=tpas",
+      "licenses": "LICENSE_UNKNOWN (FBK page claims CC BY 3.0; UniPV page CC BY-NC 4.0; archive itself silent)",
+      "tests": ["symbolic/tests_s00.py", "symbolic/tests_revc.py"],
+      "last_test": "2026-12-11",
+      "outcome": "subset S00 collegato; OD != G_sem PASS; no integrazione produttiva non autorizzata",
+      "limits": "LICENSE_UNKNOWN; subset 3 lemmi; no LOCK",
+      "missing_work": "chiarire licenza archivio Sketch Engine prima di uso produttivo",
+      "roadmap_ref": "R00/S00"
+    },
+    {
+      "component_id": "symbolic_lab_revc",
+      "description": "Laboratorio S00 senza false PASS; famiglia esplicita; limiti computazionali",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "app/services/symbolic_experiment.py",
+        "app/views/symbolic_lab.py",
+        "Esperimenti/r00_u01_k0_lo/symbolic/verify_trace.py"
+      ],
+      "paths_existing": [
+        "app/services/symbolic_experiment.py",
+        "app/views/symbolic_lab.py",
+        "Esperimenti/r00_u01_k0_lo/symbolic/verify_trace.py"
+      ],
+      "version": "032-REVC",
+      "dependencies": ["factorizable_family_s00", "tpas", "morphit_dictionary"],
+      "quantities": {"neg_fail_traces": 81, "pos_pass_traces": 81},
+      "data_origin": "Prompt 032 REV.C",
+      "licenses": "progetto",
+      "tests": ["symbolic/tests_revc.py", "app/tests/test_gui_s00_revc.py"],
+      "last_test": "2026-12-11",
+      "outcome": "POS ok=True; NEG supervisore ok=False; CURRENT hash invariato",
+      "limits": "non certificazione editoriale",
+      "missing_work": "",
+      "roadmap_ref": "R00/S00"
+    }
+  ],
+  "note": "DOCUMENTED_ONLY != IMPLEMENTED"
+}

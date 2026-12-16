@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "n_pages_available": 100,
+  "n_pages_100": 100,
+  "distinct_100": 100,
+  "diversity_ratio_100": 1.0,
+  "blocks_sat_n": 3,
+  "blocks": [
+    [
+      "ascolta",
+      "ancora",
+      "dentro",
+      "forse",
+      "piano",
+      "sempre"
+    ],
+    [
+      "osserva",
+      "ancora",
+      "qui",
+      "forse",
+      "piano",
+      "sempre"
+    ],
+    [
+      "respira",
+      "qui",
+      "ora",
+      "piano",
+      "forse",
+      "sempre"
+    ]
+  ],
+  "distinct_all": 100,
+  "EDITORIALLY_APPROVED": false
+}

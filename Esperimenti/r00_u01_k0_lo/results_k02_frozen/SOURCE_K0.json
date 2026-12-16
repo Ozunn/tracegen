@@ -1,0 +1,89 @@
+{
+  "version": "k0.2",
+  "U01-S09": {
+    "text_exact": "il cielo dura eterno",
+    "sha256_corrected": "95c13777fbe7c8ea75f164df87ad7ba73a84d289ac80f6f8e12b6012e33299ae",
+    "sha256_previous": "95c13777fbe7c8ea75f164df87ad7ba73a84d289ac80f6f8e12b6012e33299ae",
+    "updated_in_SOURCES_U01": false
+  },
+  "attempts": [
+    {
+      "SOURCE": "U01-S06",
+      "INTERPRETATION": "pensiero abituale → inclinazione della mente",
+      "FORMAL_CONCEPT": "HABITUAL_THOUGHT_BECOMES_MENTAL_INCLINATION",
+      "LEXICAL_REQUIREMENTS": [
+        "pensiero",
+        "abituale",
+        "mente",
+        "inclinazione",
+        "diventare"
+      ],
+      "REFORMULATION": "tutto cambia oggi",
+      "GENERATED_DERIVATION": "AT(TODAY, CHANGE(EVERYTHING))",
+      "PRESERVED_RELATIONS": [
+        "idea_di_trasformazione_generica"
+      ],
+      "LOST_RELATIONS": [
+        "frequenza_del_pensiero",
+        "agente_monaco",
+        "mente_come_luogo",
+        "inclinazione_come_risultato"
+      ],
+      "status": "NOT_EQUIVALENT",
+      "decision": "MATHEMATICAL_KERNEL_ONLY per il candidato storico"
+    },
+    {
+      "SOURCE": "U01-S09",
+      "INTERPRETATION": "permanenza del cielo / durata",
+      "FORMAL_CONCEPT": "LAST(SKY) / permanence",
+      "LEXICAL_REQUIREMENTS": [
+        "cielo",
+        "dura",
+        "eterno"
+      ],
+      "REFORMULATION": "tutto dura oggi",
+      "GENERATED_DERIVATION": "AT(TODAY, LAST(EVERYTHING))",
+      "PRESERVED_RELATIONS": [
+        "predicato_di_durata"
+      ],
+      "LOST_RELATIONS": [
+        "cielo_come_soggetto",
+        "eternita",
+        "regola_celeste"
+      ],
+      "status": "PARTIAL_THEME_ONLY",
+      "decision": "non sostituisce S06; non prova LEVEL C"
+    },
+    {
+      "SOURCE": "U01-S05",
+      "INTERPRETATION": "non temere gli istanti / voce dell'eterno",
+      "FORMAL_CONCEPT": "NOT(FEAR(INSTANTS))",
+      "LEXICAL_REQUIREMENTS": [
+        "negazione",
+        "temere",
+        "istanti",
+        "eterno"
+      ],
+      "REFORMULATION": null,
+      "GENERATED_DERIVATION": null,
+      "PRESERVED_RELATIONS": [],
+      "LOST_RELATIONS": [
+        "tutte"
+      ],
+      "status": "NOT_REPRESENTABLE_IN_K0_FLEX",
+      "decision": "fuori dominio lessicale K0"
+    }
+  ],
+  "historic_kernel": {
+    "candidate": [
+      "tutto",
+      "cambia",
+      "oggi"
+    ],
+    "status": "MATHEMATICAL_KERNEL_ONLY",
+    "note": "vittoria M4 storica preservata; non certificata come fedele a U01-S06",
+    "formula": "AT(TODAY, CHANGE(EVERYTHING))"
+  },
+  "LEVEL_C": false,
+  "decision": "Nessuna delle dieci fonti U01 produce equivalenza semantica con il nucleo P3 storico senza deformare la fonte. Il candidato resta MATHEMATICAL_KERNEL_ONLY. LEVEL C non raggiunto."
+}

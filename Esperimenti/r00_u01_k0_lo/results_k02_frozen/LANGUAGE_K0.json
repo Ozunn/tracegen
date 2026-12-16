@@ -1,0 +1,52 @@
+{
+  "n": 24,
+  "surfaces": [
+    "ascolta oggi tutto",
+    "ascolta tutto oggi",
+    "cambia oggi tutto",
+    "cambia tutto oggi",
+    "dura oggi tutto",
+    "dura tutto oggi",
+    "nasce oggi tutto",
+    "nasce tutto oggi",
+    "oggi ascolta tutto",
+    "oggi cambia tutto",
+    "oggi dura tutto",
+    "oggi nasce tutto",
+    "oggi tutto ascolta",
+    "oggi tutto cambia",
+    "oggi tutto dura",
+    "oggi tutto nasce",
+    "tutto ascolta oggi",
+    "tutto cambia oggi",
+    "tutto dura oggi",
+    "tutto nasce oggi",
+    "tutto oggi ascolta",
+    "tutto oggi cambia",
+    "tutto oggi dura",
+    "tutto oggi nasce"
+  ],
+  "FIRST": [
+    "ascolta",
+    "cambia",
+    "dura",
+    "nasce",
+    "oggi",
+    "tutto"
+  ],
+  "inventory": {
+    "INDEF": [
+      "tutto"
+    ],
+    "V1": [
+      "cambia",
+      "nasce",
+      "dura",
+      "ascolta"
+    ],
+    "ADV": [
+      "oggi"
+    ]
+  },
+  "version": "k0.2"
+}

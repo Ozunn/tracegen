@@ -1,0 +1,92 @@
+{
+  "results": [
+    {
+      "bundle": "p3c_rebuilt_d40_100distinct.json",
+      "n_pages": 100,
+      "densities": [
+        40
+      ],
+      "distinct_layouts": 100,
+      "unique_occ_ids": true,
+      "catalog_n": 390,
+      "engine_id": "p3c_catalog",
+      "horizon": 8,
+      "max_formulation_len": 4,
+      "P3C_STRICT": false,
+      "label": "Libro attuale — 100 pagine · 40 parole",
+      "open_prefixes_n": 249,
+      "verdict": "PASS"
+    },
+    {
+      "bundle": "p3c_original_pilot_200.json",
+      "n_pages": 200,
+      "densities": [
+        10
+      ],
+      "distinct_layouts": 200,
+      "unique_occ_ids": true,
+      "catalog_n": 390,
+      "engine_id": "p3c_catalog",
+      "horizon": 8,
+      "max_formulation_len": 4,
+      "P3C_STRICT": false,
+      "label": "Pilota originale — 200 pagine · 10 parole",
+      "open_prefixes_n": 135,
+      "verdict": "PASS"
+    },
+    {
+      "bundle": "GPT_WINDOW4_100_D60.json",
+      "n_pages": 100,
+      "densities": [
+        60
+      ],
+      "distinct_layouts": 100,
+      "unique_occ_ids": true,
+      "catalog_n": 76,
+      "engine_id": "p3c_catalog",
+      "horizon": 8,
+      "max_formulation_len": 8,
+      "P3C_STRICT": false,
+      "label": "PROVA SPERIMENTALE — NON P3C STRICT — EDITORIAL PENDING",
+      "window": {
+        "W": 4,
+        "WINDOW_COVERAGE": true,
+        "checks": 36569,
+        "ok": true
+      },
+      "verdict": "PASS"
+    },
+    {
+      "bundle": "GPT_WINDOW5_100_D60.json",
+      "n_pages": 100,
+      "densities": [
+        60
+      ],
+      "distinct_layouts": 100,
+      "unique_occ_ids": true,
+      "catalog_n": 76,
+      "engine_id": "p3c_catalog",
+      "horizon": 8,
+      "max_formulation_len": 8,
+      "P3C_STRICT": false,
+      "label": "PROVA SPERIMENTALE — NON P3C STRICT — EDITORIAL PENDING",
+      "window": {
+        "W": 5,
+        "WINDOW_COVERAGE": true,
+        "checks": 36192,
+        "ok": true
+      },
+      "verdict": "PASS"
+    }
+  ],
+  "PASS": 4,
+  "FAIL": 0,
+  "NOT_RUN": 0,
+  "editorial_horizon": {
+    "max_len": 10,
+    "formulations_len_9": 4,
+    "declared_legacy_horizon": 8,
+    "fix": "horizon bundle/engine >= max formulation length"
+  },
+  "EDITORIALLY_APPROVED": false
+}

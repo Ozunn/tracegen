@@ -14,6 +14,8 @@ _MORPH = _LAB / "p3c" / "data" / "morphit_048.sqlite"
 _IT_ALPHA = re.compile(r"^[A-Za-zÀàÈèÉéÌìÍíÎîÒòÓóÙùÚú'\-]+$")
 _ENGISH = re.compile(r"(tion|ness|ment|ing|ous|ical)$", re.I)
 _EMOTICON = re.compile(r"[()_:;=<>^@*~]|T_T|o_O|x_x", re.I)
+# Uniche lettere Morph funzionali in IT (prep/cong/art/essere). Il resto = rumore.
+_FUNC_SINGLE = frozenset({"a", "e", "i", "o", "è", "é"})
 
 CATEGORIES: list[dict[str, str]] = [
     {"id": "symbols", "label": "Simboli e punteggiatura"},
@@ -36,6 +38,9 @@ def classify_form(form: str, tags: list[str] | None = None) -> list[str]:
     if any(c.isdigit() for c in f):
         kinds.append("digits")
     if re.fullmatch(r"[\W_]+", f, re.UNICODE) or (len(f) == 1 and not f.isalpha()):
+        kinds.append("symbols")
+    # Lettere isolate non funzionali (B, C, x…): rumore alfabetico, non parole
+    if len(f) == 1 and f.isalpha() and f.casefold() not in _FUNC_SINGLE:
         kinds.append("symbols")
     if any(c.isalpha() for c in f) and not _IT_ALPHA.match(f):
         kinds.append("non_italian")
@@ -73,29 +78,55 @@ def _connect() -> sqlite3.Connection | None:
     return con
 
 
-def forms_for_category(category_id: str, *, limit: int = 20000) -> list[str]:
+def forms_for_category(category_id: str, *, limit: int = 50000) -> list[str]:
+    """Forme Morph per categoria strutturale.
+
+    Radice: i tag vanno passati a classify_form (senza tag, NPR=0 sempre).
+    Scan completo Morph: niente LIMIT sulla query (prima tagliava a ~60k).
+    """
     con = _connect()
     if con is None:
         return []
     out: list[str] = []
     seen: set[str] = set()
-    if category_id == "proper_names":
-        cur = con.execute(
-            "SELECT DISTINCT form FROM morph WHERE tag LIKE '%NPR%' LIMIT ?",
-            (limit,),
-        )
-        rows = [r[0] for r in cur]
-    else:
-        cur = con.execute("SELECT DISTINCT form FROM morph LIMIT ?", (limit * 3,))
-        rows = [r[0] for r in cur]
-    con.close()
-    for form in rows:
-        kinds = classify_form(str(form))
-        if category_id in kinds and form.lower() not in seen:
-            seen.add(form.lower())
-            out.append(str(form))
-            if len(out) >= limit:
-                break
+    lim = max(0, int(limit))
+    try:
+        if category_id == "proper_names":
+            # SQL e' la fonte di verita' NPR; classify con tag conferma
+            cur = con.execute(
+                "SELECT DISTINCT form, tag FROM morph WHERE tag LIKE '%NPR%'"
+            )
+            for form, tag in cur:
+                f = str(form or "")
+                if not f:
+                    continue
+                ck = f.casefold()
+                if ck in seen:
+                    continue
+                kinds = classify_form(f, [str(tag or "")])
+                if "proper_names" not in kinds:
+                    continue
+                seen.add(ck)
+                out.append(f)
+                if len(out) >= lim:
+                    break
+            return out
+        cur = con.execute("SELECT DISTINCT form, tag FROM morph")
+        for form, tag in cur:
+            f = str(form or "")
+            if not f:
+                continue
+            ck = f.casefold()
+            if ck in seen:
+                continue
+            kinds = classify_form(f, [str(tag or "")] if tag else None)
+            if category_id in kinds:
+                seen.add(ck)
+                out.append(f)
+                if len(out) >= lim:
+                    break
+    finally:
+        con.close()
     return out
 
 

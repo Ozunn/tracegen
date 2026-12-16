@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "rows": [
+    {
+      "step": "avvio",
+      "ok": true
+    },
+    {
+      "step": "navigazione_book",
+      "ok": true
+    },
+    {
+      "step": "quattro_scelte_completamento",
+      "ok": true,
+      "n": 4,
+      "engine": "symbolic_path",
+      "status": "CLOSED"
+    },
+    {
+      "step": "screenshot_book",
+      "ok": true,
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\gui_evidence_revb\\book_after_4.png"
+    },
+    {
+      "step": "reset",
+      "ok": true
+    },
+    {
+      "step": "navigazione_lab",
+      "ok": true
+    },
+    {
+      "step": "modifica_sperimentale_rileva_errore",
+      "ok": true,
+      "human": "Configurazione NON OK. Prodotto lessicale=81. Compatibilita' integrale=si. square: preflight fallito (max_freq=2, dup=0, fuori=[]) triangle: preflight fallito (max_freq=2, dup=0, fuori=[]) rhombus: preflight fallito (max_freq=2, dup=0, fuori=[]) circle: preflight fallito (max_freq=2, dup=0, fuori=[])",
+      "touches_current": true
+    },
+    {
+      "step": "esperimento_ok",
+      "ok": true
+    },
+    {
+      "step": "esportazione_esperimento",
+      "ok": true
+    },
+    {
+      "step": "screenshot_lab",
+      "ok": true,
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\gui_evidence_revb\\lab_parametric.png"
+    }
+  ]
+}

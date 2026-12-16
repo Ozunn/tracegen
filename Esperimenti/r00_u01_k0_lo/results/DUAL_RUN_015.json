@@ -1,0 +1,17 @@
+{
+  "identical_canonical_outputs": true,
+  "rc_ok": true,
+  "mismatches": [],
+  "hashes_A": {
+    "results/MATH_SUITE_015.json": "a2a2812f00edd1f0bac6aff8a2d6bfc44dfcdc0a44a2c8285e36f2c2c77b5495",
+    "results/ABLATION_015.json": "b191221e56e742e7e906371c69f39ed5e890239f2b00d71ba6a72c0285c57413",
+    "results/SEARCH_MULTISET_015.json": "d2ca722efdc612113a27d194cbd22c0709effd3184095f15ea9f5912d33d51d5",
+    "results/CERTIFICATE_VERIFY.json": "ad7cf01f25f8f6f426ab32067ee7ab1e797a62c4db6ee5a37798e909ba838c61",
+    "results/STATE_TABLE_K0.json": "34cced87926fb844982acf35b46103dcea51ab1698eb506c3aa4e0f15bf06e9b",
+    "results/PARITY_UI_ENGINE.json": "021753fed36d179d111fdb5f09d233fa6fde848d2c2e7914d3598d8386f195b3",
+    "results/SOURCE_K0.json": "af0f40ccdc1b4198271ddd5da2a74b6aff055d3abcbb8f4d806dad8141ae1e23",
+    "results/LANGUAGE_K0.json": "b27b556c05a74a61e41d9db174b73238592bb1f3dcc480449307eff66dace8ee",
+    "certificate/UNIVERSE_CERTIFICATE.json": "c6fe94651729bb716d042c1bc7da72452d32cdd5589970ed0c1e6c9aeaa536d7"
+  },
+  "note": "confronto SHA256 output completi, non solo exit code"
+}

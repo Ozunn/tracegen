@@ -1,0 +1,38 @@
+{
+  "passed": 6,
+  "n": 6,
+  "rows": [
+    {
+      "id": "UNK_len2",
+      "verifier": "M4_UNKNOWN",
+      "enum": "M4_UNKNOWN",
+      "ok": true
+    },
+    {
+      "id": "UNK_len3_N4",
+      "verifier": "M4_UNKNOWN",
+      "enum": "M4_UNKNOWN",
+      "ok": true
+    },
+    {
+      "id": "binary_64",
+      "agree": 64,
+      "ok": true
+    },
+    {
+      "id": "n4_256",
+      "agree": 256,
+      "ok": true
+    },
+    {
+      "id": "F1_half",
+      "ok": true
+    },
+    {
+      "id": "UNK_then_all_close",
+      "status": "M4_TRUE",
+      "ok": true
+    }
+  ],
+  "level_A_math": true
+}

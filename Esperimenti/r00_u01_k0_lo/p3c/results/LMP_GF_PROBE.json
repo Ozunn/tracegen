@@ -1,0 +1,14 @@
+{
+  "gf_exe": true,
+  "gf_exe_path": "Esperimenti\\r00_lingua\\gf\\core\\gf.exe",
+  "pgf": true,
+  "rgl_dir": true,
+  "concrete_ita": true,
+  "linearize_test": null,
+  "NOTE": "mini TracegenGram != RGL completa; RGL presente come libreria",
+  "gf_version_rc": 0,
+  "gf_version_out": "Grammatical Framework (GF) version 3.12.0\nBuilt on mingw32/x86_64 with ghc-9.6 at 2025-08-13 12:15:36\nGit info: commit fa2826d tag \n\nFlags: interrupt server\nShared folder: C:\\cabal\\x86_64-windows-ghc-9.6.7\\gf-3.12.0\n",
+  "linearize_rc": 0,
+  "linearize_out": "                              \n         *  *  *              \n      *           *           \n    *               *         \n   *                          \n   *                          \n   *        * * * * * *       \n   *        *         *       \n    *       * * * *  *        \n      *     *      *          \n         *  *  *              \n                              \nThis is GF version 3.12.0. \nBuilt on mingw32/x86_64 with ghc-9.6 at 2025-08-13 12:15:36\nGit info: commit fa2826d tag \n\nFlags: in",
+  "state": "TESTED"
+}

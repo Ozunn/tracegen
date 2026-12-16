@@ -370,5 +370,11 @@ Item {
         }
     }
 
-    Component.onCompleted: Qt.callLater(function () { panel.loadFilters(true) })
+    // Non caricare a Component.onCompleted: il pannello esiste anche con tab
+    // Elenco (nascosto) e all'avvio faceva listRastrelloFilters + anteprima Morph,
+    // congelando l'intera GUI. Carica solo quando la tab Rastrello e' visibile.
+    onVisibleChanged: {
+        if (visible && filterRows.length === 0)
+            Qt.callLater(function () { panel.loadFilters(true) })
+    }
 }

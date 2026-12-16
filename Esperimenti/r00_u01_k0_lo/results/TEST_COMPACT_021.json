@@ -1,0 +1,23 @@
+{
+  "passed": 3,
+  "n": 3,
+  "rows": [
+    {
+      "id": "M4_UNKNOWN_not_FALSE",
+      "ok": true,
+      "got": "M4_UNKNOWN"
+    },
+    {
+      "id": "frontier_vs_complete",
+      "ok": true,
+      "frontier": 60,
+      "complete": 120,
+      "nfact": 120
+    },
+    {
+      "id": "probe_M4_TRUE",
+      "ok": true,
+      "B": 4
+    }
+  ]
+}

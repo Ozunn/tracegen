@@ -1,0 +1,225 @@
+{
+  "accepted_sample_reasons": [
+    {
+      "seq": [
+        "respira",
+        "forse",
+        "sempre"
+      ],
+      "status": "TRUE",
+      "roles": [
+        [
+          "IMP"
+        ],
+        [
+          "ADV_EPI"
+        ],
+        [
+          "ADV_FREQ"
+        ]
+      ],
+      "structural_reasons": [
+        "R_IMP_2ADV_or_dup"
+      ],
+      "orthography_notes": [],
+      "interpret_is_not_G0_G3": true
+    },
+    {
+      "seq": [
+        "quiete",
+        "respira",
+        "oggi"
+      ],
+      "status": "TRUE",
+      "roles": [
+        [
+          "N_ABS"
+        ],
+        [
+          "IMP"
+        ],
+        [
+          "ADV_DAY"
+        ]
+      ],
+      "structural_reasons": [
+        "R_N_IMP_ADV_or_NOM"
+      ],
+      "orthography_notes": [],
+      "interpret_is_not_G0_G3": true
+    },
+    {
+      "seq": [
+        "nasce",
+        "giudizio",
+        "forse"
+      ],
+      "status": "TRUE",
+      "roles": [
+        [
+          "V1"
+        ],
+        [
+          "N_ABS"
+        ],
+        [
+          "ADV_EPI"
+        ]
+      ],
+      "structural_reasons": [],
+      "orthography_notes": [],
+      "interpret_is_not_G0_G3": true
+    },
+    {
+      "seq": [
+        "puo",
+        "respirare",
+        "oggi"
+      ],
+      "status": "TRUE",
+      "roles": [
+        [
+          "MOD"
+        ],
+        [
+          "INF"
+        ],
+        [
+          "ADV_DAY"
+        ]
+      ],
+      "structural_reasons": [
+        "R_MOD_INF_ADV_candidate"
+      ],
+      "orthography_notes": [
+        "surface 'puo' lacks accent; Italian standard 'può'"
+      ],
+      "interpret_is_not_G0_G3": true
+    },
+    {
+      "seq": [
+        "lento",
+        "lento",
+        "ascolta"
+      ],
+      "status": "TRUE",
+      "roles": [
+        [
+          "ADV_MANNER"
+        ],
+        [
+          "ADV_MANNER"
+        ],
+        [
+          "IMP"
+        ]
+      ],
+      "structural_reasons": [
+        "R_IMP_2ADV_or_dup",
+        "R_ADV_DUP_IMP_candidate"
+      ],
+      "orthography_notes": [],
+      "interpret_is_not_G0_G3": true
+    },
+    {
+      "seq": [
+        "piano",
+        "lento",
+        "ora",
+        "ancora",
+        "sempre",
+        "forse",
+        "ascolta"
+      ],
+      "status": "TRUE",
+      "roles": [
+        [
+          "ADV_MANNER"
+        ],
+        [
+          "ADV_MANNER"
+        ],
+        [
+          "ADV_TEMP"
+        ],
+        [
+          "ADV_ASPECT"
+        ],
+        [
+          "ADV_FREQ"
+        ],
+        [
+          "ADV_EPI"
+        ],
+        [
+          "IMP"
+        ]
+      ],
+      "structural_reasons": [
+        "R_IMP_kADV_END_trail"
+      ],
+      "orthography_notes": [],
+      "interpret_is_not_G0_G3": true
+    }
+  ],
+  "L": {
+    "L_n": 31628,
+    "forms_n": 27,
+    "status": "L_SOUND_SUBSET",
+    "not": [
+      "L_EXACT_WITHIN_H",
+      "L_COMPLETE_PRED"
+    ],
+    "gaps_closed_absent_L": [
+      {
+        "seq": [
+          "ancora",
+          "ancora",
+          "ascolta"
+        ],
+        "CLOSED": true,
+        "in_L": false,
+        "gap": true
+      },
+      {
+        "seq": [
+          "sempre",
+          "sempre",
+          "ascolta"
+        ],
+        "CLOSED": true,
+        "in_L": false,
+        "gap": true
+      },
+      {
+        "seq": [
+          "oggi",
+          "sempre",
+          "ora",
+          "qui",
+          "ascolta"
+        ],
+        "CLOSED": true,
+        "in_L": false,
+        "gap": true
+      }
+    ],
+    "note": "build_L usa pool mirati: SAT su L e' sound per il modello; UNSAT su L non prova impossibilita nel predicato completo."
+  },
+  "property_gaps": {
+    "ortografia": "FORM 'puo' non 'può' — registro stampabile ridotto, non certificato ortografico",
+    "letture": "TAGS.roles != LexDB READINGS/SENSES completi",
+    "valenze": "assenti frame valenziali ricchi",
+    "accordi": "non modellati",
+    "scope_avverbiali": "solo tipi ADV_* distinti, non scope semantico pieno",
+    "compatibilita_semantiche": "probe strutturale, non G2",
+    "ordine": "regole posizionali parziali",
+    "registro": "marcato contemplativo senza giudice editoriale",
+    "interpretazione": "closed_expand -> TRUE/FALSE; interpret() non e' G0-G3",
+    "G0_G3_FORMALLY_VALIDATED": false,
+    "MODEL_VALIDATED": "PARTIAL_PROBE_025"
+  },
+  "clique11_note": "Non mantenere artificialmente clique 11; regressione giustificata e' valida",
+  "EDITORIALLY_APPROVED": false,
+  "LOCK": false
+}

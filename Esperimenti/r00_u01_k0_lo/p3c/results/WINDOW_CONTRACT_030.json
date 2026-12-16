@@ -1,0 +1,457 @@
+{
+  "contract": "P3C_WINDOW",
+  "implemented": true,
+  "runs": [
+    {
+      "ok": true,
+      "profile": "P3C_WINDOW",
+      "P3C_STRICT": false,
+      "EDITORIAL_PENDING": true,
+      "W": 4,
+      "n_pages": 100,
+      "n_windows": 97,
+      "open_prefixes_n": 377,
+      "window_prefix_checks": 36569,
+      "window_failures_n": 0,
+      "SINGLE_PAGE_COVERAGE": false,
+      "WINDOW_COVERAGE": true,
+      "GLOBAL_COVERAGE": true,
+      "pages_with_valid_start": 100,
+      "distinct_layouts": 100,
+      "densities": [
+        60
+      ],
+      "no_ring": true,
+      "failures_sample": [
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 0,
+          "n": 268
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 1,
+          "n": 271
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 2,
+          "n": 294
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 3,
+          "n": 282
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 4,
+          "n": 269
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 5,
+          "n": 270
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 6,
+          "n": 293
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 7,
+          "n": 281
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 8,
+          "n": 269
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 9,
+          "n": 270
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 10,
+          "n": 293
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 11,
+          "n": 282
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 12,
+          "n": 269
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 13,
+          "n": 270
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 14,
+          "n": 293
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 15,
+          "n": 282
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 16,
+          "n": 269
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 17,
+          "n": 271
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 18,
+          "n": 293
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 19,
+          "n": 281
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 20,
+          "n": 269
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 21,
+          "n": 271
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 22,
+          "n": 294
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 23,
+          "n": 282
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 24,
+          "n": 268
+        }
+      ],
+      "require_valid_starts": true,
+      "NOTE": "compromesso sperimentale; non all-start; non sostituisce P3C rigoroso"
+    },
+    {
+      "ok": true,
+      "profile": "P3C_WINDOW",
+      "P3C_STRICT": false,
+      "EDITORIAL_PENDING": true,
+      "W": 5,
+      "n_pages": 100,
+      "n_windows": 96,
+      "open_prefixes_n": 377,
+      "window_prefix_checks": 36192,
+      "window_failures_n": 0,
+      "SINGLE_PAGE_COVERAGE": false,
+      "WINDOW_COVERAGE": true,
+      "GLOBAL_COVERAGE": true,
+      "pages_with_valid_start": 100,
+      "distinct_layouts": 100,
+      "densities": [
+        60
+      ],
+      "no_ring": true,
+      "failures_sample": [
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 0,
+          "n": 268
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 1,
+          "n": 271
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 2,
+          "n": 294
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 3,
+          "n": 282
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 4,
+          "n": 269
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 5,
+          "n": 270
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 6,
+          "n": 293
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 7,
+          "n": 281
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 8,
+          "n": 269
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 9,
+          "n": 270
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 10,
+          "n": 293
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 11,
+          "n": 282
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 12,
+          "n": 269
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 13,
+          "n": 270
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 14,
+          "n": 293
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 15,
+          "n": 282
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 16,
+          "n": 269
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 17,
+          "n": 271
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 18,
+          "n": 293
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 19,
+          "n": 281
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 20,
+          "n": 269
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 21,
+          "n": 271
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 22,
+          "n": 294
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 23,
+          "n": 282
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 24,
+          "n": 268
+        }
+      ],
+      "require_valid_starts": true,
+      "NOTE": "compromesso sperimentale; non all-start; non sostituisce P3C rigoroso"
+    },
+    {
+      "balanced": true,
+      "ok": true,
+      "profile": "P3C_WINDOW",
+      "P3C_STRICT": false,
+      "EDITORIAL_PENDING": true,
+      "W": 5,
+      "n_pages": 100,
+      "n_windows": 96,
+      "open_prefixes_n": 377,
+      "window_prefix_checks": 36192,
+      "window_failures_n": 0,
+      "SINGLE_PAGE_COVERAGE": false,
+      "WINDOW_COVERAGE": true,
+      "GLOBAL_COVERAGE": true,
+      "pages_with_valid_start": 100,
+      "distinct_layouts": 100,
+      "densities": [
+        60
+      ],
+      "no_ring": true,
+      "failures_sample": [
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 0,
+          "n": 298
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 1,
+          "n": 269
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 2,
+          "n": 301
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 3,
+          "n": 303
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 4,
+          "n": 271
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 5,
+          "n": 291
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 6,
+          "n": 277
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 7,
+          "n": 310
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 8,
+          "n": 270
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 9,
+          "n": 295
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 10,
+          "n": 271
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 11,
+          "n": 300
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 12,
+          "n": 307
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 13,
+          "n": 274
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 14,
+          "n": 292
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 15,
+          "n": 271
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 16,
+          "n": 300
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 17,
+          "n": 304
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 18,
+          "n": 271
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 19,
+          "n": 291
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 20,
+          "n": 276
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 21,
+          "n": 309
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 22,
+          "n": 285
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 23,
+          "n": 283
+        },
+        {
+          "code": "SINGLE_PAGE_MISS",
+          "page": 24,
+          "n": 277
+        }
+      ],
+      "require_valid_starts": true,
+      "NOTE": "compromesso sperimentale; non all-start; non sostituisce P3C rigoroso"
+    }
+  ]
+}

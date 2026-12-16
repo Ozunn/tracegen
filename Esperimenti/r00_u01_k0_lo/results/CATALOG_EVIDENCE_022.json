@@ -1,0 +1,6 @@
+{
+  "formulations": 30,
+  "with_evidence_path": 30,
+  "concepts_enriched": 4,
+  "note": "evidence_path reale; non basta evidence_path_exists=true"
+}

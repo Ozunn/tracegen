@@ -1,0 +1,318 @@
+{
+  "snapshot_id": "snap_20261211_205342_b0d01f",
+  "created": 1797018822.6555414,
+  "experimental": true,
+  "kind": "editorial_mix",
+  "seed": 36,
+  "mix": {
+    "n_pages": 12,
+    "density": 2,
+    "verb_bias": 33,
+    "adv_bias": 17,
+    "adj_bias": 17,
+    "noun_bias": 33,
+    "family_balance": 100,
+    "locks": {},
+    "words_per_page": 60,
+    "max_occ": 1
+  },
+  "lexica": {
+    "A": {
+      "square": [
+        "mandi",
+        "puoi",
+        "trovi",
+        "custodisci"
+      ],
+      "triangle": [
+        "ecco",
+        "esternamente",
+        "internamente",
+        "lì"
+      ],
+      "rhombus": [
+        "inferiori",
+        "qualsiasi",
+        "vuote",
+        "diverse"
+      ],
+      "circle": [
+        "ossa",
+        "persone",
+        "conchiglie",
+        "istruzioni"
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_id": "pg_A_square_0_0",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "mandi",
+        "puoi"
+      ],
+      "set_index": 0,
+      "occurrence_id": "occ_A_square_0",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_0_1",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "ecco",
+        "esternamente"
+      ],
+      "set_index": 0,
+      "occurrence_id": "occ_A_triangle_0",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_0_2",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "inferiori",
+        "qualsiasi"
+      ],
+      "set_index": 0,
+      "occurrence_id": "occ_A_rhombus_0",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_0_3",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "ossa",
+        "persone"
+      ],
+      "set_index": 0,
+      "occurrence_id": "occ_A_circle_0",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_1_4",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "mandi",
+        "trovi"
+      ],
+      "set_index": 1,
+      "occurrence_id": "occ_A_square_1",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_1_5",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "ecco",
+        "internamente"
+      ],
+      "set_index": 1,
+      "occurrence_id": "occ_A_triangle_1",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_1_6",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "inferiori",
+        "vuote"
+      ],
+      "set_index": 1,
+      "occurrence_id": "occ_A_rhombus_1",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_1_7",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "ossa",
+        "conchiglie"
+      ],
+      "set_index": 1,
+      "occurrence_id": "occ_A_circle_1",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_2_8",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "mandi",
+        "custodisci"
+      ],
+      "set_index": 2,
+      "occurrence_id": "occ_A_square_2",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_2_9",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "ecco",
+        "lì"
+      ],
+      "set_index": 2,
+      "occurrence_id": "occ_A_triangle_2",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_2_10",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "inferiori",
+        "diverse"
+      ],
+      "set_index": 2,
+      "occurrence_id": "occ_A_rhombus_2",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_2_11",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "ossa",
+        "istruzioni"
+      ],
+      "set_index": 2,
+      "occurrence_id": "occ_A_circle_2",
+      "experimental": true
+    }
+  ],
+  "pages_n": 12,
+  "checks": [
+    {
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "theoretical": 256,
+      "checked": 81,
+      "coverage": "sampled",
+      "pass_machine": 81,
+      "fail": 0,
+      "other": 0,
+      "fail_samples": [],
+      "status": "PARTIAL",
+      "integral": false,
+      "note": "campione: non equivale a PASS integrale"
+    }
+  ],
+  "book_valid": false,
+  "status": "PARTIAL",
+  "feasibility": {
+    "ok": true,
+    "possible": true,
+    "plan": {
+      "possible": true,
+      "family_pages": {
+        "A": 12,
+        "B": 0
+      },
+      "sets_a": 3,
+      "sets_b": 0,
+      "balance": 100
+    },
+    "note": "POS=preferenza editoriale; simboli da famiglia; no ripetizioni",
+    "pools": {
+      "VERB": 191,
+      "ADV": 27,
+      "ADJ": 67,
+      "NOUN": 149
+    },
+    "n_pages": 12,
+    "density_requested": 2,
+    "family_balance": 100,
+    "density": 2,
+    "max_occ": 1
+  },
+  "blacklist_conflict": {
+    "ok": true,
+    "conflict": false,
+    "hits": [],
+    "n_hits": 0,
+    "message": "Nessun conflitto blacklist."
+  },
+  "touches_current": false,
+  "CERTIFIED": false
+}

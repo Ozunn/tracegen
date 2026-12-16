@@ -1,0 +1,12 @@
+{
+  "zip": "MustReview_R00_20261210_2211_K0.zip",
+  "sha256": "7db1c40fc2d5911dfceaddd9ec664947ed29e323a76405ea722d99a13c5de6d4",
+  "files": 657,
+  "dual": true,
+  "zip_finestre": "IMPORTED",
+  "window_runs": [
+    {"W": 4, "checks": 36569, "ok": true},
+    {"W": 5, "checks": 36192, "ok": true},
+    {"W": 5, "checks": 36192, "ok": true, "balanced": true}
+  ]
+}

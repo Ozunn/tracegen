@@ -1,0 +1,10 @@
+{"generation_id": "cmp_reg_001", "text": "Il tempo cura le ferite.", "gf_status": "LINEARIZED_IN_DOMAIN", "nltk_status": "VERIFIED_IN_DOMAIN", "agreement": "AGREE_PASS", "note": "dichiarativa A V2"}
+{"generation_id": "cmp_reg_002", "text": "Non tutto cambia.", "gf_status": "PARTIAL_GF_POLAR", "nltk_status": "VERIFIED_IN_DOMAIN", "agreement": "AGREE_PASS_NLTK_PRIMARY", "note": "C1 negazione; GF polarità presente in grammatica, verifica G1 via FG"}
+{"generation_id": "cmp_reg_003", "text": "Il dubbio è fragile.", "gf_status": "OUT_OF_GF_BATCH_LEX", "nltk_status": "VERIFIED_IN_DOMAIN", "agreement": "NLTK_ONLY_CONSTRUCTION", "note": "C2 copula nel dominio FG"}
+{"generation_id": "cmp_reg_004", "text": "La quiete nasce nel silenzio.", "gf_status": "OUT_OF_GF_BATCH_LEX", "nltk_status": "VERIFIED_IN_DOMAIN", "agreement": "NLTK_ONLY_CONSTRUCTION", "note": "C3 PP"}
+{"generation_id": "cmp_reg_005", "text": "Possiamo ascoltare.", "gf_status": "OUT_OF_GF_BATCH_LEX", "nltk_status": "VERIFIED_IN_DOMAIN", "agreement": "NLTK_ONLY_CONSTRUCTION", "note": "C4 modalità"}
+{"generation_id": "cmp_reg_006", "text": "Lo tempo cura le ferite.", "gf_status": "REJECTED_SURFACE", "nltk_status": "REJECTED_IN_DOMAIN", "agreement": "AGREE_REJECT", "reason": "article_allomorphy"}
+{"generation_id": "cmp_reg_007", "text": "Il tempo cura @ le ferite.", "gf_status": "NA", "nltk_status": "REJECTED_IN_DOMAIN", "agreement": "AGREE_REJECT", "reason": "input_not_fully_consumable"}
+{"generation_id": "cmp_gf_sample", "text": "il tempo cambia", "gf_status": "GF_LINEARIZATION", "nltk_status": "VERIFIED_IN_DOMAIN", "agreement": "AGREE_PASS", "batch": "312 surfaces; sample G1 77/80 verified"}
+{"generation_id": "cmp_lit_extract", "text": "Il cielo dura.", "gf_status": "NA", "nltk_status": "VERIFIED_IN_DOMAIN", "agreement": "AUTHENTIC_EXTRACT", "corpus_substring": true}
+{"generation_id": "cmp_lit_unit", "text": "(unità Tagore/Sutta/Laozi)", "gf_status": "FAIL_OR_OOD", "nltk_status": "OUT_OF_DOMAIN_OR_REJECTED", "agreement": "AGREE_NO_FULL_UNIT", "units_fully_verified": "0/35"}

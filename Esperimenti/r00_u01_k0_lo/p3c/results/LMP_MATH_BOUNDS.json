@@ -1,0 +1,71 @@
+{
+  "example": {
+    "K1": {
+      "P": 100,
+      "d": 60,
+      "r": 25,
+      "r_effective": 25,
+      "K": 1,
+      "m": 3,
+      "D_min_necessary": 240,
+      "b_alternatives_min": 4,
+      "F_min_necessary": 3840,
+      "sufficient": false,
+      "NOTE": "F e' formulazioni distinte raggiungibili come prima chiusura; non equivale a significati distinti; non generare F frasi a mano",
+      "proof_sketch": "D>=ceil(P*d/r) per conteggio occorrenze; ogni contesto aperto richiede P*K uscite, ciascuna parola copre <=r pagine => b; da ogni inizio, alberi di profondita m-1 con branching >=b => F>=D*b^(m-1)"
+    },
+    "K2": {
+      "P": 100,
+      "d": 60,
+      "r": 25,
+      "r_effective": 25,
+      "K": 2,
+      "m": 3,
+      "D_min_necessary": 240,
+      "b_alternatives_min": 8,
+      "F_min_necessary": 15360,
+      "sufficient": false,
+      "NOTE": "F e' formulazioni distinte raggiungibili come prima chiusura; non equivale a significati distinti; non generare F frasi a mano",
+      "proof_sketch": "D>=ceil(P*d/r) per conteggio occorrenze; ogni contesto aperto richiede P*K uscite, ciascuna parola copre <=r pagine => b; da ogni inizio, alberi di profondita m-1 con branching >=b => F>=D*b^(m-1)"
+    },
+    "expect": {
+      "D_min": 240,
+      "K1_b": 4,
+      "K1_F": 3840,
+      "K2_b": 8,
+      "K2_F": 15360
+    },
+    "match": true
+  },
+  "fixture": {
+    "bounds": {
+      "P": 4,
+      "d": 2,
+      "r": 2,
+      "r_effective": 2,
+      "K": 1,
+      "m": 3,
+      "D_min_necessary": 4,
+      "b_alternatives_min": 2,
+      "F_min_necessary": 16,
+      "sufficient": false,
+      "NOTE": "F e' formulazioni distinte raggiungibili come prima chiusura; non equivale a significati distinti; non generare F frasi a mano",
+      "proof_sketch": "D>=ceil(P*d/r) per conteggio occorrenze; ogni contesto aperto richiede P*K uscite, ciascuna parola copre <=r pagine => b; da ogni inizio, alberi di profondita m-1 con branching >=b => F>=D*b^(m-1)"
+    },
+    "PASS": true
+  },
+  "primary": {
+    "P": 100,
+    "d": 60,
+    "r": 25,
+    "r_effective": 25,
+    "K": 1,
+    "m": 3,
+    "D_min_necessary": 240,
+    "b_alternatives_min": 4,
+    "F_min_necessary": 3840,
+    "sufficient": false,
+    "NOTE": "F e' formulazioni distinte raggiungibili come prima chiusura; non equivale a significati distinti; non generare F frasi a mano",
+    "proof_sketch": "D>=ceil(P*d/r) per conteggio occorrenze; ogni contesto aperto richiede P*K uscite, ciascuna parola copre <=r pagine => b; da ogni inizio, alberi di profondita m-1 con branching >=b => F>=D*b^(m-1)"
+  }
+}

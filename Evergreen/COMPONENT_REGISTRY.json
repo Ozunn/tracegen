@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-12",
-  "mandate": "036_PIPELINE_A5",
-  "mandate_status": "PARTIAL_STOP",
+  "updated": "2026-12-15",
+  "mandate": "FASE7_REV3_IMPLEMENTAZIONE",
+  "mandate_status": "STOP_SUPERVISIONE_REV3B_READY_FOR_HOLD_OUT",
   "product_density_target": {
     "P_min": 100,
     "d_forms_per_page": 300,
@@ -20,6 +20,240 @@
     "VALIDATED"
   ],
   "components": [
+    {
+      "id": "stanza_probe_frase_intera",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-15",
+      "note": "Stanza 1.15.1 solo in Esperimenti/stanza_probe. Errori 1 prima e 4 dopo. Nessuna patch. Modello non lecito nel prodotto. Riga visibile in Mix. No CURRENT.",
+      "paths": [
+        "Esperimenti/stanza_probe/confronto.json",
+        "Esperimenti/stanza_probe/DEFINIZIONE_ERRORE.md",
+        "studio/services/stanza_probe_report.py",
+        "studio/qml/components/MixOracleCensus.qml"
+      ]
+    },
+    {
+      "id": "alias_input_b001",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-15",
+      "note": "Export Alias, 928 pensieri ADMISSIBLE, verifica PASS. Non e' il libro e non arriva a 1000. Leopardi solo nell'export. Zip SHA256 e7820b544385d67e255707ba446b4c10d494c1c46f90d204dfe6b683cbc5a4cd.",
+      "paths": [
+        "Esperimenti/alias_b001/Alias_Input_B001.zip",
+        "Esperimenti/alias_b001/verify_b001.py",
+        "studio/data/sources/curated/guicciardini_ricordi.jsonl"
+      ]
+    },
+    {
+      "id": "alias_b001_01_staging",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-15",
+      "note": "122 candidati Alias B001.01 in staging. Testi invariati. Veto sul pool: 0 ingressi anche con scheda APPROVATO e Lock. Contratto verificato 0. Undo sul progetto vivo non eseguito. Nessun libro. No CURRENT.",
+      "paths": [
+        "studio/services/alias_b001_staging.py",
+        "studio/services/alias_staging_guard.py",
+        "studio/services/metro_safety.py",
+        "studio/services/identity_pool.py",
+        "studio/services/split_service.py",
+        "studio/tests/test_alias_b001_patch.py",
+        "Esperimenti/alias_b001_01/evidence/libreria_candidati.png",
+        "Esperimenti/alias_b001_01/evidence/spezza_proposta.png"
+      ]
+    },
+    {
+      "id": "alias_b001_01_diagnostic",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-16",
+      "note": "Pilota diagnostico. Macchina 10 forma accettata, 0 rifiuti, 10 non decisi. Due PASS di prima sono UNKNOWN: non e' un successo. Contratto annotato 20, decisione autore assente, 0 ammessi. PDF rigenerato d7b80186…, non copiato. Non e' il libro. No CURRENT.",
+      "paths": [
+        "studio/services/alias_b001_diagnostic.py",
+        "studio/services/alias_b001_diagnostic_book.py",
+        "Esperimenti/alias_b001_01/prova_positiva/evidence/giudizi.json",
+        "Esperimenti/alias_b001_01/prova_positiva/evidence/snapshot_diagnostico.json",
+        "Esperimenti/alias_b001_01/prova_positiva/evidence/Oracolo_B001_01_DIAGNOSTICO.pdf",
+        "Esperimenti/alias_b001_01/CHECKPOINT_POSITIVO.md"
+      ]
+    },
+    {
+      "id": "alias_b001_02_reserve",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-16",
+      "note": "42 pensieri provati su copia: 122 invariati, 42 inseriti, nessun duplicato, nessun permesso di produzione. Non importati nel vivo perche' import_lot sovrascrive l'unico alias_staging_undo. Decisione autore assente. No CURRENT.",
+      "paths": [
+        "studio/services/alias_b001_staging.py",
+        "studio/services/alias_b001_work_pool.py",
+        "Esperimenti/alias_b001_02/evidence/reserve_42.json",
+        "Esperimenti/alias_b001_02/CHECKPOINT.md"
+      ]
+    },
+    {
+      "id": "oracle_numeric_d",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-14",
+      "note": "Modello numerico sperimentale. D1 e D3 riletti dai PDF. D2 non impaginato. Nessuna regola. No CURRENT.",
+      "paths": [
+        "studio/services/oracle_edition.py",
+        "studio/services/oracle_scale.py",
+        "studio/services/oracle_audit.py",
+        "studio/services/oracle_print.py",
+        "studio/qml/components/OracleLabPanel.qml",
+        "studio/tests/test_oracle_d.py"
+      ]
+    },
+    {
+      "id": "oracle_numeric_d4",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-14",
+      "note": "Tre numeri indipendenti. PDF proprio di 100 pagine riletto. Senso non chiuso. Nessuna regola. No CURRENT.",
+      "paths": [
+        "studio/services/oracle_d4.py",
+        "studio/services/oracle_d4_print.py",
+        "studio/services/oracle_d4_audit.py",
+        "studio/services/oracle_d4_lang.py",
+        "studio/qml/components/OracleD4Panel.qml",
+        "studio/tests/test_oracle_d4.py"
+      ]
+    },
+    {
+      "id": "oracle_d4_revb",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-15",
+      "note": "Lettera e tre simboli. Pilota di 5 famiglie. Mappa 100 pagine. Regola locale non adottata. No CURRENT.",
+      "paths": [
+        "studio/services/oracle_d4_revb.py",
+        "studio/services/oracle_d4_revb_print.py",
+        "studio/services/oracle_d4_revb_layout.py",
+        "studio/services/oracle_d4_revb_cards.py",
+        "studio/qml/components/OracleD4RevBPanel.qml",
+        "studio/tests/test_oracle_d4_revb.py"
+      ]
+    },
+    {
+      "id": "oracle_porte",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-15",
+      "note": "REV.F non e' il libro. Dal 15/12/2026 l'unica modalita' ufficiale e' Ventiquattro porte nelle sette stazioni. Pacchetto fuori repo. PDF master: impronta ok e 19 milioni di testi distinti. Contenuto non adottato. No CURRENT.",
+      "paths": [
+        "studio/services/oracle_porte.py",
+        "studio/services/oracle_porte_print.py",
+        "studio/services/oracle_porte_revd.py",
+        "studio/services/oracle_porte_revd_print.py",
+        "studio/services/oracle_porte_revf.py",
+        "studio/services/oracle_porte_revf_check.py",
+        "studio/services/oracle_porte_context.py",
+        "studio/services/oracle_porte_select.py",
+        "studio/services/oracle_porte_grow.py",
+        "studio/qml/components/OraclePortePanel.qml",
+        "studio/tests/test_oracle_porte.py",
+        "studio/tests/test_oracle_porte_revd.py",
+        "studio/tests/test_oracle_porte_revf.py"
+      ]
+    },
+    {
+      "id": "oracle_24_render",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-15",
+      "note": "Chiama il renderer fornito. Ristampa 100 pagine. Font OFL con impronte diverse dal master: pixel non identici. Dominio vuoto rifiutato. Non e' la finestra Libro. No CURRENT.",
+      "paths": [
+        "studio/services/oracle_24_render.py",
+        "studio/tests/test_oracle_24_render.py"
+      ]
+    },
+    {
+      "id": "oracle_24_mix",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-15",
+      "note": "Mescola i 72 pensieri interi nella stazione Mix. Diritti e lucchetto si rileggono all'applicazione: se bloccati la proposta non parte e il pensiero resta. Incroci non ammessi. PDF diagnostico. No CURRENT.",
+      "paths": [
+        "studio/services/oracle_24_mixbuild.py",
+        "studio/services/oracle_24_shuffle.py",
+        "studio/qml/components/MixThoughtShuffle.qml",
+        "studio/tests/test_oracle_24_mixbuild.py",
+        "studio/tests/test_oracle_24_shuffle.py"
+      ]
+    },
+    {
+      "id": "p001_closed_corpus",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-14",
+      "note": "Pack nella libreria unica; pagine riempite dopo i filtri; no CURRENT",
+      "paths": [
+        "studio/services/pack_console.py",
+        "studio/services/pack_pages.py",
+        "studio/qml/components/ClosedCorpusPanel.qml",
+        "studio/tests/test_pack_console.py"
+      ]
+    },
+    {
+      "id": "fase7_rev3_sanify_service",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-12",
+      "paths": [
+        "studio/services/sanify_service.py",
+        "studio/services/sanify_session.py"
+      ]
+    },
+    {
+      "id": "fase7_rev3_library_review",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-12",
+      "paths": [
+        "studio/services/library_review.py"
+      ]
+    },
+    {
+      "id": "fase7_rev3_pilastro_staging",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-12",
+      "paths": [
+        "studio/services/pilastro_import.py",
+        "studio/services/pilastro_report.py"
+      ]
+    },
+    {
+      "id": "fase7_rev3_gui_panel",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-12",
+      "paths": [
+        "studio/qml/components/LibraryFase7Panel.qml",
+        "studio/services/fase7_ui_cmd.py"
+      ],
+      "note": "Theme scuro; f7_ui_poll; no set_panel prova; 14 shot distinte REV.3b"
+    },
+    {
+      "id": "fase7_rev3_hang_fix",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-12",
+      "paths": [
+        "studio/services/rastrello_cascade.py",
+        "studio/main.py"
+      ],
+      "note": "black cache + lazy Vocab*Panel + bridge.station"
+    },
+    {
+      "id": "fase7_rev3_adversarial",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-12",
+      "paths": [
+        "studio/tests/test_fase7_adversarial.py",
+        "studio/tools/sanify_external_entry.py",
+        "studio/tools/review_external_entry.py"
+      ]
+    },
+    {
+      "id": "fase7_prep2_sanify_spike",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "contratto_sanificazione_alias_80_20_v2",
+      "status": "DOCUMENTED",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "pilastro_originale_original_ready_spec",
+      "status": "DOCUMENTED",
+      "date": "2026-12-12"
+    },
     {
       "id": "quality_coda_fase5",
       "status": "TESTED_IN_DOMAIN",
@@ -2204,6 +2438,102 @@
       "missing_work": "acquisire Gibran IT se diritti OK"
     },
     {
+      "component_id": "library_lock_v1",
+      "description": "Lock Libreria (passport) + bypass rastrello verso Alias",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "studio/services/library_lock.py",
+        "studio/qml/stations/LibraryPage.qml",
+        "studio/qml/components/LibraryPreviewPane.qml"
+      ],
+      "outcome": "toggle lock GUI; Alias lock non sospeso; Mix eligible",
+      "roadmap_ref": "fase7_libreria",
+      "paths_existing": [
+        "studio/services/library_lock.py",
+        "studio/services/rastrello_cascade.py",
+        "studio/services/identity_pool.py"
+      ],
+      "version": "1",
+      "dependencies": [
+        "rastrello_cascade_v1",
+        "alias_lock_pencil"
+      ],
+      "quantities": {},
+      "data_origin": "author_gui",
+      "licenses": "n/a",
+      "tests": [
+        "studio.tests.test_library_lock_qa"
+      ],
+      "last_test": "2026-12-12",
+      "limits": "non riapre la forma in blacklist; solo eccezione sulla frase",
+      "missing_work": ""
+    },
+    {
+      "component_id": "library_qa_scan_v1",
+      "description": "Scansione residui OCR/garbage in Libreria (dogana)",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "studio/services/library_qa_scan.py",
+        "studio/data/reports/library_qa_residuals.json"
+      ],
+      "outcome": "8 residui su 792; 0 visibili; GUI Solo residui",
+      "roadmap_ref": "fase7_libreria",
+      "paths_existing": [
+        "studio/services/library_qa_scan.py",
+        "studio/services/corpus_ocr.py"
+      ],
+      "version": "1",
+      "dependencies": [
+        "corpus_ocr",
+        "library_lock_v1"
+      ],
+      "quantities": {
+        "live_flagged": 8,
+        "visible_flagged": 0
+      },
+      "data_origin": "mechanical heuristics",
+      "licenses": "n/a",
+      "tests": [
+        "studio.tests.test_library_lock_qa"
+      ],
+      "last_test": "2026-12-12",
+      "limits": "alta precisione; non giudizio artistico",
+      "missing_work": ""
+    },
+    {
+      "component_id": "library_anomaly_scan_v1",
+      "description": "Scansione anomale OCR/screen/dialogo su intera Libreria per Pulizia",
+      "state": "TESTED_IN_DOMAIN",
+      "paths": [
+        "studio/services/library_anomaly_scan.py",
+        "studio/qml/components/LibraryPuliziaPanel.qml",
+        "studio/data/reports/library_anomalies_last.json"
+      ],
+      "outcome": "live 11 anomale (9 ocr + 2 dialogo) su 951; multi-select GUI; no rastrello-only",
+      "roadmap_ref": "fase7_libreria",
+      "paths_existing": [
+        "studio/services/library_anomaly_scan.py",
+        "studio/services/library_qa_scan.py"
+      ],
+      "version": "1",
+      "dependencies": [
+        "library_qa_scan_v1",
+        "library_lock_v1"
+      ],
+      "quantities": {
+        "live_anomalies": 11,
+        "live_phrases": 951
+      },
+      "data_origin": "mechanical heuristics",
+      "licenses": "n/a",
+      "tests": [
+        "studio.tests.test_library_anomaly_scan"
+      ],
+      "last_test": "2026-12-14",
+      "limits": "non giudizio artistico; rastrello-only resta in Frasi",
+      "missing_work": ""
+    },
+    {
       "component_id": "legacy_widgets_gui",
       "description": "Old Research Studio Widgets",
       "state": "HISTORICAL",
@@ -2588,6 +2918,41 @@
       "last_test": "2026-12-11",
       "limits": "book_valid false; CERTIFIED false",
       "missing_work": "scala 60 forme/pag richiede contratto densita'/famiglie diverso"
+    },
+    {
+      "id": "fase7_rev3_must_review",
+      "status": "TESTED_IN_DOMAIN",
+      "note": "ZIP 20261214_114813 SHA AC534B11...; REV.3b; replay OK; hold-out GPT"
+    },
+    {
+      "id": "library_phrase_blacklist",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-14",
+      "paths": [
+        "studio/services/phrase_blacklist.py",
+        "studio/qml/components/LibraryPhraseBlacklistPanel.qml"
+      ],
+      "note": "separata dal rastrello forme; purge nonsense hard-remove + log"
+    },
+    {
+      "id": "library_gui_tabs",
+      "status": "IMPLEMENTED",
+      "date": "2026-12-14",
+      "paths": [
+        "studio/qml/stations/LibraryPage.qml",
+        "studio/qml/components/LibraryBrowsePane.qml"
+      ],
+      "note": "schede Sorgenti/Frasi/Pulizia/Blacklist; Frasi default a pagine da 20; anteprima copiata al clic"
+    },
+    {
+      "id": "fase7_rev3b_replay_lexicon",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-14",
+      "paths": [
+        "studio/data/replay/morphit_min.sqlite",
+        "studio/tools/replay_must_review_fase7.py"
+      ],
+      "note": "lessico minimo + TRACEGEN_SANIFY_MORPH per replay autosufficiente"
     }
   ],
   "note": "DOCUMENTED_ONLY != IMPLEMENTED"

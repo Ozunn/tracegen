@@ -16,7 +16,12 @@ Item {
     property bool bootLoaded: false
 
     readonly property real spreadPad: 14
-    readonly property real leafAspect: 340 / 480
+    readonly property real leafAspect: 419.528 / 595.276
+
+    function pageImage(i) {
+        var item = pageAt(i)
+        return item && item.image ? item.image : ""
+    }
 
     function refresh() {
         try {
@@ -26,7 +31,7 @@ Item {
             seq = []
             var n = (book.pages || []).length
             feedback = book.ok
-                ? ("Snapshot candidato — non e' CURRENT · pagine " + n + " · " + (book.snapshot_id || ""))
+                ? (book.reason || ("Pagine " + n))
                 : (book.reason || "errore load")
         } catch (e) {
             book = ({ pages: [] })
@@ -121,9 +126,9 @@ Item {
                 Layout.fillWidth: true
             }
             IconButton {
-                iconName: page.darkLeaves ? "moon" : "sun"
-                tip: page.darkLeaves ? "Pagine scure (clic = chiare)" : "Pagine chiare (clic = scure)"
-                onClicked: page.darkLeaves = !page.darkLeaves
+                iconName: "sun"
+                tip: "Il foglio resta chiaro, come nel PDF"
+                onClicked: feedback = "Il foglio resta chiaro, come nel PDF. Lo sfondo del programma resta scuro."
             }
             IconButton { iconName: "refresh-cw"; tip: "Ricarica libro"; onClicked: refresh() }
             IconButton { iconName: "book-open"; tip: "Esporta PDF"; onClicked: exportDlg.open() }
@@ -190,21 +195,29 @@ Item {
                     spacing: scroller.pairGap
                     scale: page.zoom
                     transformOrigin: Item.Center
-                    BookLeaf {
+                    Rectangle {
                         width: scroller.leafW
                         height: scroller.leafH
-                        pageData: pageAt(spread * 2)
-                        outerRight: false
-                        darkMode: page.darkLeaves
-                        onWordChosen: (form) => choose(pageAt(spread * 2), form)
+                        color: Theme.paper
+                        border.color: Theme.border
+                        Image {
+                            anchors.fill: parent
+                            source: page.pageImage(spread * 2)
+                            fillMode: Image.PreserveAspectFit
+                            cache: true
+                        }
                     }
-                    BookLeaf {
+                    Rectangle {
                         width: scroller.leafW
                         height: scroller.leafH
-                        pageData: pageAt(spread * 2 + 1)
-                        outerRight: true
-                        darkMode: page.darkLeaves
-                        onWordChosen: (form) => choose(pageAt(spread * 2 + 1), form)
+                        color: Theme.paper
+                        border.color: Theme.border
+                        Image {
+                            anchors.fill: parent
+                            source: page.pageImage(spread * 2 + 1)
+                            fillMode: Image.PreserveAspectFit
+                            cache: true
+                        }
                     }
                 }
             }
@@ -256,7 +269,11 @@ Item {
         }
 
         Text {
-            text: "Traccia: " + (seq.length ? seq.map(function (s) { return s.form }).join(" ") : "—")
+            text: book.footer
+                  ? book.footer
+                  : (book.diagnostic
+                     ? "Diagnostico: stesso PDF delle pagine a schermo. Non è una pubblicazione."
+                     : ("Traccia: " + (seq.length ? seq.map(function (s) { return s.form }).join(" ") : "—")))
             color: Theme.text
             font.pixelSize: 12
             Layout.fillWidth: true
@@ -264,10 +281,16 @@ Item {
         }
 
         Text {
-            text: "CURRENT hash: " + (book.current_hash || bridge.currentHash()).slice(0, 16)
-                  + "… · rotella = zoom fino a 400% · trascina = sposta il foglio · frecce = sfoglia"
+            text: book.diagnostic
+                  ? ("Impronta del diagnostico: " + String(book.pdf_sha256 || "").slice(0, 16)
+                     + "… · istantanea " + (book.snapshot_id || "—")
+                     + " · solo prova, non versione ufficiale · rotella = zoom fino a 400% · trascina = sposta il foglio · frecce = sfoglia")
+                  : ("CURRENT hash: " + (book.current_hash || bridge.currentHash()).slice(0, 16)
+                     + "… · rotella = zoom fino a 400% · trascina = sposta il foglio · frecce = sfoglia")
             color: Theme.textDim
             font.pixelSize: 10
+            Layout.fillWidth: true
+            wrapMode: Text.WordWrap
         }
     }
 

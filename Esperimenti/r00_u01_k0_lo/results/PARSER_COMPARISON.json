@@ -1,0 +1,162 @@
+{
+  "ccg": {
+    "available": true,
+    "nltk": "imported",
+    "rules": "ApplicationRuleSet",
+    "rows": [
+      {
+        "text": "la memoria custodisce ricordi",
+        "n_trees": 1,
+        "ok": true
+      },
+      {
+        "text": "memoria la custodisce ricordi",
+        "n_trees": 0,
+        "ok": false
+      },
+      {
+        "text": "la memoria ricordi custodisce",
+        "n_trees": 0,
+        "ok": false
+      },
+      {
+        "text": "il cielo dura",
+        "n_trees": 1,
+        "ok": true
+      },
+      {
+        "text": "tutto cambia oggi",
+        "n_trees": 1,
+        "ok": true
+      },
+      {
+        "text": "oggi cambia tutto",
+        "n_trees": 0,
+        "ok": false
+      },
+      {
+        "text": "cambia tutto oggi",
+        "n_trees": 0,
+        "ok": false
+      },
+      {
+        "text": "oggi tutto cambia",
+        "n_trees": 0,
+        "ok": false
+      },
+      {
+        "text": "tutto oggi cambia",
+        "n_trees": 0,
+        "ok": false
+      },
+      {
+        "text": "cambia oggi tutto",
+        "n_trees": 0,
+        "ok": false
+      }
+    ],
+    "note": "CCG dimostra direzionalita sul lessico artificiale; non grammatica italiana completa; feature agreement non nativo"
+  },
+  "flex_rule": {
+    "description": "closure iff multiset categories == {INDEF,V1,ADV}",
+    "rows": [
+      {
+        "text": "tutto cambia oggi",
+        "ok": true,
+        "kind": "FLEX_PERM",
+        "cats": [
+          "INDEF",
+          "V1",
+          "ADV"
+        ],
+        "semantics": [
+          "CHANGE",
+          "EVERYTHING",
+          "TODAY"
+        ]
+      },
+      {
+        "text": "tutto oggi cambia",
+        "ok": true,
+        "kind": "FLEX_PERM",
+        "cats": [
+          "INDEF",
+          "ADV",
+          "V1"
+        ],
+        "semantics": [
+          "CHANGE",
+          "EVERYTHING",
+          "TODAY"
+        ]
+      },
+      {
+        "text": "cambia tutto oggi",
+        "ok": true,
+        "kind": "FLEX_PERM",
+        "cats": [
+          "V1",
+          "INDEF",
+          "ADV"
+        ],
+        "semantics": [
+          "CHANGE",
+          "EVERYTHING",
+          "TODAY"
+        ]
+      },
+      {
+        "text": "cambia oggi tutto",
+        "ok": true,
+        "kind": "FLEX_PERM",
+        "cats": [
+          "V1",
+          "ADV",
+          "INDEF"
+        ],
+        "semantics": [
+          "CHANGE",
+          "EVERYTHING",
+          "TODAY"
+        ]
+      },
+      {
+        "text": "oggi tutto cambia",
+        "ok": true,
+        "kind": "FLEX_PERM",
+        "cats": [
+          "ADV",
+          "INDEF",
+          "V1"
+        ],
+        "semantics": [
+          "CHANGE",
+          "EVERYTHING",
+          "TODAY"
+        ]
+      },
+      {
+        "text": "oggi cambia tutto",
+        "ok": true,
+        "kind": "FLEX_PERM",
+        "cats": [
+          "ADV",
+          "V1",
+          "INDEF"
+        ],
+        "semantics": [
+          "CHANGE",
+          "EVERYTHING",
+          "TODAY"
+        ]
+      }
+    ],
+    "all_six": true
+  },
+  "comparison": {
+    "CCG": "utile per direzionalita NP/N e (S\\NP)/NP; limitato su ADV flottante con solo ApplicationRuleSet",
+    "FLEX_RULE": "derivata da tipi di categoria, non whitelist di stringhe; adatta a T5 N=3",
+    "FeatureGrammar_U01": "robusta su SVO/accordi; FIRST(L) solo DET/NEG → incompatibile T1-P3",
+    "decision": "modello oggetti indipendente; per K0 usare regola FLEX tipizzata; CCG spike conservato"
+  }
+}

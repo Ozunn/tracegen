@@ -162,6 +162,18 @@ def validate_choice(
     }
 
 
+def load_oracle_book() -> dict[str, Any]:
+    from studio.services.alias_b001_book_current import ensure
+
+    return ensure()
+
+
+def export_oracle_pdf(path: str) -> dict[str, Any]:
+    from studio.services.alias_b001_book_current import export_current
+
+    return export_current(path)
+
+
 def export_pdf_stub(path: str) -> dict[str, Any]:
     from studio.services.pdf_export import export_snapshot_pdf
 

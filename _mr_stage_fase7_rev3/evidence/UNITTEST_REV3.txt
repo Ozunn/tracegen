@@ -1,0 +1,27 @@
+
+test_digit_in_word_propose (studio.tests.test_sanify_service_rev3.TestSanifyServiceRev3.test_digit_in_word_propose) ... ok
+test_session_measure_approve_apply_revert (studio.tests.test_sanify_service_rev3.TestSanifyServiceRev3.test_session_measure_approve_apply_revert) ... ok
+test_split_do_nne (studio.tests.test_sanify_service_rev3.TestSanifyServiceRev3.test_split_do_nne) ... ok
+test_truncated_needs_context (studio.tests.test_sanify_service_rev3.TestSanifyServiceRev3.test_truncated_needs_context) ... ok
+test_una_volta_keep_no_false_join (studio.tests.test_sanify_service_rev3.TestSanifyServiceRev3.test_una_volta_keep_no_false_join) ... ok
+test_year_2026_not_letterized (studio.tests.test_sanify_service_rev3.TestSanifyServiceRev3.test_year_2026_not_letterized) ... ok
+test_apostrophe_curly_vs_straight (studio.tests.test_fase7_rev3_gates.TestFase7Rev3Gates.test_apostrophe_curly_vs_straight) ... ok
+test_lock_ok_still_eligible (studio.tests.test_fase7_rev3_gates.TestFase7Rev3Gates.test_lock_ok_still_eligible) ... ok
+test_lock_rejected_not_eligible (studio.tests.test_fase7_rev3_gates.TestFase7Rev3Gates.test_lock_rejected_not_eligible) ... ok
+test_pipeline_dispatch (studio.tests.test_fase7_rev3_gates.TestFase7Rev3Gates.test_pipeline_dispatch) ... ok
+test_auto_safe_does_not_fix_pe7sona (studio.tests.test_fase7_adversarial.TestFase7Adversarial.test_auto_safe_does_not_fix_pe7sona) ... ok
+test_external_entry_runs (studio.tests.test_fase7_adversarial.TestFase7Adversarial.test_external_entry_runs) ... ok
+test_import_keeps_raw_on_propose (studio.tests.test_fase7_adversarial.TestFase7Adversarial.test_import_keeps_raw_on_propose) ... ok
+test_lock_rejected_blocked (studio.tests.test_fase7_adversarial.TestFase7Adversarial.test_lock_rejected_blocked) ... ok
+test_needs_context_no_invention (studio.tests.test_fase7_adversarial.TestFase7Adversarial.test_needs_context_no_invention) ... ok
+test_year_not_digit_letter_map (studio.tests.test_fase7_adversarial.TestFase7Adversarial.test_year_not_digit_letter_map) ... ok
+test_apply_blocks_locked_correct (studio.tests.test_library_review_rev3b.TestLibraryReviewRev3b.test_apply_blocks_locked_correct) ... ok
+test_limit_zero_means_full_flag (studio.tests.test_library_review_rev3b.TestLibraryReviewRev3b.test_limit_zero_means_full_flag) ... ok
+test_no_demo_fixtures (studio.tests.test_library_review_rev3b.TestLibraryReviewRev3b.test_no_demo_fixtures) ... ok
+test_pertinence_vs_mechanical_fields (studio.tests.test_library_review_rev3b.TestLibraryReviewRev3b.test_pertinence_vs_mechanical_fields) ... ok
+test_punct_guard_keeps_question (studio.tests.test_library_review_rev3b.TestLibraryReviewRev3b.test_punct_guard_keeps_question) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 15.554s
+
+OK

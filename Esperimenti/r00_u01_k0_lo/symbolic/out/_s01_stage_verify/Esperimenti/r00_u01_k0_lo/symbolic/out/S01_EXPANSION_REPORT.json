@@ -1,0 +1,646 @@
+{
+  "status": "PASS_MACHINE_EXPANSION",
+  "target": {
+    "forms_per_symbol": 4,
+    "d": 2,
+    "subsets_per_symbol": 6,
+    "pages": 24,
+    "occ": 48,
+    "freq": 3,
+    "tuples": 256,
+    "physical_paths_page_level": 1296,
+    "physical_paths_occ_level": 20736,
+    "note_paths": "20736 = (6*d)^4 a livello occorrenze; 6^4 a livello pagine"
+  },
+  "proposal": {
+    "search_metrics": {
+      "square": {
+        "initial": 796,
+        "filtered": 789,
+        "verified": 40,
+        "incompatible": 0,
+        "unknown": 0,
+        "kept": 40,
+        "seconds": 0.012,
+        "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite"
+      },
+      "triangle": {
+        "initial": 800,
+        "filtered": 723,
+        "verified": 40,
+        "incompatible": 0,
+        "unknown": 0,
+        "kept": 40,
+        "seconds": 0.034,
+        "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite"
+      },
+      "rhombus": {
+        "initial": 805,
+        "filtered": 443,
+        "verified": 40,
+        "incompatible": 0,
+        "unknown": 0,
+        "kept": 40,
+        "seconds": 0.007,
+        "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite"
+      },
+      "circle": {
+        "initial": 806,
+        "filtered": 787,
+        "verified": 40,
+        "incompatible": 0,
+        "unknown": 0,
+        "kept": 40,
+        "seconds": 0.011,
+        "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite"
+      }
+    },
+    "proposed": {
+      "square": [
+        {
+          "form": "ascolti",
+          "lemma": "ascoltare",
+          "tag": "VER:ind+pres+2+s",
+          "via": "seed_lookup",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "readings_n": 5,
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "selection": "ranked_preference_from_auto_pool",
+          "cross_check": {
+            "symbol": "square",
+            "form": "ascolti",
+            "combos_checked": 27,
+            "combos_total_theoretical": 27,
+            "pass": 27,
+            "fail": 0,
+            "other": 0,
+            "compatible": true,
+            "sample_fail": []
+          },
+          "auto_discovered": true,
+          "editorial_human": "UNKNOWN"
+        }
+      ],
+      "triangle": [
+        {
+          "form": "lentamente",
+          "lemma": "lentamente",
+          "tag": "ADV",
+          "via": "seed_lookup",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "readings_n": 1,
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "selection": "ranked_preference_from_auto_pool",
+          "cross_check": {
+            "symbol": "triangle",
+            "form": "lentamente",
+            "combos_checked": 27,
+            "combos_total_theoretical": 27,
+            "pass": 27,
+            "fail": 0,
+            "other": 0,
+            "compatible": true,
+            "sample_fail": []
+          },
+          "auto_discovered": true,
+          "editorial_human": "UNKNOWN"
+        }
+      ],
+      "rhombus": [
+        {
+          "form": "profonde",
+          "lemma": "profondere",
+          "tag": "VER:ind+pres+3+s",
+          "via": "seed_lookup",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "readings_n": 2,
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "selection": "ranked_preference_from_auto_pool",
+          "cross_check": {
+            "symbol": "rhombus",
+            "form": "profonde",
+            "combos_checked": 27,
+            "combos_total_theoretical": 27,
+            "pass": 27,
+            "fail": 0,
+            "other": 0,
+            "compatible": true,
+            "sample_fail": []
+          },
+          "auto_discovered": true,
+          "editorial_human": "UNKNOWN"
+        }
+      ],
+      "circle": [
+        {
+          "form": "ferite",
+          "lemma": "ferire",
+          "tag": "VER:impr+pres+2+p",
+          "via": "seed_lookup",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "readings_n": 5,
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "selection": "ranked_preference_from_auto_pool",
+          "cross_check": {
+            "symbol": "circle",
+            "form": "ferite",
+            "combos_checked": 27,
+            "combos_total_theoretical": 27,
+            "pass": 27,
+            "fail": 0,
+            "other": 0,
+            "compatible": true,
+            "sample_fail": []
+          },
+          "auto_discovered": true,
+          "editorial_human": "UNKNOWN"
+        }
+      ]
+    },
+    "expanded_lexica": {
+      "square": [
+        "meriti",
+        "desideri",
+        "cerchi",
+        "ascolti"
+      ],
+      "triangle": [
+        "davvero",
+        "ancora",
+        "sempre",
+        "lentamente"
+      ],
+      "rhombus": [
+        "nuove",
+        "diverse",
+        "migliori",
+        "profonde"
+      ],
+      "circle": [
+        "occasioni",
+        "possibilità",
+        "prospettive",
+        "ferite"
+      ]
+    },
+    "original_lexica": {
+      "square": [
+        "meriti",
+        "desideri",
+        "cerchi"
+      ],
+      "triangle": [
+        "davvero",
+        "ancora",
+        "sempre"
+      ],
+      "rhombus": [
+        "nuove",
+        "diverse",
+        "migliori"
+      ],
+      "circle": [
+        "occasioni",
+        "possibilità",
+        "prospettive"
+      ]
+    },
+    "editorial_notes": [
+      "square:ascolti selection=ranked_preference_from_auto_pool cross_ok=True",
+      "triangle:lentamente selection=ranked_preference_from_auto_pool cross_ok=True",
+      "rhombus:profonde selection=ranked_preference_from_auto_pool cross_ok=True",
+      "circle:ferite selection=ranked_preference_from_auto_pool cross_ok=True"
+    ],
+    "seconds": 0.111,
+    "note": "FS.LEXICA non modificato; selezione da pool Morph-it verificato"
+  },
+  "preflight": {
+    "symbols": {
+      "square": {
+        "N": 4,
+        "N_declared_raw": 4,
+        "duplicate_vocab_entries": 0,
+        "declared_vocab": [
+          "meriti",
+          "desideri",
+          "cerchi",
+          "ascolti"
+        ],
+        "printed_vocab": [
+          "ascolti",
+          "cerchi",
+          "desideri",
+          "meriti"
+        ],
+        "d": 2,
+        "P_symbol": 6,
+        "P_max": 6,
+        "r_max": 3,
+        "N_required_by_r": 4,
+        "checks_theoretical": {
+          "N_ge_d": true,
+          "P_le_Pmax": true,
+          "N_ge_ceil_Pd_r": true,
+          "has_pages": true,
+          "product_slot_nonempty": true
+        },
+        "checks_actual_pages": {
+          "no_duplicate_page_sets": true,
+          "no_internal_duplicates": true,
+          "density_equals_d": true,
+          "no_forms_outside_vocab": true,
+          "max_freq_le_r_max": true,
+          "printed_subset_of_declared": true,
+          "pages_nonempty": true
+        },
+        "checks": {
+          "N_ge_d": true,
+          "P_le_Pmax": true,
+          "N_ge_ceil_Pd_r": true,
+          "has_pages": true,
+          "product_slot_nonempty": true,
+          "no_duplicate_page_sets": true,
+          "no_internal_duplicates": true,
+          "density_equals_d": true,
+          "no_forms_outside_vocab": true,
+          "max_freq_le_r_max": true,
+          "printed_subset_of_declared": true,
+          "pages_nonempty": true,
+          "no_duplicate_vocab_entries": true
+        },
+        "all_necessary_ok": true,
+        "duplicate_page_sets": 0,
+        "internal_duplicates": false,
+        "wrong_density": false,
+        "forms_outside_vocab": [],
+        "undeclared_printed": [],
+        "unused_declared_vocab": [],
+        "freq_per_form": {
+          "ascolti": 3,
+          "cerchi": 3,
+          "desideri": 3,
+          "meriti": 3
+        },
+        "max_freq": 3,
+        "jaccard_pairs": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "jaccard_mean": 0.26666666666666666,
+        "jaccard_max": 0.3333333333333333,
+        "NOTE": "N=forme distinte; dichiarato!=stampato; pagine vuote e prodotto vuoto non validi; max_freq reale deve rispettare r_max"
+      },
+      "triangle": {
+        "N": 4,
+        "N_declared_raw": 4,
+        "duplicate_vocab_entries": 0,
+        "declared_vocab": [
+          "davvero",
+          "ancora",
+          "sempre",
+          "lentamente"
+        ],
+        "printed_vocab": [
+          "ancora",
+          "davvero",
+          "lentamente",
+          "sempre"
+        ],
+        "d": 2,
+        "P_symbol": 6,
+        "P_max": 6,
+        "r_max": 3,
+        "N_required_by_r": 4,
+        "checks_theoretical": {
+          "N_ge_d": true,
+          "P_le_Pmax": true,
+          "N_ge_ceil_Pd_r": true,
+          "has_pages": true,
+          "product_slot_nonempty": true
+        },
+        "checks_actual_pages": {
+          "no_duplicate_page_sets": true,
+          "no_internal_duplicates": true,
+          "density_equals_d": true,
+          "no_forms_outside_vocab": true,
+          "max_freq_le_r_max": true,
+          "printed_subset_of_declared": true,
+          "pages_nonempty": true
+        },
+        "checks": {
+          "N_ge_d": true,
+          "P_le_Pmax": true,
+          "N_ge_ceil_Pd_r": true,
+          "has_pages": true,
+          "product_slot_nonempty": true,
+          "no_duplicate_page_sets": true,
+          "no_internal_duplicates": true,
+          "density_equals_d": true,
+          "no_forms_outside_vocab": true,
+          "max_freq_le_r_max": true,
+          "printed_subset_of_declared": true,
+          "pages_nonempty": true,
+          "no_duplicate_vocab_entries": true
+        },
+        "all_necessary_ok": true,
+        "duplicate_page_sets": 0,
+        "internal_duplicates": false,
+        "wrong_density": false,
+        "forms_outside_vocab": [],
+        "undeclared_printed": [],
+        "unused_declared_vocab": [],
+        "freq_per_form": {
+          "ancora": 3,
+          "davvero": 3,
+          "lentamente": 3,
+          "sempre": 3
+        },
+        "max_freq": 3,
+        "jaccard_pairs": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "jaccard_mean": 0.26666666666666666,
+        "jaccard_max": 0.3333333333333333,
+        "NOTE": "N=forme distinte; dichiarato!=stampato; pagine vuote e prodotto vuoto non validi; max_freq reale deve rispettare r_max"
+      },
+      "rhombus": {
+        "N": 4,
+        "N_declared_raw": 4,
+        "duplicate_vocab_entries": 0,
+        "declared_vocab": [
+          "nuove",
+          "diverse",
+          "migliori",
+          "profonde"
+        ],
+        "printed_vocab": [
+          "diverse",
+          "migliori",
+          "nuove",
+          "profonde"
+        ],
+        "d": 2,
+        "P_symbol": 6,
+        "P_max": 6,
+        "r_max": 3,
+        "N_required_by_r": 4,
+        "checks_theoretical": {
+          "N_ge_d": true,
+          "P_le_Pmax": true,
+          "N_ge_ceil_Pd_r": true,
+          "has_pages": true,
+          "product_slot_nonempty": true
+        },
+        "checks_actual_pages": {
+          "no_duplicate_page_sets": true,
+          "no_internal_duplicates": true,
+          "density_equals_d": true,
+          "no_forms_outside_vocab": true,
+          "max_freq_le_r_max": true,
+          "printed_subset_of_declared": true,
+          "pages_nonempty": true
+        },
+        "checks": {
+          "N_ge_d": true,
+          "P_le_Pmax": true,
+          "N_ge_ceil_Pd_r": true,
+          "has_pages": true,
+          "product_slot_nonempty": true,
+          "no_duplicate_page_sets": true,
+          "no_internal_duplicates": true,
+          "density_equals_d": true,
+          "no_forms_outside_vocab": true,
+          "max_freq_le_r_max": true,
+          "printed_subset_of_declared": true,
+          "pages_nonempty": true,
+          "no_duplicate_vocab_entries": true
+        },
+        "all_necessary_ok": true,
+        "duplicate_page_sets": 0,
+        "internal_duplicates": false,
+        "wrong_density": false,
+        "forms_outside_vocab": [],
+        "undeclared_printed": [],
+        "unused_declared_vocab": [],
+        "freq_per_form": {
+          "diverse": 3,
+          "migliori": 3,
+          "nuove": 3,
+          "profonde": 3
+        },
+        "max_freq": 3,
+        "jaccard_pairs": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "jaccard_mean": 0.26666666666666666,
+        "jaccard_max": 0.3333333333333333,
+        "NOTE": "N=forme distinte; dichiarato!=stampato; pagine vuote e prodotto vuoto non validi; max_freq reale deve rispettare r_max"
+      },
+      "circle": {
+        "N": 4,
+        "N_declared_raw": 4,
+        "duplicate_vocab_entries": 0,
+        "declared_vocab": [
+          "occasioni",
+          "possibilità",
+          "prospettive",
+          "ferite"
+        ],
+        "printed_vocab": [
+          "ferite",
+          "occasioni",
+          "possibilità",
+          "prospettive"
+        ],
+        "d": 2,
+        "P_symbol": 6,
+        "P_max": 6,
+        "r_max": 3,
+        "N_required_by_r": 4,
+        "checks_theoretical": {
+          "N_ge_d": true,
+          "P_le_Pmax": true,
+          "N_ge_ceil_Pd_r": true,
+          "has_pages": true,
+          "product_slot_nonempty": true
+        },
+        "checks_actual_pages": {
+          "no_duplicate_page_sets": true,
+          "no_internal_duplicates": true,
+          "density_equals_d": true,
+          "no_forms_outside_vocab": true,
+          "max_freq_le_r_max": true,
+          "printed_subset_of_declared": true,
+          "pages_nonempty": true
+        },
+        "checks": {
+          "N_ge_d": true,
+          "P_le_Pmax": true,
+          "N_ge_ceil_Pd_r": true,
+          "has_pages": true,
+          "product_slot_nonempty": true,
+          "no_duplicate_page_sets": true,
+          "no_internal_duplicates": true,
+          "density_equals_d": true,
+          "no_forms_outside_vocab": true,
+          "max_freq_le_r_max": true,
+          "printed_subset_of_declared": true,
+          "pages_nonempty": true,
+          "no_duplicate_vocab_entries": true
+        },
+        "all_necessary_ok": true,
+        "duplicate_page_sets": 0,
+        "internal_duplicates": false,
+        "wrong_density": false,
+        "forms_outside_vocab": [],
+        "undeclared_printed": [],
+        "unused_declared_vocab": [],
+        "freq_per_form": {
+          "ferite": 3,
+          "occasioni": 3,
+          "possibilità": 3,
+          "prospettive": 3
+        },
+        "max_freq": 3,
+        "jaccard_pairs": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "jaccard_mean": 0.26666666666666666,
+        "jaccard_max": 0.3333333333333333,
+        "NOTE": "N=forme distinte; dichiarato!=stampato; pagine vuote e prodotto vuoto non validi; max_freq reale deve rispettare r_max"
+      }
+    },
+    "product_theoretical": 256,
+    "product_nonempty": true,
+    "symbols_nonempty": true,
+    "preflight_pass": true
+  },
+  "product": {
+    "label": "micro_gate_4x4",
+    "ok": true,
+    "product_n": 256,
+    "pass": 256,
+    "fail": 0,
+    "verification_mode": "FULL",
+    "counterexamples": [],
+    "sizes": {
+      "square": 4,
+      "triangle": 4,
+      "rhombus": 4,
+      "circle": 4
+    }
+  },
+  "auto_new_per_symbol": {
+    "square": [
+      "ascolti"
+    ],
+    "triangle": [
+      "lentamente"
+    ],
+    "rhombus": [
+      "profonde"
+    ],
+    "circle": [
+      "ferite"
+    ]
+  },
+  "missing_roles": [],
+  "CERTIFIED": false,
+  "touches_current": false,
+  "R00": "PARTIAL",
+  "S01": true,
+  "S02": false,
+  "LOCK": false
+}

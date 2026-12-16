@@ -27,12 +27,23 @@ def summary_from_tags(
         k: {"status": "OBSERVED", "value": v}
         for k, v in sorted(observed.items())
     }
+    from studio.services import lmp_valence as LVAL
+
+    valence = LVAL.valence_for_token(
+        {
+            "form": form,
+            "tags": list(tags or []),
+            "lemmas": list(lemmas or []),
+            "lmp_upos": sorted(upos_set) if upos_set else [],
+        }
+    )
     return {
         "lmp_observed_n": len(observed),
         "lmp_upos": sorted(upos_set) if upos_set else [],
         "lmp_ready": ready,
         "lmp_note": "morph_observed" if ready else "morph_no_upos_unknown_not_pass",
         "lmp_doors_morph": doors,
+        "lmp_valence": valence,
         "form": form,
     }
 

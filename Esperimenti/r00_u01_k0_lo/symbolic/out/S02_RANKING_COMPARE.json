@@ -1,0 +1,140 @@
+{
+  "role": "square",
+  "pool_n": 40,
+  "comparison": {
+    "strategy_a": "alpha_poly",
+    "strategy_b": "paradigm_breadth",
+    "strategy_c": "editorial_filter",
+    "top_a": [
+      "offri",
+      "illudi",
+      "uccidi",
+      "unisci",
+      "abbatti",
+      "nascondi",
+      "raccogli",
+      "favorisci",
+      "garantisci",
+      "lavi",
+      "cacci",
+      "lasci",
+      "mandi",
+      "mangi",
+      "neghi"
+    ],
+    "top_b": [
+      "lasci",
+      "mandi",
+      "offri",
+      "racconti",
+      "saluti",
+      "paghi",
+      "garantisci",
+      "occupi",
+      "uccidi",
+      "raccogli",
+      "neghi",
+      "nascondi",
+      "lanci",
+      "unisci",
+      "mangi"
+    ],
+    "top_c": [
+      "offri",
+      "garantisci",
+      "uccidi",
+      "raccogli",
+      "nascondi",
+      "unisci",
+      "illudi",
+      "abbatti",
+      "favorisci",
+      "lasci",
+      "mandi",
+      "racconti",
+      "saluti",
+      "paghi",
+      "occupi"
+    ],
+    "overlap_ab": 10,
+    "overlap_bc": 12,
+    "only_b": [
+      "racconti",
+      "saluti",
+      "paghi",
+      "occupi",
+      "lanci"
+    ],
+    "weak_sample": [
+      "lanci",
+      "unisci",
+      "mangi"
+    ],
+    "doc": {
+      "alpha_poly": "unusual,polysemy,len,alpha",
+      "paradigm_breadth": "lemma_forms_n Morph-it (NON frequenza corpus)",
+      "editorial_filter": "penalita' forme corte/polisemiche/tag nominali su ruoli verbali",
+      "wordfreq": "STUDIED Apache-2.0 + data CC BY-SA; non installato in runtime",
+      "colfis": "LICENSE_GAP",
+      "parole_simple_clips": "CC BY-SA 4.0 STUDIED; non acquisito (beneficio vs costo)"
+    },
+    "note": "paradigm_breadth != frequenza corpus; valutazione editoriale assistita != certificazione umana"
+  },
+  "positive_samples": [
+    "lasci",
+    "mandi",
+    "offri",
+    "racconti",
+    "saluti"
+  ],
+  "negative_or_weak": [
+    "lanci",
+    "unisci",
+    "mangi"
+  ],
+  "only_paradigm_not_alpha": [
+    "racconti",
+    "saluti",
+    "paghi",
+    "occupi",
+    "lanci"
+  ],
+  "doc": {
+    "alpha_poly": "unusual,polysemy,len,alpha",
+    "paradigm_breadth": "lemma_forms_n Morph-it (NON frequenza corpus)",
+    "editorial_filter": "penalita' forme corte/polisemiche/tag nominali su ruoli verbali",
+    "wordfreq": "STUDIED Apache-2.0 + data CC BY-SA; non installato in runtime",
+    "colfis": "LICENSE_GAP",
+    "parole_simple_clips": "CC BY-SA 4.0 STUDIED; non acquisito (beneficio vs costo)"
+  },
+  "external_sources_studied": {
+    "wordfreq": {
+      "code_license": "Apache-2.0",
+      "data": "mixed CC BY-SA / attributions NOTICE.md",
+      "installed": false,
+      "decision": "STUDIED_NOT_INSTALLED — dipendenza + bundling dati"
+    },
+    "crepaldi_2015_subtlex_it": {
+      "url": "https://norare.clld.org/contributions/Crepaldi-2015-Frequency",
+      "license": "OSF Other / attribution required",
+      "decision": "STUDIED_NOT_ACQUIRED questo ciclo"
+    },
+    "parole_simple_clips": {
+      "license": "CC BY-SA 4.0 (CLARIN)",
+      "size_note": "~20MB non e' motivo di esclusione",
+      "decision": "STUDIED; acquisizione differita a mandato dedicato (schema+integrazione)"
+    },
+    "colfis": {
+      "decision": "LICENSE_GAP — alternativa se licenza chiarita"
+    },
+    "tpas": {
+      "decision": "LICENSE_UNKNOWN — escluso produzione"
+    }
+  },
+  "limits": [
+    "paradigm_breadth != frequenza corpus",
+    "qualita editoriale assistita != certificazione umana",
+    "scan a-z Morph-it: rappresentativo delle iniziali, non corpus parlato"
+  ],
+  "editorial_certified": false
+}

@@ -1,0 +1,97 @@
+{
+  "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+  "schema_version": "1.0",
+  "schema_name": "V.ind.pres.2s + ADV + ADJ.fp + NOUN.fp",
+  "path_label": "A_square_triangle_rhombus_circle",
+  "symbol_path": [
+    "square",
+    "triangle",
+    "rhombus",
+    "circle"
+  ],
+  "linguistic_roles": {
+    "square": {
+      "pos": "VER",
+      "mood": "ind",
+      "tense": "pres",
+      "person": "2",
+      "number": "s",
+      "forbid_clitics": true,
+      "label": "V.ind.pres.2s"
+    },
+    "triangle": {
+      "pos": "ADV",
+      "label": "ADV"
+    },
+    "rhombus": {
+      "pos": "ADJ",
+      "degree": "pos",
+      "gender": "f",
+      "number": "p",
+      "label": "ADJ.pos.f.p"
+    },
+    "circle": {
+      "pos": "NOUN-F",
+      "number": "p",
+      "label": "NOUN-F.p"
+    }
+  },
+  "locks": {
+    "square": {
+      "role": "V",
+      "require_tag_substr": [
+        "VER:ind+pres+2+s"
+      ]
+    },
+    "triangle": {
+      "role": "ADV",
+      "require_tag_substr": [
+        "ADV"
+      ]
+    },
+    "rhombus": {
+      "role": "ADJ",
+      "require_tag_substr": [
+        "ADJ:pos+f+p"
+      ]
+    },
+    "circle": {
+      "role": "NOUN",
+      "require_tag_substr": [
+        "NOUN-F:p"
+      ]
+    }
+  },
+  "lexica": {
+    "square": [
+      "meriti",
+      "desideri",
+      "cerchi"
+    ],
+    "triangle": [
+      "davvero",
+      "ancora",
+      "sempre"
+    ],
+    "rhombus": [
+      "nuove",
+      "diverse",
+      "migliori"
+    ],
+    "circle": [
+      "occasioni",
+      "possibilità",
+      "prospettive"
+    ]
+  },
+  "valence_frame": {
+    "slot": "square",
+    "kind": "OD_FRAME",
+    "rule_module": "valence_rules"
+  },
+  "evidence_provenance": "Morph-it 0.4.8; regole OD S01",
+  "limits": [
+    "qualita editoriale UNKNOWN",
+    "copertura valenza parziale"
+  ]
+}

@@ -1,0 +1,4 @@
+# Ambiente isolato del probe. Non installare nel runtime di Tracegen.
+# torch va dalla ruota CPU, non da quella CUDA:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+stanza==1.15.1

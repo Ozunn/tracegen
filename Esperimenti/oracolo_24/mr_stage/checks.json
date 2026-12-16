@@ -1,0 +1,22 @@
+{
+  "mandate": "ventiquattro_porte_2026-12-15",
+  "status": "PARTIAL",
+  "approved": false,
+  "certified": false,
+  "current": false,
+  "lock": false,
+  "ready_doors": 0,
+  "pages": 100,
+  "diagnostic": true,
+  "environment": "Windows, Python 3.11, PySide6, ReportLab 4.4.9",
+  "checks": [
+    {"id": "G0", "status": "PARTIAL", "note": "I modi vecchi non si aprono dalla schermata principale. Il codice condiviso resta."},
+    {"id": "G1", "status": "PARTIAL", "note": "Il renderer è collegato. I font non hanno l'impronta dichiarata. Niente identità di pixel."},
+    {"id": "G2", "status": "PARTIAL", "note": "Le sette finestre mostrano lo stato. I semi non sono frasi approvate."},
+    {"id": "G3", "status": "PARTIAL", "note": "Porta A: 15 verbi equivalenti, 3375 frasi non stampate, 23625 coppie di verbo, nessuna scelta congelata."},
+    {"id": "MIX", "status": "PARTIAL", "note": "Goal chiuso su richiesta. Mescolamento 2/3 tenuto. 275/432 non adottato. Incroci ammessi 0. Nomi 104, sconosciuti 8. Non è il libro."},
+    {"id": "G4", "status": "PARTIAL", "note": "Ondata della porta A non ammessa. Richiesta: non altri verbi uguali."},
+    {"id": "G5", "status": "PARTIAL", "note": "PDF di 100 pagine diagnostico, uguale a Libro. Non è il libro."},
+    {"id": "G6", "status": "PARTIAL", "note": "Test locali eseguiti. Replay completo senza il progetto: no. Subagenti separati: no."}
+  ]
+}

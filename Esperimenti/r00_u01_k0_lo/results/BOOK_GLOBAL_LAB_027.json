@@ -1,0 +1,535 @@
+{
+  "lab": "book_global_lab_027",
+  "inputs": {
+    "lexicon": "expansion/lex_expand_025.json",
+    "rules": "closed_expand_025",
+    "profile": "P3_STUDY",
+    "min_len": 3,
+    "H": 7
+  },
+  "labels": [
+    "BLOCK_M4",
+    "PAGE_LOCAL_PROPERTY",
+    "BOOK_M4_WITHIN_H",
+    "BOOK_M4_GLOBAL",
+    "COVERAGE",
+    "EDITORIAL_STATUS"
+  ],
+  "positive_blocks": [
+    {
+      "block": [
+        "ascolta",
+        "ancora",
+        "dentro",
+        "forse",
+        "piano",
+        "sempre"
+      ],
+      "BLOCK_M4": true,
+      "label": "BLOCK_M4"
+    },
+    {
+      "block": [
+        "ascolta",
+        "ancora",
+        "dentro",
+        "forse",
+        "lento",
+        "oggi",
+        "sempre"
+      ],
+      "BLOCK_M4": true,
+      "label": "BLOCK_M4"
+    }
+  ],
+  "negative_books_026": {
+    "feasible_026_book100.json": {
+      "BOOK_M4_GLOBAL": "BOOK_M4_FALSE",
+      "P3_BOOK_M4_TRUE": false,
+      "gpt_cex": [
+        "gpt_ascolta_ascolta",
+        "gpt_seven_adv"
+      ]
+    },
+    "feasible_026_book200.json": {
+      "BOOK_M4_GLOBAL": "BOOK_M4_FALSE",
+      "P3_BOOK_M4_TRUE": false,
+      "gpt_cex": [
+        "gpt_ascolta_ascolta",
+        "gpt_seven_adv"
+      ]
+    }
+  },
+  "historical": {
+    "k0_s08.json": {
+      "metrics": {
+        "n_pages": 3,
+        "n_occ": 3,
+        "distinct_forms": 3,
+        "form_counts": {
+          "dentro": 1,
+          "nasce": 1,
+          "quiete": 1
+        },
+        "copies_excess_first": 0,
+        "excess_ratio": 0.0,
+        "density_mean": 1.0,
+        "PAGE_LOCAL_PROPERTY": {
+          "distinct_page_multisets": 3,
+          "all_pages_distinct": true
+        },
+        "roles": {
+          "n": 3,
+          "count_IMP": 0,
+          "count_ADV": 1,
+          "count_other": 2,
+          "distinct_forms": [
+            "dentro",
+            "nasce",
+            "quiete"
+          ],
+          "distinct_IMP": [],
+          "distinct_ADV": [
+            "dentro"
+          ],
+          "distinct_n": 3
+        }
+      },
+      "n_pages": 3
+    }
+  },
+  "synthesis_small": {
+    "result": "SAT",
+    "m": {
+      "ascolta": 1,
+      "ancora": 1,
+      "dentro": 1,
+      "forse": 1,
+      "piano": 1
+    },
+    "rounds": 8,
+    "cuts": [
+      {
+        "type": "OR_STRICT_LT",
+        "b": {
+          "ascolta": 2
+        },
+        "literals": [
+          "m[ascolta] < 2"
+        ]
+      },
+      {
+        "type": "OR_STRICT_LT",
+        "b": {
+          "ancora": 1,
+          "dentro": 1,
+          "forse": 1,
+          "piano": 1,
+          "sempre": 1,
+          "ora": 1,
+          "qui": 1
+        },
+        "literals": [
+          "m[ancora] < 1",
+          "m[dentro] < 1",
+          "m[forse] < 1",
+          "m[piano] < 1",
+          "m[sempre] < 1",
+          "m[ora] < 1",
+          "m[qui] < 1"
+        ]
+      },
+      {
+        "type": "OR_STRICT_LT",
+        "b": {
+          "ancora": 3,
+          "dentro": 2
+        },
+        "literals": [
+          "m[ancora] < 3",
+          "m[dentro] < 2"
+        ]
+      },
+      {
+        "type": "OR_STRICT_LT",
+        "b": {
+          "ancora": 2,
+          "dentro": 2,
+          "ascolta": 1
+        },
+        "literals": [
+          "m[ancora] < 2",
+          "m[dentro] < 2",
+          "m[ascolta] < 1"
+        ]
+      },
+      {
+        "type": "OR_STRICT_LT",
+        "b": {
+          "ancora": 2,
+          "dentro": 2,
+          "forse": 1
+        },
+        "literals": [
+          "m[ancora] < 2",
+          "m[dentro] < 2",
+          "m[forse] < 1"
+        ]
+      },
+      {
+        "type": "OR_STRICT_LT",
+        "b": {
+          "ancora": 2,
+          "dentro": 1,
+          "ascolta": 1,
+          "forse": 1
+        },
+        "literals": [
+          "m[ancora] < 2",
+          "m[dentro] < 1",
+          "m[ascolta] < 1",
+          "m[forse] < 1"
+        ]
+      },
+      {
+        "type": "OR_STRICT_LT",
+        "b": {
+          "ancora": 2,
+          "dentro": 1,
+          "forse": 1,
+          "piano": 1
+        },
+        "literals": [
+          "m[ancora] < 2",
+          "m[dentro] < 1",
+          "m[forse] < 1",
+          "m[piano] < 1"
+        ]
+      }
+    ],
+    "log": [
+      {
+        "round": 0,
+        "m": {
+          "ascolta": 2,
+          "ancora": 1,
+          "dentro": 1
+        },
+        "verify": "BOOK_M4_FALSE",
+        "prefer": "two_imp_bad",
+        "cex": {
+          "forms": [
+            "ascolta",
+            "ascolta"
+          ],
+          "b": {
+            "ascolta": 2
+          },
+          "reason": "two_IMP"
+        },
+        "cut_added": {
+          "type": "OR_STRICT_LT",
+          "b": {
+            "ascolta": 2
+          },
+          "literals": [
+            "m[ascolta] < 2"
+          ]
+        }
+      },
+      {
+        "round": 1,
+        "m": {
+          "ancora": 1,
+          "dentro": 1,
+          "forse": 1,
+          "piano": 1,
+          "sempre": 1,
+          "ora": 1,
+          "qui": 1
+        },
+        "verify": "BOOK_M4_FALSE",
+        "prefer": "adv_heavy_bad",
+        "cex": {
+          "forms": [
+            "ancora",
+            "dentro",
+            "forse",
+            "piano",
+            "sempre",
+            "ora",
+            "qui"
+          ],
+          "b": {
+            "ancora": 1,
+            "dentro": 1,
+            "forse": 1,
+            "piano": 1,
+            "sempre": 1,
+            "ora": 1,
+            "qui": 1
+          },
+          "reason": "seven_ADV"
+        },
+        "cut_added": {
+          "type": "OR_STRICT_LT",
+          "b": {
+            "ancora": 1,
+            "dentro": 1,
+            "forse": 1,
+            "piano": 1,
+            "sempre": 1,
+            "ora": 1,
+            "qui": 1
+          },
+          "literals": [
+            "m[ancora] < 1",
+            "m[dentro] < 1",
+            "m[forse] < 1",
+            "m[piano] < 1",
+            "m[sempre] < 1",
+            "m[ora] < 1",
+            "m[qui] < 1"
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "m": {
+          "ancora": 3,
+          "dentro": 2
+        },
+        "verify": "BOOK_M4_FALSE",
+        "prefer": "balanced",
+        "cex": {
+          "forms": [
+            "ancora",
+            "ancora",
+            "ancora",
+            "dentro",
+            "dentro"
+          ],
+          "b": {
+            "ancora": 3,
+            "dentro": 2
+          },
+          "reason": "exhausted_without_closure"
+        },
+        "cut_added": {
+          "type": "OR_STRICT_LT",
+          "b": {
+            "ancora": 3,
+            "dentro": 2
+          },
+          "literals": [
+            "m[ancora] < 3",
+            "m[dentro] < 2"
+          ]
+        }
+      },
+      {
+        "round": 3,
+        "m": {
+          "ascolta": 1,
+          "ancora": 2,
+          "dentro": 2
+        },
+        "verify": "BOOK_M4_FALSE",
+        "prefer": "balanced",
+        "cex": {
+          "forms": [
+            "ancora",
+            "ancora",
+            "dentro",
+            "ascolta",
+            "dentro"
+          ],
+          "b": {
+            "ancora": 2,
+            "dentro": 2,
+            "ascolta": 1
+          },
+          "reason": "exhausted_without_closure"
+        },
+        "cut_added": {
+          "type": "OR_STRICT_LT",
+          "b": {
+            "ancora": 2,
+            "dentro": 2,
+            "ascolta": 1
+          },
+          "literals": [
+            "m[ancora] < 2",
+            "m[dentro] < 2",
+            "m[ascolta] < 1"
+          ]
+        }
+      },
+      {
+        "round": 4,
+        "m": {
+          "ancora": 2,
+          "dentro": 2,
+          "forse": 1
+        },
+        "verify": "BOOK_M4_FALSE",
+        "prefer": "balanced",
+        "cex": {
+          "forms": [
+            "ancora",
+            "ancora",
+            "dentro",
+            "dentro",
+            "forse"
+          ],
+          "b": {
+            "ancora": 2,
+            "dentro": 2,
+            "forse": 1
+          },
+          "reason": "exhausted_without_closure"
+        },
+        "cut_added": {
+          "type": "OR_STRICT_LT",
+          "b": {
+            "ancora": 2,
+            "dentro": 2,
+            "forse": 1
+          },
+          "literals": [
+            "m[ancora] < 2",
+            "m[dentro] < 2",
+            "m[forse] < 1"
+          ]
+        }
+      },
+      {
+        "round": 5,
+        "m": {
+          "ascolta": 1,
+          "ancora": 2,
+          "dentro": 1,
+          "forse": 1
+        },
+        "verify": "BOOK_M4_FALSE",
+        "prefer": "balanced",
+        "cex": {
+          "forms": [
+            "ancora",
+            "ancora",
+            "dentro",
+            "ascolta",
+            "forse"
+          ],
+          "b": {
+            "ancora": 2,
+            "dentro": 1,
+            "ascolta": 1,
+            "forse": 1
+          },
+          "reason": "exhausted_without_closure"
+        },
+        "cut_added": {
+          "type": "OR_STRICT_LT",
+          "b": {
+            "ancora": 2,
+            "dentro": 1,
+            "ascolta": 1,
+            "forse": 1
+          },
+          "literals": [
+            "m[ancora] < 2",
+            "m[dentro] < 1",
+            "m[ascolta] < 1",
+            "m[forse] < 1"
+          ]
+        }
+      },
+      {
+        "round": 6,
+        "m": {
+          "ancora": 2,
+          "dentro": 1,
+          "forse": 1,
+          "piano": 1
+        },
+        "verify": "BOOK_M4_FALSE",
+        "prefer": "balanced",
+        "cex": {
+          "forms": [
+            "ancora",
+            "ancora",
+            "dentro",
+            "forse",
+            "piano"
+          ],
+          "b": {
+            "ancora": 2,
+            "dentro": 1,
+            "forse": 1,
+            "piano": 1
+          },
+          "reason": "exhausted_without_closure"
+        },
+        "cut_added": {
+          "type": "OR_STRICT_LT",
+          "b": {
+            "ancora": 2,
+            "dentro": 1,
+            "forse": 1,
+            "piano": 1
+          },
+          "literals": [
+            "m[ancora] < 2",
+            "m[dentro] < 1",
+            "m[forse] < 1",
+            "m[piano] < 1"
+          ]
+        }
+      },
+      {
+        "round": 7,
+        "m": {
+          "ascolta": 1,
+          "ancora": 1,
+          "dentro": 1,
+          "forse": 1,
+          "piano": 1
+        },
+        "verify": "BOOK_M4_TRUE_WITHIN_SEARCH",
+        "prefer": "balanced"
+      }
+    ],
+    "recheck": "BOOK_M4_TRUE_WITHIN_SEARCH",
+    "elapsed_s": 0.0089
+  },
+  "distance": {
+    "max_certified_N": 5,
+    "block_sat_max_N": 7,
+    "product_gap_pages": "100-200 non raggiunti sotto BOOK_M4_GLOBAL"
+  },
+  "dossier": {
+    "target": "100-200 pagine tascabili dense miste P3",
+    "demonstrated_global_M4": 5,
+    "block_sat_max_N": 7,
+    "books_026_global": "FALSE",
+    "obstacles": [
+      "count_IMP>1 nei bundle 026",
+      "count_ADV>>6 nei bundle 026",
+      "L compilato incompleto (sound subset)",
+      "probe linguistico != G0-G3",
+      "composizione blocchi SAT non preserva M4"
+    ],
+    "authorial_decisions_open": [
+      "Accettare profilo navigazione non-P3 globale (P1/P2/blocchi con barriere)?",
+      "Allentare densita / ripetizioni editoriali?",
+      "Espandere famiglie lessicali oltre IMP/ADV con proprieta LexDB reali?",
+      "Accettare H e min_len diversi?",
+      "Promuovere solo nuclei certificati finche M4 globale manca?"
+    ]
+  },
+  "L_status": "L_SOUND_SUBSET",
+  "EDITORIALLY_APPROVED": false,
+  "LOCK": false,
+  "K0": "CERTIFICATE_PROPOSED"
+}

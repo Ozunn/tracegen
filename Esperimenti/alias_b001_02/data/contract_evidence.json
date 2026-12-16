@@ -1,0 +1,646 @@
+{
+  "schema": "tracegen_annotated_contract_v1",
+  "status": "AI_PROPOSED",
+  "contracts": {
+    "A": {
+      "frame": "NP_V_OBJ",
+      "notes": [
+        "Soggetto singolare; predicato negativo transitivo; oggetto nominale.",
+        "La relativa interna non cambia la funzione dell’oggetto."
+      ],
+      "type": "REFLECTION"
+    },
+    "B": {
+      "frame": "NP_V_OBJ",
+      "notes": [
+        "Capacità è il nucleo dell’oggetto; di giudicare dipende dal nome.",
+        "La negazione non modifica la reggenza transitiva."
+      ],
+      "type": "REFLECTION"
+    },
+    "C": {
+      "frame": "NP_V_OBJ",
+      "notes": [
+        "Ciò che resta da scoprire è un gruppo pronominale con relativa, oggetto.",
+        "Esaurire è usato nel senso figurato di trattare o comprendere interamente."
+      ],
+      "type": "REFLECTION"
+    },
+    "D": {
+      "frame": "NP_V_A_INF",
+      "notes": [
+        "Contribuire regge a + infinito; a è già nel secondo frammento.",
+        "L’esperienza riflettuta è poco naturale: rivedere la porta editorialmente."
+      ],
+      "type": "REFLECTION"
+    },
+    "E": {
+      "frame": "IMP_BEFORE_INF",
+      "notes": [
+        "Il verbo principale è nel primo frammento, imperativo di seconda persona con oggetto.",
+        "Prima di introduce una subordinata temporale implicita; soggetto sottinteso tu; ne ha antecedente nel primo frammento."
+      ],
+      "type": "ADVICE"
+    }
+  },
+  "annotations": [
+    {
+      "text": "La presenza di molte persone",
+      "sha256": "0d73015f6932650497b21f71e029a122e21aee8127b5e2ef70b735e37e002c28",
+      "kind": "NP_SUBJ",
+      "head": "presenza",
+      "reviewer": "GPT-6.2",
+      "status": "AI_ANNOTATED",
+      "complete": true,
+      "number": "Sing",
+      "person": 3
+    },
+    {
+      "text": "Una posizione prestigiosa",
+      "sha256": "da05031f1e6f4b6e0af6cf5bb7579a9cfa14b83a36a6102f9c44ced5e142febe",
+      "kind": "NP_SUBJ",
+      "head": "posizione",
+      "reviewer": "GPT-6.2",
+      "status": "AI_ANNOTATED",
+      "complete": true,
+      "number": "Sing",
+      "person": 3
+    },
+    {
+      "text": "non garantisce",
+      "sha256": "6d6568f382ce67b970ddd127c32ac55446715f35357123f840309f479595d745",
+      "kind": "V_FIN_OBJ",
+      "head": "garantire",
+      "reviewer": "GPT-6.2",
+      "status": "AI_ANNOTATED",
+      "complete": true,
+      "number": "Sing",
+      "person": 3,
+      "requires": "NP_OBJ",
+      "marker": ""
+    },
+    {
+      "text": "un senso di appartenenza.",
+      "sha256": "e61e00e859336740e9d11da669424753404467942c557eb1c2296077e55c7481",
+      "kind": "NP_OBJ",
+      "head": "senso",
+      "reviewer": "GPT-6.2",
+      "status": "AI_ANNOTATED",
+      "complete": true
+    },
+    {
+      "text": "un luogo in cui sentirsi a casa.",
+      "sha256": "96843473aa9de29bd3e5014ef807d0eecf711387b3f2312cc85181f6514edb12",
+      "kind": "NP_OBJ",
+      "head": "luogo",
+      "reviewer": "GPT-6.2",
+      "status": "AI_ANNOTATED",
+      "complete": true
+    },
+    {
+      "text": "La prontezza dell'ingegno",
+      "sha256": "a58d1e146e1f71f0b422fc14b6bd3fd43c4893e635cb2048b095f13118856b87",
+      "kind": "NP_SUBJ",
+      "head": "prontezza",
+      "reviewer": "GPT-6.2",
+      "status": "AI_ANNOTATED",
+      "complete": true,
+      "number": "Sing",
+      "person": 3
+    },
+    {
+      "text": "L'impegno a fare del bene",
+      "sha256": "3b773eeb5171374b9b91a8e417996cd7fc4cd14384b943641f2080160675e8fe",
+      "kind": "NP_SUBJ",
+      "head": "impegno",
+      "reviewer": "GPT-6.2",
+      "status": "AI_ANNOTATED",
+      "complete": true,
+      "number": "Sing",
+      "person": 3
+    },
+    {
+      "text": "non sostituisce",
+      "sha256": "f441ddd81a1dfbc82eeaecd54a7979b8804cb54ceef0223fcf9d24a2177b8306",
+      "kind": "V_FIN_OBJ",
+      "head": "sostituire",
+      "reviewer": "GPT-6.2",
+      "status": "AI_ANNOTATED",
+      "complete": true,
+      "number": "Sing",
+      "person": 3,
+      "requires": "NP_OBJ",
+      "marker": ""
+    },
+    {
+      "text": "la capacità di giudicare.",
+      "sha256": "2b0ee73321ed9ab42b3ca3614b9b05c4b2d34a4b69103b1bba3167220596a407",
+      "kind": "NP_OBJ",
+      "head": "capacità",
+      "reviewer": "GPT-6.2",
+      "status": "AI_ANNOTATED",
+      "complete": true
+    },
+    {
+      "text": "la cura del modo in cui trattiamo gli altri.",
+      "sha256": "b1f3b1c8069521ea8f9977b300417d332a7a51a5ba775f399f1fcffc137a1723",
+      "kind": "NP_OBJ",
+      "head": "cura",
+      "reviewer": "GPT-6.2",
+      "status": "AI_ANNOTATED",
+      "complete": true
+    },
+    {
+      "text": "La sola logica",
+      "sha256": "7c70c93d9ee3927b239254679e4d31d3205bff95fc5f6fc220322392ec6a8aba",
+      "kind": "NP_SUBJ",
+      "head": "logica",
+      "reviewer": "GPT-6.2",
+      "status": "AI_ANNOTATED",
+      "complete": true,
+      "number": "Sing",
+      "person": 3
+    },
+    {
+      "text": "Il mondo conosciuto",
+      "sha256": "c3fa55c8e7159733e4214c83806aca56e7c1faa7981cfa16b715504cbdceab69",
+      "kind": "NP_SUBJ",
+      "head": "mondo",
+      "reviewer": "GPT-6.2",
+      "status": "AI_ANNOTATED",
+      "complete": true,
+      "number": "Sing",
+      "person": 3
+    },
+    {
+      "text": "non esaurisce",
+      "sha256": "4268d8dc68df1f3a19632e08bb2e4876e1451960c5a621a4d7030984cf83e9b6",
+      "kind": "V_FIN_OBJ",
+      "head": "esaurire",
+      "reviewer": "GPT-6.2",
+      "status": "AI_ANNOTATED",
+      "complete": true,
+      "number": "Sing",
+      "person": 3,
+      "requires": "NP_OBJ",
+      "marker": ""
+    },
+    {
+      "text": "la complessità dell'esperienza umana.",
+      "sha256": "c5aab99302666af68f1ebbbfee37a28e3a01ef40239cf0e04536f525b99eaeb3",
+      "kind": "NP_OBJ",
+      "head": "complessità",
+      "reviewer": "GPT-6.2",
+      "status": "AI_ANNOTATED",
+      "complete": true
+    },
+    {
+      "text": "ciò che resta da scoprire.",
+      "sha256": "492d6e962194ea3179f6bd2eafb42bb6d14025fb15056b0bc7723c696074b05b",
+      "kind": "NP_OBJ",
+      "head": "ciò",
+      "reviewer": "GPT-6.2",
+      "status": "AI_ANNOTATED",
+      "complete": true
+    },
+    {
+      "text": "Un confine riconoscibile",
+      "sha256": "11b54e0fc10d4280690da25474ce42400b3a5cb7f1d9d53f23b1dbb3f365ac77",
+      "kind": "NP_SUBJ",
+      "head": "confine",
+      "reviewer": "GPT-6.2",
+      "status": "AI_ANNOTATED",
+      "complete": true,
+      "number": "Sing",
+      "person": 3
+    },
+    {
+      "text": "L'esperienza riflettuta",
+      "sha256": "9247d85a5cf414be86311566a329c1ad596746b843f9211b0c6ebd8bd1132cf2",
+      "kind": "NP_SUBJ",
+      "head": "esperienza",
+      "reviewer": "GPT-6.2",
+      "status": "AI_ANNOTATED",
+      "complete": true,
+      "number": "Sing",
+      "person": 3
+    },
+    {
+      "text": "contribuisce a",
+      "sha256": "9c229a83ddd28922e8ad9dfcf3ef57f354c56d6062aa8791287bcea33391dc11",
+      "kind": "V_FIN_A",
+      "head": "contribuire",
+      "reviewer": "GPT-6.2",
+      "status": "AI_ANNOTATED",
+      "complete": true,
+      "number": "Sing",
+      "person": 3,
+      "requires": "INF_COMPLEMENT",
+      "marker": "a"
+    },
+    {
+      "text": "definire la forma di una cosa.",
+      "sha256": "01a0e3f53b33f2f76ab7d5d0559b6b824c9ec8f476018b502ed106ae59e08942",
+      "kind": "INF_COMPLEMENT",
+      "head": "definire",
+      "reviewer": "GPT-6.2",
+      "status": "AI_ANNOTATED",
+      "complete": true,
+      "verbform": "Inf",
+      "arguments_reviewed": true,
+      "controller": 3
+    },
+    {
+      "text": "costruire una conoscenza più solida.",
+      "sha256": "1cd95ceec19beffc54f4b6f834d4c3cce18670da022c1edd67c46870a25dfede",
+      "kind": "INF_COMPLEMENT",
+      "head": "costruire",
+      "reviewer": "GPT-6.2",
+      "status": "AI_ANNOTATED",
+      "complete": true,
+      "verbform": "Inf",
+      "arguments_reviewed": true,
+      "controller": 3
+    },
+    {
+      "text": "Chiedi prove concrete",
+      "sha256": "b58ee4f58ccaf17ad537cc9c50e5f1557c75003620e52e3fe73120a8c7308bef",
+      "kind": "IMP_COMPLETE",
+      "head": "chiedere",
+      "reviewer": "GPT-6.2",
+      "status": "AI_ANNOTATED",
+      "complete": true,
+      "person": 2,
+      "number": "Sing",
+      "object_present": true
+    },
+    {
+      "text": "Ripeti un'osservazione importante",
+      "sha256": "d87b6f5f7d0c9172a47febe955fd1d4f8364e26b603140ecb1138853423e2972",
+      "kind": "IMP_COMPLETE",
+      "head": "ripetere",
+      "reviewer": "GPT-6.2",
+      "status": "AI_ANNOTATED",
+      "complete": true,
+      "person": 2,
+      "number": "Sing",
+      "object_present": true
+    },
+    {
+      "text": "prima di",
+      "sha256": "d2390b0bebbf95a67778d799f8342abdf24bf4d7ce35c8fe1650b5f944f6e4b6",
+      "kind": "BEFORE_DI",
+      "head": "prima di",
+      "reviewer": "GPT-6.2",
+      "status": "AI_ANNOTATED",
+      "complete": true,
+      "marker": "prima di"
+    },
+    {
+      "text": "affidarti a una teoria.",
+      "sha256": "0f6b4d92b32a0b29715693915da7ef0671aac133e6a7912e6ec6d882ed89f172",
+      "kind": "INF_COMPLEMENT",
+      "head": "affidare",
+      "reviewer": "GPT-6.2",
+      "status": "AI_ANNOTATED",
+      "complete": true,
+      "verbform": "Inf",
+      "arguments_reviewed": true,
+      "controller": 2
+    },
+    {
+      "text": "trarne una conclusione definitiva.",
+      "sha256": "35dec176f612620df8da509e07672d2e984e8038028fbddbc458223a67b992fc",
+      "kind": "INF_COMPLEMENT",
+      "head": "trarre",
+      "reviewer": "GPT-6.2",
+      "status": "AI_ANNOTATED",
+      "complete": true,
+      "verbform": "Inf",
+      "arguments_reviewed": true,
+      "controller": 2
+    }
+  ],
+  "reviews": [
+    {
+      "id": "B001-GPT-0059",
+      "text": "La presenza di molte persone non garantisce un senso di appartenenza.",
+      "text_sha256": "f15f07b9020e80bd86f65a01d8c42fdf03ecb80288ae91d8fdd48fa4200cc3c6",
+      "door": "A",
+      "coordinates": [
+        1,
+        1,
+        1
+      ],
+      "grammar_review": "AI_REVIEWED_OK",
+      "editorial_recommendation": "ACCEPT_PROPOSED",
+      "reason": "Contrasto fra presenza/status e appartenenza; pensiero comprensibile.",
+      "human_approved": false,
+      "production_allowed": false
+    },
+    {
+      "id": "PILOT-A-112",
+      "text": "La presenza di molte persone non garantisce un luogo in cui sentirsi a casa.",
+      "text_sha256": "b14d0bef3ed5184dbe75f142ed6ef018eb14dfbb2de47c07221dcdceb2928a08",
+      "door": "A",
+      "coordinates": [
+        1,
+        1,
+        2
+      ],
+      "grammar_review": "AI_REVIEWED_OK",
+      "editorial_recommendation": "ACCEPT_PROPOSED",
+      "reason": "Contrasto fra presenza/status e appartenenza; pensiero comprensibile.",
+      "human_approved": false,
+      "production_allowed": false
+    },
+    {
+      "id": "PILOT-A-211",
+      "text": "Una posizione prestigiosa non garantisce un senso di appartenenza.",
+      "text_sha256": "e00b2141b23fb8de6012d50c2c28a02bc8058e33bf216adf4130ae0d1ec7dd66",
+      "door": "A",
+      "coordinates": [
+        2,
+        1,
+        1
+      ],
+      "grammar_review": "AI_REVIEWED_OK",
+      "editorial_recommendation": "ACCEPT_PROPOSED",
+      "reason": "Contrasto fra presenza/status e appartenenza; pensiero comprensibile.",
+      "human_approved": false,
+      "production_allowed": false
+    },
+    {
+      "id": "B001-GPT-0281",
+      "text": "Una posizione prestigiosa non garantisce un luogo in cui sentirsi a casa.",
+      "text_sha256": "56cf52efa90d66d6046a3baddb6d2ad1fcb8f0fad617582d294cc3fe249324a4",
+      "door": "A",
+      "coordinates": [
+        2,
+        1,
+        2
+      ],
+      "grammar_review": "AI_REVIEWED_OK",
+      "editorial_recommendation": "ACCEPT_PROPOSED",
+      "reason": "Contrasto fra presenza/status e appartenenza; pensiero comprensibile.",
+      "human_approved": false,
+      "production_allowed": false
+    },
+    {
+      "id": "B001-GPT-0425",
+      "text": "La prontezza dell'ingegno non sostituisce la capacità di giudicare.",
+      "text_sha256": "bd2e083e56be646f0e5453445233934b42bee1b5061dda35ee1b8b6c885df02b",
+      "door": "B",
+      "coordinates": [
+        1,
+        1,
+        1
+      ],
+      "grammar_review": "AI_REVIEWED_OK",
+      "editorial_recommendation": "ACCEPT_PROPOSED",
+      "reason": "Distinzione fra risorse interiori, intenzione e cura concreta.",
+      "human_approved": false,
+      "production_allowed": false
+    },
+    {
+      "id": "PILOT-B-112",
+      "text": "La prontezza dell'ingegno non sostituisce la cura del modo in cui trattiamo gli altri.",
+      "text_sha256": "b2b33b34db4c31b8bcfc661c7a524d4d97ef6e36b90b9e77eddfbdb71727fa4d",
+      "door": "B",
+      "coordinates": [
+        1,
+        1,
+        2
+      ],
+      "grammar_review": "AI_REVIEWED_OK",
+      "editorial_recommendation": "ACCEPT_PROPOSED",
+      "reason": "Distinzione fra risorse interiori, intenzione e cura concreta.",
+      "human_approved": false,
+      "production_allowed": false
+    },
+    {
+      "id": "PILOT-B-211",
+      "text": "L'impegno a fare del bene non sostituisce la capacità di giudicare.",
+      "text_sha256": "a9ff6b78f2955bcee11f7353a9874befa93b9491136f165afba6d430bc79ecf6",
+      "door": "B",
+      "coordinates": [
+        2,
+        1,
+        1
+      ],
+      "grammar_review": "AI_REVIEWED_OK",
+      "editorial_recommendation": "ACCEPT_PROPOSED",
+      "reason": "Distinzione fra risorse interiori, intenzione e cura concreta.",
+      "human_approved": false,
+      "production_allowed": false
+    },
+    {
+      "id": "B001-GPT-0144",
+      "text": "L'impegno a fare del bene non sostituisce la cura del modo in cui trattiamo gli altri.",
+      "text_sha256": "ae9af87445699c5f6f60859099aa742929ae374c5d0a5efebcbaf99f12d5d16b",
+      "door": "B",
+      "coordinates": [
+        2,
+        1,
+        2
+      ],
+      "grammar_review": "AI_REVIEWED_OK",
+      "editorial_recommendation": "ACCEPT_PROPOSED",
+      "reason": "Distinzione fra risorse interiori, intenzione e cura concreta.",
+      "human_approved": false,
+      "production_allowed": false
+    },
+    {
+      "id": "B001-GPT-0154",
+      "text": "La sola logica non esaurisce la complessità dell'esperienza umana.",
+      "text_sha256": "9df5e9d638b751ad5822df2c2a878efb1c0c64e067ada29bd3386b86d3f29ec3",
+      "door": "C",
+      "coordinates": [
+        1,
+        1,
+        1
+      ],
+      "grammar_review": "AI_REVIEWED_OK",
+      "editorial_recommendation": "ACCEPT_PROPOSED",
+      "reason": "Riflessione sui limiti del sapere e della sola logica.",
+      "human_approved": false,
+      "production_allowed": false
+    },
+    {
+      "id": "PILOT-C-112",
+      "text": "La sola logica non esaurisce ciò che resta da scoprire.",
+      "text_sha256": "41790a40ce0f5700c126c86f3e6614dcc6bffcb495145ead968e39b01b847504",
+      "door": "C",
+      "coordinates": [
+        1,
+        1,
+        2
+      ],
+      "grammar_review": "AI_REVIEWED_OK",
+      "editorial_recommendation": "ACCEPT_PROPOSED",
+      "reason": "Riflessione sui limiti del sapere e della sola logica.",
+      "human_approved": false,
+      "production_allowed": false
+    },
+    {
+      "id": "PILOT-C-211",
+      "text": "Il mondo conosciuto non esaurisce la complessità dell'esperienza umana.",
+      "text_sha256": "26c5656670ebd9cec14cfcb67ffe1cfb4b3b15c4044b1fb14575797533341c41",
+      "door": "C",
+      "coordinates": [
+        2,
+        1,
+        1
+      ],
+      "grammar_review": "AI_REVIEWED_OK",
+      "editorial_recommendation": "ACCEPT_PROPOSED",
+      "reason": "Riflessione sui limiti del sapere e della sola logica.",
+      "human_approved": false,
+      "production_allowed": false
+    },
+    {
+      "id": "B001-GPT-0320",
+      "text": "Il mondo conosciuto non esaurisce ciò che resta da scoprire.",
+      "text_sha256": "1cb183724ea2c6eb22eef5e15c1f3ea58fff13c8fcdcf8dfa91d6e7d8ad92272",
+      "door": "C",
+      "coordinates": [
+        2,
+        1,
+        2
+      ],
+      "grammar_review": "AI_REVIEWED_OK",
+      "editorial_recommendation": "ACCEPT_PROPOSED",
+      "reason": "Riflessione sui limiti del sapere e della sola logica.",
+      "human_approved": false,
+      "production_allowed": false
+    },
+    {
+      "id": "B001-GPT-0286",
+      "text": "Un confine riconoscibile contribuisce a definire la forma di una cosa.",
+      "text_sha256": "ff877cdd92d22b8adaa97c45cfd226000061bcc0a32a95a8feee1f4a0804a35c",
+      "door": "D",
+      "coordinates": [
+        1,
+        1,
+        1
+      ],
+      "grammar_review": "AI_REVIEWED_OK",
+      "editorial_recommendation": "REVISE",
+      "reason": "Formulazione astratta, poco incisiva; «esperienza riflettuta» è poco idiomatico. Non approvare la porta in blocco.",
+      "human_approved": false,
+      "production_allowed": false
+    },
+    {
+      "id": "PILOT-D-112",
+      "text": "Un confine riconoscibile contribuisce a costruire una conoscenza più solida.",
+      "text_sha256": "6777ae7c7547383bc21732d8cc2ec41d0d535906c1baed496c6647aaad15e981",
+      "door": "D",
+      "coordinates": [
+        1,
+        1,
+        2
+      ],
+      "grammar_review": "AI_REVIEWED_OK",
+      "editorial_recommendation": "REVISE",
+      "reason": "Formulazione astratta, poco incisiva; «esperienza riflettuta» è poco idiomatico. Non approvare la porta in blocco.",
+      "human_approved": false,
+      "production_allowed": false
+    },
+    {
+      "id": "PILOT-D-211",
+      "text": "L'esperienza riflettuta contribuisce a definire la forma di una cosa.",
+      "text_sha256": "db8911593464b15a1587f10334788c5e0dc9b5a5bf3767646a254d2fc7f8209c",
+      "door": "D",
+      "coordinates": [
+        2,
+        1,
+        1
+      ],
+      "grammar_review": "AI_REVIEWED_OK",
+      "editorial_recommendation": "REVISE",
+      "reason": "Formulazione astratta, poco incisiva; «esperienza riflettuta» è poco idiomatico. Non approvare la porta in blocco.",
+      "human_approved": false,
+      "production_allowed": false
+    },
+    {
+      "id": "B001-GPT-0305",
+      "text": "L'esperienza riflettuta contribuisce a costruire una conoscenza più solida.",
+      "text_sha256": "3c082b68f0c034e0da2ebacab48002a530da007edd5ac67bb1cdf7d6396e1de8",
+      "door": "D",
+      "coordinates": [
+        2,
+        1,
+        2
+      ],
+      "grammar_review": "AI_REVIEWED_OK",
+      "editorial_recommendation": "REVISE",
+      "reason": "Formulazione astratta, poco incisiva; «esperienza riflettuta» è poco idiomatico. Non approvare la porta in blocco.",
+      "human_approved": false,
+      "production_allowed": false
+    },
+    {
+      "id": "B001-GPT-0292",
+      "text": "Chiedi prove concrete prima di affidarti a una teoria.",
+      "text_sha256": "a315517f367cfadd976fb49ba1de3ebd512c73abd6175e280763685b12366c0a",
+      "door": "E",
+      "coordinates": [
+        1,
+        1,
+        1
+      ],
+      "grammar_review": "AI_REVIEWED_OK",
+      "editorial_recommendation": "ACCEPT_PROPOSED",
+      "reason": "Invito non coercitivo a verificare prima di concludere; antecedente di ne presente.",
+      "human_approved": false,
+      "production_allowed": false
+    },
+    {
+      "id": "PILOT-E-112",
+      "text": "Chiedi prove concrete prima di trarne una conclusione definitiva.",
+      "text_sha256": "a3bf4021cc282c21ab9a27686db6db5854b83937dea6ce885c4b90850d443dc2",
+      "door": "E",
+      "coordinates": [
+        1,
+        1,
+        2
+      ],
+      "grammar_review": "AI_REVIEWED_OK",
+      "editorial_recommendation": "ACCEPT_PROPOSED",
+      "reason": "Invito non coercitivo a verificare prima di concludere; antecedente di ne presente.",
+      "human_approved": false,
+      "production_allowed": false
+    },
+    {
+      "id": "PILOT-E-211",
+      "text": "Ripeti un'osservazione importante prima di affidarti a una teoria.",
+      "text_sha256": "a1d2af4cd7267a974b580b8f31942f148ef98cb16e4037cd8e197491e5883398",
+      "door": "E",
+      "coordinates": [
+        2,
+        1,
+        1
+      ],
+      "grammar_review": "AI_REVIEWED_OK",
+      "editorial_recommendation": "ACCEPT_PROPOSED",
+      "reason": "Invito non coercitivo a verificare prima di concludere; antecedente di ne presente.",
+      "human_approved": false,
+      "production_allowed": false
+    },
+    {
+      "id": "B001-GPT-0317",
+      "text": "Ripeti un'osservazione importante prima di trarne una conclusione definitiva.",
+      "text_sha256": "057e55181ef392a7c43d208b0fd719ee015fac3a6062d7a71b67f9d6a8ad556b",
+      "door": "E",
+      "coordinates": [
+        2,
+        1,
+        2
+      ],
+      "grammar_review": "AI_REVIEWED_OK",
+      "editorial_recommendation": "ACCEPT_PROPOSED",
+      "reason": "Invito non coercitivo a verificare prima di concludere; antecedente di ne presente.",
+      "human_approved": false,
+      "production_allowed": false
+    }
+  ]
+}

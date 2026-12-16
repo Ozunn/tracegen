@@ -1,0 +1,1652 @@
+{
+  "direction": "B_PROFILI_COSTRUZIONI_PENSIERI",
+  "proposals_n": 120,
+  "proposals": [
+    {
+      "seed_form": "tempo",
+      "reading_category": "?",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "tempo",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "memoria",
+      "reading_category": "?",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "memoria",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "cura",
+      "reading_category": "?",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "cura",
+      "reading_category": "N",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "cura",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "cura",
+      "reading_category": "V",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "cura",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "cura",
+      "reading_category": "VERBO_IMPERATIVO",
+      "construction": {
+        "pattern": "IMP + ADV/N",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + qui/ora/piano",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "paura",
+      "reading_category": "?",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "paura",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "fiducia",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "presenza",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "coraggio",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "pace",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "silenzio",
+      "reading_category": "?",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "silenzio",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "silenzio",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "ascolto",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": true,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "ascolto",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": true,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "cambio",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": true,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "cambio",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": true,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "cambiare",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "aiutare",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "resto",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": true,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "resto",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": true,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "scelgo",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": true,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "accetto",
+      "reading_category": "AGGETTIVO",
+      "construction": {
+        "pattern": "N + A / A + N",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": true,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "accetto",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": true,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "posso",
+      "reading_category": "ALTRO",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": true,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "posso",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": true,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "voglio",
+      "reading_category": "ALTRO",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "voglio",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "osare",
+      "reading_category": "ALTRO",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "osare",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "limite",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "dubbio",
+      "reading_category": "?",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "dubbio",
+      "reading_category": "AGGETTIVO",
+      "construction": {
+        "pattern": "N + A / A + N",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "dubbio",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "vuoto",
+      "reading_category": "AGGETTIVO",
+      "construction": {
+        "pattern": "N + A / A + N",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "vuoto",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "vuoto",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "senso",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "spazio",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "spazio",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "ancora",
+      "reading_category": "?",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": true,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "ancora",
+      "reading_category": "AVVERBIO",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": true,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "ancora",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": true,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "ancora",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": true,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "ancora",
+      "reading_category": "VERBO_IMPERATIVO",
+      "construction": {
+        "pattern": "IMP + ADV/N",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + qui/ora/piano",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": true,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "ora",
+      "reading_category": "?",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "ora",
+      "reading_category": "AVVERBIO",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "ora",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "ora",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "ora",
+      "reading_category": "VERBO_IMPERATIVO",
+      "construction": {
+        "pattern": "IMP + ADV/N",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + qui/ora/piano",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "qui",
+      "reading_category": "?",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "qui",
+      "reading_category": "AVVERBIO",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "lento",
+      "reading_category": "AGGETTIVO",
+      "construction": {
+        "pattern": "N + A / A + N",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "lento",
+      "reading_category": "AVVERBIO",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "lento",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "chiaro",
+      "reading_category": "AGGETTIVO",
+      "construction": {
+        "pattern": "N + A / A + N",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "chiaro",
+      "reading_category": "AVVERBIO",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "oltre",
+      "reading_category": "AVVERBIO",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "oltre",
+      "reading_category": "CHIUSO",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "vivo",
+      "reading_category": "AGGETTIVO",
+      "construction": {
+        "pattern": "N + A / A + N",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "vivo",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "pronto",
+      "reading_category": "AGGETTIVO",
+      "construction": {
+        "pattern": "N + A / A + N",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "lascio",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": true,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "andare",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "passare",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "entrare",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "crescere",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "trovo",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": true,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "vedo",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "sento",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "incertezza",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "relazione",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "consapevolezza",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "accettazione",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "ricordo",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "ricordo",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "chi",
+      "reading_category": "CHIUSO",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "dove",
+      "reading_category": "ALTRO",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "quando",
+      "reading_category": "ALTRO",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "perche",
+      "reading_category": "ALTRO",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "quiete",
+      "reading_category": "?",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "quiete",
+      "reading_category": "AGGETTIVO",
+      "construction": {
+        "pattern": "N + A / A + N",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "quiete",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "respira",
+      "reading_category": "?",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "respira",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "respira",
+      "reading_category": "VERBO_IMPERATIVO",
+      "construction": {
+        "pattern": "IMP + ADV/N",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + qui/ora/piano",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "ascolta",
+      "reading_category": "?",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "ascolta",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "ascolta",
+      "reading_category": "VERBO_IMPERATIVO",
+      "construction": {
+        "pattern": "IMP + ADV/N",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + qui/ora/piano",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "osserva",
+      "reading_category": "?",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "osserva",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "osserva",
+      "reading_category": "VERBO_IMPERATIVO",
+      "construction": {
+        "pattern": "IMP + ADV/N",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + qui/ora/piano",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "dentro",
+      "reading_category": "?",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "dentro",
+      "reading_category": "AVVERBIO",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "dentro",
+      "reading_category": "CHIUSO",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "piano",
+      "reading_category": "?",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "piano",
+      "reading_category": "AGGETTIVO",
+      "construction": {
+        "pattern": "N + A / A + N",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "piano",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "piano",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "sempre",
+      "reading_category": "AVVERBIO",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "forse",
+      "reading_category": "AVVERBIO",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "oggi",
+      "reading_category": "?",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": true,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "oggi",
+      "reading_category": "AVVERBIO",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": true,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "oggi",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": true,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "giudizio",
+      "reading_category": "SOSTANTIVO",
+      "construction": {
+        "pattern": "DET? + N + V?",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "il/la <forma> ...",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "nasce",
+      "reading_category": "?",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "nasce",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "dura",
+      "reading_category": "?",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "dura",
+      "reading_category": "AGGETTIVO",
+      "construction": {
+        "pattern": "N + A / A + N",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "dura",
+      "reading_category": "VERBO",
+      "construction": {
+        "pattern": "V + N/ADV",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + oggetto/avverbio",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "dura",
+      "reading_category": "VERBO_IMPERATIVO",
+      "construction": {
+        "pattern": "IMP + ADV/N",
+        "status": "IPOTESI_LINGUISTICA",
+        "example_slot": "<forma> + qui/ora/piano",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "tutto",
+      "reading_category": "?",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "tutto",
+      "reading_category": "AGGETTIVO",
+      "construction": {
+        "pattern": "N + A / A + N",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    },
+    {
+      "seed_form": "tutto",
+      "reading_category": "CHIUSO",
+      "construction": {
+        "pattern": "OPEN",
+        "status": "IPOTESI_LINGUISTICA",
+        "auto_approved": false
+      },
+      "status": "IPOTESI_LINGUISTICA",
+      "evidence": "EVIDENZA VERIFICATA: lettura Morph-it/LexDB presente",
+      "already_in_catalog": false,
+      "NOTE": "non dichiarare nuova frase valida automaticamente"
+    }
+  ],
+  "gf_evidence": {
+    "file": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_d02_grammatica\\results_c\\GF_GENERATION_BATCH.json",
+    "status": "KNOWN",
+    "sample_keys": [
+      "method",
+      "gf",
+      "pgf",
+      "compile_rc",
+      "pgf_exists",
+      "pgf_sha256",
+      "n_trees",
+      "n_unique_surfaces"
+    ],
+    "NOTE": "evidenza GF D02; non auto-approva formulazioni libro"
+  },
+  "auto_approved_n": 0,
+  "ALL_START_REQUIREMENT": true
+}

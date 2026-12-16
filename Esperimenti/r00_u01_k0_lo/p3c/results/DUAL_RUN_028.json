@@ -1,0 +1,155 @@
+{
+  "run_a_rc": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "run_b_rc": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "run_a": [
+    {
+      "script": "morphit_sqlite_028.py",
+      "rc": 0,
+      "tail": "{\n  \"status\": \"FULL_DICTIONARY_INDEXED\",\n  \"rows\": 505072,\n  \"forms\": 405399,\n  \"lemmas\": 35056,\n  \"sha_ok\": true\n}\n",
+      "err": ""
+    },
+    {
+      "script": "pilot_rebuild_028.py",
+      "rc": 0,
+      "tail": "{\n  \"origin\": \"RECONSTRUCTED_PENDING_ZIP\",\n  \"n\": 390,\n  \"len_hist\": {\n    \"3\": 386,\n    \"4\": 4\n  },\n  \"prefix_states\": 249,\n  \"open\": 248,\n  \"succ_sets\": 23,\n  \"mandatory\": [\n    \"aiutare\",\n    \"cambiare\"\n  ],\n  \"pages_pass\": {\n    \"50\": true,\n    \"100\": true,\n    \"200\": true\n  },\n  \"checks\": {\n    \"50\": 12450,\n    \"100\": 24900,\n    \"200\": 49800\n  },\n  \"density\": 42\n}\n",
+      "err": ""
+    },
+    {
+      "script": "thoughts_corpus_028.py",
+      "rc": 0,
+      "tail": "{\n  \"concepts_n\": 300,\n  \"formulations_n\": 1500,\n  \"hand_curated\": 30,\n  \"approved\": 0,\n  \"editorial_pending\": 300,\n  \"themes\": [\n    \"cambiamento\",\n    \"identita\",\n    \"tempo\",\n    \"memoria\",\n    \"relazioni\",\n    \"accettazione\",\n    \"consapevolezza\",\n    \"liberta\",\n    \"paura\",\n    \"fiducia\",\n    \"fragilita\",\n    \"presenza\",\n    \"coraggio\",\n    \"incertezza\",\n    \"impermanenza\"\n  ],\n  \"EDITORIALLY_APPROVED\": false,\n  \"note\": \"Lotti per supervisione GPT/autore; non approvazione automatica.\"\n}\n",
+      "err": ""
+    },
+    {
+      "script": "policy_engine_028.py",
+      "rc": 0,
+      "tail": "{\n  \"passed\": 5,\n  \"n\": 5,\n  \"formal\": true\n}\n",
+      "err": ""
+    },
+    {
+      "script": "candidates_028.py",
+      "rc": 0,
+      "tail": "{\n  \"candidates_identified\": 710,\n  \"candidates_profiled\": 146,\n  \"candidates_validated\": 0,\n  \"candidates_used_in_book\": 0,\n  \"target_indicative\": \"500-1000 progressive\",\n  \"no_empty_cards\": true,\n  \"EDITORIALLY_APPROVED\": false,\n  \"path\": \"D:\\\\Work PERSONAL\\\\PROGETTI\\\\Alter-Eco\\\\LAVORI\\\\2026\\\\COLLANA - LIBRI DA SCRIVERE\\\\La traccia\\\\Tracegen\\\\Esperimenti\\\\r00_u01_k0_lo\\\\p3c\\\\candidates\\\\CANDIDATES_028.jsonl\"\n}\n",
+      "err": ""
+    },
+    {
+      "script": "matrix_p3c_028.py",
+      "rc": 0,
+      "tail": "{\n  \"L_n\": 473,\n  \"forms_n\": 129,\n  \"transitions_n\": 307,\n  \"parity_ok\": true,\n  \"parity_fail_n\": 0,\n  \"exported_transitions\": true\n}\n",
+      "err": ""
+    },
+    {
+      "script": "cpsat_book_028.py",
+      "rc": 0,
+      "tail": "ocab_n\": 42,\n      \"pages_n\": 50,\n      \"elapsed_s\": 0.1759\n    },\n    {\n      \"n_pages\": 100,\n      \"density_effective\": 40,\n      \"K\": 1,\n      \"status\": \"OPTIMAL\",\n      \"vocab_n\": 42,\n      \"pages_n\": 100,\n      \"elapsed_s\": 0.3191\n    },\n    {\n      \"n_pages\": 100,\n      \"density_effective\": 42,\n      \"K\": 1,\n      \"status\": \"OPTIMAL\",\n      \"vocab_n\": 42,\n      \"pages_n\": 100,\n      \"elapsed_s\": 0.0153\n    },\n    {\n      \"n_pages\": 100,\n      \"density_effective\": 42,\n      \"K\": 2,\n      \"status\": \"OPTIMAL\",\n      \"vocab_n\": 42,\n      \"pages_n\": 100,\n      \"elapsed_s\": 0.0159\n    }\n  ]\n}\n",
+      "err": ""
+    },
+    {
+      "script": "verify_p3c_028.py",
+      "rc": 0,
+      "tail": "{\n  \"p3c_cpsat_100_d40_K1.json\": {\n    \"ok\": false,\n    \"fail\": 98,\n    \"pages\": 100,\n    \"forms\": 42\n  },\n  \"p3c_cpsat_100_d42_K1.json\": {\n    \"ok\": true,\n    \"fail\": 0,\n    \"pages\": 100,\n    \"forms\": 42\n  },\n  \"p3c_cpsat_100_d42_K2.json\": {\n    \"ok\": true,\n    \"fail\": 0,\n    \"pages\": 100,\n    \"forms\": 42\n  }\n}\n",
+      "err": ""
+    },
+    {
+      "script": "alter_tests_028.py",
+      "rc": 0,
+      "tail": "{\n  \"passed\": 10,\n  \"n\": 10\n}\n",
+      "err": ""
+    },
+    {
+      "script": "build_registry_028.py",
+      "rc": 0,
+      "tail": "{\n  \"n\": 19,\n  \"by_state\": {\n    \"DATA_AVAILABLE\": 2,\n    \"HISTORICAL\": 3,\n    \"IMPLEMENTED\": 4,\n    \"MISSING\": 1,\n    \"PROTOTYPE\": 8,\n    \"TESTED_IN_DOMAIN\": 1\n  }\n}\n",
+      "err": ""
+    }
+  ],
+  "run_b": [
+    {
+      "script": "morphit_sqlite_028.py",
+      "rc": 0,
+      "tail": "{\n  \"status\": \"FULL_DICTIONARY_INDEXED\",\n  \"rows\": 505072,\n  \"forms\": 405399,\n  \"lemmas\": 35056,\n  \"sha_ok\": true\n}\n",
+      "err": ""
+    },
+    {
+      "script": "pilot_rebuild_028.py",
+      "rc": 0,
+      "tail": "{\n  \"origin\": \"RECONSTRUCTED_PENDING_ZIP\",\n  \"n\": 390,\n  \"len_hist\": {\n    \"3\": 386,\n    \"4\": 4\n  },\n  \"prefix_states\": 249,\n  \"open\": 248,\n  \"succ_sets\": 23,\n  \"mandatory\": [\n    \"aiutare\",\n    \"cambiare\"\n  ],\n  \"pages_pass\": {\n    \"50\": true,\n    \"100\": true,\n    \"200\": true\n  },\n  \"checks\": {\n    \"50\": 12450,\n    \"100\": 24900,\n    \"200\": 49800\n  },\n  \"density\": 42\n}\n",
+      "err": ""
+    },
+    {
+      "script": "thoughts_corpus_028.py",
+      "rc": 0,
+      "tail": "{\n  \"concepts_n\": 300,\n  \"formulations_n\": 1500,\n  \"hand_curated\": 30,\n  \"approved\": 0,\n  \"editorial_pending\": 300,\n  \"themes\": [\n    \"cambiamento\",\n    \"identita\",\n    \"tempo\",\n    \"memoria\",\n    \"relazioni\",\n    \"accettazione\",\n    \"consapevolezza\",\n    \"liberta\",\n    \"paura\",\n    \"fiducia\",\n    \"fragilita\",\n    \"presenza\",\n    \"coraggio\",\n    \"incertezza\",\n    \"impermanenza\"\n  ],\n  \"EDITORIALLY_APPROVED\": false,\n  \"note\": \"Lotti per supervisione GPT/autore; non approvazione automatica.\"\n}\n",
+      "err": ""
+    },
+    {
+      "script": "policy_engine_028.py",
+      "rc": 0,
+      "tail": "{\n  \"passed\": 5,\n  \"n\": 5,\n  \"formal\": true\n}\n",
+      "err": ""
+    },
+    {
+      "script": "candidates_028.py",
+      "rc": 0,
+      "tail": "{\n  \"candidates_identified\": 710,\n  \"candidates_profiled\": 146,\n  \"candidates_validated\": 0,\n  \"candidates_used_in_book\": 0,\n  \"target_indicative\": \"500-1000 progressive\",\n  \"no_empty_cards\": true,\n  \"EDITORIALLY_APPROVED\": false,\n  \"path\": \"D:\\\\Work PERSONAL\\\\PROGETTI\\\\Alter-Eco\\\\LAVORI\\\\2026\\\\COLLANA - LIBRI DA SCRIVERE\\\\La traccia\\\\Tracegen\\\\Esperimenti\\\\r00_u01_k0_lo\\\\p3c\\\\candidates\\\\CANDIDATES_028.jsonl\"\n}\n",
+      "err": ""
+    },
+    {
+      "script": "matrix_p3c_028.py",
+      "rc": 0,
+      "tail": "{\n  \"L_n\": 473,\n  \"forms_n\": 129,\n  \"transitions_n\": 307,\n  \"parity_ok\": true,\n  \"parity_fail_n\": 0,\n  \"exported_transitions\": true\n}\n",
+      "err": ""
+    },
+    {
+      "script": "cpsat_book_028.py",
+      "rc": 0,
+      "tail": "ocab_n\": 42,\n      \"pages_n\": 50,\n      \"elapsed_s\": 0.1641\n    },\n    {\n      \"n_pages\": 100,\n      \"density_effective\": 40,\n      \"K\": 1,\n      \"status\": \"OPTIMAL\",\n      \"vocab_n\": 42,\n      \"pages_n\": 100,\n      \"elapsed_s\": 0.3225\n    },\n    {\n      \"n_pages\": 100,\n      \"density_effective\": 42,\n      \"K\": 1,\n      \"status\": \"OPTIMAL\",\n      \"vocab_n\": 42,\n      \"pages_n\": 100,\n      \"elapsed_s\": 0.0178\n    },\n    {\n      \"n_pages\": 100,\n      \"density_effective\": 42,\n      \"K\": 2,\n      \"status\": \"OPTIMAL\",\n      \"vocab_n\": 42,\n      \"pages_n\": 100,\n      \"elapsed_s\": 0.0251\n    }\n  ]\n}\n",
+      "err": ""
+    },
+    {
+      "script": "verify_p3c_028.py",
+      "rc": 0,
+      "tail": "{\n  \"p3c_cpsat_100_d40_K1.json\": {\n    \"ok\": false,\n    \"fail\": 98,\n    \"pages\": 100,\n    \"forms\": 42\n  },\n  \"p3c_cpsat_100_d42_K1.json\": {\n    \"ok\": true,\n    \"fail\": 0,\n    \"pages\": 100,\n    \"forms\": 42\n  },\n  \"p3c_cpsat_100_d42_K2.json\": {\n    \"ok\": true,\n    \"fail\": 0,\n    \"pages\": 100,\n    \"forms\": 42\n  }\n}\n",
+      "err": ""
+    },
+    {
+      "script": "alter_tests_028.py",
+      "rc": 0,
+      "tail": "{\n  \"passed\": 10,\n  \"n\": 10\n}\n",
+      "err": ""
+    },
+    {
+      "script": "build_registry_028.py",
+      "rc": 0,
+      "tail": "{\n  \"n\": 19,\n  \"by_state\": {\n    \"DATA_AVAILABLE\": 2,\n    \"HISTORICAL\": 3,\n    \"IMPLEMENTED\": 4,\n    \"MISSING\": 1,\n    \"PROTOTYPE\": 8,\n    \"TESTED_IN_DOMAIN\": 1\n  }\n}\n",
+      "err": ""
+    }
+  ],
+  "stable": {
+    "morph": true,
+    "policy": true,
+    "cpsat": "OPTIMAL"
+  }
+}

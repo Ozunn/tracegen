@@ -1,0 +1,46 @@
+{
+  "U01-S09_hash_correction": {
+    "text_exact": "il cielo dura eterno",
+    "sha256_text": "95c13777fbe7c8ea75f164df87ad7ba73a84d289ac80f6f8e12b6012e33299ae",
+    "previous_file_hash_note": "hash precedente riferiva al capitolo OCR intero; qui hash del testo esatto dell'estratto dichiarato",
+    "extract_used": "il cielo dura",
+    "sha256_extract": "59f761ea51e3ccdfd1dc52a8ea54f9f42418077b330ce4dcd2e6b6162121ea20",
+    "status": "CORRECTED_RECORD"
+  },
+  "primary": {
+    "concept_id": "K0-C01",
+    "source_id": "U01-S06",
+    "source_text": "Ciò che un monaco pensa e considera frequentemente diventa l’inclinazione della propria mente.",
+    "interpretation_id": "K0-I01",
+    "formal_representation": "CHANGE(EVERYTHING)",
+    "natural_language_explanation": "Cio che e' abituale nella mente diventa inclinazione: tutto cambia (nel tempo presente).",
+    "reformulation": "tutto cambia oggi",
+    "preserved": [
+      "trasformazione",
+      "totalita_del_cambiamento"
+    ],
+    "not_preserved": [
+      "frequenza_del_pensiero",
+      "monaco",
+      "mente_esplicita"
+    ],
+    "status": "PARTIAL_INTERPRETATION",
+    "kernel_link": "R_FLEX multiset {tutto,cambia,oggi}",
+    "pipeline_level_claim": "B_KERNEL_PASS candidate; C_SOURCE_PIPELINE_PASS = PARTIAL (perdite semantiche dichiarate)"
+  },
+  "secondary": {
+    "concept_id": "K0-C02",
+    "source_id": "U01-S05",
+    "formal_representation": "NOT(FEAR(INSTANT))",
+    "reformulation_attempt": "NOT_REPRESENTABLE_IN_K0_FLEX",
+    "missing": [
+      "negazione",
+      "paura",
+      "istante",
+      "voce_eterno"
+    ],
+    "status": "NOT_REPRESENTABLE_IN_K0"
+  },
+  "sources_preserved_count": 10,
+  "note": "K0 non risolve tutti e dieci i concetti U01"
+}

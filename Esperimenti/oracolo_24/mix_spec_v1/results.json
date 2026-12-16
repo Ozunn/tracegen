@@ -1,0 +1,44 @@
+{
+  "status": "PASS_FIXTURES_ONLY",
+  "two_doors": {
+    "anchors": 4,
+    "preserved": 4,
+    "moved": 2,
+    "mixed_doors": 2,
+    "paths": 16,
+    "distinct": 16,
+    "old_paths_distinct": 16,
+    "new_texts": 12,
+    "lost_old_texts": 12
+  },
+  "three_doors": {
+    "anchors": 6,
+    "preserved": 6,
+    "moved": 6,
+    "mixed_doors": 3,
+    "paths": 24,
+    "distinct": 24,
+    "old_paths_distinct": 24,
+    "new_texts": 18,
+    "lost_old_texts": 18
+  },
+  "pairwise_counterexample": {
+    "paths": 8,
+    "forbidden": 1,
+    "all_pairs_present": true
+  },
+  "boundary_duplicate": {
+    "unique_fragments": 6,
+    "paths": 2,
+    "texts": 1
+  },
+  "reference": {
+    "pages": 100,
+    "fragment_slots": 6700,
+    "paths": 19000000,
+    "reflection_paths": 15200000,
+    "advice_paths": 3800000,
+    "uniform_door_advice_probability": 0.20833333333333334
+  },
+  "limits": "Synthetic exhaustive fixtures, no LMP, no semantic or Windows GUI evidence."
+}

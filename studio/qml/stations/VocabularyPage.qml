@@ -18,6 +18,8 @@ Item {
     property bool panelOpen: false
     property int mainTab: 0
     property bool syncingPageField: false
+    property bool bootLoaded: false
+    property var cards: ({})
 
     readonly property int currentPage: Math.floor(offset / pageSize) + 1
     readonly property int pageCount: {
@@ -27,7 +29,6 @@ Item {
     }
 
     focus: true
-
     function loadPoolCounters() {
         if (!bridge) return
         try {
@@ -217,7 +218,6 @@ Item {
         anchors.fill: parent
         anchors.margins: 16
         spacing: 10
-
         RowLayout {
             Text {
                 text: "Vocabolario"
@@ -265,7 +265,16 @@ Item {
                 }
             }
         }
-
+        Text {
+            Layout.fillWidth: true
+            wrapMode: Text.WordWrap
+            color: Theme.warn
+            font.pixelSize: 13
+            text: cards.card_absent
+                  ? ("Verbi senza scheda: " + (cards.verbs_without_card || []).join(", ")
+                     + ". Una scheda non verifica il senso.")
+                  : ""
+        }
         TabBar {
             Layout.fillWidth: true
             currentIndex: page.mainTab
@@ -337,9 +346,40 @@ Item {
 
     Connections {
         target: bridge
-        function onDataChanged() { if (page.visible) refresh() }
+        function onDataChanged() {
+            if (isStationCurrent())
+                refresh()
+        }
+        function onStationChanged() {
+            if (isStationCurrent())
+                Qt.callLater(ensureBootLoaded)
+        }
         function onJobFinished(kind) { if (kind === "mix" || kind === "quality") refresh() }
+        function onNavigateTo(i, phraseId) {
+            if (i !== 0)
+                return
+            var pid = phraseId || ""
+            if (pid === "__tab:rastrello" || pid === "__tab:3") {
+                page.mainTab = 3
+                rastrelloPanel.loadFilters()
+            }
+        }
     }
+    readonly property int stationIndex: 0
+
+    function isStationCurrent() {
+        // Usa bridge.station (prefs Python), non parent StackLayout (reparenting Layout).
+        return !!(bridge && bridge.station === page.stationIndex)
+    }
+
+    function ensureBootLoaded() {
+        if (page.bootLoaded || !isStationCurrent())
+            return
+        page.bootLoaded = true
+        refresh()
+        page.forceActiveFocus()
+    }
+
     Component.onCompleted: {
         listPanel.kindBox.currentIndex = 1
         listPanel.blBox.currentIndex = 0
@@ -351,7 +391,8 @@ Item {
                 var prefs = (JSON.parse(bridge.getUiPrefs()).ui_prefs || {}).vocab || {}
                 if (prefs.search) listPanel.search.text = prefs.search
             } catch (e) {}
+            cards = JSON.parse(bridge.pipelineOp("oracle_24_seeds", "{}"))
         }
-        Qt.callLater(function () { refresh(); page.forceActiveFocus() })
+        Qt.callLater(ensureBootLoaded)
     }
 }

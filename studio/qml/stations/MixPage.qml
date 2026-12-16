@@ -9,32 +9,30 @@ Item {
     property var feas: ({})
     property var last: ({})
     property var kdpPresets: []
-    property string kdpPresetId: "kdp_6x9"
+    property string kdpPresetId: "kdp_a5"
     property string kdpHint: ""
     property int engineDensity: 4
+    property bool bootLoaded: false
 
-    // Parole/pagina (obiettivo tipografico) → densita' motore 1..8
-    function densFromWords(w) {
-        var n = Math.round(Number(w) || 200)
-        return Math.max(1, Math.min(8, Math.round(n / 50)))
-    }
-    function wordsFromDens(d) {
-        return Math.max(100, Math.min(400, Math.round(Number(d) || 4) * 50))
-    }
-
-    function mixArgs() {
-        page.engineDensity = densFromWords(wordsSlider.value)
-        return [
-            pagesSlider.value, page.engineDensity,
-            verbSlider.value, advSlider.value, adjSlider.value, nounSlider.value,
-            balSlider.value
-        ]
+    function mixPayload() {
+        page.engineDensity = densSlider.value
+        return JSON.stringify({
+            n_pages: pagesSlider.value,
+            density: densSlider.value,
+            words_per_page: wordsSlider.value,
+            max_occ: maxOccSlider.value,
+            verb_bias: verbSlider.value,
+            adv_bias: advSlider.value,
+            adj_bias: adjSlider.value,
+            noun_bias: nounSlider.value,
+            family_balance: balSlider.value,
+            kdp_preset: page.kdpPresetId
+        })
     }
 
     function pushMixPreview() {
-        // durante il drag: solo RAM, niente save/dataChanged
-        var a = mixArgs()
-        last = JSON.parse(bridge.previewMix(a[0], a[1], a[2], a[3], a[4], a[5], a[6]))
+        // tipografico e motore sono campi separati (contratto 036)
+        last = JSON.parse(bridge.pipelineOp("preview_mix", mixPayload()))
         feas = last.feasibility || {}
         refreshKdpHint()
         commitTimer.restart()
@@ -42,8 +40,7 @@ Item {
 
     function pushMixCommit() {
         commitTimer.stop()
-        var a = mixArgs()
-        last = JSON.parse(bridge.updateMix(a[0], a[1], a[2], a[3], a[4], a[5], a[6]))
+        last = JSON.parse(bridge.pipelineOp("commit_mix", mixPayload()))
         feas = last.feasibility || {}
         refreshKdpHint()
     }
@@ -67,7 +64,9 @@ Item {
                     + " · fuori " + (m.outside || "?") + "\" · gutter "
                     + (m.gutter || "?") + "\" · capacita' tipografica ~"
                     + (b.words_per_page_est || "?") + " parole/pag"
-                    + " · motore forme/pag " + page.engineDensity
+                    + " · obiettivo " + Math.round(wordsSlider.value)
+                    + " · motore forme/simbolo " + page.engineDensity + "/8"
+                    + " · max_occ " + Math.round(maxOccSlider.value)
             } else {
                 kdpHint = b.reason || "preset non valido"
             }
@@ -97,8 +96,10 @@ Item {
     function applyAlternative(alt) {
         if (!alt) return
         if (alt.n_pages !== undefined) pagesSlider.value = alt.n_pages
-        if (alt.density !== undefined) wordsSlider.value = wordsFromDens(alt.density)
+        if (alt.density !== undefined) densSlider.value = alt.density
         if (alt.family_balance !== undefined) balSlider.value = alt.family_balance
+        if (alt.words_per_page !== undefined) wordsSlider.value = alt.words_per_page
+        if (alt.max_occ !== undefined) maxOccSlider.value = alt.max_occ
         pushMix()
     }
 
@@ -106,20 +107,35 @@ Item {
         anchors.fill: parent
         anchors.margins: 16
         spacing: 10
+        MixThoughtShuffle {
+            bridge: page.bridge
+            Layout.fillWidth: true
+        }
+        MixOracleCensus {
+            bridge: page.bridge
+            Layout.fillWidth: true
+        }
+        Text {
+            Layout.fillWidth: true
+            wrapMode: Text.WordWrap
+            color: Theme.warn
+            font.pixelSize: 13
+            text: "Il motore precedente non è in questa pagina. Non stampa il libro."
+        }
         RowLayout {
+            visible: false
+            Layout.maximumHeight: 0
             Text {
-                text: "Composizione"
+                text: "Motore precedente"
                 color: Theme.text
                 font.pixelSize: 22
                 font.family: Theme.serifFont
                 Layout.fillWidth: true
             }
             IconButton {
-                iconName: bridge.busy ? "loader-circle" : "play"
-                tip: bridge.busy ? "Generazione in corso" : "Genera snapshot"
-                primary: true
-                enabled: !bridge.busy && feas.possible !== false
-                onClicked: last = JSON.parse(bridge.buildSnapshot(35))
+                iconName: "play"
+                tip: "Non genera il libro. Nessuna porta è pronta."
+                enabled: false
             }
             IconButton {
                 iconName: "square"
@@ -139,6 +155,8 @@ Item {
             }
         }
         Text {
+            visible: false
+            Layout.maximumHeight: 0
             text: "Durante lo scorrimento l'anteprima e' istantanea; il salvataggio avviene al rilascio. I pesi lessicali sono indipendenti."
             color: Theme.textDim
             wrapMode: Text.WordWrap
@@ -147,6 +165,8 @@ Item {
         }
 
         Rectangle {
+            visible: false
+            Layout.maximumHeight: 0
             Layout.fillWidth: true
             Layout.preferredHeight: 64
             color: Theme.surface
@@ -184,6 +204,8 @@ Item {
         }
 
         RowLayout {
+            visible: false
+            Layout.maximumHeight: 0
             Layout.fillWidth: true
             Layout.fillHeight: true
             spacing: 12
@@ -210,7 +232,21 @@ Item {
                     }
                     CompactMixControl {
                         id: wordsSlider
-                        label: "Parole/pag"; from: 100; to: 400; value: 250; stepSize: 10
+                        label: "Parole/pag"; from: 20; to: 120; value: 60; stepSize: 5
+                        Layout.fillWidth: true
+                        onUserMoved: pushMixPreview()
+                        onUserCommitted: pushMixCommit()
+                    }
+                    CompactMixControl {
+                        id: densSlider
+                        label: "Forme/simbolo"; from: 1; to: 300; value: 4; stepSize: 1
+                        Layout.fillWidth: true
+                        onUserMoved: pushMixPreview()
+                        onUserCommitted: pushMixCommit()
+                    }
+                    CompactMixControl {
+                        id: maxOccSlider
+                        label: "Max occ."; from: 1; to: 5; value: 1; stepSize: 1
                         Layout.fillWidth: true
                         onUserMoved: pushMixPreview()
                         onUserCommitted: pushMixCommit()
@@ -227,8 +263,8 @@ Item {
                         wrapMode: Text.WordWrap
                         color: Theme.textDim
                         font.pixelSize: 11
-                        text: "Parole/pag → forme motore " + page.engineDensity + "/8. "
-                              + "A/B: 0=solo B, 100=solo A (pagine multipli di 4). Dettagli in Impostazioni."
+                        text: "Parole/pag = tipografico. Forme/simbolo = densita' prodotto (target ~300; warn soft >120). "
+                              + "Max occ. = ripetizioni globali. A/B 50 → pagine multiplo di 8 (es. 104 non 100)."
                     }
                     Item { Layout.fillHeight: true }
                 }
@@ -287,6 +323,8 @@ Item {
             }
         }
         FeasibilityPanel {
+            visible: false
+            Layout.maximumHeight: 0
             Layout.fillWidth: true
             Layout.preferredHeight: 160
             feas: page.feas
@@ -303,10 +341,15 @@ Item {
             var m = cur.mix || {}
             if (m.n_pages !== undefined && m.n_pages !== null) pagesSlider.value = m.n_pages
             if (m.density !== undefined && m.density !== null) {
+                densSlider.value = m.density
                 page.engineDensity = m.density
-                // default tipografico sensato; densita' storica 1-2 non deve restare a 100 parole
-                wordsSlider.value = Math.max(200, wordsFromDens(m.density))
             }
+            if (m.words_per_page !== undefined && m.words_per_page !== null)
+                wordsSlider.value = m.words_per_page
+            else
+                wordsSlider.value = 60
+            if (m.max_occ !== undefined && m.max_occ !== null)
+                maxOccSlider.value = m.max_occ
             if (m.verb_bias !== undefined) verbSlider.value = m.verb_bias
             if (m.adv_bias !== undefined) advSlider.value = m.adv_bias
             if (m.adj_bias !== undefined) adjSlider.value = m.adj_bias
@@ -325,8 +368,29 @@ Item {
             pushMix()
         }
         loadPresets()
-        page.engineDensity = densFromWords(wordsSlider.value)
+        page.engineDensity = densSlider.value
         refreshKdpHint()
     }
-    Component.onCompleted: Qt.callLater(hydrate)
+    readonly property int stationIndex: 4
+
+    function isStationCurrent() {
+        return !!(bridge && bridge.station === page.stationIndex)
+    }
+
+    function ensureBootLoaded() {
+        if (page.bootLoaded || !isStationCurrent())
+            return
+        page.bootLoaded = true
+        hydrate()
+    }
+
+    Connections {
+        target: bridge
+        function onStationChanged() {
+            if (isStationCurrent())
+                Qt.callLater(ensureBootLoaded)
+        }
+    }
+
+    Component.onCompleted: Qt.callLater(ensureBootLoaded)
 }

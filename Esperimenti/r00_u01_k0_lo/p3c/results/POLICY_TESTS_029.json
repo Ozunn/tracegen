@@ -1,0 +1,43 @@
+{
+  "blacklist_n": 5,
+  "semantic_restrictions_n": 3,
+  "definitive": false,
+  "tests": [
+    {
+      "test_id": "pt_blocked_lemma",
+      "verdict": "PASS",
+      "got": "REJECT_HARD_EXCLUDE",
+      "expect": "REJECT_HARD_EXCLUDE"
+    },
+    {
+      "test_id": "pt_flexed_bypass",
+      "verdict": "PASS",
+      "got": "REJECT_HARD_EXCLUDE",
+      "expect": "REJECT_HARD_EXCLUDE"
+    },
+    {
+      "test_id": "pt_polysemy_paura",
+      "verdict": "PASS",
+      "got": "ALLOW_CONTEXT_RESTRICTED",
+      "expect": "ALLOW_CONTEXT_RESTRICTED"
+    },
+    {
+      "test_id": "pt_harm_compose",
+      "verdict": "UNKNOWN",
+      "got": "UNKNOWN",
+      "expect": "EDITORIAL_REVIEW",
+      "note": "nessuna prova semantica automatica"
+    },
+    {
+      "test_id": "pt_innocent",
+      "verdict": "PASS",
+      "got": "ALLOW",
+      "expect": "ALLOW"
+    }
+  ],
+  "PASS": 4,
+  "FAIL": 0,
+  "UNKNOWN": 1,
+  "NOT_IMPLEMENTED": 0,
+  "NOTE": "blacklist 5 e restrizioni 3 non sono definitive"
+}

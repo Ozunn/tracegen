@@ -1,0 +1,95 @@
+{
+  "live_verify": {
+    "verdict": "OK",
+    "failures": [],
+    "live": {
+      "M4": true,
+      "M4_status": "M4_TRUE",
+      "B": 3.0,
+      "M0": true,
+      "enum": "M4_TRUE"
+    },
+    "claim": {
+      "M0": true,
+      "M4": true,
+      "M4_status": "M4_TRUE",
+      "B": 3.0,
+      "enum_M4_status": "M4_TRUE",
+      "NO_POST_CLOSURE_MOVES": true
+    }
+  },
+  "tampers": [
+    {
+      "id": "B_999",
+      "rejected": true,
+      "failures": [
+        "B_claim_mismatch"
+      ]
+    },
+    {
+      "id": "M0_False",
+      "rejected": true,
+      "failures": [
+        "M0_claim_mismatch"
+      ]
+    },
+    {
+      "id": "hash_language_bad",
+      "rejected": true,
+      "failures": [
+        "hash_mismatch:language"
+      ]
+    },
+    {
+      "id": "hash_missing",
+      "rejected": true,
+      "failures": [
+        "hash_missing_key:readings"
+      ]
+    },
+    {
+      "id": "profile_P0",
+      "rejected": true,
+      "failures": [
+        "profile_mismatch"
+      ]
+    },
+    {
+      "id": "readings_file_altered",
+      "rejected": true,
+      "failures": [
+        "hash_mismatch:readings"
+      ]
+    },
+    {
+      "id": "unverified_prop",
+      "rejected": true,
+      "failures": [
+        "unverified_property:UNVERIFIED_MAGIC"
+      ]
+    },
+    {
+      "id": "UNKNOWN_as_TRUE_claim",
+      "rejected": true,
+      "failures": [
+        "claim_internal_inconsistent"
+      ]
+    },
+    {
+      "id": "rule_altered",
+      "rejected": true,
+      "failures": [
+        "rule_not_R_FLEX"
+      ]
+    },
+    {
+      "id": "config_different",
+      "rejected": true,
+      "failures": [
+        "config_forms_mismatch"
+      ]
+    }
+  ],
+  "all_tampers_rejected": true,
+  "fail_closed": true
+}

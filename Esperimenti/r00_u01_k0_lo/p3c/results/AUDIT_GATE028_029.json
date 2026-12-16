@@ -1,0 +1,47 @@
+{
+  "thought_records": 300,
+  "thought_texts_distinct": 45,
+  "formulation_records": 1500,
+  "formulation_sequences_distinct": 85,
+  "template_coltivare_n": 270,
+  "top_identical_formulations": [
+    [
+      "posso ancora cambiare ora",
+      330
+    ],
+    [
+      "posso ancora cambiare",
+      47
+    ],
+    [
+      "scelgo di cambiare",
+      47
+    ],
+    [
+      "posso ancora restare",
+      45
+    ],
+    [
+      "scelgo di restare",
+      45
+    ]
+  ],
+  "posso_ancora_cambiare_ora_n": 330,
+  "candidates_n": 710,
+  "candidates_frame_UNKNOWN": 710,
+  "candidates_senses_UNKNOWN": 689,
+  "solver_loads_only_pilot": true,
+  "artificial_vs_editorial": {
+    "artificial": [
+      "THOUGHTS_P3C.jsonl template lots",
+      "VARIANT_EXPANSION",
+      "pilot_rebuild_028"
+    ],
+    "editorial_usable": [
+      "pending_lot_029",
+      "original_pilot FORMULATIONS.csv"
+    ]
+  },
+  "baseline_preserved": true,
+  "NOTE": "300 record != 300 pensieri originali; 1500 record != 1500 formulazioni uniche."
+}

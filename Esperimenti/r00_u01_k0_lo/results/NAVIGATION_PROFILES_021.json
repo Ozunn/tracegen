@@ -1,0 +1,107 @@
+{
+  "profiles": {
+    "P1_RING_FIXED_EXPERIMENTAL": {
+      "rules": "anello, direzione fissa, no rivisita immediata pagina, adiacenza",
+      "unit4_paths": 192,
+      "failed": 0,
+      "B": 4,
+      "preserves": [
+        "certificabilita locale periodica",
+        "B=4 su orizzonte 4"
+      ],
+      "sacrifices": [
+        "liberta P3",
+        "rivisita pagina",
+        "cambio direzione"
+      ],
+      "reader_experience": "piu vincolato, ancora esplorabile",
+      "product_contract": "NON adottato senza decisione autoriale"
+    },
+    "P1_LINEAR_FIXED": {
+      "rules": "lineare, direzione fissa, estremita bloccano",
+      "status": "STUDY",
+      "risk": "giunzioni alle estremita possono creare BAD_H"
+    },
+    "P2_ADJACENT": {
+      "rules": "cambio direzione ammesso; rischio rimbalzo 2 pagine",
+      "status": "STUDY",
+      "risk": "rimbalzo puo saturare famiglia senza IMP"
+    },
+    "P3_FREE": {
+      "rules": "qualsiasi pagina/occorrenza",
+      "small_N4": {
+        "M4": "M4_TRUE",
+        "B": 4
+      },
+      "one_period_N10": {
+        "forms_n": 10,
+        "M4": "M4_FALSE",
+        "B": null,
+        "note": "P3 su 10 forme di una unita; N=10 > capacita frozen N=4"
+      },
+      "status": "obiettivo ricerca; N10 unita M4_FALSE nel frozen 019"
+    }
+  },
+  "necessary_conditions_P3": {
+    "repetition": {
+      "H": 4,
+      "premise_N_ge_H": true,
+      "per_form": {
+        "ancora": {
+          "wH_closes": false,
+          "m_max_necessary": 3
+        },
+        "ascolta": {
+          "wH_closes": false,
+          "m_max_necessary": 3
+        },
+        "cambia": {
+          "wH_closes": false,
+          "m_max_necessary": 3
+        },
+        "dentro": {
+          "wH_closes": false,
+          "m_max_necessary": 3
+        },
+        "oggi": {
+          "wH_closes": false,
+          "m_max_necessary": 3
+        },
+        "ora": {
+          "wH_closes": false,
+          "m_max_necessary": 3
+        },
+        "osserva": {
+          "wH_closes": false,
+          "m_max_necessary": 3
+        },
+        "piano": {
+          "wH_closes": false,
+          "m_max_necessary": 3
+        },
+        "qui": {
+          "wH_closes": false,
+          "m_max_necessary": 3
+        },
+        "respira": {
+          "wH_closes": false,
+          "m_max_necessary": 3
+        }
+      },
+      "if_all_forms_nonself_closing": {
+        "N_max": 30,
+        "applies": true
+      }
+    },
+    "same_page_revisit": {
+      "H": 4,
+      "page_family": "A",
+      "sequences": 24,
+      "bad_within_page": 24,
+      "page_isolated_valid_for_H": false,
+      "necessary_not_sufficient": true
+    },
+    "adverse_family": "se F non chiude entro H, m(F)<H necessario in P3"
+  },
+  "p1_does_not_imply_p3": true
+}

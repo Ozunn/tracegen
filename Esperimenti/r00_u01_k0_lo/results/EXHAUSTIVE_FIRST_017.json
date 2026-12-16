@@ -1,0 +1,56 @@
+{
+  "FIRST": [
+    "cambia",
+    "dentro",
+    "dura",
+    "nasce",
+    "oggi",
+    "quiete",
+    "tutto"
+  ],
+  "L_closed_n": 24,
+  "by_n": {
+    "3": {
+      "n_configs": 84,
+      "expected_n": null,
+      "sat": 4,
+      "sat_forms": [
+        [
+          "cambia",
+          "oggi",
+          "tutto"
+        ],
+        [
+          "dentro",
+          "nasce",
+          "quiete"
+        ],
+        [
+          "dura",
+          "oggi",
+          "tutto"
+        ],
+        [
+          "nasce",
+          "oggi",
+          "tutto"
+        ]
+      ]
+    },
+    "4": {
+      "n_configs": 210,
+      "expected_n": null,
+      "sat": 0,
+      "sat_forms": []
+    },
+    "5": {
+      "n_configs": 462,
+      "expected_n": null,
+      "sat": 0,
+      "sat_forms": []
+    }
+  },
+  "total_configs": 756,
+  "historical_note": "GPT su K0.3 con FIRST=8: 120/330/792 e 5 SAT. Dopo correzioni K0.4 i SAT possono cambiare (regressioni legittime).",
+  "theorem_link": "docs/DISJOINT_FAMILIES_THEOREM.md"
+}

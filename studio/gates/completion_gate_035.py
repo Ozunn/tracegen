@@ -71,10 +71,31 @@ def _families(pages: list[dict]) -> set[str]:
 
 
 def _bootstrap(data: Path) -> None:
+    """Fixture gate: dopo G3/REV.A auto_draft puo' lasciare alias vuoti.
+
+    Contratto vigente: niente cancellazione-filler. Per dimostrare invarianti Mix
+    si usa IDENTITY_RETAINED_WITH_REASON sul testo originale (fixture di test,
+    non APPROVED_AUTHOR).
+    """
     save_project(empty_project())
     PL.import_paths([str(ROOT / "studio" / "data" / "sample_phrases.txt")])
     AS.auto_draft_missing(80)
-    SP.rebuild_tokens(only_approved=False)
+    proj = load_project()
+    for p in proj.get("phrases") or []:
+        pid = p.get("id")
+        if not pid:
+            continue
+        a = dict((proj.get("aliases") or {}).get(pid) or {})
+        if not str(a.get("alias") or "").strip():
+            a["alias"] = str(p.get("text") or "").strip()
+            a["status"] = "DA_REVISIONARE"
+            a["identity_status"] = "IDENTITY_RETAINED_WITH_REASON"
+            a["identity_reason"] = "gate035_fixture_source_equals_alias"
+            a["not_certified"] = True
+            a["author"] = "gate035_fixture"
+            proj.setdefault("aliases", {})[pid] = a
+    save_project(proj)
+    SP.rebuild_tokens(only_approved=False, experimental_drafts=True)
 
 
 def _build(n_pages: int, density: int, balance: int, seed: int = SEED) -> dict[str, Any]:
@@ -92,7 +113,9 @@ def run_checks() -> dict[str, Any]:
             _bootstrap(td)
             tokens = list(load_project().get("tokens") or [])
 
-            r = _build(8, 2, 50)
+            # Mono-famiglia: unicita' lessicale globale (contratto 036) richiede pool
+            # sufficiente; balance 50 su sample piccolo collide tra A/B (FIXTURE).
+            r = _build(8, 2, 100)
             pages = _pages(r.get("snapshot_id"))
             aud = audit_pages(pages, density=2) if pages else {"ok": False, "within_page_issues": []}
             rep = aud.get("within_page_issues") or []
@@ -100,8 +123,9 @@ def run_checks() -> dict[str, Any]:
                 checks,
                 "A",
                 r.get("ok") and aud.get("ok") and not rep,
-                "8p d2: nessuna ripetizione intra-pagina (es. scoprirai x2)",
+                "8p d2 balance100: nessuna ripetizione intra-pagina",
                 reps=len(rep),
+                ok_build=bool(r.get("ok")),
             )
 
             r = _build(16, 2, 50)
@@ -234,24 +258,28 @@ def run_checks() -> dict[str, Any]:
             mix = load_project().get("mix") or {}
             feas = MX.preview_feasibility()
             r = MX.build_snapshot(SEED)
-            density_block_ok = (
-                int(mix.get("density") or 0) == 5
-                and not r.get("ok")
-                and feas.get("possible") is False
-                and int(feas.get("density_requested") or 0) == 5
+            # REV.A CONTRATTO_SUPERATO: non esiste piu' DENSITY_MAX=4/8.
+            # Garante: densita' richiesta resta 5 (no clamp silenzioso);
+            # BLOCKED solo se patrimonio/vincoli reali, oppure build ok se fattibile.
+            stored = int(mix.get("density") or 0)
+            dens_req = int(feas.get("density_requested") or feas.get("density") or 0)
+            no_clamp = stored == 5 and dens_req == 5
+            honest = (not r.get("ok") and feas.get("possible") is False) or (
+                bool(r.get("ok")) and feas.get("possible") is True
             )
             _chk(
                 checks,
                 "G",
-                density_block_ok,
-                "density 5: BLOCKED esplicito, no clamp silenzioso a 4",
+                no_clamp and honest,
+                "density 5: no clamp silenzioso; BLOCKED solo per vincoli reali o build ok",
                 stored_density=mix.get("density"),
                 feas_possible=feas.get("possible"),
                 feas_reason=feas.get("reason"),
                 build_ok=bool(r.get("ok")),
+                contract="036_REVA_no_DENSITY_MAX",
             )
 
-            _build(8, 2, 50)
+            _build(8, 2, 100)
             fake = {
                 "page_id": "pg_INVENTED",
                 "family_id": "FAKE_FAMILY",
@@ -293,7 +321,7 @@ def run_checks() -> dict[str, Any]:
                 got=j.get("reason"),
             )
 
-            r = _build(8, 2, 50)
+            r = _build(8, 2, 100)
             pages = _pages(r.get("snapshot_id"))
             aud = audit_pages(pages, density=2) if pages else {}
             _chk(
@@ -348,8 +376,8 @@ def run_checks() -> dict[str, Any]:
             _chk(
                 checks,
                 "INV_DENSITY_BLOCK",
-                density_block_ok,
-                "density 5: BLOCKED onesto (pool o regola), no clamp silenzioso",
+                no_clamp and honest,
+                "density 5: no clamp silenzioso (REV.A); BLOCKED solo per vincoli reali",
             )
 
             _chk(

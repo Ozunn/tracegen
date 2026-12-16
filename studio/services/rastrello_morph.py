@@ -138,13 +138,28 @@ def forms_evaluative(*, limit: int = 15000) -> list[str]:
     return out[:limit]
 
 
+def _ok_trunc_extension(short: str, longer: str) -> bool:
+    """Estensione ammissibile: solo vocali, o +no/+ne (futuro mangeran→mangeranno)."""
+    if not longer.startswith(short) or len(longer) <= len(short):
+        return False
+    ext = longer[len(short) :]
+    if not ext or len(ext) > 2:
+        return False
+    if all(ch in "aeiou" for ch in ext):
+        return True
+    return ext in {"no", "ne"}
+
+
 @lru_cache(maxsize=1)
 def _truncated_forms_cached() -> tuple[str, ...]:
-    """Troncamento/apocope Morph: forma senza vocale finale se esiste forma+vocale stesso lemma.
+    """Troncamenti Morph per il libro-oracolo.
 
-    Esempio: abbondan ↔ abbondano (stesso lemma). Non sono pezzi di parola inventati:
-    Morph-it le elenca come varianti tronche (Treccani: troncamento).
-    Anglisismi tipo film/sport non matchano (nessun film+a stesso lemma).
+    1) VER: forma senza apostrofo/trattino che finisce in consonante
+       (Morph-it: mangiar, mangeran, consumeron…).
+    2) NOUN/ADJ: stessa cella lemma+tag; +vocale o estensione no|ne/vocali.
+       Evita falsi film↔films.
+    3) DET/ADV/PRO e ADJ con lemma=forma: sonorante finale + completa
+       (+a/e/i/o) presente in Morph (alcun→alcuno, ancor→ancora).
     """
     from collections import defaultdict
 
@@ -152,34 +167,98 @@ def _truncated_forms_cached() -> tuple[str, ...]:
     if con is None:
         return tuple()
     vow = set("aeiouàèéìòóùy")
-    lem_forms: dict[str, set[str]] = defaultdict(set)
-    cands: list[tuple[str, str, str]] = []
-    try:
-        for form, lemma in con.execute("SELECT form, lemma FROM morph"):
-            f = str(form or "")
-            lem = str(lemma or "").casefold()
-            if not f or not lem:
-                continue
-            fc = f.casefold()
-            lem_forms[lem].add(fc)
-            if len(fc) < 4:
-                continue
-            if "'" in fc or "-" in fc:
-                continue
-            if fc[-1] not in vow:
-                cands.append((f, lem, fc))
-    finally:
-        con.close()
+    son = set("lrnm")
+    by: dict[str, dict[str, set[str]]] = defaultdict(lambda: defaultdict(set))
+    surface: dict[str, str] = {}
+    all_forms: set[str] = set()
+    closed: list[tuple[str, str, str]] = []
     out: list[str] = []
     seen: set[str] = set()
-    for orig, lem, fc in cands:
+    try:
+        for form, lemma, tag in con.execute("SELECT form, lemma, tag FROM morph"):
+            f = str(form or "")
+            lem = str(lemma or "").casefold()
+            tg = str(tag or "")
+            if not f or not lem or not tg:
+                continue
+            fc = f.casefold()
+            if "'" in fc or "-" in fc:
+                continue
+            all_forms.add(fc)
+            surface.setdefault(fc, f)
+            if len(fc) >= 4 and fc[-1] not in vow and tg.startswith("VER:"):
+                if fc not in seen:
+                    seen.add(fc)
+                    out.append(f)
+                continue
+            if tg.startswith("NOUN") or tg.startswith("ADJ:"):
+                by[lem][tg].add(fc)
+            if fc[-1] in son and len(fc) >= 4 and fc[-1] not in vow:
+                if (
+                    tg.startswith("DET")
+                    or tg.startswith("ADV")
+                    or tg.startswith("PRO")
+                    or (tg.startswith("ADJ:") and lem == fc)
+                ):
+                    closed.append((f, fc, tg))
+    finally:
+        con.close()
+    for _lem, tags in by.items():
+        for _tg, forms in tags.items():
+            ordered = sorted(forms, key=len)
+            for i, short in enumerate(ordered):
+                if len(short) < 4 or short[-1] in vow or short in seen:
+                    continue
+                hit = any((short + v) in forms for v in "aeiou")
+                if not hit:
+                    for longer in ordered[i + 1 :]:
+                        if _ok_trunc_extension(short, longer):
+                            hit = True
+                            break
+                if hit:
+                    seen.add(short)
+                    out.append(surface.get(short) or short)
+    for f, fc, _tg in closed:
         if fc in seen:
             continue
-        forms = lem_forms.get(lem) or set()
-        if any((fc + v) in forms for v in "aeiou"):
+        if any((fc + v) in all_forms for v in "aeiou"):
             seen.add(fc)
-            out.append(orig)
+            out.append(f)
     return tuple(out)
+
+
+def forms_adj_esco(*, limit: int = 20000) -> list[str]:
+    """Aggettivi di relazione in -esco (andreottesco) e gradi (-eschissima…)."""
+    con = _connect()
+    if con is None:
+        return []
+    out: list[str] = []
+    seen: set[str] = set()
+    try:
+        rows = con.execute(
+            "SELECT DISTINCT form, tag FROM morph "
+            "WHERE tag LIKE 'ADJ:%' AND ("
+            "lower(form) GLOB '*esco' OR lower(form) GLOB '*eschi' "
+            "OR lower(form) GLOB '*esca' OR lower(form) GLOB '*esche' "
+            "OR lower(form) GLOB '*eschissim*'"
+            ") LIMIT ?",
+            (max(limit * 3, limit),),
+        ).fetchall()
+    finally:
+        con.close()
+    for form, tag in rows:
+        t = str(tag or "")
+        if not t.startswith("ADJ:"):
+            continue
+        f = str(form or "")
+        ck = f.casefold()
+        if ck in seen:
+            continue
+        seen.add(ck)
+        out.append(f)
+        if len(out) >= limit:
+            break
+    return out
 
 
 def forms_truncated(*, limit: int = 50000) -> list[str]:
@@ -195,6 +274,8 @@ def forms_for_meta(meta: dict[str, Any]) -> list[str]:
         return forms_evaluative()
     if kind == "truncated":
         return forms_truncated(limit=int(meta.get("limit") or 50000))
+    if kind == "adj_esco":
+        return forms_adj_esco(limit=int(meta.get("limit") or 20000))
     inc = list(meta.get("tag_include") or [])
     exc = list(meta.get("tag_exclude") or [])
     if inc:

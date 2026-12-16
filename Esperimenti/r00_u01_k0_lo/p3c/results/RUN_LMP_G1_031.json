@@ -1,0 +1,27 @@
+{
+  "elapsed_s": 31.5821,
+  "fields_n": 173,
+  "resources_n": 46,
+  "resources_by_state": {
+    "ENGINE_CONNECTED": 3,
+    "STUDIED": 27,
+    "ACQUIRED": 1,
+    "METHOD_STUDIED": 15
+  },
+  "candidates_sheets": 1011,
+  "cura_readings": 3,
+  "unifier_different_outcomes": true,
+  "math_match": true,
+  "all_start_survivors": 0,
+  "diag_non_starts": 286,
+  "gates": {
+    "G1_AUDIT": "DONE",
+    "G2_ACQUIRE": "PARTIAL",
+    "G3_PROFILE": "PARTIAL",
+    "G4_ENGINE": "PARTIAL",
+    "G5_MATH": "PARTIAL",
+    "G6_SYNTHESIS": "BLOCKED_preflight_empty"
+  },
+  "LOCK": false,
+  "LMP_AUTO_APPROVED": false
+}

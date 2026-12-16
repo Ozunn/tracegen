@@ -1,0 +1,54 @@
+{
+  "n": 7,
+  "passed": 7,
+  "rows": [
+    {
+      "id": "F1_half_perms",
+      "expected_M4": false,
+      "verifier_M4": false,
+      "enum_M4": false,
+      "verifier_EXISTS": "TRUE",
+      "enum_paths_with": 3,
+      "enum_paths_without": 3,
+      "ok": true
+    },
+    {
+      "id": "F2_all_perms",
+      "expected_M4": true,
+      "verifier_M4": true,
+      "enum_M4": true,
+      "B": 3.0,
+      "ok": true
+    },
+    {
+      "id": "F3_none",
+      "expected_M4": false,
+      "verifier_M4": false,
+      "enum_M4": false,
+      "ok": true
+    },
+    {
+      "id": "F5_dup_forms",
+      "verifier_M4": true,
+      "enum_paths": 6,
+      "ok": true
+    },
+    {
+      "id": "F6_dup_ids",
+      "M0": false,
+      "ok": true
+    },
+    {
+      "id": "F6b_empty",
+      "M0": false,
+      "ok": true
+    },
+    {
+      "id": "F11_g2_blocks",
+      "M4": false,
+      "ok": true
+    }
+  ],
+  "level_A": true,
+  "note": "F1 dimostra correzione falso positivo M4 storico"
+}

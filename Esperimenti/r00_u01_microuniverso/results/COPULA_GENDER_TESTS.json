@@ -1,0 +1,26 @@
+[
+  {
+    "text": "la memoria è nuova",
+    "expected": "VERIFIED_IN_DOMAIN",
+    "got": "VERIFIED_IN_DOMAIN",
+    "ok": true
+  },
+  {
+    "text": "il tempo è nuova",
+    "expected": "REJECTED_IN_DOMAIN",
+    "got": "REJECTED_IN_DOMAIN",
+    "ok": true
+  },
+  {
+    "text": "il tempo è nuovo",
+    "expected": "VERIFIED_IN_DOMAIN",
+    "got": "VERIFIED_IN_DOMAIN",
+    "ok": true
+  },
+  {
+    "text": "la memoria è nuovo",
+    "expected": "REJECTED_IN_DOMAIN",
+    "got": "REJECTED_IN_DOMAIN",
+    "ok": true
+  }
+]

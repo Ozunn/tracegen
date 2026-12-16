@@ -49,6 +49,7 @@ def _mix_int(mix: dict, key: str, default: int) -> int:
 def pool_by_role(tokens: list[dict]) -> dict[str, list[dict]]:
     """Pool Mix: ruolo noto + LMP Morph ready (UNKNOWN Morph non e' PASS)."""
     from studio.services.lmp_attach import mix_token_ok
+    from studio.services import lmp_valence as LVAL
 
     pools: dict[str, list[dict]] = {"VERB": [], "ADV": [], "ADJ": [], "NOUN": []}
     seen: dict[str, set[str]] = {k: set() for k in pools}
@@ -62,6 +63,10 @@ def pool_by_role(tokens: list[dict]) -> dict[str, list[dict]]:
         if key in seen[role]:
             continue
         seen[role].add(key)
+        # Valenza T-PAS sul token (obblighi di stato; UNKNOWN non inventa)
+        if "lmp_valence" not in t:
+            t = dict(t)
+            t["lmp_valence"] = LVAL.valence_for_token(t)
         pools[role].append(t)
     return pools
 
@@ -182,8 +187,91 @@ def _eligible_by_symbol(pools: dict, fam: dict) -> dict[str, Any]:
     return {"ok": True, "eligible": out}
 
 
+def path_unification_gate(
+    pools: dict[str, list[dict]],
+    *,
+    sample_n: int = 16,
+) -> dict[str, Any]:
+    """Campione percorsi famiglia A (V-ADV-ADJ-N): obblighi residui = FAIL."""
+    from studio.services import lmp_unifier as UNI
+
+    verbs = list(pools.get("VERB") or [])
+    advs = list(pools.get("ADV") or [])
+    adjs = list(pools.get("ADJ") or [])
+    nouns = list(pools.get("NOUN") or [])
+    if not verbs or not nouns:
+        return {
+            "ok": True,
+            "reason": "skip_empty_core_roles",
+            "checked": 0,
+            "pass_n": 0,
+            "fail_n": 0,
+            "note": "gate valenza/ruoli gia' a monte",
+        }
+    # Preferisci verbi con oggetto obbligatorio (stress test)
+    hard = [
+        t
+        for t in verbs
+        if ((t.get("lmp_valence") or {}).get("object_mode") == "required")
+    ]
+    soft = [t for t in verbs if t not in hard]
+    ordered_v = hard + soft
+    adv0 = advs[0] if advs else None
+    adj0 = adjs[0] if adjs else None
+    noun0 = nouns[0]
+    checked = 0
+    pass_n = 0
+    fail_n = 0
+    fail_samples: list[dict[str, Any]] = []
+    for vt in ordered_v[: max(1, int(sample_n))]:
+        steps: list[dict[str, Any]] = [dict(vt, role="VERB")]
+        if adv0 is not None:
+            steps.append(dict(adv0, role="ADV"))
+        if adj0 is not None:
+            steps.append(dict(adj0, role="ADJ"))
+        steps.append(dict(noun0, role="NOUN"))
+        r = UNI.compose_path(steps)
+        checked += 1
+        if r.get("ok"):
+            pass_n += 1
+        else:
+            fail_n += 1
+            if len(fail_samples) < 6:
+                fail_samples.append(
+                    {
+                        "verb": vt.get("form"),
+                        "reason": r.get("reason"),
+                        "residual": r.get("obligations_residual") or [],
+                    }
+                )
+    # Blocca solo se TUTTI i campioni falliscono e c'erano verbi hard
+    ok = True
+    reason = ""
+    message = ""
+    if checked > 0 and pass_n == 0 and hard:
+        ok = False
+        reason = "all_samples_fail_with_object_required"
+        message = (
+            "Unificazione percorso: nessun campione chiude needs_object "
+            f"(es. {fail_samples[0].get('verb') if fail_samples else '?'})."
+        )
+    return {
+        "ok": ok,
+        "reason": reason,
+        "message": message,
+        "checked": checked,
+        "pass_n": pass_n,
+        "fail_n": fail_n,
+        "hard_verbs_n": len(hard),
+        "fail_samples": fail_samples,
+    }
+
+
 def feasibility(tokens: list[dict], mix: dict) -> dict[str, Any]:
+    from studio.services import lmp_valence as LVAL
+
     pools = pool_by_role(tokens)
+    valence_gate = LVAL.pool_valence_gate(pools)
     n_pages = _mix_int(mix, "n_pages", 12)
     density_raw = _mix_int(mix, "density", 2)
     bal = _mix_int(mix, "family_balance", 50)
@@ -192,6 +280,7 @@ def feasibility(tokens: list[dict], mix: dict) -> dict[str, Any]:
         "n_pages": n_pages,
         "density_requested": density_raw,
         "family_balance": bal,
+        "valence_gate": valence_gate,
     }
     if density_raw < 1:
         return {
@@ -221,6 +310,30 @@ def feasibility(tokens: list[dict], mix: dict) -> dict[str, Any]:
             "reason": "missing_roles:" + ",".join(missing),
             "message": "Mancano forme per: " + ", ".join(missing),
             "alternatives": [{"action": "approvare_piu_alias_e_spezzare"}],
+            **base,
+        }
+    if not valence_gate.get("ok"):
+        return {
+            "ok": False,
+            "possible": False,
+            "reason": "valence_gate:" + str(valence_gate.get("reason") or ""),
+            "message": (
+                "Valenza T-PAS: verbi con oggetto obbligatorio senza nomi nel pool "
+                f"({', '.join(valence_gate.get('required_sample') or [])})."
+            ),
+            "alternatives": [{"action": "aggiungere_nomi_o_verbi_intransitivi"}],
+            **base,
+        }
+    path_gate = path_unification_gate(pools)
+    base["path_gate"] = path_gate
+    if not path_gate.get("ok"):
+        return {
+            "ok": False,
+            "possible": False,
+            "reason": "path_gate:" + str(path_gate.get("reason") or ""),
+            "message": path_gate.get("message")
+            or "Unificazione percorso: obblighi T-PAS non chiusi (serve nome).",
+            "alternatives": [{"action": "aggiungere_nomi_o_verbi_senza_oggetto_obbligatorio"}],
             **base,
         }
     plan = plan_pages(n_pages, bal)

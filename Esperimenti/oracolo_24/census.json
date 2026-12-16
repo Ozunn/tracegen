@@ -1,0 +1,363 @@
+{
+  "ok": true,
+  "approved": false,
+  "certified": false,
+  "current": false,
+  "unknown_is_pass": false,
+  "anchors_only": true,
+  "semantic_rule": "UNKNOWN",
+  "seeds": 72,
+  "seed_hash_ok": 72,
+  "seed_join_ok": 72,
+  "reservoir_addresses": 6700,
+  "reservoir_hash_ok": 6700,
+  "reservoir_distinct": 5242,
+  "reservoir_duplicate_occurrences": 1458,
+  "seed_pieces_already_in_reservoir": 22,
+  "ready_doors": 0,
+  "reference_note": "Il foglio di riferimento non è questo libro. Frasi distinte: 19000000. Ripetute esatte: 0. Forme diverse in tutto: 1768. A pagina, da 34 a 132, media 72. L'obiettivo di 300 forme a pagina resta.",
+  "reference_adopted": false,
+  "doors": [
+    {
+      "letter": "A",
+      "seeds": 3,
+      "pieces": 280,
+      "states": {
+        "FORMAL_PASS": 280,
+        "FORMAL_FAIL": 0,
+        "FORMAL_UNKNOWN": 0
+      },
+      "semantic_rule": "UNKNOWN",
+      "editorial": "REVIEW_PENDING",
+      "ready": false
+    },
+    {
+      "letter": "B",
+      "seeds": 3,
+      "pieces": 280,
+      "states": {
+        "FORMAL_PASS": 258,
+        "FORMAL_FAIL": 0,
+        "FORMAL_UNKNOWN": 22
+      },
+      "semantic_rule": "UNKNOWN",
+      "editorial": "REVIEW_PENDING",
+      "ready": false
+    },
+    {
+      "letter": "C",
+      "seeds": 3,
+      "pieces": 280,
+      "states": {
+        "FORMAL_PASS": 270,
+        "FORMAL_FAIL": 0,
+        "FORMAL_UNKNOWN": 10
+      },
+      "semantic_rule": "UNKNOWN",
+      "editorial": "REVIEW_PENDING",
+      "ready": false
+    },
+    {
+      "letter": "D",
+      "seeds": 3,
+      "pieces": 280,
+      "states": {
+        "FORMAL_PASS": 27,
+        "FORMAL_FAIL": 75,
+        "FORMAL_UNKNOWN": 178
+      },
+      "semantic_rule": "UNKNOWN",
+      "editorial": "REVIEW_PENDING",
+      "ready": false
+    },
+    {
+      "letter": "E",
+      "seeds": 3,
+      "pieces": 280,
+      "states": {
+        "FORMAL_PASS": 0,
+        "FORMAL_FAIL": 154,
+        "FORMAL_UNKNOWN": 126
+      },
+      "semantic_rule": "UNKNOWN",
+      "editorial": "REVIEW_PENDING",
+      "ready": false
+    },
+    {
+      "letter": "F",
+      "seeds": 3,
+      "pieces": 280,
+      "states": {
+        "FORMAL_PASS": 280,
+        "FORMAL_FAIL": 0,
+        "FORMAL_UNKNOWN": 0
+      },
+      "semantic_rule": "UNKNOWN",
+      "editorial": "REVIEW_PENDING",
+      "ready": false
+    },
+    {
+      "letter": "G",
+      "seeds": 3,
+      "pieces": 280,
+      "states": {
+        "FORMAL_PASS": 247,
+        "FORMAL_FAIL": 0,
+        "FORMAL_UNKNOWN": 33
+      },
+      "semantic_rule": "UNKNOWN",
+      "editorial": "REVIEW_PENDING",
+      "ready": false
+    },
+    {
+      "letter": "H",
+      "seeds": 3,
+      "pieces": 280,
+      "states": {
+        "FORMAL_PASS": 269,
+        "FORMAL_FAIL": 0,
+        "FORMAL_UNKNOWN": 11
+      },
+      "semantic_rule": "UNKNOWN",
+      "editorial": "REVIEW_PENDING",
+      "ready": false
+    },
+    {
+      "letter": "J",
+      "seeds": 3,
+      "pieces": 280,
+      "states": {
+        "FORMAL_PASS": 255,
+        "FORMAL_FAIL": 0,
+        "FORMAL_UNKNOWN": 25
+      },
+      "semantic_rule": "UNKNOWN",
+      "editorial": "REVIEW_PENDING",
+      "ready": false
+    },
+    {
+      "letter": "K",
+      "seeds": 3,
+      "pieces": 280,
+      "states": {
+        "FORMAL_PASS": 259,
+        "FORMAL_FAIL": 0,
+        "FORMAL_UNKNOWN": 21
+      },
+      "semantic_rule": "UNKNOWN",
+      "editorial": "REVIEW_PENDING",
+      "ready": false
+    },
+    {
+      "letter": "L",
+      "seeds": 3,
+      "pieces": 280,
+      "states": {
+        "FORMAL_PASS": 248,
+        "FORMAL_FAIL": 0,
+        "FORMAL_UNKNOWN": 32
+      },
+      "semantic_rule": "UNKNOWN",
+      "editorial": "REVIEW_PENDING",
+      "ready": false
+    },
+    {
+      "letter": "M",
+      "seeds": 3,
+      "pieces": 280,
+      "states": {
+        "FORMAL_PASS": 245,
+        "FORMAL_FAIL": 0,
+        "FORMAL_UNKNOWN": 35
+      },
+      "semantic_rule": "UNKNOWN",
+      "editorial": "REVIEW_PENDING",
+      "ready": false
+    },
+    {
+      "letter": "N",
+      "seeds": 3,
+      "pieces": 280,
+      "states": {
+        "FORMAL_PASS": 242,
+        "FORMAL_FAIL": 0,
+        "FORMAL_UNKNOWN": 38
+      },
+      "semantic_rule": "UNKNOWN",
+      "editorial": "REVIEW_PENDING",
+      "ready": false
+    },
+    {
+      "letter": "P",
+      "seeds": 3,
+      "pieces": 280,
+      "states": {
+        "FORMAL_PASS": 0,
+        "FORMAL_FAIL": 155,
+        "FORMAL_UNKNOWN": 125
+      },
+      "semantic_rule": "UNKNOWN",
+      "editorial": "REVIEW_PENDING",
+      "ready": false
+    },
+    {
+      "letter": "Q",
+      "seeds": 3,
+      "pieces": 280,
+      "states": {
+        "FORMAL_PASS": 0,
+        "FORMAL_FAIL": 155,
+        "FORMAL_UNKNOWN": 125
+      },
+      "semantic_rule": "UNKNOWN",
+      "editorial": "REVIEW_PENDING",
+      "ready": false
+    },
+    {
+      "letter": "R",
+      "seeds": 3,
+      "pieces": 280,
+      "states": {
+        "FORMAL_PASS": 0,
+        "FORMAL_FAIL": 159,
+        "FORMAL_UNKNOWN": 121
+      },
+      "semantic_rule": "UNKNOWN",
+      "editorial": "REVIEW_PENDING",
+      "ready": false
+    },
+    {
+      "letter": "S",
+      "seeds": 3,
+      "pieces": 280,
+      "states": {
+        "FORMAL_PASS": 0,
+        "FORMAL_FAIL": 157,
+        "FORMAL_UNKNOWN": 123
+      },
+      "semantic_rule": "UNKNOWN",
+      "editorial": "REVIEW_PENDING",
+      "ready": false
+    },
+    {
+      "letter": "T",
+      "seeds": 3,
+      "pieces": 276,
+      "states": {
+        "FORMAL_PASS": 183,
+        "FORMAL_FAIL": 0,
+        "FORMAL_UNKNOWN": 93
+      },
+      "semantic_rule": "UNKNOWN",
+      "editorial": "REVIEW_PENDING",
+      "ready": false
+    },
+    {
+      "letter": "U",
+      "seeds": 3,
+      "pieces": 276,
+      "states": {
+        "FORMAL_PASS": 181,
+        "FORMAL_FAIL": 0,
+        "FORMAL_UNKNOWN": 95
+      },
+      "semantic_rule": "UNKNOWN",
+      "editorial": "REVIEW_PENDING",
+      "ready": false
+    },
+    {
+      "letter": "V",
+      "seeds": 3,
+      "pieces": 276,
+      "states": {
+        "FORMAL_PASS": 181,
+        "FORMAL_FAIL": 0,
+        "FORMAL_UNKNOWN": 95
+      },
+      "semantic_rule": "UNKNOWN",
+      "editorial": "REVIEW_PENDING",
+      "ready": false
+    },
+    {
+      "letter": "W",
+      "seeds": 3,
+      "pieces": 276,
+      "states": {
+        "FORMAL_PASS": 189,
+        "FORMAL_FAIL": 0,
+        "FORMAL_UNKNOWN": 87
+      },
+      "semantic_rule": "UNKNOWN",
+      "editorial": "REVIEW_PENDING",
+      "ready": false
+    },
+    {
+      "letter": "X",
+      "seeds": 3,
+      "pieces": 276,
+      "states": {
+        "FORMAL_PASS": 176,
+        "FORMAL_FAIL": 0,
+        "FORMAL_UNKNOWN": 100
+      },
+      "semantic_rule": "UNKNOWN",
+      "editorial": "REVIEW_PENDING",
+      "ready": false
+    },
+    {
+      "letter": "Y",
+      "seeds": 3,
+      "pieces": 0,
+      "states": {
+        "FORMAL_PASS": 0,
+        "FORMAL_FAIL": 0,
+        "FORMAL_UNKNOWN": 0
+      },
+      "semantic_rule": "UNKNOWN",
+      "editorial": "REVIEW_PENDING",
+      "ready": false
+    },
+    {
+      "letter": "Z",
+      "seeds": 3,
+      "pieces": 0,
+      "states": {
+        "FORMAL_PASS": 0,
+        "FORMAL_FAIL": 0,
+        "FORMAL_UNKNOWN": 0
+      },
+      "semantic_rule": "UNKNOWN",
+      "editorial": "REVIEW_PENDING",
+      "ready": false
+    }
+  ],
+  "legacy_io": [
+    {
+      "letter": "I",
+      "seeds": 0,
+      "pieces": 280,
+      "states": {
+        "FORMAL_PASS": 263,
+        "FORMAL_FAIL": 0,
+        "FORMAL_UNKNOWN": 17
+      },
+      "semantic_rule": "UNKNOWN",
+      "editorial": "REVIEW_PENDING",
+      "ready": false
+    },
+    {
+      "letter": "O",
+      "seeds": 0,
+      "pieces": 280,
+      "states": {
+        "FORMAL_PASS": 0,
+        "FORMAL_FAIL": 155,
+        "FORMAL_UNKNOWN": 125
+      },
+      "semantic_rule": "UNKNOWN",
+      "editorial": "REVIEW_PENDING",
+      "ready": false
+    }
+  ],
+  "note": "72 semi, tre per porta: sono ancore, non un incrocio libero. 5242 pezzi diversi su 6700 posti. La forma del simbolo non è il senso: il senso resta sconosciuto. Il serbatoio vecchio ha anche I e O; le porte ufficiali al loro posto sono Y e Z, ancora vuote. Non si inventano sinonimi per arrivare a cento."
+}

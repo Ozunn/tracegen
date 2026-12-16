@@ -1,0 +1,15 @@
+{
+  "new_candidates": 42,
+  "prior_candidates": 122,
+  "total_candidates": 164,
+  "remaining_pending": 717,
+  "types": {
+    "REFLECTION": 34,
+    "ADVICE": 8
+  },
+  "exact_duplicates_across_both_batches": 0,
+  "rights": "SOURCE_DECLARED_RECHECK_REQUIRED",
+  "human_approved": 0,
+  "word_count": 492,
+  "distinct_fragments": 126
+}

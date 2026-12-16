@@ -1,0 +1,1166 @@
+{
+  "id": "CURRENT",
+  "title": "Micro-oracolo simbolico S00 (CANDIDATE)",
+  "profile": "SYMBOLIC_PATH",
+  "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+  "family_status": "CANDIDATE",
+  "schema": "V.ind.pres.2s + ADV + ADJ.fp + NOUN.fp",
+  "tags": [
+    "symbolic",
+    "s00",
+    "candidate"
+  ],
+  "engine": {
+    "engine_id": "symbolic_path",
+    "builder": "symbolic/build_book.py",
+    "language_version": "S00_V2S_ADJFP"
+  },
+  "seed": 32001,
+  "pages": [
+    {
+      "page_id": "p_square_cerchidesideri",
+      "symbol": "square",
+      "symbol_label": "quadrato",
+      "sequence_miniature": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "occurrences": [
+        {
+          "occ_id": "p_square_cerchidesideri_o0",
+          "form": "desideri",
+          "page_id": "p_square_cerchidesideri",
+          "symbol": "square",
+          "family_id": "S0_SUPERVISOR_V2S_ADJFP"
+        },
+        {
+          "occ_id": "p_square_cerchidesideri_o1",
+          "form": "cerchi",
+          "page_id": "p_square_cerchidesideri",
+          "symbol": "square",
+          "family_id": "S0_SUPERVISOR_V2S_ADJFP"
+        }
+      ],
+      "multiset": [
+        "desideri",
+        "cerchi"
+      ],
+      "form_set": [
+        "cerchi",
+        "desideri"
+      ],
+      "page_index": 0,
+      "page_number": 1
+    },
+    {
+      "page_id": "p_rhombus_migliorinuove",
+      "symbol": "rhombus",
+      "symbol_label": "rombo",
+      "sequence_miniature": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "occurrences": [
+        {
+          "occ_id": "p_rhombus_migliorinuove_o0",
+          "form": "migliori",
+          "page_id": "p_rhombus_migliorinuove",
+          "symbol": "rhombus",
+          "family_id": "S0_SUPERVISOR_V2S_ADJFP"
+        },
+        {
+          "occ_id": "p_rhombus_migliorinuove_o1",
+          "form": "nuove",
+          "page_id": "p_rhombus_migliorinuove",
+          "symbol": "rhombus",
+          "family_id": "S0_SUPERVISOR_V2S_ADJFP"
+        }
+      ],
+      "multiset": [
+        "migliori",
+        "nuove"
+      ],
+      "form_set": [
+        "migliori",
+        "nuove"
+      ],
+      "page_index": 1,
+      "page_number": 2
+    },
+    {
+      "page_id": "p_rhombus_diversenuove",
+      "symbol": "rhombus",
+      "symbol_label": "rombo",
+      "sequence_miniature": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "occurrences": [
+        {
+          "occ_id": "p_rhombus_diversenuove_o0",
+          "form": "diverse",
+          "page_id": "p_rhombus_diversenuove",
+          "symbol": "rhombus",
+          "family_id": "S0_SUPERVISOR_V2S_ADJFP"
+        },
+        {
+          "occ_id": "p_rhombus_diversenuove_o1",
+          "form": "nuove",
+          "page_id": "p_rhombus_diversenuove",
+          "symbol": "rhombus",
+          "family_id": "S0_SUPERVISOR_V2S_ADJFP"
+        }
+      ],
+      "multiset": [
+        "diverse",
+        "nuove"
+      ],
+      "form_set": [
+        "diverse",
+        "nuove"
+      ],
+      "page_index": 2,
+      "page_number": 3
+    },
+    {
+      "page_id": "p_circle_possibilitàprospettive",
+      "symbol": "circle",
+      "symbol_label": "cerchio",
+      "sequence_miniature": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "occurrences": [
+        {
+          "occ_id": "p_circle_possibilitàprospettive_o0",
+          "form": "possibilità",
+          "page_id": "p_circle_possibilitàprospettive",
+          "symbol": "circle",
+          "family_id": "S0_SUPERVISOR_V2S_ADJFP"
+        },
+        {
+          "occ_id": "p_circle_possibilitàprospettive_o1",
+          "form": "prospettive",
+          "page_id": "p_circle_possibilitàprospettive",
+          "symbol": "circle",
+          "family_id": "S0_SUPERVISOR_V2S_ADJFP"
+        }
+      ],
+      "multiset": [
+        "possibilità",
+        "prospettive"
+      ],
+      "form_set": [
+        "possibilità",
+        "prospettive"
+      ],
+      "page_index": 3,
+      "page_number": 4
+    },
+    {
+      "page_id": "p_square_desiderimeriti",
+      "symbol": "square",
+      "symbol_label": "quadrato",
+      "sequence_miniature": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "occurrences": [
+        {
+          "occ_id": "p_square_desiderimeriti_o0",
+          "form": "meriti",
+          "page_id": "p_square_desiderimeriti",
+          "symbol": "square",
+          "family_id": "S0_SUPERVISOR_V2S_ADJFP"
+        },
+        {
+          "occ_id": "p_square_desiderimeriti_o1",
+          "form": "desideri",
+          "page_id": "p_square_desiderimeriti",
+          "symbol": "square",
+          "family_id": "S0_SUPERVISOR_V2S_ADJFP"
+        }
+      ],
+      "multiset": [
+        "meriti",
+        "desideri"
+      ],
+      "form_set": [
+        "desideri",
+        "meriti"
+      ],
+      "page_index": 4,
+      "page_number": 5
+    },
+    {
+      "page_id": "p_circle_occasionipossibilità",
+      "symbol": "circle",
+      "symbol_label": "cerchio",
+      "sequence_miniature": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "occurrences": [
+        {
+          "occ_id": "p_circle_occasionipossibilità_o0",
+          "form": "possibilità",
+          "page_id": "p_circle_occasionipossibilità",
+          "symbol": "circle",
+          "family_id": "S0_SUPERVISOR_V2S_ADJFP"
+        },
+        {
+          "occ_id": "p_circle_occasionipossibilità_o1",
+          "form": "occasioni",
+          "page_id": "p_circle_occasionipossibilità",
+          "symbol": "circle",
+          "family_id": "S0_SUPERVISOR_V2S_ADJFP"
+        }
+      ],
+      "multiset": [
+        "possibilità",
+        "occasioni"
+      ],
+      "form_set": [
+        "occasioni",
+        "possibilità"
+      ],
+      "page_index": 5,
+      "page_number": 6
+    },
+    {
+      "page_id": "p_triangle_ancorasempre",
+      "symbol": "triangle",
+      "symbol_label": "triangolo",
+      "sequence_miniature": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "occurrences": [
+        {
+          "occ_id": "p_triangle_ancorasempre_o0",
+          "form": "sempre",
+          "page_id": "p_triangle_ancorasempre",
+          "symbol": "triangle",
+          "family_id": "S0_SUPERVISOR_V2S_ADJFP"
+        },
+        {
+          "occ_id": "p_triangle_ancorasempre_o1",
+          "form": "ancora",
+          "page_id": "p_triangle_ancorasempre",
+          "symbol": "triangle",
+          "family_id": "S0_SUPERVISOR_V2S_ADJFP"
+        }
+      ],
+      "multiset": [
+        "sempre",
+        "ancora"
+      ],
+      "form_set": [
+        "ancora",
+        "sempre"
+      ],
+      "page_index": 6,
+      "page_number": 7
+    },
+    {
+      "page_id": "p_square_cerchimeriti",
+      "symbol": "square",
+      "symbol_label": "quadrato",
+      "sequence_miniature": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "occurrences": [
+        {
+          "occ_id": "p_square_cerchimeriti_o0",
+          "form": "cerchi",
+          "page_id": "p_square_cerchimeriti",
+          "symbol": "square",
+          "family_id": "S0_SUPERVISOR_V2S_ADJFP"
+        },
+        {
+          "occ_id": "p_square_cerchimeriti_o1",
+          "form": "meriti",
+          "page_id": "p_square_cerchimeriti",
+          "symbol": "square",
+          "family_id": "S0_SUPERVISOR_V2S_ADJFP"
+        }
+      ],
+      "multiset": [
+        "cerchi",
+        "meriti"
+      ],
+      "form_set": [
+        "cerchi",
+        "meriti"
+      ],
+      "page_index": 7,
+      "page_number": 8
+    },
+    {
+      "page_id": "p_rhombus_diversemigliori",
+      "symbol": "rhombus",
+      "symbol_label": "rombo",
+      "sequence_miniature": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "occurrences": [
+        {
+          "occ_id": "p_rhombus_diversemigliori_o0",
+          "form": "diverse",
+          "page_id": "p_rhombus_diversemigliori",
+          "symbol": "rhombus",
+          "family_id": "S0_SUPERVISOR_V2S_ADJFP"
+        },
+        {
+          "occ_id": "p_rhombus_diversemigliori_o1",
+          "form": "migliori",
+          "page_id": "p_rhombus_diversemigliori",
+          "symbol": "rhombus",
+          "family_id": "S0_SUPERVISOR_V2S_ADJFP"
+        }
+      ],
+      "multiset": [
+        "diverse",
+        "migliori"
+      ],
+      "form_set": [
+        "diverse",
+        "migliori"
+      ],
+      "page_index": 8,
+      "page_number": 9
+    },
+    {
+      "page_id": "p_circle_occasioniprospettive",
+      "symbol": "circle",
+      "symbol_label": "cerchio",
+      "sequence_miniature": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "occurrences": [
+        {
+          "occ_id": "p_circle_occasioniprospettive_o0",
+          "form": "occasioni",
+          "page_id": "p_circle_occasioniprospettive",
+          "symbol": "circle",
+          "family_id": "S0_SUPERVISOR_V2S_ADJFP"
+        },
+        {
+          "occ_id": "p_circle_occasioniprospettive_o1",
+          "form": "prospettive",
+          "page_id": "p_circle_occasioniprospettive",
+          "symbol": "circle",
+          "family_id": "S0_SUPERVISOR_V2S_ADJFP"
+        }
+      ],
+      "multiset": [
+        "occasioni",
+        "prospettive"
+      ],
+      "form_set": [
+        "occasioni",
+        "prospettive"
+      ],
+      "page_index": 9,
+      "page_number": 10
+    },
+    {
+      "page_id": "p_triangle_ancoradavvero",
+      "symbol": "triangle",
+      "symbol_label": "triangolo",
+      "sequence_miniature": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "occurrences": [
+        {
+          "occ_id": "p_triangle_ancoradavvero_o0",
+          "form": "davvero",
+          "page_id": "p_triangle_ancoradavvero",
+          "symbol": "triangle",
+          "family_id": "S0_SUPERVISOR_V2S_ADJFP"
+        },
+        {
+          "occ_id": "p_triangle_ancoradavvero_o1",
+          "form": "ancora",
+          "page_id": "p_triangle_ancoradavvero",
+          "symbol": "triangle",
+          "family_id": "S0_SUPERVISOR_V2S_ADJFP"
+        }
+      ],
+      "multiset": [
+        "davvero",
+        "ancora"
+      ],
+      "form_set": [
+        "ancora",
+        "davvero"
+      ],
+      "page_index": 10,
+      "page_number": 11
+    },
+    {
+      "page_id": "p_triangle_davverosempre",
+      "symbol": "triangle",
+      "symbol_label": "triangolo",
+      "sequence_miniature": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "occurrences": [
+        {
+          "occ_id": "p_triangle_davverosempre_o0",
+          "form": "davvero",
+          "page_id": "p_triangle_davverosempre",
+          "symbol": "triangle",
+          "family_id": "S0_SUPERVISOR_V2S_ADJFP"
+        },
+        {
+          "occ_id": "p_triangle_davverosempre_o1",
+          "form": "sempre",
+          "page_id": "p_triangle_davverosempre",
+          "symbol": "triangle",
+          "family_id": "S0_SUPERVISOR_V2S_ADJFP"
+        }
+      ],
+      "multiset": [
+        "davvero",
+        "sempre"
+      ],
+      "form_set": [
+        "davvero",
+        "sempre"
+      ],
+      "page_index": 11,
+      "page_number": 12
+    }
+  ],
+  "closed_surfaces": [
+    "meriti davvero nuove occasioni",
+    "meriti davvero nuove possibilità",
+    "meriti davvero nuove prospettive",
+    "meriti davvero diverse occasioni",
+    "meriti davvero diverse possibilità",
+    "meriti davvero diverse prospettive",
+    "meriti davvero migliori occasioni",
+    "meriti davvero migliori possibilità",
+    "meriti davvero migliori prospettive",
+    "meriti ancora nuove occasioni",
+    "meriti ancora nuove possibilità",
+    "meriti ancora nuove prospettive",
+    "meriti ancora diverse occasioni",
+    "meriti ancora diverse possibilità",
+    "meriti ancora diverse prospettive",
+    "meriti ancora migliori occasioni",
+    "meriti ancora migliori possibilità",
+    "meriti ancora migliori prospettive",
+    "meriti sempre nuove occasioni",
+    "meriti sempre nuove possibilità",
+    "meriti sempre nuove prospettive",
+    "meriti sempre diverse occasioni",
+    "meriti sempre diverse possibilità",
+    "meriti sempre diverse prospettive",
+    "meriti sempre migliori occasioni",
+    "meriti sempre migliori possibilità",
+    "meriti sempre migliori prospettive",
+    "desideri davvero nuove occasioni",
+    "desideri davvero nuove possibilità",
+    "desideri davvero nuove prospettive",
+    "desideri davvero diverse occasioni",
+    "desideri davvero diverse possibilità",
+    "desideri davvero diverse prospettive",
+    "desideri davvero migliori occasioni",
+    "desideri davvero migliori possibilità",
+    "desideri davvero migliori prospettive",
+    "desideri ancora nuove occasioni",
+    "desideri ancora nuove possibilità",
+    "desideri ancora nuove prospettive",
+    "desideri ancora diverse occasioni",
+    "desideri ancora diverse possibilità",
+    "desideri ancora diverse prospettive",
+    "desideri ancora migliori occasioni",
+    "desideri ancora migliori possibilità",
+    "desideri ancora migliori prospettive",
+    "desideri sempre nuove occasioni",
+    "desideri sempre nuove possibilità",
+    "desideri sempre nuove prospettive",
+    "desideri sempre diverse occasioni",
+    "desideri sempre diverse possibilità",
+    "desideri sempre diverse prospettive",
+    "desideri sempre migliori occasioni",
+    "desideri sempre migliori possibilità",
+    "desideri sempre migliori prospettive",
+    "cerchi davvero nuove occasioni",
+    "cerchi davvero nuove possibilità",
+    "cerchi davvero nuove prospettive",
+    "cerchi davvero diverse occasioni",
+    "cerchi davvero diverse possibilità",
+    "cerchi davvero diverse prospettive",
+    "cerchi davvero migliori occasioni",
+    "cerchi davvero migliori possibilità",
+    "cerchi davvero migliori prospettive",
+    "cerchi ancora nuove occasioni",
+    "cerchi ancora nuove possibilità",
+    "cerchi ancora nuove prospettive",
+    "cerchi ancora diverse occasioni",
+    "cerchi ancora diverse possibilità",
+    "cerchi ancora diverse prospettive",
+    "cerchi ancora migliori occasioni",
+    "cerchi ancora migliori possibilità",
+    "cerchi ancora migliori prospettive",
+    "cerchi sempre nuove occasioni",
+    "cerchi sempre nuove possibilità",
+    "cerchi sempre nuove prospettive",
+    "cerchi sempre diverse occasioni",
+    "cerchi sempre diverse possibilità",
+    "cerchi sempre diverse prospettive",
+    "cerchi sempre migliori occasioni",
+    "cerchi sempre migliori possibilità",
+    "cerchi sempre migliori prospettive"
+  ],
+  "closed_surfaces_n": 81,
+  "thoughts": [
+    {
+      "surface": "meriti davvero nuove occasioni",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "meriti davvero nuove possibilità",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "meriti davvero nuove prospettive",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "meriti davvero diverse occasioni",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "meriti davvero diverse possibilità",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "meriti davvero diverse prospettive",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "meriti davvero migliori occasioni",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "meriti davvero migliori possibilità",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "meriti davvero migliori prospettive",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "meriti ancora nuove occasioni",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "meriti ancora nuove possibilità",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "meriti ancora nuove prospettive",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "meriti ancora diverse occasioni",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "meriti ancora diverse possibilità",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "meriti ancora diverse prospettive",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "meriti ancora migliori occasioni",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "meriti ancora migliori possibilità",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "meriti ancora migliori prospettive",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "meriti sempre nuove occasioni",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "meriti sempre nuove possibilità",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "meriti sempre nuove prospettive",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "meriti sempre diverse occasioni",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "meriti sempre diverse possibilità",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "meriti sempre diverse prospettive",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "meriti sempre migliori occasioni",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "meriti sempre migliori possibilità",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "meriti sempre migliori prospettive",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "desideri davvero nuove occasioni",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "desideri davvero nuove possibilità",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "desideri davvero nuove prospettive",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "desideri davvero diverse occasioni",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "desideri davvero diverse possibilità",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "desideri davvero diverse prospettive",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "desideri davvero migliori occasioni",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "desideri davvero migliori possibilità",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "desideri davvero migliori prospettive",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "desideri ancora nuove occasioni",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "desideri ancora nuove possibilità",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "desideri ancora nuove prospettive",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "desideri ancora diverse occasioni",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "desideri ancora diverse possibilità",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "desideri ancora diverse prospettive",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "desideri ancora migliori occasioni",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "desideri ancora migliori possibilità",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "desideri ancora migliori prospettive",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "desideri sempre nuove occasioni",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "desideri sempre nuove possibilità",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "desideri sempre nuove prospettive",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "desideri sempre diverse occasioni",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "desideri sempre diverse possibilità",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "desideri sempre diverse prospettive",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "desideri sempre migliori occasioni",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "desideri sempre migliori possibilità",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "desideri sempre migliori prospettive",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "cerchi davvero nuove occasioni",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "cerchi davvero nuove possibilità",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "cerchi davvero nuove prospettive",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "cerchi davvero diverse occasioni",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "cerchi davvero diverse possibilità",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "cerchi davvero diverse prospettive",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "cerchi davvero migliori occasioni",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "cerchi davvero migliori possibilità",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "cerchi davvero migliori prospettive",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "cerchi ancora nuove occasioni",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "cerchi ancora nuove possibilità",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "cerchi ancora nuove prospettive",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "cerchi ancora diverse occasioni",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "cerchi ancora diverse possibilità",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "cerchi ancora diverse prospettive",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "cerchi ancora migliori occasioni",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "cerchi ancora migliori possibilità",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "cerchi ancora migliori prospettive",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "cerchi sempre nuove occasioni",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "cerchi sempre nuove possibilità",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "cerchi sempre nuove prospettive",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "cerchi sempre diverse occasioni",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "cerchi sempre diverse possibilità",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "cerchi sempre diverse prospettive",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "cerchi sempre migliori occasioni",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "cerchi sempre migliori possibilità",
+      "status": "GENERATED_PRODUCT"
+    },
+    {
+      "surface": "cerchi sempre migliori prospettive",
+      "status": "GENERATED_PRODUCT"
+    }
+  ],
+  "manifest": {
+    "metrics": {
+      "n_pages": 12,
+      "n_forms": 12,
+      "n_occ": 24,
+      "product_n": 81,
+      "symbols": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ]
+    },
+    "lexica": {
+      "square": [
+        "meriti",
+        "desideri",
+        "cerchi"
+      ],
+      "triangle": [
+        "davvero",
+        "ancora",
+        "sempre"
+      ],
+      "rhombus": [
+        "nuove",
+        "diverse",
+        "migliori"
+      ],
+      "circle": [
+        "occasioni",
+        "possibilità",
+        "prospettive"
+      ]
+    },
+    "lock": {
+      "square": {
+        "role": "V",
+        "require_tag_substr": [
+          "VER:ind+pres+2+s"
+        ]
+      },
+      "triangle": {
+        "role": "ADV",
+        "require_tag_substr": [
+          "ADV"
+        ]
+      },
+      "rhombus": {
+        "role": "ADJ",
+        "require_tag_substr": [
+          "ADJ:pos+f+p"
+        ]
+      },
+      "circle": {
+        "role": "NOUN",
+        "require_tag_substr": [
+          "NOUN-F:p"
+        ]
+      }
+    }
+  },
+  "verification": {
+    "preflight": {
+      "symbols": {
+        "square": {
+          "N": 3,
+          "d": 2,
+          "P_symbol": 3,
+          "P_max": 3,
+          "r_max": 2,
+          "N_required_by_r": 3,
+          "checks_theoretical": {
+            "N_ge_d": true,
+            "P_le_Pmax": true,
+            "N_ge_ceil_Pd_r": true
+          },
+          "checks_actual_pages": {
+            "no_duplicate_page_sets": true,
+            "no_internal_duplicates": true,
+            "density_equals_d": true,
+            "no_forms_outside_vocab": true,
+            "max_freq_le_r_max": true,
+            "printed_subset_of_declared": true
+          },
+          "checks": {
+            "N_ge_d": true,
+            "P_le_Pmax": true,
+            "N_ge_ceil_Pd_r": true,
+            "no_duplicate_page_sets": true,
+            "no_internal_duplicates": true,
+            "density_equals_d": true,
+            "no_forms_outside_vocab": true,
+            "max_freq_le_r_max": true,
+            "printed_subset_of_declared": true
+          },
+          "all_necessary_ok": true,
+          "duplicate_page_sets": 0,
+          "internal_duplicates": false,
+          "wrong_density": false,
+          "forms_outside_vocab": [],
+          "undeclared_printed": [],
+          "unused_declared_vocab": [],
+          "freq_per_form": {
+            "cerchi": 2,
+            "desideri": 2,
+            "meriti": 2
+          },
+          "max_freq": 2,
+          "jaccard_pairs": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333333
+          ],
+          "jaccard_mean": 0.3333333333333333,
+          "jaccard_max": 0.3333333333333333,
+          "NOTE": "bound teorici != validazione pagine; max_freq reale deve rispettare r_max"
+        },
+        "triangle": {
+          "N": 3,
+          "d": 2,
+          "P_symbol": 3,
+          "P_max": 3,
+          "r_max": 2,
+          "N_required_by_r": 3,
+          "checks_theoretical": {
+            "N_ge_d": true,
+            "P_le_Pmax": true,
+            "N_ge_ceil_Pd_r": true
+          },
+          "checks_actual_pages": {
+            "no_duplicate_page_sets": true,
+            "no_internal_duplicates": true,
+            "density_equals_d": true,
+            "no_forms_outside_vocab": true,
+            "max_freq_le_r_max": true,
+            "printed_subset_of_declared": true
+          },
+          "checks": {
+            "N_ge_d": true,
+            "P_le_Pmax": true,
+            "N_ge_ceil_Pd_r": true,
+            "no_duplicate_page_sets": true,
+            "no_internal_duplicates": true,
+            "density_equals_d": true,
+            "no_forms_outside_vocab": true,
+            "max_freq_le_r_max": true,
+            "printed_subset_of_declared": true
+          },
+          "all_necessary_ok": true,
+          "duplicate_page_sets": 0,
+          "internal_duplicates": false,
+          "wrong_density": false,
+          "forms_outside_vocab": [],
+          "undeclared_printed": [],
+          "unused_declared_vocab": [],
+          "freq_per_form": {
+            "ancora": 2,
+            "sempre": 2,
+            "davvero": 2
+          },
+          "max_freq": 2,
+          "jaccard_pairs": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333333
+          ],
+          "jaccard_mean": 0.3333333333333333,
+          "jaccard_max": 0.3333333333333333,
+          "NOTE": "bound teorici != validazione pagine; max_freq reale deve rispettare r_max"
+        },
+        "rhombus": {
+          "N": 3,
+          "d": 2,
+          "P_symbol": 3,
+          "P_max": 3,
+          "r_max": 2,
+          "N_required_by_r": 3,
+          "checks_theoretical": {
+            "N_ge_d": true,
+            "P_le_Pmax": true,
+            "N_ge_ceil_Pd_r": true
+          },
+          "checks_actual_pages": {
+            "no_duplicate_page_sets": true,
+            "no_internal_duplicates": true,
+            "density_equals_d": true,
+            "no_forms_outside_vocab": true,
+            "max_freq_le_r_max": true,
+            "printed_subset_of_declared": true
+          },
+          "checks": {
+            "N_ge_d": true,
+            "P_le_Pmax": true,
+            "N_ge_ceil_Pd_r": true,
+            "no_duplicate_page_sets": true,
+            "no_internal_duplicates": true,
+            "density_equals_d": true,
+            "no_forms_outside_vocab": true,
+            "max_freq_le_r_max": true,
+            "printed_subset_of_declared": true
+          },
+          "all_necessary_ok": true,
+          "duplicate_page_sets": 0,
+          "internal_duplicates": false,
+          "wrong_density": false,
+          "forms_outside_vocab": [],
+          "undeclared_printed": [],
+          "unused_declared_vocab": [],
+          "freq_per_form": {
+            "migliori": 2,
+            "nuove": 2,
+            "diverse": 2
+          },
+          "max_freq": 2,
+          "jaccard_pairs": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333333
+          ],
+          "jaccard_mean": 0.3333333333333333,
+          "jaccard_max": 0.3333333333333333,
+          "NOTE": "bound teorici != validazione pagine; max_freq reale deve rispettare r_max"
+        },
+        "circle": {
+          "N": 3,
+          "d": 2,
+          "P_symbol": 3,
+          "P_max": 3,
+          "r_max": 2,
+          "N_required_by_r": 3,
+          "checks_theoretical": {
+            "N_ge_d": true,
+            "P_le_Pmax": true,
+            "N_ge_ceil_Pd_r": true
+          },
+          "checks_actual_pages": {
+            "no_duplicate_page_sets": true,
+            "no_internal_duplicates": true,
+            "density_equals_d": true,
+            "no_forms_outside_vocab": true,
+            "max_freq_le_r_max": true,
+            "printed_subset_of_declared": true
+          },
+          "checks": {
+            "N_ge_d": true,
+            "P_le_Pmax": true,
+            "N_ge_ceil_Pd_r": true,
+            "no_duplicate_page_sets": true,
+            "no_internal_duplicates": true,
+            "density_equals_d": true,
+            "no_forms_outside_vocab": true,
+            "max_freq_le_r_max": true,
+            "printed_subset_of_declared": true
+          },
+          "all_necessary_ok": true,
+          "duplicate_page_sets": 0,
+          "internal_duplicates": false,
+          "wrong_density": false,
+          "forms_outside_vocab": [],
+          "undeclared_printed": [],
+          "unused_declared_vocab": [],
+          "freq_per_form": {
+            "possibilità": 2,
+            "prospettive": 2,
+            "occasioni": 2
+          },
+          "max_freq": 2,
+          "jaccard_pairs": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333333
+          ],
+          "jaccard_mean": 0.3333333333333333,
+          "jaccard_max": 0.3333333333333333,
+          "NOTE": "bound teorici != validazione pagine; max_freq reale deve rispettare r_max"
+        }
+      },
+      "product_theoretical": 81,
+      "preflight_pass": true
+    },
+    "machine_pass_n": 81,
+    "machine_total": 81,
+    "CERTIFIED": false,
+    "EDITORIAL_APPROVED": false,
+    "SCALE_100x60_DEMONSTRATED": false
+  },
+  "limits": {
+    "note": "micro-gate S00; non scala commerciale",
+    "no_digital_filter_for_reader": true
+  }
+}

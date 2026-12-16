@@ -1,0 +1,1584 @@
+{
+  "seeds": [
+    {
+      "id": "GPT-SEM-A-01",
+      "text": "La reputazione non coincide con la nostra storia.",
+      "parts": [
+        "La reputazione",
+        "non coincide con",
+        "la nostra storia."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "coincide"
+      ]
+    },
+    {
+      "id": "GPT-SEM-A-02",
+      "text": "Un ritratto lascia fuori il peso delle contraddizioni.",
+      "parts": [
+        "Un ritratto",
+        "lascia fuori",
+        "il peso delle contraddizioni."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "lascia"
+      ]
+    },
+    {
+      "id": "GPT-SEM-A-03",
+      "text": "Il ruolo che occupiamo racconta solo in parte ciò che desideriamo.",
+      "parts": [
+        "Il ruolo che occupiamo",
+        "racconta solo in parte",
+        "ciò che desideriamo."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "occupiamo",
+        "racconta",
+        "desideriamo"
+      ]
+    },
+    {
+      "id": "GPT-SEM-B-01",
+      "text": "Dopo un lungo silenzio, certe domande assumono un altro peso.",
+      "parts": [
+        "Dopo un lungo silenzio,",
+        "certe domande",
+        "assumono un altro peso."
+      ],
+      "functions": [
+        "broken",
+        "nominal",
+        "predicate"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "assumono"
+      ]
+    },
+    {
+      "id": "GPT-SEM-B-02",
+      "text": "Al ritorno, i luoghi familiari mostrano dettagli dimenticati.",
+      "parts": [
+        "Al ritorno,",
+        "i luoghi familiari",
+        "mostrano dettagli dimenticati."
+      ],
+      "functions": [
+        "broken",
+        "nominal",
+        "predicate"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "mostrano"
+      ]
+    },
+    {
+      "id": "GPT-SEM-B-03",
+      "text": "Con gli anni, alcune priorità smettono di sembrare inevitabili.",
+      "parts": [
+        "Con gli anni,",
+        "alcune priorità",
+        "smettono di sembrare inevitabili."
+      ],
+      "functions": [
+        "broken",
+        "nominal",
+        "predicate"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "smettono"
+      ]
+    },
+    {
+      "id": "GPT-SEM-C-01",
+      "text": "Un disaccordo rispettoso lascia spazio a una scelta autonoma.",
+      "parts": [
+        "Un disaccordo rispettoso",
+        "lascia spazio a",
+        "una scelta autonoma."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "lascia"
+      ]
+    },
+    {
+      "id": "GPT-SEM-C-02",
+      "text": "Una domanda sincera può interrompere un equivoco antico.",
+      "parts": [
+        "Una domanda sincera",
+        "può interrompere",
+        "un equivoco antico."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "può"
+      ]
+    },
+    {
+      "id": "GPT-SEM-C-03",
+      "text": "Un gesto di premura non sostituisce il diritto di decidere.",
+      "parts": [
+        "Un gesto di premura",
+        "non sostituisce",
+        "il diritto di decidere."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "sostituisce"
+      ]
+    },
+    {
+      "id": "GPT-SEM-D-01",
+      "text": "Quanto ci costa ammettere un errore davanti agli altri?",
+      "parts": [
+        "Quanto ci costa",
+        "ammettere un errore",
+        "davanti agli altri?"
+      ],
+      "functions": [
+        "predicate",
+        "nominal",
+        "unknown"
+      ],
+      "whole_function": "predicate",
+      "candidates": []
+    },
+    {
+      "id": "GPT-SEM-D-02",
+      "text": "Che cosa cambia nel rivedere un'opinione quando arrivano nuove prove?",
+      "parts": [
+        "Che cosa cambia nel",
+        "rivedere un'opinione",
+        "quando arrivano nuove prove?"
+      ],
+      "functions": [
+        "unknown",
+        "nominal",
+        "unknown"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "cambia",
+        "arrivano"
+      ]
+    },
+    {
+      "id": "GPT-SEM-D-03",
+      "text": "A che cosa serve cercare un'altra spiegazione prima di concludere?",
+      "parts": [
+        "A che cosa serve",
+        "cercare un'altra spiegazione",
+        "prima di concludere?"
+      ],
+      "functions": [
+        "unknown",
+        "nominal",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "serve"
+      ]
+    },
+    {
+      "id": "GPT-SEM-E-01",
+      "text": "Come una foglia che cade, certe abitudini possono perdere la loro funzione.",
+      "parts": [
+        "Come una foglia che cade,",
+        "certe abitudini",
+        "possono perdere la loro funzione."
+      ],
+      "functions": [
+        "broken",
+        "nominal",
+        "predicate"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "cade",
+        "possono"
+      ]
+    },
+    {
+      "id": "GPT-SEM-E-02",
+      "text": "Come la luce tra le nuvole, una possibilità può mostrarsi per poco.",
+      "parts": [
+        "Come la luce tra le nuvole,",
+        "una possibilità",
+        "può mostrarsi per poco."
+      ],
+      "functions": [
+        "broken",
+        "nominal",
+        "unknown"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "può"
+      ]
+    },
+    {
+      "id": "GPT-SEM-E-03",
+      "text": "Come i cerchi nell'acqua, un gesto minimo può avere effetti lontani.",
+      "parts": [
+        "Come i cerchi nell'acqua,",
+        "un gesto minimo",
+        "può avere effetti lontani."
+      ],
+      "functions": [
+        "broken",
+        "nominal",
+        "predicate"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "può"
+      ]
+    },
+    {
+      "id": "GPT-SEM-F-01",
+      "text": "Lasciare un margine al caso può aprire una strada imprevista.",
+      "parts": [
+        "Lasciare un margine al caso",
+        "può aprire",
+        "una strada imprevista."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "può"
+      ]
+    },
+    {
+      "id": "GPT-SEM-F-02",
+      "text": "Disegnare senza un progetto permette di esplorare ciò che non sappiamo nominare.",
+      "parts": [
+        "Disegnare senza un progetto",
+        "permette di esplorare",
+        "ciò che non sappiamo nominare."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "permette",
+        "sappiamo"
+      ]
+    },
+    {
+      "id": "GPT-SEM-F-03",
+      "text": "Accettare una bozza imperfetta ridimensiona il bisogno di approvazione.",
+      "parts": [
+        "Accettare una bozza imperfetta",
+        "ridimensiona",
+        "il bisogno di approvazione."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "ridimensiona"
+      ]
+    },
+    {
+      "id": "GPT-SEM-G-01",
+      "text": "La fermezza non legittima l'umiliazione altrui.",
+      "parts": [
+        "La fermezza",
+        "non legittima",
+        "l'umiliazione altrui."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": []
+    },
+    {
+      "id": "GPT-SEM-G-02",
+      "text": "Il rispetto non esige un consenso forzato.",
+      "parts": [
+        "Il rispetto",
+        "non esige",
+        "un consenso forzato."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "esige"
+      ]
+    },
+    {
+      "id": "GPT-SEM-G-03",
+      "text": "La lealtà non giustifica il silenzio imposto.",
+      "parts": [
+        "La lealtà",
+        "non giustifica",
+        "il silenzio imposto."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "giustifica",
+        "imposto"
+      ]
+    },
+    {
+      "id": "GPT-SEM-H-01",
+      "text": "Un'ambizione può nascondere il timore di essere irrilevanti.",
+      "parts": [
+        "Un'ambizione",
+        "può nascondere",
+        "il timore di essere irrilevanti."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "può"
+      ]
+    },
+    {
+      "id": "GPT-SEM-H-02",
+      "text": "La nostalgia mette in discussione ciò che chiamiamo progresso.",
+      "parts": [
+        "La nostalgia",
+        "mette in discussione",
+        "ciò che chiamiamo progresso."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "mette",
+        "chiamiamo"
+      ]
+    },
+    {
+      "id": "GPT-SEM-H-03",
+      "text": "Il bisogno di appartenenza non cancella le ragioni del dissenso.",
+      "parts": [
+        "Il bisogno di appartenenza",
+        "non cancella",
+        "le ragioni del dissenso."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "cancella"
+      ]
+    },
+    {
+      "id": "GPT-SEM-J-01",
+      "text": "Quando un progetto si interrompe, le competenze acquisite non scompaiono.",
+      "parts": [
+        "Quando un progetto si interrompe,",
+        "le competenze acquisite",
+        "non scompaiono."
+      ],
+      "functions": [
+        "broken",
+        "nominal",
+        "predicate"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "interrompe",
+        "scompaiono"
+      ]
+    },
+    {
+      "id": "GPT-SEM-J-02",
+      "text": "Se la strada cambia, il punto di partenza conserva il proprio significato.",
+      "parts": [
+        "Se la strada cambia,",
+        "il punto di partenza",
+        "conserva il proprio significato."
+      ],
+      "functions": [
+        "broken",
+        "nominal",
+        "predicate"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "cambia"
+      ]
+    },
+    {
+      "id": "GPT-SEM-J-03",
+      "text": "Dopo una decisione difficile, l'incertezza può restare legittima.",
+      "parts": [
+        "Dopo una decisione difficile,",
+        "l'incertezza",
+        "può restare legittima."
+      ],
+      "functions": [
+        "broken",
+        "nominal",
+        "unknown"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "può"
+      ]
+    },
+    {
+      "id": "GPT-SEM-K-01",
+      "text": "Ascoltare una critica non significa accettare ogni giudizio.",
+      "parts": [
+        "Ascoltare una critica",
+        "non significa",
+        "accettare ogni giudizio."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "significa"
+      ]
+    },
+    {
+      "id": "GPT-SEM-K-02",
+      "text": "Riconoscere la paura altrui è diverso dal farsene interamente carico.",
+      "parts": [
+        "Riconoscere la paura altrui",
+        "è diverso dal",
+        "farsene interamente carico."
+      ],
+      "functions": [
+        "nominal",
+        "unknown",
+        "unknown"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "è"
+      ]
+    },
+    {
+      "id": "GPT-SEM-K-03",
+      "text": "Dare tempo a una risposta lascia aperta la possibilità del dialogo.",
+      "parts": [
+        "Dare tempo a una risposta",
+        "lascia aperta",
+        "la possibilità del dialogo."
+      ],
+      "functions": [
+        "unknown",
+        "unknown",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "lascia"
+      ]
+    },
+    {
+      "id": "GPT-SEM-L-01",
+      "text": "Non tutte le alternative meritano lo stesso investimento di energie.",
+      "parts": [
+        "Non tutte le alternative",
+        "meritano",
+        "lo stesso investimento di energie."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "meritano"
+      ]
+    },
+    {
+      "id": "GPT-SEM-L-02",
+      "text": "Una possibilità in meno può cambiare il modo di usare le altre.",
+      "parts": [
+        "Una possibilità in meno",
+        "può cambiare",
+        "il modo di usare le altre."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "può"
+      ]
+    },
+    {
+      "id": "GPT-SEM-L-03",
+      "text": "Il diritto di scegliere convive con le conseguenze delle proprie azioni.",
+      "parts": [
+        "Il diritto di scegliere",
+        "convive con",
+        "le conseguenze delle proprie azioni."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "convive"
+      ]
+    },
+    {
+      "id": "GPT-SEM-M-01",
+      "text": "Confutare una supposizione rende visibile un limite del nostro ragionamento.",
+      "parts": [
+        "Confutare una supposizione",
+        "rende visibile",
+        "un limite del nostro ragionamento."
+      ],
+      "functions": [
+        "nominal",
+        "unknown",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "rende"
+      ]
+    },
+    {
+      "id": "GPT-SEM-M-02",
+      "text": "Cambiare metodo può rivelare una domanda formulata male.",
+      "parts": [
+        "Cambiare metodo",
+        "può rivelare",
+        "una domanda formulata male."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "può"
+      ]
+    },
+    {
+      "id": "GPT-SEM-M-03",
+      "text": "Ripetere una prova aiuta a distinguere il caso da una regolarità.",
+      "parts": [
+        "Ripetere una prova",
+        "aiuta a distinguere",
+        "il caso da una regolarità."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "aiuta"
+      ]
+    },
+    {
+      "id": "GPT-SEM-N-01",
+      "text": "Quando tutto sembra urgente, una pausa può restituire proporzione.",
+      "parts": [
+        "Quando tutto sembra urgente,",
+        "una pausa",
+        "può restituire proporzione."
+      ],
+      "functions": [
+        "broken",
+        "nominal",
+        "predicate"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "sembra",
+        "può"
+      ]
+    },
+    {
+      "id": "GPT-SEM-N-02",
+      "text": "Nella scelta del necessario, il superfluo non è sempre un nemico.",
+      "parts": [
+        "Nella scelta del necessario,",
+        "il superfluo",
+        "non è sempre un nemico."
+      ],
+      "functions": [
+        "broken",
+        "nominal",
+        "predicate"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "è"
+      ]
+    },
+    {
+      "id": "GPT-SEM-N-03",
+      "text": "Davanti a troppi impegni, il limite può diventare una priorità esplicita.",
+      "parts": [
+        "Davanti a troppi impegni,",
+        "il limite",
+        "può diventare una priorità esplicita."
+      ],
+      "functions": [
+        "broken",
+        "nominal",
+        "predicate"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "può"
+      ]
+    },
+    {
+      "id": "GPT-SEM-P-01",
+      "text": "Chiedere sostegno non diminuisce la dignità personale.",
+      "parts": [
+        "Chiedere sostegno",
+        "non diminuisce",
+        "la dignità personale."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "diminuisce"
+      ]
+    },
+    {
+      "id": "GPT-SEM-P-02",
+      "text": "Un passo prudente non esclude una decisione coraggiosa.",
+      "parts": [
+        "Un passo prudente",
+        "non esclude",
+        "una decisione coraggiosa."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "esclude"
+      ]
+    },
+    {
+      "id": "GPT-SEM-P-03",
+      "text": "Esprimere un timore può chiarire la posta in gioco.",
+      "parts": [
+        "Esprimere un timore",
+        "può chiarire",
+        "la posta in gioco."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "può"
+      ]
+    },
+    {
+      "id": "GPT-SEM-Q-01",
+      "text": "Che cosa perdiamo nel pretendere risposte definitive a ogni domanda?",
+      "parts": [
+        "Che cosa perdiamo nel",
+        "pretendere risposte definitive",
+        "a ogni domanda?"
+      ],
+      "functions": [
+        "unknown",
+        "nominal",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "perdiamo"
+      ]
+    },
+    {
+      "id": "GPT-SEM-Q-02",
+      "text": "È necessario prendere posizione prima di avere elementi sufficienti?",
+      "parts": [
+        "È necessario",
+        "prendere posizione",
+        "prima di avere elementi sufficienti?"
+      ],
+      "functions": [
+        "predicate",
+        "nominal",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "è"
+      ]
+    },
+    {
+      "id": "GPT-SEM-Q-03",
+      "text": "Quale libertà resta nel sospendere un giudizio davanti a un fatto ambiguo?",
+      "parts": [
+        "Quale libertà resta nel",
+        "sospendere un giudizio",
+        "davanti a un fatto ambiguo?"
+      ],
+      "functions": [
+        "unknown",
+        "nominal",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "resta"
+      ]
+    },
+    {
+      "id": "GPT-SEM-R-01",
+      "text": "Una vicinanza autentica può rispettare il bisogno di solitudine.",
+      "parts": [
+        "Una vicinanza autentica",
+        "può rispettare",
+        "il bisogno di solitudine."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "può"
+      ]
+    },
+    {
+      "id": "GPT-SEM-R-02",
+      "text": "La confidenza non autorizza una curiosità indiscreta.",
+      "parts": [
+        "La confidenza",
+        "non autorizza",
+        "una curiosità indiscreta."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "autorizza"
+      ]
+    },
+    {
+      "id": "GPT-SEM-R-03",
+      "text": "Una distanza scelta lascia spazio a un legame meno invadente.",
+      "parts": [
+        "Una distanza scelta",
+        "lascia spazio a",
+        "un legame meno invadente."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "lascia"
+      ]
+    },
+    {
+      "id": "GPT-SEM-S-01",
+      "text": "Dopo un addio, un ricordo può cambiare senza svanire.",
+      "parts": [
+        "Dopo un addio,",
+        "un ricordo",
+        "può cambiare senza svanire."
+      ],
+      "functions": [
+        "broken",
+        "nominal",
+        "predicate"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "può"
+      ]
+    },
+    {
+      "id": "GPT-SEM-S-02",
+      "text": "Davanti a ciò che finisce, una parola conserva il suo valore.",
+      "parts": [
+        "Davanti a ciò che finisce,",
+        "una parola",
+        "conserva il suo valore."
+      ],
+      "functions": [
+        "broken",
+        "nominal",
+        "predicate"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "finisce"
+      ]
+    },
+    {
+      "id": "GPT-SEM-S-03",
+      "text": "Nel tempo del lutto, il silenzio non è una mancanza di affetto.",
+      "parts": [
+        "Nel tempo del lutto,",
+        "il silenzio",
+        "non è una mancanza di affetto."
+      ],
+      "functions": [
+        "broken",
+        "nominal",
+        "predicate"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "è"
+      ]
+    },
+    {
+      "id": "GPT-SEM-T-01",
+      "text": "Una regola condivisa ha bisogno di ragioni comprensibili.",
+      "parts": [
+        "Una regola condivisa",
+        "ha bisogno di",
+        "ragioni comprensibili."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "ha"
+      ]
+    },
+    {
+      "id": "GPT-SEM-T-02",
+      "text": "Il dissenso civile può proteggere una decisione comune.",
+      "parts": [
+        "Il dissenso civile",
+        "può proteggere",
+        "una decisione comune."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "può"
+      ]
+    },
+    {
+      "id": "GPT-SEM-T-03",
+      "text": "L'ospitalità non annulla le differenze di chi arriva.",
+      "parts": [
+        "L'ospitalità",
+        "non annulla",
+        "le differenze di chi arriva."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "annulla",
+        "arriva"
+      ]
+    },
+    {
+      "id": "GPT-SEM-U-01",
+      "text": "Una crepa nella pietra racconta un cambiamento quasi invisibile.",
+      "parts": [
+        "Una crepa nella pietra",
+        "racconta",
+        "un cambiamento quasi invisibile."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "racconta"
+      ]
+    },
+    {
+      "id": "GPT-SEM-U-02",
+      "text": "Un rumore inatteso interrompe l'abitudine dello sguardo.",
+      "parts": [
+        "Un rumore inatteso",
+        "interrompe",
+        "l'abitudine dello sguardo."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "interrompe"
+      ]
+    },
+    {
+      "id": "GPT-SEM-U-03",
+      "text": "Un dettaglio trascurato può ridisegnare il significato di un insieme.",
+      "parts": [
+        "Un dettaglio trascurato",
+        "può ridisegnare",
+        "il significato di un insieme."
+      ],
+      "functions": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "unknown",
+      "candidates": [
+        "può"
+      ]
+    },
+    {
+      "id": "GPT-SEM-V-01",
+      "text": "Quando ti senti sopraffatto, concediti una pausa prima di decidere.",
+      "parts": [
+        "Quando ti senti sopraffatto,",
+        "concediti",
+        "una pausa prima di decidere."
+      ],
+      "functions": [
+        "broken",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "senti",
+        "concediti"
+      ]
+    },
+    {
+      "id": "GPT-SEM-V-02",
+      "text": "Se hai bisogno di sostegno, prova a formulare una richiesta concreta.",
+      "parts": [
+        "Se hai bisogno di sostegno,",
+        "prova a formulare",
+        "una richiesta concreta."
+      ],
+      "functions": [
+        "broken",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "hai"
+      ]
+    },
+    {
+      "id": "GPT-SEM-V-03",
+      "text": "Al termine di una giornata, riconosci un limite che hai rispettato.",
+      "parts": [
+        "Al termine di una giornata,",
+        "riconosci",
+        "un limite che hai rispettato."
+      ],
+      "functions": [
+        "broken",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "riconosci",
+        "hai"
+      ]
+    },
+    {
+      "id": "GPT-SEM-W-01",
+      "text": "Prima di una scelta importante, considera il costo delle alternative.",
+      "parts": [
+        "Prima di una scelta importante,",
+        "considera",
+        "il costo delle alternative."
+      ],
+      "functions": [
+        "broken",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "considera"
+      ]
+    },
+    {
+      "id": "GPT-SEM-W-02",
+      "text": "Se due strade ti attirano, distingui i desideri dalle aspettative altrui.",
+      "parts": [
+        "Se due strade ti attirano,",
+        "distingui",
+        "i desideri dalle aspettative altrui."
+      ],
+      "functions": [
+        "broken",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "attirano",
+        "distingui"
+      ]
+    },
+    {
+      "id": "GPT-SEM-W-03",
+      "text": "Nel dubbio su un impegno, valuta il tempo che puoi dedicarvi.",
+      "parts": [
+        "Nel dubbio su un impegno,",
+        "valuta",
+        "il tempo che puoi dedicarvi."
+      ],
+      "functions": [
+        "broken",
+        "ambiguous",
+        "nominal"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "puoi"
+      ]
+    },
+    {
+      "id": "GPT-SEM-X-01",
+      "text": "Prima di attribuire intenzioni, verifica ciò che hai compreso.",
+      "parts": [
+        "Prima di attribuire intenzioni,",
+        "verifica",
+        "ciò che hai compreso."
+      ],
+      "functions": [
+        "broken",
+        "ambiguous",
+        "nominal"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "hai"
+      ]
+    },
+    {
+      "id": "GPT-SEM-X-02",
+      "text": "Durante un disaccordo, esprimi il bisogno che vuoi difendere.",
+      "parts": [
+        "Durante un disaccordo,",
+        "esprimi",
+        "il bisogno che vuoi difendere."
+      ],
+      "functions": [
+        "broken",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "esprimi",
+        "vuoi"
+      ]
+    },
+    {
+      "id": "GPT-SEM-X-03",
+      "text": "Se una richiesta ti mette a disagio, chiarisci il confine che desideri mantenere.",
+      "parts": [
+        "Se una richiesta ti mette a disagio,",
+        "chiarisci",
+        "il confine che desideri mantenere."
+      ],
+      "functions": [
+        "broken",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "mette",
+        "chiarisci"
+      ]
+    },
+    {
+      "id": "GPT-SEM-Y-01",
+      "text": "Quando un metodo non funziona, prova a isolare una variabile alla volta.",
+      "parts": [
+        "Quando un metodo non funziona,",
+        "prova a isolare",
+        "una variabile alla volta."
+      ],
+      "functions": [
+        "broken",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "funziona"
+      ]
+    },
+    {
+      "id": "GPT-SEM-Y-02",
+      "text": "Davanti a un'idea nuova, cerca un esempio che la metta alla prova.",
+      "parts": [
+        "Davanti a un'idea nuova,",
+        "cerca",
+        "un esempio che la metta alla prova."
+      ],
+      "functions": [
+        "broken",
+        "predicate",
+        "unknown"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "cerca",
+        "metta"
+      ]
+    },
+    {
+      "id": "GPT-SEM-Y-03",
+      "text": "Se qualcosa ti sorprende, annota mentalmente la domanda che ne nasce.",
+      "parts": [
+        "Se qualcosa ti sorprende,",
+        "annota mentalmente",
+        "la domanda che ne nasce."
+      ],
+      "functions": [
+        "broken",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "sorprende",
+        "annota",
+        "nasce"
+      ]
+    },
+    {
+      "id": "GPT-SEM-Z-01",
+      "text": "Dopo un tentativo fallito, identifica ciò che puoi ancora cambiare.",
+      "parts": [
+        "Dopo un tentativo fallito,",
+        "identifica",
+        "ciò che puoi ancora cambiare."
+      ],
+      "functions": [
+        "broken",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "identifica",
+        "puoi"
+      ]
+    },
+    {
+      "id": "GPT-SEM-Z-02",
+      "text": "Se il progetto è troppo grande, individua un passo realisticamente possibile.",
+      "parts": [
+        "Se il progetto è troppo grande,",
+        "individua",
+        "un passo realisticamente possibile."
+      ],
+      "functions": [
+        "broken",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "è",
+        "individua"
+      ]
+    },
+    {
+      "id": "GPT-SEM-Z-03",
+      "text": "Quando una meta perde senso, riesamina le ragioni che ti avevano guidato.",
+      "parts": [
+        "Quando una meta perde senso,",
+        "riesamina",
+        "le ragioni che ti avevano guidato."
+      ],
+      "functions": [
+        "broken",
+        "predicate",
+        "nominal"
+      ],
+      "whole_function": "broken",
+      "candidates": [
+        "perde",
+        "riesamina",
+        "avevano"
+      ]
+    }
+  ],
+  "counter": [
+    {
+      "id": "jsonl-1",
+      "kind": "accordo",
+      "expected": "FORMAL_FAIL",
+      "reason": "Accordo: soggetto plurale senza articolo",
+      "text": "Ricordi custodisce esperienze.",
+      "parts": [
+        "Ricordi",
+        "custodisce",
+        "esperienze."
+      ],
+      "formal": "FORMAL_FAIL",
+      "reasons": [
+        "accordo"
+      ],
+      "admitted": false,
+      "tpas_patterns": 0
+    },
+    {
+      "id": "jsonl-2",
+      "kind": "oggetto",
+      "expected": "FORMAL_FAIL",
+      "reason": "Oggetto mancante",
+      "text": "La pazienza rivela .",
+      "parts": [
+        "La pazienza",
+        "rivela",
+        "."
+      ],
+      "formal": "FORMAL_FAIL",
+      "reasons": [
+        "oggetto"
+      ],
+      "admitted": false,
+      "tpas_patterns": 3
+    },
+    {
+      "id": "jsonl-3",
+      "kind": "due_frasi",
+      "expected": "FORMAL_FAIL",
+      "reason": "Due frasi autonome, viola il contratto",
+      "text": "La pazienza rivela il problema. Un altro pensiero.",
+      "parts": [
+        "La pazienza",
+        "rivela",
+        "il problema. Un altro pensiero."
+      ],
+      "formal": "FORMAL_FAIL",
+      "reasons": [
+        "frase"
+      ],
+      "admitted": false,
+      "tpas_patterns": 3
+    },
+    {
+      "id": "jsonl-4",
+      "kind": "modale",
+      "expected": "FORMAL_FAIL",
+      "reason": "Modale privo di infinito",
+      "text": "Nel silenzio, il pensiero può.",
+      "parts": [
+        "Nel silenzio,",
+        "il pensiero",
+        "può."
+      ],
+      "formal": "FORMAL_FAIL",
+      "reasons": [
+        "incompleto"
+      ],
+      "admitted": false,
+      "tpas_patterns": 7
+    },
+    {
+      "id": "jsonl-5",
+      "kind": "semantic",
+      "expected": "SEMANTIC_FAIL_OR_REVIEW",
+      "reason": "Incongruenza semantica nel contesto contemplativo, non errore morfologico",
+      "text": "La cura richiede tre chilometri.",
+      "parts": [
+        "La cura",
+        "richiede",
+        "tre chilometri."
+      ],
+      "formal": "FORMAL_PASS",
+      "reasons": [],
+      "admitted": true,
+      "tpas_patterns": 2
+    },
+    {
+      "id": "jsonl-6",
+      "kind": "fail_or_unknown",
+      "expected": "FORMAL_FAIL_OR_UNKNOWN",
+      "reason": "Lettura verbale imp nel dizionario non compatibile col ruolo N; occorre disambiguare e controllare il significato, non accettare per default",
+      "text": "La cura ascolta un limite.",
+      "parts": [
+        "La cura",
+        "ascolta",
+        "un limite."
+      ],
+      "formal": "FORMAL_PASS",
+      "reasons": [],
+      "admitted": true,
+      "tpas_patterns": 6
+    },
+    {
+      "id": "silenzio",
+      "kind": "oggetto",
+      "expected": "FORMAL_FAIL",
+      "reason": "handover REV.D / REV.E: non passa, manca l'oggetto",
+      "text": "Nel silenzio, il pensiero rivela.",
+      "parts": [
+        "Nel silenzio,",
+        "il pensiero",
+        "rivela."
+      ],
+      "formal": "FORMAL_FAIL",
+      "reasons": [
+        "oggetto"
+      ],
+      "admitted": false,
+      "tpas_patterns": null
+    },
+    {
+      "id": "revf-0",
+      "kind": "ruolo",
+      "expected": "FORMAL_FAIL",
+      "reason": "scambio di ruolo REV.F",
+      "text": "Un dubbio sincero Il volto le nostre priorità.",
+      "parts": [
+        "Un dubbio sincero",
+        "Il volto",
+        "le nostre priorità."
+      ],
+      "formal": "FORMAL_FAIL",
+      "reasons": [
+        "predicato"
+      ],
+      "admitted": false,
+      "tpas_patterns": 0
+    },
+    {
+      "id": "revf-1",
+      "kind": "ruolo",
+      "expected": "FORMAL_FAIL",
+      "reason": "scambio di ruolo REV.F",
+      "text": "Un dubbio sincero Il ricordo le nostre priorità.",
+      "parts": [
+        "Un dubbio sincero",
+        "Il ricordo",
+        "le nostre priorità."
+      ],
+      "formal": "FORMAL_FAIL",
+      "reasons": [
+        "predicato"
+      ],
+      "admitted": false,
+      "tpas_patterns": 0
+    },
+    {
+      "id": "revf-2",
+      "kind": "ruolo",
+      "expected": "FORMAL_FAIL",
+      "reason": "scambio di ruolo REV.F",
+      "text": "può gradualmente mettere in risalto Il volto a volte può affinarsi.",
+      "parts": [
+        "può gradualmente mettere in risalto",
+        "Il volto",
+        "a volte può affinarsi."
+      ],
+      "formal": "FORMAL_FAIL",
+      "reasons": [
+        "soggetto",
+        "predicato",
+        "oggetto"
+      ],
+      "admitted": false,
+      "tpas_patterns": 0
+    },
+    {
+      "id": "revf-3",
+      "kind": "ruolo",
+      "expected": "FORMAL_FAIL",
+      "reason": "scambio di ruolo REV.F",
+      "text": "Un dubbio sincero può mettere in discussione a volte può affinarsi.",
+      "parts": [
+        "Un dubbio sincero",
+        "può mettere in discussione",
+        "a volte può affinarsi."
+      ],
+      "formal": "FORMAL_FAIL",
+      "reasons": [
+        "oggetto"
+      ],
+      "admitted": false,
+      "tpas_patterns": 0
+    },
+    {
+      "id": "revf-4",
+      "kind": "ruolo",
+      "expected": "FORMAL_FAIL",
+      "reason": "scambio di ruolo REV.F",
+      "text": "Un dubbio sincero un aspetto del carattere. le nostre priorità.",
+      "parts": [
+        "Un dubbio sincero",
+        "un aspetto del carattere.",
+        "le nostre priorità."
+      ],
+      "formal": "FORMAL_FAIL",
+      "reasons": [
+        "predicato"
+      ],
+      "admitted": false,
+      "tpas_patterns": 0
+    }
+  ],
+  "weak": [
+    {
+      "id": "debole-0",
+      "kind": "debole",
+      "text": "La pazienza richiede una distanza.",
+      "whole_function": "unknown"
+    },
+    {
+      "id": "debole-1",
+      "kind": "debole",
+      "text": "Il silenzio richiede una distanza.",
+      "whole_function": "unknown"
+    },
+    {
+      "id": "debole-2",
+      "kind": "debole",
+      "text": "La cura richiede una distanza.",
+      "whole_function": "unknown"
+    },
+    {
+      "id": "debole-3",
+      "kind": "debole",
+      "text": "L'attenzione richiede una distanza.",
+      "whole_function": "unknown"
+    },
+    {
+      "id": "debole-4",
+      "kind": "debole",
+      "text": "Se la scelta pesa, cerca il silenzio.",
+      "whole_function": "broken"
+    },
+    {
+      "id": "debole-5",
+      "kind": "debole",
+      "text": "Prima di rispondere, cerca il silenzio.",
+      "whole_function": "broken"
+    },
+    {
+      "id": "debole-6",
+      "kind": "debole",
+      "text": "Nel bisogno, cerca il silenzio.",
+      "whole_function": "broken"
+    },
+    {
+      "id": "debole-7",
+      "kind": "debole",
+      "text": "Quando il passo è incerto, cerca il silenzio.",
+      "whole_function": "broken"
+    }
+  ]
+}

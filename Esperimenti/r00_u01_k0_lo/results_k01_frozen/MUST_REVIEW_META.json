@@ -1,0 +1,10 @@
+{
+  "zip": "MustReview_R00_20261210_1422_K0_LO.zip",
+  "sha256": "474c1a0f03a29464155db95ce9dc014fdc043ee43b504dc822bd4c23a82feb33",
+  "bytes": 160892,
+  "smoke": {
+    "rc": 0,
+    "tail": "{\n  \"steps_ok\": true,\n  \"level_A\": true,\n  \"level_B\": true,\n  \"level_C\": false,\n  \"M4\": true,\n  \"B\": 3.0,\n  \"dual\": {\n    \"run1_rc\": 0,\n    \"run2_rc\": 0,\n    \"identical_rc\": true\n  },\n  \"cert_verifier_rc\": 0\n}\n",
+    "err": ""
+  }
+}

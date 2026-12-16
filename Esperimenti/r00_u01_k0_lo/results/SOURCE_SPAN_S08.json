@@ -1,0 +1,42 @@
+{
+  "source_id": "U01-S08",
+  "locator": "mn20:3.3",
+  "text_full": "La sua mente si placa internamente, si stabilizza, si raccoglie, e si concentra.",
+  "span_min": "La sua mente si placa internamente",
+  "span_offsets": {
+    "start": 0,
+    "end": 34
+  },
+  "context": "La sua mente si placa internamente, si stabilizza, si raccoglie, e si concentra.",
+  "kind": "SOURCE_CONCEPT_EXTRACT",
+  "SOURCE_CORE": {
+    "natural": "La mente passa verso uno stato di quiete interiore.",
+    "formal": "BECOME_CALM(MIND) & INTERIOR(MIND)"
+  },
+  "EDITORIAL_REFORMULATION": {
+    "natural": "L'emergere della quiete interiore.",
+    "formal": "AT(INSIDE, ARISE(QUIET))",
+    "bridge": {
+      "type": "METAPHORIC_TRANSPOSITION",
+      "not": "LOGICAL_EQUIVALENCE",
+      "preserved": [
+        "passaggio_a_stato_di_quiete",
+        "carattere_interiore"
+      ],
+      "perspective_shift": "da_processo_della_mente_a_emergere_della_quiete_come_stato",
+      "implicit": [
+        "mente_come_luogo_della_quiete"
+      ],
+      "excluded": [
+        "si_placa_clitico",
+        "si_stabilizza",
+        "si_raccoglie",
+        "si_concentra",
+        "catena_completa_dei_quattro_verbi"
+      ],
+      "inside_constraint": "INSIDE solo con loc_domain=mental_interior (non spazio fisico generico)"
+    }
+  },
+  "editorial_status": "PENDING_GPT",
+  "hypothesis_supervisor": "Emergere della quiete interiore — pertinente, non ancora approvazione di tutte le formulazioni"
+}

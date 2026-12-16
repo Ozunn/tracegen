@@ -1,0 +1,367 @@
+{
+  "scenarios": {
+    "A_P3C_STRICT_ALL_START": {
+      "description": "Qualsiasi forma come inizio; ogni pagina compatibile",
+      "status": "INFEASIBLE",
+      "evidence": "ALLSTART_PROOF_030.json",
+      "adopted": false
+    },
+    "B_P3C_NATURAL_START": {
+      "description": "Inizio linguisticamente compatibile; ogni pagina compatibile",
+      "status": "OPEN_RESEARCH",
+      "M_EXACT_ignore_allstart": 267,
+      "requires_density_at_least_M": 267,
+      "D": 319,
+      "feasible_if_density_ge_M_and_density_le_D": true,
+      "adopted": false,
+      "NOTE": "ancora ostacolato da densita prodotto 60 << M se M~267"
+    },
+    "C_P3C_WINDOW_4": {
+      "description": "Inizio compatibile; copertura in 4 pagine contigue",
+      "status": "EXPERIMENT",
+      "gpt_claim": "100p x60, 97 finestre, 36569 PASS (da ZIP)",
+      "import_ok": true,
+      "local_verify": {
+        "ok": true,
+        "profile": "P3C_WINDOW",
+        "P3C_STRICT": false,
+        "EDITORIAL_PENDING": true,
+        "W": 4,
+        "n_pages": 100,
+        "n_windows": 97,
+        "open_prefixes_n": 377,
+        "window_prefix_checks": 36569,
+        "window_failures_n": 0,
+        "SINGLE_PAGE_COVERAGE": false,
+        "WINDOW_COVERAGE": true,
+        "GLOBAL_COVERAGE": true,
+        "pages_with_valid_start": 100,
+        "distinct_layouts": 100,
+        "densities": [
+          60
+        ],
+        "no_ring": true,
+        "failures_sample": [
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 0,
+            "n": 268
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 1,
+            "n": 271
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 2,
+            "n": 294
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 3,
+            "n": 282
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 4,
+            "n": 269
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 5,
+            "n": 270
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 6,
+            "n": 293
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 7,
+            "n": 281
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 8,
+            "n": 269
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 9,
+            "n": 270
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 10,
+            "n": 293
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 11,
+            "n": 282
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 12,
+            "n": 269
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 13,
+            "n": 270
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 14,
+            "n": 293
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 15,
+            "n": 282
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 16,
+            "n": 269
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 17,
+            "n": 271
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 18,
+            "n": 293
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 19,
+            "n": 281
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 20,
+            "n": 269
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 21,
+            "n": 271
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 22,
+            "n": 294
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 23,
+            "n": 282
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 24,
+            "n": 268
+          }
+        ],
+        "require_valid_starts": true,
+        "NOTE": "compromesso sperimentale; non all-start; non sostituisce P3C rigoroso"
+      },
+      "adopted": false,
+      "P3C_STRICT": false
+    },
+    "D_P3C_WINDOW_5": {
+      "description": "Inizio compatibile; copertura in 5 pagine contigue",
+      "status": "EXPERIMENT",
+      "gpt_claim": "100p x60 balanced, 96 finestre, 36192 PASS (da ZIP)",
+      "import_ok": true,
+      "local_verify": {
+        "ok": true,
+        "profile": "P3C_WINDOW",
+        "P3C_STRICT": false,
+        "EDITORIAL_PENDING": true,
+        "W": 5,
+        "n_pages": 100,
+        "n_windows": 96,
+        "open_prefixes_n": 377,
+        "window_prefix_checks": 36192,
+        "window_failures_n": 0,
+        "SINGLE_PAGE_COVERAGE": false,
+        "WINDOW_COVERAGE": true,
+        "GLOBAL_COVERAGE": true,
+        "pages_with_valid_start": 100,
+        "distinct_layouts": 100,
+        "densities": [
+          60
+        ],
+        "no_ring": true,
+        "failures_sample": [
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 0,
+            "n": 268
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 1,
+            "n": 271
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 2,
+            "n": 294
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 3,
+            "n": 282
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 4,
+            "n": 269
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 5,
+            "n": 270
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 6,
+            "n": 293
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 7,
+            "n": 281
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 8,
+            "n": 269
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 9,
+            "n": 270
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 10,
+            "n": 293
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 11,
+            "n": 282
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 12,
+            "n": 269
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 13,
+            "n": 270
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 14,
+            "n": 293
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 15,
+            "n": 282
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 16,
+            "n": 269
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 17,
+            "n": 271
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 18,
+            "n": 293
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 19,
+            "n": 281
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 20,
+            "n": 269
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 21,
+            "n": 271
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 22,
+            "n": 294
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 23,
+            "n": 282
+          },
+          {
+            "code": "SINGLE_PAGE_MISS",
+            "page": 24,
+            "n": 268
+          }
+        ],
+        "require_valid_starts": true,
+        "NOTE": "compromesso sperimentale; non all-start; non sostituisce P3C rigoroso"
+      },
+      "adopted": false,
+      "P3C_STRICT": false
+    }
+  },
+  "frequency_theorem": {
+    "P": 100,
+    "density": 60,
+    "occurrences": 6000,
+    "caps": {
+      "20": {
+        "D_min_necessary": 300,
+        "F_min_if_all_starts_and_every_page": 1500,
+        "NOTE": "necessarie non sufficienti; non vincoli editoriali approvati"
+      },
+      "25": {
+        "D_min_necessary": 240,
+        "F_min_if_all_starts_and_every_page": 960,
+        "NOTE": "necessarie non sufficienti; non vincoli editoriali approvati"
+      },
+      "30": {
+        "D_min_necessary": 200,
+        "F_min_if_all_starts_and_every_page": 800,
+        "NOTE": "necessarie non sufficienti; non vincoli editoriali approvati"
+      },
+      "40": {
+        "D_min_necessary": 150,
+        "F_min_if_all_starts_and_every_page": 450,
+        "NOTE": "necessarie non sufficienti; non vincoli editoriali approvati"
+      }
+    }
+  },
+  "author_choice_pending": true,
+  "LOCK": false,
+  "EDITORIALLY_APPROVED": false,
+  "best_for_author_idea": "B se riusciamo a far scendere M e aumentare inizi naturali; C/D per prova matematica a densita 60 con sfoglio limitato; A impossibile sul catalogo 029"
+}

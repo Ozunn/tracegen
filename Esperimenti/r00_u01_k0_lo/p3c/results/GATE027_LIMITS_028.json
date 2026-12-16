@@ -1,0 +1,6 @@
+{
+  "find_cex_bfs_UNKNOWN_vs_FALSE": "Registrato: in 027 alcuni percorsi UNKNOWN potevano essere etichettati FALSE. Non riparato in questo mandato (P3 sospeso).",
+  "cegis_exhausted_cuts_domain": "Tagli da exhausted_without_closure non validi per tutti i superinsiemi; documentare dominio prima di riuso.",
+  "cpsat_z3_027_wrappers": "Bench 027 erano wrapper/enum; 028 usa CP-SAT nativo su x[p,w] per P3C.",
+  "dfa_reduced_transitions_export": "027 riduzione reale ma parita incompleta su transizioni esportate; 028 esporta PREFIX_SUCCESSOR_MATRIX con parity_ok."
+}

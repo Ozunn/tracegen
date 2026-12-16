@@ -1,0 +1,8 @@
+{
+  "existing_guard_source_errors": [],
+  "old": 122,
+  "new": 42,
+  "total": 164,
+  "pending": 717,
+  "scope": "standalone_source_guard_only_not_project_import"
+}

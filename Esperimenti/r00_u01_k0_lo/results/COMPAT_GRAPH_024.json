@@ -1,0 +1,378 @@
+{
+  "forms_n": 14,
+  "prefix2_n": 88,
+  "distinct_pairs": 91,
+  "compatible_bidirectional": 44,
+  "incompatible": 47,
+  "self_compatible_n": 0,
+  "self_compatible": [],
+  "max_clique": 4,
+  "max_cliques_n": 24,
+  "max_cliques": [
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "piano"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "piano",
+      "qui"
+    ],
+    [
+      "ancora",
+      "cambia",
+      "dentro",
+      "piano"
+    ],
+    [
+      "ancora",
+      "cambia",
+      "piano",
+      "qui"
+    ],
+    [
+      "ancora",
+      "dentro",
+      "osserva",
+      "piano"
+    ],
+    [
+      "ancora",
+      "dentro",
+      "piano",
+      "respira"
+    ],
+    [
+      "ancora",
+      "osserva",
+      "piano",
+      "qui"
+    ],
+    [
+      "ancora",
+      "piano",
+      "qui",
+      "respira"
+    ],
+    [
+      "ascolta",
+      "dentro",
+      "oggi",
+      "piano"
+    ],
+    [
+      "ascolta",
+      "dentro",
+      "ora",
+      "piano"
+    ],
+    [
+      "ascolta",
+      "oggi",
+      "piano",
+      "qui"
+    ],
+    [
+      "ascolta",
+      "ora",
+      "piano",
+      "qui"
+    ],
+    [
+      "cambia",
+      "dentro",
+      "oggi",
+      "piano"
+    ],
+    [
+      "cambia",
+      "dentro",
+      "ora",
+      "piano"
+    ],
+    [
+      "cambia",
+      "oggi",
+      "piano",
+      "qui"
+    ],
+    [
+      "cambia",
+      "ora",
+      "piano",
+      "qui"
+    ],
+    [
+      "dentro",
+      "oggi",
+      "osserva",
+      "piano"
+    ],
+    [
+      "dentro",
+      "oggi",
+      "piano",
+      "respira"
+    ],
+    [
+      "dentro",
+      "ora",
+      "osserva",
+      "piano"
+    ],
+    [
+      "dentro",
+      "ora",
+      "piano",
+      "respira"
+    ],
+    [
+      "oggi",
+      "osserva",
+      "piano",
+      "qui"
+    ],
+    [
+      "oggi",
+      "piano",
+      "qui",
+      "respira"
+    ],
+    [
+      "ora",
+      "osserva",
+      "piano",
+      "qui"
+    ],
+    [
+      "ora",
+      "piano",
+      "qui",
+      "respira"
+    ]
+  ],
+  "gpt_expected": {
+    "pairs": 91,
+    "compat": 44,
+    "incompat": 47,
+    "self": 0,
+    "max_clique": 4,
+    "max_cliques_n": 24
+  },
+  "gpt_match": true,
+  "theorem_clique_necessary": {
+    "statement": "In P3, forme distinte di un libro universalmente valido devono formare clique EDGE",
+    "self": "Se non self-compatible, al piu' una copia stampabile in libro universalmente valido",
+    "necessary_not_sufficient": true,
+    "relative_to_H": "qui L e' unione frozen completa (controllo), non incompleta entro H",
+    "N_le_4": true,
+    "proof_sketch": "clique massima = 4; nessuna clique di 5 ⇒ impossibile N=5 forme distinte tutte mutualmente EDGE-compatibili ⇒ nessun libro P3 universale con 5 forme distinte su questo L (necessario)."
+  },
+  "conflict_sample": [
+    {
+      "pair": [
+        "ancora",
+        "dura"
+      ],
+      "ab_in_PREFIX2": false,
+      "ba_in_PREFIX2": false,
+      "edge": false,
+      "family_hint": "missing_bidirectional_prefix2"
+    },
+    {
+      "pair": [
+        "ancora",
+        "nasce"
+      ],
+      "ab_in_PREFIX2": false,
+      "ba_in_PREFIX2": false,
+      "edge": false,
+      "family_hint": "missing_bidirectional_prefix2"
+    },
+    {
+      "pair": [
+        "ancora",
+        "oggi"
+      ],
+      "ab_in_PREFIX2": false,
+      "ba_in_PREFIX2": false,
+      "edge": false,
+      "family_hint": "missing_bidirectional_prefix2"
+    },
+    {
+      "pair": [
+        "ancora",
+        "ora"
+      ],
+      "ab_in_PREFIX2": false,
+      "ba_in_PREFIX2": false,
+      "edge": false,
+      "family_hint": "missing_bidirectional_prefix2"
+    },
+    {
+      "pair": [
+        "ancora",
+        "quiete"
+      ],
+      "ab_in_PREFIX2": false,
+      "ba_in_PREFIX2": false,
+      "edge": false,
+      "family_hint": "missing_bidirectional_prefix2"
+    },
+    {
+      "pair": [
+        "ancora",
+        "tutto"
+      ],
+      "ab_in_PREFIX2": false,
+      "ba_in_PREFIX2": false,
+      "edge": false,
+      "family_hint": "missing_bidirectional_prefix2"
+    },
+    {
+      "pair": [
+        "ascolta",
+        "cambia"
+      ],
+      "ab_in_PREFIX2": false,
+      "ba_in_PREFIX2": false,
+      "edge": false,
+      "family_hint": "missing_bidirectional_prefix2"
+    },
+    {
+      "pair": [
+        "ascolta",
+        "dura"
+      ],
+      "ab_in_PREFIX2": false,
+      "ba_in_PREFIX2": false,
+      "edge": false,
+      "family_hint": "missing_bidirectional_prefix2"
+    },
+    {
+      "pair": [
+        "ascolta",
+        "nasce"
+      ],
+      "ab_in_PREFIX2": false,
+      "ba_in_PREFIX2": false,
+      "edge": false,
+      "family_hint": "missing_bidirectional_prefix2"
+    },
+    {
+      "pair": [
+        "ascolta",
+        "osserva"
+      ],
+      "ab_in_PREFIX2": false,
+      "ba_in_PREFIX2": false,
+      "edge": false,
+      "family_hint": "missing_bidirectional_prefix2"
+    },
+    {
+      "pair": [
+        "ascolta",
+        "quiete"
+      ],
+      "ab_in_PREFIX2": false,
+      "ba_in_PREFIX2": false,
+      "edge": false,
+      "family_hint": "missing_bidirectional_prefix2"
+    },
+    {
+      "pair": [
+        "ascolta",
+        "respira"
+      ],
+      "ab_in_PREFIX2": false,
+      "ba_in_PREFIX2": false,
+      "edge": false,
+      "family_hint": "missing_bidirectional_prefix2"
+    },
+    {
+      "pair": [
+        "ascolta",
+        "tutto"
+      ],
+      "ab_in_PREFIX2": false,
+      "ba_in_PREFIX2": false,
+      "edge": false,
+      "family_hint": "missing_bidirectional_prefix2"
+    },
+    {
+      "pair": [
+        "cambia",
+        "dura"
+      ],
+      "ab_in_PREFIX2": false,
+      "ba_in_PREFIX2": false,
+      "edge": false,
+      "family_hint": "missing_bidirectional_prefix2"
+    },
+    {
+      "pair": [
+        "cambia",
+        "nasce"
+      ],
+      "ab_in_PREFIX2": false,
+      "ba_in_PREFIX2": false,
+      "edge": false,
+      "family_hint": "missing_bidirectional_prefix2"
+    },
+    {
+      "pair": [
+        "cambia",
+        "osserva"
+      ],
+      "ab_in_PREFIX2": false,
+      "ba_in_PREFIX2": false,
+      "edge": false,
+      "family_hint": "missing_bidirectional_prefix2"
+    },
+    {
+      "pair": [
+        "cambia",
+        "quiete"
+      ],
+      "ab_in_PREFIX2": false,
+      "ba_in_PREFIX2": false,
+      "edge": false,
+      "family_hint": "missing_bidirectional_prefix2"
+    },
+    {
+      "pair": [
+        "cambia",
+        "respira"
+      ],
+      "ab_in_PREFIX2": false,
+      "ba_in_PREFIX2": false,
+      "edge": false,
+      "family_hint": "missing_bidirectional_prefix2"
+    },
+    {
+      "pair": [
+        "dentro",
+        "dura"
+      ],
+      "ab_in_PREFIX2": false,
+      "ba_in_PREFIX2": false,
+      "edge": false,
+      "family_hint": "missing_bidirectional_prefix2"
+    },
+    {
+      "pair": [
+        "dentro",
+        "qui"
+      ],
+      "ab_in_PREFIX2": false,
+      "ba_in_PREFIX2": false,
+      "edge": false,
+      "family_hint": "missing_bidirectional_prefix2"
+    }
+  ],
+  "conflict_n": 47,
+  "note": "clique non implica automaticamente libro valido"
+}

@@ -22,6 +22,12 @@ def clear_cache() -> None:
     _italian_n_cache = None
 
 
+def peek_pool_counts() -> dict[str, Any] | None:
+    """Restituisce cache pool se calda; altrimenti None (niente Morph a freddo)."""
+    val = _cache.get("val")
+    return dict(val) if isinstance(val, dict) else None
+
+
 def _chunks(items: list[str], n: int = _CHUNK) -> list[list[str]]:
     return [items[i : i + n] for i in range(0, len(items), n)]
 
@@ -59,20 +65,30 @@ def _black_in_italian(con: sqlite3.Connection, bl_lower: list[str]) -> set[str]:
     return hit
 
 
-def _bl_key(bl_lower: list[str]) -> str:
-    if not bl_lower:
-        return "0"
-    return f"{len(bl_lower)}:{bl_lower[0]}:{bl_lower[-1]}"
+def _project_mtime_ns() -> int:
+    try:
+        from studio.services.project_store import project_path
+
+        pp = project_path()
+        return int(pp.stat().st_mtime_ns) if pp.is_file() else 0
+    except Exception:  # noqa: BLE001
+        return 0
+
+
+def _bl_key(bl_n: int, project_mtime_ns: int) -> str:
+    # Chiave stabile senza sorted(165k): mtime progetto + numerosita'.
+    return f"{project_mtime_ns}:{bl_n}"
 
 
 def pool_counts(con: sqlite3.Connection, blacklist: list[str]) -> dict[str, Any]:
     """italiane_pool, black_in_pool, restanti (non in blacklist)."""
-    bl_lower = sorted(
-        {str(x).casefold() for x in (blacklist or []) if str(x).strip()}
-    )
-    key = _bl_key(bl_lower)
+    bl_set = {str(x).casefold() for x in (blacklist or []) if str(x).strip()}
+    bl_lower = list(bl_set)
+    p_mt = _project_mtime_ns()
+    key = _bl_key(len(bl_lower), p_mt)
     now = time.time()
-    if _cache["key"] == key and _cache["val"] and (now - float(_cache["at"])) < 30:
+    # Cache lunga: invalida con clear_cache() dopo rastrello / blacklist.
+    if _cache["key"] == key and _cache["val"] and (now - float(_cache["at"])) < 600:
         return dict(_cache["val"])
     italian_n = _italian_pool_n(con)
     if not bl_lower:

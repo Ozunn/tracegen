@@ -1,0 +1,112 @@
+{
+  "tp": 9,
+  "tn": 8,
+  "fp": 0,
+  "fn": 0,
+  "other": 0,
+  "n": 17,
+  "rows": [
+    {
+      "text": "Il tempo cura le ferite.",
+      "expected": "VERIFIED_IN_DOMAIN",
+      "got": "VERIFIED_IN_DOMAIN",
+      "reason": "PASS"
+    },
+    {
+      "text": "Il tempo cura ogni ferita.",
+      "expected": "VERIFIED_IN_DOMAIN",
+      "got": "VERIFIED_IN_DOMAIN",
+      "reason": "PASS"
+    },
+    {
+      "text": "La memoria curiamo ricordi",
+      "expected": "REJECTED_IN_DOMAIN",
+      "got": "REJECTED_IN_DOMAIN",
+      "reason": "FAIL"
+    },
+    {
+      "text": "Lo tempo cura le ferite.",
+      "expected": "REJECTED_IN_DOMAIN",
+      "got": "REJECTED_IN_DOMAIN",
+      "reason": "article_allomorphy"
+    },
+    {
+      "text": "Gli sogni aprono strade.",
+      "expected": "REJECTED_IN_DOMAIN",
+      "got": "REJECTED_IN_DOMAIN",
+      "reason": "article_allomorphy"
+    },
+    {
+      "text": "Lo silenzio cambia.",
+      "expected": "REJECTED_IN_DOMAIN",
+      "got": "REJECTED_IN_DOMAIN",
+      "reason": "article_allomorphy"
+    },
+    {
+      "text": "La anima cambia.",
+      "expected": "VERIFIED_IN_DOMAIN",
+      "got": "VERIFIED_IN_DOMAIN",
+      "reason": "PASS"
+    },
+    {
+      "text": "Il tempo cura @ le ferite.",
+      "expected": "REJECTED_IN_DOMAIN",
+      "got": "REJECTED_IN_DOMAIN",
+      "reason": "input_not_fully_consumable"
+    },
+    {
+      "text": "Il tempo cura # le ferite.",
+      "expected": "REJECTED_IN_DOMAIN",
+      "got": "REJECTED_IN_DOMAIN",
+      "reason": "input_not_fully_consumable"
+    },
+    {
+      "text": "Il tempo. Cura le ferite.",
+      "expected": "REJECTED_IN_DOMAIN",
+      "got": "REJECTED_IN_DOMAIN",
+      "reason": "input_not_fully_consumable"
+    },
+    {
+      "text": "Il tempo! cura le ferite.",
+      "expected": "REJECTED_IN_DOMAIN",
+      "got": "REJECTED_IN_DOMAIN",
+      "reason": "input_not_fully_consumable"
+    },
+    {
+      "text": "Non tutto cambia.",
+      "expected": "VERIFIED_IN_DOMAIN",
+      "got": "VERIFIED_IN_DOMAIN",
+      "reason": "PASS"
+    },
+    {
+      "text": "Il dubbio è fragile.",
+      "expected": "VERIFIED_IN_DOMAIN",
+      "got": "VERIFIED_IN_DOMAIN",
+      "reason": "PASS"
+    },
+    {
+      "text": "La quiete nasce nel silenzio.",
+      "expected": "VERIFIED_IN_DOMAIN",
+      "got": "VERIFIED_IN_DOMAIN",
+      "reason": "PASS"
+    },
+    {
+      "text": "Possiamo ascoltare.",
+      "expected": "VERIFIED_IN_DOMAIN",
+      "got": "VERIFIED_IN_DOMAIN",
+      "reason": "PASS"
+    },
+    {
+      "text": "Il tempo cambia le strade.",
+      "expected": "VERIFIED_IN_DOMAIN",
+      "got": "VERIFIED_IN_DOMAIN",
+      "reason": "PASS"
+    },
+    {
+      "text": "Il tempo cambia.",
+      "expected": "VERIFIED_IN_DOMAIN",
+      "got": "VERIFIED_IN_DOMAIN",
+      "reason": "PASS"
+    }
+  ]
+}

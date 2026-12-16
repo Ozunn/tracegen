@@ -1,0 +1,1516 @@
+{
+  "status": "PASS_MACHINE_EXPANSION",
+  "mode_gate": "autonomous",
+  "n_new_words": 4,
+  "auto_new_per_symbol": {
+    "square": [
+      "mandi"
+    ],
+    "triangle": [
+      "certo"
+    ],
+    "rhombus": [
+      "salutari"
+    ],
+    "circle": [
+      "occasionali"
+    ]
+  },
+  "matched_readings": {
+    "square": [
+      {
+        "form": "mandi",
+        "lemma": "mandare",
+        "tag": "VER:ind+pres+2+s",
+        "parsed": {
+          "raw": "VER:ind+pres+2+s",
+          "pos": "VER",
+          "deriv": [
+            "VER"
+          ],
+          "infl": [
+            "ind",
+            "pres",
+            "2",
+            "s"
+          ],
+          "ok": true,
+          "mood": "ind",
+          "tense": "pres",
+          "person": "2",
+          "number": "s"
+        }
+      }
+    ],
+    "triangle": [
+      {
+        "form": "certo",
+        "lemma": "certo",
+        "tag": "ADV",
+        "parsed": {
+          "raw": "ADV",
+          "pos": "ADV",
+          "deriv": [
+            "ADV"
+          ],
+          "infl": [],
+          "ok": true
+        }
+      }
+    ],
+    "rhombus": [
+      {
+        "form": "salutari",
+        "lemma": "salutare",
+        "tag": "ADJ:pos+f+p",
+        "parsed": {
+          "raw": "ADJ:pos+f+p",
+          "pos": "ADJ",
+          "deriv": [
+            "ADJ"
+          ],
+          "infl": [
+            "pos",
+            "f",
+            "p"
+          ],
+          "ok": true,
+          "degree": "pos",
+          "gender": "f",
+          "number": "p"
+        }
+      }
+    ],
+    "circle": [
+      {
+        "form": "occasionali",
+        "lemma": "occasionale",
+        "tag": "NOUN-F:p",
+        "parsed": {
+          "raw": "NOUN-F:p",
+          "pos": "NOUN",
+          "deriv": [
+            "NOUN",
+            "F"
+          ],
+          "infl": [
+            "p"
+          ],
+          "ok": true,
+          "gender": "f",
+          "number": "p"
+        }
+      }
+    ]
+  },
+  "guided_comparison": {
+    "square": [
+      "ricordi"
+    ],
+    "triangle": [
+      "fortemente"
+    ],
+    "rhombus": [
+      "vive"
+    ],
+    "circle": [
+      "ferite"
+    ]
+  },
+  "proposal": {
+    "mode": "autonomous",
+    "attempt_budget": 40,
+    "attempts_log": [
+      {
+        "symbol": "square",
+        "form": "mandi",
+        "accept": true,
+        "attempt": 1
+      },
+      {
+        "symbol": "triangle",
+        "form": "certo",
+        "accept": true,
+        "attempt": 1
+      },
+      {
+        "symbol": "rhombus",
+        "form": "salutari",
+        "accept": true,
+        "attempt": 1
+      },
+      {
+        "symbol": "circle",
+        "form": "occasionali",
+        "accept": true,
+        "attempt": 1
+      }
+    ],
+    "search_metrics": {
+      "square": {
+        "initial": 362,
+        "filtered": 358,
+        "verified": 358,
+        "incompatible": 0,
+        "unknown": 0,
+        "kept": 80,
+        "seconds": 0.678,
+        "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+        "scan": "stratified_prefix",
+        "per_bucket": 40,
+        "ranking": "familiarity_proxy",
+        "cancelled": false
+      },
+      "triangle": {
+        "initial": 321,
+        "filtered": 294,
+        "verified": 294,
+        "incompatible": 0,
+        "unknown": 0,
+        "kept": 80,
+        "seconds": 0.401,
+        "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+        "scan": "stratified_prefix",
+        "per_bucket": 40,
+        "ranking": "familiarity_proxy",
+        "cancelled": false
+      },
+      "rhombus": {
+        "initial": 434,
+        "filtered": 418,
+        "verified": 418,
+        "incompatible": 0,
+        "unknown": 0,
+        "kept": 80,
+        "seconds": 0.545,
+        "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+        "scan": "stratified_prefix",
+        "per_bucket": 40,
+        "ranking": "familiarity_proxy",
+        "cancelled": false
+      },
+      "circle": {
+        "initial": 399,
+        "filtered": 391,
+        "verified": 391,
+        "incompatible": 0,
+        "unknown": 0,
+        "kept": 80,
+        "seconds": 0.53,
+        "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+        "scan": "stratified_prefix",
+        "per_bucket": 40,
+        "ranking": "familiarity_proxy",
+        "cancelled": false
+      }
+    },
+    "ranking_comparison": {
+      "square": {
+        "strategy_a": "alpha_poly",
+        "strategy_b": "familiarity_proxy",
+        "top_a": [
+          "malfai",
+          "imbatti",
+          "imbestialici",
+          "cadi",
+          "gemi",
+          "ungi",
+          "urgi",
+          "elidi",
+          "eludi",
+          "offri",
+          "unisci",
+          "eccedi",
+          "eleggi",
+          "emergi",
+          "emetti",
+          "illudi",
+          "imbevi",
+          "uccidi",
+          "abbatti",
+          "abbruti"
+        ],
+        "top_b": [
+          "mandi",
+          "offri",
+          "mantieni",
+          "saluti",
+          "cambi",
+          "garantisci",
+          "occupi",
+          "salvi",
+          "uccidi",
+          "cancelli",
+          "utilizzi",
+          "unisci",
+          "mangi",
+          "ignori",
+          "identifichi",
+          "abbracci",
+          "getti",
+          "gestisci",
+          "illudi",
+          "manifesti"
+        ],
+        "overlap_n": 4,
+        "only_a": [
+          "malfai",
+          "imbatti",
+          "imbestialici",
+          "cadi",
+          "gemi",
+          "ungi",
+          "urgi",
+          "elidi",
+          "eludi",
+          "eccedi",
+          "eleggi",
+          "emergi",
+          "emetti",
+          "imbevi",
+          "abbatti",
+          "abbruti"
+        ],
+        "only_b": [
+          "mandi",
+          "mantieni",
+          "saluti",
+          "cambi",
+          "garantisci",
+          "occupi",
+          "salvi",
+          "cancelli",
+          "utilizzi",
+          "mangi",
+          "ignori",
+          "identifichi",
+          "abbracci",
+          "getti",
+          "gestisci",
+          "manifesti"
+        ],
+        "doc": {
+          "alpha_poly": "unusual,polysemy,len,alpha — bias alfabetico se scan LIMIT",
+          "familiarity_proxy": "lemma_forms_n (proxy), inverse_polysemy, length_sweetspot, alpha; scan stratificato A-Z",
+          "colfis": "STUDIED; download gratuito; no formal license -> non produttivo"
+        }
+      },
+      "triangle": {
+        "strategy_a": "alpha_poly",
+        "strategy_b": "familiarity_proxy",
+        "top_a": [
+          "ecco",
+          "ieri",
+          "mica",
+          "okay",
+          "ormai",
+          "quasi",
+          "adesso",
+          "allora",
+          "almeno",
+          "chissà",
+          "ebbene",
+          "eccoci",
+          "eccola",
+          "eccole",
+          "eccoli",
+          "eccolo",
+          "eccome",
+          "eccomi",
+          "eccone",
+          "eccoti"
+        ],
+        "top_b": [
+          "certo",
+          "chiaro",
+          "sicuro",
+          "altrettanto",
+          "manco",
+          "molto",
+          "salvo",
+          "inclemente",
+          "opprimente",
+          "male",
+          "incontro",
+          "abbastanza",
+          "abilmente",
+          "acremente",
+          "acutamente",
+          "addietro",
+          "adesso",
+          "affatto",
+          "allora",
+          "almeno"
+        ],
+        "overlap_n": 3,
+        "only_a": [
+          "ecco",
+          "ieri",
+          "mica",
+          "okay",
+          "ormai",
+          "quasi",
+          "chissà",
+          "ebbene",
+          "eccoci",
+          "eccola",
+          "eccole",
+          "eccoli",
+          "eccolo",
+          "eccome",
+          "eccomi",
+          "eccone",
+          "eccoti"
+        ],
+        "only_b": [
+          "certo",
+          "chiaro",
+          "sicuro",
+          "altrettanto",
+          "manco",
+          "molto",
+          "salvo",
+          "inclemente",
+          "opprimente",
+          "male",
+          "incontro",
+          "abbastanza",
+          "abilmente",
+          "acremente",
+          "acutamente",
+          "addietro",
+          "affatto"
+        ],
+        "doc": {
+          "alpha_poly": "unusual,polysemy,len,alpha — bias alfabetico se scan LIMIT",
+          "familiarity_proxy": "lemma_forms_n (proxy), inverse_polysemy, length_sweetspot, alpha; scan stratificato A-Z",
+          "colfis": "STUDIED; download gratuito; no formal license -> non produttivo"
+        }
+      },
+      "rhombus": {
+        "strategy_a": "alpha_poly",
+        "strategy_b": "familiarity_proxy",
+        "top_a": [
+          "gaie",
+          "ulte",
+          "yoghe",
+          "caffe",
+          "calde",
+          "calve",
+          "ebbre",
+          "ebree",
+          "edite",
+          "macre",
+          "magne",
+          "obese",
+          "sacre",
+          "salde",
+          "ultre",
+          "umane",
+          "edotte",
+          "gelide",
+          "gelose",
+          "gemine"
+        ],
+        "top_b": [
+          "salutari",
+          "gemellari",
+          "salubri",
+          "editrici",
+          "galantuome",
+          "abiette",
+          "abitative",
+          "abortive",
+          "abrasive",
+          "abrogative",
+          "abuliche",
+          "abusive",
+          "cabinate",
+          "cadaune",
+          "cadette",
+          "caduche",
+          "caffe",
+          "cafonesche",
+          "cagnesche",
+          "calabre"
+        ],
+        "overlap_n": 1,
+        "only_a": [
+          "gaie",
+          "ulte",
+          "yoghe",
+          "calde",
+          "calve",
+          "ebbre",
+          "ebree",
+          "edite",
+          "macre",
+          "magne",
+          "obese",
+          "sacre",
+          "salde",
+          "ultre",
+          "umane",
+          "edotte",
+          "gelide",
+          "gelose",
+          "gemine"
+        ],
+        "only_b": [
+          "salutari",
+          "gemellari",
+          "salubri",
+          "editrici",
+          "galantuome",
+          "abiette",
+          "abitative",
+          "abortive",
+          "abrasive",
+          "abrogative",
+          "abuliche",
+          "abusive",
+          "cabinate",
+          "cadaune",
+          "cadette",
+          "caduche",
+          "cafonesche",
+          "cagnesche",
+          "calabre"
+        ],
+        "doc": {
+          "alpha_poly": "unusual,polysemy,len,alpha — bias alfabetico se scan LIMIT",
+          "familiarity_proxy": "lemma_forms_n (proxy), inverse_polysemy, length_sweetspot, alpha; scan stratificato A-Z",
+          "colfis": "STUDIED; download gratuito; no formal license -> non produttivo"
+        }
+      },
+      "circle": {
+        "strategy_a": "alpha_poly",
+        "strategy_b": "familiarity_proxy",
+        "top_a": [
+          "oche",
+          "gare",
+          "idee",
+          "iene",
+          "uova",
+          "urne",
+          "saghe",
+          "cagne",
+          "gambe",
+          "gamme",
+          "garze",
+          "gatte",
+          "gazze",
+          "icone",
+          "ielle",
+          "madri",
+          "ogive",
+          "olive",
+          "ombre",
+          "quote"
+        ],
+        "top_b": [
+          "occasionali",
+          "calabresi",
+          "ufficiali",
+          "ungheresi",
+          "quindicenni",
+          "quattordicenni",
+          "uniformi",
+          "uditrici",
+          "calcagna",
+          "abbazie",
+          "abbondanze",
+          "abiezioni",
+          "abitazioni",
+          "abitudini",
+          "abiure",
+          "abolizioni",
+          "abrasioni",
+          "abulie",
+          "acacie",
+          "accademie"
+        ],
+        "overlap_n": 0,
+        "only_a": [
+          "oche",
+          "gare",
+          "idee",
+          "iene",
+          "uova",
+          "urne",
+          "saghe",
+          "cagne",
+          "gambe",
+          "gamme",
+          "garze",
+          "gatte",
+          "gazze",
+          "icone",
+          "ielle",
+          "madri",
+          "ogive",
+          "olive",
+          "ombre",
+          "quote"
+        ],
+        "only_b": [
+          "occasionali",
+          "calabresi",
+          "ufficiali",
+          "ungheresi",
+          "quindicenni",
+          "quattordicenni",
+          "uniformi",
+          "uditrici",
+          "calcagna",
+          "abbazie",
+          "abbondanze",
+          "abiezioni",
+          "abitazioni",
+          "abitudini",
+          "abiure",
+          "abolizioni",
+          "abrasioni",
+          "abulie",
+          "acacie",
+          "accademie"
+        ],
+        "doc": {
+          "alpha_poly": "unusual,polysemy,len,alpha — bias alfabetico se scan LIMIT",
+          "familiarity_proxy": "lemma_forms_n (proxy), inverse_polysemy, length_sweetspot, alpha; scan stratificato A-Z",
+          "colfis": "STUDIED; download gratuito; no formal license -> non produttivo"
+        }
+      }
+    },
+    "proposed": {
+      "square": [
+        {
+          "form": "mandi",
+          "lemma": "mandare",
+          "via": "tag_scan_stratified",
+          "mode": "autonomous",
+          "selection": "autonomous_familiarity_rank",
+          "matched_readings": [
+            {
+              "form": "mandi",
+              "lemma": "mandare",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "familiarity_score": 808,
+          "cross_check": {
+            "symbol": "square",
+            "form": "mandi",
+            "combos_checked": 27,
+            "combos_total_theoretical": 27,
+            "pass": 27,
+            "fail": 0,
+            "unknown_valence_traces": 0,
+            "valence_pass_traces": 27,
+            "other": 0,
+            "compatible_machine": true,
+            "compatible_valence_documented": true,
+            "compatible": true,
+            "status": "FULL",
+            "sample_fail": []
+          },
+          "auto_discovered": true,
+          "editorial_human": "UNKNOWN",
+          "attempt_n": 1
+        }
+      ],
+      "triangle": [
+        {
+          "form": "certo",
+          "lemma": "certo",
+          "via": "tag_scan_stratified",
+          "mode": "autonomous",
+          "selection": "autonomous_familiarity_rank",
+          "matched_readings": [
+            {
+              "form": "certo",
+              "lemma": "certo",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "pertinent_tag": "ADV",
+          "familiarity_score": 74,
+          "cross_check": {
+            "symbol": "triangle",
+            "form": "certo",
+            "combos_checked": 36,
+            "combos_total_theoretical": 36,
+            "pass": 36,
+            "fail": 0,
+            "unknown_valence_traces": 0,
+            "valence_pass_traces": 36,
+            "other": 0,
+            "compatible_machine": true,
+            "compatible_valence_documented": true,
+            "compatible": true,
+            "status": "FULL",
+            "sample_fail": []
+          },
+          "auto_discovered": true,
+          "editorial_human": "UNKNOWN",
+          "attempt_n": 1
+        }
+      ],
+      "rhombus": [
+        {
+          "form": "salutari",
+          "lemma": "salutare",
+          "via": "tag_scan_stratified",
+          "mode": "autonomous",
+          "selection": "autonomous_familiarity_rank",
+          "matched_readings": [
+            {
+              "form": "salutari",
+              "lemma": "salutare",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "pertinent_tag": "ADJ:pos+f+p",
+          "familiarity_score": 694,
+          "cross_check": {
+            "symbol": "rhombus",
+            "form": "salutari",
+            "combos_checked": 48,
+            "combos_total_theoretical": 48,
+            "pass": 48,
+            "fail": 0,
+            "unknown_valence_traces": 0,
+            "valence_pass_traces": 48,
+            "other": 0,
+            "compatible_machine": true,
+            "compatible_valence_documented": true,
+            "compatible": true,
+            "status": "FULL",
+            "sample_fail": []
+          },
+          "auto_discovered": true,
+          "editorial_human": "UNKNOWN",
+          "attempt_n": 1
+        }
+      ],
+      "circle": [
+        {
+          "form": "occasionali",
+          "lemma": "occasionale",
+          "via": "tag_scan_stratified",
+          "mode": "autonomous",
+          "selection": "autonomous_familiarity_rank",
+          "matched_readings": [
+            {
+              "form": "occasionali",
+              "lemma": "occasionale",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "pertinent_tag": "NOUN-F:p",
+          "familiarity_score": 50,
+          "cross_check": {
+            "symbol": "circle",
+            "form": "occasionali",
+            "combos_checked": 64,
+            "combos_total_theoretical": 64,
+            "pass": 64,
+            "fail": 0,
+            "unknown_valence_traces": 0,
+            "valence_pass_traces": 64,
+            "other": 0,
+            "compatible_machine": true,
+            "compatible_valence_documented": true,
+            "compatible": true,
+            "status": "FULL",
+            "sample_fail": []
+          },
+          "auto_discovered": true,
+          "editorial_human": "UNKNOWN",
+          "attempt_n": 1
+        }
+      ]
+    },
+    "expanded_lexica": {
+      "square": [
+        "meriti",
+        "desideri",
+        "cerchi",
+        "mandi"
+      ],
+      "triangle": [
+        "davvero",
+        "ancora",
+        "sempre",
+        "certo"
+      ],
+      "rhombus": [
+        "nuove",
+        "diverse",
+        "migliori",
+        "salutari"
+      ],
+      "circle": [
+        "occasioni",
+        "possibilità",
+        "prospettive",
+        "occasionali"
+      ]
+    },
+    "original_lexica": {
+      "square": [
+        "meriti",
+        "desideri",
+        "cerchi"
+      ],
+      "triangle": [
+        "davvero",
+        "ancora",
+        "sempre"
+      ],
+      "rhombus": [
+        "nuove",
+        "diverse",
+        "migliori"
+      ],
+      "circle": [
+        "occasioni",
+        "possibilità",
+        "prospettive"
+      ]
+    },
+    "multi_new_product": {
+      "label": "multi_new_together",
+      "ok_machine": true,
+      "ok_valence_documented": true,
+      "ok": true,
+      "product_n": 256,
+      "pass": 256,
+      "fail": 0,
+      "pass_formal_n": 256,
+      "pass_schema_n": 256,
+      "valence_pass_n": 256,
+      "valence_unknown_n": 0,
+      "verification_mode": "FULL",
+      "editorial_quality": "UNKNOWN_NOT_CERTIFIED",
+      "counterexamples": [],
+      "sizes": {
+        "square": 4,
+        "triangle": 4,
+        "rhombus": 4,
+        "circle": 4
+      }
+    },
+    "editorial_notes": [
+      "square:mandi via=tag_scan_stratified sel=autonomous_familiarity_rank fam=808 cross=FULL",
+      "triangle:certo via=tag_scan_stratified sel=autonomous_familiarity_rank fam=74 cross=FULL",
+      "rhombus:salutari via=tag_scan_stratified sel=autonomous_familiarity_rank fam=694 cross=FULL",
+      "circle:occasionali via=tag_scan_stratified sel=autonomous_familiarity_rank fam=50 cross=FULL"
+    ],
+    "context_incompatibilities": [],
+    "seconds": 2.34,
+    "note": "Gate = autonomous; retry entro attempt_budget; square richiede valence PASS (evidenza positiva)."
+  },
+  "preflight": {
+    "symbols": {
+      "square": {
+        "N": 4,
+        "N_declared_raw": 4,
+        "duplicate_vocab_entries": 0,
+        "declared_vocab": [
+          "meriti",
+          "desideri",
+          "cerchi",
+          "mandi"
+        ],
+        "printed_vocab": [
+          "cerchi",
+          "desideri",
+          "mandi",
+          "meriti"
+        ],
+        "d": 2,
+        "P_symbol": 6,
+        "P_max": 6,
+        "r_max": 3,
+        "N_required_by_r": 4,
+        "checks_theoretical": {
+          "N_ge_d": true,
+          "P_le_Pmax": true,
+          "N_ge_ceil_Pd_r": true,
+          "has_pages": true,
+          "product_slot_nonempty": true
+        },
+        "checks_actual_pages": {
+          "no_duplicate_page_sets": true,
+          "no_internal_duplicates": true,
+          "density_equals_d": true,
+          "no_forms_outside_vocab": true,
+          "max_freq_le_r_max": true,
+          "printed_subset_of_declared": true,
+          "pages_nonempty": true
+        },
+        "checks": {
+          "N_ge_d": true,
+          "P_le_Pmax": true,
+          "N_ge_ceil_Pd_r": true,
+          "has_pages": true,
+          "product_slot_nonempty": true,
+          "no_duplicate_page_sets": true,
+          "no_internal_duplicates": true,
+          "density_equals_d": true,
+          "no_forms_outside_vocab": true,
+          "max_freq_le_r_max": true,
+          "printed_subset_of_declared": true,
+          "pages_nonempty": true,
+          "no_duplicate_vocab_entries": true
+        },
+        "all_necessary_ok": true,
+        "duplicate_page_sets": 0,
+        "internal_duplicates": false,
+        "wrong_density": false,
+        "forms_outside_vocab": [],
+        "undeclared_printed": [],
+        "unused_declared_vocab": [],
+        "freq_per_form": {
+          "cerchi": 3,
+          "desideri": 3,
+          "mandi": 3,
+          "meriti": 3
+        },
+        "max_freq": 3,
+        "jaccard_pairs": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "jaccard_mean": 0.26666666666666666,
+        "jaccard_max": 0.3333333333333333,
+        "NOTE": "N=forme distinte; dichiarato!=stampato; pagine vuote e prodotto vuoto non validi; max_freq reale deve rispettare r_max"
+      },
+      "triangle": {
+        "N": 4,
+        "N_declared_raw": 4,
+        "duplicate_vocab_entries": 0,
+        "declared_vocab": [
+          "davvero",
+          "ancora",
+          "sempre",
+          "certo"
+        ],
+        "printed_vocab": [
+          "ancora",
+          "certo",
+          "davvero",
+          "sempre"
+        ],
+        "d": 2,
+        "P_symbol": 6,
+        "P_max": 6,
+        "r_max": 3,
+        "N_required_by_r": 4,
+        "checks_theoretical": {
+          "N_ge_d": true,
+          "P_le_Pmax": true,
+          "N_ge_ceil_Pd_r": true,
+          "has_pages": true,
+          "product_slot_nonempty": true
+        },
+        "checks_actual_pages": {
+          "no_duplicate_page_sets": true,
+          "no_internal_duplicates": true,
+          "density_equals_d": true,
+          "no_forms_outside_vocab": true,
+          "max_freq_le_r_max": true,
+          "printed_subset_of_declared": true,
+          "pages_nonempty": true
+        },
+        "checks": {
+          "N_ge_d": true,
+          "P_le_Pmax": true,
+          "N_ge_ceil_Pd_r": true,
+          "has_pages": true,
+          "product_slot_nonempty": true,
+          "no_duplicate_page_sets": true,
+          "no_internal_duplicates": true,
+          "density_equals_d": true,
+          "no_forms_outside_vocab": true,
+          "max_freq_le_r_max": true,
+          "printed_subset_of_declared": true,
+          "pages_nonempty": true,
+          "no_duplicate_vocab_entries": true
+        },
+        "all_necessary_ok": true,
+        "duplicate_page_sets": 0,
+        "internal_duplicates": false,
+        "wrong_density": false,
+        "forms_outside_vocab": [],
+        "undeclared_printed": [],
+        "unused_declared_vocab": [],
+        "freq_per_form": {
+          "ancora": 3,
+          "certo": 3,
+          "davvero": 3,
+          "sempre": 3
+        },
+        "max_freq": 3,
+        "jaccard_pairs": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "jaccard_mean": 0.26666666666666666,
+        "jaccard_max": 0.3333333333333333,
+        "NOTE": "N=forme distinte; dichiarato!=stampato; pagine vuote e prodotto vuoto non validi; max_freq reale deve rispettare r_max"
+      },
+      "rhombus": {
+        "N": 4,
+        "N_declared_raw": 4,
+        "duplicate_vocab_entries": 0,
+        "declared_vocab": [
+          "nuove",
+          "diverse",
+          "migliori",
+          "salutari"
+        ],
+        "printed_vocab": [
+          "diverse",
+          "migliori",
+          "nuove",
+          "salutari"
+        ],
+        "d": 2,
+        "P_symbol": 6,
+        "P_max": 6,
+        "r_max": 3,
+        "N_required_by_r": 4,
+        "checks_theoretical": {
+          "N_ge_d": true,
+          "P_le_Pmax": true,
+          "N_ge_ceil_Pd_r": true,
+          "has_pages": true,
+          "product_slot_nonempty": true
+        },
+        "checks_actual_pages": {
+          "no_duplicate_page_sets": true,
+          "no_internal_duplicates": true,
+          "density_equals_d": true,
+          "no_forms_outside_vocab": true,
+          "max_freq_le_r_max": true,
+          "printed_subset_of_declared": true,
+          "pages_nonempty": true
+        },
+        "checks": {
+          "N_ge_d": true,
+          "P_le_Pmax": true,
+          "N_ge_ceil_Pd_r": true,
+          "has_pages": true,
+          "product_slot_nonempty": true,
+          "no_duplicate_page_sets": true,
+          "no_internal_duplicates": true,
+          "density_equals_d": true,
+          "no_forms_outside_vocab": true,
+          "max_freq_le_r_max": true,
+          "printed_subset_of_declared": true,
+          "pages_nonempty": true,
+          "no_duplicate_vocab_entries": true
+        },
+        "all_necessary_ok": true,
+        "duplicate_page_sets": 0,
+        "internal_duplicates": false,
+        "wrong_density": false,
+        "forms_outside_vocab": [],
+        "undeclared_printed": [],
+        "unused_declared_vocab": [],
+        "freq_per_form": {
+          "diverse": 3,
+          "migliori": 3,
+          "nuove": 3,
+          "salutari": 3
+        },
+        "max_freq": 3,
+        "jaccard_pairs": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "jaccard_mean": 0.26666666666666666,
+        "jaccard_max": 0.3333333333333333,
+        "NOTE": "N=forme distinte; dichiarato!=stampato; pagine vuote e prodotto vuoto non validi; max_freq reale deve rispettare r_max"
+      },
+      "circle": {
+        "N": 4,
+        "N_declared_raw": 4,
+        "duplicate_vocab_entries": 0,
+        "declared_vocab": [
+          "occasioni",
+          "possibilità",
+          "prospettive",
+          "occasionali"
+        ],
+        "printed_vocab": [
+          "occasionali",
+          "occasioni",
+          "possibilità",
+          "prospettive"
+        ],
+        "d": 2,
+        "P_symbol": 6,
+        "P_max": 6,
+        "r_max": 3,
+        "N_required_by_r": 4,
+        "checks_theoretical": {
+          "N_ge_d": true,
+          "P_le_Pmax": true,
+          "N_ge_ceil_Pd_r": true,
+          "has_pages": true,
+          "product_slot_nonempty": true
+        },
+        "checks_actual_pages": {
+          "no_duplicate_page_sets": true,
+          "no_internal_duplicates": true,
+          "density_equals_d": true,
+          "no_forms_outside_vocab": true,
+          "max_freq_le_r_max": true,
+          "printed_subset_of_declared": true,
+          "pages_nonempty": true
+        },
+        "checks": {
+          "N_ge_d": true,
+          "P_le_Pmax": true,
+          "N_ge_ceil_Pd_r": true,
+          "has_pages": true,
+          "product_slot_nonempty": true,
+          "no_duplicate_page_sets": true,
+          "no_internal_duplicates": true,
+          "density_equals_d": true,
+          "no_forms_outside_vocab": true,
+          "max_freq_le_r_max": true,
+          "printed_subset_of_declared": true,
+          "pages_nonempty": true,
+          "no_duplicate_vocab_entries": true
+        },
+        "all_necessary_ok": true,
+        "duplicate_page_sets": 0,
+        "internal_duplicates": false,
+        "wrong_density": false,
+        "forms_outside_vocab": [],
+        "undeclared_printed": [],
+        "unused_declared_vocab": [],
+        "freq_per_form": {
+          "occasionali": 3,
+          "occasioni": 3,
+          "possibilità": 3,
+          "prospettive": 3
+        },
+        "max_freq": 3,
+        "jaccard_pairs": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "jaccard_mean": 0.26666666666666666,
+        "jaccard_max": 0.3333333333333333,
+        "NOTE": "N=forme distinte; dichiarato!=stampato; pagine vuote e prodotto vuoto non validi; max_freq reale deve rispettare r_max"
+      }
+    },
+    "product_theoretical": 256,
+    "product_nonempty": true,
+    "symbols_nonempty": true,
+    "preflight_pass": true
+  },
+  "product": {
+    "label": "micro_gate_auto",
+    "ok_machine": true,
+    "ok_valence_documented": true,
+    "ok": true,
+    "product_n": 256,
+    "pass": 256,
+    "fail": 0,
+    "pass_formal_n": 256,
+    "pass_schema_n": 256,
+    "valence_pass_n": 256,
+    "valence_unknown_n": 0,
+    "verification_mode": "FULL",
+    "editorial_quality": "UNKNOWN_NOT_CERTIFIED",
+    "counterexamples": [],
+    "sizes": {
+      "square": 4,
+      "triangle": 4,
+      "rhombus": 4,
+      "circle": 4
+    }
+  },
+  "levels_summary": {
+    "formal_ok": 256,
+    "schema_ok": 256,
+    "valence_pass": 256,
+    "valence_unknown": 0,
+    "editorial": "UNKNOWN_NOT_CERTIFIED"
+  },
+  "editorial_assist_sample": [
+    {
+      "surface": "meriti davvero nuove occasioni",
+      "note": "UNKNOWN_human"
+    },
+    {
+      "surface": "meriti davvero nuove possibilità",
+      "note": "UNKNOWN_human"
+    },
+    {
+      "surface": "meriti davvero nuove prospettive",
+      "note": "UNKNOWN_human"
+    },
+    {
+      "surface": "meriti davvero nuove occasionali",
+      "note": "UNKNOWN_human"
+    },
+    {
+      "surface": "meriti davvero diverse occasioni",
+      "note": "UNKNOWN_human"
+    },
+    {
+      "surface": "meriti davvero diverse possibilità",
+      "note": "UNKNOWN_human"
+    },
+    {
+      "surface": "meriti davvero diverse prospettive",
+      "note": "UNKNOWN_human"
+    },
+    {
+      "surface": "meriti davvero diverse occasionali",
+      "note": "UNKNOWN_human"
+    }
+  ],
+  "experimental_pages": [
+    {
+      "page_id": "s01_square_0",
+      "symbol": "square",
+      "form_set": [
+        "cerchi",
+        "desideri"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_square_1",
+      "symbol": "square",
+      "form_set": [
+        "cerchi",
+        "mandi"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_square_2",
+      "symbol": "square",
+      "form_set": [
+        "cerchi",
+        "meriti"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_square_3",
+      "symbol": "square",
+      "form_set": [
+        "desideri",
+        "mandi"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_square_4",
+      "symbol": "square",
+      "form_set": [
+        "desideri",
+        "meriti"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_square_5",
+      "symbol": "square",
+      "form_set": [
+        "mandi",
+        "meriti"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_triangle_0",
+      "symbol": "triangle",
+      "form_set": [
+        "ancora",
+        "certo"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_triangle_1",
+      "symbol": "triangle",
+      "form_set": [
+        "ancora",
+        "davvero"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_triangle_2",
+      "symbol": "triangle",
+      "form_set": [
+        "ancora",
+        "sempre"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_triangle_3",
+      "symbol": "triangle",
+      "form_set": [
+        "certo",
+        "davvero"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_triangle_4",
+      "symbol": "triangle",
+      "form_set": [
+        "certo",
+        "sempre"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_triangle_5",
+      "symbol": "triangle",
+      "form_set": [
+        "davvero",
+        "sempre"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_rhombus_0",
+      "symbol": "rhombus",
+      "form_set": [
+        "diverse",
+        "migliori"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_rhombus_1",
+      "symbol": "rhombus",
+      "form_set": [
+        "diverse",
+        "nuove"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_rhombus_2",
+      "symbol": "rhombus",
+      "form_set": [
+        "diverse",
+        "salutari"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_rhombus_3",
+      "symbol": "rhombus",
+      "form_set": [
+        "migliori",
+        "nuove"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_rhombus_4",
+      "symbol": "rhombus",
+      "form_set": [
+        "migliori",
+        "salutari"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_rhombus_5",
+      "symbol": "rhombus",
+      "form_set": [
+        "nuove",
+        "salutari"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_circle_0",
+      "symbol": "circle",
+      "form_set": [
+        "occasionali",
+        "occasioni"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_circle_1",
+      "symbol": "circle",
+      "form_set": [
+        "occasionali",
+        "possibilità"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_circle_2",
+      "symbol": "circle",
+      "form_set": [
+        "occasionali",
+        "prospettive"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_circle_3",
+      "symbol": "circle",
+      "form_set": [
+        "occasioni",
+        "possibilità"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_circle_4",
+      "symbol": "circle",
+      "form_set": [
+        "occasioni",
+        "prospettive"
+      ],
+      "experimental": true
+    },
+    {
+      "page_id": "s01_circle_5",
+      "symbol": "circle",
+      "form_set": [
+        "possibilità",
+        "prospettive"
+      ],
+      "experimental": true
+    }
+  ],
+  "traces_n": 256,
+  "CERTIFIED": false,
+  "touches_current": false,
+  "R00": "PARTIAL",
+  "S01": true,
+  "S02": false,
+  "LOCK": false
+}

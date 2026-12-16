@@ -1,0 +1,170 @@
+{
+  "search_space": {
+    "indef": [
+      "tutto"
+    ],
+    "v1": [
+      "cambia",
+      "nasce",
+      "dura"
+    ],
+    "adv": [
+      "oggi"
+    ],
+    "n_candidates_iter1": 3
+  },
+  "filters": {
+    "T1_FIRST": [
+      "cambia",
+      "dura",
+      "nasce",
+      "oggi",
+      "tutto"
+    ],
+    "T1_note": "Forms(B) must ⊆ FIRST(L) for P3-M4",
+    "T2_layout_irrelevant_P3": true,
+    "T5_n3_requires_all_physical_perms": true,
+    "H": 3
+  },
+  "iterations": [
+    {
+      "iter": 0,
+      "candidate": [
+        "cambia",
+        "nasce",
+        "dura"
+      ],
+      "verifier": {
+        "M0": true,
+        "EXISTS_CLOSE": "FALSE",
+        "ALL_PATHS_CLOSE": "FALSE",
+        "M3": false,
+        "M4": false,
+        "B": null,
+        "states": 16,
+        "verification_status": "COUNTEREXAMPLE_FOUND",
+        "note": "B finito solo se ALL_PATHS_CLOSE=TRUE; None se M4 falso"
+      },
+      "enum": {
+        "M0": true,
+        "paths": 6,
+        "paths_with_closure": 0,
+        "paths_without_closure": 6,
+        "M4": false,
+        "EXISTS_CLOSE": false,
+        "B": null,
+        "first_closures_distinct": [],
+        "adversarial_sample": [
+          [
+            "cambia",
+            "nasce",
+            "dura"
+          ],
+          [
+            "cambia",
+            "dura",
+            "nasce"
+          ],
+          [
+            "nasce",
+            "cambia",
+            "dura"
+          ],
+          [
+            "nasce",
+            "dura",
+            "cambia"
+          ],
+          [
+            "dura",
+            "cambia",
+            "nasce"
+          ],
+          [
+            "dura",
+            "nasce",
+            "cambia"
+          ]
+        ],
+        "verification_status": "COUNTEREXAMPLE_FOUND"
+      },
+      "counterexample": [
+        [
+          "cambia",
+          "nasce",
+          "dura"
+        ],
+        [
+          "cambia",
+          "dura",
+          "nasce"
+        ],
+        [
+          "nasce",
+          "cambia",
+          "dura"
+        ]
+      ],
+      "constraint_learned": "multiset categories must be {INDEF,V1,ADV}"
+    },
+    {
+      "iter": 1,
+      "space_size": 3,
+      "sat_count": 3,
+      "pruned_by_T1_category_rule": "only INDEF×V1×ADV after iter0 constraint",
+      "sat_sample": [
+        {
+          "forms": [
+            "tutto",
+            "cambia",
+            "oggi"
+          ],
+          "M4_v": true,
+          "M4_e": true,
+          "B": 3.0,
+          "agree": true,
+          "paths": 6
+        },
+        {
+          "forms": [
+            "tutto",
+            "nasce",
+            "oggi"
+          ],
+          "M4_v": true,
+          "M4_e": true,
+          "B": 3.0,
+          "agree": true,
+          "paths": 6
+        },
+        {
+          "forms": [
+            "tutto",
+            "dura",
+            "oggi"
+          ],
+          "M4_v": true,
+          "M4_e": true,
+          "B": 3.0,
+          "agree": true,
+          "paths": 6
+        }
+      ]
+    }
+  ],
+  "cut_valid_on_known_space": true,
+  "best": {
+    "forms": [
+      "tutto",
+      "cambia",
+      "oggi"
+    ],
+    "M4_v": true,
+    "M4_e": true,
+    "B": 3.0,
+    "agree": true,
+    "paths": 6
+  },
+  "status": "SAT",
+  "domain": "CAT inventory k0.1 × R_FLEX × N=3 × P3"
+}

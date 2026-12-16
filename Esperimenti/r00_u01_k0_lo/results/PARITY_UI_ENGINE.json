@@ -1,0 +1,13 @@
+{
+  "parity_ok": true,
+  "mismatches": [],
+  "n_states": 16,
+  "counts": {
+    "OPEN": 10,
+    "CLOSED": 6,
+    "DEAD": 0,
+    "UNKNOWN": 0
+  },
+  "browser_tests_executed": false,
+  "note": "parita su tabella/cert/HTML; nessun browser automation eseguito"
+}

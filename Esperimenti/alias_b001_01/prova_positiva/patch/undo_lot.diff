@@ -1,0 +1,81 @@
+--- a/studio/services/alias_b001_staging.py
++++ b/studio/services/alias_b001_staging.py
+@@ -258,36 +258,53 @@
+ 
+ 
+ def undo_lot() -> dict[str, Any]:
+-    proj = load_project()
++    """Remove unchanged staging only; never reactivate a historical snapshot."""
++    from copy import deepcopy
++
++    proj = deepcopy(load_project())  # cache may return a live mutable object
+     undo = proj.get("alias_staging_undo") or {}
+-    if undo.get("lot") != LOT or not undo.get("ids"):
++    raw_ids = undo.get("ids")
++    if undo.get("lot") != LOT or not isinstance(raw_ids, list) or not raw_ids:
+         return {"ok": False, "reason": "niente_da_annullare"}
+-    ids = set(undo["ids"])
+-    before = len(proj.get("phrases") or [])
+-    proj["phrases"] = [row for row in proj.get("phrases") or [] if row.get("id") not in ids]
+-    removed = before - len(proj["phrases"])
+-    proj["snapshot_id"] = undo.get("snapshot_id")
++    if not all(isinstance(i, str) and i for i in raw_ids) or len(set(raw_ids)) != len(raw_ids):
++        return {"ok": False, "reason": "invalid_undo_ids"}
++    ids = set(raw_ids)
++    rows = [r for r in proj.get("phrases", []) if r.get("id") in ids]
++    lot = (proj.get("alias_staging") or {}).get(LOT) or {}
++    aliases = proj.get("aliases") or {}
++    if len(rows) != len(ids) or {r["id"] for r in rows} != ids or ids.intersection(aliases):
++        return {"ok": False, "reason": "undo_conflict"}
++    try:
++        original = Path(rows[0]["source_path"])
++        if hashlib.sha256(original.read_bytes()).hexdigest() != lot.get("source_jsonl_sha256"):
++            raise ValueError("source changed")
++        frozen = {_phrase_id(r["id"]): r for r in _rows(original)}
++        for r in rows:
++            if (r.get("staging_lot") != LOT or r.get("human_approved") is not False
++                    or r.get("productive") is not False or r.get("locked") is not False
++                    or r.get("status") != CANDIDATE or r.get("preview_state") != CANDIDATE
++                    or r.get("source_path") != str(original)
++                    or r.get("production_allowed") is True
++                    or r.get("text") != frozen[r["id"]]["text"]
++                    or r.get("parts_proposal") != frozen[r["id"]]["parts"]
++                    or r.get("text_sha256") != frozen[r["id"]]["text_sha256"]):
++                raise ValueError("candidate changed")
++    except (OSError, KeyError, TypeError, ValueError):
++        return {"ok": False, "reason": "undo_conflict"}
++    proj["phrases"] = [r for r in proj["phrases"] if r.get("id") not in ids]
++    proj["alias_staging"].pop(LOT, None)
++    proj.pop("alias_staging_undo", None)
++    proj["snapshot_id"] = None  # never restore undo["snapshot_id"]
++    proj["tokens"] = []  # derived; force rebuild, preserve source data
++    proj["CERTIFIED_BOOK"] = False
+     pipe = proj.setdefault("pipeline", {})
+-    if "P4" in undo:
+-        pipe["P4"] = undo.get("P4")
+-    if "P5" in undo:
+-        pipe["P5"] = undo.get("P5")
+-    aliases = proj.get("aliases")
+-    if isinstance(aliases, dict):
+-        for ident in ids:
+-            aliases.pop(ident, None)
+-    staging = dict(proj.get("alias_staging") or {})
+-    staging.pop(LOT, None)
+-    proj["alias_staging"] = staging
+-    proj.pop("alias_staging_undo", None)
++    for key in ("P3", "P4", "P5", "P6"):
++        pipe[key] = "stale"
++    proj.setdefault("quality", {})["last_report"] = None
+     save_project(proj)
+     invalidate_view_cache()
+-    return {
+-        "ok": True,
+-        "removed": removed,
+-        "after_n": len(proj["phrases"]),
+-        "snapshot_id": proj.get("snapshot_id"),
+-    }
++    return {"ok": True, "removed": len(ids), "after_n": len(proj["phrases"]),
++            "snapshot_id": None, "rebuild_required": True}
+ 
+ 
+ def split_preview_rows(proj: dict[str, Any], query: str = "") -> list[dict[str, Any]]:

@@ -1,0 +1,511 @@
+{
+  "thoughts_preserved_n": 100,
+  "active_formulations_n": 88,
+  "branching_families_n": 19,
+  "branching_sample": [
+    {
+      "prefix": [
+        "posso",
+        "cambiare"
+      ],
+      "successors": [
+        "direzione",
+        "ritmo"
+      ],
+      "members_n": 2,
+      "advantage": {
+        "singleton_broken": true,
+        "new_starts_possible": []
+      }
+    },
+    {
+      "prefix": [
+        "la",
+        "libertà"
+      ],
+      "successors": [
+        "cresce",
+        "nasce"
+      ],
+      "members_n": 2,
+      "advantage": {
+        "singleton_broken": true,
+        "new_starts_possible": []
+      }
+    },
+    {
+      "prefix": [
+        "ogni",
+        "fine"
+      ],
+      "successors": [
+        "contiene",
+        "lascia"
+      ],
+      "members_n": 2,
+      "advantage": {
+        "singleton_broken": true,
+        "new_starts_possible": []
+      }
+    },
+    {
+      "prefix": [
+        "imparo",
+        "a"
+      ],
+      "successors": [
+        "perdere",
+        "ricevere"
+      ],
+      "members_n": 2,
+      "advantage": {
+        "singleton_broken": true,
+        "new_starts_possible": []
+      }
+    },
+    {
+      "prefix": [
+        "nella",
+        "relazione"
+      ],
+      "successors": [
+        "esercito",
+        "scopro"
+      ],
+      "members_n": 2,
+      "advantage": {
+        "singleton_broken": true,
+        "new_starts_possible": []
+      }
+    },
+    {
+      "prefix": [
+        "la",
+        "consapevolezza"
+      ],
+      "successors": [
+        "arriva",
+        "costa"
+      ],
+      "members_n": 2,
+      "advantage": {
+        "singleton_broken": true,
+        "new_starts_possible": []
+      }
+    },
+    {
+      "prefix": [
+        "il",
+        "corpo"
+      ],
+      "successors": [
+        "chiede",
+        "ricorda"
+      ],
+      "members_n": 2,
+      "advantage": {
+        "singleton_broken": true,
+        "new_starts_possible": []
+      }
+    },
+    {
+      "prefix": [
+        "nel",
+        "dubbio"
+      ],
+      "successors": [
+        "ascolto",
+        "scrivo"
+      ],
+      "members_n": 2,
+      "advantage": {
+        "singleton_broken": true,
+        "new_starts_possible": [
+          "ascolto"
+        ]
+      }
+    },
+    {
+      "prefix": [
+        "la",
+        "solitudine"
+      ],
+      "successors": [
+        "può",
+        "scelta"
+      ],
+      "members_n": 2,
+      "advantage": {
+        "singleton_broken": true,
+        "new_starts_possible": []
+      }
+    },
+    {
+      "prefix": [
+        "oggi",
+        "basta"
+      ],
+      "successors": [
+        "non",
+        "un"
+      ],
+      "members_n": 2,
+      "advantage": {
+        "singleton_broken": true,
+        "new_starts_possible": [
+          "non"
+        ]
+      }
+    },
+    {
+      "prefix": [
+        "la",
+        "memoria"
+      ],
+      "successors": [
+        "ferisce",
+        "seleziona"
+      ],
+      "members_n": 2,
+      "advantage": {
+        "singleton_broken": true,
+        "new_starts_possible": []
+      }
+    },
+    {
+      "prefix": [
+        "il",
+        "presente"
+      ],
+      "successors": [
+        "chiede",
+        "è"
+      ],
+      "members_n": 2,
+      "advantage": {
+        "singleton_broken": true,
+        "new_starts_possible": []
+      }
+    },
+    {
+      "prefix": [
+        "niente",
+        "è"
+      ],
+      "successors": [
+        "definitivo",
+        "sprecato"
+      ],
+      "members_n": 2,
+      "advantage": {
+        "singleton_broken": true,
+        "new_starts_possible": []
+      }
+    },
+    {
+      "prefix": [
+        "cammino",
+        "verso"
+      ],
+      "successors": [
+        "la",
+        "me"
+      ],
+      "members_n": 2,
+      "advantage": {
+        "singleton_broken": true,
+        "new_starts_possible": [
+          "la"
+        ]
+      }
+    },
+    {
+      "prefix": [
+        "ascolto",
+        "il"
+      ],
+      "successors": [
+        "no",
+        "sì"
+      ],
+      "members_n": 2,
+      "advantage": {
+        "singleton_broken": true,
+        "new_starts_possible": []
+      }
+    },
+    {
+      "prefix": [
+        "nella",
+        "notte"
+      ],
+      "successors": [
+        "imparo",
+        "raccolgo"
+      ],
+      "members_n": 2,
+      "advantage": {
+        "singleton_broken": true,
+        "new_starts_possible": [
+          "imparo"
+        ]
+      }
+    },
+    {
+      "prefix": [
+        "lascio",
+        "che"
+      ],
+      "successors": [
+        "il",
+        "le"
+      ],
+      "members_n": 2,
+      "advantage": {
+        "singleton_broken": true,
+        "new_starts_possible": [
+          "il"
+        ]
+      }
+    },
+    {
+      "prefix": [
+        "tra",
+        "due"
+      ],
+      "successors": [
+        "paure",
+        "verità"
+      ],
+      "members_n": 2,
+      "advantage": {
+        "singleton_broken": true,
+        "new_starts_possible": []
+      }
+    },
+    {
+      "prefix": [
+        "ancora",
+        "posso"
+      ],
+      "successors": [
+        "amare",
+        "ricominciare"
+      ],
+      "members_n": 2,
+      "advantage": {
+        "singleton_broken": true,
+        "new_starts_possible": []
+      }
+    }
+  ],
+  "singleton_opportunities_sample": [
+    {
+      "form": "a",
+      "is_start": false,
+      "needed_as_start_to_help_all_start": true,
+      "editorial_note": "serve una formulazione naturale che INIZIA con questa forma oppure una prosecuzione alternativa allo stesso prefisso"
+    },
+    {
+      "form": "adulto",
+      "is_start": false,
+      "needed_as_start_to_help_all_start": true,
+      "editorial_note": "serve una formulazione naturale che INIZIA con questa forma oppure una prosecuzione alternativa allo stesso prefisso"
+    },
+    {
+      "form": "agli",
+      "is_start": false,
+      "needed_as_start_to_help_all_start": true,
+      "editorial_note": "serve una formulazione naturale che INIZIA con questa forma oppure una prosecuzione alternativa allo stesso prefisso"
+    },
+    {
+      "form": "ai",
+      "is_start": false,
+      "needed_as_start_to_help_all_start": true,
+      "editorial_note": "serve una formulazione naturale che INIZIA con questa forma oppure una prosecuzione alternativa allo stesso prefisso"
+    },
+    {
+      "form": "aiuto",
+      "is_start": false,
+      "needed_as_start_to_help_all_start": true,
+      "editorial_note": "serve una formulazione naturale che INIZIA con questa forma oppure una prosecuzione alternativa allo stesso prefisso"
+    },
+    {
+      "form": "al",
+      "is_start": false,
+      "needed_as_start_to_help_all_start": true,
+      "editorial_note": "serve una formulazione naturale che INIZIA con questa forma oppure una prosecuzione alternativa allo stesso prefisso"
+    },
+    {
+      "form": "altri",
+      "is_start": false,
+      "needed_as_start_to_help_all_start": true,
+      "editorial_note": "serve una formulazione naturale che INIZIA con questa forma oppure una prosecuzione alternativa allo stesso prefisso"
+    },
+    {
+      "form": "altrui",
+      "is_start": false,
+      "needed_as_start_to_help_all_start": true,
+      "editorial_note": "serve una formulazione naturale che INIZIA con questa forma oppure una prosecuzione alternativa allo stesso prefisso"
+    },
+    {
+      "form": "anche",
+      "is_start": false,
+      "needed_as_start_to_help_all_start": true,
+      "editorial_note": "serve una formulazione naturale che INIZIA con questa forma oppure una prosecuzione alternativa allo stesso prefisso"
+    },
+    {
+      "form": "ancora",
+      "is_start": true,
+      "needed_as_start_to_help_all_start": false,
+      "editorial_note": "gia inizio valido"
+    },
+    {
+      "form": "andarsene",
+      "is_start": false,
+      "needed_as_start_to_help_all_start": true,
+      "editorial_note": "serve una formulazione naturale che INIZIA con questa forma oppure una prosecuzione alternativa allo stesso prefisso"
+    },
+    {
+      "form": "applauso",
+      "is_start": false,
+      "needed_as_start_to_help_all_start": true,
+      "editorial_note": "serve una formulazione naturale che INIZIA con questa forma oppure una prosecuzione alternativa allo stesso prefisso"
+    },
+    {
+      "form": "apre",
+      "is_start": false,
+      "needed_as_start_to_help_all_start": true,
+      "editorial_note": "serve una formulazione naturale che INIZIA con questa forma oppure una prosecuzione alternativa allo stesso prefisso"
+    },
+    {
+      "form": "arriva",
+      "is_start": false,
+      "needed_as_start_to_help_all_start": true,
+      "editorial_note": "serve una formulazione naturale che INIZIA con questa forma oppure una prosecuzione alternativa allo stesso prefisso"
+    },
+    {
+      "form": "ascolto",
+      "is_start": true,
+      "needed_as_start_to_help_all_start": false,
+      "editorial_note": "gia inizio valido"
+    },
+    {
+      "form": "assenza",
+      "is_start": false,
+      "needed_as_start_to_help_all_start": true,
+      "editorial_note": "serve una formulazione naturale che INIZIA con questa forma oppure una prosecuzione alternativa allo stesso prefisso"
+    },
+    {
+      "form": "attraverso",
+      "is_start": false,
+      "needed_as_start_to_help_all_start": true,
+      "editorial_note": "serve una formulazione naturale che INIZIA con questa forma oppure una prosecuzione alternativa allo stesso prefisso"
+    },
+    {
+      "form": "avanti",
+      "is_start": false,
+      "needed_as_start_to_help_all_start": true,
+      "editorial_note": "serve una formulazione naturale che INIZIA con questa forma oppure una prosecuzione alternativa allo stesso prefisso"
+    },
+    {
+      "form": "aver",
+      "is_start": false,
+      "needed_as_start_to_help_all_start": true,
+      "editorial_note": "serve una formulazione naturale che INIZIA con questa forma oppure una prosecuzione alternativa allo stesso prefisso"
+    },
+    {
+      "form": "basta",
+      "is_start": false,
+      "needed_as_start_to_help_all_start": true,
+      "editorial_note": "serve una formulazione naturale che INIZIA con questa forma oppure una prosecuzione alternativa allo stesso prefisso"
+    },
+    {
+      "form": "bisogno",
+      "is_start": false,
+      "needed_as_start_to_help_all_start": true,
+      "editorial_note": "serve una formulazione naturale che INIZIA con questa forma oppure una prosecuzione alternativa allo stesso prefisso"
+    },
+    {
+      "form": "buio",
+      "is_start": false,
+      "needed_as_start_to_help_all_start": true,
+      "editorial_note": "serve una formulazione naturale che INIZIA con questa forma oppure una prosecuzione alternativa allo stesso prefisso"
+    },
+    {
+      "form": "buttare",
+      "is_start": false,
+      "needed_as_start_to_help_all_start": true,
+      "editorial_note": "serve una formulazione naturale che INIZIA con questa forma oppure una prosecuzione alternativa allo stesso prefisso"
+    },
+    {
+      "form": "cadute",
+      "is_start": false,
+      "needed_as_start_to_help_all_start": true,
+      "editorial_note": "serve una formulazione naturale che INIZIA con questa forma oppure una prosecuzione alternativa allo stesso prefisso"
+    },
+    {
+      "form": "cambiamento",
+      "is_start": false,
+      "needed_as_start_to_help_all_start": true,
+      "editorial_note": "serve una formulazione naturale che INIZIA con questa forma oppure una prosecuzione alternativa allo stesso prefisso"
+    },
+    {
+      "form": "camminare",
+      "is_start": false,
+      "needed_as_start_to_help_all_start": true,
+      "editorial_note": "serve una formulazione naturale che INIZIA con questa forma oppure una prosecuzione alternativa allo stesso prefisso"
+    },
+    {
+      "form": "cancellare",
+      "is_start": false,
+      "needed_as_start_to_help_all_start": true,
+      "editorial_note": "serve una formulazione naturale che INIZIA con questa forma oppure una prosecuzione alternativa allo stesso prefisso"
+    },
+    {
+      "form": "carico",
+      "is_start": false,
+      "needed_as_start_to_help_all_start": true,
+      "editorial_note": "serve una formulazione naturale che INIZIA con questa forma oppure una prosecuzione alternativa allo stesso prefisso"
+    },
+    {
+      "form": "certezza",
+      "is_start": false,
+      "needed_as_start_to_help_all_start": true,
+      "editorial_note": "serve una formulazione naturale che INIZIA con questa forma oppure una prosecuzione alternativa allo stesso prefisso"
+    },
+    {
+      "form": "certezze",
+      "is_start": false,
+      "needed_as_start_to_help_all_start": true,
+      "editorial_note": "serve una formulazione naturale che INIZIA con questa forma oppure una prosecuzione alternativa allo stesso prefisso"
+    }
+  ],
+  "S_n": 251,
+  "starts_n": 33,
+  "proposed_family_studies": [
+    {
+      "family": "silenzio_custodisce",
+      "base": "Il silenzio custodisce ricordi/segreti/domande",
+      "existing": [
+        "Il silenzio custodisce ricordi che non chiedono voce.",
+        "Il silenzio custodisce segreti senza giudicarli.",
+        "Il silenzio custodisce domande ancora senza risposta."
+      ],
+      "gap": "custodisce non e' inizio: aggiungere chiusure che iniziano da custodisce e' innaturale; meglio nuove prosecuzioni o accettare window"
+    },
+    {
+      "family": "posso_cambiare",
+      "base": "Posso cambiare direzione/ritmo",
+      "existing": [
+        "Posso cambiare direzione senza tradire chi sono.",
+        "Posso cambiare ritmo quando il corpo chiede ascolto."
+      ],
+      "gap": "estendere con continuazioni naturali senza slogan"
+    }
+  ],
+  "no_filler": true,
+  "no_arbitrary_synonyms": true,
+  "EDITORIALLY_APPROVED": false,
+  "NOTE": "Non eliminare tutti i singleton per forza; misurare vantaggio reale."
+}

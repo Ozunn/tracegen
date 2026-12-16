@@ -1,0 +1,42 @@
+{
+  "rows": [
+    {
+      "id": "A_rule_REJECTED",
+      "closed": false,
+      "expect_false": true,
+      "pass": true
+    },
+    {
+      "id": "B_order_SV_ONLY",
+      "vs": false,
+      "sv": true,
+      "ok": true,
+      "pass": true
+    },
+    {
+      "id": "C_evidence_empty",
+      "closed": false,
+      "expect_false": true,
+      "pass": true
+    },
+    {
+      "id": "D_dentro_type_N",
+      "closed": false,
+      "expect_false": true,
+      "pass": true
+    },
+    {
+      "id": "E_person_99",
+      "closed": false,
+      "expect_false": true,
+      "pass": true
+    },
+    {
+      "id": "F_quiete_UNKNOWN",
+      "status": "OUT_OF_DOMAIN",
+      "ok": true,
+      "pass": true
+    }
+  ],
+  "all_pass": true
+}

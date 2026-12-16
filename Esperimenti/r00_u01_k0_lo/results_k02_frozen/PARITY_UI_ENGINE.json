@@ -1,0 +1,11 @@
+{
+  "n_states": 16,
+  "mismatches": [],
+  "parity_ok": true,
+  "counts": {
+    "OPEN": 10,
+    "CLOSED": 6,
+    "DEAD": 0,
+    "UNKNOWN": 0
+  }
+}

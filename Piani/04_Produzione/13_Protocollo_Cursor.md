@@ -1,5 +1,13 @@
 # Protocollo permanente Cursor
 
+## Ciclo Cursor ↔ GPT ↔ Autore (D02-C+)
+1. Cursor esegue soltanto il mandato autorizzato.
+2. Cursor produce il Must review e si ferma (STOP).
+3. GPT esegue supervisione indipendente sul Must review.
+4. Se la direzione è chiara, GPT produce direttamente il mandato successivo.
+5. L’autore interviene nelle decisioni che richiedono approvazione autoriale.
+Questo NON autorizza Cursor ad avanzare autonomamente di fase.
+
 1. Leggere Evergreen, Piani, checklist e task autorizzata; inventariare repo senza operazioni distruttive. Non iniziare altre task. Confermare requisiti e ambiguità da sottoporre al supervisore.
 2. Prima del piano: studio online di fonti primarie e repo, licenze di codice/dati/modelli, API, manutenzione, alternative. Riutilizzare i candidati pertinenti nel registro. Cercare strumenti aggiuntivi solo se rilevanti. Download in cache/venv interna e pin versioni; verificare hash e provenienza. Se licenza non chiara, risorsa enorme o rete non disponibile, dichiarare blocker, non aggirarlo. Vietato installare tool a caso. Studiare i sorgenti/API utili, eseguire spike minimo su italiano e test negativi. Misurare baseline e alternative, tempi, memoria, errori. Allegare evidenza riproducibile, motivare adozione/scarto.
 3. Presentare piano breve con decisioni e criteri; ottenere GO prima del codice produttivo. Integrare gli strumenti open source approvati con adapter, lockfile, tests, NOTICE, senza duplicare funzionalità esistenti. Non fare dipendenze opzionali obbligatorie. Generazione, estrazione concettuale e revisione devono essere deterministiche e spiegabili, senza giudice umano o IA. L’autore decide il contratto, non approva singole tracce. Le fixture specificano regole; niente override del verdetto.

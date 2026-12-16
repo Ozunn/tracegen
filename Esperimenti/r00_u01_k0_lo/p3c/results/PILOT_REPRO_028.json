@@ -1,0 +1,95 @@
+{
+  "origin": "RECONSTRUCTED_PENDING_ZIP",
+  "zip_found": false,
+  "expected_gpt": {
+    "profiles": 32,
+    "formulations": 390,
+    "len3": 386,
+    "len4": 4,
+    "prefix_states": 135,
+    "nonempty_open": 134,
+    "successor_sets": 7,
+    "checks_50": 6750,
+    "checks_100": 13500,
+    "checks_200": 27000
+  },
+  "observed": {
+    "profiles": 32,
+    "formulations": 390,
+    "len_hist": {
+      "3": 386,
+      "4": 4
+    },
+    "prefix_states_with_transitions": 249,
+    "nonempty_open_prefixes": 248,
+    "distinct_successor_sets": 23,
+    "singleton_continuations": [
+      "aiutare",
+      "ancora",
+      "cambiare",
+      "con",
+      "cura",
+      "la",
+      "ora",
+      "pace",
+      "posso",
+      "scelta",
+      "senso",
+      "vera"
+    ],
+    "transitions_full_n": 249
+  },
+  "mandatory_reason": {
+    "singletons": [
+      "aiutare",
+      "ancora",
+      "cambiare",
+      "con",
+      "cura",
+      "la",
+      "ora",
+      "pace",
+      "posso",
+      "scelta",
+      "senso",
+      "vera"
+    ],
+    "explanation": "Se C(s) e' singleton, quella forma deve stare su ogni pagina.",
+    "mandatory": [
+      "aiutare",
+      "cambiare"
+    ],
+    "why_aiutare_cambiare": "Nel modello pilota sono le uniche chiusure di molti prefissi aperti."
+  },
+  "page_verification": {
+    "50": {
+      "pages": 50,
+      "checks": 12450,
+      "failures_n": 0,
+      "PASS": true,
+      "density_effective": 42,
+      "sample_failures": [],
+      "mandatory_present_each_page": true
+    },
+    "100": {
+      "pages": 100,
+      "checks": 24900,
+      "failures_n": 0,
+      "PASS": true,
+      "density_effective": 42,
+      "sample_failures": [],
+      "mandatory_present_each_page": true
+    },
+    "200": {
+      "pages": 200,
+      "checks": 49800,
+      "failures_n": 0,
+      "PASS": true,
+      "density_effective": 42,
+      "sample_failures": [],
+      "mandatory_present_each_page": true
+    }
+  },
+  "EDITORIALLY_APPROVED": false,
+  "LOCK": false
+}

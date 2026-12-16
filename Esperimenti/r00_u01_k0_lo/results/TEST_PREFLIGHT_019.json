@@ -1,0 +1,60 @@
+{
+  "passed": 10,
+  "n": 10,
+  "rows": [
+    {
+      "id": "M2_ABCD_before_false_post_true",
+      "ok": true,
+      "detail": {
+        "before": false,
+        "post": true
+      }
+    },
+    {
+      "id": "M2_explicit_required",
+      "ok": true
+    },
+    {
+      "id": "M3_UNKNOWN_not_FALSE",
+      "ok": true,
+      "detail": {
+        "M3": "M3_UNKNOWN",
+        "M4": "M4_UNKNOWN"
+      }
+    },
+    {
+      "id": "min_len_UNKNOWN",
+      "ok": true
+    },
+    {
+      "id": "M3_ABC_only_FALSE",
+      "ok": true
+    },
+    {
+      "id": "cert_live_ok",
+      "ok": true
+    },
+    {
+      "id": "cert_lang_empty_reject",
+      "ok": true,
+      "failures": [
+        "language_content_mismatch"
+      ]
+    },
+    {
+      "id": "cert_min_len9_reject",
+      "ok": true,
+      "failures": [
+        "bundle_load:min_len_contract:9"
+      ]
+    },
+    {
+      "id": "cert_version_list_reject",
+      "ok": true
+    },
+    {
+      "id": "cert_hashes_number_reject",
+      "ok": true
+    }
+  ]
+}

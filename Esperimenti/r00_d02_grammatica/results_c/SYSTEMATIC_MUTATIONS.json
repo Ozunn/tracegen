@@ -1,0 +1,165 @@
+{
+  "n": 16,
+  "ok": 16,
+  "by_class": {
+    "VIOLATION": {
+      "n": 11,
+      "ok": 11
+    },
+    "OUT_OF_DOMAIN": {
+      "n": 1,
+      "ok": 1
+    },
+    "VALID_TRANSFORM": {
+      "n": 4,
+      "ok": 4
+    }
+  },
+  "rows": [
+    {
+      "base": "Il tempo cura le ferite",
+      "mutated": "Lo tempo cura le ferite",
+      "mutation": "ART_LO_FOR_IL",
+      "expected": "REJECTED_IN_DOMAIN",
+      "class": "VIOLATION",
+      "got": "REJECTED_IN_DOMAIN",
+      "ok": true
+    },
+    {
+      "base": "Il tempo cura le ferite",
+      "mutated": "I tempo cura le ferite",
+      "mutation": "ART_NUM",
+      "expected": "REJECTED_IN_DOMAIN",
+      "class": "VIOLATION",
+      "got": "REJECTED_IN_DOMAIN",
+      "ok": true
+    },
+    {
+      "base": "Il tempo cura le ferite",
+      "mutated": "Il tempo curiamo le ferite",
+      "mutation": "VERB_PERSON",
+      "expected": "REJECTED_IN_DOMAIN",
+      "class": "VIOLATION",
+      "got": "REJECTED_IN_DOMAIN",
+      "ok": true
+    },
+    {
+      "base": "Il tempo cura le ferite",
+      "mutated": "Il tempo cura",
+      "mutation": "DROP_OBJ",
+      "expected": "REJECTED_IN_DOMAIN",
+      "class": "VIOLATION",
+      "got": "REJECTED_IN_DOMAIN",
+      "ok": true
+    },
+    {
+      "base": "Il tempo cura le ferite",
+      "mutated": "Il tempo cura le ferite e",
+      "mutation": "TRAILING_CONJ",
+      "expected": "REJECTED_IN_DOMAIN",
+      "class": "VIOLATION",
+      "got": "REJECTED_IN_DOMAIN",
+      "ok": true
+    },
+    {
+      "base": "Il tempo cura le ferite",
+      "mutated": "Il tempo cura @ le ferite",
+      "mutation": "SYMBOL",
+      "expected": "REJECTED_IN_DOMAIN",
+      "class": "VIOLATION",
+      "got": "REJECTED_IN_DOMAIN",
+      "ok": true
+    },
+    {
+      "base": "Il tempo cura le ferite",
+      "mutated": "Il tempo cura xyz",
+      "mutation": "OOV",
+      "expected": "OUT_OF_DOMAIN",
+      "class": "OUT_OF_DOMAIN",
+      "got": "OUT_OF_DOMAIN",
+      "ok": true
+    },
+    {
+      "base": "Il tempo cura le ferite",
+      "mutated": "I tempi curano le ferite",
+      "mutation": "META_PL",
+      "expected": "VERIFIED_IN_DOMAIN",
+      "class": "VALID_TRANSFORM",
+      "got": "VERIFIED_IN_DOMAIN",
+      "ok": true
+    },
+    {
+      "base": "Il tempo cura le ferite",
+      "mutated": "Il tempo cambia",
+      "mutation": "META_VALENCY_INTR",
+      "expected": "VERIFIED_IN_DOMAIN",
+      "class": "VALID_TRANSFORM",
+      "got": "VERIFIED_IN_DOMAIN",
+      "ok": true
+    },
+    {
+      "base": "Il tempo cura le ferite",
+      "mutated": "Il tempo cambia le strade",
+      "mutation": "META_VALENCY_TR",
+      "expected": "VERIFIED_IN_DOMAIN",
+      "class": "VALID_TRANSFORM",
+      "got": "VERIFIED_IN_DOMAIN",
+      "ok": true
+    },
+    {
+      "base": "La memoria custodisce ricordi",
+      "mutated": "Il memoria custodisce ricordi",
+      "mutation": "ART_GENDER",
+      "expected": "REJECTED_IN_DOMAIN",
+      "class": "VIOLATION",
+      "got": "REJECTED_IN_DOMAIN",
+      "ok": true
+    },
+    {
+      "base": "La memoria custodisce ricordi",
+      "mutated": "La memoria custodiscono ricordi",
+      "mutation": "VERB_NUM_ONLY",
+      "expected": "REJECTED_IN_DOMAIN",
+      "class": "VIOLATION",
+      "got": "REJECTED_IN_DOMAIN",
+      "ok": true
+    },
+    {
+      "base": "I sogni aprono strade",
+      "mutated": "Gli sogni aprono strade",
+      "mutation": "ART_GLI_FOR_I",
+      "expected": "REJECTED_IN_DOMAIN",
+      "class": "VIOLATION",
+      "got": "REJECTED_IN_DOMAIN",
+      "ok": true
+    },
+    {
+      "base": "Il silenzio cambia",
+      "mutated": "Lo silenzio cambia",
+      "mutation": "ART_LO_FOR_IL",
+      "expected": "REJECTED_IN_DOMAIN",
+      "class": "VIOLATION",
+      "got": "REJECTED_IN_DOMAIN",
+      "ok": true
+    },
+    {
+      "base": "Il silenzio cambia",
+      "mutated": "I silenzio cambia",
+      "mutation": "ART_NUM",
+      "expected": "REJECTED_IN_DOMAIN",
+      "class": "VIOLATION",
+      "got": "REJECTED_IN_DOMAIN",
+      "ok": true
+    },
+    {
+      "base": "Il silenzio cambia",
+      "mutated": "Non tutto cambia",
+      "mutation": "META_NEG",
+      "expected": "VERIFIED_IN_DOMAIN",
+      "class": "VALID_TRANSFORM",
+      "got": "VERIFIED_IN_DOMAIN",
+      "ok": true
+    }
+  ],
+  "label_source": "precondizioni strutturali versionate"
+}

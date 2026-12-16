@@ -1,0 +1,67 @@
+{
+  "passed": 10,
+  "n": 10,
+  "rows": [
+    {
+      "id": "index_nonempty",
+      "ok": true,
+      "kind": "STATIC_TEST"
+    },
+    {
+      "id": "mono8_loaded",
+      "ok": true,
+      "kind": "STATIC_TEST"
+    },
+    {
+      "id": "no_duplicate_pages",
+      "ok": true,
+      "kind": "STATIC_TEST"
+    },
+    {
+      "id": "no_within_dup",
+      "ok": true,
+      "kind": "STATIC_TEST"
+    },
+    {
+      "id": "evidence_paths",
+      "ok": true,
+      "n": 552,
+      "kind": "STATIC_TEST"
+    },
+    {
+      "id": "closed_surfaces_fullish",
+      "ok": true,
+      "n": 552,
+      "kind": "ENGINE_PARITY_TEST"
+    },
+    {
+      "id": "p1_contains_len4_closure",
+      "ok": true,
+      "kind": "ENGINE_PARITY_TEST"
+    },
+    {
+      "id": "p1_evidence_paths",
+      "ok": true,
+      "n": 136,
+      "kind": "STATIC_TEST"
+    },
+    {
+      "id": "historical_tagged",
+      "ok": true,
+      "kind": "STATIC_TEST"
+    },
+    {
+      "id": "html_hooks",
+      "ok": true,
+      "kind": "STATIC_TEST"
+    }
+  ],
+  "browser_automation": false,
+  "test_kinds_present": [
+    "ENGINE_PARITY_TEST",
+    "STATIC_TEST"
+  ],
+  "BROWSER_TEST": "NOT_RUN",
+  "DESKTOP_TEST": "see app/tests/test_desktop_023.py",
+  "note": "browser_automation non assegnato True senza esecuzione reale"
+}

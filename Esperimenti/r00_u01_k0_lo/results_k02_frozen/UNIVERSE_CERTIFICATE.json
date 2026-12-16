@@ -1,0 +1,42 @@
+{
+  "version": "k0.2",
+  "profile": "P3",
+  "config_id": "k0_flex_tutto_cambia_oggi",
+  "occurrence_forms": [
+    "tutto",
+    "cambia",
+    "oggi"
+  ],
+  "rule": "R_FLEX",
+  "profiles_version": "k0.2",
+  "semantic_model": "AT(TIME, PRED(ENTITY))",
+  "verifier_code": "mcheck/verifier_v3.py",
+  "completeness": "PARTIAL",
+  "hashes": {
+    "language": "results/LANGUAGE_K0.json",
+    "config": "book/config_k0.json",
+    "readings": "lexobj/data/READINGS.jsonl",
+    "verifier": "mcheck/verifier_v3.py",
+    "rules": "lexobj/data/RULES.jsonl"
+  },
+  "hashes_sha256": {
+    "language": "b27b556c05a74a61e41d9db174b73238592bb1f3dcc480449307eff66dace8ee",
+    "config": "e598eca6f6e1e5676edcd39ba0e0ba5b8a0f889b010d13817f2f3ccd357ee1de",
+    "readings": "3a889aa1a4ca6d18383eeb45437c6f7ca673592ef828d9e279548ae8e115610e",
+    "verifier": "c4dda750ab3ebceab04b839c09edbf07d7f8885dfa4840184a4cbd2d8982fa00",
+    "rules": "5dff4821667331af0dfd483b8db9caa623232b12a68360ada7c02fac9ecd78b3"
+  },
+  "properties": {
+    "M0": true,
+    "M4": true,
+    "M4_status": "M4_TRUE",
+    "B": 3.0,
+    "enum_M4_status": "M4_TRUE",
+    "NO_POST_CLOSURE_MOVES": true
+  },
+  "level": {
+    "A_math": true,
+    "B_linguistic": null,
+    "C_source": false
+  }
+}

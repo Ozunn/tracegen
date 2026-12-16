@@ -1,0 +1,23 @@
+{
+  "added": {
+    "forms": 0,
+    "readings": 0,
+    "lexemes": 0,
+    "senses": 0,
+    "frames": 0,
+    "evidence": 0
+  },
+  "k0_s08_preserved": true,
+  "ablation": {
+    "closed_with_adv_class": 552,
+    "closed_ablated_no_adv_class": 0,
+    "property_used": "readings.features.adv_class + category IMP",
+    "note": "non dichiara le 552 del probe come G0_G3 sul modello LexDB pieno",
+    "MODEL_VALIDATED": true,
+    "G0_G3_FORMALLY_VALIDATED": false,
+    "EDITORIALLY_APPROVED": false
+  },
+  "G0_G3_FORMALLY_VALIDATED": false,
+  "EDITORIALLY_APPROVED": false,
+  "note": "non overwrite K0; non dichiara 552 come G0_G3"
+}

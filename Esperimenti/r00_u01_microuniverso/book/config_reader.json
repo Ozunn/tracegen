@@ -1,0 +1,33 @@
+{
+  "config_id": "reader_pack_reformulations",
+  "note": "Multinsieme per uso manuale delle 10 riformulazioni; P3 M4 NON certificato",
+  "pages": [
+    {"page_id": "p1", "occurrences": [
+      {"occ_id": "r0", "form": "il"}, {"occ_id": "r1", "form": "la"}, {"occ_id": "r2", "form": "lo"}, {"occ_id": "r3", "form": "ogni"}, {"occ_id": "r4", "form": "non"}
+    ]},
+    {"page_id": "p2", "occurrences": [
+      {"occ_id": "r5", "form": "cielo"}, {"occ_id": "r6", "form": "mente"}, {"occ_id": "r7", "form": "pensiero"}, {"occ_id": "r8", "form": "quiete"}, {"occ_id": "r9", "form": "sguardo"}
+    ]},
+    {"page_id": "p3", "occurrences": [
+      {"occ_id": "r10", "form": "dura"}, {"occ_id": "r11", "form": "lascia"}, {"occ_id": "r12", "form": "diventa"}, {"occ_id": "r13", "form": "cura"}, {"occ_id": "r14", "form": "ascolta"}
+    ]},
+    {"page_id": "p4", "occurrences": [
+      {"occ_id": "r15", "form": "il"}, {"occ_id": "r16", "form": "la"}, {"occ_id": "r17", "form": "nel"}, {"occ_id": "r18", "form": "mondo"}, {"occ_id": "r19", "form": "silenzio"}
+    ]},
+    {"page_id": "p5", "occurrences": [
+      {"occ_id": "r20", "form": "strada"}, {"occ_id": "r21", "form": "ferita"}, {"occ_id": "r22", "form": "distanza"}, {"occ_id": "r23", "form": "dubbio"}, {"occ_id": "r24", "form": "paura"}, {"occ_id": "r25", "form": "tempo"}, {"occ_id": "r26", "form": "memoria"}, {"occ_id": "r27", "form": "nasconde"}, {"occ_id": "r28", "form": "trova"}
+    ]}
+  ],
+  "target_surfaces": [
+    "non lo sguardo nasconde la distanza",
+    "ogni distanza trova la strada",
+    "non la memoria nasconde il dubbio",
+    "la quiete cura la ferita",
+    "non ogni paura cambia il tempo",
+    "il pensiero diventa la strada",
+    "la mente lascia il pensiero",
+    "la mente ascolta nel silenzio",
+    "il cielo dura",
+    "lo sguardo lascia il mondo"
+  ]
+}

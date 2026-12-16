@@ -1,0 +1,113 @@
+# DIFF_REVC — elenco sorgenti consegnati con SHA e prime/ultime righe chiave
+
+## app/services/symbolic_experiment.py
+sha256=8496029695EB9CE05395000150A32C6D09FFD5AEB0CCEA132143E2C02ED1A845
+lines=375
+bytes=13175
+--- head ---
+"""Esperimenti laboratorio S00: mai sovrascrivere CURRENT_BOOK."""
+from __future__ import annotations
+
+import hashlib
+import json
+from pathlib import Path
+from typing import Any
+
+
+## app/views/symbolic_lab.py
+sha256=93619A6C9CBFACC7265538A6326FFE2954A8B4EC4E5B51BB5E0374C9B7690590
+lines=334
+bytes=13206
+--- head ---
+"""Laboratorio parametrico S00 — esplorabile, senza sovrascrivere CURRENT."""
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+
+from PySide6.QtCore import Qt
+
+## Esperimenti/r00_u01_k0_lo/symbolic/verify_trace.py
+sha256=2E778D2FB20EED758420B00B6D734AF6AD404CF534CBB4344F641C7C44114880
+lines=343
+bytes=11935
+--- head ---
+"""Verifica multilivello di una traccia (non promuove POS a certificazione)."""
+from __future__ import annotations
+
+from typing import Any
+
+from symbolic import family_spec as FS
+from symbolic.morph_lock import lock_word, connect
+from symbolic.tpas_valence import check_nominal_object
+
+## Esperimenti/r00_u01_k0_lo/symbolic/preflight.py
+sha256=0E739F445B5B10525103A731B20F818AC9D6EE1D3656C23FC3A93199FFF2D8A5
+lines=105
+bytes=3958
+--- head ---
+"""Preflight diversita' lessicale + bound teorici + validazione pagine reali."""
+from __future__ import annotations
+
+import math
+from collections import Counter
+from typing import Any
+
+from symbolic.combinatorics import comb, jaccard, page_set_key
+
+## Esperimenti/r00_u01_k0_lo/symbolic/morph_fixture.py
+sha256=0DF54F405B26DD57060127405276C8FCC58A1B6A4E2502D9BEFFCF6B97EA0C73
+lines=121
+bytes=3982
+--- head ---
+"""Estratto morfologico minimo S00 (licenza Morph-it CC BY-SA 2.0 / LGPL)."""
+from __future__ import annotations
+
+import hashlib
+import json
+import os
+import sqlite3
+import tempfile
+
+## Esperimenti/r00_u01_k0_lo/symbolic/negative_fixtures.py
+sha256=97AB3F7B6AA9BF476FBFAC0F5BC28C1A4FE4227E18616FBFC66DDFDB11319AAF
+lines=271
+bytes=8415
+--- head ---
+"""Fixture negative: violazione rilevata != crash; livello specifico obbligatorio."""
+from __future__ import annotations
+
+from typing import Any, Callable
+
+from symbolic import family_spec as FS
+from symbolic.combinatorics import cartesian
+from symbolic.integral_accept import integral_compatibility
+
+## Esperimenti/r00_u01_k0_lo/symbolic/tpas_valence.py
+sha256=E38095BB1CEDDFB2EBAA3B879756F447ABD55B0C15EED339A114B21049C5A5B2
+lines=76
+bytes=2333
+--- head ---
+"""Valenza T-PAS per S00 — legge solo il subset locale derivato via HTTPS."""
+from __future__ import annotations
+
+import json
+from functools import lru_cache
+from pathlib import Path
+from typing import Any
+
+
+## Esperimenti/r00_u01_k0_lo/symbolic/fetch_tpas_https.py
+sha256=670B007DBD756C3D0D1255CD190DD7A724F2DF7219C1EE3216ECADB44149CA84
+lines=182
+bytes=6374
+--- head ---
+"""
+Scarica T-PAS solo via HTTPS (Sketch Engine) e ricostruisce il subset S00.
+
+Canale sicuro:
+  https://tpas.sketchengine.eu/tpas.cgi/download_archive?corpname=tpas
+
+Non usare http://hltdistributor.fbk.eu/ ne' il bottone 'Invia comunque'.
+"""

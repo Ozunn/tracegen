@@ -1,0 +1,2 @@
+# Consegna GPT — specifica Mix ufficiale
+Leggere `SPECIFICA_MIX.md` integralmente. È un addendum al mandato in corso, non una patch della repo. Eseguire `python -X utf8 verify_mix_contract.py` e confrontare con `results.json`. Il test usa token sintetici e prova solo le proprietà matematiche dei piccoli casi. Nessun test Windows/LMP o semantico eseguito. Non adottare una nuova impaginazione. Consegnare sempre il PDF nel Must Review. Non interrompere il riallineamento in corso; integrare dopo il suo checkpoint. Le prove precedenti restano valide solo nel loro perimetro.

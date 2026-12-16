@@ -1,0 +1,113 @@
+{
+  "ok": true,
+  "methods_integrated": [
+    "EDGE_graph_NetworkX",
+    "maximum_clique",
+    "exact_SAT_multiset_P3",
+    "CEGIS_counterexample_repair",
+    "MDD_constraints_first_pure_python",
+    "Pareto_hub_selection"
+  ],
+  "methods_not_installed": [
+    "z3",
+    "ortools",
+    "pycsp3"
+  ],
+  "methods_note": "equivalenti locali senza nuove dipendenze; SyGuS grammar search = CEGIS su regole/trail",
+  "cegis_blocks_n": 5,
+  "blocks": [
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "lento",
+      "oggi",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "forse",
+      "ora",
+      "piano",
+      "qui",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "cambia",
+      "dentro",
+      "forse",
+      "lento",
+      "oggi",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "cambia",
+      "forse",
+      "ora",
+      "piano",
+      "qui",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "piano",
+      "sempre"
+    ]
+  ],
+  "book100": {
+    "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\book_studio\\bundles\\feasible_026_book100.json",
+    "n_pages": 100,
+    "distinct_multisets": 100,
+    "diversity_ratio": 1.0,
+    "uncovered_pages": [],
+    "uncovered_n": 0,
+    "blocks_sat_all": true,
+    "blocks_mdd_all": true,
+    "REPETITION_OF_PRINTED_CONTENT": false,
+    "PAGE_DIVERSITY_PASS": true,
+    "P3_BLOCK_SAT_PASS": true,
+    "METHODS": [
+      "CEGIS",
+      "NetworkX_clique",
+      "MDD_constraints_first",
+      "SAT_multiset"
+    ]
+  },
+  "book200": {
+    "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\book_studio\\bundles\\feasible_026_book200.json",
+    "n_pages": 200,
+    "distinct_multisets": 200,
+    "diversity_ratio": 1.0,
+    "uncovered_pages": [],
+    "uncovered_n": 0,
+    "blocks_sat_all": true,
+    "blocks_mdd_all": true,
+    "REPETITION_OF_PRINTED_CONTENT": false,
+    "PAGE_DIVERSITY_PASS": true,
+    "P3_BLOCK_SAT_PASS": true,
+    "METHODS": [
+      "CEGIS",
+      "NetworkX_clique",
+      "MDD_constraints_first",
+      "SAT_multiset"
+    ]
+  },
+  "baseline_024": {
+    "N5_SAT": 0,
+    "max_clique": 4
+  },
+  "now": {
+    "best_block_N": 7,
+    "clique_meta": 11
+  },
+  "EDITORIALLY_APPROVED": false,
+  "LOCK": false,
+  "claim": "creazione libro 100+ pagine empiricamente possibile sotto L_025 + blocchi P3-SAT"
+}

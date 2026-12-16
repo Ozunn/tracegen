@@ -1,0 +1,18 @@
+[
+  {
+    "name": "README.md",
+    "path": "README.md",
+    "sha": "da4ffd9309d406e0f737e17db37b2ce8df1624df",
+    "size": 1104,
+    "url": "https://api.github.com/repos/klab-ilc-cnr/CompL-it/contents/README.md?ref=main",
+    "html_url": "https://github.com/klab-ilc-cnr/CompL-it/blob/main/README.md",
+    "git_url": "https://api.github.com/repos/klab-ilc-cnr/CompL-it/git/blobs/da4ffd9309d406e0f737e17db37b2ce8df1624df",
+    "download_url": "https://raw.githubusercontent.com/klab-ilc-cnr/CompL-it/main/README.md",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/klab-ilc-cnr/CompL-it/contents/README.md?ref=main",
+      "git": "https://api.github.com/repos/klab-ilc-cnr/CompL-it/git/blobs/da4ffd9309d406e0f737e17db37b2ce8df1624df",
+      "html": "https://github.com/klab-ilc-cnr/CompL-it/blob/main/README.md"
+    }
+  }
+]

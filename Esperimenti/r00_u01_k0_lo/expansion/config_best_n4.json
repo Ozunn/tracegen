@@ -1,0 +1,58 @@
+{
+  "config_id": "expansion_n4_respira_qui_ora_piano",
+  "profile": "P3",
+  "min_len": 3,
+  "kind": "EXPANSION_PROBE",
+  "pages": [
+    {
+      "page_id": "p1",
+      "occurrences": [
+        {
+          "occ_id": "o0",
+          "form": "respira"
+        }
+      ]
+    },
+    {
+      "page_id": "p2",
+      "occurrences": [
+        {
+          "occ_id": "o1",
+          "form": "qui"
+        }
+      ]
+    },
+    {
+      "page_id": "p3",
+      "occurrences": [
+        {
+          "occ_id": "o2",
+          "form": "ora"
+        }
+      ]
+    },
+    {
+      "page_id": "p4",
+      "occurrences": [
+        {
+          "occ_id": "o3",
+          "form": "piano"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "M4": "M4_TRUE",
+    "M3": "M3_TRUE",
+    "M2_BEFORE": false,
+    "M5": "M5_EXISTS_TRUE",
+    "B": 4,
+    "B_kind": "EXACT",
+    "by_k": {
+      "3": 18,
+      "4": 6
+    },
+    "n_formulas": 12
+  },
+  "certificate": "NOT_K0_NUCLEUS"
+}

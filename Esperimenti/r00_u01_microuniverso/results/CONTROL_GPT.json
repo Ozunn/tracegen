@@ -1,0 +1,61 @@
+{
+  "forms": [
+    "la",
+    "paura",
+    "memoria",
+    "distanza",
+    "quiete",
+    "ferita",
+    "cambia",
+    "nasce"
+  ],
+  "n_forms": 8,
+  "len3_sequences": 336,
+  "expected_336": 336,
+  "len3_accepted_g1_u01": 10,
+  "len3_not_accepted": 326,
+  "target_hits_among_accepted": 10,
+  "targets": [
+    "la paura cambia",
+    "la memoria nasce",
+    "la distanza cambia",
+    "la quiete nasce",
+    "la ferita cambia",
+    "la paura nasce",
+    "la memoria cambia",
+    "la distanza nasce",
+    "la quiete cambia",
+    "la ferita nasce"
+  ],
+  "accepted_sample": [
+    "la paura cambia",
+    "la paura nasce",
+    "la memoria cambia",
+    "la memoria nasce",
+    "la distanza cambia",
+    "la distanza nasce",
+    "la quiete cambia",
+    "la quiete nasce",
+    "la ferita cambia",
+    "la ferita nasce"
+  ],
+  "structural_counterexamples": [
+    {
+      "prefix": [
+        "cambia",
+        "nasce",
+        "la"
+      ],
+      "note": "verbi esauriti in testa; prefisso non CLOSED"
+    },
+    {
+      "prefix": [
+        "nasce",
+        "cambia",
+        "la"
+      ],
+      "note": "verbi esauriti in testa; prefisso non CLOSED"
+    }
+  ],
+  "note": "Conteggi combinatori: P(8,3)=336. Esiti linguistici dipendono da G1 U01."
+}

@@ -1,0 +1,19 @@
+{
+  "run_a": {
+    "rc": 0,
+    "sha256": "0eaa1d1e44bf9eddbd9da6c2d6d756f181e2ed65039cc564936a8c06768f78f8",
+    "tp": 9,
+    "tn": 8,
+    "fp": 0
+  },
+  "run_b": {
+    "rc": 0,
+    "sha256": "0eaa1d1e44bf9eddbd9da6c2d6d756f181e2ed65039cc564936a8c06768f78f8",
+    "tp": 9,
+    "tn": 8,
+    "fp": 0
+  },
+  "identical_canonical": true,
+  "property_pass": true,
+  "note": "Hash identico di due FAIL non sarebbe PROPERTY_PASS; qui fp=0 e rc=0."
+}

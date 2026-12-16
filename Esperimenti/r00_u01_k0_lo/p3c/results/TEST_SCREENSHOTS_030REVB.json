@@ -1,0 +1,38 @@
+{
+  "passed": 6,
+  "n": 6,
+  "rows": [
+    {
+      "id": "01_Progetto_030REVB.png",
+      "ok": true,
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\results\\screenshots_030revb\\01_Progetto_030REVB.png"
+    },
+    {
+      "id": "02_Vocabolario_math_030REVB.png",
+      "ok": true,
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\results\\screenshots_030revb\\02_Vocabolario_math_030REVB.png"
+    },
+    {
+      "id": "03_Verifica_030REVB.png",
+      "ok": true,
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\results\\screenshots_030revb\\03_Verifica_030REVB.png"
+    },
+    {
+      "id": "04_Book_Studio_single_030REVB.png",
+      "ok": true,
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\results\\screenshots_030revb\\04_Book_Studio_single_030REVB.png"
+    },
+    {
+      "id": "05_Pensieri_030REVB.png",
+      "ok": true,
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\results\\screenshots_030revb\\05_Pensieri_030REVB.png"
+    },
+    {
+      "id": "06_Generazione_030REVB.png",
+      "ok": true,
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\results\\screenshots_030revb\\06_Generazione_030REVB.png"
+    }
+  ],
+  "single_book_configs": 1,
+  "LOCK": false
+}

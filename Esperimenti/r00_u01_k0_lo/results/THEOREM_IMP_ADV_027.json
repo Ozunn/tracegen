@@ -1,0 +1,39 @@
+{
+  "premise_no_ADV_only_closure": {
+    "ok": true,
+    "hits": [],
+    "checked": 20000
+  },
+  "premise_no_two_IMP_closure": {
+    "ok": true,
+    "hits": [],
+    "checked": 30000
+  },
+  "bound": {
+    "domain": "IMP_ADV_family_MODEL_025_closed_expand",
+    "max_len": 7,
+    "count_IMP_max": 1,
+    "count_ADV_max": 6,
+    "N_max": 7,
+    "note": "Non generalizzare a tutto MODEL_025 ne all'italiano."
+  },
+  "sample_026_like": {
+    "domain": "IMP_ADV_family_MODEL_025_closed_expand",
+    "max_len": 7,
+    "count_IMP_max": 1,
+    "count_ADV_max": 6,
+    "N_max": 7,
+    "note": "Non generalizzare a tutto MODEL_025 ne all'italiano.",
+    "count_IMP": 50,
+    "count_ADV": 271,
+    "N": 321,
+    "violates_IMP": true,
+    "violates_ADV": true,
+    "N_le_bound": false,
+    "BOOK_M4_GLOBAL_under_premises": false
+  },
+  "premises_hold": true,
+  "theorem_statement": "Sotto premesse IMP/ADV di closed_expand e H=7 in P3: count_IMP<=1 e count_ADV<=6 ⇒ N<=7. Altrimenti esiste controesempio globale.",
+  "EDITORIALLY_APPROVED": false,
+  "LOCK": false
+}

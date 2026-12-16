@@ -1,0 +1,20 @@
+{
+  "schema": "book_manifest_experimental_020",
+  "description": "Schema sperimentale per output futuro — non impaginatore produttivo",
+  "required_files": [
+    "BOOK_MANIFEST.json",
+    "pages.jsonl",
+    "occurrences.jsonl",
+    "reachable_thoughts.jsonl",
+    "verification.json"
+  ],
+  "separations": [
+    "forma_lessicale",
+    "occorrenza_fisica",
+    "pagina",
+    "configurazione",
+    "pensiero_raggiungibile",
+    "evidenza_matematica"
+  ],
+  "warning": "Una simulazione grafica non certificata deve essere etichettata come tale"
+}

@@ -1,0 +1,184 @@
+{
+  "meta": {
+    "resource": "T-PAS",
+    "license_status": "LICENSE_UNKNOWN",
+    "license_claims": {
+      "fbk_download_page": {
+        "url": "https://tpas.fbk.eu/download",
+        "stated": "CC BY 3.0 Unported"
+      },
+      "unipv_download_page": {
+        "url": "https://tpas.unipv.it/download/",
+        "stated": "CC BY-NC 4.0 (site content / download page)"
+      },
+      "sketch_engine_archive": {
+        "url": "https://tpas.sketchengine.eu/tpas.cgi/download_archive?corpname=tpas",
+        "stated": "not stated in archive itself; FBK claim not assumed automatically"
+      }
+    },
+    "license": "LICENSE_UNKNOWN",
+    "attribution": "FBK / University of Pavia — T-PAS (Typed Predicate Argument Structures for Italian)",
+    "secure_download_url": "https://tpas.sketchengine.eu/tpas.cgi/download_archive?corpname=tpas",
+    "secure_channel": "HTTPS Sketch Engine SkEma distributor (HSTS)",
+    "insecure_avoid": "http://hltdistributor.fbk.eu/ (form HTTP; non usare Invia comunque)",
+    "acquired_utc": "2026-12-10T23:59:48Z",
+    "archive_sha256": "030F2BD7B63968A9356E48699A4CD98E2636FC6DFC94EFB5F1730E062F8002F4",
+    "archive_bytes": 36578209,
+    "archive_files": [
+      "datbase.json",
+      "examples.json",
+      "semantic_types.json"
+    ],
+    "archive_verbs_n": 1165,
+    "subset": "S00 lemmas only",
+    "release_or_version": "archive Sketch Engine corpname=tpas (release label not declared in zip)",
+    "extraction_method": "HTTPS GET zip; parse datbase.json; filter lemmas meritare/desiderare/cercare",
+    "note": "Subset ricerca S00; LICENSE_UNKNOWN sull'archivio acquisito; non integrazione produttiva non autorizzata; OD != G_sem PASS."
+  },
+  "surface_to_lemma": {
+    "meriti": "meritare",
+    "desideri": "desiderare",
+    "cerchi": "cercare"
+  },
+  "verbs": {
+    "cercare": {
+      "tpas_id": 1445,
+      "lemma": "cercare",
+      "resource_status": "WIP",
+      "patterns": [
+        {
+          "label": "1",
+          "pattern_string": "[Human] cercare [Anything]",
+          "verb_form": "cercare",
+          "no_object": false,
+          "subject_semtypes": [
+            "Human"
+          ],
+          "object_semtypes": [
+            "Anything"
+          ],
+          "idiom": false,
+          "phrasal": false
+        },
+        {
+          "label": "2",
+          "pattern_string": "[Human] cercare di [Activity]",
+          "verb_form": "cercare",
+          "no_object": true,
+          "subject_semtypes": [
+            "Human"
+          ],
+          "object_semtypes": [],
+          "idiom": false,
+          "phrasal": false
+        },
+        {
+          "label": "3",
+          "pattern_string": "[Human] cercare ([Information]) (in|su [Virtual Location {Internet | sito | pagine}])",
+          "verb_form": "cercare",
+          "no_object": false,
+          "subject_semtypes": [
+            "Human"
+          ],
+          "object_semtypes": [
+            "Information"
+          ],
+          "idiom": false,
+          "phrasal": false
+        }
+      ],
+      "allows_nominal_object": true
+    },
+    "desiderare": {
+      "tpas_id": 2212,
+      "lemma": "desiderare",
+      "resource_status": "WIP",
+      "patterns": [
+        {
+          "label": "1",
+          "pattern_string": "[Human] | [Human Group] desiderare [Anything] | che [Event] | [Event]",
+          "verb_form": "desiderare",
+          "no_object": false,
+          "subject_semtypes": [
+            "Human",
+            "Human Group"
+          ],
+          "object_semtypes": [
+            "Anything"
+          ],
+          "idiom": false,
+          "phrasal": false
+        },
+        {
+          "label": "2",
+          "pattern_string": "[Anything] farsi desiderare",
+          "verb_form": "farsi desiderare",
+          "no_object": null,
+          "subject_semtypes": [],
+          "object_semtypes": [],
+          "idiom": true,
+          "phrasal": false
+        },
+        {
+          "label": "3",
+          "pattern_string": "[Anything] lasciare a desiderare",
+          "verb_form": "lasciare a desiderare",
+          "no_object": null,
+          "subject_semtypes": [],
+          "object_semtypes": [],
+          "idiom": true,
+          "phrasal": false
+        }
+      ],
+      "allows_nominal_object": true
+    },
+    "meritare": {
+      "tpas_id": 4585,
+      "lemma": "meritare",
+      "resource_status": "WIP",
+      "patterns": [
+        {
+          "label": "1",
+          "pattern_string": "[Anything1] meritare | meritarsi [Anything2] | che | di [Event]",
+          "verb_form": "meritare | meritarsi",
+          "no_object": false,
+          "subject_semtypes": [
+            "Anything1"
+          ],
+          "object_semtypes": [
+            "Anything2"
+          ],
+          "idiom": false,
+          "phrasal": false
+        },
+        {
+          "label": "2",
+          "pattern_string": "[Anything1] meritare | far meritare [Name] | {stima | fama | onore} a [Anything2]",
+          "verb_form": "meritare | far meritare",
+          "no_object": false,
+          "subject_semtypes": [
+            "Abstract Entity"
+          ],
+          "object_semtypes": [
+            "Reputation"
+          ],
+          "idiom": false,
+          "phrasal": false
+        },
+        {
+          "label": "3",
+          "pattern_string": "[Anything] meritare",
+          "verb_form": "meritare",
+          "no_object": true,
+          "subject_semtypes": [
+            "Anything"
+          ],
+          "object_semtypes": [],
+          "idiom": false,
+          "phrasal": false
+        }
+      ],
+      "allows_nominal_object": true
+    }
+  }
+}

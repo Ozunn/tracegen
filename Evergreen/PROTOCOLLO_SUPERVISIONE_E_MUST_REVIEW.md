@@ -1,6 +1,7 @@
 # TRACEGEN — Protocollo permanente di supervisione e Must Review
-Versione 1.0 | 11 dicembre 2026 | Destinatari: autore, GPT supervisori, Cursor e altri agenti
-Percorso canonico proposto: `Evergreen/PROTOCOLLO_SUPERVISIONE_E_MUST_REVIEW.md`
+Versione 1.1 | 14 dicembre 2026 | Destinatari: autore, GPT supervisori, Cursor e altri agenti
+Percorso canonico: `Evergreen/PROTOCOLLO_SUPERVISIONE_E_MUST_REVIEW.md`
+Addendum 2026-12-14: supervisione GPT + prove GUI/replay (vedi §10).
 
 ## 1. Scopo e gerarchia
 Questo protocollo integra AGENTS.md e sostituisce le precedenti modalità di consegna Must Review incompatibili. Non cambia il contratto di prodotto, la roadmap o i criteri scientifici. Diventa operativo con l'adozione esplicita dell'autore. Le direttive autoriali più recenti, la sicurezza dei dati e i contratti attivi prevalgono. Le regole precedenti compatibili restano valide.
@@ -93,3 +94,26 @@ Riferimenti tecnici ufficiali per implementare il metodo, da verificare sulla ve
 - https://cursor.com/changelog/2-4 (subagenti)
 
 Nota: struttura, budget e limiti del ciclo sono scelte operative proposte dal supervisore, non garanzie di Cursor né soglie di certificazione scientifica.
+
+## 10. Addendum permanente — Supervisione GPT (2026-12-14)
+
+### 10.1 Lettura e dimostrazione
+Rileggere `AGENTS.md` all'inizio di ogni task e prima di ogni consegna. La consegna deve **dimostrare** il rispetto dei requisiti (prove, non affermazioni).
+
+### 10.2 Autocorrezione e dialogo
+Se i risultati sono insufficienti: non fermarsi alla prima implementazione; contestare l'approccio, cercare alternative, correggere e ripetere gli esperimenti. Se il problema persiste, aprire un dialogo tecnico con GPT supervisore fornendo: causa ipotizzata; codice pertinente; controesempi; tentativi effettuati; alternative; domande tecniche precise. GPT può fornire pseudocodice, algoritmi, riferimenti e correzioni.
+
+### 10.3 PASS solo con prove
+Vietato dichiarare PASS senza evidenza empirica (unittest, collaudo GUI reale, o entrambi). Uno screenshot prova uno stato visibile, non l'intero flusso. Studio, implementazione, collaudo e autocorrezione restano obbligatori.
+
+### 10.4 GUI e prove non artificiali
+I nuovi controlli GUI rispettano il Theme scuro esistente (`Theme.qml`). Vietate prove GUI artificiali: fixture `demo_*` inventate solo per foto, campi cosmetici (`set_panel`) usati come unica evidenza di un flusso, o stati simulati non raggiungibili dall'autore con i controlli reali.
+
+### 10.5 Revisione Libreria e sanificazione (REV.3 permanente)
+1. La misura/revisione opera sull'**intera** Libreria (`limit=0` = full), non solo sui primi 40/N record di campione cosmetico.
+2. Distinguere sempre **sanita' meccanica** (`mechanical_ok` / screening) da **pertinenza del messaggio** (`message_pertinence`): una frase meccanicamente ok puo' restare non autonoma/tronca.
+3. La sanificazione protegge punteggiatura e significato (es. non cancellare `?`/`!` utili; non alterare anni come `2026` via mappa cifra→lettera).
+4. Lock e diritti vanno rivalutati **anche in apply**, non solo in misura/approva: un CORREGGI su frase diventata locked o con diritti bloccanti deve essere bloccato al momento dell'applicazione.
+
+### 10.6 Replay autosufficiente
+Il pacchetto Must Review deve consentire replay del nucleo critico senza dipendere dal solo tree di lavoro non allegato: includere sotto `replay/` (o `sources/` + lessico) script, dipendenze dichiarate e lessico/fixture minimi necessari ai test privati/hold-out dichiarati. Se un test richiede Morph completo o Windows GUI, dichiararlo esplicitamente e separare evidenza locale.

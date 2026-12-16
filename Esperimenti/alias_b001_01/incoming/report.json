@@ -1,0 +1,116 @@
+{
+  "source_sha256": "d951783be0b57773ad1b3df6581121a7cfdb59ec4b3c078dda1bbf30c671dcb8",
+  "source_zip_sha256": "e7820b544385d67e255707ba446b4c10d494c1c46f90d204dfe6b683cbc5a4cd",
+  "source_rows": 928,
+  "alias_rows": 122,
+  "source_decisions": {
+    "REINTERPRETED": 135,
+    "PENDING_REVIEW": 759,
+    "DEFER_CONTEXT": 24,
+    "EXCLUDED_THIS_WAVE": 10
+  },
+  "editorial_type": {
+    "REFLECTION": 106,
+    "ADVICE": 16
+  },
+  "authors": {
+    "Rabindranath Tagore": 91,
+    "Leonardo da Vinci": 23,
+    "Francesco Guicciardini": 8
+  },
+  "word_tokens": 1281,
+  "word_forms": 632,
+  "fragments": 366,
+  "distinct_fragments": 356,
+  "exact_alias_duplicates": 0,
+  "source_identity_aliases": 0,
+  "most_frequent": [
+    [
+      "di",
+      60
+    ],
+    [
+      "la",
+      44
+    ],
+    [
+      "non",
+      42
+    ],
+    [
+      "un",
+      41
+    ],
+    [
+      "che",
+      38
+    ],
+    [
+      "una",
+      32
+    ],
+    [
+      "il",
+      26
+    ],
+    [
+      "le",
+      21
+    ],
+    [
+      "ciò",
+      20
+    ],
+    [
+      "a",
+      19
+    ],
+    [
+      "del",
+      12
+    ],
+    [
+      "per",
+      11
+    ],
+    [
+      "talvolta",
+      10
+    ],
+    [
+      "rischia",
+      9
+    ],
+    [
+      "i",
+      9
+    ],
+    [
+      "senza",
+      8
+    ],
+    [
+      "chi",
+      8
+    ],
+    [
+      "in",
+      8
+    ],
+    [
+      "più",
+      7
+    ],
+    [
+      "valore",
+      7
+    ]
+  ],
+  "limits": [
+    "No LMP replay or semantic closure",
+    "No human approval",
+    "Rights inherited from source declaration; no legal certification",
+    "No comparison to all live aliases",
+    "No production book"
+  ]
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "shot": "oracolo_d4_numeri.png",
+    "bytes": 82790,
+    "picks": "Scelte:  —    —    —",
+    "verdict": "Tre numeri, uno per sezione. Le parole restano nascoste.",
+    "parts": "",
+    "thought": ""
+  },
+  {
+    "click": "0153",
+    "ok": true
+  },
+  {
+    "click": "d4Bank2",
+    "ok": true
+  },
+  {
+    "click": "1664",
+    "ok": true
+  },
+  {
+    "click": "d4Bank3",
+    "ok": true
+  },
+  {
+    "click": "3430",
+    "ok": true
+  },
+  {
+    "shot": "oracolo_d4_scelte.png",
+    "bytes": 85788,
+    "picks": "Scelte:  0153    1664    3430",
+    "verdict": "Numeri scelti. Non sommarli. Cerca solo quando vuoi le parole.",
+    "parts": "",
+    "thought": ""
+  },
+  {
+    "click": "d4Seek",
+    "ok": true
+  },
+  {
+    "shot": "oracolo_d4_frase.png",
+    "bytes": 96675,
+    "picks": "Scelte:  0153    1664    3430",
+    "verdict": "Tre voci, nell'ordine dei numeri. Non è un giudizio.",
+    "parts": "La serenità può trovare spazio così:  |  raccogliere un’impressione con calma  |  anche quando il pensiero sembra mutare.",
+    "thought": "La serenità può trovare spazio così: raccogliere un’impressione con calma anche quando il pensiero sembra mutare."
+  },
+  {
+    "click": "d4Limits",
+    "ok": true
+  },
+  {
+    "shot": "oracolo_d4_limiti.png",
+    "bytes": 110054,
+    "picks": "Scelte:  0153    1664    3430",
+    "verdict": "Il recupero matematico copre 2700000000 formulazioni, senza elencarle. Le coppie apertura-chiusura controllate sono 1800000: 5 si ripetono, per esempio 0415 con 3538. Questo basta a non dichiarare il libro chiuso sul piano del senso. Un lotto curato a mano ha 80 frasi, 64 riflessioni e 16 consigli, senza le stesse parole di contenuto fra le tre parti. Non è il corpus e non è una regola.",
+    "parts": "La serenità può trovare spazio così:  |  raccogliere un’impressione con calma  |  anche quando il pensiero sembra mutare.",
+    "thought": "La serenità può trovare spazio così: raccogliere un’impressione con calma anche quando il pensiero sembra mutare."
+  },
+  {
+    "click": "d4Size300",
+    "ok": true
+  },
+  {
+    "shot": "oracolo_d4_foglio300.png",
+    "bytes": 170648,
+    "picks": "Scelte:  0153    1664    3430",
+    "verdict": "Il recupero matematico copre 2700000000 formulazioni, senza elencarle. Le coppie apertura-chiusura controllate sono 1800000: 5 si ripetono, per esempio 0415 con 3538. Questo basta a non dichiarare il libro chiuso sul piano del senso. Un lotto curato a mano ha 80 frasi, 64 riflessioni e 16 consigli, senza le stesse parole di contenuto fra le tre parti. Non è il corpus e non è una regola.",
+    "parts": "La serenità può trovare spazio così:  |  raccogliere un’impressione con calma  |  anche quando il pensiero sembra mutare.",
+    "thought": "La serenità può trovare spazio così: raccogliere un’impressione con calma anche quando il pensiero sembra mutare."
+  }
+]

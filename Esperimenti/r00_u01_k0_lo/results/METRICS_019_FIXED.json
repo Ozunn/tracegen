@@ -1,0 +1,110 @@
+{
+  "candidate": {
+    "forms": [
+      "respira",
+      "qui",
+      "ora",
+      "piano"
+    ],
+    "paths": 24,
+    "only_close_at_3": 12,
+    "close_at_3_and_4": 6,
+    "only_close_at_4": 6,
+    "closed_surfaces_n": 30,
+    "first_closures_n": 24,
+    "formula_strings_n": 12,
+    "distinct_sense_cores": 4,
+    "sense_cores": [
+      [
+        [
+          "ADV",
+          "HERE"
+        ],
+        [
+          "ADV",
+          "NOW"
+        ],
+        [
+          "ADV",
+          "SOFTLY"
+        ],
+        [
+          "IMP",
+          "BREATHE"
+        ]
+      ],
+      [
+        [
+          "ADV",
+          "HERE"
+        ],
+        [
+          "ADV",
+          "NOW"
+        ],
+        [
+          "IMP",
+          "BREATHE"
+        ]
+      ],
+      [
+        [
+          "ADV",
+          "HERE"
+        ],
+        [
+          "ADV",
+          "SOFTLY"
+        ],
+        [
+          "IMP",
+          "BREATHE"
+        ]
+      ],
+      [
+        [
+          "ADV",
+          "NOW"
+        ],
+        [
+          "ADV",
+          "SOFTLY"
+        ],
+        [
+          "IMP",
+          "BREATHE"
+        ]
+      ]
+    ],
+    "M4": "M4_TRUE",
+    "B": 4,
+    "M5_EXISTS": true,
+    "M5_ALL": false,
+    "M5_INEVITABLE": false,
+    "M5_detail": {
+      "paths_first": 24,
+      "paths_second": 6
+    }
+  },
+  "multisets_frozen_019": {
+    "3": {
+      "configs": 220,
+      "sat": 44
+    },
+    "4": {
+      "configs": 715,
+      "sat": 24
+    },
+    "5": {
+      "configs": 2002,
+      "sat": 0
+    },
+    "total_configs": 2937
+  },
+  "checks": {
+    "m5_exists": true,
+    "distribution": true,
+    "gpt_multisets": true
+  },
+  "all_ok": true
+}

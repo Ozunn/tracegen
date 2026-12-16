@@ -1,0 +1,21 @@
+{
+  "A": {
+    "tag": "A",
+    "rc": 0,
+    "all_rc0": true,
+    "mono26": true,
+    "trap": true,
+    "studio_pass": true,
+    "n_configs": 9
+  },
+  "B": {
+    "tag": "B",
+    "rc": 0,
+    "all_rc0": true,
+    "mono26": true,
+    "trap": true,
+    "studio_pass": true,
+    "n_configs": 9
+  },
+  "match": true
+}

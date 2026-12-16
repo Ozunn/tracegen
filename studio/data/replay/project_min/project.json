@@ -1,0 +1,61 @@
+{
+  "schema": "tracegen_editorial_project_v1",
+  "created": 0,
+  "updated": 0,
+  "phrases": [
+    {
+      "id": "rp_ok_1",
+      "text": "Una persona ascolta le donne sapienti.",
+      "source": "replay_min",
+      "screen": {"ok_mechanical": true, "rights": "ADMISSIBLE", "rights_effective": "ADMISSIBLE"}
+    },
+    {
+      "id": "rp_digit",
+      "text": "Una pe7sona nel 2026 ascolta le do nne.",
+      "source": "replay_min",
+      "screen": {"ok_mechanical": true, "rights": "ADMISSIBLE", "rights_effective": "ADMISSIBLE"}
+    },
+    {
+      "id": "rp_trunc",
+      "text": "Talvolta una certezza … [testo interrotto]",
+      "source": "replay_min",
+      "screen": {"ok_mechanical": true, "rights": "ADMISSIBLE", "rights_effective": "ADMISSIBLE"}
+    },
+    {
+      "id": "rp_lock",
+      "text": "Frase bloccata per collaudo apply.",
+      "source": "replay_min",
+      "screen": {"ok_mechanical": true, "rights": "ADMISSIBLE", "rights_effective": "ADMISSIBLE"}
+    },
+    {
+      "id": "rp_q",
+      "text": "Chi sei? pe7sona.",
+      "source": "replay_min",
+      "screen": {"ok_mechanical": true, "rights": "ADMISSIBLE", "rights_effective": "ADMISSIBLE"}
+    }
+  ],
+  "aliases": {},
+  "tokens": [],
+  "exclusion_registry": [
+    {
+      "id": "ex_rp_lock",
+      "status": "ACTIVE",
+      "object_type": "frase",
+      "key": "rp_lock",
+      "reason_code": "passport",
+      "reason_text": "replay lock",
+      "origin": "MANUALE",
+      "rule": "library_lock.v1"
+    }
+  ],
+  "mix": {
+    "n_pages": 2,
+    "density": 2,
+    "verb_bias": 25,
+    "adv_bias": 25,
+    "adj_bias": 25,
+    "noun_bias": 25,
+    "family_balance": 50,
+    "locks": {}
+  }
+}

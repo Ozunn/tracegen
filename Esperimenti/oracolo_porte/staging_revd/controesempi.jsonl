@@ -1,0 +1,6 @@
+{"parts":["Ricordi","custodisce","esperienze."],"structure":"N","expected":"FORMAL_FAIL","observed_rev_c":"ok=true","reason":"Accordo: soggetto plurale senza articolo"}
+{"parts":["La pazienza","rivela","."],"structure":"N","expected":"FORMAL_FAIL","observed_rev_c":"ok=true","reason":"Oggetto mancante"}
+{"parts":["La pazienza","rivela","il problema. Un altro pensiero."],"structure":"N","expected":"FORMAL_FAIL","observed_rev_c":"ok=true","reason":"Due frasi autonome, viola il contratto"}
+{"parts":["Nel silenzio,","il pensiero","può."],"structure":"T","expected":"FORMAL_FAIL","observed_rev_c":"ok=true","reason":"Modale privo di infinito"}
+{"parts":["La cura","richiede","tre chilometri."],"structure":"N","expected":"SEMANTIC_FAIL_OR_REVIEW","observed_rev_c":"ok=true; semantic_status=UNKNOWN","reason":"Incongruenza semantica nel contesto contemplativo, non errore morfologico"}
+{"parts":["La cura","ascolta","un limite."],"structure":"N","expected":"FORMAL_FAIL_OR_UNKNOWN","observed_rev_c":"ok=true","reason":"Lettura verbale imp nel dizionario non compatibile col ruolo N; occorre disambiguare e controllare il significato, non accettare per default"}

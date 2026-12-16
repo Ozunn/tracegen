@@ -1,0 +1,297 @@
+{
+  "n": 100,
+  "sample": [
+    {
+      "thought_id": "t001",
+      "text": "Il silenzio custodisce ricordi che non chiedono voce.",
+      "parole": [
+        "il",
+        "silenzio",
+        "custodisce",
+        "ricordi",
+        "che",
+        "non",
+        "chiedono",
+        "voce"
+      ],
+      "profili": [
+        {
+          "form": "il",
+          "profile_status": "VALIDATED",
+          "n_letture": 2,
+          "validated_word": true
+        },
+        {
+          "form": "silenzio",
+          "profile_status": "VALIDATED",
+          "n_letture": 3,
+          "validated_word": true
+        },
+        {
+          "form": "custodisce",
+          "profile_status": "VALIDATED",
+          "n_letture": 1,
+          "validated_word": true
+        },
+        {
+          "form": "ricordi",
+          "profile_status": "VALIDATED",
+          "n_letture": 5,
+          "validated_word": true
+        },
+        {
+          "form": "che",
+          "profile_status": "VALIDATED",
+          "n_letture": 7,
+          "validated_word": true
+        },
+        {
+          "form": "non",
+          "profile_status": "VALIDATED",
+          "n_letture": 2,
+          "validated_word": true
+        },
+        {
+          "form": "chiedono",
+          "profile_status": "VALIDATED",
+          "n_letture": 1,
+          "validated_word": true
+        },
+        {
+          "form": "voce",
+          "profile_status": "VALIDATED",
+          "n_letture": 3,
+          "validated_word": true
+        }
+      ]
+    },
+    {
+      "thought_id": "t002",
+      "text": "Il silenzio custodisce segreti senza giudicarli.",
+      "parole": [
+        "il",
+        "silenzio",
+        "custodisce",
+        "segreti",
+        "senza",
+        "giudicarli"
+      ],
+      "profili": [
+        {
+          "form": "il",
+          "profile_status": "VALIDATED",
+          "n_letture": 2,
+          "validated_word": true
+        },
+        {
+          "form": "silenzio",
+          "profile_status": "VALIDATED",
+          "n_letture": 3,
+          "validated_word": true
+        },
+        {
+          "form": "custodisce",
+          "profile_status": "VALIDATED",
+          "n_letture": 1,
+          "validated_word": true
+        },
+        {
+          "form": "segreti",
+          "profile_status": "VALIDATED",
+          "n_letture": 2,
+          "validated_word": true
+        },
+        {
+          "form": "senza",
+          "profile_status": "VALIDATED",
+          "n_letture": 3,
+          "validated_word": true
+        },
+        {
+          "form": "giudicarli",
+          "profile_status": "VALIDATED",
+          "n_letture": 1,
+          "validated_word": true
+        }
+      ]
+    },
+    {
+      "thought_id": "t003",
+      "text": "Il silenzio custodisce domande ancora senza risposta.",
+      "parole": [
+        "il",
+        "silenzio",
+        "custodisce",
+        "domande",
+        "ancora",
+        "senza",
+        "risposta"
+      ],
+      "profili": [
+        {
+          "form": "il",
+          "profile_status": "VALIDATED",
+          "n_letture": 2,
+          "validated_word": true
+        },
+        {
+          "form": "silenzio",
+          "profile_status": "VALIDATED",
+          "n_letture": 3,
+          "validated_word": true
+        },
+        {
+          "form": "custodisce",
+          "profile_status": "VALIDATED",
+          "n_letture": 1,
+          "validated_word": true
+        },
+        {
+          "form": "domande",
+          "profile_status": "VALIDATED",
+          "n_letture": 1,
+          "validated_word": true
+        },
+        {
+          "form": "ancora",
+          "profile_status": "VALIDATED",
+          "n_letture": 6,
+          "validated_word": true
+        },
+        {
+          "form": "senza",
+          "profile_status": "VALIDATED",
+          "n_letture": 3,
+          "validated_word": true
+        },
+        {
+          "form": "risposta",
+          "profile_status": "VALIDATED",
+          "n_letture": 2,
+          "validated_word": true
+        }
+      ]
+    },
+    {
+      "thought_id": "t004",
+      "text": "Posso cambiare direzione senza tradire chi sono.",
+      "parole": [
+        "posso",
+        "cambiare",
+        "direzione",
+        "senza",
+        "tradire",
+        "chi",
+        "sono"
+      ],
+      "profili": [
+        {
+          "form": "posso",
+          "profile_status": "VALIDATED",
+          "n_letture": 2,
+          "validated_word": true
+        },
+        {
+          "form": "cambiare",
+          "profile_status": "VALIDATED",
+          "n_letture": 1,
+          "validated_word": true
+        },
+        {
+          "form": "direzione",
+          "profile_status": "VALIDATED",
+          "n_letture": 1,
+          "validated_word": true
+        },
+        {
+          "form": "senza",
+          "profile_status": "VALIDATED",
+          "n_letture": 3,
+          "validated_word": true
+        },
+        {
+          "form": "tradire",
+          "profile_status": "VALIDATED",
+          "n_letture": 1,
+          "validated_word": true
+        },
+        {
+          "form": "chi",
+          "profile_status": "VALIDATED",
+          "n_letture": 2,
+          "validated_word": true
+        },
+        {
+          "form": "sono",
+          "profile_status": "VALIDATED",
+          "n_letture": 4,
+          "validated_word": true
+        }
+      ]
+    },
+    {
+      "thought_id": "t005",
+      "text": "Posso cambiare ritmo quando il corpo chiede ascolto.",
+      "parole": [
+        "posso",
+        "cambiare",
+        "ritmo",
+        "quando",
+        "il",
+        "corpo",
+        "chiede",
+        "ascolto"
+      ],
+      "profili": [
+        {
+          "form": "posso",
+          "profile_status": "VALIDATED",
+          "n_letture": 2,
+          "validated_word": true
+        },
+        {
+          "form": "cambiare",
+          "profile_status": "VALIDATED",
+          "n_letture": 1,
+          "validated_word": true
+        },
+        {
+          "form": "ritmo",
+          "profile_status": "VALIDATED",
+          "n_letture": 2,
+          "validated_word": true
+        },
+        {
+          "form": "quando",
+          "profile_status": "VALIDATED",
+          "n_letture": 1,
+          "validated_word": true
+        },
+        {
+          "form": "il",
+          "profile_status": "VALIDATED",
+          "n_letture": 2,
+          "validated_word": true
+        },
+        {
+          "form": "corpo",
+          "profile_status": "VALIDATED",
+          "n_letture": 1,
+          "validated_word": true
+        },
+        {
+          "form": "chiede",
+          "profile_status": "VALIDATED",
+          "n_letture": 1,
+          "validated_word": true
+        },
+        {
+          "form": "ascolto",
+          "profile_status": "VALIDATED",
+          "n_letture": 2,
+          "validated_word": true
+        }
+      ]
+    }
+  ]
+}

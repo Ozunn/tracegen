@@ -74,6 +74,7 @@ def verify_family_product(
                     fails.append(
                         {
                             "surface": " ".join(tup),
+                            "overall": st,
                             "valence": (vr.get("valence") or {}).get("status"),
                         }
                     )
@@ -88,6 +89,7 @@ def verify_family_product(
             "fail": n_fail,
             "other": n_other,
             "fail_samples": fails,
+            "path": list(path),
             "status": "PARTIAL",
             "integral": False,
             "note": "campione: non equivale a PASS integrale",
@@ -111,6 +113,7 @@ def verify_family_product(
                 fails.append(
                     {
                         "surface": " ".join(tup),
+                        "overall": st,
                         "valence": (vr.get("valence") or {}).get("status"),
                     }
                 )
@@ -126,6 +129,7 @@ def verify_family_product(
         "fail": n_fail,
         "other": n_other,
         "fail_samples": fails,
+        "path": list(path),
         "status": "PASS" if integral else ("FAIL" if n_fail else "PARTIAL"),
         "integral": integral,
     }

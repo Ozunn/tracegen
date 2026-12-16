@@ -1,12 +1,11 @@
--- Abstract Tracegen D02-B: dominio Level A (+ espansione lessicale)
 abstract TracegenGram = {
   flags startcat = Phrase ;
   cat
     Phrase ; Sentence ; Clause ; NounP ; VerbP ; CommN ; AdjP ; Determ ;
-    Noun ; Adj ; Verb ; Verb2 ;
+    Noun ; Adj ; Verb ; Verb2 ; Polar ;
   fun
     PredNPVP : NounP -> VerbP -> Clause ;
-    UseCl : Clause -> Sentence ;
+    UseClPol : Polar -> Clause -> Sentence ;
     UtterS : Sentence -> Phrase ;
     DetCN : Determ -> CommN -> NounP ;
     AdjCN : AdjP -> CommN -> CommN ;
@@ -14,35 +13,14 @@ abstract TracegenGram = {
     UseA : Adj -> AdjP ;
     UseV : Verb -> VerbP ;
     ComplV2 : Verb2 -> NounP -> VerbP ;
-    theSg_Det : Determ ;
-    thePl_Det : Determ ;
-    aSg_Det : Determ ;
-    aPl_Det : Determ ;
-    every_Det : Determ ;
-    tempo_N : Noun ;
-    ferita_N : Noun ;
-    sogno_N : Noun ;
-    strada_N : Noun ;
-    memoria_N : Noun ;
-    ricordo_N : Noun ;
-    silenzio_N : Noun ;
-    distanza_N : Noun ;
-    quiete_N : Noun ;
-    mondo_N : Noun ;
-    dubbio_N : Noun ;
-    parola_N : Noun ;
-    forma_N : Noun ;
-    ascolto_N : Noun ;
-    nuovo_A : Adj ;
-    curare_V2 : Verb2 ;
-    aprire_V2 : Verb2 ;
-    custodire_V2 : Verb2 ;
-    cambiare_V : Verb ;
-    nascere_V : Verb ;
-    pesare_V : Verb ;
-    u1 : Phrase ;
-    u2 : Phrase ;
-    u3 : Phrase ;
-    u4 : Phrase ;
-    u5 : Phrase ;
+    PosPol : Polar ;
+    NegPol : Polar ;
+    theSg_Det, thePl_Det, aSg_Det, aPl_Det, every_Det : Determ ;
+    tempo_N, ferita_N, sogno_N, strada_N, memoria_N, ricordo_N : Noun ;
+    silenzio_N, distanza_N, dubbio_N, mondo_N, parola_N, forma_N : Noun ;
+    ascolto_N, quiete_N, paura_N : Noun ;
+    nuovo_A, fragile_A : Adj ;
+    curare_V2, aprire_V2, custodire_V2, trasformare_V2, nascondere_V2 : Verb2 ;
+    cambiare_V, nascere_V, pesare_V : Verb ;
+    u1, u2, u3, u4, u5 : Phrase ;
 }

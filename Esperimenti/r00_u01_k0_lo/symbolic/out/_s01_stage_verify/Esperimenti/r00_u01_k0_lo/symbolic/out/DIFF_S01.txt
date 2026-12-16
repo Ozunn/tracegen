@@ -1,0 +1,181 @@
+# DIFF_S01 — sorgenti con SHA e head
+
+## app/adapters/paths.py
+sha256=CC8B542C2F8F1E168F1949B4631D990E0F9F3858B8EA651D6FD40221F1FC836B
+lines=28
+--- head ---
+"""Percorsi verso laboratorio e dati reali."""
+from __future__ import annotations
+
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+LAB = ROOT / "Esperimenti" / "r00_u01_k0_lo"
+STUDIO = LAB / "book_studio"
+BUNDLES = STUDIO / "bundles"
+CATALOG = LAB / "catalog"
+
+## app/services/symbolic_experiment.py
+sha256=713BD20A90669B7435E50FE48D9E7BC787E3BCF7BBFD389858D673F4396B6CB0
+lines=330
+--- head ---
+"""Esperimenti laboratorio S00: mai sovrascrivere CURRENT_BOOK."""
+from __future__ import annotations
+
+import hashlib
+import json
+from pathlib import Path
+from typing import Any
+
+from app.adapters.paths import LAB
+
+
+## app/services/editorial_io.py
+sha256=E9D54AAA52BD19BF8468E9BD3F5ABB679DA0524F8435B651FE3C0DF58CCEB8FA
+lines=96
+--- head ---
+"""Import/export annotazioni editoriali (scala S0-S3/UNKNOWN)."""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+from typing import Any
+
+from app.adapters.paths import LAB
+
+OUT = LAB / "symbolic" / "out"
+
+## app/services/s01_actions.py
+sha256=BB54AA130B3E726B5B2D7E16F05D200AD8F46D469EB14BB7B5C74F82F1FF545B
+lines=64
+--- head ---
+"""Azioni laboratorio S01 (ricerca/espansione) senza toccare CURRENT."""
+from __future__ import annotations
+
+import json
+from typing import Any
+
+from app.adapters.paths import LAB, ensure_lab_on_path
+from app.services.symbolic_experiment import current_book_hash, verify_experiment
+
+OUT = LAB / "symbolic" / "out"
+
+## app/views/symbolic_lab.py
+sha256=D921C33D138B05A715AADB6C857F89212752C10ACB5BD0FB03ADBF4468F8E2D9
+lines=326
+--- head ---
+"""Laboratorio S00/S01 — ricerca candidati ed esperimenti senza toccare CURRENT."""
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+
+from PySide6.QtCore import Qt
+from PySide6.QtWidgets import (
+    QComboBox,
+
+## Esperimenti/r00_u01_k0_lo/symbolic/verify_trace.py
+sha256=D045F2CF35CD6FEB6BC8FE680FDA62B1EF5A61DE32D71B5CE8CB1003D3250C03
+lines=349
+--- head ---
+"""Verifica multilivello di una traccia (non promuove POS a certificazione)."""
+from __future__ import annotations
+
+from typing import Any
+
+from symbolic import family_spec as FS
+from symbolic.morph_lock import lock_word, connect
+from symbolic.morph_tags import ROLE_SPECS
+from symbolic.tpas_valence import check_nominal_object
+
+
+## Esperimenti/r00_u01_k0_lo/symbolic/morph_lock.py
+sha256=342955D7A18D4B420C6CE2F555D836C286E45E9F5914300536F0B1AF02A2923A
+lines=140
+--- head ---
+"""Letture Morph-it e lucchetto di schema (strutturato; non giudice semantico)."""
+from __future__ import annotations
+
+import os
+import sqlite3
+from pathlib import Path
+from typing import Any
+
+from symbolic.morph_tags import ROLE_SPECS, parse_morph_tag, reading_matches_spec
+
+
+## Esperimenti/r00_u01_k0_lo/symbolic/morph_tags.py
+sha256=BEBA7CAD096325D5280F71953D1E88768BF264C1EFBCE759045B6D0B693BBA2C
+lines=117
+--- head ---
+"""Parser strutturato dei tag Morph-it! 0.4.8 (Baroni/Zanchetta)."""
+from __future__ import annotations
+
+from typing import Any
+
+
+def parse_morph_tag(tag: str | None) -> dict[str, Any]:
+    """
+    Derivazionali UPPER dash-separated prima di ':';
+    inflessionali lower plus-separated dopo ':'.
+
+## Esperimenti/r00_u01_k0_lo/symbolic/tpas_valence.py
+sha256=F0782B8C7B7431C5124DCE9542CDEECCC4C97AC24C03658654656AF4C836850F
+lines=98
+--- head ---
+"""Valenza T-PAS sperimentale S00 — non requisito produttivo."""
+from __future__ import annotations
+
+import json
+from functools import lru_cache
+from pathlib import Path
+from typing import Any
+
+DATA = (
+    Path(__file__).resolve().parents[1] / "data" / "tpas" / "tpas_s00_frames.json"
+
+## Esperimenti/r00_u01_k0_lo/symbolic/preflight.py
+sha256=6CBC8A6AC8CF114654BD0C203BC3B891E13BE022CA80FEF3F2A4BD4A9696204A
+lines=121
+--- head ---
+"""Preflight diversita' lessicale + bound teorici + validazione pagine reali."""
+from __future__ import annotations
+
+import math
+from collections import Counter
+from typing import Any
+
+from symbolic.combinatorics import comb, jaccard, page_set_key
+
+
+
+## Esperimenti/r00_u01_k0_lo/symbolic/candidate_search.py
+sha256=2486804A09E05907B0013F85346D4572AAA6F58ACA887E90B50A6EAD151AD31A
+lines=222
+--- head ---
+"""Ricerca automatica candidati Morph-it per ruolo S00 (DB reale)."""
+from __future__ import annotations
+
+import re
+import time
+from typing import Any
+
+from symbolic import family_spec as FS
+from symbolic.morph_lock import connect, lock_word, resolve_db
+from symbolic.morph_tags import ROLE_SPECS, sql_patterns_for_role
+
+## Esperimenti/r00_u01_k0_lo/symbolic/expansion_s01.py
+sha256=46DE323DE82B7C09F75BD5905B660EB77D8CCA46F45B1E6E1AD6B6792F3D9801
+lines=248
+--- head ---
+"""Espansione incrementale S01 — non altera la famiglia originale FS."""
+from __future__ import annotations
+
+import json
+import time
+from itertools import product as iproduct
+from pathlib import Path
+from typing import Any
+
+from symbolic import family_spec as FS

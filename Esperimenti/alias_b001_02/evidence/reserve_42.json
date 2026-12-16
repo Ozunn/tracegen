@@ -1,0 +1,12 @@
+{
+  "imported_live": false,
+  "copy_unchanged": 122,
+  "copy_inserted": 42,
+  "copy_production_allowed": false,
+  "rights_verified_on_copy": false,
+  "undo_on_copy_replaced_with_new_ids_only": 42,
+  "live_project_sha256_before": "d1442a02876f23af9cf33177d4891845ba07c790525c9039611143009965d2dd",
+  "live_project_sha256_after": "d1442a02876f23af9cf33177d4891845ba07c790525c9039611143009965d2dd",
+  "patch_point": "studio/services/alias_b001_staging.py import_lot: proj['alias_staging_undo']",
+  "reason": "Il giornale di undo e' uno solo e verrebbe sostituito. B001.02 resta in riserva."
+}

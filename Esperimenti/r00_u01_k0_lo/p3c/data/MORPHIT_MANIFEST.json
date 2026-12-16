@@ -1,0 +1,103 @@
+{
+  "status": "FULL_DICTIONARY_INDEXED",
+  "resource": "Morph-it!",
+  "version": "048",
+  "license": "Creative Commons Attribution-ShareAlike 2.0 / LGPL-compatible distribution notes",
+  "source_refs": [
+    "https://parli.di.unito.it/resources_en.html",
+    "Esperimenti/r00_d01_biblioteca/Tracegen_core/vendor/MORPHIT_INSTALL.md"
+  ],
+  "path_original": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_lingua\\.cache\\current_version\\morph-it_048.txt",
+  "path_sqlite": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+  "sha256_original": "705da3220c8b7dafa0731f057303da0c474efe248abe6d7ae331d1e470fd55fa",
+  "sha256_expected": "705da3220c8b7dafa0731f057303da0c474efe248abe6d7ae331d1e470fd55fa",
+  "sha_match": true,
+  "bytes": 19047561,
+  "rows": 505072,
+  "distinct_forms": 405399,
+  "distinct_lemmas": 35056,
+  "pos_top": [
+    {
+      "prefix": "VER:",
+      "n": 391285
+    },
+    {
+      "prefix": "ADJ:",
+      "n": 72371
+    },
+    {
+      "prefix": "NOUN",
+      "n": 35564
+    },
+    {
+      "prefix": "NPR",
+      "n": 2848
+    },
+    {
+      "prefix": "ADV",
+      "n": 871
+    },
+    {
+      "prefix": "PRO-",
+      "n": 436
+    },
+    {
+      "prefix": "DET-",
+      "n": 393
+    },
+    {
+      "prefix": "MOD:",
+      "n": 381
+    },
+    {
+      "prefix": "AUX:",
+      "n": 257
+    },
+    {
+      "prefix": "CAU:",
+      "n": 134
+    },
+    {
+      "prefix": "INT",
+      "n": 107
+    },
+    {
+      "prefix": "ASP:",
+      "n": 82
+    },
+    {
+      "prefix": "SMI",
+      "n": 68
+    },
+    {
+      "prefix": "CON",
+      "n": 56
+    },
+    {
+      "prefix": "PRE",
+      "n": 51
+    },
+    {
+      "prefix": "ARTP",
+      "n": 43
+    },
+    {
+      "prefix": "ABL",
+      "n": 35
+    },
+    {
+      "prefix": "PON",
+      "n": 25
+    },
+    {
+      "prefix": "ART-",
+      "n": 18
+    },
+    {
+      "prefix": "WH",
+      "n": 16
+    }
+  ],
+  "note": "Risorsa morfologica, NON dizionario semantico completo dell'italiano.",
+  "redistribute_in_zip": false
+}

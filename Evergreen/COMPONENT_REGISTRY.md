@@ -1,9 +1,35 @@
 # COMPONENT REGISTRY — Tracegen
 
-Aggiornato: 2026-12-12 (fase 5 coda Qualità + fase 6 ladder densità).
+Aggiornato: 2026-12-15 (Porte misurate, non adottate).
 
 | id | stato | esito |
 |---|---|---|
+| `p001_closed_corpus` | **TESTED_IN_DOMAIN** | Pack nella libreria unica; 12 pagine; max 54 dopo i filtri; no CURRENT |
+| `oracle_numeric_d` | **TESTED_IN_DOMAIN** | D1/D3 stampati e riletti; D2 contato; scala a etichette; nessuna regola; no CURRENT |
+| `oracle_numeric_d4` | **TESTED_IN_DOMAIN** | 100 pagine proprie rilette; 4200 voci; 2,7 miliardi non elencati; 5 eco; nessuna regola; no CURRENT |
+| `oracle_d4_revb` | **TESTED_IN_DOMAIN** | 24 lettere in mappa; 5 famiglie scritte; 625 frasi; famiglia non adottata; no CURRENT |
+| `oracle_porte` | **TESTED_IN_DOMAIN** | REV.F non e' il libro. Dal 15/12/2026 l'unica modalita' ufficiale e' Ventiquattro porte nelle sette stazioni. Pacchetto fuori repo; PDF master verificato per impronta e per 19 milioni di testi distinti; non adottato come contenuto. |
+| `oracle_24_render` | **TESTED_IN_DOMAIN** | Chiama il renderer fornito. Ristampa 100 pagine. Font OFL con impronte diverse dal master: pixel non identici. Dominio vuoto rifiutato. Non e' la finestra Libro. No CURRENT. |
+| `oracle_24_mix` | **TESTED_IN_DOMAIN** | Mescola i 72 pensieri interi nella stazione Mix. Diritti e lucchetto si rileggono all'applicazione: se bloccati la proposta non parte e il pensiero resta. Incroci non ammessi. PDF diagnostico. No CURRENT. |
+| `alias_input_b001` | **TESTED_IN_DOMAIN** | Export Alias, 928 pensieri con diritti verificati. Non e' il libro. Non arriva a 1000. Leopardi solo nell'export. Zip `Esperimenti/alias_b001/Alias_Input_B001.zip`, SHA256 e7820b54… No CURRENT. |
+| `alias_b001_01_staging` | **TESTED_IN_DOMAIN** | 122 candidati in staging. Testi invariati. Veto: 0 ingressi nel pool anche con scheda approvata e Lock. Spezza propone tagli, contratto verificato 0. Undo sul progetto vivo non eseguito. Nessun libro. No CURRENT. |
+| `alias_b001_01_diagnostic` | **TESTED_IN_DOMAIN** | Ponte diagnostico. Macchina: 10 forma accettata, 0 rifiuti, 10 non decisi. Due accettazioni di prima sono tornate indecise: non e' un successo. Contratto annotato 20, decisione autore assente, 0 ammessi. PDF rigenerato, non copiato. Non e' il libro. No CURRENT. |
+| `alias_b001_02_reserve` | **TESTED_IN_DOMAIN** | 42 pensieri provati solo su copia: 122 invariati, 42 aggiunti, nessun duplicato, nessun permesso. Non importati nel vivo: il giornale di annullamento e' uno solo. Decisione autore assente. No CURRENT. |
+| `stanza_probe_frase_intera` | **TESTED_IN_DOMAIN** | Confronto isolato. Errori 1 prima, 4 dopo. Modello non lecito nel prodotto. Nessuna patch. Visibile in Mix. No CURRENT. |
+| `library_pulizia_panel` | **IMPLEMENTED** | lista+dettaglio+bulk; salto da Frasi; Fase7 OCR compact |
+| `library_preview_binding_fix` | **IMPLEMENTED** | anteprima su selected/rows; icone azioni visibili |
+| `fase7_rev3_sanify_service` | **TESTED_IN_DOMAIN** | + punct_guard; 2026; PROPOSE; morph env replay |
+| `fase7_rev3_library_review` | **TESTED_IN_DOMAIN** | full-lib limit=0; mechanical≠pertinence; lock/rights in apply; no demo_* |
+| `fase7_rev3_pilastro_staging` | **TESTED_IN_DOMAIN** | P000 staging 80/20 + report; no CURRENT |
+| `fase7_rev3_gui_panel` | **TESTED_IN_DOMAIN** | Theme scuro; f7_ui_poll; no set_panel prova; 14 shot distinte |
+| `fase7_rev3_hang_fix` | **TESTED_IN_DOMAIN** | black cache + lazy Vocab*Panel + stazioni bridge.station |
+| `fase7_rev3_adversarial` | **TESTED_IN_DOMAIN** | test_fase7_adversarial + entry esterni + replay ZIP |
+| `fase7_rev3_must_review` | **TESTED_IN_DOMAIN** | ZIP `…20261214_114813_HANDOVER` SHA AC534B11…; replay OK; hold-out GPT |
+| `library_phrase_blacklist` | **TESTED_IN_DOMAIN** | blacklist frasi ≠ rastrello; purge 7; GUI tab; test_phrase_blacklist |
+| `library_gui_tabs` | **IMPLEMENTED** | Sorgenti/Frasi/Pulizia/Blacklist frasi |
+| `fase7_prep2_sanify_spike` | **TESTED_IN_DOMAIN** | spike B2 63/85 ref; vendor isolato; no live corpus; ledger 068 |
+| `contratto_sanificazione_alias_80_20_v2` | **DOCUMENTED** | 80 riflessioni / 20 consigli libro; v1 archive |
+| `pilastro_originale_original_ready_spec` | **DOCUMENTED** | canale B + metriche; GUI staging REV.3 |
 | `quality_coda_fase5` | **TESTED_IN_DOMAIN** | coda BL+path+densità+soft in run_quality/GUI; 6 PASS |
 | `product_density_ladder_fase6` | **TESTED_IN_DOMAIN** | ladder 8×2…104×300; max onesto 8×2; no claim 100×300; 3 PASS |
 | `lmp_path_unify_fase4` | **TESTED_IN_DOMAIN** | compose_path + path_gate Mix; FeasibilityPanel; 3 PASS |
@@ -54,6 +80,10 @@ Aggiornato: 2026-12-12 (fase 5 coda Qualità + fase 6 ladder densità).
 | `kdp_layout_presets` | **TESTED_IN_DOMAIN** | dropdown trim/margini Amazon KDP |
 | `source_catalog_p1` | **TESTED_IN_DOMAIN** | catalogo + provenienza + seed (no Bilara) |
 | `library_curation_v1` | **TESTED_IN_DOMAIN** | wipe+extract Tagore/Laozi/Leonardo/Oracolo; test fase7 |
+| `library_lock_v1` | **TESTED_IN_DOMAIN** | Lock Libreria (=passport); toggle GUI; cascata Alias |
+| `library_qa_scan_v1` | **TESTED_IN_DOMAIN** | scansione residui OCR/garbage in Libreria; report GUI |
+| `corpus_seal_pipeline_v1` | **TESTED_IN_DOMAIN** | registry pin+zone+OCR+certify B000; alias_offline A |
+| `corpus_adapters_v1` | **TESTED_IN_DOMAIN** | detect+jsonl/txt/gutenberg/csv/epub/wikiquote; ingest_source |
 | `studio_lucide_icons` | **IMPLEMENTED** | Lucide SVG ISC in `studio/qml/icons` |
 | `vocab_blacklist_only` | **TESTED_IN_DOMAIN** | seed rumore + esclusione Spezza/Mix |
 | `pipeline_phrase_library` | **TESTED_IN_DOMAIN** | import; rights_verified da riga; test isolati |

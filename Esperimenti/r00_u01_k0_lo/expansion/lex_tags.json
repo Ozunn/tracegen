@@ -1,0 +1,32 @@
+{
+  "version": "expansion_019",
+  "min_len": 3,
+  "forms": {
+    "respira": {"roles": ["IMP"], "sense": "BREATHE", "mood": "IMP", "register": "contemplative_invite"},
+    "ascolta": {"roles": ["IMP"], "sense": "LISTEN", "mood": "IMP", "register": "contemplative_invite"},
+    "osserva": {"roles": ["IMP"], "sense": "OBSERVE", "mood": "IMP", "register": "contemplative_invite"},
+    "cambia": {"roles": ["IMP", "V1"], "sense": "CHANGE", "mood": "IMP_OR_IND", "register": "contemplative"},
+    "qui": {"roles": ["ADV_LOC"], "sense": "HERE", "register": "plain"},
+    "ora": {"roles": ["ADV_TEMP"], "sense": "NOW", "register": "plain"},
+    "piano": {"roles": ["ADV_MANNER"], "sense": "SOFTLY", "register": "plain"},
+    "ancora": {"roles": ["ADV_TEMP"], "sense": "STILL", "register": "plain"},
+    "dentro": {"roles": ["ADV_LOC"], "sense": "INSIDE", "loc_domain": "mental_interior", "register": "contemplative"},
+    "oggi": {"roles": ["ADV_TEMP"], "sense": "TODAY", "register": "plain"}
+  },
+  "rules": {
+    "R_IMP_2ADV": {
+      "len": 3,
+      "need": {"IMP": 1, "ADV": 2},
+      "adv_distinct_types": true,
+      "imp_positions_licensed": [0, 1, 2],
+      "note": "Imperativo + due avverbi di tipo distinto; pos 0 STANDARD, 1-2 marcate/poetiche (Treccani)"
+    },
+    "R_IMP_3ADV": {
+      "len": 4,
+      "need": {"IMP": 1, "ADV": 3},
+      "adv_distinct_types": true,
+      "imp_positions_licensed": [0, 3],
+      "note": "Tre avverbi + imperativo; posizione finale = recupero percorsi senza V precoce"
+    }
+  }
+}

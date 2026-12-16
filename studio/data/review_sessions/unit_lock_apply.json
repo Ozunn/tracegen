@@ -1,0 +1,20 @@
+{
+  "session_id": "unit_lock_apply",
+  "status": "APPLIED",
+  "rows": [
+    {
+      "phrase_id": "locked_pid",
+      "text": "abc",
+      "text_sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "proposal": "CORREGGI",
+      "decision": "CORREGGI",
+      "apply_text": "ABC",
+      "locked": false,
+      "rights": "ADMISSIBLE",
+      "stale": false
+    }
+  ],
+  "ok": true,
+  "applied_n": 0,
+  "blocked_n": 1
+}

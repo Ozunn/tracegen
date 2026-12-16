@@ -1,0 +1,1472 @@
+{
+  "parole_stampate_target": 6000,
+  "parole_differenti_D": 319,
+  "formulazioni": 88,
+  "quali_parole_non_possono_iniziare": [
+    "a",
+    "adulto",
+    "agli",
+    "ai",
+    "aiuto",
+    "al",
+    "altri",
+    "altrui",
+    "amare",
+    "anche",
+    "andare",
+    "andarsene",
+    "applauso",
+    "apre",
+    "arriva",
+    "assenza",
+    "attraverso",
+    "avanti",
+    "aver",
+    "basta",
+    "bisogno",
+    "buio",
+    "buttare",
+    "cadute",
+    "cambiamento",
+    "cambiare",
+    "camminare",
+    "cancellare",
+    "carico",
+    "casa",
+    "certezza",
+    "certezze",
+    "che",
+    "chi",
+    "chiarezza",
+    "chiede",
+    "chiedere",
+    "chiedono",
+    "ci",
+    "ciò",
+    "colpa",
+    "coltivare",
+    "comfort",
+    "comunque",
+    "con",
+    "concedo",
+    "confini",
+    "conflitto",
+    "confondere",
+    "consapevolezza",
+    "consuma",
+    "contiene",
+    "continuo",
+    "conviene",
+    "coraggio",
+    "corpo",
+    "corti",
+    "cosa",
+    "cose",
+    "costa",
+    "costruire",
+    "cresce",
+    "cura",
+    "custodisce",
+    "debiti",
+    "decidere",
+    "definitivo",
+    "della",
+    "desiderio",
+    "di",
+    "difficili",
+    "direzione",
+    "diventa",
+    "dolcezza",
+    "dolore",
+    "domande",
+    "dopo",
+    "dove",
+    "dover",
+    "dubbio",
+    "due",
+    "dura",
+    "e",
+    "errori",
+    "esercito",
+    "essere",
+    "eterna",
+    "eternità",
+    "evita",
+    "facciano",
+    "farmi",
+    "fatica",
+    "fedele",
+    "ferisce",
+    "fiducia",
+    "fine",
+    "fingere",
+    "finta",
+    "fragile",
+    "fuggire",
+    "gesto",
+    "giorno",
+    "giudica",
+    "giudicarli",
+    "già",
+    "gli",
+    "gratitudine",
+    "i",
+    "idea",
+    "illudere",
+    "imperfetto",
+    "indirizzo",
+    "inizio",
+    "insegnamento",
+    "insegnano",
+    "insieme",
+    "integro",
+    "intensità",
+    "interiore",
+    "invisibile",
+    "io",
+    "isolamento",
+    "lacrime",
+    "lascia",
+    "lavoro",
+    "le",
+    "lento",
+    "libera",
+    "libertà",
+    "limiti",
+    "lo",
+    "loro",
+    "mattoni",
+    "maturazione",
+    "me",
+    "memoria",
+    "mente",
+    "mentire",
+    "mentre",
+    "meritarmelo",
+    "mia",
+    "minimo",
+    "mio",
+    "misurarmi",
+    "modo",
+    "mondo",
+    "mostra",
+    "movimento",
+    "nasce",
+    "nascosti",
+    "nascosto",
+    "ne",
+    "negare",
+    "nego",
+    "negozia",
+    "nei",
+    "nelle",
+    "nello",
+    "no",
+    "notte",
+    "nutre",
+    "o",
+    "offro",
+    "onesto",
+    "ordinarie",
+    "pace",
+    "pagati",
+    "parli",
+    "parti",
+    "passa",
+    "passato",
+    "passi",
+    "paura",
+    "paure",
+    "pause",
+    "pazienza",
+    "pelle",
+    "pensieri",
+    "per",
+    "perdere",
+    "perdermi",
+    "perfezione",
+    "persi",
+    "perso",
+    "pezzi",
+    "piccoli",
+    "piccolo",
+    "più",
+    "poco",
+    "possedere",
+    "posto",
+    "presente",
+    "presenza",
+    "pressione",
+    "prezioso",
+    "prima",
+    "primo",
+    "promettere",
+    "protegge",
+    "può",
+    "quando",
+    "quella",
+    "qui",
+    "quiete",
+    "quotidiani",
+    "raccolgo",
+    "relazione",
+    "rende",
+    "residui",
+    "respira",
+    "responsabilità",
+    "resta",
+    "restare",
+    "restituisce",
+    "ricevere",
+    "ricominciare",
+    "riconcilio",
+    "ricorda",
+    "ricordi",
+    "rinunciare",
+    "ripartenze",
+    "riposo",
+    "rispetto",
+    "risposta",
+    "ritmo",
+    "rivela",
+    "rumore",
+    "salvezza",
+    "scelta",
+    "scopro",
+    "scrivo",
+    "se",
+    "segnale",
+    "segreti",
+    "seleziona",
+    "sembravano",
+    "senza",
+    "serve",
+    "sfuggono",
+    "sguardo",
+    "si",
+    "sicuro",
+    "silenzio",
+    "solitudine",
+    "solo",
+    "sono",
+    "sotto",
+    "spazio",
+    "spiegare",
+    "sprecato",
+    "stabile",
+    "stare",
+    "stato",
+    "stesso",
+    "sto",
+    "stretto",
+    "stringeva",
+    "subita",
+    "sveglio",
+    "sì",
+    "temere",
+    "tempo",
+    "tenerezza",
+    "tiene",
+    "toglie",
+    "tracce",
+    "tradire",
+    "tradirli",
+    "trasforma",
+    "tratto",
+    "troppo",
+    "tutto",
+    "umano",
+    "un",
+    "valori",
+    "vera",
+    "vergogna",
+    "verità",
+    "vero",
+    "verso",
+    "via",
+    "violenza",
+    "visto",
+    "vita",
+    "voce",
+    "è"
+  ],
+  "quali_iniziano_troppi_pochi_pensieri": [
+    {
+      "parola": "guardo",
+      "pensieri_iniziali": 1
+    },
+    {
+      "parola": "l'identità",
+      "pensieri_iniziali": 1
+    },
+    {
+      "parola": "scelgo",
+      "pensieri_iniziali": 1
+    },
+    {
+      "parola": "smetto",
+      "pensieri_iniziali": 1
+    }
+  ],
+  "prefissi_con_poche_uscite": [
+    {
+      "prefix": [
+        "custodisce"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "che"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "non"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "chiedono"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "voce"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "senza"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "giudicarli"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "ancora"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "risposta"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "cambiare",
+        "restare"
+      ],
+      "n": 2
+    },
+    {
+      "prefix": [
+        "direzione",
+        "ritmo"
+      ],
+      "n": 2
+    },
+    {
+      "prefix": [
+        "tradire"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "chi"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "sono"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "quando"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "il"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "corpo"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "chiede"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "ascolto"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "qui"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "dover"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "spiegare"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "tutto"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "con"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "cura",
+        "pazienza"
+      ],
+      "n": 2
+    },
+    {
+      "prefix": [
+        "per"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "farmi"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "violenza"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "mentre"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "dubbio"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "passa"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "i",
+        "il"
+      ],
+      "n": 2
+    },
+    {
+      "prefix": [
+        "limiti"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "rinunciare"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "al"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "desiderio"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "tempo"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "serve"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "a"
+      ],
+      "n": 1
+    },
+    {
+      "prefix": [
+        "ogni"
+      ],
+      "n": 1
+    }
+  ],
+  "parole_su_tutte_le_pagine_se_singleton": [
+    "a",
+    "adulto",
+    "agli",
+    "ai",
+    "aiuto",
+    "al",
+    "altri",
+    "altrui",
+    "anche",
+    "ancora",
+    "andarsene",
+    "applauso",
+    "apre",
+    "arriva",
+    "ascolto",
+    "assenza",
+    "attraverso",
+    "avanti",
+    "aver",
+    "basta",
+    "bisogno",
+    "buio",
+    "buttare",
+    "cadute",
+    "cambiamento",
+    "camminare",
+    "cancellare",
+    "carico",
+    "certezza",
+    "certezze",
+    "che",
+    "chi",
+    "chiarezza",
+    "chiede",
+    "chiedere",
+    "chiedono",
+    "ci",
+    "ciò",
+    "colpa",
+    "coltivare",
+    "comfort",
+    "comunque",
+    "con",
+    "concedo",
+    "confini",
+    "conflitto",
+    "confondere",
+    "consuma",
+    "continuo",
+    "conviene",
+    "corpo",
+    "corti",
+    "cosa",
+    "cose",
+    "costruire",
+    "cura",
+    "custodisce",
+    "debiti",
+    "decidere",
+    "della",
+    "desiderio",
+    "di",
+    "difficili",
+    "diventa",
+    "dolcezza",
+    "dolore",
+    "dopo",
+    "dove",
+    "dover",
+    "dubbio",
+    "due",
+    "dura",
+    "e",
+    "errori",
+    "essere",
+    "eterna",
+    "eternità",
+    "evita",
+    "facciano",
+    "farmi",
+    "fatica",
+    "fine",
+    "fingere",
+    "finta",
+    "fuggire",
+    "gesto",
+    "giorno",
+    "giudica",
+    "giudicarli",
+    "già",
+    "gli",
+    "ho",
+    "i",
+    "il",
+    "illudere",
+    "imperfetto",
+    "indirizzo",
+    "inizio",
+    "insegnamento",
+    "insegnano",
+    "insieme",
+    "integro",
+    "intensità",
+    "interiore",
+    "invisibile",
+    "io",
+    "isolamento",
+    "la",
+    "lacrime",
+    "lascio",
+    "lavoro",
+    "le",
+    "lento",
+    "libera",
+    "libertà",
+    "limiti",
+    "lo",
+    "loro",
+    "mattoni",
+    "maturazione",
+    "me",
+    "memoria",
+    "mente",
+    "mentire",
+    "mentre",
+    "meritarmelo",
+    "mi",
+    "mia",
+    "minimo",
+    "mio",
+    "misurarmi",
+    "modo",
+    "mondo",
+    "mostra",
+    "movimento",
+    "nascosti",
+    "nascosto",
+    "ne",
+    "negare",
+    "nego",
+    "negozia",
+    "nei",
+    "nel",
+    "nelle",
+    "nello",
+    "no",
+    "non",
+    "nutre",
+    "o",
+    "offro",
+    "ogni",
+    "onesto",
+    "ordinarie",
+    "pagati",
+    "parli",
+    "parti",
+    "passa",
+    "passi",
+    "paura",
+    "pause",
+    "pensieri",
+    "per",
+    "perdermi",
+    "perfezione",
+    "persi",
+    "perso",
+    "pezzi",
+    "piccoli",
+    "piccolo",
+    "più",
+    "poco",
+    "porto",
+    "possedere",
+    "posso",
+    "posto",
+    "presenza",
+    "pressione",
+    "prezioso",
+    "prima",
+    "primo",
+    "promettere",
+    "protegge",
+    "quando",
+    "quella",
+    "qui",
+    "quiete",
+    "quotidiani",
+    "residui",
+    "respira",
+    "resta",
+    "restituisce",
+    "resto",
+    "riconcilio",
+    "rinunciare",
+    "ripartenze",
+    "riposo",
+    "rispetto",
+    "risposta",
+    "rivela",
+    "rumore",
+    "salvezza",
+    "scelgo",
+    "se",
+    "segnale",
+    "sembravano",
+    "senza",
+    "serve",
+    "sfuggono",
+    "sguardo",
+    "si",
+    "sicuro",
+    "silenzio",
+    "smetto",
+    "solo",
+    "sono",
+    "sotto",
+    "spiegare",
+    "stabile",
+    "stare",
+    "stato",
+    "stesso",
+    "sto",
+    "stretto",
+    "stringeva",
+    "subita",
+    "sveglio",
+    "temere",
+    "tempo",
+    "tiene",
+    "toglie",
+    "tracce",
+    "tradire",
+    "tradirli",
+    "trasforma",
+    "tratto",
+    "troppo",
+    "tutto",
+    "umano",
+    "un",
+    "valori",
+    "vera",
+    "vergogna",
+    "verità",
+    "vero",
+    "verso",
+    "via",
+    "violenza",
+    "visto",
+    "vita",
+    "voce",
+    "è"
+  ],
+  "densita_minima": {
+    "lower_bound_singleton": 251,
+    "NOTE": "M_EXACT via CP-SAT hitting set; vedi exact_cover"
+  },
+  "preflight_all_start_core": {
+    "formulazioni_superstiti": 0,
+    "history": [
+      {
+        "sentences": 88,
+        "words": 319,
+        "starts": 33,
+        "blocked_n": 286,
+        "blocked": [
+          "a",
+          "adulto",
+          "agli",
+          "ai",
+          "aiuto",
+          "al",
+          "altri",
+          "altrui",
+          "amare",
+          "anche",
+          "andare",
+          "andarsene",
+          "applauso",
+          "apre",
+          "arriva",
+          "assenza",
+          "attraverso",
+          "avanti",
+          "aver",
+          "basta",
+          "bisogno",
+          "buio",
+          "buttare",
+          "cadute",
+          "cambiamento",
+          "cambiare",
+          "camminare",
+          "cancellare",
+          "carico",
+          "casa",
+          "certezza",
+          "certezze",
+          "che",
+          "chi",
+          "chiarezza",
+          "chiede",
+          "chiedere",
+          "chiedono",
+          "ci",
+          "ciò",
+          "colpa",
+          "coltivare",
+          "comfort",
+          "comunque",
+          "con",
+          "concedo",
+          "confini",
+          "conflitto",
+          "confondere",
+          "consapevolezza",
+          "consuma",
+          "contiene",
+          "continuo",
+          "conviene",
+          "coraggio",
+          "corpo",
+          "corti",
+          "cosa",
+          "cose",
+          "costa",
+          "costruire",
+          "cresce",
+          "cura",
+          "custodisce",
+          "debiti",
+          "decidere",
+          "definitivo",
+          "della",
+          "desiderio",
+          "di",
+          "difficili",
+          "direzione",
+          "diventa",
+          "dolcezza",
+          "dolore",
+          "domande",
+          "dopo",
+          "dove",
+          "dover",
+          "dubbio"
+        ]
+      }
+    ],
+    "nucleo_vuoto": true
+  },
+  "capacita": {
+    "P": 100,
+    "d": 60,
+    "r": 25,
+    "K": 1,
+    "occurrences": 6000,
+    "D_min_necessary": 240,
+    "alternatives_per_open_context_min": 4,
+    "example_note": "P=100, r=25: K=1 => 4 alt; K=2 => 8 alt; D_min=240",
+    "sufficient": false,
+    "NOTE": "necessarie non sufficienti"
+  },
+  "contesti_che_violano_alternative": [
+    {
+      "successors": [
+        "custodisce"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "domande",
+        "ricordi",
+        "segreti"
+      ],
+      "n": 3,
+      "need": 4
+    },
+    {
+      "successors": [
+        "che"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "non"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "chiedono"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "voce"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "senza"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "giudicarli"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "ancora"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "risposta"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "cambiare",
+        "restare"
+      ],
+      "n": 2,
+      "need": 4
+    },
+    {
+      "successors": [
+        "direzione",
+        "ritmo"
+      ],
+      "n": 2,
+      "need": 4
+    },
+    {
+      "successors": [
+        "tradire"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "chi"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "sono"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "quando"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "il"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "corpo"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "chiede"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "ascolto"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "qui"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "dover"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "spiegare"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "tutto"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "fedele",
+        "fragile",
+        "qui"
+      ],
+      "n": 3,
+      "need": 4
+    },
+    {
+      "successors": [
+        "con"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "cura",
+        "pazienza"
+      ],
+      "n": 2,
+      "need": 4
+    },
+    {
+      "successors": [
+        "per"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "farmi"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "violenza"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "mentre"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "dubbio"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "passa"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "i",
+        "il"
+      ],
+      "n": 2,
+      "need": 4
+    },
+    {
+      "successors": [
+        "limiti"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "rinunciare"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "al"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "desiderio"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "tempo"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "serve"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "a"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "ogni"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "maturazione"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "cresce",
+        "nasce"
+      ],
+      "n": 2,
+      "need": 4
+    },
+    {
+      "successors": [
+        "smetto"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "di"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "fingere"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "se"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "rispetto"
+      ],
+      "n": 1,
+      "need": 4
+    },
+    {
+      "successors": [
+        "anche"
+      ],
+      "n": 1,
+      "need": 4
+    }
+  ],
+  "famiglie_da_sviluppare": [
+    {
+      "blocked_word": "a",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "adulto",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "agli",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "ai",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "aiuto",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "al",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "altri",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "altrui",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "amare",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "anche",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "andare",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "andarsene",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "applauso",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "apre",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "arriva",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "assenza",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "attraverso",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "avanti",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "aver",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "basta",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "bisogno",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "buio",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "buttare",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "cadute",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "cambiamento",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "cambiare",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "camminare",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "cancellare",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "carico",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    },
+    {
+      "blocked_word": "casa",
+      "suggestion": "IPOTESI LINGUISTICA: formulazione naturale che INIZIA con questa parola, oppure continuazione alternativa al prefisso che la rende unica",
+      "evidence": "EVIDENZA VERIFICATA: parola usata ma assente dagli inizi del catalogo",
+      "status": "IPOTESI_LINGUISTICA"
+    }
+  ],
+  "candidati_ipotesi": [
+    {
+      "status": "IPOTESI_LINGUISTICA",
+      "note": "non dichiarare nuova frase valida automaticamente",
+      "target": "verbi/infinitivi/sostantivi multifunzione utilizzabili come inizi"
+    }
+  ],
+  "ALL_START_REQUIREMENT": true,
+  "P3C_WINDOW_NOT_ADOPTED": true
+}

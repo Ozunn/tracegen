@@ -1,0 +1,89 @@
+{
+  "passed": 14,
+  "n": 14,
+  "rows": [
+    {
+      "id": "desktop_window_show",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "screenshot_1366",
+      "ok": true,
+      "kind": "DESKTOP_TEST",
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\results\\screenshots_023\\desktop_1366x768.png"
+    },
+    {
+      "id": "screenshot_1920",
+      "ok": true,
+      "kind": "DESKTOP_TEST",
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\results\\screenshots_023\\desktop_1920x1080.png"
+    },
+    {
+      "id": "dark_theme_tokens",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "default_book_studio",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "bundle_pages_gt3",
+      "ok": true,
+      "kind": "DESKTOP_TEST",
+      "n": 8
+    },
+    {
+      "id": "engine_accepts_len4",
+      "ok": true,
+      "kind": "ENGINE_PARITY_TEST",
+      "engine": "TRUE"
+    },
+    {
+      "id": "p1_closed_has_len4",
+      "ok": true,
+      "kind": "ENGINE_PARITY_TEST",
+      "n": 552
+    },
+    {
+      "id": "empty_not_evaluated",
+      "ok": true,
+      "kind": "ENGINE_PARITY_TEST"
+    },
+    {
+      "id": "select_word",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "browse_keeps_trace",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "reset_trace",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "no_http_server_required",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "no_external_browser",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    }
+  ],
+  "BROWSER_TEST": "NOT_RUN",
+  "DESKTOP_TEST": "RUN",
+  "screenshots": [
+    "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\results\\screenshots_023\\desktop_1366x768.png",
+    "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\results\\screenshots_023\\desktop_1920x1080.png"
+  ],
+  "EXE_READY": false,
+  "portable_note": "avvio desktop .cmd + venv; Tracegen.exe non creato in questo gate"
+}

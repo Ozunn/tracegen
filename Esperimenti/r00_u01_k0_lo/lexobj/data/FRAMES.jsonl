@@ -1,0 +1,14 @@
+{"frame_id": "cambiare:F_V1", "lemma": "cambiare", "required_args": [], "frame_kind": "V1", "valence": "intransitive", "status": "TESTED_IN_DOMAIN"}
+{"frame_id": "cambiare:F_V2", "lemma": "cambiare", "required_args": ["OBJ"], "frame_kind": "V2", "valence": "transitive", "status": "TESTED_IN_DOMAIN"}
+{"frame_id": "nascere:F_V1", "lemma": "nascere", "required_args": [], "frame_kind": "unaccusative", "valence": "unaccusative", "status": "TESTED_IN_DOMAIN"}
+{"frame_id": "durare:F_V1", "lemma": "durare", "required_args": [], "frame_kind": "V1", "valence": "intransitive", "status": "TESTED_IN_DOMAIN"}
+{"frame_id": "curare:F_V2", "lemma": "curare", "required_args": ["OBJ"], "frame_kind": "V2", "valence": "transitive", "status": "TESTED_IN_DOMAIN"}
+{"frame_id": "ascoltare:F_V1", "lemma": "ascoltare", "required_args": [], "frame_kind": "V1", "valence": "intransitive", "status": "TESTED_IN_DOMAIN"}
+{"frame_id": "respirare:F_IMP", "lemma": "respirare", "required_args": [], "valence": "intransitive", "frame_kind": "IMP"}
+{"frame_id": "osservare:F_IMP", "lemma": "osservare", "required_args": [], "valence": "intransitive", "frame_kind": "IMP"}
+{"frame_id": "ascoltare:F_IMP", "lemma": "ascoltare", "required_args": [], "valence": "intransitive", "frame_kind": "IMP"}
+{"frame_id": "qui:F_ADV", "lemma": "qui", "required_args": [], "frame_kind": "ADV"}
+{"frame_id": "ora:F_ADV", "lemma": "ora", "required_args": [], "frame_kind": "ADV"}
+{"frame_id": "piano:F_ADV", "lemma": "piano", "required_args": [], "frame_kind": "ADV"}
+{"frame_id": "ancora:F_ADV", "lemma": "ancora", "required_args": [], "frame_kind": "ADV"}
+{"frame_id": "cambiare:F_IMP", "lemma": "cambiare", "required_args": [], "frame_kind": "IMP"}

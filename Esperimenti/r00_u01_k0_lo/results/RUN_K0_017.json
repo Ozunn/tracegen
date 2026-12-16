@@ -1,0 +1,79 @@
+{
+  "version": "k0.4",
+  "steps": [
+    {
+      "mod": "lexobj/ablation_016.py",
+      "rc": 0
+    },
+    {
+      "mod": "lexobj/ablation_017.py",
+      "rc": 0
+    },
+    {
+      "mod": "semantics/g2_data.py",
+      "rc": 0
+    },
+    {
+      "mod": "semantics/source_k04.py",
+      "rc": 0
+    },
+    {
+      "mod": "tools/compare_L_closed_016.py",
+      "rc": 0
+    },
+    {
+      "mod": "search/source_driven_017.py",
+      "rc": 0
+    },
+    {
+      "mod": "search/exhaustive_first_017.py",
+      "rc": 0
+    },
+    {
+      "mod": "search/pressure_n4_016.py",
+      "rc": 0
+    },
+    {
+      "mod": "mcheck/math_suite_015.py",
+      "rc": 0
+    },
+    {
+      "mod": "certificate/certifier_v4.py",
+      "rc": 0
+    },
+    {
+      "mod": "mcheck/state_table_k04.py",
+      "rc": 0
+    },
+    {
+      "mod": "book/build_micro_book_k03.py",
+      "rc": 0
+    },
+    {
+      "mod": "tools/parity_ui_engine_016.py",
+      "rc": 0
+    }
+  ],
+  "all_rc0": true,
+  "ablation_017": true,
+  "cert_fail_closed": true,
+  "best": [
+    "quiete",
+    "nasce",
+    "dentro"
+  ],
+  "M4": true,
+  "B": 3.0,
+  "B_kind": "EXACT",
+  "exhaustive_sat3": 4,
+  "exhaustive_sat4": 0,
+  "editorial": "PENDING",
+  "LEVEL_B_technical": true,
+  "LEVEL_B_FULL": false,
+  "LEVEL_C": false,
+  "LEVEL_C_eligible_extract": true,
+  "CLAIM": "CERTIFICATE_PROPOSED",
+  "LOCK": false,
+  "browser_tests_executed_here": false,
+  "browser_note": "GPT ha eseguito Playwright 6/6 su K0.3; questo runner non ha automation browser locale obbligatoria"
+}

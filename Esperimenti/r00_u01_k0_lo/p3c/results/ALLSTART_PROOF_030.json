@@ -1,0 +1,101 @@
+{
+  "catalog_source": "FORMULATIONS_EDITORIAL_029.jsonl (active unique-form)",
+  "stats": {
+    "L": 88,
+    "D": 319,
+    "starts_n": 33,
+    "open_prefixes_n": 437,
+    "continuation_sets_n": 295,
+    "S_n": 251,
+    "S_not_start_n": 236,
+    "M_UPPER_BOUND_greedy": 267
+  },
+  "all_start": {
+    "ALL_START_AND_FULL_COVER": "INFEASIBLE",
+    "blockers_n": 236,
+    "blockers_sample": [
+      "a",
+      "adulto",
+      "agli",
+      "ai",
+      "aiuto",
+      "al",
+      "altri",
+      "altrui",
+      "anche",
+      "andarsene",
+      "applauso",
+      "apre",
+      "arriva",
+      "assenza",
+      "attraverso",
+      "avanti",
+      "aver",
+      "basta",
+      "bisogno",
+      "buio",
+      "buttare",
+      "cadute",
+      "cambiamento",
+      "camminare",
+      "cancellare",
+      "carico",
+      "certezza",
+      "certezze",
+      "che",
+      "chi",
+      "chiarezza",
+      "chiede",
+      "chiedere",
+      "chiedono",
+      "ci",
+      "ciò",
+      "colpa",
+      "coltivare",
+      "comfort",
+      "comunque"
+    ],
+    "reason": "singleton obbligatori non appartengono agli inizi validi: una pagina che li stampa viola all-start; una pagina che non li stampa lascia scoperto il prefisso singleton",
+    "witness_prefix_example": {
+      "prefix": [
+        "il",
+        "silenzio"
+      ],
+      "C_s": [
+        "custodisce"
+      ],
+      "singleton": true,
+      "custodisce_is_valid_start": false,
+      "argument": "Per coprire il prefisso aperto (il, silenzio) ogni pagina compatibile deve contenere 'custodisce'. Con all-start, ogni forma stampata deve essere inizio valido. Ma 'custodisce' non e' in starts. Quindi nessuna pagina puo' soddisfare entrambi i requisiti."
+    }
+  },
+  "density_scan": [
+    {
+      "density": 40,
+      "ALL_START_FULL_COVER": "INFEASIBLE",
+      "note": "indipendente dalla densita'; densita non salva i singleton non-inizio"
+    },
+    {
+      "density": 60,
+      "ALL_START_FULL_COVER": "INFEASIBLE",
+      "note": "indipendente dalla densita'; densita non salva i singleton non-inizio"
+    },
+    {
+      "density": 80,
+      "ALL_START_FULL_COVER": "INFEASIBLE",
+      "note": "indipendente dalla densita'; densita non salva i singleton non-inizio"
+    },
+    {
+      "density": 319,
+      "ALL_START_FULL_COVER": "INFEASIBLE",
+      "note": "indipendente dalla densita'; densita non salva i singleton non-inizio"
+    },
+    {
+      "density": 329,
+      "ALL_START_FULL_COVER": "INFEASIBLE",
+      "note": "indipendente dalla densita'; densita non salva i singleton non-inizio"
+    }
+  ],
+  "NOTE": "Non basta dire density < M: all-start rende INFEASIBLE a ogni densita.",
+  "EDITORIALLY_APPROVED": false
+}

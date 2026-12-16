@@ -1,0 +1,59 @@
+--- a/studio/services/alias_b001_staging.py
++++ b/studio/services/alias_b001_staging.py
+@@ -8,9 +8,11 @@
+ from typing import Any
+ 
+ from studio.services.library_phrase_view import invalidate_view_cache
++from studio.services.alias_staging_guard import canon, read_index, source_errors
+ from studio.services.project_store import load_project, save_project
+ 
+ LOT = "alias_b001_01"
++_SOURCE_INDEX_SHA = "1bc5e11063a8ea9de2d03533cab03bf089f3f8f07e48e5a09a9249a5c62019eb"
+ CANDIDATE = "candidato"
+ REVIEW = "revisione"
+ APPROVAL = "approvazione"
+@@ -158,19 +160,32 @@
+ 
+ def import_lot(incoming: Path | None = None) -> dict[str, Any]:
+     folder = Path(incoming) if incoming else _INCOMING
+-    proposed = _rows(folder / "alias_output.jsonl")
+-    decisions = _rows(folder / "source_decisions.jsonl")
+-    checked = _check(proposed, decisions)
++    try:
++        proposed = _rows(folder / "alias_output.jsonl")
++        decisions = _rows(folder / "source_decisions.jsonl")
++        frozen = read_index(folder / "source_index.json", _SOURCE_INDEX_SHA)
++        errors = source_errors(proposed, decisions, frozen)
++        if errors:
++            return {"ok": False, "reason": "provenance_preflight", "errors": errors[:12]}
++        checked = _check(proposed, decisions)
++    except (OSError, ValueError, TypeError, KeyError) as exc:
++        return {"ok": False, "reason": "invalid_input", "detail": str(exc)}
+     if not checked.get("ok"):
+         return checked
+     proj = load_project()
+     phrases = [row for row in proj.get("phrases") or [] if isinstance(row, dict)]
+     by_id = {str(row.get("id")): row for row in phrases}
++    text_index: dict[str, set[str]] = {}
++    for existing in phrases:
++        text_index.setdefault(canon(str(existing.get("text") or "")), set()).add(str(existing.get("id")))
+     inserts: list[dict[str, Any]] = []
+     unchanged: list[str] = []
+     conflicts: list[str] = []
+     for row in proposed:
+         ident = str(row["id"])
++        if text_index.get(canon(row["text"]), set()) - {_phrase_id(ident)}:
++            conflicts.append(ident + ":duplicate_text_in_project")
++            continue
+         prev = by_id.get(_phrase_id(ident))
+         if prev is None:
+             inserts.append(row)
+@@ -218,7 +233,7 @@
+             "registry_imported_as_alias": False,
+             "blocked_sources": checked["blocked_sources"],
+             "fragment_conflicts": checked["fragment_conflicts"],
+-            "source_jsonl_sha256": _sha((folder / "alias_output.jsonl").read_text(encoding="utf-8")),
++            "source_jsonl_sha256": hashlib.sha256((folder / "alias_output.jsonl").read_bytes()).hexdigest(),
+         }
+         if proj.get("pipeline", {}).get("P1") == "empty":
+             proj["pipeline"]["P1"] = "ready"

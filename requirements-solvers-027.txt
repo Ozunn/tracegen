@@ -1,0 +1,5 @@
+# Dipendenze locali venv Tracegen per spike Prompt 027 (non installare globalmente)
+# Versioni fissate — licenze OSS, nessun costo aggiuntivo
+ortools==9.14.6206
+z3-solver==4.15.1.0
+networkx==3.6.1

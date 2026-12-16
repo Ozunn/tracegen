@@ -1,0 +1,3 @@
+{"restriction_id":"sr_no_harm_command","pattern":{"frame":"COMMAND_HARM"},"motivation":"vietati imperativi di danno a persone","class":"HARD_EXCLUDE","evidence":"policy_author_028","approval":"AUTHOR_APPROVED"}
+{"restriction_id":"sr_fragility_ack","pattern":{"sense":"FEAR_ACKNOWLEDGE"},"motivation":"paura ammissibile in accettazione/consapevolezza, non in istigazione","class":"CONTEXT_RESTRICTED","evidence":"policy_author_028","approval":"AUTHOR_APPROVED"}
+{"restriction_id":"sr_composition_harm","pattern":{"note":"costruzioni dannose da parole innocue"},"motivation":"richiede review; non auto-approvare composizione","class":"EDITORIAL_REVIEW","evidence":"policy_author_028","approval":"AUTHOR_APPROVED"}

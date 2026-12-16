@@ -1,0 +1,75 @@
+{
+  "version": "k0.3",
+  "steps": [
+    {
+      "mod": "lexobj/rebuild_k03.py",
+      "rc": 0
+    },
+    {
+      "mod": "lexobj/ablation_016.py",
+      "rc": 0
+    },
+    {
+      "mod": "semantics/g2_data.py",
+      "rc": 0
+    },
+    {
+      "mod": "tools/compare_L_closed_016.py",
+      "rc": 0
+    },
+    {
+      "mod": "search/source_driven_016.py",
+      "rc": 0
+    },
+    {
+      "mod": "search/pressure_n4_016.py",
+      "rc": 0
+    },
+    {
+      "mod": "mcheck/math_suite_015.py",
+      "rc": 0
+    },
+    {
+      "mod": "certificate/certifier_v3.py",
+      "rc": 0
+    },
+    {
+      "mod": "mcheck/state_table_k03.py",
+      "rc": 0
+    },
+    {
+      "mod": "book/build_micro_book_k03.py",
+      "rc": 0
+    },
+    {
+      "mod": "tools/parity_ui_engine_016.py",
+      "rc": 0
+    }
+  ],
+  "all_rc0": true,
+  "ablation_all_pass": true,
+  "L_compare_ok": true,
+  "cert_fail_closed": true,
+  "pressure_n4_ok": true,
+  "best_nucleus": "K0-C-S08-QUIET-ARISE",
+  "best_forms": [
+    "dentro",
+    "nasce",
+    "quiete"
+  ],
+  "best_M4": "M4_TRUE",
+  "best_B": 3.0,
+  "best_B_kind": "EXACT",
+  "historic_M4": "M4_TRUE",
+  "level": {
+    "A": true,
+    "B": true,
+    "B_full_editorial": false,
+    "C": false,
+    "C_reason": "SOURCE_CONCEPT_EXTRACT con perdite dichiarate; supervisione GPT richiesta",
+    "CLAIM": "LEVEL_B_TECHNICAL_PASS / SOURCE_PIPELINE_EXTRACT_CANDIDATE"
+  },
+  "LOCK": false,
+  "pipeline_integralmente_verde": false,
+  "note": "rc=0 non implica pipeline integralmente verde / LEVEL C"
+}

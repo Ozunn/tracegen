@@ -1,0 +1,66 @@
+{
+  "method": "trie + DFA residual minimization",
+  "rows": [
+    {
+      "hub": [
+        "ascolta",
+        "ancora",
+        "dentro",
+        "forse",
+        "piano",
+        "sempre"
+      ],
+      "L_n": 420,
+      "enum_s": 0.0124,
+      "prefix_tree_MDD_nodes": 697,
+      "prefix_tree_note": "state_id=full_sequence — non MDD ridotto",
+      "reduced_dfa": {
+        "states_raw": 758,
+        "states_reduced": 55,
+        "accepting_raw": 420,
+        "accepting_reduced": 11,
+        "reduction_ratio": 0.0726,
+        "parts_n": 55
+      },
+      "parity": {
+        "positive_all_TRUE": true,
+        "negative_sample_n": 200,
+        "negative_not_TRUE": 200,
+        "parity_ok": true
+      },
+      "effective_reduction": true
+    },
+    {
+      "hub": [
+        "ascolta",
+        "ancora",
+        "dentro",
+        "forse",
+        "lento",
+        "oggi",
+        "sempre"
+      ],
+      "L_n": 2130,
+      "enum_s": 0.0979,
+      "prefix_tree_MDD_nodes": 3980,
+      "prefix_tree_note": "state_id=full_sequence — non MDD ridotto",
+      "reduced_dfa": {
+        "states_raw": 4101,
+        "states_reduced": 94,
+        "accepting_raw": 2130,
+        "accepting_reduced": 16,
+        "reduction_ratio": 0.0229,
+        "parts_n": 94
+      },
+      "parity": {
+        "positive_all_TRUE": true,
+        "negative_sample_n": 200,
+        "negative_not_TRUE": 200,
+        "parity_ok": true
+      },
+      "effective_reduction": true
+    }
+  ],
+  "claim": "Fusione solo se comportamento futuro equivalente; parita vs predicato esatto",
+  "EDITORIALLY_APPROVED": false
+}

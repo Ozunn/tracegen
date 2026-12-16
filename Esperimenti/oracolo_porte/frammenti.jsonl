@@ -1,0 +1,34 @@
+{"id":"N-S-1","letter":"A","door":"N","intent":"RIFLESSIONE","role":"SQUARE","number":1,"text":"La pazienza"}
+{"id":"N-S-2","letter":"A","door":"N","intent":"RIFLESSIONE","role":"SQUARE","number":2,"text":"Il silenzio"}
+{"id":"N-S-3","letter":"A","door":"N","intent":"RIFLESSIONE","role":"SQUARE","number":3,"text":"La cura"}
+{"id":"N-S-4","letter":"A","door":"N","intent":"RIFLESSIONE","role":"SQUARE","number":4,"text":"L'attenzione"}
+{"id":"N-T-1","letter":"A","door":"N","intent":"RIFLESSIONE","role":"TRIANGLE","number":1,"text":"rivela"}
+{"id":"N-T-2","letter":"A","door":"N","intent":"RIFLESSIONE","role":"TRIANGLE","number":2,"text":"mostra"}
+{"id":"N-T-3","letter":"A","door":"N","intent":"RIFLESSIONE","role":"TRIANGLE","number":3,"text":"chiarisce"}
+{"id":"N-T-4","letter":"A","door":"N","intent":"RIFLESSIONE","role":"TRIANGLE","number":4,"text":"richiede"}
+{"id":"N-C-1","letter":"A","door":"N","intent":"RIFLESSIONE","role":"CIRCLE","number":1,"text":"un limite."}
+{"id":"N-C-2","letter":"A","door":"N","intent":"RIFLESSIONE","role":"CIRCLE","number":2,"text":"una soglia."}
+{"id":"N-C-3","letter":"A","door":"N","intent":"RIFLESSIONE","role":"CIRCLE","number":3,"text":"un confine."}
+{"id":"N-C-4","letter":"A","door":"N","intent":"RIFLESSIONE","role":"CIRCLE","number":4,"text":"una distanza."}
+{"id":"T-S-1","letter":"B","door":"T","intent":"RIFLESSIONE","role":"SQUARE","number":1,"text":"Nel silenzio,"}
+{"id":"T-S-2","letter":"B","door":"T","intent":"RIFLESSIONE","role":"SQUARE","number":2,"text":"Dopo l'attesa,"}
+{"id":"T-S-3","letter":"B","door":"T","intent":"RIFLESSIONE","role":"SQUARE","number":3,"text":"Davanti al dubbio,"}
+{"id":"T-S-4","letter":"B","door":"T","intent":"RIFLESSIONE","role":"SQUARE","number":4,"text":"Con il tempo,"}
+{"id":"T-T-1","letter":"B","door":"T","intent":"RIFLESSIONE","role":"TRIANGLE","number":1,"text":"la pazienza"}
+{"id":"T-T-2","letter":"B","door":"T","intent":"RIFLESSIONE","role":"TRIANGLE","number":2,"text":"il pensiero"}
+{"id":"T-T-3","letter":"B","door":"T","intent":"RIFLESSIONE","role":"TRIANGLE","number":3,"text":"la cura"}
+{"id":"T-T-4","letter":"B","door":"T","intent":"RIFLESSIONE","role":"TRIANGLE","number":4,"text":"l'ascolto"}
+{"id":"T-C-1","letter":"B","door":"T","intent":"RIFLESSIONE","role":"CIRCLE","number":1,"text":"ritrova spazio."}
+{"id":"T-C-2","letter":"B","door":"T","intent":"RIFLESSIONE","role":"CIRCLE","number":2,"text":"non chiede fretta."}
+{"id":"T-C-3","letter":"B","door":"T","intent":"RIFLESSIONE","role":"CIRCLE","number":3,"text":"tiene aperto un varco."}
+{"id":"T-C-4","letter":"B","door":"T","intent":"RIFLESSIONE","role":"CIRCLE","number":4,"text":"torna visibile."}
+{"id":"D-S-1","letter":"C","door":"D","intent":"CONSIGLIO","role":"SQUARE","number":1,"text":"Se la scelta pesa,"}
+{"id":"D-S-2","letter":"C","door":"D","intent":"CONSIGLIO","role":"SQUARE","number":2,"text":"Prima di rispondere,"}
+{"id":"D-S-3","letter":"C","door":"D","intent":"CONSIGLIO","role":"SQUARE","number":3,"text":"Nel bisogno,"}
+{"id":"D-S-4","letter":"C","door":"D","intent":"CONSIGLIO","role":"SQUARE","number":4,"text":"Quando il passo è incerto,"}
+{"id":"D-T-1","letter":"C","door":"D","intent":"CONSIGLIO","role":"TRIANGLE","number":1,"text":"ascolta"}
+{"id":"D-T-2","letter":"C","door":"D","intent":"CONSIGLIO","role":"TRIANGLE","number":2,"text":"considera"}
+{"id":"D-T-3","letter":"C","door":"D","intent":"CONSIGLIO","role":"TRIANGLE","number":3,"text":"accogli"}
+{"id":"D-T-4","letter":"C","door":"D","intent":"CONSIGLIO","role":"TRIANGLE","number":4,"text":"cerca"}
+{"id":"D-C-1","letter":"C","door":"D","intent":"CONSIGLIO","role":"CIRCLE","number":1,"text":"il silenzio."}
+{"id":"D-C-2","letter":"C","door":"D","intent":"CONSIGLIO","role":"CIRCLE","number":2,"text":"la domanda."}

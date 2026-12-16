@@ -14,6 +14,8 @@ _live_mix: dict[str, Any] | None = None
 _MIX_INT_KEYS = (
     "n_pages",
     "density",
+    "words_per_page",
+    "max_occ",
     "verb_bias",
     "adv_bias",
     "adj_bias",
@@ -48,18 +50,35 @@ def _feas_for(proj: dict[str, Any], mix: dict[str, Any]) -> dict[str, Any]:
     from studio.services import kdp_layout as KDP
 
     feas = mix_engine.feasibility(list(proj.get("tokens") or []), mix)
-    preset = str(mix.get("kdp_preset") or "kdp_6x9")
-    kdp = KDP.estimate_budget(preset, int(mix.get("n_pages") or 8))
-    feas["kdp"] = kdp
-    dens = int(mix.get("density") or 2)
+    preset = str(mix.get("kdp_preset") or "kdp_a5")
     pages = int(mix.get("n_pages") or 8)
-    words_need = dens * pages
+    kdp = KDP.estimate_budget(preset, pages)
+    feas["kdp"] = kdp
+    # densita' motore = forme/simbolo (1..8); distinta dall'obiettivo tipografico
+    dens = int(mix.get("density") or 2)
+    wpp = int(mix.get("words_per_page") or 0)
+    max_occ = int(mix.get("max_occ") or 1)
+    engine_need = dens * pages
+    typo_need = (wpp * pages) if wpp > 0 else 0
     words_cap = int(kdp.get("words_book_est") or 0)
-    feas["print_words_need_proxy"] = words_need
+    forms_have = sum(int(v) for v in (feas.get("pools") or {}).values())
+    feas["engine_forms_per_page"] = dens
+    feas["words_per_page_target"] = wpp
+    feas["max_occ"] = max_occ
+    feas["print_words_need_proxy"] = engine_need
+    feas["typo_words_need"] = typo_need
     feas["print_words_cap"] = words_cap
-    if kdp.get("ok") and words_cap and words_need > words_cap:
+    feas["pool_forms_total"] = forms_have
+    if typo_need > 0 and max_occ > 0:
+        feas["typo_forms_min_cap"] = int((typo_need + max_occ - 1) // max_occ)
+        feas["typo_feasible_pool"] = forms_have >= feas["typo_forms_min_cap"]
+    if kdp.get("ok") and words_cap and typo_need > words_cap:
         feas["print_warn"] = (
-            f"Proxy forme ({words_need}) oltre stima parole KDP ({words_cap})."
+            f"Obiettivo tipografico ({typo_need} occorrenze) oltre stima KDP ({words_cap})."
+        )
+    elif kdp.get("ok") and words_cap and engine_need > words_cap:
+        feas["print_warn"] = (
+            f"Proxy motore ({engine_need}) oltre stima parole KDP ({words_cap})."
         )
     return feas
 

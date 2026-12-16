@@ -72,7 +72,8 @@ def stats() -> dict[str, Any]:
         from studio.services import exclusion_registry as EX
 
         bl_keys = EX.active_form_keys(proj)
-        bl_list = sorted(bl_keys)
+        # Niente sorted(165k) a ogni stats: pool_counts usa set casefold.
+        bl_list = list(bl_keys)
         pool = VP.pool_counts(con, bl_list)
     finally:
         con.close()

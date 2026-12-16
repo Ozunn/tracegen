@@ -1,0 +1,43 @@
+{
+  "session_id": "20261212_232017_06b3a648",
+  "label": "demo",
+  "created": "2026-12-12T23:20:17",
+  "status": "APPLIED_STAGING",
+  "rows": [
+    {
+      "ok": true,
+      "unit_id": "demo",
+      "raw": "Una pe7sona nel 2026 ascolta le do nne.",
+      "raw_sha256": "fca47088ea84e0b585b42858b964eb613de705940e58e3496a029f8f94c83778",
+      "proposed_text": "Una persona nel 2026 ascolta le donne.",
+      "auto_safe_text": "Una pe7sona nel 2026 ascolta le do nne.",
+      "action": "PROPOSE_REPAIR",
+      "confidence": "medium",
+      "reasons": [
+        "digit_in_word",
+        "split_join"
+      ],
+      "edits": [
+        {
+          "kind": "digit_in_word",
+          "from": "pe7sona",
+          "to": "persona",
+          "confidence": "propose"
+        },
+        {
+          "kind": "split_join",
+          "from": "do nne.",
+          "to": "donne."
+        }
+      ],
+      "pipeline": "sanify_service_v1",
+      "source": "",
+      "decision": "APPROVE",
+      "applied_text": "Una persona nel 2026 ascolta le donne.",
+      "stale": false
+    }
+  ],
+  "ok": true,
+  "applied_path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\studio\\data\\sanify_sessions\\20261212_232017_06b3a648_applied.jsonl",
+  "n_applied": 1
+}

@@ -1,0 +1,44 @@
+{
+  "best": {
+    "forms": [
+      "tutto",
+      "cambia",
+      "oggi"
+    ],
+    "M4_v": true,
+    "M4_e": true,
+    "B": 3.0,
+    "agree": true,
+    "paths": 6
+  },
+  "verifier": {
+    "M0": true,
+    "EXISTS_CLOSE": "TRUE",
+    "ALL_PATHS_CLOSE": "TRUE",
+    "M3": true,
+    "M4": true,
+    "B": 3.0,
+    "states": 16,
+    "verification_status": "SAT",
+    "note": "B finito solo se ALL_PATHS_CLOSE=TRUE; None se M4 falso"
+  },
+  "enum": {
+    "M0": true,
+    "paths": 6,
+    "paths_with_closure": 6,
+    "paths_without_closure": 0,
+    "M4": true,
+    "EXISTS_CLOSE": true,
+    "B": 3,
+    "first_closures_distinct": [
+      "cambia oggi tutto",
+      "cambia tutto oggi",
+      "oggi cambia tutto",
+      "oggi tutto cambia",
+      "tutto cambia oggi",
+      "tutto oggi cambia"
+    ],
+    "adversarial_sample": [],
+    "verification_status": "SAT"
+  }
+}

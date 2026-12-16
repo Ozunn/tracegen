@@ -1,0 +1,10 @@
+{"status":"MODEL_CANDIDATE","seq":["respira","forse","sempre"],"note":"TRUE strutturalmente; non G0-G3","naturalness":"dubbia_epistemica"}
+{"status":"MODEL_CANDIDATE","seq":["quiete","respira","oggi"],"note":"N_IMP_ADV candidate","naturalness":"marcata"}
+{"status":"MODEL_CANDIDATE","seq":["nasce","giudizio","forse"],"note":"accettato dal probe; qualita editoriale aperta","naturalness":"problematica"}
+{"status":"MODEL_CANDIDATE","seq":["puo","respirare","oggi"],"note":"ortografia puo != può","naturalness":"ridotta"}
+{"status":"MODEL_CANDIDATE","seq":["lento","lento","ascolta"],"note":"riduplicazione ADV","naturalness":"possibile"}
+{"status":"MODEL_CANDIDATE","seq":["piano","lento","ora","ancora","sempre","forse","ascolta"],"note":"trail lungo; non poesia automatica","naturalness":"accumulo"}
+{"status":"CLOSED_ABSENT_L","seq":["ancora","ancora","ascolta"],"note":"CLOSED TRUE ma assente in L compilato"}
+{"status":"CLOSED_ABSENT_L","seq":["sempre","sempre","ascolta"],"note":"dimostra L incompleto"}
+{"status":"BOOK_CEX","seq":["ascolta","ascolta"],"note":"falsifica M4 globale 026"}
+{"status":"BOOK_CEX","seq":["ancora","dentro","forse","lento","oggi","sempre","ora"],"note":"7 ADV senza chiusura"}

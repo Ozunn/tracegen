@@ -1,0 +1,172 @@
+{
+  "schema": "tracegen_must_review_manifest_v2",
+  "mandate": "FASE7_LibReview_GoldPrep",
+  "revision": "20261212_192325",
+  "status": "HANDOVER",
+  "baseline": {
+    "git_commit": "a9f9bd89ae16442231ce827cceaa75e728b002c4",
+    "working_tree": "dirty",
+    "note": "Molti file non committati; hash allegati nello staging"
+  },
+  "zip_name": "MustReview_FASE7_LibReview_GoldPrep_20261212_192325_HANDOVER.zip",
+  "files": [
+    {
+      "path": "00_LEGGIMI.md",
+      "bytes": 1234,
+      "sha256": "864DED47FB3F15F5DDB7557EAAEC339F9CCFB30040A84E0DC56341368BC287D4"
+    },
+    {
+      "path": "01_HANDOVER_TEMP.md",
+      "bytes": 5171,
+      "sha256": "2DD0E3E8A4E78BA8E6F4F8594C7E0D9FBF3A0121171CED4C35760D00F123C1AB"
+    },
+    {
+      "path": "02_MAPPA_PROVE.md",
+      "bytes": 2559,
+      "sha256": "8789CC8A2A83A577A6E2C1473F0E5F805BA8CD80DD26A8780EFA9122ADB800CA"
+    },
+    {
+      "path": "03_AUTORE_COLLAUDO.md",
+      "bytes": 1403,
+      "sha256": "3DA7B4CC83B68A9C8701360C9F286ABD388826CF4B5303E29701BE384098CA0A"
+    },
+    {
+      "path": "checks.json",
+      "bytes": 1381,
+      "sha256": "EFA8D679974B798B1E3122DB3C4D18570485F7DAEA1F218B3A113DB8CA3E7090"
+    },
+    {
+      "path": "evidence/reports/GOLD_SET_SPEC_DRAFT.md",
+      "bytes": 1774,
+      "sha256": "B98E803EB4F630E2A63C8CF2D7B4EA8811042E8794C45E1F39A6D67B524DDB65"
+    },
+    {
+      "path": "evidence/reports/library_qa_residuals.json",
+      "bytes": 4103,
+      "sha256": "8F4145C062AF07D06097FC177F936E44F99261534FFFE2ECA8F442CCEA8F6C4A"
+    },
+    {
+      "path": "evidence/tests/UNITTEST_LIBRARY_BATCH.txt",
+      "bytes": 3078,
+      "sha256": "3D806FEEB0E265685DDAF95885303F1838836FAA4531080CFC7B6DCB450626B5"
+    },
+    {
+      "path": "replay/COMMANDS.md",
+      "bytes": 613,
+      "sha256": "7F19647E31C146961A226F2C8C839CF33963F7172DD5267B0776913BA0DAB76E"
+    },
+    {
+      "path": "sources/Evergreen/EDITORIAL_POLICY.md",
+      "bytes": 6731,
+      "sha256": "E31215DE72421D324944A2135EEEE5CAFA5DDD88645F23A3DE40C7F4768B9464"
+    },
+    {
+      "path": "sources/Evergreen/LMP/RESEARCH_LEDGER.md",
+      "bytes": 46156,
+      "sha256": "0DE2B35206B75A53855F292350782B96BA64E97A6B7A60DD478903DF74492B16"
+    },
+    {
+      "path": "sources/Evergreen/PRODUCT_TARGET_BOOK_SCALE.md",
+      "bytes": 2872,
+      "sha256": "F302129024399034AA12F4D1B088DE33208F3D5117F7EE916B6A256EDE1656B0"
+    },
+    {
+      "path": "sources/Evergreen/PROTOCOLLO_SUPERVISIONE_E_MUST_REVIEW.md",
+      "bytes": 13905,
+      "sha256": "0DF3C0FC3833113139946BBDE6CB7B1C23022BCA6ECF45E9AE128E3FEEDD4AFD"
+    },
+    {
+      "path": "sources/Evergreen/RASTRELLO_CASCADE_CONTRACT.md",
+      "bytes": 2712,
+      "sha256": "3FB0E8DD702E85FC80C99E4656BF2F81407605200607BAE821775959CB44DE5F"
+    },
+    {
+      "path": "sources/Piani/05_Schede_Cascata_Libro/11_CHECKLIST_AVANZAMENTO.md",
+      "bytes": 16550,
+      "sha256": "AABC5571799698F8CF81E681E0322637448CAF72D0979872B701B3057C59D8BD"
+    },
+    {
+      "path": "sources/studio/bridge.py",
+      "bytes": 15623,
+      "sha256": "1FE3171006F01488982FCE1386BD6CB4C4CE9CA8424BB028BE0BB66EEADC59F0"
+    },
+    {
+      "path": "sources/studio/bridge_ops.py",
+      "bytes": 12871,
+      "sha256": "7A782E926D6D671E1C062E50E5C8F55D371F4405839321CFEFEC228457DD50DF"
+    },
+    {
+      "path": "sources/studio/qml/components/AliasPreviewPane.qml",
+      "bytes": 5913,
+      "sha256": "8551E26AB4E84C6137660147DCE47B2FAF3548CE8E9E5D3F9D58FEA27ABBFA61"
+    },
+    {
+      "path": "sources/studio/qml/components/LibraryPreviewPane.qml",
+      "bytes": 3850,
+      "sha256": "022C40CC7D4DC9C17797B627E37F495BBCF80B134DC76998AA0FBEF5A6DB8B1C"
+    },
+    {
+      "path": "sources/studio/qml/stations/LibraryPage.qml",
+      "bytes": 13790,
+      "sha256": "9507EB4082983D4BEEA306E70C40F8D4F31F1BEA26C99BBF6BA1A74F7BCFFBB9"
+    },
+    {
+      "path": "sources/studio/services/corpus_ocr.py",
+      "bytes": 2729,
+      "sha256": "878D7BBD254360B656B78B892F6C7B37F11B1810825F3AA17686014479577BC7"
+    },
+    {
+      "path": "sources/studio/services/identity_pool.py",
+      "bytes": 1765,
+      "sha256": "1AB9400EF2727E01957BA623FF21B7C7292D0F0B7F9F81F26C53EE744A5C58EB"
+    },
+    {
+      "path": "sources/studio/services/library_lock.py",
+      "bytes": 3172,
+      "sha256": "3497C7537FA1B404A9F7AEFB42FD538ED4E44E3BBD47F460AA17420258021215"
+    },
+    {
+      "path": "sources/studio/services/library_qa_scan.py",
+      "bytes": 5200,
+      "sha256": "5BC7616CD61B0531A890FCA965136B00B326CFA96A40855856BE41107F23B59F"
+    },
+    {
+      "path": "sources/studio/services/phrase_screening.py",
+      "bytes": 8519,
+      "sha256": "46910AA3CE31B91F120DE0B8199B670A651CE18778399F4F1B530B9054635160"
+    },
+    {
+      "path": "sources/studio/services/rastrello_cascade.py",
+      "bytes": 12788,
+      "sha256": "D5D90243AC5F0DFBD3A90A58BCC721FF6D9A95A26958634995DD76AA2AB97745"
+    },
+    {
+      "path": "sources/studio/tests/test_corpus_seal_b000.py",
+      "bytes": 1844,
+      "sha256": "2D68330022F189559EB97AE0465F61AD27A07028EA4317E6A9476F3B9154E534"
+    },
+    {
+      "path": "sources/studio/tests/test_library_curation_fase7.py",
+      "bytes": 3536,
+      "sha256": "82FBB1C5DB4428BF1D51395B8645519B5A75BAE0F9C868E4682721E71CE361E3"
+    },
+    {
+      "path": "sources/studio/tests/test_library_lock_qa.py",
+      "bytes": 5853,
+      "sha256": "ED307EA752C08786C675D2FF5B116DF2AEC3F1F514E31FB5509DA1ED0360124C"
+    },
+    {
+      "path": "sources/studio/tests/test_rastrello_cascade.py",
+      "bytes": 4383,
+      "sha256": "55F756C49DB36CAB9BEA504E67ECE1471B746B4103283C16B7ACD989AE2280BA"
+    }
+  ],
+  "excluded": [
+    "studio/data project DB",
+    "runtime/cache/models",
+    "full repo",
+    "credentials"
+  ],
+  "licenses_note": "Sorgenti Tracegen + policy Evergreen; non ridistribuire corpus PD di terzi oltre gli estratti gia' in repo",
+  "staging": "python -m studio.tools.package_must_review_lib_gold"
+}

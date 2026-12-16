@@ -1,0 +1,640 @@
+{
+  "conflicts_n": 47,
+  "by_family": {
+    "ADV|N_K0": 10,
+    "ADV|V1_K0": 9,
+    "IMP|V1_K0": 8,
+    "IMP|N_K0": 7,
+    "IMP|IMP": 6,
+    "ADV|ADV": 4,
+    "V1_K0|V1_K0": 1,
+    "N_K0|V1_K0": 1,
+    "N_K0|N_K0": 1
+  },
+  "self_compatible": 0,
+  "self_note": "0 self-compatible ⇒ niente due copie della stessa forma in libro P3 universale",
+  "max_clique": 4,
+  "growth_hints": [
+    {
+      "clique": [
+        "ancora",
+        "ascolta",
+        "dentro",
+        "piano"
+      ],
+      "nearest": [
+        [
+          "cambia",
+          3
+        ],
+        [
+          "oggi",
+          3
+        ],
+        [
+          "ora",
+          3
+        ],
+        [
+          "osserva",
+          3
+        ],
+        [
+          "qui",
+          3
+        ]
+      ]
+    },
+    {
+      "clique": [
+        "ancora",
+        "ascolta",
+        "piano",
+        "qui"
+      ],
+      "nearest": [
+        [
+          "cambia",
+          3
+        ],
+        [
+          "dentro",
+          3
+        ],
+        [
+          "oggi",
+          3
+        ],
+        [
+          "ora",
+          3
+        ],
+        [
+          "osserva",
+          3
+        ]
+      ]
+    },
+    {
+      "clique": [
+        "ancora",
+        "cambia",
+        "dentro",
+        "piano"
+      ],
+      "nearest": [
+        [
+          "ascolta",
+          3
+        ],
+        [
+          "oggi",
+          3
+        ],
+        [
+          "ora",
+          3
+        ],
+        [
+          "osserva",
+          3
+        ],
+        [
+          "qui",
+          3
+        ]
+      ]
+    },
+    {
+      "clique": [
+        "ancora",
+        "cambia",
+        "piano",
+        "qui"
+      ],
+      "nearest": [
+        [
+          "ascolta",
+          3
+        ],
+        [
+          "dentro",
+          3
+        ],
+        [
+          "oggi",
+          3
+        ],
+        [
+          "ora",
+          3
+        ],
+        [
+          "osserva",
+          3
+        ]
+      ]
+    },
+    {
+      "clique": [
+        "ancora",
+        "dentro",
+        "osserva",
+        "piano"
+      ],
+      "nearest": [
+        [
+          "ascolta",
+          3
+        ],
+        [
+          "cambia",
+          3
+        ],
+        [
+          "oggi",
+          3
+        ],
+        [
+          "ora",
+          3
+        ],
+        [
+          "qui",
+          3
+        ]
+      ]
+    }
+  ],
+  "families_to_study": [
+    {
+      "id": "A_nominal",
+      "why": "N_K0 isolati da ADV/IMP; Treccani enunciati nominali"
+    },
+    {
+      "id": "E_modal",
+      "why": "pensieri AUTH-01 POSSIBLE(CHANGE) richiedono modalita"
+    },
+    {
+      "id": "G_negation",
+      "why": "AUTH-03 NOT(HURRY) non rappresentabile"
+    },
+    {
+      "id": "H_multifunction",
+      "why": "cambia gia multifunzione; serve wiring LexDB non lex_tags duplicato"
+    }
+  ],
+  "samples": [
+    {
+      "pair": [
+        "ancora",
+        "dura"
+      ],
+      "categories": [
+        "ADV",
+        "V1_K0"
+      ],
+      "family_key": "ADV|V1_K0",
+      "ab": false,
+      "ba": false,
+      "grammatical_obligation": "prefisso non ammesso dall unione frozen attuale",
+      "candidate_construction": "valutare famiglia linguistica mirata solo se Treccani/Evergreen legittima",
+      "reason": "nessun prefisso bidirezionale: le due forme non aprono mai una chiusura in L",
+      "invent_edge": false,
+      "math_consequence": "impedisce EDGE e quindi clique P3 universale"
+    },
+    {
+      "pair": [
+        "ancora",
+        "nasce"
+      ],
+      "categories": [
+        "ADV",
+        "V1_K0"
+      ],
+      "family_key": "ADV|V1_K0",
+      "ab": false,
+      "ba": false,
+      "grammatical_obligation": "prefisso non ammesso dall unione frozen attuale",
+      "candidate_construction": "valutare famiglia linguistica mirata solo se Treccani/Evergreen legittima",
+      "reason": "nessun prefisso bidirezionale: le due forme non aprono mai una chiusura in L",
+      "invent_edge": false,
+      "math_consequence": "impedisce EDGE e quindi clique P3 universale"
+    },
+    {
+      "pair": [
+        "ancora",
+        "oggi"
+      ],
+      "categories": [
+        "ADV",
+        "ADV"
+      ],
+      "family_key": "ADV|ADV",
+      "ab": false,
+      "ba": false,
+      "grammatical_obligation": "due avverbi: senza IMP non chiudono in 019; tipi ADV devono essere distinti se con IMP",
+      "candidate_construction": "servirebbe predicato (IMP/V) o enunciato nominale legittimato",
+      "reason": "nessun prefisso bidirezionale: le due forme non aprono mai una chiusura in L",
+      "invent_edge": false,
+      "math_consequence": "impedisce EDGE e quindi clique P3 universale"
+    },
+    {
+      "pair": [
+        "ancora",
+        "ora"
+      ],
+      "categories": [
+        "ADV",
+        "ADV"
+      ],
+      "family_key": "ADV|ADV",
+      "ab": false,
+      "ba": false,
+      "grammatical_obligation": "due avverbi: senza IMP non chiudono in 019; tipi ADV devono essere distinti se con IMP",
+      "candidate_construction": "servirebbe predicato (IMP/V) o enunciato nominale legittimato",
+      "reason": "nessun prefisso bidirezionale: le due forme non aprono mai una chiusura in L",
+      "invent_edge": false,
+      "math_consequence": "impedisce EDGE e quindi clique P3 universale"
+    },
+    {
+      "pair": [
+        "ancora",
+        "quiete"
+      ],
+      "categories": [
+        "ADV",
+        "N_K0"
+      ],
+      "family_key": "ADV|N_K0",
+      "ab": false,
+      "ba": false,
+      "grammatical_obligation": "nome K0 + ADV: chiusure K0 usano pattern N/V/ADV diversi da IMP+ADV",
+      "candidate_construction": "integrare pattern nominali/predicativi in LexDB senza inventare letture",
+      "reason": "nessun prefisso bidirezionale: le due forme non aprono mai una chiusura in L",
+      "invent_edge": false,
+      "math_consequence": "impedisce EDGE e quindi clique P3 universale"
+    },
+    {
+      "pair": [
+        "ancora",
+        "tutto"
+      ],
+      "categories": [
+        "ADV",
+        "N_K0"
+      ],
+      "family_key": "ADV|N_K0",
+      "ab": false,
+      "ba": false,
+      "grammatical_obligation": "nome K0 + ADV: chiusure K0 usano pattern N/V/ADV diversi da IMP+ADV",
+      "candidate_construction": "integrare pattern nominali/predicativi in LexDB senza inventare letture",
+      "reason": "nessun prefisso bidirezionale: le due forme non aprono mai una chiusura in L",
+      "invent_edge": false,
+      "math_consequence": "impedisce EDGE e quindi clique P3 universale"
+    },
+    {
+      "pair": [
+        "ascolta",
+        "cambia"
+      ],
+      "categories": [
+        "IMP",
+        "IMP"
+      ],
+      "family_key": "IMP|IMP",
+      "ab": false,
+      "ba": false,
+      "grammatical_obligation": "due imperativi: regole R_IMP_* richiedono esattamente 1 IMP",
+      "candidate_construction": "non aggiungere 2 IMP; valutare enunciato nominale o coordinazione (vietata se invisibile)",
+      "reason": "nessun prefisso bidirezionale: le due forme non aprono mai una chiusura in L",
+      "invent_edge": false,
+      "math_consequence": "impedisce EDGE e quindi clique P3 universale"
+    },
+    {
+      "pair": [
+        "ascolta",
+        "dura"
+      ],
+      "categories": [
+        "IMP",
+        "V1_K0"
+      ],
+      "family_key": "IMP|V1_K0",
+      "ab": false,
+      "ba": false,
+      "grammatical_obligation": "prefisso non ammesso dall unione frozen attuale",
+      "candidate_construction": "valutare famiglia linguistica mirata solo se Treccani/Evergreen legittima",
+      "reason": "nessun prefisso bidirezionale: le due forme non aprono mai una chiusura in L",
+      "invent_edge": false,
+      "math_consequence": "impedisce EDGE e quindi clique P3 universale"
+    },
+    {
+      "pair": [
+        "ascolta",
+        "nasce"
+      ],
+      "categories": [
+        "IMP",
+        "V1_K0"
+      ],
+      "family_key": "IMP|V1_K0",
+      "ab": false,
+      "ba": false,
+      "grammatical_obligation": "prefisso non ammesso dall unione frozen attuale",
+      "candidate_construction": "valutare famiglia linguistica mirata solo se Treccani/Evergreen legittima",
+      "reason": "nessun prefisso bidirezionale: le due forme non aprono mai una chiusura in L",
+      "invent_edge": false,
+      "math_consequence": "impedisce EDGE e quindi clique P3 universale"
+    },
+    {
+      "pair": [
+        "ascolta",
+        "osserva"
+      ],
+      "categories": [
+        "IMP",
+        "IMP"
+      ],
+      "family_key": "IMP|IMP",
+      "ab": false,
+      "ba": false,
+      "grammatical_obligation": "due imperativi: regole R_IMP_* richiedono esattamente 1 IMP",
+      "candidate_construction": "non aggiungere 2 IMP; valutare enunciato nominale o coordinazione (vietata se invisibile)",
+      "reason": "nessun prefisso bidirezionale: le due forme non aprono mai una chiusura in L",
+      "invent_edge": false,
+      "math_consequence": "impedisce EDGE e quindi clique P3 universale"
+    },
+    {
+      "pair": [
+        "ascolta",
+        "quiete"
+      ],
+      "categories": [
+        "IMP",
+        "N_K0"
+      ],
+      "family_key": "IMP|N_K0",
+      "ab": false,
+      "ba": false,
+      "grammatical_obligation": "nome K0 + ADV: chiusure K0 usano pattern N/V/ADV diversi da IMP+ADV",
+      "candidate_construction": "integrare pattern nominali/predicativi in LexDB senza inventare letture",
+      "reason": "nessun prefisso bidirezionale: le due forme non aprono mai una chiusura in L",
+      "invent_edge": false,
+      "math_consequence": "impedisce EDGE e quindi clique P3 universale"
+    },
+    {
+      "pair": [
+        "ascolta",
+        "respira"
+      ],
+      "categories": [
+        "IMP",
+        "IMP"
+      ],
+      "family_key": "IMP|IMP",
+      "ab": false,
+      "ba": false,
+      "grammatical_obligation": "due imperativi: regole R_IMP_* richiedono esattamente 1 IMP",
+      "candidate_construction": "non aggiungere 2 IMP; valutare enunciato nominale o coordinazione (vietata se invisibile)",
+      "reason": "nessun prefisso bidirezionale: le due forme non aprono mai una chiusura in L",
+      "invent_edge": false,
+      "math_consequence": "impedisce EDGE e quindi clique P3 universale"
+    },
+    {
+      "pair": [
+        "ascolta",
+        "tutto"
+      ],
+      "categories": [
+        "IMP",
+        "N_K0"
+      ],
+      "family_key": "IMP|N_K0",
+      "ab": false,
+      "ba": false,
+      "grammatical_obligation": "nome K0 + ADV: chiusure K0 usano pattern N/V/ADV diversi da IMP+ADV",
+      "candidate_construction": "integrare pattern nominali/predicativi in LexDB senza inventare letture",
+      "reason": "nessun prefisso bidirezionale: le due forme non aprono mai una chiusura in L",
+      "invent_edge": false,
+      "math_consequence": "impedisce EDGE e quindi clique P3 universale"
+    },
+    {
+      "pair": [
+        "cambia",
+        "dura"
+      ],
+      "categories": [
+        "IMP",
+        "V1_K0"
+      ],
+      "family_key": "IMP|V1_K0",
+      "ab": false,
+      "ba": false,
+      "grammatical_obligation": "prefisso non ammesso dall unione frozen attuale",
+      "candidate_construction": "valutare famiglia linguistica mirata solo se Treccani/Evergreen legittima",
+      "reason": "nessun prefisso bidirezionale: le due forme non aprono mai una chiusura in L",
+      "invent_edge": false,
+      "math_consequence": "impedisce EDGE e quindi clique P3 universale"
+    },
+    {
+      "pair": [
+        "cambia",
+        "nasce"
+      ],
+      "categories": [
+        "IMP",
+        "V1_K0"
+      ],
+      "family_key": "IMP|V1_K0",
+      "ab": false,
+      "ba": false,
+      "grammatical_obligation": "prefisso non ammesso dall unione frozen attuale",
+      "candidate_construction": "valutare famiglia linguistica mirata solo se Treccani/Evergreen legittima",
+      "reason": "nessun prefisso bidirezionale: le due forme non aprono mai una chiusura in L",
+      "invent_edge": false,
+      "math_consequence": "impedisce EDGE e quindi clique P3 universale"
+    },
+    {
+      "pair": [
+        "cambia",
+        "osserva"
+      ],
+      "categories": [
+        "IMP",
+        "IMP"
+      ],
+      "family_key": "IMP|IMP",
+      "ab": false,
+      "ba": false,
+      "grammatical_obligation": "due imperativi: regole R_IMP_* richiedono esattamente 1 IMP",
+      "candidate_construction": "non aggiungere 2 IMP; valutare enunciato nominale o coordinazione (vietata se invisibile)",
+      "reason": "nessun prefisso bidirezionale: le due forme non aprono mai una chiusura in L",
+      "invent_edge": false,
+      "math_consequence": "impedisce EDGE e quindi clique P3 universale"
+    },
+    {
+      "pair": [
+        "cambia",
+        "quiete"
+      ],
+      "categories": [
+        "IMP",
+        "N_K0"
+      ],
+      "family_key": "IMP|N_K0",
+      "ab": false,
+      "ba": false,
+      "grammatical_obligation": "nome K0 + ADV: chiusure K0 usano pattern N/V/ADV diversi da IMP+ADV",
+      "candidate_construction": "integrare pattern nominali/predicativi in LexDB senza inventare letture",
+      "reason": "nessun prefisso bidirezionale: le due forme non aprono mai una chiusura in L",
+      "invent_edge": false,
+      "math_consequence": "impedisce EDGE e quindi clique P3 universale"
+    },
+    {
+      "pair": [
+        "cambia",
+        "respira"
+      ],
+      "categories": [
+        "IMP",
+        "IMP"
+      ],
+      "family_key": "IMP|IMP",
+      "ab": false,
+      "ba": false,
+      "grammatical_obligation": "due imperativi: regole R_IMP_* richiedono esattamente 1 IMP",
+      "candidate_construction": "non aggiungere 2 IMP; valutare enunciato nominale o coordinazione (vietata se invisibile)",
+      "reason": "nessun prefisso bidirezionale: le due forme non aprono mai una chiusura in L",
+      "invent_edge": false,
+      "math_consequence": "impedisce EDGE e quindi clique P3 universale"
+    },
+    {
+      "pair": [
+        "dentro",
+        "dura"
+      ],
+      "categories": [
+        "ADV",
+        "V1_K0"
+      ],
+      "family_key": "ADV|V1_K0",
+      "ab": false,
+      "ba": false,
+      "grammatical_obligation": "prefisso non ammesso dall unione frozen attuale",
+      "candidate_construction": "valutare famiglia linguistica mirata solo se Treccani/Evergreen legittima",
+      "reason": "nessun prefisso bidirezionale: le due forme non aprono mai una chiusura in L",
+      "invent_edge": false,
+      "math_consequence": "impedisce EDGE e quindi clique P3 universale"
+    },
+    {
+      "pair": [
+        "dentro",
+        "qui"
+      ],
+      "categories": [
+        "ADV",
+        "ADV"
+      ],
+      "family_key": "ADV|ADV",
+      "ab": false,
+      "ba": false,
+      "grammatical_obligation": "due avverbi: senza IMP non chiudono in 019; tipi ADV devono essere distinti se con IMP",
+      "candidate_construction": "servirebbe predicato (IMP/V) o enunciato nominale legittimato",
+      "reason": "nessun prefisso bidirezionale: le due forme non aprono mai una chiusura in L",
+      "invent_edge": false,
+      "math_consequence": "impedisce EDGE e quindi clique P3 universale"
+    },
+    {
+      "pair": [
+        "dentro",
+        "tutto"
+      ],
+      "categories": [
+        "ADV",
+        "N_K0"
+      ],
+      "family_key": "ADV|N_K0",
+      "ab": false,
+      "ba": false,
+      "grammatical_obligation": "nome K0 + ADV: chiusure K0 usano pattern N/V/ADV diversi da IMP+ADV",
+      "candidate_construction": "integrare pattern nominali/predicativi in LexDB senza inventare letture",
+      "reason": "nessun prefisso bidirezionale: le due forme non aprono mai una chiusura in L",
+      "invent_edge": false,
+      "math_consequence": "impedisce EDGE e quindi clique P3 universale"
+    },
+    {
+      "pair": [
+        "dura",
+        "nasce"
+      ],
+      "categories": [
+        "V1_K0",
+        "V1_K0"
+      ],
+      "family_key": "V1_K0|V1_K0",
+      "ab": false,
+      "ba": false,
+      "grammatical_obligation": "prefisso non ammesso dall unione frozen attuale",
+      "candidate_construction": "valutare famiglia linguistica mirata solo se Treccani/Evergreen legittima",
+      "reason": "nessun prefisso bidirezionale: le due forme non aprono mai una chiusura in L",
+      "invent_edge": false,
+      "math_consequence": "impedisce EDGE e quindi clique P3 universale"
+    },
+    {
+      "pair": [
+        "dura",
+        "ora"
+      ],
+      "categories": [
+        "V1_K0",
+        "ADV"
+      ],
+      "family_key": "ADV|V1_K0",
+      "ab": false,
+      "ba": false,
+      "grammatical_obligation": "prefisso non ammesso dall unione frozen attuale",
+      "candidate_construction": "valutare famiglia linguistica mirata solo se Treccani/Evergreen legittima",
+      "reason": "nessun prefisso bidirezionale: le due forme non aprono mai una chiusura in L",
+      "invent_edge": false,
+      "math_consequence": "impedisce EDGE e quindi clique P3 universale"
+    },
+    {
+      "pair": [
+        "dura",
+        "osserva"
+      ],
+      "categories": [
+        "V1_K0",
+        "IMP"
+      ],
+      "family_key": "IMP|V1_K0",
+      "ab": false,
+      "ba": false,
+      "grammatical_obligation": "prefisso non ammesso dall unione frozen attuale",
+      "candidate_construction": "valutare famiglia linguistica mirata solo se Treccani/Evergreen legittima",
+      "reason": "nessun prefisso bidirezionale: le due forme non aprono mai una chiusura in L",
+      "invent_edge": false,
+      "math_consequence": "impedisce EDGE e quindi clique P3 universale"
+    },
+    {
+      "pair": [
+        "dura",
+        "piano"
+      ],
+      "categories": [
+        "V1_K0",
+        "ADV"
+      ],
+      "family_key": "ADV|V1_K0",
+      "ab": false,
+      "ba": false,
+      "grammatical_obligation": "prefisso non ammesso dall unione frozen attuale",
+      "candidate_construction": "valutare famiglia linguistica mirata solo se Treccani/Evergreen legittima",
+      "reason": "nessun prefisso bidirezionale: le due forme non aprono mai una chiusura in L",
+      "invent_edge": false,
+      "math_consequence": "impedisce EDGE e quindi clique P3 universale"
+    }
+  ],
+  "policy": "matematica suggerisce problemi; linguistica decide legittimita; vietato inventare archi"
+}

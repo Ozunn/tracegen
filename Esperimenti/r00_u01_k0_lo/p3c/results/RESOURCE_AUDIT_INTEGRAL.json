@@ -1,0 +1,103 @@
+{
+  "Morph-it!": {
+    "integrated": true,
+    "files": [
+      "Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+      "Esperimenti\\r00_u01_k0_lo\\p3c\\data\\MORPHIT_MANIFEST.json"
+    ],
+    "properties_imported": [
+      "form",
+      "lemma",
+      "tag (letture multiple)"
+    ],
+    "modules": [
+      "lexmath/linguistic_profiles.py",
+      "lexmath/integral_profile.py"
+    ],
+    "integration_tests": [
+      "lexmath/tests_integral_addendum.py"
+    ],
+    "limits": "morfologia; non semantica completa",
+    "license": "CC BY-SA 2.0 / note LGPL (vedi MORPHIT_MANIFEST)",
+    "distinct_forms": 405399
+  },
+  "LexDB": {
+    "integrated": true,
+    "files": [
+      "Esperimenti/r00_u01_k0_lo/lexobj/data/FORMS.jsonl",
+      "Esperimenti/r00_u01_k0_lo/lexobj/data/READINGS.jsonl",
+      "Esperimenti/r00_u01_k0_lo/lexobj/data/SENSES.jsonl",
+      "Esperimenti/r00_u01_k0_lo/lexobj/data/FRAMES.jsonl",
+      "Esperimenti/r00_u01_k0_lo/lexobj/data/LEXEMES.jsonl"
+    ],
+    "properties_imported": [
+      "form_id",
+      "readings",
+      "senses",
+      "frames",
+      "features"
+    ],
+    "modules": [
+      "lexmath/integral_profile.py",
+      "app/adapters/data_access.py"
+    ],
+    "integration_tests": [
+      "lexmath/tests_integral_addendum.py"
+    ],
+    "limits": "copertura LexDB piccola: forms=45",
+    "license": "progetto Tracegen",
+    "counts": {
+      "FORMS.jsonl": 45,
+      "READINGS.jsonl": 55,
+      "SENSES.jsonl": 18,
+      "FRAMES.jsonl": 14,
+      "LEXEMES.jsonl": 44
+    }
+  },
+  "GF_RGL": {
+    "integrated": true,
+    "files": [
+      "Esperimenti\\r00_d02_grammatica\\gf\\TracegenGram.pgf",
+      "Esperimenti\\r00_d02_grammatica\\gf\\TracegenGramIta.gf",
+      "Esperimenti\\r00_lingua\\gf\\rgl\\gf-rgl-20260403"
+    ],
+    "properties_imported": [
+      "evidenza costruzione grammatica (linearize/parse D02)",
+      "non runtime GF nel motore pagine 030"
+    ],
+    "modules": [
+      "lexmath/bidirectional.py",
+      "lexmath/resource_audit.py"
+    ],
+    "integration_tests": [
+      "lexmath/tests_integral_addendum.py::test_gf_evidence_declared"
+    ],
+    "limits": "PGF D02 presente; non usato come oracolo di fattibilita libro",
+    "license": "GF/RGL (vedi docs D02)",
+    "runtime_in_page_solver": false
+  },
+  "T-PAS": {
+    "integrated": true,
+    "files": [
+      "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\data\\tpas\\tpas_s00_frames.json"
+    ],
+    "properties_imported": [
+      "pattern_string",
+      "object_semtypes",
+      "allows_nominal_object"
+    ],
+    "modules": [
+      "symbolic/tpas_valence.py",
+      "symbolic/fetch_tpas_https.py",
+      "symbolic/verify_trace.py"
+    ],
+    "integration_tests": [
+      "symbolic/tests_s00.py::test_tpas_https_subset_loaded"
+    ],
+    "limits": "subset 3 lemmi S00; non ontologia completa; no LOCK",
+    "license": "CC BY 3.0",
+    "secure_download": "https://tpas.sketchengine.eu/tpas.cgi/download_archive?corpname=tpas",
+    "NOTE": "ENGINE_CONNECTED subset S00 via HTTPS Sketch Engine",
+    "local_hits_n": 3
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schema": "tracegen_checks_v2",
+  "mandate": "033_S01_REVC",
+  "baseline": {
+    "id": "S01_REVB_20261211_1245",
+    "zip": "Must review/MustReview_R00_20261211_1245_K0_033_S01_REVB.zip",
+    "zip_sha256_declared": "4FAE5A279AA599664FC9197F8B74EEE786037D2E368CED79304EB0518AB05EB2",
+    "current_book_sha256": "902C7218B73784F3A70BFF8392DB76DB35257FE33FE59D68CD7FCA5C016D9A1F"
+  },
+  "protocol_sha256": "0DF3C0FC3833113139946BBDE6CB7B1C23022BCA6ECF45E9AE128E3FEEDD4AFD",
+  "gates": {
+    "A_discovery": "PASS",
+    "B_validation": "PASS",
+    "C_expansion": "PASS",
+    "D_author_ux": "PASS",
+    "E_reliability": "PASS"
+  },
+  "measures": {
+    "auto_new": {
+      "square": [
+        "mandi"
+      ],
+      "triangle": [
+        "certo"
+      ],
+      "rhombus": [
+        "salutari"
+      ],
+      "circle": [
+        "occasionali"
+      ]
+    },
+    "product": {
+      "label": "micro_gate_auto",
+      "ok_machine": true,
+      "ok_valence_documented": true,
+      "ok": true,
+      "product_n": 256,
+      "pass": 256,
+      "fail": 0,
+      "pass_formal_n": 256,
+      "pass_schema_n": 256,
+      "valence_pass_n": 256,
+      "valence_unknown_n": 0,
+      "verification_mode": "FULL",
+      "editorial_quality": "UNKNOWN_NOT_CERTIFIED",
+      "counterexamples": [],
+      "sizes": {
+        "square": 4,
+        "triangle": 4,
+        "rhombus": 4,
+        "circle": 4
+      }
+    },
+    "levels": {
+      "formal_ok": 256,
+      "schema_ok": 256,
+      "valence_pass": 256,
+      "valence_unknown": 0,
+      "editorial": "UNKNOWN_NOT_CERTIFIED"
+    },
+    "current_hash": "902C7218B73784F3A70BFF8392DB76DB35257FE33FE59D68CD7FCA5C016D9A1F"
+  },
+  "LOCK": false,
+  "S02": false,
+  "R00": "PARTIAL",
+  "CERTIFIED_BOOK": false
+}

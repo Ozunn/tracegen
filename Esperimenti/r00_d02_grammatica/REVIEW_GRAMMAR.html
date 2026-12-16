@@ -2,70 +2,39 @@
 <html lang="it">
 <head>
 <meta charset="utf-8"/>
-<title>REVIEW_GRAMMAR D02-B — Tracegen</title>
+<title>REVIEW_GRAMMAR D02-C</title>
 <style>
-body{font-family:Georgia,serif;max-width:900px;margin:2rem auto;padding:0 1rem;background:#f6f3ee;color:#1b1b1b;line-height:1.45}
-h1,h2{font-family:Palatino,serif}
-.banner{background:#243328;color:#f6f3ee;padding:1rem 1.2rem}
-.ok{border-left:4px solid #2f6b3c;background:#fff;padding:.7rem 1rem;margin:.8rem 0}
-.fail{border-left:4px solid #8b2e2e;background:#fff;padding:.7rem 1rem;margin:.8rem 0}
-.ood{border-left:4px solid #8a6d2f;background:#fff;padding:.7rem 1rem;margin:.8rem 0}
-pre,code{font-family:Consolas,monospace;font-size:.9em}
-pre{background:#ece8e1;padding:.8rem;overflow:auto}
-table{border-collapse:collapse;width:100%;background:#fff}
-td,th{border:1px solid #ccc;padding:.35rem .5rem;text-align:left}
+body{font-family:Georgia,serif;max-width:52rem;margin:2rem auto;padding:0 1rem;line-height:1.45;color:#1a1a1a;background:#f7f4ef}
+h1,h2{font-weight:600} table{border-collapse:collapse;width:100%} td,th{border:1px solid #ccc;padding:.4rem .55rem;text-align:left}
+.badge{display:inline-block;padding:.2rem .55rem;background:#6b3e2e;color:#fff;font-size:.85rem}
+code{background:#eee;padding:.05rem .3rem}
+li{margin:.25rem 0}
 </style>
 </head>
 <body>
-<div class="banner">
-<h1>REVIEW_GRAMMAR — D02-B</h1>
-<p>G1 precedente INVALIDATED (blacklist). Motore attuale: Morph-it + Feature Grammar + GF RGL.</p>
-</div>
-
-<h2>A. Corrette nel dominio</h2>
-<div class="ok"><p><strong>Il tempo cura le ferite.</strong> — PASS con albero S completo (accordo 3sg + oggetto).</p></div>
-<div class="ok"><p><strong>Il tempo cura ogni ferita.</strong> — PASS (prima la blacklist lo rifiutava a torto).</p></div>
-
-<h2>B. Generate da GF</h2>
-<pre>il tempo cura le ferite
-i sogni aprono strade nuove
-la memoria custodisce ricordi
-il silenzio cambia
-ogni distanza nasce</pre>
-<p>Paradigma <code>aprire_102</code>: forma corretta <em>aprono</em>.</p>
-
-<h2>C–F. Alberi, feature, accordi, ambiguita</h2>
-<pre>S -> NP[NUM=?n,PER=?p] VP[NUM=?n,PER=?p]
-VP -> V[VAL=1] | V[VAL=2] NP
-NP -> Det N | Det A N | A N | N</pre>
-<p><code>cura</code>: letture N e V conservate; il contesto seleziona quelle unificabili.</p>
-
-<h2>G. Parole articolate</h2>
+<p class="badge">PARTIAL — non auto-approvato — STOP GPT</p>
+<h1>REVIEW_GRAMMAR — D02-C CNL</h1>
+<p>Controlled Natural Language espressivo per Tracegen: rigoroso e compositivo, non universale.</p>
+<h2>Costruzioni</h2>
 <table>
-<tr><th>Forma stampata</th><th>Componenti</th></tr>
-<tr><td>della / nel / sulle…</td><td>preposizione + articolo (tabella)</td></tr>
-<tr><td>nell'acqua / l'anima</td><td>elisione</td></tr>
-<tr><td>ascoltarci</td><td>infinito + clitico (se base Morph-it)</td></tr>
+<tr><th>ID</th><th>Famiglia</th><th>Esempio</th></tr>
+<tr><td>A</td><td>Dichiarative</td><td>Il tempo cura le ferite.</td></tr>
+<tr><td>C1</td><td>Negazione</td><td>Non tutto cambia.</td></tr>
+<tr><td>C2</td><td>Copula</td><td>Il dubbio è fragile.</td></tr>
+<tr><td>C3</td><td>PP</td><td>La quiete nasce nel silenzio.</td></tr>
+<tr><td>C4</td><td>Modalità</td><td>Possiamo ascoltare.</td></tr>
+<tr><td>C5</td><td>Coordinazione</td><td>…ricordi ma il tempo trasforma…</td></tr>
 </table>
-
-<h2>H–I. Mutazioni e rifiuti</h2>
-<div class="fail"><p>La memoria curiamo ricordi → FAIL (persona)</p></div>
-<div class="fail"><p>Le strade nasce → FAIL (numero)</p></div>
-<div class="fail"><p>Il tempo cura le ferite e → FAIL (congiunzione incompleta)</p></div>
-<div class="ood"><p>Il tempo cura xyz → OUT_OF_DOMAIN</p></div>
-
-<h2>J. Divergenze GF / FG</h2>
-<p>GF ordina spesso l’aggettivo dopo il nome (<em>strade nuove</em>). FG accetta anche <em>nuove strade</em>. Non sono lo stesso motore.</p>
-
-<h2>K–L. Corpus autentico</h2>
-<p>35 unita pilota: 0 PASS sintattico Level A; 35 OUT_OF_DOMAIN. Limite onesto: costruzioni letterarie oltre il dominio.</p>
-
-<h2>M. Limiti</h2>
+<h2>Numeri</h2>
 <ul>
-<li>Level A: dichiarative semplici.</li>
-<li>Valenze dichiarate, non inferite.</li>
-<li>Niente relative/condizionali complete in FG.</li>
-<li>960 frasi generate = test di coerenza, non aforismi.</li>
+<li>GF linearizzazioni reali: <strong>312</strong></li>
+<li>Regressioni: TP9 TN8 FP0 FN0</li>
+<li>Mutazioni sistematiche: 16/16</li>
+<li>Composition: 6/7 SUPPORTED</li>
+<li>Letterario unità complete: 0/35; estratto autenticato: <em>Il cielo dura.</em></li>
+<li>Baseline: <code>baseline-pre-d02c</code></li>
 </ul>
+<h2>Limiti</h2>
+<p>Unità letterarie intere fuori dominio. Relative/condizionali profonde non dichiarate supportate. D03 non avviata.</p>
 </body>
 </html>

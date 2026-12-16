@@ -1,0 +1,310 @@
+{
+  "product_target": {
+    "title": "L'ORACOLO DELLE TRACCE",
+    "pages_min": 100,
+    "pages_target": 200,
+    "density": "non definitiva",
+    "design": "decisione autoriale"
+  },
+  "current_language": {
+    "name": "probe019_imp_adv_frozen",
+    "forms": 10,
+    "max_N_with_M4_TRUE": 4,
+    "sat_configs_N4": 24,
+    "sat_configs_N5": 0,
+    "status": "UNSAT_PROVEN_IN_DOMAIN for N>=5"
+  },
+  "bottlenecks": [
+    "Chiusure solo len 3-4",
+    "Un solo IMP per chiusura",
+    "ADV tipi disgiunti senza ripetizione di categoria",
+    "Solo 3 tipi ADV (LOC/TEMP/MANNER) nel modello probe",
+    "Probe closed_imp non ancora LexDB/G2 completo"
+  ],
+  "extensions_that_could_unlock": [
+    "Forme multifunzione (stessa surface, famiglie diverse)",
+    "Piu predicati / chiusure nominali ammissibili",
+    "Chiusure di lunghezza >4 con G1-G3 coerenti",
+    "Ripetizioni di categoria ADV se semanticamente licenziate",
+    "Integrazione IMP/ADV in LexDB + firme G2"
+  ],
+  "scenarios": [
+    {
+      "pages": 100,
+      "occ_per_page": 10,
+      "N_occurrences": 1000,
+      "vocab_forms_available": 10,
+      "multiplicity_if_uniform": 100.0,
+      "capacity_proven_max_N_M4": 4,
+      "feasible_in_frozen_019_M4": false,
+      "lower_bound_B_if_two_disjoint_families": 501,
+      "H_experimental": [
+        4,
+        6,
+        8,
+        12
+      ],
+      "gap_occurrences": 996,
+      "verification_note": "N! non enumerabile; serve DP/BAD_H; frozen 019 non scala"
+    },
+    {
+      "pages": 100,
+      "occ_per_page": 20,
+      "N_occurrences": 2000,
+      "vocab_forms_available": 10,
+      "multiplicity_if_uniform": 200.0,
+      "capacity_proven_max_N_M4": 4,
+      "feasible_in_frozen_019_M4": false,
+      "lower_bound_B_if_two_disjoint_families": 1001,
+      "H_experimental": [
+        4,
+        6,
+        8,
+        12
+      ],
+      "gap_occurrences": 1996,
+      "verification_note": "N! non enumerabile; serve DP/BAD_H; frozen 019 non scala"
+    },
+    {
+      "pages": 100,
+      "occ_per_page": 30,
+      "N_occurrences": 3000,
+      "vocab_forms_available": 10,
+      "multiplicity_if_uniform": 300.0,
+      "capacity_proven_max_N_M4": 4,
+      "feasible_in_frozen_019_M4": false,
+      "lower_bound_B_if_two_disjoint_families": 1501,
+      "H_experimental": [
+        4,
+        6,
+        8,
+        12
+      ],
+      "gap_occurrences": 2996,
+      "verification_note": "N! non enumerabile; serve DP/BAD_H; frozen 019 non scala"
+    },
+    {
+      "pages": 100,
+      "occ_per_page": 50,
+      "N_occurrences": 5000,
+      "vocab_forms_available": 10,
+      "multiplicity_if_uniform": 500.0,
+      "capacity_proven_max_N_M4": 4,
+      "feasible_in_frozen_019_M4": false,
+      "lower_bound_B_if_two_disjoint_families": 2501,
+      "H_experimental": [
+        4,
+        6,
+        8,
+        12
+      ],
+      "gap_occurrences": 4996,
+      "verification_note": "N! non enumerabile; serve DP/BAD_H; frozen 019 non scala"
+    },
+    {
+      "pages": 100,
+      "occ_per_page": 100,
+      "N_occurrences": 10000,
+      "vocab_forms_available": 10,
+      "multiplicity_if_uniform": 1000.0,
+      "capacity_proven_max_N_M4": 4,
+      "feasible_in_frozen_019_M4": false,
+      "lower_bound_B_if_two_disjoint_families": 5001,
+      "H_experimental": [
+        4,
+        6,
+        8,
+        12
+      ],
+      "gap_occurrences": 9996,
+      "verification_note": "N! non enumerabile; serve DP/BAD_H; frozen 019 non scala"
+    },
+    {
+      "pages": 150,
+      "occ_per_page": 10,
+      "N_occurrences": 1500,
+      "vocab_forms_available": 10,
+      "multiplicity_if_uniform": 150.0,
+      "capacity_proven_max_N_M4": 4,
+      "feasible_in_frozen_019_M4": false,
+      "lower_bound_B_if_two_disjoint_families": 751,
+      "H_experimental": [
+        4,
+        6,
+        8,
+        12
+      ],
+      "gap_occurrences": 1496,
+      "verification_note": "N! non enumerabile; serve DP/BAD_H; frozen 019 non scala"
+    },
+    {
+      "pages": 150,
+      "occ_per_page": 20,
+      "N_occurrences": 3000,
+      "vocab_forms_available": 10,
+      "multiplicity_if_uniform": 300.0,
+      "capacity_proven_max_N_M4": 4,
+      "feasible_in_frozen_019_M4": false,
+      "lower_bound_B_if_two_disjoint_families": 1501,
+      "H_experimental": [
+        4,
+        6,
+        8,
+        12
+      ],
+      "gap_occurrences": 2996,
+      "verification_note": "N! non enumerabile; serve DP/BAD_H; frozen 019 non scala"
+    },
+    {
+      "pages": 150,
+      "occ_per_page": 30,
+      "N_occurrences": 4500,
+      "vocab_forms_available": 10,
+      "multiplicity_if_uniform": 450.0,
+      "capacity_proven_max_N_M4": 4,
+      "feasible_in_frozen_019_M4": false,
+      "lower_bound_B_if_two_disjoint_families": 2251,
+      "H_experimental": [
+        4,
+        6,
+        8,
+        12
+      ],
+      "gap_occurrences": 4496,
+      "verification_note": "N! non enumerabile; serve DP/BAD_H; frozen 019 non scala"
+    },
+    {
+      "pages": 150,
+      "occ_per_page": 50,
+      "N_occurrences": 7500,
+      "vocab_forms_available": 10,
+      "multiplicity_if_uniform": 750.0,
+      "capacity_proven_max_N_M4": 4,
+      "feasible_in_frozen_019_M4": false,
+      "lower_bound_B_if_two_disjoint_families": 3751,
+      "H_experimental": [
+        4,
+        6,
+        8,
+        12
+      ],
+      "gap_occurrences": 7496,
+      "verification_note": "N! non enumerabile; serve DP/BAD_H; frozen 019 non scala"
+    },
+    {
+      "pages": 150,
+      "occ_per_page": 100,
+      "N_occurrences": 15000,
+      "vocab_forms_available": 10,
+      "multiplicity_if_uniform": 1500.0,
+      "capacity_proven_max_N_M4": 4,
+      "feasible_in_frozen_019_M4": false,
+      "lower_bound_B_if_two_disjoint_families": 7501,
+      "H_experimental": [
+        4,
+        6,
+        8,
+        12
+      ],
+      "gap_occurrences": 14996,
+      "verification_note": "N! non enumerabile; serve DP/BAD_H; frozen 019 non scala"
+    },
+    {
+      "pages": 200,
+      "occ_per_page": 10,
+      "N_occurrences": 2000,
+      "vocab_forms_available": 10,
+      "multiplicity_if_uniform": 200.0,
+      "capacity_proven_max_N_M4": 4,
+      "feasible_in_frozen_019_M4": false,
+      "lower_bound_B_if_two_disjoint_families": 1001,
+      "H_experimental": [
+        4,
+        6,
+        8,
+        12
+      ],
+      "gap_occurrences": 1996,
+      "verification_note": "N! non enumerabile; serve DP/BAD_H; frozen 019 non scala"
+    },
+    {
+      "pages": 200,
+      "occ_per_page": 20,
+      "N_occurrences": 4000,
+      "vocab_forms_available": 10,
+      "multiplicity_if_uniform": 400.0,
+      "capacity_proven_max_N_M4": 4,
+      "feasible_in_frozen_019_M4": false,
+      "lower_bound_B_if_two_disjoint_families": 2001,
+      "H_experimental": [
+        4,
+        6,
+        8,
+        12
+      ],
+      "gap_occurrences": 3996,
+      "verification_note": "N! non enumerabile; serve DP/BAD_H; frozen 019 non scala"
+    },
+    {
+      "pages": 200,
+      "occ_per_page": 30,
+      "N_occurrences": 6000,
+      "vocab_forms_available": 10,
+      "multiplicity_if_uniform": 600.0,
+      "capacity_proven_max_N_M4": 4,
+      "feasible_in_frozen_019_M4": false,
+      "lower_bound_B_if_two_disjoint_families": 3001,
+      "H_experimental": [
+        4,
+        6,
+        8,
+        12
+      ],
+      "gap_occurrences": 5996,
+      "verification_note": "N! non enumerabile; serve DP/BAD_H; frozen 019 non scala"
+    },
+    {
+      "pages": 200,
+      "occ_per_page": 50,
+      "N_occurrences": 10000,
+      "vocab_forms_available": 10,
+      "multiplicity_if_uniform": 1000.0,
+      "capacity_proven_max_N_M4": 4,
+      "feasible_in_frozen_019_M4": false,
+      "lower_bound_B_if_two_disjoint_families": 5001,
+      "H_experimental": [
+        4,
+        6,
+        8,
+        12
+      ],
+      "gap_occurrences": 9996,
+      "verification_note": "N! non enumerabile; serve DP/BAD_H; frozen 019 non scala"
+    },
+    {
+      "pages": 200,
+      "occ_per_page": 100,
+      "N_occurrences": 20000,
+      "vocab_forms_available": 10,
+      "multiplicity_if_uniform": 2000.0,
+      "capacity_proven_max_N_M4": 4,
+      "feasible_in_frozen_019_M4": false,
+      "lower_bound_B_if_two_disjoint_families": 10001,
+      "H_experimental": [
+        4,
+        6,
+        8,
+        12
+      ],
+      "gap_occurrences": 19996,
+      "verification_note": "N! non enumerabile; serve DP/BAD_H; frozen 019 non scala"
+    }
+  ],
+  "distance_summary": {
+    "min_book_occ_at_10pp": 1000,
+    "proven_capacity_occ": 4,
+    "orders_of_magnitude_gap": "circa 250x-50000x a seconda densita",
+    "P3_preserved": true,
+    "P3_weakened": false
+  }
+}

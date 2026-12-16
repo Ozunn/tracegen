@@ -1,0 +1,17 @@
+{
+  "A": {
+    "tag": "A",
+    "rc": 0,
+    "all_rc0": true,
+    "desktop_pass": 14,
+    "exe": false
+  },
+  "B": {
+    "tag": "B",
+    "rc": 0,
+    "all_rc0": true,
+    "desktop_pass": 14,
+    "exe": false
+  },
+  "match": true
+}

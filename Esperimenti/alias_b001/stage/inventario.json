@@ -1,0 +1,98 @@
+{
+  "schema": "alias_b001_inventario_v1",
+  "read_on": "2026-12-15",
+  "included_in_lot": {
+    "Rabindranath Tagore": 285,
+    "Leonardo da Vinci": 129,
+    "Francesco Guicciardini": 403,
+    "Giacomo Leopardi": 111
+  },
+  "lot_rows": 928,
+  "merged_same_text": 0,
+  "sources": [
+    {
+      "id": "tagore_uccelli_migranti",
+      "where": "studio/data/sources/curated/tagore_uccelli_migranti.jsonl",
+      "rows": 285,
+      "in_lot": true,
+      "why": "Aforismi gia curati, diritti ADMISSIBLE, traduzione Taglialatela 1918, traduttore morto nel 1937."
+    },
+    {
+      "id": "leonardo_aforismi",
+      "where": "studio/data/sources/curated/leonardo_aforismi.jsonl",
+      "rows": 129,
+      "in_lot": true,
+      "why": "Aforismi Wikisource gia in casa. Autore morto nel 1519, pubblico dominio."
+    },
+    {
+      "id": "guicciardini_ricordi",
+      "where": "studio/data/sources/curated/guicciardini_ricordi.jsonl",
+      "rows": 403,
+      "in_lot": true,
+      "why": "Acquisito il 2026-12-15 da Wikisource SAL 100%. Testo italiano dell'autore. Note di Palmarocchi escluse."
+    },
+    {
+      "id": "leopardi_pensieri",
+      "where": "Esperimenti/r00_d01_biblioteca/Biblioteca/Quarantena/leopardi_excluded_verified.jsonl",
+      "rows": 111,
+      "in_lot": true,
+      "in_productive_catalog": false,
+      "why": "Testo PD (morto 1837), SAL 100%, revisioni invariate al 2026-12-15. Resta fuori dal catalogo produttivo perche EDITORIAL_POLICY lo segna REJECTED."
+    },
+    {
+      "id": "laozi_castellani_capitoli",
+      "where": "studio/data/sources/curated/laozi_castellani_capitoli.jsonl",
+      "rows": 344,
+      "in_lot": false,
+      "why": "Versi di capitolo spezzati, spesso a meta frase, con errori di OCR. Non sono pensieri autonomi. Non usati per riempire."
+    },
+    {
+      "id": "oracolo_riflessioni",
+      "where": "studio/data/sources/curated/oracolo_riflessioni.jsonl",
+      "rows": 40,
+      "in_lot": false,
+      "why": "Materiale interno author_owned, senza edizione esterna. Inventariato, non nel migliaio storico."
+    },
+    {
+      "id": "P001",
+      "where": "Esperimenti/p001_corpus_chiuso/input/P001.txt",
+      "rows": 1000,
+      "in_lot": false,
+      "why": "Pack dell'autore, candidato non approvato. Non e patrimonio storico verificato."
+    },
+    {
+      "id": "i_ricordi_moricca",
+      "where": "https://it.wikisource.org/wiki/I_Ricordi",
+      "rows": 0,
+      "in_lot": false,
+      "why": "Non e Guicciardini. E la traduzione di Marco Aurelio di Umberto Moricca, 1923. Moricca morto il 24 luglio 1948: la traduzione e in PD dal 1 gennaio 2019. La pagina dei libri e segnata completa ma ancora da rileggere, non SAL 100%. Esclusa: meglio non marchiare ADMISSIBLE un testo non riletto."
+    },
+    {
+      "id": "suttacentral_bilara",
+      "where": "rimosso dal catalogo il 2026-12-12",
+      "rows": 0,
+      "in_lot": false,
+      "why": "Non riaperto nel catalogo. Il 2026-12-15 la pagina licensing ha restituito solo il guscio dell'applicazione, senza il testo della licenza. Licenza non verificata: testi esclusi."
+    },
+    {
+      "id": "wikiquote_dump",
+      "where": "studio/data/corpus/10_raw_downloads (assente)",
+      "rows": 0,
+      "in_lot": false,
+      "why": "Nel registro e previsto, il file non e sul disco. Diritti non verificati."
+    },
+    {
+      "id": "goldprep_p000_sample_phrases",
+      "where": "studio/data/goldprep e studio/data/sample_phrases.txt",
+      "rows": 0,
+      "in_lot": false,
+      "why": "Gold, candidati e fixture esclusi dal mandato."
+    }
+  ],
+  "leopardi_revid_check": {
+    "local_rows": 111,
+    "live_pages": 111,
+    "mismatches": [],
+    "kept": 111
+  }
+}

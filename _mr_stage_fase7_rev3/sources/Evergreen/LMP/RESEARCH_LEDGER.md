@@ -1,0 +1,654 @@
+# RESEARCH_LEDGER — protocollo permanente (Prompt 031)
+
+Ogni ricerca scientifica rilevante per Tracegen va registrata qui e in `RESEARCH_LEDGER.jsonl`.
+
+## Voce 031-001 — Pacchetto LMP Evergreen
+- Problema: specifica operativa permanente LMP
+- Data: 2026-12-10
+- Fonti: LMP_SPEC.md, LMP_FIELDS.json (173), LMP_SOURCES.md
+- Decisione: importare integralmente in `Evergreen/LMP/`
+- Implementazione: import + integrita' file SHA256
+- Test: `LMP_IMPORT_INTEGRITY.json`
+
+## Voce 031-002 — Inventario risorse LMP_SOURCES
+- Problema: nessuna risorsa ignorata
+- Fonti: tutte le righe di LMP_SOURCES + extra (FCA, HPSG, CCG, Pareto, CEGIS…)
+- Decisione: registry con stati distinti STUDIED/ACQUIRED/ENGINE_CONNECTED/…
+- T-PAS/CompL-it/ItalWordNet: STUDIED, non acquisiti (licenza/accesso)
+- Morph-it/LexDB/GF/CP-SAT: collegati al motore dove indicato
+
+## Voce 031-003 — Limite F >= D * b^(m-1)
+- Problema: matematica preventiva libro
+- Fonti: LMP_SPEC §7; arxiv/automi; OR-Tools
+- Decisione: implementare `lmp/capacity_lmp.py` + fixture
+- Test: esempio 100/60/25 → D=240, K1 F=3840, K2 F=15360
+
+## Voce 031-004 — Unificazione letture (cura)
+- Problema: polisemia operativa
+- Fonti: Morph-it; HPSG/unificazione come riferimento
+- Decisione: `lmp/unifier.py` considera tutte le letture; conflitto elimina solo la lettura
+- Test: demo cura nome vs imperativo
+
+## Voce 033-S01-REVB — Scoperta autonoma + valenza + cross_check
+- Problema: seed_lookup venduto come autonomia; [:3] false compatible; morpho fake PASS; GUI S00-only; ID instabili
+- Data: 2026-12-11
+- Fonti: Morph-it 0.4.8; grammatica scolastica IT (transitivi/intransitivi); non T-PAS produttivo
+- Metodi: mode guided|autonomous; ranking generale; matched_readings ROLE_SPECS; prodotto teorico pieno o BLOCKED; regole OD S01
+- Software/dati: valence_rules.py; candidate_search; expansion_s01; fixture aggiornata
+- Proprieta': PASS_FORMAL/PASS_SCHEMA ≠ linguistica integrale; FAIL valenza ≠ editoriale
+- Decisione: gate = autonomous (B); A conservata; no S02/LOCK; Must review solo ultimo ZIP
+- Implementazione: GUI corpus/worker/preview; stable tr_*; merge surface-safe
+- Test: tests_s01 REV.B; GUI interattiva; 256 PASS_MACHINE sperimentale
+- Risultati: auto dici/anzi/afre/albe (tag_scan_ordered); CURRENT invariato
+
+## Voce 033-S01 — Laboratorio espansione lessicale (storico, seed)
+- Problema: scoperta automatica parole compatibili per ruoli S00; prereq A–F
+- Data: 2026-12-11
+- Fonti: Morph-it 0.4.8 (CC BY-SA 2.0/LGPL); T-PAS FBK CC BY 3.0 vs UniPV BY-NC; LexIt L12-1356 (valutato, non integrato)
+- Metodi: parse tag strutturato; query SQLite reale; cross-check prodotto; micro-gate 4×4
+- Software/dati: morphit_048.sqlite; subset T-PAS sperimentale LICENSE_UNKNOWN
+- Proprieta': UNKNOWN≠FAIL; OD≠G_sem; unifier escluso
+- Decisione: S01 lab in GUI; CURRENT intatto; no S02/LOCK; T-PAS non produttivo
+- Implementazione: morph_tags, candidate_search, expansion_s01, s01_actions, lab GUI
+- Test: tests_s01 + regressioni; GUI_EVIDENCE_S01; 256/256 PASS
+- Risultati storici seed: ascolti/lentamente/profonde/ferite — **non** autonomia dimostrata (REV.B)
+- Limite: supervisore PARTIAL; superseduto da 033-S01-REVB
+
+## Voce 032-REVC — Chiusura tecnica mirata S00
+- Problema: laboratorio false PASS; morphosyntax fake PASS; T-PAS assente nel Must Review; fixture Morph-it delete preventivo; licenza T-PAS ambigua
+- Data: 2026-12-11
+- Fonti: Prompt 032 REV.C; tpas.fbk.eu/download (CC BY 3.0); tpas.unipv.it/download (CC BY-NC 4.0); Sketch Engine archive (licenza non in zip); Morph-it CC BY-SA 2.0
+- Metodi: verify con famiglia esplicita; enum completa piccole; livelli LAYOUT/SCHEMA/MORFO/VALENZA/FORMALE/EDITORIALE; merge annotazioni sicuro
+- Software/dati: subset `tpas_s00_frames.json`; fixture morph 8192 B / 52 rows; no ZIP 36 MB obbligatorio
+- Proprieta': Accept==prodotto = formale ≠ linguistico; OD nominale ≠ G_sem PASS
+- Decisione: `LICENSE_UNKNOWN` su archivio Sketch Engine; nessuna integrazione produttiva non autorizzata; no LOCK/S01
+- Implementazione: symbolic_experiment, verify_trace, preflight, morph_fixture, lab GUI, tests_revc
+- Test: 29 unit + GUI_EVIDENCE_REVC; CURRENT hash invariato
+- Risultati: POS ok; NEG supervisore FAIL 81/81; R00 PARTIAL
+
+## Voce 032-REVB — Consolidamento S00 (supervisor PARTIAL)
+- Problema: FIX01–09 su verify/preflight/NEG/PDF/lab/Evergreen/riproducibilita'
+- Data: 2026-12-11
+- Fonti: MustReview S00; Morph-it CC BY-SA 2.0; Qt PDF; contratti simbolici
+- Decisione: correggere radici; famiglia invariata; no LOCK/S01; R00 PARTIAL
+- Implementazione: verify_trace path-faithful; preflight max_freq; NEG ERROR; PDF vettoriale; lab parametrico; CONTRATTO v0.5
+- Test: tests_s00 + tests_revb (18) + GUI_EVIDENCE_REVB + 1296 CLOSED
+- Limiti: non certificato; unifier/morph_map non patchati (aggirati da morph_lock)
+
+## Voce 032-TPAS — Acquisizione sicura T-PAS + valenza S00
+- Problema: download T-PAS senza form HTTP non sicuro (`hltdistributor.fbk.eu`)
+- Data: 2026-12-11
+- Fonti: Sketch Engine SkEma `https://tpas.sketchengine.eu/`; endpoint `tpas.cgi/download_archive?corpname=tpas` (HTTPS+HSTS); FBK page CC BY 3.0; UniPV page CC BY-NC 4.0; paper/user-guide T-PAS
+- Metodi: reverse engineering UI tag `skema.tag` → `download_archive`; verifica magic ZIP; estrazione `datbase.json`
+- Software/dati: archive SHA256 `030F2BD7B63968A9356E48699A4CD98E2636FC6DFC94EFB5F1730E062F8002F4` (~36.6 MB); subset `data/tpas/tpas_s00_frames.json`
+- Proprieta': 1165 verbi in archive; S00 lemmi meritare/desiderare/cercare tutti con pattern OD nominale
+- Vantaggi: nessun PII su HTTP; canale riproducibile; runtime snello
+- Limiti: licenza archivio Sketch Engine **non dichiarata nel zip** → `LICENSE_UNKNOWN` (REV.C); subset non = ontologia intera; OD ≠ G_sem
+- Decisione: subset ricerca in `verify_valence`; non integrazione produttiva non autorizzata; non usare «Invia comunque» su HTTP
+- Implementazione: `fetch_tpas_https.py`, `tpas_valence.py`, hook in `verify_trace.py`; report `Evergreen/TPAS_LICENSE_REPORT_REVC.md`
+- Test: `symbolic/tests_s00.py`, `symbolic/tests_revc.py`
+- Risultati: ENGINE_CONNECTED (ricerca); LICENSE_UNKNOWN; no LOCK
+
+## Voce 032-S00 — Implementazione micro-oracolo simbolico
+- Problema: S00 navigabile + contratti simbolici
+- Data: 2026-12-11
+- Fonti: UD Italian; MDPI 2226-471X/7/4/255 (bare nouns); T-PAS FBK CC BY 3.0 + user-guide UniPV; LexIt L12-1356; GF synopsis (T-PAS acquisito dopo in 032-TPAS)
+- Decisione: famiglia V.2s+ADV+ADJ.fp+NOUN.fp; Accept=prodotto; Book Studio SYMBOLIC_PATH
+- Implementazione: `Esperimenti/r00_u01_k0_lo/symbolic/`, Evergreen SYMBOLIC_*, AGENTS 23-24
+- Test: `symbolic/tests_s00.py`
+- Limiti: CANDIDATE; no LOCK; no 100x60
+- Risultati: vedi `symbolic/out/RUN_S00_SUMMARY.json`
+
+## Voce 032-PRE — Oracolo simbolico (confronto preliminare, no implementazione)
+- Problema: nuova direzione autoriale (simboli geometrici, inizio□ fine○, no all-start globale) vs P3C vigente
+- Data: 2026-12-11
+- Fonti primarie: Montessori AMI grammatical symbols; Ebbels SHAPE Coding; Bryan Colourful Semantics; Kuhn CNL J14-1005; T-PAS; GF RGL; McDougall et al. 2000 PMID 11218339; Vitale Libro Rosso; Kingdom of Fools; Queneau; Magnetic Poetry IT; Mozzi Oracolo; Wudz Libro risposte letterarie
+- Metodi: audit repo (029, Evergreen, Morph-it, GF 3.12, unifier bug); formalizzazione G_nav/G_gram/G_sem
+- Software/dati: `FORMULATIONS_EDITORIAL_029.jsonl` (100 candidate; **0** a 4 forme); `unifier.py` mood bypass
+- Proprieta': percorso simbolico ≠ POS Montessori; cerchio Montessori=verbo ≠ chiusura proposta
+- Vantaggi: sblocca all-start 0; rito chiaro; micro-esperimento Book Studio possibile
+- Limiti: "liberta' massima + zero errori" non dimostrabile insieme; 029 non remap; conflitti Evergreen ALL_START/P3C/BOOK_STUDIO_UX
+- Decisione: **nessun LOCK / nessun Prompt 032**; documento `Evergreen/SCIENTIFIC_DIALOGUE_SYMBOLIC_ORACLE_20261211.md`; attendere risposte accordo
+- Implementazione: nessuna in questa fase
+- Test: N/A (solo confronto)
+- Risultati: preferenza analitica Alt-1 catalogo Accept chiuso per primo esperimento
+
+Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
+
+## Voce 033-S01-REVC — Completamento S01
+- Problema: ranking alfabetico; valenza blacklist; morph matched incoerenti; GUI thread/cancel/preview; retry insufficiente
+- Data: 2026-12-11
+- Fonti: Morph-it; CoLFIS (LICENSE_GAP, non acquisito produttivo); PAROLE-SIMPLE-CLIPS CC BY-SA (studiato, non acquisito); T-PAS LICENSE_UNKNOWN
+- Metodi: scan stratificato; confronto alpha_poly vs familiarity_proxy; evidenza OD positiva; retry budget 40; worker GUI
+- Decisione: proxy Morph-it al posto di CoLFIS; PASS valenza solo con lista documentata; Must Review v2
+- Risultati: mandi/certo/salutari/occasionali; 256 PASS_MACHINE; CURRENT invariato; R00 PARTIAL
+
+## Voce 034-S02-G1 — Ranking e fonti frequenza IT
+- Problema: ranking editoriale non dimostrato migliore; paradigm_breadth vendibile come frequenza corpus; scan a,c,e... incompleto
+- Data: 2026-12-11
+- Fonti: https://github.com/rspeer/wordfreq (+ NOTICE.md Apache-2.0 code / data CC BY-SA + attribuzioni); Crepaldi-2015 SUBTLEX-IT (NoRaRe/OSF); PAROLE-SIMPLE-CLIPS CC BY-SA 4.0 (CLARIN/CNR); CoLFIS LICENSE_GAP; T-PAS LICENSE_UNKNOWN
+- Metodi: confronto alpha_poly vs paradigm_breadth vs editorial_filter sullo stesso pool Morph-it (40 candidati square); scan a-z
+- Software/dati: freq_rank.py; ranking_compare_s02.py → S02_RANKING_COMPARE.json; wordfreq NON installato
+- Proprieta': lemma_forms_n = ampiezza paradigma Morph-it, NON frequenza corpus; qualita' IA-assistita ≠ certificazione umana
+- Vantaggi: ranking confrontabile; iniziale completa; no dipendenza pesante
+- Limiti: senza SUBTLEX/wordfreq non c'e' familiarita' parlata reale; overlap strategie alto; esempi deboli tipo meriti davvero nuove occasionali restano possibili
+- Decisione: mantenere paradigm_breadth come proxy dichiarato; acquisizione wordfreq/PAROLE differita a mandato dedicato; T-PAS escluso
+- Implementazione: stratified_prefixes(26); DOC esplicito; S02_RANKING_COMPARE.json
+- Test: tests_gate0_s02.test_stratified_all_letters; tests_s02_adversarial.test_ranking_doc_not_corpus_freq
+- Risultati: pool_n=40; overlap_ab tipico ~10/15; only_paradigm diverge (es. racconti/saluti)
+
+## Voce 034-S02 — Motore multifamiglia
+- Problema: motore legato strutturalmente a fixture S00
+- Data: 2026-12-11
+- Fonti: family_contract; morph_tags; verify_trace/verify_morpho; coexistence
+- Metodi: contratto family_id+schema+path+ruoli+locks+valence_frame; famiglie S0 path A e S02 ADV+VFUT+ADJ+N path B; libro misto
+- Decisione: schema ignoto=UNKNOWN/BLOCKED; simbolo ≠ POS globale; valenza sul frame; no S03/LOCK
+- Test: tests_gate0_s02; tests_s02_adversarial; tests_gui_cancel
+- Risultati: 2 famiglie dimostrate; contaminazione rilevata; CURRENT invariato
+
+## Voce 035-PIPELINE-GUI — Studio UX e mandato (pre-GO)
+- Problema: GUI Research Studio caotica; pipeline frasi→alias→spezza→mix→qualita'→libro; tema verde scuro+beige
+- Data: 2026-12-11
+- Fonti: Jacarenda forest/cream; Zuse Desktop DESIGN.md; Noust motion; ResearchHQ/Runs View; Piani/15_GUI_portable.md; Evergreen SYMBOLIC_PATH + S02
+- Metodi: sintesi esigenze autore + omissis tecnici; 6 stazioni; token colore; criteri U1–U12
+- Software/dati: nessuno nuovo; QFluentWidgets non adottato
+- Decisione: bozza mandato 035 per GO GPT; implementazione vietata finche' GO; poi Piani/03_Tecnica/16_PIPELINE_GUI.md
+- Implementazione: nessuna UI in questo ciclo
+- Test: N/A (documentale)
+- Risultati: `Evergreen/MANDATO_035_PIPELINE_GUI.md`
+
+## Voce 035-GUI-ICONS-BL — Lucide + Morph-it italiano + blacklist-only
+- Problema: emoji in UI; Morph-it e' tutto italiano?; whitelist confusa; rumore in Mix
+- Data: 2026-12-11
+- Fonti: Lucide ISC (lucide-static 0.469.0); Morph-it 0.4.8 sqlite; KDP N/A
+- Metodi: audit distinct forms (405399): NPR 2848, punct/emoticon, digits, prestiti EN; seed blacklist categorie; Spezza skip + Mix conflict gate
+- Decisione: solo blacklist; icone Lucide monochrome; sidebar gruppi; Morph-it = morfologia IT non dizionario libro-puro
+- Implementazione: studio/qml/icons/*; vocab_blacklist.py; VocabularyPage sidebar; IconButton ColorOverlay
+- Test: test_vocab_blacklist_ui; grab_gui_ux_followup; completion_gate_035 20/20
+- Risultati: BL seed 204 rumore; conflitto Mix se forma BL passa
+
+## Voce 035-GUI-UX-KDP — Formato tipografico Amazon KDP
+- Problema: sezione tipografo Mix senza controlli ridondanti; solo dimensioni/margini che KDP pretende
+- Data: 2026-12-11
+- Fonti: https://kdp.amazon.com/help/topic/GVBQ3CMEQW3W2VL6 ; https://kdp.amazon.com/help/topic/G201857950
+- Metodi: preset trim paperback (5x8 … 8.5x11); gutter per page-count; outside 0.25" no-bleed; menu a tendina unico
+- Software/dati: `studio/services/kdp_layout.py`; MixPage ComboBox; no editor margini libero
+- Proprieta': min 24 pagine paperback (warning soft sotto 24 in studio); gutter 0.375–0.875"
+- Decisione: un solo dropdown KDP + hint margini/budget; slider/spin rimanenti = densita'/pagine/lessico
+- Implementazione: `kdp_layout` + bridge `kdpPresets`/`setKdpPreset`; UI Mix semplificata
+- Test: `test_gui_ux_followup.TestGuiUxFollowup.test_kdp_presets_and_budget`
+- Risultati: preset e gutter allineati a tabella KDP ufficiale
+
+## Voce 035-MIX-SLIDER-LATENCY — Cursori Mix istantanei
+- Problema: scorrimento cursori Mix lento/a scatti
+- Data: 2026-12-11
+- Fonti: Qt Slider `live`/debounce (doc.qt.io); pattern preview-commit PixelForge/editori
+- Cause certe (codice): ogni `onMoved` → `update_mix` + `save_project` (~1MB) + doppia `preview_feasibility` + `_emit_json`/`dataChanged` → refresh Vocab/Alias/Lib/Spezza/Libro
+- Metodi: `persist=False` overlay RAM; `previewMix` senza notify; commit su `onReleased` + Timer 120ms
+- Software/dati: `mix_service.update_mix(persist=)`; bridge `previewMix`; CompactMixControl `userCommitted`
+- Decisione: anteprima live senza disco; salvataggio solo al rilascio/debounce
+- Test: `studio.tests.test_mix_slider_latency` (4/4); e2e split/mix OK
+- Risultati: project reale 1MB preview avg 9.08ms vs commit 49.09ms (~5.4x); burst synth speedup 6.7x
+
+## Voce 036-MIX-CAPACITY — Audit subagente matematica
+- Problema: fattibilita' 100x60 A5
+- Data: 2026-12-11
+- Fonti: mix_engine/mix_service; contratto pipeline sez. Mix; audit subagente
+- EVIDENZA: DENSITY_MAX=8; max_occ era hardcoded 1; pool ~33 forme; bound cap1=6000, cap5=1200
+- Decisione: separare words_per_page tipografico da density motore; max_occ configurabile; non fingere 100x60
+- Implementazione: mix_service/mix_engine/MixPage; test_036_mix_density_align
+- Risultati: typo_forms_min_cap esposto; typo_feasible_pool=false con patrimonio attuale
+
+## Voce 036-G1-CLASSIFY — Inventario + classificazione strutturale
+- Problema: stati AMMESSA/CONTESTUALE/DA_VALUTARE/ESCLUSA
+- Fonti: Morph-it 048 (405399 forme); vocab_blacklist; audit subagente linguistica
+- Decisione: regole strutturali solo; italian_word -> DA_VALUTARE (mai AMMESSA auto)
+- Implementazione: editorial_classify.py; campione 5000: ESCLUSA 195, CONTESTUALE 2808, DA_VALUTARE 1997, AMMESSA 0
+
+## Voce 036-REVA-FASTTEXT-LID — Identificazione lingua (studio)
+- Problema: screening IT v1 con pochi hint; falsi `language_uncertain` su italiano senza accenti
+- Data: 2026-12-11
+- Fonti: [fastText language identification](https://fasttext.cc/docs/en/language-identification.html); HuggingFace mirror ~938 kB
+- Metodi: confronto euristica leggera (REV.A) vs lid.176.ftz vs lid.176.bin (126 MB)
+- Software/dati: **nessun modello in repo**; path opzionale futuro `studio/models/langdetect/lid.176.ftz`
+- Proprieta': lid.176.ftz ~917 kB, 176 lingue, UTF-8, CC BY-SA 3.0; richiede binding Python fasttext wheel portable
+- Vantaggi fastText: alta precisione su brevi stringhe multilingua
+- Limiti: CC BY-SA su modello redistribuito; binario non neurale nel runtime attuale 036
+- Decisione: **non scaricare** in REV.A; migliorare euristica + registrar requisiti; LID opzionale fase successiva con mandato
+- Implementazione: `phrase_screening_reva_v2`; voce collegata `RIGHTS_SCREENING_REVA.md`
+- Test: `test_036_reva_screening` controesempi GPT
+
+## Voce 036-REVA-RIGHTS — Quarantena diritti + identity freeze
+- Problema: ADMISSIBLE importato senza verifica edizione/traduttore su Tagore/Castellani
+- Data: 2026-12-11
+- Fonti: `rights_gate.py` D01; `MANDATO_036_REVA_ADDENDUM.md` punti 4–5
+- Metodi: `rights_screening.evaluate_phrase_rights`; fail-closed su fonti sensibili
+- Decisione: `RIGHTS_UNVERIFIED` + quarantena meccanica; identity `IDENTITY_UNREVIEWED` esclusa da Spezza senza purge
+- Implementazione: rights_screening.py, identity_pool.py, split_service skip contatore
+- Test: test_036_reva_screening
+
+## Voce 036-REVA-ALLOCATOR — Layout bilanciato con cap globale
+- Problema: distinct_combos (itertools) violava max_occ; DENSITY_MAX=8 artificiale
+- Data: 2026-12-11
+- Fonti: fixture GPT 100x60; BIBD / sliding blocks (Springer SMA 2026; OR-Tools CP docs autorizzati condizionatamente)
+- Metodo: sliding window groups + greedy min-count; verificatore indipendente layout_verifier
+- Software: puro Python (OR-Tools non necessario al ciclo 1)
+- Decisione: FEASIBLE matematico 100x60 astratto; linguistico ancora UNKNOWN
+- Test: test_036_reva_allocator.py PASS; scale_ladder_reva.json
+
+## Voce 037-CHIARIMENTO-DENSITA-METODO — Target 100x300 + metodo fase-per-fase
+- Problema: Evergreen ancora ancorati a ~60 (stima prudente GPT embrionale); rischio implementazione al buio
+- Data: 2026-12-11
+- Fonti: decisione autoriale in chat; `Piani/05_Schede_Cascata_Libro/`; LMP_SOURCES; AGENTS
+- Metodi: chiarimento vincolante densità; protocollo studio→decisione→codice; obbligo subagenti
+- Software/dati: aggiornati PRODUCT_TARGET_BOOK_SCALE v1.1, METODOLOGIA_FASE_PER_FASE, CHIARIMENTO_*, contratti, CURRENT_STATUS, AGENTS 11c/20o
+- Proprieta': d~300 forme distinte/pagina; non greenfield; GUI osservabile
+- Decisione: target attivo >=100 x ~300; 60 = storico/intermedio; metodologia obbligatoria
+- Implementazione: solo documentazione Evergreen/Piani/AGENTS in questo passo (nessun LOCK)
+- Test: N/A (documentale); prossimo: fase setaccio con checklist metodologia
+- Limiti: 100x300 non ancora dimostrato linguisticamente; bound D>=1200 a r=25
+
+## Voce 037b-STOP-DECISIONALE-CHECKLIST — Agent mode + avanzamento fasi
+- Problema: rischio decisioni unilaterali in Agent mode; mancanza checklist fasi vive
+- Data: 2026-12-11
+- Fonti: richiesta autoriale; METODOLOGIA; AGENTS
+- Metodi: STOP decisionale obbligatorio (opzioni A/B + studio online + attesa); checklist avanzamento 0–8
+- Decisione: AGENTS 11d; `11_CHECKLIST_AVANZAMENTO.md`; fase 0 FATTO, fase 1 TODO
+- Implementazione: doc only; nessun LOCK
+- Limiti: efficacia dipende dal rispetto in ogni task
+
+## Voce 038-SETACCIO-FASE1 — Pacchetto completo setaccio
+- Problema: setaccio blacklist sottile; frequenza e registro non agganciati; no rimandi
+- Data: 2026-12-12
+- Fonti: Morph-it docs; filtri tag NPR/ABL/PON/SYM/SENT/SMI; wordfreq 3.1.1; decisione autore GO
+- Metodi: classify v2; bulk exclusion_registry; zipf soft preference; GUI stato+comune
+- Software: editorial_classify.py; vocab_frequency.py; exclusion_registry.add_exclusions_bulk; wordfreq installato
+- Proprieta': ESCLUSA/CONTESTUALE/DA_VALUTARE; hard_exclude frequenza=false; temi rimangono fase Qualita'
+- Decisione: pacchetto completo ora; test 6 PASS
+- Test: studio/tests/test_setaccio_fase1.py; campione 800 counts
+- Limiti: Mix non ancora consuma zipf come ranking (fase 4); AMMESSA ancora solo manuale/policy
+
+## Voce 039-PORTE-FASE2 — Nucleo porte LMP
+- Problema: 173 campi senza mappa domanda→uso→stazione; rischio UI schede al buio
+- Data: 2026-12-12
+- Fonti: LMP_FIELDS.json; morph_map.py; dialogo selettivo 2026-12-11; HPSG/PNG agreement; OntoLex-Morph
+- Metodi: classificazione porte (OBSERVABLE/PARTIAL/WHEN_VALIDATED/SOFT/POLICY/BOOK_MATH); JSON core; GUI tab
+- Software: LMP_DOORS_CORE.json; lmp_doors.py; VocabDoorsPanel.qml; bridge listLmpDoors
+- Proprieta': 173 porte mappate; ~38 Mix day-1; soft ≠ esclusione; temi=Qualita'
+- Decisione: mappa obbligatoria prima delle schede-per-forma (fase 3)
+- Test: test_lmp_doors_fase2.py 5 PASS
+- Limiti: mappa ≠ profili VALIDATED; sintassi/semantica dure richiedono fonti G2
+
+## Voce 040-PROFILO-FASE3-LITE — Schede Morph OBSERVED
+- Problema: porte mappate ma non ancora sulle schede forma in GUI
+- Data: 2026-12-12
+- Fonti: morph_map (lab + studio); LMP_DOORS_CORE OBSERVABLE
+- Metodi: profile_from_tags; attach lmp_doors su vocab card; GUI dettaglio
+- Software: studio/services/morph_map.py; lmp_profile_card.py; VocabListPanel
+- Decisione: lite day-1 senza inventare sintassi; 173 completi = lavoro residuo fase 3
+- Test: test_lmp_profile_fase3.py 3 PASS (suite 14 PASS con 038/039)
+- Limiti: non copre alias né tutti i field_id UNKNOWN
+
+## Voce 041-SETACCIO-BOTTONE-ORACOLO — Bottone regole INT+trattini
+- Problema: setaccio strutturale senza azione GUI utile; trattini/INT restavano DA_VALUTARE
+- Data: 2026-12-12
+- Fonti: decisione autore libro-oracolo; Morph INT; CoLFIS/Crusca ideofoni (riferimento); piano bottone
+- Metodi: run_sieve_pack = seed + INT + hyphen; classify v3; PrimaryButton + report
+- Software: vocab_sieve.py; editorial_classify v3; bridge.runVocabSieve; VocabularyPage
+- Proprieta': policy vocab_sieve_oracolo_v1; no auto-AMMESSA; Zipf soft; reversibile
+- Decisione: trattini esclusi (buonsenso prodotto); INT esclusi
+- Test: test_vocab_sieve.py 6 PASS (+ setaccio fase1)
+- Limiti: non giudica temi; whitelist stampabile ancora 0
+
+## Voce 042-RASTRELLO-MANIFESTO — Manifesto + checkbox filtri
+- Problema: rastrello doveva obbedire alla filosofia; filtri spuntabili solo con motore reale
+- Data: 2026-12-12
+- Fonti: EDITORIAL_POLICY; CONTRATTO_PIPELINE §01; feature-flag/rule-registry pattern (flagd/realm)
+- Metodi: RASTRELLO_FILTERS.json; run_rastrello(enabled_ids); GUI tab Rastrello; documented_only grigi
+- Software: rastrello_service.py; VocabRastrelloPanel.qml; bridge list/save/run
+- Decisione: invarianti locked; day-1 Morph/categorie; temi/slogan = documented_only
+- Test: test_rastrello.py 5 PASS (suite 17 con sieve/setaccio)
+- Limiti: niente motore semantico slogan ancora
+
+## Voce 043-RASTRELLO-CASCADE — Black comanda viste e uso
+- Problema: blacklist solo parziale (Spezza/Mix); Libreria/viste default non allineate
+- Data: 2026-12-12
+- Fonti locali: decisione autore; CONTRATTO_PIPELINE §3; RASTRELLO_CASCADE_CONTRACT
+- Fonti rete (confronto): Open edX soft-delete/hide reversibile (wiki OEP discussions);
+  Watchers.io hide/unhide + audit; Tawasol hide/show/block queue; ModeratorFactory
+  allow/review/hide/quarantine + revertLatest (tornevall). Sintesi: soft-hide + restore,
+  non hard-delete; eccezioni puntuali (passport) = allowlist sulla frase.
+- Alternative confrontate: (A) delete fisico — scartata; (B) solo flag Spezza — insufficiente;
+  (C) hide default tutte stazioni + registro — scelta autore / allineata a soft-moderation
+- Metodi: contratto; white=non-black; hide; passport; Alias DERIVATA; resume su restore forma
+- Decisione: fase 3 dopo chiusura cascata; no delete fisico
+- Implementazione: rastrello_cascade.py; preview+conferma; Libreria/Alias; Vocab restanti
+- Test: test_rastrello_cascade (incl. resume) + test_rastrello
+- Limiti: collaudo GUI autore ancora dovuto (§24); UI registro di massa da arricchire
+
+## Voce 044-RASTRELLO-ALBERO-V2 — Albero filtri + ricerca + lettere
+- Problema: lista piatta insufficiente; lettore oracolo serve setaccio morfologico/registro folto e trovabile
+- Data: 2026-12-12
+- Fonti locali: decisione autore (default oscenità/imperfetto/imperativo/vezz-disp; tempi P/P/F);
+  RASTRELLO_FILTERS.json v2; Morph-it tag; LDNOOBW IT CC-BY-4.0
+- Fonti rete (confronto): faceted filter trees (e-commerce/cataloghi); typeahead suggest
+  (Elasticsearch completion / Select2); A–Z index (dizionari/enciclopedie online);
+  soft-moderation hide (già voce 043). Sintesi: albero + ricerca + lettera, non flat checkbox.
+- Alternative: (A) lista piatta — scartata; (B) solo categorie POS ban totali — rifiutata autore;
+  (C) albero foglie Morph + documented_only temi — scelta
+- Metodi: tree_path; rastrello_tree; search/suggestions/letters; motori obscenity/evaluative/impr≠impf
+- Software: RASTRELLO_FILTERS.json; rastrello_tree.py; rastrello_morph; VocabRastrelloPanel;
+  RastrelloTreeNode; bridge.listRastrelloFilters(query, letter)
+- Proprieta': default ON oscenità+vezz/disp+imperativo+imperfetto; gerundio/cong/cond OFF;
+  presente/passato/futuro solo informativi (non esclusione)
+- Decisione: manifesto v2; niente ban “tutti i verbi/aggettivi”
+- Test: test_rastrello_tree_v2 + test_rastrello (9 PASS insieme)
+- Limiti: collaudo GUI autore (§24); filtri documentati senza motore restano grigi
+
+## Voce 045-SCHEDE-LMP-FASE3 — Scheda full + tab GUI
+- Problema: porte mappate (fase 2) ma scheda-per-forma incompleta / senza tab dedicata
+- Data: 2026-12-12
+- Fonti locali: LMP_DOORS_CORE; morph_map; piano 03_Schede; collaudo GUI cascata OK autore
+- Fonti rete (confronto): LexO (CNR) lexical entry + senses/forms; VocBench concept/term sheets;
+  OntoLex-Lemon / OntoLex-Morph trait attachment. Sintesi: una scheda, porte leggibili,
+  OBSERVED vs UNKNOWN espliciti (no LLM).
+- Alternative: (A) solo hover lite Morph — insufficiente §24; (B) inventare sintassi day-1 — vietato;
+  (C) scheda full doors core + UNKNOWN onesto + tab Schede LMP — scelta
+- Metodi: profile_from_tags su classi ANAGRAFE/DOOR_*; profile_form da Morph-it; VocabProfilesPanel
+- Software: lmp_profile_card.py; VocabProfilesPanel.qml; VocabularyPage tab; bridge.profileLmpForm
+- Proprieta': Morph OBSERVED; syntax.argument_slots UNKNOWN; alias stessa grafia via form lookup
+- Decisione: fase 3 chiusa codice+test; Mix porte = fase 4; VALIDATED 173 = G2–G4
+- Test: test_lmp_profile_fase3 4 PASS
+- Limiti: non giudica temi; non ancora rete Spezza/Mix
+
+## Voce 060-QUALITA-CODA-E-LADDER-DENSITA
+- Problema: fase 5+6 roadmap — coda Qualità (temi/senso meccanici) + prova densità verso 100×~300
+- Data: 2026-12-12
+- Fonti: scheda 06 testa/coda; CONTRATTO_PIPELINE §06; PRODUCT_TARGET_BOOK_SCALE v1.1; soft zipf (wordfreq); HPSG-lite compose_path già in Studio
+- Alternative: (A) LLM giudice — vietato AGENTS; (B) solo macchina morph già in quality_service — insufficiente (anti-pattern 06); (C) coda meccanica BL+path+densità+soft + umano S0–S3 — scelta
+- Impl: `quality_coda_audit` → `run_quality`; GUI Qualità; `product_density_ladder` in report coda
+- Empirico: snap 20261211 path 2/2; leak `custodisci` (snapshot stale); densità max/set=8 gap=292; ladder max FEASIBLE **8×2**; pool Spezza V11/A5/J10/N7; `demonstrated_100x300=false`
+- Test: test_quality_coda_fase5 6 PASS; test_density_ladder_fase6 3 PASS
+- Decisione: fase 5–6 **FATTO***; ostacolo certo = patrimonio Spezza; fase 7 = ampliare pool usabile (non inventare)
+
+## Voce 059-PATH-UNIFY-FASE4
+- Problema: ripresa checklist — chiudere B-lite fase 4 (match percorso ≠ solo etichetta ruolo)
+- Data: 2026-12-12
+- Fonti: addendum 13 strati 0–3; cascata 05; HPSG-lite unification (Carpenter/Pollard; obblighi residui)
+- Alternative: (A) GF PGF ora — opzionale/costoso; (B) solo verify_trace lab — già parallelo; (C) compose_path Studio + gate campione — scelta
+- Impl: `lmp_unifier.compose_path`; `mix_feasibility.path_unification_gate`; FeasibilityPanel «Percorso LMP»
+- Test: test_lmp_path_fase4 3 PASS (+ valence/unifier)
+- Decisione: fase 4 **FATTO***; GF rimandato; prossimo = fase 5 Qualità o 6 prova densità (chiedere autore se biforca)
+
+## Voce 058-LETTERE-NPR-STRUCTURAL
+- Problema: consonanti/lettere singole ancora in elenco; esclusione strutturale «a mano»
+- Data: 2026-12-12
+- EVIDENZA: `forms_for_category("proper_names")` = **0** (classify senza tag → NPR mai riconosciuti; 2711/2845 NPR fuori BL); scan Morph con `LIMIT` tagliava categorie; lettere NPR `B/C/F/G/S/V/X` visibili in allowed
+- Fonti confronto: filtri Morph-it wordlists (drop NPR; forme len≥2); contratto pipeline (rumore strutturale)
+- Fix: classify con tag; NPR da SQL+tag; scan Morph completo; lettere isolate non in {a,e,i,o,è,é} → symbols
+- Apply: +2704 proper_names, +7 symbols lettere; allowed singles solo funzionali; Mario nascosto
+- Test: test_vocab_structural_categories
+- Decisione: bug di radice nel setaccio strutturale, non «mancava un click manuale»
+
+## Voce 057-TRONCHI-ESCO-VALENZA
+- Problema: tronchi ancora in lista; tipologie -esco/-issima; valenza T-PAS sul pool
+- Data: 2026-12-12
+- Fonti: Treccani troncamento/apocope; Morph-it VER consonant≈apocopi; T-PAS UniPV/FBK typed argument structures
+- EVIDENZA: motore vecchio missava orfani (*consumeron* senza *consumerono*); falsi *film*↔*films*; id filtro = `morph_truncated`
+- Fix trunc: VER tutte le forme a consonante; NOUN/ADJ estensione solo vocali/no|ne; DET/ADV/ADJ lemma=forma + sonorante se completa in Morph
+- Tipologia -esco: aggettivi di relazione (da nome/cognome/luogo: andreottesco); gradi -eschissima via esco+sup
+- Valenza: `lmp_valence` apre `needs_object` se T-PAS object_mode=required; NOUN chiude; gate Mix + chip Spezza + FeasibilityPanel
+- Misura: trunc≈46069; consumeron/presenton BL; andreottesch* n=0 allowed; film allowed; test 20 PASS correlati
+- Decisione: schema RASTRELLO 2.5.3; fase 4 strato 3 chiuso codice+test; GUI Elenco ok su mangiare/consumeron
+
+## Voce 056-RASTRELLO-MIRROR-E-FASE4
+- Problema: Schede mostravano *cercar*/*cercan* nonostante morph_truncate; fase 4 dopo collaudo OK
+- Data: 2026-12-12
+- EVIDENZA: 30660 ACTIVE morph_truncate non in vocabulary.blacklist; list_cards leggeva solo blacklist; reload project.clear() nei filtri strutturali poteva cancellare mirror in RAM
+- Fix: `sync_blacklist_from_registry`; list/stats/Spezza/Mix usano `active_form_keys`; apply_category(project, persist=False)
+- Misura: sync +30660; query cercare allowed senza cercar/cercan; cercare sì
+- Fase 4 (KEEP attach, studio locale+addendum 13): `lmp_doors_morph` + `lmp_unifier` Studio; pool Mix con token_fits_role
+- Autore: collaudo Schede OK; tronchi = sbavatura; Procedi
+- Test: test_exclusion_mirror + test_lmp_attach_fase4 + test_lmp_unifier_fase4
+
+## Voce 055-AGENTS-STOP-FASE4
+- Problema: fase 4 aperta/patchata senza rispettare AGENTS 11c–11d–11f
+- Data: 2026-12-12
+- EVIDENZA: `lmp_attach` + filtro Mix + chip Spezza in git; collaudo Schede autore ancora aperto; nessun ledger pre-patch unifier
+- Decisione: **STOP_DECISIONALE** (poi sbloccato da autore 056: KEEP + Procedi + collaudo OK)
+- Limiti: codice provvisorio resta nel tree finche' l'autore non dice tenere/ritoccare/ritirare
+
+## Voce 054-UD-AUX-NOUN-ALLO-EXHAUST
+- Problema: goal — tappare buchi restanti con fonti degne o dichiarare esausti
+- Data: 2026-12-12
+- Fonti cablate: UD ISDT aux (508 lemmi→avere/essere); UD noun frames (4610); Morph varianti allomorfi; AUX: morph_map
+- Onesta negativa: infinitive_complement False se T-PAS senza "inf"; allomorph False se Morph senza varianti; agreement N/A se underspec
+- EXHAUSTED (voce 048): order_constraints; modifier_slots ADJ (LexIt web-only)
+- Misura: cane/cercare/andare/essere/mangiare UNKNOWN=1 (solo order+nota exhausted); blu UNKNOWN=2 (order+modifier, note exhausted)
+- Test: 15 PASS (ud_aux_noun + flex + fase3 + enrich)
+- Decisione: goal chiuso per criterio B sui residui + A su porte cablate; fase 4 ancora dopo collaudo GUI
+
+## Voce 053-FLEX-MORPHUD-SEVERI
+- Problema: AGENTS — niente soluzioni superficiali; tappo concreto
+- Data: 2026-12-12
+- Autocritica: ritirato proxy `unimorph_forms_n` su inflection_class
+- Fonti: Flex It MIT (71954); morph-it-ud CC-BY-SA TSV only (482324); NO ISDT NC
+- Impl: lmp_load_flex_ud.py; lmp_enrich_lexextra.py; test_lmp_flex_morphud
+- Misura: cane UNKNOWN≤3; inflection_class=e_i; blu invariance morphud
+- Test: 11 PASS (flex+fase3+enrich)
+
+## Voce 052-VETRINA-FONTI-PRIMA
+- Problema: ordine corretto = riempire caselle con fonti reali prima del cablaggio Mix
+- Data: 2026-12-12
+- Decisione autore: enrich/fonti → poi fase 4
+- Fix: semantic_traits; UniMorph lemma+NFIN; paradigma proxy; T-PAS prep/ruoli; DEFERRED promuovibile; riflessivo Morph
+- Misura: cercare UNKNOWN ~21→~8 (poi ~6 con riflessivo/clitici)
+- Artefatto: 15_ADDENDUM_FONTI_PER_OGNI_BUCO.md
+- Next: morph-it-ud, Flex It (STOP conferma coda)
+
+## Voce 051-AUDIT-UNKNOWN-WIRING-MIX
+- Problema: UNKNOWN inaccettabili; dubbio se porte = oggetti di match
+- Data: 2026-12-12
+- Metodi: subagenti explore + grep Mix/Spezza + profile_form cane/cercare/mangiare
+- EVIDENZA: G2 riempie scheda in parte; Mix/Spezza **zero** import LMP; unifier lab non cablato
+- UNKNOWN cane = 9 onesti (+ semantic_traits gate); T-PAS VALIDATED in scheda ma inutilizzato da Mix
+- Decisione: addendum 14; STOP autore fase 4 vs fix enrich
+- Artefatto: Piani/05…/14_ADDENDUM_AUDIT_UNKNOWN_E_WIRING.md
+
+## Voce 050-FORME-TRONCHE-RASTRELLO
+- Problema: forme «non finite» tipo *abbondan* nel lessico; non usarle nel libro
+- Data: 2026-12-12
+- Fonti: Treccani (troncamento/apocope); Morph-it PDF (truncated verbs *portar*); evidenza locale `abbondan` = VER:ind+pres+3+p stesso tag di *abbondano*
+- Metodo: candidato se forma finisce senza vocale (≥4 lettere) ed esiste forma+vocale a/e/i/o/u con **stesso lemma**
+- Decisione: filtro `morph_truncated` default ON (Rumore → Troncamenti); schema 2.5.1; auto-ON default nuovi
+- Implementazione: `rastrello_morph.forms_truncated`; RASTRELLO_FILTERS; prefs seen_filters
+- Test: test_rastrello_tree_v2 (+ suite) 12 PASS; ~40k candidati; film/sport esclusi
+- Limiti: non cattura tronchi multi-lettera senza +vocale (es. gran↔grande); apostrofi già fuori
+
+## Voce 049-UNKNOWN-POLISH + OPZIONE B
+- Problema: moltitudine UNKNOWN spurii in schede; priorità autore prima del cablaggio Mix
+- Data: 2026-12-12
+- Fonti: audit `cane`; Morph-it; UniMorph; T-PAS; addendum B (GF/ACE/OpenCCG)
+- EVIDENZA: UNKNOWN = anagrafe vuota + porte verbali su nomi + DEFERRED contati male + enrich incompleto
+- Decisione: `lmp_sheet_polish` (N/A, DEFERRED, anagrafe) + `lmp_enrich_derive`; B-lite documentata in addendum 13; fase 4 dopo 3c
+- Implementazione: polish/enrich/morph_map ADJ; GUI contatori; checklist cita 13
+- Test: test_lmp_profile_fase3 + test_lmp_enrich_g2 **8 PASS**; cane UNKNOWN ~53→9
+- Limiti: 9 gap cane restano onesti (paradigma, agreement, …) senza inventare
+
+## Voce 047-G2-ACQUIRE-INTEGRATE — Acquisizione + indice + scheda
+- Problema: autore vuole tutte le fonti per rete libro (uso interno, non rivendita lessici)
+- Data: 2026-12-12
+- Mandato: AUTHOR_USE_MANDATE_20261212.md
+- Fonti acquisite: OMW MWN+IWN; UniMorph ita; Kaikki it-extract; T-PAS zip locale (1165 verbi)
+- Metodi: SQLite `lmp_sources.sqlite`; enrich_snapshot → VALIDATED_SOURCE + provenance
+- Software: lmp_build_index.py; lmp_enrich.py; VocabProfilesPanel contatori fonti
+- Decisione: integrare dump scaricabili subito; FBK form / CompL-it / LexIt = gap documentati
+- Test: test_lmp_enrich_g2 3 PASS (+ fase3)
+- Limiti: LexIt no dump; CompL-it 404; T-PAS archivio LICENSE_UNKNOWN etichettato; UD non ancora
+
+## Voce 046-FONTI-OLTRE-MORPH — Cosa può riempire gli UNKNOWN
+- Problema: Morph-it non sa sintassi/semantica/valenza; si può prendere altrove?
+- Data: 2026-12-12 (studio online + LMP_SOURCES + ledger TPAS/S01)
+- Fonti rete: UniMorph schema; morph-it-ud (GitHub); UD IT feats; T-PAS (tpas.unipv.it / FBK);
+  LexIt (lexit.fileli.unipi.it, solo web); MultiWordNet CC BY 3.0 (OMW); ItalWordNet RDF ODC-BY
+  + IWN-OMW CC BY-SA 4.0; CompL-it CC BY-NC-SA; Wiktextract/Wikizionario; wordfreq già soft
+- EVIDENZA: sì, esistono risorse professionali per quasi ogni porta dura; LIMITE = licenza + export
+- Mappa utile:
+  - morfologia fine / allineamento UD → UniMorph + morph-it-ud (oltre Morph grezzo)
+  - slot/valenza verbi → T-PAS (oro linguistico) ma NC o LICENSE_UNKNOWN finché non acquisito FBK BY
+  - slot distribuzionali → LexIt (affidabile scientificamente; niente dump pipeline chiaro)
+  - sensi/relazioni → MultiWordNet / ItalWordNet RDF / IWN-OMW (candidati prodotto se licenza OK)
+  - definizioni/forme → Wikizionario (CC BY-SA; qualità variabile)
+  - preferenze corpus → UD (spesso NC-SA) / LexIt; non inventare
+- Alternative: (A) inventare UNKNOWN — vietato; (B) T-PAS subito in produttivo — bloccato licenza;
+  (C) prima strato CC-compatibile (WordNet IT + Wikizionario + UniMorph), T-PAS in lab — proposta
+- Decisione: **STOP autore** su quale pacchetto acquisire per G2 (vedi chat)
+- Implementazione: nessuna in questa voce (solo ricerca)
+- Limiti: LexIt non è dump; CompL-it/T-PAS NC non in libro commerciale senza autorizzazione
+
+## Voce 048-ORDER-MODSLOTS-EXHAUST — Porte dure order + modifier_slots ADJ
+- Problema: dopo wiring, restano UNKNOWN `syntax.order_constraints` e `syntax.modifier_slots` su ADJ (es. blu)
+- Data: 2026-12-12
+- Ambito ricerca: academic + GitHub + CLARIN/ILC + HuggingFace + Zenodo + ACL + UD licenses
+- Gia' esausti (premesse task): Flex It, Morph-it-UD, UD ISDT aux+noun frames, T-PAS Sketch, Morph-it tags, Vallex-style, UD ISDT
+- EVIDENZA chiave: LexIt (Lenci et al. LREC 2012 / L12-1356) ha profili SCF anche per **aggettivi**, con slot `pred` e posizione testa nominale pre/post rispetto all'ADJ — scientificamente adatto a **entrambe** le porte; accesso solo **web interface**, zero dump bulk (paper: "freely available through a web interface"; endpoint storico/attuale senza export scaricabile)
+- Near-miss GF RGL `prefA` in `LexiconIta.gf` (LGPL/BSD): lemma→anteposto per ~10 lemmi campione RGL; **non** blu; non lessico di copertura
+- Near-miss UD free-license (MarkIT CC BY 4.0; PUD/TWITTIRO/Valico BY-SA): si possono contare amod ante/post, ma **non** e' un lessico lemma→vincoli; estrazione fai-da-te = proxy; blu quasi assente (MarkIT n=1)
+- FAIL CombiNet (amsacta 6506): CC BY-NC 4.0 + MWE validate, non order/slots ADJ
+- FAIL DICI-A (dici-a.it / dictionary.dici-a.it): collocazioni L2, solo sito, nessun dump
+- FAIL CompL-it (GitHub klab-ilc-cnr): morph+sense OntoLex; README dichiara assenza layer sintattico; NC
+- FAIL BLiMP-IT (HF NeTSlab, CC BY-SA 4.0): minimal pairs, nessun fenomeno adjective order
+- FAIL Wiktionary/Kaikki: nessuna categoria `Italian prenominal adjectives`; blu senza note di posizione strutturate
+- FAIL ItalianFrameNet Tonelli (dhfbk): frasi gold FrameNet, non indice lemma→ordine
+- FAIL deriving-italian-adjectives: cluster semantici, non posizione
+- FAIL PAROLE-SIMPLE-CLIPS: sintassi teoricamente pertinente; accesso/licenza non dump libero pipeline
+- FAIL T-PAS: solo verbi
+- Verdetto: **EXHAUSTED** — nessuna nuova fonte FREE + lemma-indicizzata + scaricabile a qualita' VALIDATED_SOURCE per le due porte
+- Decisione: non inventare regole; tenere UNKNOWN / note `sources_exhausted_*`; LexIt resta gap documentato (contatto autori / autorizzazione export)
+
+## Voce 061-LIBRARY-CURATED — Wipe Bilara + corpus ispirativo
+- Problema: Libreria piena di frammenti Bilara inutili per Alias; serve tono vita/rapporti/psiche/esistenze
+- Data: 2026-12-12
+- Fonti: Tagore Taglialatela 1918 (ITALIAN_LIBRARY); Castellani Tao capitoli OCR; Leonardo Wikisource Aforismi PD; Oracolo author_owned
+- Metodo: clear phrases/aliases/tokens (vocab intatto); extract+screen curated; catalogo senza Bilara/fixture; vista nasconde non-AMMESSA_MECCANICA
+- Decisione autore: (1) svuota tutto (2) tutti i pilastri (3) togli Bilara (4) mostra principalmente ammesse; aforismi/psicologia si
+- GAP: Gibran IT PD non acquisito — non inventare traduzione; tono coperto da oracolo_riflessioni
+- Implementazione: `library_curation.py`, `studio/data/sources/curated/`, `catalog.json`, screening np/bilara, `list_phrases_view`, `LibraryPage.qml`
+- Test: `test_library_curation_fase7` 5 PASS; progetto 877 frasi tutte AMMESSA_MECCANICA; Bilara=0
+- Limite: Spezza/Mix da rifare (token azzerati); molte frasi ancora nascoste da blacklist rastrello (corretto)
+
+## Voce 062-LIBRARY-SEAL-STUDY — Ingest, vista, alias, avverbi
+- Problema: frasi spezzate/OCR in Libreria; vista non sigillata; ADV/lock insufficienti per 100x300; alias non auto-scrivibili dall'autore
+- Data: 2026-12-12
+- EVIDENZA locale: 877 frasi (Tagore313+Laozi393+Leonardo131+Oracolo40). NON scaricate migliaia di frasi psicologiche. OCR in sorgente ITALIAN_LIBRARY gia' rotto (`ri spose`, `1' albero`, `so spiro`). 64 coppie spezzate rilevate. Hide: 679 blacklist + 0 screen. Lock famiglia B VERB=3, A VERB=11, ADV unique=44.
+- Fonti rete: CLiC-it 2024 sentence splitting IT romanzi XIX (spaCy Sentencizer, Stanza, UDPipe, sentencesplit); Tint FBK tok/sent; Morph-it ADV; CompL-it ADV 3222 ma CC BY-NC-SA; NooJ paraphrase SVC IT; TextHumaniser rule-based offline (EN-centric); Wikisource Pepoli Sampieri sentenze; Leopardi Zibaldone PD ma POLICY REJECTED Pensieri di Leopardi
+- Alternative ingest: (A) regex OCR+merge incompleti — veloce, sufficiente Tagore OCR; (B) spaCy Sentencizer IT — standard, debole su aforismi senza punto; (C) Stanza neural — migliore letterario, piu' pesante PC
+- Alternative alias (no LLM runtime): (A) preparazione offline esterna poi import JSONL; (B) NooJ trasformazionale IT; (C) template/sinonimi WordNet IT — qualita' bassa per Oracolo
+- Alternative ADV/densita': (A) corpus piu' ricco di ADV negli alias; (B) allargare forme che passano morph lock famiglie; (C) CompL-it ADV — bloccato NC commerciale
+- Decisione: STOP autore (alias tech + corpora ammessi); raccomandazione sotto in chat
+- Limiti: 100x300 richiede ordini di grandezza piu' forme lock-pass, non solo 44 ADV
+
+## Voce 063-CORPUS-SEAL-B000 — Tubo acquisizione + Alias A
+- Problema: OCR/spezzate in Libreria; bisogno di acquisizione scalabile senza scaricare la cosa sbagliata; alias offline
+- Data: 2026-12-12
+- Fonti metodo: Open LLM Eng. curation pipeline (zone immutabili); HF Data Cards/provenance; CLiC-it 2024 sentence split; pd3f/Polifonia post-OCR; EDITORIAL_POLICY REJECTED list
+- Decisione autore: (1) Alias A offline (2) batch fonti controllate (3) certificare ogni fase
+- Implementazione: corpus_registry/ocr/units/pipeline/certify + alias_offline; B000 Tagore sealed; screening ocr_artifact
+- Test: test_corpus_seal_b000 5 PASS; audit ocr_defect_n=0 split_pair_n=0; library 792 AMMESSA_MECCANICA
+- Limiti: volume enorme ancora da batch successivi; 100x300 non sbloccato da B000 solo
+- AGENTS: no LLM runtime; fail-closed hash pin; Leopardi/Florio non acquisiti
+
+## Voce 064-CORPUS-ADAPTERS — Lista 100 + ingest multi-formato
+- Problema: fonti diverse (XML/EPUB/TXT/JSONL); spezzatura professionale; non scaricare REJECTED
+- Data: 2026-12-12
+- Fonti: CLiC-it/IJCoL sentence split IT XIX; PySBD IT; Wikiquote dump + heyseth/wikiquote-parser (MIT, ispirazione); Liber Liber EPUB; Open LLM curation zones; EDITORIAL_POLICY
+- Triage: SOURCE_TRIAGE_LISTA100.md (Epitteto/Leopardi/proverbi/motivazionali/scrape portali = REJECT o CONSULT)
+- Implementazione: corpus_adapters/* + corpus_ingest + corpus_units v2 genre profiles
+- Test: test_corpus_adapters 6 PASS; ingest Tagore B001 adapter jsonl_rows kept 306 CERTIFIED
+- Decisione: Alias dopo; ora Libreria dogana multi-formato; Wikiquote pin READY ma batch_eligible=false finche' download+hash
+- Limiti: niente copia massiva siti 26-40; diritti Wikimedia CC-BY-SA da gestire in alias/export libro
+
+## Voce 065-UNITIZE-SPLIT-STACK — Follow-up studio split IT
+- Problema: quale SBD per prosa riflessiva senza rompere aforismi
+- Data: 2026-12-12
+- Fonte primaria: Redaelli & Sprugnoli IJCoL 12-1/2026 (DOI 10.17454/ijcol121.03): SentenceSplitter IT F1 0.94 Manzoni; spaCy Sentencizer 0.61; Stanza default 0.69; LLM fuori runtime
+- Decisione: default Tracegen = router genere + merge; split solo prosa_riflessiva; catena SentenceSplitter -> PySBD -> regex (lazy, dep opzionali)
+- Implementazione: corpus_units.split_long_prose aggiornato
+- Limiti: SentenceSplitter/PySBD non installati di default (desktop leggero); Pinocchio F1 bassa per SentenceSplitter nel paper = non usarlo alla cieca su tutti i generi
+
+## Voce 066-TRIAGE-LISTA100 — Follow-up subagente triage
+- Problema: classificare 100 fonti autore vs policy
+- Data: 2026-12-12
+- Esito: ALLOW_NOW = Laozi/Tagore/Leonardo(+Oracolo); ALLOW_WITH_PIN = Wikiquote/LL/WS/Aurelio/Seneca/Montaigne/Emerson; REJECT_POLICY = Epitteto 58, Leopardi 59-61, motivazionali, proverbi 81-89; CONSULT_ONLY portali 26-40; REJECT_RIGHTS community/blog psy
+- Doc: SOURCE_TRIAGE_LISTA100.md aggiornato Top8
+- Prossimo: GO autore su Wikiquote dump pinmato (batch_eligible oggi false)
+
+## Voce 067-LIBRARY-LOCK-QA — Dogana residui + lock a livelli
+- Problema: residui OCR/garbage tra frasi “buone”; rastrello opaco (es. *son* vs *fiore*); serve salvataggio manuale a cascata
+- Data: 2026-12-12
+- EVIDENZA (cause certe):
+  - `son` **non** e' in blacklist → «I rami son radici nell'aria» resta visibile (corretto)
+  - frase fiore nascosta per `sei`,`fiore`,`cuor` (non per `son`)
+  - token solo-punteggiatura (`'`) in blacklist non devono colpire → filtro alpha in `text_hits`
+  - `esu beranza` / `mu sica` / `ri cordanza` sfuggivano a `still_broken` → esteso `corpus_ocr`
+- Fonti metodo: ELRC data validation (auto+sample umano); post-OCR split-word (CEUR OCR newspapers); Taxonomy of Weeds
+- Implementazione: `library_lock.py` (passport = Lock Libreria); `library_qa_scan.py` + GUI; Alias lock non sospeso da rastrello + eligible Mix
+- Test: `test_library_lock_qa` **8 PASS** + regressione cascade OK
+- Empirico live: scansione 792 frasi → **8 residui** (tutti gia' nascosti; 0 visibili)
+- Decisione: lock a due livelli come chiesto dall'autore; niente LLM runtime
+
+## Voce 068 — PREP.2 sanificazione empirica (111 calib)
+- Problema: sanificazione pre-Libreria; confronto B0 corpus_ocr vs ftfy/Morph/RapidFuzz/pySBD; OCR-D come metodo CER/WER
+- Data: 2026-12-12
+- Fonti: OCR-D eval CER/WER; two-step OCR post-correction (detector→corrector, LaTeCH-CLfL 2020); contratto sanificazione v2; SANIFY_CALIBRAZIONE.jsonl (111)
+- Software/dati: ftfy 6.3.1; Morph-it 048 (404710 forme); vendor spike rapidfuzz 3.14.7, pysbd 0.3.4, symspellpy; script studio/spikes/sanify_prep2/run_spike_calib.py
+- Proprieta: offline; Windows; vendor isolato (non runtime Tracegen)
+- Vantaggi: B2 exact_ref 63/85 (74%), repairable 48/69 (70%), CER 0.0044, false_abstain_repair 0
+- Limiti: SPLIT_WORD 6/24 (astensione se entrambi i frammenti in Morph-it); digit ambigui; Lingua/fastText/LT/Tesseract NOT_TESTED; nessun hold-out
+- Decisione: sanify pre-Libreria a regole+Morph; RapidFuzz non obbligatorio su questo set; nessun GO live
+- Implementazione: solo spike isolato + specifica; Libreria/B000/blacklist/Lock intatti
+- Test: python studio/spikes/sanify_prep2/run_spike_calib.py → out/spike_calib_report.json
+- Risultati: report + Piani/.../prep2/SPIKE_SANIFY_EMPIRICO.md
+
+## Voce 069 — Alias style risorse + pilastri
+- Problema: preparazione Alias 80/20 e canale PILASTRO_ORIGINALE / ORIGINAL_READY
+- Data: 2026-12-12
+- Fonti: IMPaCTS (IT simplification corpus); READ-IT (ACL); metafore letterarie IT (PLOS One 2014); contratto v2
+- Decisione: specifica Evergreen/PILASTRO_ORIGINALE_E_ORIGINAL_READY_SPEC.md; nessun Alias runtime; 80% riflessioni / 20% consigli sul libro riempito
+- Limiti: risorse stilistiche esterne non sono gold Alias; licenze da verificare prima di batch
+
+## Voce 070 — Matrice tool sanify (ricerca) vs spike empirico 068
+- Problema: allineare classificazione CORE/OPZIONALE/NO_RUNTIME del subagente ricerca OCR con misure sui 111 casi
+- Data: 2026-12-12
+- Fonti: report subagente ricerca PREP.2; spike 068; OCR-D metodo CER; contratto v2
+- Decisione (consolidata):
+  - CORE empirico: ftfy + Morph-it + regole corpus_ocr estese (B2); RapidFuzz utile per QA/dedup, non per riparazione OCR su questo set (B3=B2)
+  - OPZIONALE: SymSpellPy / pySBD (solo prosa) / Lingua / LT / Tesseract — solo spike, mai AUTO_SAFE di default
+  - NO_RUNTIME produttivo: fastText, OCR-D stack, LT come default portable
+- Evidenza: B2 exact_ref 63/85; false_abstain_repair 0; RapidFuzz OCR-repair delta 0
+- Limite: licenze SymSpell dizionario IT e LT JVM da misurare prima di eventuale GO; calib sintetica
+
+## Voce 071 — Rastrello vs QA vs Revisione (triangolazione codice)
+- Problema: evitare rastrello²; progettare Revisione funzionale
+- Data: 2026-12-12
+- Fonti: rastrello_run/cascade/morph; phrase_screening; library_qa_scan; library_lock; contratto v2 §4; report subagente B
+- Evidenza: QA non scrive BL; Lock solo black_hide; screen_hide indipendente; residual ≠ setaccio forme
+- Decisione: supersedere QA con misura→approva→applica; doc Evergreen/RICALIBRAZIONE_RASTRELLO_REVISIONE_PREP2.md v0.2
+- Implementazione: nessuna in PREP.2
+
+## Voce 073 — Canali ORIGINAL_READY + baseline Alias + IMPaCTS/READ-IT
+- Problema: specifica pilastri e confronto Alias esterno; chiarire acronimi
+- Data: 2026-12-12
+- Fonti: contratto v2; subagente C; IMPaCTS (IT simplification corpus LREC); READ-IT (ACL W11-2308); identity_pool IDENTITY_UNREVIEWED
+- Decisione: spec v0.2; IMPaCTS=semplificazione parallelizzata IT (non metaphor gold); READ-IT=leggibilita'; MUSST da ancorare; 4 baseline esterne senza fine-tuning
+- Implementazione: nessuna GUI/Alias runtime
+
+## Voce 075 — Hang avvio Editorial Studio (Morph a boot nascosto)
+- Problema: finestra Non risponde all'avvio nonostante cache blacklist
+- Data: 2026-12-13
+- Fonti: VocabularyPage/VocabProfilesPanel/VocabRastrelloPanel/VocabDoorsPanel; vocab_pool.pool_counts; rastrello_cascade.cascade_counters; StackLayout boot
+- Evidenza empirica: vocab_stats/listVocabFiltered ~1.5-2s su UI thread; VocabProfilesPanel.onCompleted → listVocabFiltered anche con tab Schede nascosta; listRastrelloFilters → cascade_counters → VS.stats()
+- Metodi: profilo tempi GUI; instrument bridge_ops; StackLayout.isCurrentItem insufficiente (reparenting)
+- Decisione: lazy load su visible/bridge.station; cascade_counters usa solo peek_pool_counts; pool_counts senza sorted(165k); warm thread vocab_stats
+- Implementazione: patch QML + vocab_pool + rastrello_cascade + main.py
+- Test: first_pulse subito dopo list_phrases (~0.2s Libreria); 20 timer 50ms ~1.2s; no vocab_page a boot se station=1

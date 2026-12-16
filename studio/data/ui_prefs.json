@@ -1,0 +1,42 @@
+{
+  "station": 6,
+  "library": {
+    "search": "",
+    "selected_id": "ph_7510dd9dd37c",
+    "source_filter": "",
+    "show_hidden": false,
+    "visibility_mode": "active",
+    "only_qa": false,
+    "main_tab": 1
+  },
+  "alias": {
+    "search": "",
+    "selected_id": "ph_7510dd9dd37c",
+    "show_hidden": false
+  },
+  "split": {
+    "only_approved": false,
+    "experimental": false,
+    "role": "Tutti",
+    "query": ""
+  },
+  "vocab": {
+    "search": "",
+    "role": "",
+    "selected_form": "abbacchiare",
+    "offset": 0,
+    "panel_open": false,
+    "bl_filter": "allowed",
+    "kind": "italian_word",
+    "list_tab": "all"
+  },
+  "mix": {},
+  "quality": {
+    "filter_family": "ALL",
+    "filter_status": "ALL"
+  },
+  "book": {
+    "spread": 0,
+    "zoom": 1.0
+  }
+}

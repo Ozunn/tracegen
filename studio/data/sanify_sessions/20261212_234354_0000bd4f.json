@@ -1,0 +1,35 @@
+{
+  "session_id": "20261212_234354_0000bd4f",
+  "label": "rev3_test",
+  "created": "2026-12-12T23:43:54",
+  "status": "MEASURED",
+  "rows": [
+    {
+      "ok": true,
+      "unit_id": "t1",
+      "raw": "Una pe7sona sapiente ascolta.",
+      "raw_sha256": "46edc0ad5cf85a61d2761c9278bc2d8f662a42ebd332f03c55ec53443d6baf2d",
+      "proposed_text": "Una persona sapiente ascolta.",
+      "auto_safe_text": "Una pe7sona sapiente ascolta.",
+      "action": "PROPOSE_REPAIR",
+      "confidence": "medium",
+      "reasons": [
+        "digit_in_word"
+      ],
+      "edits": [
+        {
+          "kind": "digit_in_word",
+          "from": "pe7sona",
+          "to": "persona",
+          "confidence": "propose"
+        }
+      ],
+      "pipeline": "sanify_service_v1",
+      "source": "",
+      "decision": null,
+      "applied_text": null,
+      "stale": false
+    }
+  ],
+  "ok": true
+}

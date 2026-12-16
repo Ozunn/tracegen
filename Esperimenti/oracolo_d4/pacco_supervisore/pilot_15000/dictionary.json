@@ -1,0 +1,538 @@
+{
+  "schema": "TRACEGEN_D4_DIRECT_V1",
+  "rows": [
+    {
+      "id": 1,
+      "bank": 1,
+      "text": "La libertà si coltiva così:",
+      "type": "RIFLESSIONE"
+    },
+    {
+      "id": 2,
+      "bank": 1,
+      "text": "La maturità è anche questo:",
+      "type": "RIFLESSIONE"
+    },
+    {
+      "id": 3,
+      "bank": 1,
+      "text": "Anche questo è coraggio:",
+      "type": "RIFLESSIONE"
+    },
+    {
+      "id": 4,
+      "bank": 1,
+      "text": "La saggezza ha gesti discreti:",
+      "type": "RIFLESSIONE"
+    },
+    {
+      "id": 5,
+      "bank": 1,
+      "text": "Il cambiamento ha molte vie:",
+      "type": "RIFLESSIONE"
+    },
+    {
+      "id": 6,
+      "bank": 1,
+      "text": "La cura comincia anche così:",
+      "type": "RIFLESSIONE"
+    },
+    {
+      "id": 7,
+      "bank": 1,
+      "text": "La lucidità si allena:",
+      "type": "RIFLESSIONE"
+    },
+    {
+      "id": 8,
+      "bank": 1,
+      "text": "L’equilibrio ha radici quotidiane:",
+      "type": "RIFLESSIONE"
+    },
+    {
+      "id": 9,
+      "bank": 1,
+      "text": "La gentilezza ha molte forme:",
+      "type": "RIFLESSIONE"
+    },
+    {
+      "id": 10,
+      "bank": 1,
+      "text": "La forza non sempre fa rumore:",
+      "type": "RIFLESSIONE"
+    },
+    {
+      "id": 11,
+      "bank": 1,
+      "text": "L’autonomia si costruisce anche così:",
+      "type": "RIFLESSIONE"
+    },
+    {
+      "id": 12,
+      "bank": 1,
+      "text": "La crescita non ha un’unica strada:",
+      "type": "RIFLESSIONE"
+    },
+    {
+      "id": 13,
+      "bank": 1,
+      "text": "La presenza ha piccoli rituali:",
+      "type": "RIFLESSIONE"
+    },
+    {
+      "id": 14,
+      "bank": 1,
+      "text": "L’esperienza si trasforma anche così:",
+      "type": "RIFLESSIONE"
+    },
+    {
+      "id": 15,
+      "bank": 1,
+      "text": "La comprensione passa anche da qui:",
+      "type": "RIFLESSIONE"
+    },
+    {
+      "id": 16,
+      "bank": 1,
+      "text": "La dignità ha gesti silenziosi:",
+      "type": "RIFLESSIONE"
+    },
+    {
+      "id": 17,
+      "bank": 1,
+      "text": "Prova a",
+      "type": "CONSIGLIO"
+    },
+    {
+      "id": 18,
+      "bank": 1,
+      "text": "Puoi scegliere di",
+      "type": "CONSIGLIO"
+    },
+    {
+      "id": 19,
+      "bank": 1,
+      "text": "Concediti di",
+      "type": "CONSIGLIO"
+    },
+    {
+      "id": 20,
+      "bank": 1,
+      "text": "Prenditi il tempo per",
+      "type": "CONSIGLIO"
+    },
+    {
+      "id": 21,
+      "bank": 2,
+      "text": "riconoscere una paura",
+      "type": null
+    },
+    {
+      "id": 22,
+      "bank": 2,
+      "text": "rivedere una certezza",
+      "type": null
+    },
+    {
+      "id": 23,
+      "bank": 2,
+      "text": "ascoltare un’opinione diversa",
+      "type": null
+    },
+    {
+      "id": 24,
+      "bank": 2,
+      "text": "accettare un limite",
+      "type": null
+    },
+    {
+      "id": 25,
+      "bank": 2,
+      "text": "ammettere un errore",
+      "type": null
+    },
+    {
+      "id": 26,
+      "bank": 2,
+      "text": "esaminare una scelta",
+      "type": null
+    },
+    {
+      "id": 27,
+      "bank": 2,
+      "text": "custodire un ricordo",
+      "type": null
+    },
+    {
+      "id": 28,
+      "bank": 2,
+      "text": "valorizzare un piccolo progresso",
+      "type": null
+    },
+    {
+      "id": 29,
+      "bank": 2,
+      "text": "riconoscere un bisogno",
+      "type": null
+    },
+    {
+      "id": 30,
+      "bank": 2,
+      "text": "considerare un’alternativa",
+      "type": null
+    },
+    {
+      "id": 31,
+      "bank": 2,
+      "text": "rispettare una differenza",
+      "type": null
+    },
+    {
+      "id": 32,
+      "bank": 2,
+      "text": "accogliere una domanda",
+      "type": null
+    },
+    {
+      "id": 33,
+      "bank": 2,
+      "text": "osservare le proprie abitudini",
+      "type": null
+    },
+    {
+      "id": 34,
+      "bank": 2,
+      "text": "comprendere un disaccordo",
+      "type": null
+    },
+    {
+      "id": 35,
+      "bank": 2,
+      "text": "riconoscere un cambiamento",
+      "type": null
+    },
+    {
+      "id": 36,
+      "bank": 2,
+      "text": "dare spazio alla curiosità",
+      "type": null
+    },
+    {
+      "id": 37,
+      "bank": 2,
+      "text": "riscoprire un interesse",
+      "type": null
+    },
+    {
+      "id": 38,
+      "bank": 2,
+      "text": "apprezzare una pausa",
+      "type": null
+    },
+    {
+      "id": 39,
+      "bank": 2,
+      "text": "riconoscere la propria fragilità",
+      "type": null
+    },
+    {
+      "id": 40,
+      "bank": 2,
+      "text": "rileggere un’esperienza",
+      "type": null
+    },
+    {
+      "id": 41,
+      "bank": 2,
+      "text": "cercare un confronto",
+      "type": null
+    },
+    {
+      "id": 42,
+      "bank": 2,
+      "text": "esprimere un’incertezza",
+      "type": null
+    },
+    {
+      "id": 43,
+      "bank": 2,
+      "text": "immaginare una possibilità",
+      "type": null
+    },
+    {
+      "id": 44,
+      "bank": 2,
+      "text": "riconoscere una risorsa",
+      "type": null
+    },
+    {
+      "id": 45,
+      "bank": 2,
+      "text": "distinguere desideri e necessità",
+      "type": null
+    },
+    {
+      "id": 46,
+      "bank": 3,
+      "text": "senza pretendere risposte immediate.",
+      "type": null
+    },
+    {
+      "id": 47,
+      "bank": 3,
+      "text": "senza cercare una certezza assoluta.",
+      "type": null
+    },
+    {
+      "id": 48,
+      "bank": 3,
+      "text": "senza trasformare il dubbio in colpa.",
+      "type": null
+    },
+    {
+      "id": 49,
+      "bank": 3,
+      "text": "senza confondere la fretta con l’urgenza.",
+      "type": null
+    },
+    {
+      "id": 50,
+      "bank": 3,
+      "text": "senza rincorrere l’approvazione altrui.",
+      "type": null
+    },
+    {
+      "id": 51,
+      "bank": 3,
+      "text": "senza negare ciò che è stato.",
+      "type": null
+    },
+    {
+      "id": 52,
+      "bank": 3,
+      "text": "senza perdere rispetto per sé e per gli altri.",
+      "type": null
+    },
+    {
+      "id": 53,
+      "bank": 3,
+      "text": "senza esigere la perfezione.",
+      "type": null
+    },
+    {
+      "id": 54,
+      "bank": 3,
+      "text": "senza forzare il ritmo delle cose.",
+      "type": null
+    },
+    {
+      "id": 55,
+      "bank": 3,
+      "text": "senza sminuire il cammino percorso.",
+      "type": null
+    },
+    {
+      "id": 56,
+      "bank": 3,
+      "text": "senza scambiare il disagio per un fallimento.",
+      "type": null
+    },
+    {
+      "id": 57,
+      "bank": 3,
+      "text": "senza imporre conclusioni agli altri.",
+      "type": null
+    },
+    {
+      "id": 58,
+      "bank": 3,
+      "text": "senza dimenticare la complessità delle cose.",
+      "type": null
+    },
+    {
+      "id": 59,
+      "bank": 3,
+      "text": "senza misurare tutto in risultati.",
+      "type": null
+    },
+    {
+      "id": 60,
+      "bank": 3,
+      "text": "senza rinunciare alla possibilità di cambiare.",
+      "type": null
+    },
+    {
+      "id": 61,
+      "bank": 3,
+      "text": "anche quando il futuro appare incerto.",
+      "type": null
+    },
+    {
+      "id": 62,
+      "bank": 3,
+      "text": "anche quando le risposte tardano.",
+      "type": null
+    },
+    {
+      "id": 63,
+      "bank": 3,
+      "text": "anche quando il passato pesa sul presente.",
+      "type": null
+    },
+    {
+      "id": 64,
+      "bank": 3,
+      "text": "anche quando le aspettative cambiano.",
+      "type": null
+    },
+    {
+      "id": 65,
+      "bank": 3,
+      "text": "anche quando il percorso sembra lento.",
+      "type": null
+    },
+    {
+      "id": 66,
+      "bank": 3,
+      "text": "anche quando prevale la stanchezza.",
+      "type": null
+    },
+    {
+      "id": 67,
+      "bank": 3,
+      "text": "anche quando manca un consenso unanime.",
+      "type": null
+    },
+    {
+      "id": 68,
+      "bank": 3,
+      "text": "anche quando le emozioni sono contrastanti.",
+      "type": null
+    },
+    {
+      "id": 69,
+      "bank": 3,
+      "text": "anche quando la strada non è evidente.",
+      "type": null
+    },
+    {
+      "id": 70,
+      "bank": 3,
+      "text": "anche quando il risultato resta incerto.",
+      "type": null
+    },
+    {
+      "id": 71,
+      "bank": 3,
+      "text": "anche quando il silenzio sembra più semplice.",
+      "type": null
+    },
+    {
+      "id": 72,
+      "bank": 3,
+      "text": "con il rispetto dovuto alle proprie possibilità.",
+      "type": null
+    },
+    {
+      "id": 73,
+      "bank": 3,
+      "text": "con la delicatezza riservata alle cose fragili.",
+      "type": null
+    },
+    {
+      "id": 74,
+      "bank": 3,
+      "text": "con attenzione alle conseguenze delle proprie azioni.",
+      "type": null
+    },
+    {
+      "id": 75,
+      "bank": 3,
+      "text": "con la disponibilità a imparare ancora.",
+      "type": null
+    }
+  ],
+  "choices": [
+    [
+      15,
+      12,
+      14,
+      6,
+      13,
+      7,
+      8,
+      19,
+      1,
+      9,
+      5,
+      16,
+      18,
+      17,
+      4,
+      2,
+      20,
+      11,
+      10,
+      3
+    ],
+    [
+      44,
+      27,
+      23,
+      43,
+      30,
+      26,
+      39,
+      21,
+      45,
+      33,
+      35,
+      40,
+      42,
+      22,
+      34,
+      28,
+      25,
+      38,
+      31,
+      41,
+      37,
+      29,
+      36,
+      24,
+      32
+    ],
+    [
+      53,
+      57,
+      67,
+      75,
+      72,
+      49,
+      58,
+      56,
+      46,
+      69,
+      73,
+      55,
+      50,
+      59,
+      64,
+      74,
+      71,
+      47,
+      54,
+      65,
+      51,
+      68,
+      61,
+      66,
+      62,
+      63,
+      70,
+      52,
+      60,
+      48
+    ]
+  ]
+}

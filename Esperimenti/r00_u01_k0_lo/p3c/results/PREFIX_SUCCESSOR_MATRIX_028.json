@@ -1,0 +1,5027 @@
+{
+  "transitions": [
+    {
+      "prefix": [],
+      "prefix_key": "<EPS>",
+      "successors": [
+        "accetto",
+        "accolgo",
+        "accompagnio",
+        "aiutare",
+        "ancora",
+        "apro",
+        "ascolto",
+        "calmo",
+        "cambiare",
+        "cerco",
+        "chiedo",
+        "chiudo",
+        "con",
+        "coraggio",
+        "costruisco",
+        "cura",
+        "devo",
+        "fragile",
+        "guardo",
+        "imparo",
+        "la",
+        "lascio",
+        "lento",
+        "mi",
+        "nomino",
+        "non",
+        "noto",
+        "nulla",
+        "nutro",
+        "offro",
+        "oggi",
+        "ora",
+        "osare",
+        "pace",
+        "paura",
+        "per",
+        "poi",
+        "porta",
+        "posso",
+        "presenza",
+        "procedo",
+        "proteggo",
+        "qui",
+        "resto",
+        "ricordo",
+        "scelgo",
+        "scelta",
+        "seguo",
+        "senso",
+        "sento",
+        "tengo",
+        "torno",
+        "trovo",
+        "vedo",
+        "vera",
+        "verso",
+        "voglio"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 473,
+      "min_to_close": 3,
+      "max_to_close": 4,
+      "alternatives_n": 57
+    },
+    {
+      "prefix": [
+        "accetto"
+      ],
+      "prefix_key": "accetto",
+      "successors": [
+        "ancora",
+        "chi",
+        "cura",
+        "e",
+        "la",
+        "lento",
+        "limite",
+        "ora",
+        "pace",
+        "paura",
+        "qui",
+        "senso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 34,
+      "min_to_close": 2,
+      "max_to_close": 3,
+      "alternatives_n": 12
+    },
+    {
+      "prefix": [
+        "accolgo"
+      ],
+      "prefix_key": "accolgo",
+      "successors": [
+        "fragilita"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "accompagnio"
+      ],
+      "prefix_key": "accompagnio",
+      "successors": [
+        "il"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "aiutare"
+      ],
+      "prefix_key": "aiutare",
+      "successors": [
+        "con"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "ancora"
+      ],
+      "prefix_key": "ancora",
+      "successors": [
+        "posso",
+        "verso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 3,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "apro"
+      ],
+      "prefix_key": "apro",
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 14,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 7
+    },
+    {
+      "prefix": [
+        "ascolto"
+      ],
+      "prefix_key": "ascolto",
+      "successors": [
+        "ancora",
+        "con",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 15,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 8
+    },
+    {
+      "prefix": [
+        "calmo"
+      ],
+      "prefix_key": "calmo",
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 14,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 7
+    },
+    {
+      "prefix": [
+        "cambiare"
+      ],
+      "prefix_key": "cambiare",
+      "successors": [
+        "con"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "cerco"
+      ],
+      "prefix_key": "cerco",
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 14,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 7
+    },
+    {
+      "prefix": [
+        "chiedo"
+      ],
+      "prefix_key": "chiedo",
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 14,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 7
+    },
+    {
+      "prefix": [
+        "chiudo"
+      ],
+      "prefix_key": "chiudo",
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 14,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 7
+    },
+    {
+      "prefix": [
+        "con"
+      ],
+      "prefix_key": "con",
+      "successors": [
+        "cura",
+        "pace"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "coraggio"
+      ],
+      "prefix_key": "coraggio",
+      "successors": [
+        "e"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "costruisco"
+      ],
+      "prefix_key": "costruisco",
+      "successors": [
+        "fiducia"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "cura"
+      ],
+      "prefix_key": "cura",
+      "successors": [
+        "porta",
+        "verso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 3,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "devo"
+      ],
+      "prefix_key": "devo",
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 14,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 7
+    },
+    {
+      "prefix": [
+        "fragile"
+      ],
+      "prefix_key": "fragile",
+      "successors": [
+        "e"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "guardo"
+      ],
+      "prefix_key": "guardo",
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 14,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 7
+    },
+    {
+      "prefix": [
+        "imparo"
+      ],
+      "prefix_key": "imparo",
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 14,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 7
+    },
+    {
+      "prefix": [
+        "la"
+      ],
+      "prefix_key": "la",
+      "successors": [
+        "vera"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "lascio"
+      ],
+      "prefix_key": "lascio",
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "passare",
+        "qui",
+        "senso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 16,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 8
+    },
+    {
+      "prefix": [
+        "lento"
+      ],
+      "prefix_key": "lento",
+      "successors": [
+        "scelgo",
+        "verso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 3,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "mi"
+      ],
+      "prefix_key": "mi",
+      "successors": [
+        "fido"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "nomino"
+      ],
+      "prefix_key": "nomino",
+      "successors": [
+        "la"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "non"
+      ],
+      "prefix_key": "non",
+      "successors": [
+        "so"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "noto"
+      ],
+      "prefix_key": "noto",
+      "successors": [
+        "e"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "nulla"
+      ],
+      "prefix_key": "nulla",
+      "successors": [
+        "resta"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "nutro"
+      ],
+      "prefix_key": "nutro",
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 14,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 7
+    },
+    {
+      "prefix": [
+        "offro"
+      ],
+      "prefix_key": "offro",
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 14,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 7
+    },
+    {
+      "prefix": [
+        "oggi"
+      ],
+      "prefix_key": "oggi",
+      "successors": [
+        "e"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "ora"
+      ],
+      "prefix_key": "ora",
+      "successors": [
+        "posso",
+        "verso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 3,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "osare"
+      ],
+      "prefix_key": "osare",
+      "successors": [
+        "ancora",
+        "chiedere",
+        "cura",
+        "essere",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 16,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 9
+    },
+    {
+      "prefix": [
+        "pace"
+      ],
+      "prefix_key": "pace",
+      "successors": [
+        "porta",
+        "verso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 3,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "paura"
+      ],
+      "prefix_key": "paura",
+      "successors": [
+        "non"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "per"
+      ],
+      "prefix_key": "per",
+      "successors": [
+        "cura",
+        "senso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "poi"
+      ],
+      "prefix_key": "poi",
+      "successors": [
+        "posso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "porta"
+      ],
+      "prefix_key": "porta",
+      "successors": [
+        "ancora"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "posso"
+      ],
+      "prefix_key": "posso",
+      "successors": [
+        "ancora",
+        "cura",
+        "dire",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 21,
+      "min_to_close": 2,
+      "max_to_close": 3,
+      "alternatives_n": 8
+    },
+    {
+      "prefix": [
+        "presenza"
+      ],
+      "prefix_key": "presenza",
+      "successors": [
+        "e"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "procedo"
+      ],
+      "prefix_key": "procedo",
+      "successors": [
+        "nell"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "proteggo"
+      ],
+      "prefix_key": "proteggo",
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 14,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 7
+    },
+    {
+      "prefix": [
+        "qui"
+      ],
+      "prefix_key": "qui",
+      "successors": [
+        "scelgo",
+        "verso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 3,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "resto"
+      ],
+      "prefix_key": "resto",
+      "successors": [
+        "ancora",
+        "chi",
+        "cura",
+        "e",
+        "fragile",
+        "in",
+        "lento",
+        "nel",
+        "ora",
+        "pace",
+        "presente",
+        "quando",
+        "qui",
+        "senso",
+        "vicino"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 37,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 15
+    },
+    {
+      "prefix": [
+        "ricordo"
+      ],
+      "prefix_key": "ricordo",
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso",
+        "senza"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 15,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 8
+    },
+    {
+      "prefix": [
+        "scelgo"
+      ],
+      "prefix_key": "scelgo",
+      "successors": [
+        "ancora",
+        "cura",
+        "di",
+        "fiducia",
+        "lento",
+        "ora",
+        "pace",
+        "parole",
+        "questo",
+        "qui",
+        "senso",
+        "senza"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 26,
+      "min_to_close": 2,
+      "max_to_close": 3,
+      "alternatives_n": 12
+    },
+    {
+      "prefix": [
+        "scelta"
+      ],
+      "prefix_key": "scelta",
+      "successors": [
+        "ancora",
+        "ora"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "seguo"
+      ],
+      "prefix_key": "seguo",
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 14,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 7
+    },
+    {
+      "prefix": [
+        "senso"
+      ],
+      "prefix_key": "senso",
+      "successors": [
+        "porta",
+        "verso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 3,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "sento"
+      ],
+      "prefix_key": "sento",
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 14,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 7
+    },
+    {
+      "prefix": [
+        "tengo"
+      ],
+      "prefix_key": "tengo",
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "memoria",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 15,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 8
+    },
+    {
+      "prefix": [
+        "torno"
+      ],
+      "prefix_key": "torno",
+      "successors": [
+        "al"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "trovo"
+      ],
+      "prefix_key": "trovo",
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 14,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 7
+    },
+    {
+      "prefix": [
+        "vedo"
+      ],
+      "prefix_key": "vedo",
+      "successors": [
+        "ancora",
+        "chiaro",
+        "cura",
+        "lento",
+        "oltre",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 16,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 9
+    },
+    {
+      "prefix": [
+        "vera"
+      ],
+      "prefix_key": "vera",
+      "successors": [
+        "scelta"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "verso"
+      ],
+      "prefix_key": "verso",
+      "successors": [
+        "la"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 2,
+      "max_to_close": 2,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "voglio"
+      ],
+      "prefix_key": "voglio",
+      "successors": [
+        "ancora",
+        "cura",
+        "lento",
+        "ora",
+        "pace",
+        "qui",
+        "senso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 15,
+      "min_to_close": 2,
+      "max_to_close": 3,
+      "alternatives_n": 7
+    },
+    {
+      "prefix": [
+        "accetto",
+        "ancora"
+      ],
+      "prefix_key": "accetto ancora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "accetto",
+        "chi"
+      ],
+      "prefix_key": "accetto chi",
+      "successors": [
+        "sono"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "accetto",
+        "cura"
+      ],
+      "prefix_key": "accetto cura",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "accetto",
+        "e"
+      ],
+      "prefix_key": "accetto e",
+      "successors": [
+        "continuo"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "accetto",
+        "la"
+      ],
+      "prefix_key": "accetto la",
+      "successors": [
+        "attenzione",
+        "attesa",
+        "ciclo",
+        "confine",
+        "coraggio",
+        "direzione",
+        "domanda",
+        "ferita",
+        "fiducia",
+        "misura",
+        "quiete",
+        "storia",
+        "tenerezza",
+        "traccia",
+        "tremore"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 15,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 15
+    },
+    {
+      "prefix": [
+        "accetto",
+        "lento"
+      ],
+      "prefix_key": "accetto lento",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "accetto",
+        "limite"
+      ],
+      "prefix_key": "accetto limite",
+      "successors": [
+        "mio"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "accetto",
+        "ora"
+      ],
+      "prefix_key": "accetto ora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "accetto",
+        "pace"
+      ],
+      "prefix_key": "accetto pace",
+      "successors": [
+        "aiutare",
+        "cambiare",
+        "poi"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 3,
+      "min_to_close": 1,
+      "max_to_close": 2,
+      "alternatives_n": 3
+    },
+    {
+      "prefix": [
+        "accetto",
+        "paura"
+      ],
+      "prefix_key": "accetto paura",
+      "successors": [
+        "ora"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "accetto",
+        "qui"
+      ],
+      "prefix_key": "accetto qui",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "accetto",
+        "senso"
+      ],
+      "prefix_key": "accetto senso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "accolgo",
+        "fragilita"
+      ],
+      "prefix_key": "accolgo fragilita",
+      "successors": [
+        "mia"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "accompagnio",
+        "il"
+      ],
+      "prefix_key": "accompagnio il",
+      "successors": [
+        "cambiamento"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "aiutare",
+        "con"
+      ],
+      "prefix_key": "aiutare con",
+      "successors": [
+        "cura",
+        "pace"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "ancora",
+        "posso"
+      ],
+      "prefix_key": "ancora posso",
+      "successors": [
+        "aiutare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "ancora",
+        "verso"
+      ],
+      "prefix_key": "ancora verso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "apro",
+        "ancora"
+      ],
+      "prefix_key": "apro ancora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "apro",
+        "cura"
+      ],
+      "prefix_key": "apro cura",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "apro",
+        "lento"
+      ],
+      "prefix_key": "apro lento",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "apro",
+        "ora"
+      ],
+      "prefix_key": "apro ora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "apro",
+        "pace"
+      ],
+      "prefix_key": "apro pace",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "apro",
+        "qui"
+      ],
+      "prefix_key": "apro qui",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "apro",
+        "senso"
+      ],
+      "prefix_key": "apro senso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "ascolto",
+        "ancora"
+      ],
+      "prefix_key": "ascolto ancora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "ascolto",
+        "con"
+      ],
+      "prefix_key": "ascolto con",
+      "successors": [
+        "cura"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "ascolto",
+        "cura"
+      ],
+      "prefix_key": "ascolto cura",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "ascolto",
+        "lento"
+      ],
+      "prefix_key": "ascolto lento",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "ascolto",
+        "ora"
+      ],
+      "prefix_key": "ascolto ora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "ascolto",
+        "pace"
+      ],
+      "prefix_key": "ascolto pace",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "ascolto",
+        "qui"
+      ],
+      "prefix_key": "ascolto qui",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "ascolto",
+        "senso"
+      ],
+      "prefix_key": "ascolto senso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "calmo",
+        "ancora"
+      ],
+      "prefix_key": "calmo ancora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "calmo",
+        "cura"
+      ],
+      "prefix_key": "calmo cura",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "calmo",
+        "lento"
+      ],
+      "prefix_key": "calmo lento",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "calmo",
+        "ora"
+      ],
+      "prefix_key": "calmo ora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "calmo",
+        "pace"
+      ],
+      "prefix_key": "calmo pace",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "calmo",
+        "qui"
+      ],
+      "prefix_key": "calmo qui",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "calmo",
+        "senso"
+      ],
+      "prefix_key": "calmo senso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "cambiare",
+        "con"
+      ],
+      "prefix_key": "cambiare con",
+      "successors": [
+        "cura",
+        "senso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "cerco",
+        "ancora"
+      ],
+      "prefix_key": "cerco ancora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "cerco",
+        "cura"
+      ],
+      "prefix_key": "cerco cura",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "cerco",
+        "lento"
+      ],
+      "prefix_key": "cerco lento",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "cerco",
+        "ora"
+      ],
+      "prefix_key": "cerco ora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "cerco",
+        "pace"
+      ],
+      "prefix_key": "cerco pace",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "cerco",
+        "qui"
+      ],
+      "prefix_key": "cerco qui",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "cerco",
+        "senso"
+      ],
+      "prefix_key": "cerco senso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "chiedo",
+        "ancora"
+      ],
+      "prefix_key": "chiedo ancora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "chiedo",
+        "cura"
+      ],
+      "prefix_key": "chiedo cura",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "chiedo",
+        "lento"
+      ],
+      "prefix_key": "chiedo lento",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "chiedo",
+        "ora"
+      ],
+      "prefix_key": "chiedo ora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "chiedo",
+        "pace"
+      ],
+      "prefix_key": "chiedo pace",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "chiedo",
+        "qui"
+      ],
+      "prefix_key": "chiedo qui",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "chiedo",
+        "senso"
+      ],
+      "prefix_key": "chiedo senso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "chiudo",
+        "ancora"
+      ],
+      "prefix_key": "chiudo ancora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "chiudo",
+        "cura"
+      ],
+      "prefix_key": "chiudo cura",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "chiudo",
+        "lento"
+      ],
+      "prefix_key": "chiudo lento",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "chiudo",
+        "ora"
+      ],
+      "prefix_key": "chiudo ora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "chiudo",
+        "pace"
+      ],
+      "prefix_key": "chiudo pace",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "chiudo",
+        "qui"
+      ],
+      "prefix_key": "chiudo qui",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "chiudo",
+        "senso"
+      ],
+      "prefix_key": "chiudo senso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "con",
+        "cura"
+      ],
+      "prefix_key": "con cura",
+      "successors": [
+        "aiutare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "con",
+        "pace"
+      ],
+      "prefix_key": "con pace",
+      "successors": [
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "coraggio",
+        "e"
+      ],
+      "prefix_key": "coraggio e",
+      "successors": [
+        "restare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "costruisco",
+        "fiducia"
+      ],
+      "prefix_key": "costruisco fiducia",
+      "successors": [
+        "lenta"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "cura",
+        "porta"
+      ],
+      "prefix_key": "cura porta",
+      "successors": [
+        "pace"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "cura",
+        "verso"
+      ],
+      "prefix_key": "cura verso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "devo",
+        "ancora"
+      ],
+      "prefix_key": "devo ancora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "devo",
+        "cura"
+      ],
+      "prefix_key": "devo cura",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "devo",
+        "lento"
+      ],
+      "prefix_key": "devo lento",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "devo",
+        "ora"
+      ],
+      "prefix_key": "devo ora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "devo",
+        "pace"
+      ],
+      "prefix_key": "devo pace",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "devo",
+        "qui"
+      ],
+      "prefix_key": "devo qui",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "devo",
+        "senso"
+      ],
+      "prefix_key": "devo senso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "fragile",
+        "e"
+      ],
+      "prefix_key": "fragile e",
+      "successors": [
+        "umano"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "guardo",
+        "ancora"
+      ],
+      "prefix_key": "guardo ancora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "guardo",
+        "cura"
+      ],
+      "prefix_key": "guardo cura",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "guardo",
+        "lento"
+      ],
+      "prefix_key": "guardo lento",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "guardo",
+        "ora"
+      ],
+      "prefix_key": "guardo ora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "guardo",
+        "pace"
+      ],
+      "prefix_key": "guardo pace",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "guardo",
+        "qui"
+      ],
+      "prefix_key": "guardo qui",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "guardo",
+        "senso"
+      ],
+      "prefix_key": "guardo senso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "imparo",
+        "ancora"
+      ],
+      "prefix_key": "imparo ancora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "imparo",
+        "cura"
+      ],
+      "prefix_key": "imparo cura",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "imparo",
+        "lento"
+      ],
+      "prefix_key": "imparo lento",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "imparo",
+        "ora"
+      ],
+      "prefix_key": "imparo ora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "imparo",
+        "pace"
+      ],
+      "prefix_key": "imparo pace",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "imparo",
+        "qui"
+      ],
+      "prefix_key": "imparo qui",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "imparo",
+        "senso"
+      ],
+      "prefix_key": "imparo senso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "la",
+        "vera"
+      ],
+      "prefix_key": "la vera",
+      "successors": [
+        "cura"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "lascio",
+        "ancora"
+      ],
+      "prefix_key": "lascio ancora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "lascio",
+        "cura"
+      ],
+      "prefix_key": "lascio cura",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "lascio",
+        "lento"
+      ],
+      "prefix_key": "lascio lento",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "lascio",
+        "ora"
+      ],
+      "prefix_key": "lascio ora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "lascio",
+        "pace"
+      ],
+      "prefix_key": "lascio pace",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "lascio",
+        "passare"
+      ],
+      "prefix_key": "lascio passare",
+      "successors": [
+        "peso",
+        "tutto"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "lascio",
+        "qui"
+      ],
+      "prefix_key": "lascio qui",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "lascio",
+        "senso"
+      ],
+      "prefix_key": "lascio senso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "lento",
+        "scelgo"
+      ],
+      "prefix_key": "lento scelgo",
+      "successors": [
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "lento",
+        "verso"
+      ],
+      "prefix_key": "lento verso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "mi",
+        "fido"
+      ],
+      "prefix_key": "mi fido",
+      "successors": [
+        "passo"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "nomino",
+        "la"
+      ],
+      "prefix_key": "nomino la",
+      "successors": [
+        "paura"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "non",
+        "so"
+      ],
+      "prefix_key": "non so",
+      "successors": [
+        "tutto"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "noto",
+        "e"
+      ],
+      "prefix_key": "noto e",
+      "successors": [
+        "scelgo"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "nulla",
+        "resta"
+      ],
+      "prefix_key": "nulla resta",
+      "successors": [
+        "fermo"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "nutro",
+        "ancora"
+      ],
+      "prefix_key": "nutro ancora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "nutro",
+        "cura"
+      ],
+      "prefix_key": "nutro cura",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "nutro",
+        "lento"
+      ],
+      "prefix_key": "nutro lento",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "nutro",
+        "ora"
+      ],
+      "prefix_key": "nutro ora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "nutro",
+        "pace"
+      ],
+      "prefix_key": "nutro pace",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "nutro",
+        "qui"
+      ],
+      "prefix_key": "nutro qui",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "nutro",
+        "senso"
+      ],
+      "prefix_key": "nutro senso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "offro",
+        "ancora"
+      ],
+      "prefix_key": "offro ancora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "offro",
+        "cura"
+      ],
+      "prefix_key": "offro cura",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "offro",
+        "lento"
+      ],
+      "prefix_key": "offro lento",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "offro",
+        "ora"
+      ],
+      "prefix_key": "offro ora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "offro",
+        "pace"
+      ],
+      "prefix_key": "offro pace",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "offro",
+        "qui"
+      ],
+      "prefix_key": "offro qui",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "offro",
+        "senso"
+      ],
+      "prefix_key": "offro senso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "oggi",
+        "e"
+      ],
+      "prefix_key": "oggi e",
+      "successors": [
+        "sufficiente"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "ora",
+        "posso"
+      ],
+      "prefix_key": "ora posso",
+      "successors": [
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "ora",
+        "verso"
+      ],
+      "prefix_key": "ora verso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "osare",
+        "ancora"
+      ],
+      "prefix_key": "osare ancora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "osare",
+        "chiedere"
+      ],
+      "prefix_key": "osare chiedere",
+      "successors": [
+        "aiuto"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "osare",
+        "cura"
+      ],
+      "prefix_key": "osare cura",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "osare",
+        "essere"
+      ],
+      "prefix_key": "osare essere",
+      "successors": [
+        "libero"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "osare",
+        "lento"
+      ],
+      "prefix_key": "osare lento",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "osare",
+        "ora"
+      ],
+      "prefix_key": "osare ora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "osare",
+        "pace"
+      ],
+      "prefix_key": "osare pace",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "osare",
+        "qui"
+      ],
+      "prefix_key": "osare qui",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "osare",
+        "senso"
+      ],
+      "prefix_key": "osare senso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "pace",
+        "porta"
+      ],
+      "prefix_key": "pace porta",
+      "successors": [
+        "senso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "pace",
+        "verso"
+      ],
+      "prefix_key": "pace verso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "paura",
+        "non"
+      ],
+      "prefix_key": "paura non",
+      "successors": [
+        "comanda"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "per",
+        "cura"
+      ],
+      "prefix_key": "per cura",
+      "successors": [
+        "aiutare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "per",
+        "senso"
+      ],
+      "prefix_key": "per senso",
+      "successors": [
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "poi",
+        "posso"
+      ],
+      "prefix_key": "poi posso",
+      "successors": [
+        "aiutare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "porta",
+        "ancora"
+      ],
+      "prefix_key": "porta ancora",
+      "successors": [
+        "aiutare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "posso",
+        "ancora"
+      ],
+      "prefix_key": "posso ancora",
+      "successors": [
+        "aiutare",
+        "ascoltare",
+        "cambiare",
+        "crescere",
+        "perdonare",
+        "poi",
+        "restare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 8,
+      "min_to_close": 1,
+      "max_to_close": 2,
+      "alternatives_n": 7
+    },
+    {
+      "prefix": [
+        "posso",
+        "cura"
+      ],
+      "prefix_key": "posso cura",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "posso",
+        "dire"
+      ],
+      "prefix_key": "posso dire",
+      "successors": [
+        "no"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "posso",
+        "lento"
+      ],
+      "prefix_key": "posso lento",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "posso",
+        "ora"
+      ],
+      "prefix_key": "posso ora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "posso",
+        "pace"
+      ],
+      "prefix_key": "posso pace",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "posso",
+        "qui"
+      ],
+      "prefix_key": "posso qui",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "posso",
+        "senso"
+      ],
+      "prefix_key": "posso senso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "presenza",
+        "e"
+      ],
+      "prefix_key": "presenza e",
+      "successors": [
+        "cura"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "procedo",
+        "nell"
+      ],
+      "prefix_key": "procedo nell",
+      "successors": [
+        "incertezza"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "proteggo",
+        "ancora"
+      ],
+      "prefix_key": "proteggo ancora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "proteggo",
+        "cura"
+      ],
+      "prefix_key": "proteggo cura",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "proteggo",
+        "lento"
+      ],
+      "prefix_key": "proteggo lento",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "proteggo",
+        "ora"
+      ],
+      "prefix_key": "proteggo ora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "proteggo",
+        "pace"
+      ],
+      "prefix_key": "proteggo pace",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "proteggo",
+        "qui"
+      ],
+      "prefix_key": "proteggo qui",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "proteggo",
+        "senso"
+      ],
+      "prefix_key": "proteggo senso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "qui",
+        "scelgo"
+      ],
+      "prefix_key": "qui scelgo",
+      "successors": [
+        "aiutare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "qui",
+        "verso"
+      ],
+      "prefix_key": "qui verso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "resto",
+        "ancora"
+      ],
+      "prefix_key": "resto ancora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "resto",
+        "chi"
+      ],
+      "prefix_key": "resto chi",
+      "successors": [
+        "sono"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "resto",
+        "cura"
+      ],
+      "prefix_key": "resto cura",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "resto",
+        "e"
+      ],
+      "prefix_key": "resto e",
+      "successors": [
+        "cambio"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "resto",
+        "fragile"
+      ],
+      "prefix_key": "resto fragile",
+      "successors": [
+        "vero"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "resto",
+        "in"
+      ],
+      "prefix_key": "resto in",
+      "successors": [
+        "attenzione",
+        "attesa",
+        "ciclo",
+        "confine",
+        "coraggio",
+        "direzione",
+        "domanda",
+        "ferita",
+        "fiducia",
+        "misura",
+        "quiete",
+        "storia",
+        "tenerezza",
+        "traccia",
+        "tremore"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 15,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 15
+    },
+    {
+      "prefix": [
+        "resto",
+        "lento"
+      ],
+      "prefix_key": "resto lento",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "resto",
+        "nel"
+      ],
+      "prefix_key": "resto nel",
+      "successors": [
+        "presente"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "resto",
+        "ora"
+      ],
+      "prefix_key": "resto ora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "resto",
+        "pace"
+      ],
+      "prefix_key": "resto pace",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "resto",
+        "presente"
+      ],
+      "prefix_key": "resto presente",
+      "successors": [
+        "qui"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "resto",
+        "quando"
+      ],
+      "prefix_key": "resto quando",
+      "successors": [
+        "trema"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "resto",
+        "qui"
+      ],
+      "prefix_key": "resto qui",
+      "successors": [
+        "aiutare",
+        "cambiare",
+        "ora"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 3,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 3
+    },
+    {
+      "prefix": [
+        "resto",
+        "senso"
+      ],
+      "prefix_key": "resto senso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "resto",
+        "vicino"
+      ],
+      "prefix_key": "resto vicino",
+      "successors": [
+        "senza"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "ricordo",
+        "ancora"
+      ],
+      "prefix_key": "ricordo ancora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "ricordo",
+        "cura"
+      ],
+      "prefix_key": "ricordo cura",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "ricordo",
+        "lento"
+      ],
+      "prefix_key": "ricordo lento",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "ricordo",
+        "ora"
+      ],
+      "prefix_key": "ricordo ora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "ricordo",
+        "pace"
+      ],
+      "prefix_key": "ricordo pace",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "ricordo",
+        "qui"
+      ],
+      "prefix_key": "ricordo qui",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "ricordo",
+        "senso"
+      ],
+      "prefix_key": "ricordo senso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "ricordo",
+        "senza"
+      ],
+      "prefix_key": "ricordo senza",
+      "successors": [
+        "condanna"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "scelgo",
+        "ancora"
+      ],
+      "prefix_key": "scelgo ancora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "scelgo",
+        "cura"
+      ],
+      "prefix_key": "scelgo cura",
+      "successors": [
+        "aiutare",
+        "cambiare",
+        "ora"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 3,
+      "min_to_close": 1,
+      "max_to_close": 2,
+      "alternatives_n": 3
+    },
+    {
+      "prefix": [
+        "scelgo",
+        "di"
+      ],
+      "prefix_key": "scelgo di",
+      "successors": [
+        "aiutare",
+        "ascoltare",
+        "cambiare",
+        "crescere",
+        "perdonare",
+        "restare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 6,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 6
+    },
+    {
+      "prefix": [
+        "scelgo",
+        "fiducia"
+      ],
+      "prefix_key": "scelgo fiducia",
+      "successors": [
+        "oggi"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "scelgo",
+        "lento"
+      ],
+      "prefix_key": "scelgo lento",
+      "successors": [
+        "aiutare",
+        "cambiare",
+        "ora"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 3,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 3
+    },
+    {
+      "prefix": [
+        "scelgo",
+        "ora"
+      ],
+      "prefix_key": "scelgo ora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "scelgo",
+        "pace"
+      ],
+      "prefix_key": "scelgo pace",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "scelgo",
+        "parole"
+      ],
+      "prefix_key": "scelgo parole",
+      "successors": [
+        "vere"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "scelgo",
+        "questo"
+      ],
+      "prefix_key": "scelgo questo",
+      "successors": [
+        "tempo"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "scelgo",
+        "qui"
+      ],
+      "prefix_key": "scelgo qui",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "scelgo",
+        "senso"
+      ],
+      "prefix_key": "scelgo senso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "scelgo",
+        "senza"
+      ],
+      "prefix_key": "scelgo senza",
+      "successors": [
+        "garanzia"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "scelta",
+        "ancora"
+      ],
+      "prefix_key": "scelta ancora",
+      "successors": [
+        "aiutare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "scelta",
+        "ora"
+      ],
+      "prefix_key": "scelta ora",
+      "successors": [
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "seguo",
+        "ancora"
+      ],
+      "prefix_key": "seguo ancora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "seguo",
+        "cura"
+      ],
+      "prefix_key": "seguo cura",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "seguo",
+        "lento"
+      ],
+      "prefix_key": "seguo lento",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "seguo",
+        "ora"
+      ],
+      "prefix_key": "seguo ora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "seguo",
+        "pace"
+      ],
+      "prefix_key": "seguo pace",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "seguo",
+        "qui"
+      ],
+      "prefix_key": "seguo qui",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "seguo",
+        "senso"
+      ],
+      "prefix_key": "seguo senso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "senso",
+        "porta"
+      ],
+      "prefix_key": "senso porta",
+      "successors": [
+        "cura"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "senso",
+        "verso"
+      ],
+      "prefix_key": "senso verso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "sento",
+        "ancora"
+      ],
+      "prefix_key": "sento ancora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "sento",
+        "cura"
+      ],
+      "prefix_key": "sento cura",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "sento",
+        "lento"
+      ],
+      "prefix_key": "sento lento",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "sento",
+        "ora"
+      ],
+      "prefix_key": "sento ora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "sento",
+        "pace"
+      ],
+      "prefix_key": "sento pace",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "sento",
+        "qui"
+      ],
+      "prefix_key": "sento qui",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "sento",
+        "senso"
+      ],
+      "prefix_key": "sento senso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "tengo",
+        "ancora"
+      ],
+      "prefix_key": "tengo ancora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "tengo",
+        "cura"
+      ],
+      "prefix_key": "tengo cura",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "tengo",
+        "lento"
+      ],
+      "prefix_key": "tengo lento",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "tengo",
+        "memoria"
+      ],
+      "prefix_key": "tengo memoria",
+      "successors": [
+        "viva"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "tengo",
+        "ora"
+      ],
+      "prefix_key": "tengo ora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "tengo",
+        "pace"
+      ],
+      "prefix_key": "tengo pace",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "tengo",
+        "qui"
+      ],
+      "prefix_key": "tengo qui",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "tengo",
+        "senso"
+      ],
+      "prefix_key": "tengo senso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "torno",
+        "al"
+      ],
+      "prefix_key": "torno al",
+      "successors": [
+        "respiro"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "trovo",
+        "ancora"
+      ],
+      "prefix_key": "trovo ancora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "trovo",
+        "cura"
+      ],
+      "prefix_key": "trovo cura",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "trovo",
+        "lento"
+      ],
+      "prefix_key": "trovo lento",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "trovo",
+        "ora"
+      ],
+      "prefix_key": "trovo ora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "trovo",
+        "pace"
+      ],
+      "prefix_key": "trovo pace",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "trovo",
+        "qui"
+      ],
+      "prefix_key": "trovo qui",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "trovo",
+        "senso"
+      ],
+      "prefix_key": "trovo senso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "vedo",
+        "ancora"
+      ],
+      "prefix_key": "vedo ancora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "vedo",
+        "chiaro"
+      ],
+      "prefix_key": "vedo chiaro",
+      "successors": [
+        "adesso"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "vedo",
+        "cura"
+      ],
+      "prefix_key": "vedo cura",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "vedo",
+        "lento"
+      ],
+      "prefix_key": "vedo lento",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "vedo",
+        "oltre"
+      ],
+      "prefix_key": "vedo oltre",
+      "successors": [
+        "ruolo"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "vedo",
+        "ora"
+      ],
+      "prefix_key": "vedo ora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "vedo",
+        "pace"
+      ],
+      "prefix_key": "vedo pace",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "vedo",
+        "qui"
+      ],
+      "prefix_key": "vedo qui",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "vedo",
+        "senso"
+      ],
+      "prefix_key": "vedo senso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "vera",
+        "scelta"
+      ],
+      "prefix_key": "vera scelta",
+      "successors": [
+        "ora"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "verso",
+        "la"
+      ],
+      "prefix_key": "verso la",
+      "successors": [
+        "cura"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "voglio",
+        "ancora"
+      ],
+      "prefix_key": "voglio ancora",
+      "successors": [
+        "aiutare",
+        "cambiare",
+        "poi"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 3,
+      "min_to_close": 1,
+      "max_to_close": 2,
+      "alternatives_n": 3
+    },
+    {
+      "prefix": [
+        "voglio",
+        "cura"
+      ],
+      "prefix_key": "voglio cura",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "voglio",
+        "lento"
+      ],
+      "prefix_key": "voglio lento",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "voglio",
+        "ora"
+      ],
+      "prefix_key": "voglio ora",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "voglio",
+        "pace"
+      ],
+      "prefix_key": "voglio pace",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "voglio",
+        "qui"
+      ],
+      "prefix_key": "voglio qui",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "voglio",
+        "senso"
+      ],
+      "prefix_key": "voglio senso",
+      "successors": [
+        "aiutare",
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 2,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 2
+    },
+    {
+      "prefix": [
+        "accetto",
+        "pace",
+        "poi"
+      ],
+      "prefix_key": "accetto pace poi",
+      "successors": [
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "posso",
+        "ancora",
+        "cambiare"
+      ],
+      "prefix_key": "posso ancora cambiare",
+      "successors": [
+        "ora"
+      ],
+      "closed": true,
+      "reachable_formulations_n": 1,
+      "min_to_close": 0,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "posso",
+        "ancora",
+        "poi"
+      ],
+      "prefix_key": "posso ancora poi",
+      "successors": [
+        "aiutare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "scelgo",
+        "cura",
+        "ora"
+      ],
+      "prefix_key": "scelgo cura ora",
+      "successors": [
+        "aiutare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    },
+    {
+      "prefix": [
+        "voglio",
+        "ancora",
+        "poi"
+      ],
+      "prefix_key": "voglio ancora poi",
+      "successors": [
+        "cambiare"
+      ],
+      "closed": false,
+      "reachable_formulations_n": 1,
+      "min_to_close": 1,
+      "max_to_close": 1,
+      "alternatives_n": 1
+    }
+  ],
+  "L_n": 473,
+  "parity_ok": true
+}

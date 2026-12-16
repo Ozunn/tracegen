@@ -1,0 +1,89 @@
+{
+  "catalog_n": 88,
+  "forms_n": 319,
+  "before": {
+    "ok": false,
+    "failures_n": 572
+  },
+  "tests": [
+    {
+      "test": 1,
+      "name": "remove_singleton",
+      "verdict": "UNKNOWN",
+      "before_ok": false,
+      "after_ok": false,
+      "word": "a"
+    },
+    {
+      "test": 2,
+      "name": "add_unprofiled_word",
+      "verdict": "PASS",
+      "after_ok": false
+    },
+    {
+      "test": 3,
+      "name": "alter_reading",
+      "verdict": "UNKNOWN",
+      "reason": "no_bound_reading_snapshot_on_active_catalog"
+    },
+    {
+      "test": 4,
+      "name": "alter_frame",
+      "verdict": "UNKNOWN",
+      "reason": "no_bound_frame_snapshot_on_active_catalog"
+    },
+    {
+      "test": 5,
+      "name": "alter_sense",
+      "verdict": "PASS",
+      "got": {
+        "allow": true,
+        "status": "ALLOW_CONTEXT_RESTRICTED",
+        "entry": "bl_paura_context"
+      },
+      "note": "policy sense gate osservabile; non prova frame completo"
+    },
+    {
+      "test": 6,
+      "name": "insert_banned",
+      "verdict": "PASS",
+      "got": "REJECT_HARD_EXCLUDE"
+    },
+    {
+      "test": 7,
+      "name": "delete_sentence",
+      "verdict": "PASS",
+      "before_failures": 572,
+      "after_failures": 572
+    },
+    {
+      "test": 8,
+      "name": "duplicate_page",
+      "verdict": "PASS"
+    },
+    {
+      "test": 9,
+      "name": "alter_transition",
+      "verdict": "PASS",
+      "after_failures": 636
+    },
+    {
+      "test": 10,
+      "name": "density_gt_D_infeasible",
+      "verdict": "PASS",
+      "got": "INFEASIBLE",
+      "config_error": "density 10000 > vocabulary D=319"
+    },
+    {
+      "test": 11,
+      "name": "composition_review_not_fake_pass",
+      "verdict": "PASS",
+      "got": "UNKNOWN"
+    }
+  ],
+  "PASS": 8,
+  "FAIL": 0,
+  "UNKNOWN": 3,
+  "NOT_RUN": 0,
+  "NOT_IMPLEMENTED": 0
+}

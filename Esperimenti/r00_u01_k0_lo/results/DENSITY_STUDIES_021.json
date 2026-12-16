@@ -1,0 +1,72 @@
+{
+  "abstract": {
+    "100x10": {
+      "n_pages": 100,
+      "objects_per_page": 10,
+      "total_occurrences": 1000,
+      "horizon": 4,
+      "paths_upper_bound_P1": 2000000,
+      "invariant": "se ogni pagina ha firma di famiglia periodica ABCD, la prova locale resta indipendente da n_pages",
+      "not_italian_words": true
+    },
+    "100x20": {
+      "n_pages": 100,
+      "objects_per_page": 20,
+      "total_occurrences": 2000,
+      "horizon": 4,
+      "paths_upper_bound_P1": 32000000,
+      "invariant": "se ogni pagina ha firma di famiglia periodica ABCD, la prova locale resta indipendente da n_pages",
+      "not_italian_words": true
+    },
+    "200x10": {
+      "n_pages": 200,
+      "objects_per_page": 10,
+      "total_occurrences": 2000,
+      "horizon": 4,
+      "paths_upper_bound_P1": 4000000,
+      "invariant": "se ogni pagina ha firma di famiglia periodica ABCD, la prova locale resta indipendente da n_pages",
+      "not_italian_words": true
+    },
+    "200x20": {
+      "n_pages": 200,
+      "objects_per_page": 20,
+      "total_occurrences": 4000,
+      "horizon": 4,
+      "paths_upper_bound_P1": 64000000,
+      "invariant": "se ogni pagina ha firma di famiglia periodica ABCD, la prova locale resta indipendente da n_pages",
+      "not_italian_words": true
+    }
+  },
+  "linguistic_019": {
+    "documented_forms": [
+      "ancora",
+      "ascolta",
+      "cambia",
+      "dentro",
+      "oggi",
+      "ora",
+      "osserva",
+      "piano",
+      "qui",
+      "respira"
+    ],
+    "occ_per_period": 10,
+    "pages_per_period": 4,
+    "density_occ_per_page": 2.5,
+    "mixed_categories_inside_page": false,
+    "note": "pagine monofamiglia; non soddisfano ancora il requisito estetico 'apparentemente miste'",
+    "gap_to_editorial_guess_20_50": {
+      "current": 2.5,
+      "target_band": [
+        20,
+        50
+      ],
+      "factor": "circa 8.0x - 20.0x forme/documentazione aggiuntiva o ripetizioni controllate"
+    }
+  },
+  "mixed_pages_research": {
+    "status": "OPEN",
+    "risk": "mescolare famiglie in pagina puo rompere invariante P1 o creare BAD locali P3",
+    "requirement_final": "pagine apparentemente miste"
+  }
+}

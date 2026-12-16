@@ -1,0 +1,205 @@
+{
+  "PASS": 8,
+  "FAIL": 0,
+  "tests": [
+    {
+      "test": "A_linguistic_property_changes_constructions",
+      "verdict": "PASS",
+      "before_patterns": [
+        "DET? + N + V?"
+      ],
+      "after_patterns": [
+        "DET? + N + V?",
+        "IMP + ADV/N"
+      ],
+      "before_n": 1,
+      "after_n": 2
+    },
+    {
+      "test": "B_new_reading_new_interactions",
+      "verdict": "PASS",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "test": "C_remove_candidate_changes_constraints",
+      "verdict": "PASS",
+      "removed": "il",
+      "before_D": 319,
+      "after_D": 251
+    },
+    {
+      "test": "D_add_formulation_changes_directions",
+      "verdict": "PASS",
+      "before_succ": [
+        "gamma"
+      ],
+      "after_succ": [
+        "delta",
+        "gamma"
+      ]
+    },
+    {
+      "test": "E_params_change_solver_search",
+      "verdict": "PASS",
+      "demo": {
+        "demo_P2_d3": {
+          "status": "OPTIMAL",
+          "pages": [
+            [
+              "b",
+              "c",
+              "d"
+            ],
+            [
+              "a",
+              "b",
+              "d"
+            ]
+          ]
+        },
+        "demo_P3_d3": {
+          "status": "OPTIMAL",
+          "pages": [
+            [
+              "b",
+              "c",
+              "d"
+            ],
+            [
+              "a",
+              "b",
+              "c"
+            ],
+            [
+              "a",
+              "c",
+              "d"
+            ]
+          ]
+        },
+        "different_search": true,
+        "hardcoded_solution": false,
+        "params_r1": {
+          "P": 2,
+          "d": 3,
+          "r": 2,
+          "K": 1,
+          "all_start": true
+        },
+        "params_r2": {
+          "P": 3,
+          "d": 3,
+          "r": 3,
+          "K": 1,
+          "all_start": true
+        }
+      }
+    },
+    {
+      "test": "F_incompatible_rejected",
+      "verdict": "PASS",
+      "status": "INFEASIBLE",
+      "reason": "all_start_core_empty"
+    },
+    {
+      "test": "G_no_hardcoded_solution",
+      "verdict": "PASS"
+    },
+    {
+      "test": "H_diagnosis_finds_causes",
+      "verdict": "PASS",
+      "non_starts_n": 286,
+      "hist_tail": {
+        "sentences": 88,
+        "words": 319,
+        "starts": 33,
+        "blocked_n": 286,
+        "blocked": [
+          "a",
+          "adulto",
+          "agli",
+          "ai",
+          "aiuto",
+          "al",
+          "altri",
+          "altrui",
+          "amare",
+          "anche",
+          "andare",
+          "andarsene",
+          "applauso",
+          "apre",
+          "arriva",
+          "assenza",
+          "attraverso",
+          "avanti",
+          "aver",
+          "basta",
+          "bisogno",
+          "buio",
+          "buttare",
+          "cadute",
+          "cambiamento",
+          "cambiare",
+          "camminare",
+          "cancellare",
+          "carico",
+          "casa",
+          "certezza",
+          "certezze",
+          "che",
+          "chi",
+          "chiarezza",
+          "chiede",
+          "chiedere",
+          "chiedono",
+          "ci",
+          "ciò",
+          "colpa",
+          "coltivare",
+          "comfort",
+          "comunque",
+          "con",
+          "concedo",
+          "confini",
+          "conflitto",
+          "confondere",
+          "consapevolezza",
+          "consuma",
+          "contiene",
+          "continuo",
+          "conviene",
+          "coraggio",
+          "corpo",
+          "corti",
+          "cosa",
+          "cose",
+          "costa",
+          "costruire",
+          "cresce",
+          "cura",
+          "custodisce",
+          "debiti",
+          "decidere",
+          "definitivo",
+          "della",
+          "desiderio",
+          "di",
+          "difficili",
+          "direzione",
+          "diventa",
+          "dolcezza",
+          "dolore",
+          "domande",
+          "dopo",
+          "dove",
+          "dover",
+          "dubbio"
+        ]
+      }
+    }
+  ],
+  "LOCK": false,
+  "NOTE": "prove prima/dopo; nessuna soluzione hardcoded"
+}

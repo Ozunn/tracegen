@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "cancel_payload": {
+    "cancelled": true,
+    "committed": false,
+    "current_unchanged": true,
+    "kind": "gate",
+    "reason": "cancel_before_gate",
+    "status": "CANCELLED"
+  },
+  "mixed_ok": true,
+  "mixed_pages": 24,
+  "families": [
+    "S02_ADV_VFUT_ADJ_N",
+    "S0_SUPERVISOR_V2S_ADJFP"
+  ],
+  "current_unchanged": true,
+  "note": "annullamento effettivo JobWorker + libro misto; non solo callable"
+}

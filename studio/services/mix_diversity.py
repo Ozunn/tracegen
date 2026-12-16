@@ -48,7 +48,12 @@ def page_multiset(forms: list[str]) -> tuple[str, ...]:
     return tuple(sorted((f or "").lower() for f in forms))
 
 
-def audit_pages(pages: list[dict], *, density: int) -> dict[str, Any]:
+def audit_pages(
+    pages: list[dict],
+    *,
+    density: int,
+    max_occ: int | None = None,
+) -> dict[str, Any]:
     within = []
     for p in pages:
         forms = [str(x).lower() for x in (p.get("forms") or [])]
@@ -59,22 +64,58 @@ def audit_pages(pages: list[dict], *, density: int) -> dict[str, Any]:
     seen: dict[tuple, str] = {}
     dup_pages = []
     for p in pages:
-        key = (p.get("family_id"), p.get("symbol"), page_multiset(list(p.get("forms") or [])))
+        key = page_multiset(list(p.get("forms") or []))
         if key in seen:
-            dup_pages.append({"page_id": p.get("page_id"), "same_as": seen[key], "key": list(key[2])})
+            dup_pages.append({"page_id": p.get("page_id"), "same_as": seen[key], "key": list(key)})
         else:
             seen[key] = str(p.get("page_id"))
+    freq_issues: list[dict[str, Any]] = []
+    if max_occ is not None:
+        from collections import Counter
+
+        freq: Counter[str] = Counter()
+        for p in pages:
+            for f in (p.get("forms") or []):
+                freq[str(f).lower()] += 1
+        over = {f: c for f, c in freq.items() if c > int(max_occ)}
+        if over:
+            freq_issues.append(
+                {
+                    "reason": "max_occ_violated",
+                    "cap": int(max_occ),
+                    "examples": dict(list(over.items())[:12]),
+                }
+            )
     return {
-        "ok": len(within) == 0 and len(dup_pages) == 0,
+        "ok": len(within) == 0 and len(dup_pages) == 0 and len(freq_issues) == 0,
         "within_page_issues": within,
         "duplicate_pages": dup_pages,
+        "frequency_issues": freq_issues,
         "unique_lexical_sets": len(seen),
         "pages_n": len(pages),
     }
 
 
-def distinct_combos(forms: list[str], density: int, need: int) -> list[list[str]] | None:
-    """Restituisce fino a `need` combinazioni distinte di `density` forme, o None."""
+def distinct_combos(
+    forms: list[str],
+    density: int,
+    need: int,
+    *,
+    max_occ: int | None = None,
+) -> list[list[str]] | None:
+    """DEPRECATED per produzione: preferire mix_allocator.allocate_pages.
+
+    Conservata per compatibilita' test; se max_occ e' dato usa l'allocatore.
+    """
+    if max_occ is not None:
+        from studio.services.mix_allocator import allocate_pages
+
+        res = allocate_pages(
+            list(forms), n_pages=int(need), density=int(density), max_occ=int(max_occ)
+        )
+        if not res.get("ok"):
+            return None
+        return list(res.get("pages") or [])
     uniq = list(dict.fromkeys(forms))
     if len(uniq) < density:
         return None

@@ -1,0 +1,211 @@
+{
+  "primary_100x60": {
+    "params": {
+      "P": 100,
+      "d": 60,
+      "r": 25,
+      "K": 1,
+      "all_start": true
+    },
+    "params_unchanged": true,
+    "status": "INFEASIBLE",
+    "certificate": null,
+    "counterexample": {
+      "reason": "all_start_core_empty",
+      "preflight_history": [
+        {
+          "sentences": 88,
+          "words": 319,
+          "starts": 33,
+          "blocked_n": 286,
+          "blocked": [
+            "a",
+            "adulto",
+            "agli",
+            "ai",
+            "aiuto",
+            "al",
+            "altri",
+            "altrui",
+            "amare",
+            "anche",
+            "andare",
+            "andarsene",
+            "applauso",
+            "apre",
+            "arriva",
+            "assenza",
+            "attraverso",
+            "avanti",
+            "aver",
+            "basta",
+            "bisogno",
+            "buio",
+            "buttare",
+            "cadute",
+            "cambiamento",
+            "cambiare",
+            "camminare",
+            "cancellare",
+            "carico",
+            "casa",
+            "certezza",
+            "certezze",
+            "che",
+            "chi",
+            "chiarezza",
+            "chiede",
+            "chiedere",
+            "chiedono",
+            "ci",
+            "ciò",
+            "colpa",
+            "coltivare",
+            "comfort",
+            "comunque",
+            "con",
+            "concedo",
+            "confini",
+            "conflitto",
+            "confondere",
+            "consapevolezza",
+            "consuma",
+            "contiene",
+            "continuo",
+            "conviene",
+            "coraggio",
+            "corpo",
+            "corti",
+            "cosa",
+            "cose",
+            "costa",
+            "costruire",
+            "cresce",
+            "cura",
+            "custodisce",
+            "debiti",
+            "decidere",
+            "definitivo",
+            "della",
+            "desiderio",
+            "di",
+            "difficili",
+            "direzione",
+            "diventa",
+            "dolcezza",
+            "dolore",
+            "domande",
+            "dopo",
+            "dove",
+            "dover",
+            "dubbio"
+          ]
+        }
+      ],
+      "parole_prive_di_partenze_sample": [
+        "a",
+        "adulto",
+        "agli",
+        "ai",
+        "aiuto",
+        "al",
+        "altri",
+        "altrui",
+        "amare",
+        "anche",
+        "andare",
+        "andarsene",
+        "applauso",
+        "apre",
+        "arriva",
+        "assenza",
+        "attraverso",
+        "avanti",
+        "aver",
+        "basta",
+        "bisogno",
+        "buio",
+        "buttare",
+        "cadute",
+        "cambiamento",
+        "cambiare",
+        "camminare",
+        "cancellare",
+        "carico",
+        "casa",
+        "certezza",
+        "certezze",
+        "che",
+        "chi",
+        "chiarezza",
+        "chiede",
+        "chiedere",
+        "chiedono",
+        "ci",
+        "ciò"
+      ],
+      "densita_minima": {
+        "lower_bound_singleton": 251,
+        "NOTE": "M_EXACT via CP-SAT hitting set; vedi exact_cover"
+      },
+      "alternative_minime": 4,
+      "D_min_necessary": 240
+    },
+    "solver_started_pages": false,
+    "NOTE": "scoperta: controesempio preflight; nessuna distribuzione inventata",
+    "hardcoded_solution": false
+  },
+  "mini_demo": {
+    "demo_P2_d3": {
+      "status": "OPTIMAL",
+      "pages": [
+        [
+          "b",
+          "c",
+          "d"
+        ],
+        [
+          "a",
+          "b",
+          "d"
+        ]
+      ]
+    },
+    "demo_P3_d3": {
+      "status": "OPTIMAL",
+      "pages": [
+        [
+          "a",
+          "b",
+          "c"
+        ],
+        [
+          "b",
+          "c",
+          "d"
+        ],
+        [
+          "a",
+          "b",
+          "d"
+        ]
+      ]
+    },
+    "different_search": true,
+    "hardcoded_solution": false,
+    "params_r1": {
+      "P": 2,
+      "d": 3,
+      "r": 2,
+      "K": 1,
+      "all_start": true
+    },
+    "params_r2": {
+      "P": 3,
+      "d": 3,
+      "r": 3,
+      "K": 1,
+      "all_start": true
+    }
+  }
+}

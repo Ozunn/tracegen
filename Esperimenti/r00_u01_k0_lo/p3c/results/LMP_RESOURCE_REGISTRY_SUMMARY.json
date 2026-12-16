@@ -1,0 +1,12 @@
+{
+  "n_resources": 46,
+  "by_state": {
+    "ENGINE_CONNECTED": 3,
+    "STUDIED": 27,
+    "ACQUIRED": 1,
+    "METHOD_STUDIED": 15
+  },
+  "path": "Evergreen\\LMP\\LMP_RESOURCE_REGISTRY.jsonl",
+  "all_sources_rows_studied": true,
+  "NOTE": "STUDIED != ACQUIRED != ENGINE_CONNECTED"
+}

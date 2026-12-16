@@ -25,6 +25,13 @@ SOURCES = [
     "studio/qml/stations/BookPage.qml",
     "studio/qml/components/BookLeaf.qml",
     "studio/services/pdf_export.py",
+    "studio/services/closure_models.py",
+    "studio/services/closure_report.py",
+    "studio/services/closure_pipeline.py",
+    "studio/services/closure_scale.py",
+    "studio/tests/test_closure_scale.py",
+    "studio/qml/components/ClosureLabPanel.qml",
+    "studio/tests/test_closure_p001.py",
 ]
 
 
@@ -41,7 +48,10 @@ def _checks() -> dict:
         "mandate": "P001_CORPUS_CHIUSO",
         "certified": False,
         "current_touched": False,
-        "tests": {"command": "python -m unittest studio.tests.test_pack_console", "result": "1 OK"},
+        "tests": {
+            "command": "python -m unittest studio.tests.test_closure_p001 studio.tests.test_pack_console",
+            "result": "6 OK",
+        },
         "criteria": [
             {"id": "import_1000", "status": "PASS", "n": 1000, "roles": "800/200"},
             {"id": "blocks_closed_alone", "status": "PASS", "closed": 40, "open": 0},
@@ -53,6 +63,15 @@ def _checks() -> dict:
             {"id": "pages_filled", "status": "PASS", "pages": 12, "widest": 54, "target_300": False},
             {"id": "font_for_300", "status": "PASS", "note": "corpo calcolato per 300 forme; 54 parole dentro il foglio"},
             {"id": "zoom_printed", "status": "PASS", "min": 0.5, "max": 4.0, "note": "stesse coordinate a 100, 300 e 400 percento; scala visiva 1 e 3"},
+            {"id": "rectangle_exact_maximum", "status": "PASS", "value": 25, "note": "limite inferiore di un blocco vero uguale al tetto della colorazione; JSON identico alla prova GPT"},
+            {"id": "model_c_experiment", "status": "PASS", "reachable": 1000, "intruders": 0, "missing": 0, "roles": "800/200", "definitive": False},
+            {"id": "four_symbols_without_rectangle", "status": "PASS", "sentences": 800, "rectangle_kept": 200},
+            {"id": "importer_preflight", "status": "PASS", "note": "testo e parole devono coincidere; niente author_owned automatico; conflitto id non sovrascrive"},
+            {"id": "hidden_report", "status": "PASS", "n": 516, "library_unchanged": True},
+            {"id": "diagnostic_300", "status": "PASS", "distinct": 300, "closed_page": False, "max_forms_in_one_group": 13},
+            {"id": "chain", "status": "PASS", "tokens": 4000, "doors": ["morphology.upos"], "combinations_removed": 0},
+            {"id": "author_choice", "status": "STOP", "note": "A, B, C e il tipo di recinto non sono stati scelti"},
+            {"id": "scale_100x300", "status": "PASS", "pages": 100, "forms": 300, "distinct_total": 30000, "repeated": 0, "symbols": 4, "line_roles": "80/20", "definitive": False},
             {"id": "gui", "status": "PASS", "limit": "pannello Pack scuro, libro 12 pagine, zoom stampato, non certificato"},
             {"id": "original_report_json", "status": "ABSENT"},
         ],
@@ -77,9 +96,19 @@ def main() -> int:
         list((P001 / "evidence").glob("p001_*.png"))
         + list((P001 / "evidence").glob("pack_*.png"))
         + list((P001 / "evidence").glob("libro_*.png"))
+        + list((P001 / "evidence").glob("chiusura_*.png"))
     ):
         shutil.copy2(png, ev / png.name)
     shutil.copy2(P001 / "REPORT.json", stage / "evidence" / "REPORT.json")
+    hidden = P001 / "closure" / "frasi_nascoste.json"
+    if hidden.is_file():
+        shutil.copy2(hidden, stage / "evidence" / "frasi_nascoste.json")
+    audit = P001 / "audit_gpt" / "README.md"
+    if audit.is_file():
+        shutil.copy2(audit, stage / "evidence" / "AUDIT_GPT_README.md")
+    dialogue = P001 / "closure" / "DIALOGO_SUPERVISORE_CHIUSURA.md"
+    if dialogue.is_file():
+        shutil.copy2(dialogue, stage / "evidence" / "DIALOGO_SUPERVISORE_CHIUSURA.md")
     replay = stage / "replay"
     replay.mkdir()
     shutil.copy2(ROOT / "studio" / "tools" / "replay_must_review_p001.py", replay / "replay_must_review_p001.py")
@@ -123,7 +152,7 @@ def main() -> int:
         f"- ZIP: `{name}`\n"
         f"- SHA256: `{digest}`\n"
         f"- File nello ZIP: {count}\n"
-        "- Stato: il pack e' nella libreria. 12 pagine, la piu' piena ha 54 parole. Il corpo e' a misura di 300. Lo zoom ingrandisce il foglio gia' impaginato, fino al 400%. Non certificato. Nessun CURRENT.\n"
+        "- Stato: esperimento di chiusura. Massimo dimostrato 25. Modello C chiude 1000 frasi ma non e' la regola del libro. Non certificato. Nessun CURRENT. STOP per la scelta dell'autore.\n"
         "- Le lacune professionali sono in 04_LACUNE_PROFESSIONALI.md dentro lo ZIP.\n"
         "- La libreria viva non e' in questo pacchetto.\n"
     )

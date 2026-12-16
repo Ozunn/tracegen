@@ -31,8 +31,17 @@ Item {
                 ctx.lineTo(cx + h, cy + h)
                 ctx.lineTo(cx - h, cy + h)
                 ctx.closePath()
+            } else if (root.symbol === "rectangle") {
+                var rw = s
+                var rh = s * 0.5
+                ctx.rect(cx - rw / 2, cy - rh / 2, rw, rh)
+            } else if (root.symbol === "rhombus" || root.symbol === "diamond") {
+                ctx.moveTo(cx, cy - h)
+                ctx.lineTo(cx + h, cy)
+                ctx.lineTo(cx, cy + h)
+                ctx.lineTo(cx - h, cy)
+                ctx.closePath()
             } else {
-                // rhombus
                 ctx.moveTo(cx, cy - h)
                 ctx.lineTo(cx + h, cy)
                 ctx.lineTo(cx, cy + h)

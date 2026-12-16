@@ -1,0 +1,67 @@
+{
+  "ok": true,
+  "rows": [
+    {
+      "step": "lab",
+      "ok": true
+    },
+    {
+      "step": "search_square",
+      "ok": true,
+      "metrics": {
+        "initial": 796,
+        "filtered": 789,
+        "verified": 30,
+        "incompatible": 0,
+        "unknown": 0,
+        "kept": 30,
+        "seconds": 0.013,
+        "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite"
+      }
+    },
+    {
+      "step": "micro_gate",
+      "ok": true,
+      "status": "PASS_MACHINE_EXPANSION",
+      "auto_new": {
+        "square": [
+          "ascolti"
+        ],
+        "triangle": [
+          "lentamente"
+        ],
+        "rhombus": [
+          "profonde"
+        ],
+        "circle": [
+          "ferite"
+        ]
+      },
+      "product": {
+        "label": "micro_gate_4x4",
+        "ok": true,
+        "product_n": 256,
+        "pass": 256,
+        "fail": 0,
+        "verification_mode": "FULL",
+        "counterexamples": [],
+        "sizes": {
+          "square": 4,
+          "triangle": 4,
+          "rhombus": 4,
+          "circle": 4
+        }
+      }
+    },
+    {
+      "step": "screenshot",
+      "ok": true,
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\gui_evidence_s01\\lab_s01_expansion.png"
+    },
+    {
+      "step": "current_hash",
+      "ok": true,
+      "hash": "902C7218B73784F3A70BFF8392DB76DB35257FE33FE59D68CD7FCA5C016D9A1F"
+    }
+  ]
+}

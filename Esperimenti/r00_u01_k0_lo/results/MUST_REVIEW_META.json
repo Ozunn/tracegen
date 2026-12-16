@@ -1,0 +1,27 @@
+{
+  "zip": "MustReview_R00_20261210_1917_K0.zip",
+  "sha256": "75b232af171fc10d945e482b91f428b308651938c3a6e0fdaeb814d0634f86e1",
+  "bytes": 2226536,
+  "smoke": {
+    "dual": {
+      "rc": [
+        0,
+        0
+      ],
+      "match": true,
+      "methods": [
+        "EDGE_graph_NetworkX",
+        "maximum_clique",
+        "exact_SAT_multiset_P3",
+        "CEGIS_counterexample_repair",
+        "MDD_constraints_first_pure_python",
+        "Pareto_hub_selection"
+      ],
+      "blocks": 5
+    },
+    "extract_rc": 0,
+    "has100": true,
+    "has200": true,
+    "has_app": true
+  }
+}

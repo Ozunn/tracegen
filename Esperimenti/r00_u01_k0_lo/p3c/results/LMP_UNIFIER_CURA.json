@@ -1,0 +1,112 @@
+{
+  "readings_n": 3,
+  "as_noun_context": {
+    "input_state": {
+      "obligations": [
+        "needs_noun"
+      ]
+    },
+    "word": "cura",
+    "readings_considered": 3,
+    "transitions": [
+      {
+        "word": "cura",
+        "reading_id": "r0:cura:NOUN-F:s",
+        "lemma": "cura",
+        "upos": "NOUN",
+        "mood": null,
+        "opened": [
+          "nominal_construction"
+        ],
+        "closed": [
+          "needs_noun"
+        ],
+        "obligations_residual": [],
+        "status": "OK"
+      },
+      {
+        "word": "cura",
+        "reading_id": "r1:curare:VER:impr+pres+2+s",
+        "lemma": "curare",
+        "upos": "VERB",
+        "mood": "Imp",
+        "opened": [
+          "imperative_construction"
+        ],
+        "closed": [],
+        "obligations_residual": [
+          "needs_noun"
+        ],
+        "status": "OK"
+      },
+      {
+        "word": "cura",
+        "reading_id": "r2:curare:VER:ind+pres+3+s",
+        "lemma": "curare",
+        "upos": "VERB",
+        "mood": "Ind",
+        "opened": [
+          "indicative_clause"
+        ],
+        "closed": [],
+        "obligations_residual": [
+          "needs_noun"
+        ],
+        "status": "OK"
+      }
+    ],
+    "excluded_readings": [],
+    "NOTE": "non fondere letture; non fermarsi alla prima utile"
+  },
+  "as_imperative_context": {
+    "input_state": {
+      "obligations": [
+        "needs_verb"
+      ],
+      "require_mood": "Imp"
+    },
+    "word": "cura",
+    "readings_considered": 3,
+    "transitions": [
+      {
+        "word": "cura",
+        "reading_id": "r0:cura:NOUN-F:s",
+        "lemma": "cura",
+        "upos": "NOUN",
+        "mood": null,
+        "opened": [
+          "nominal_construction"
+        ],
+        "closed": [],
+        "obligations_residual": [
+          "needs_verb"
+        ],
+        "status": "OK"
+      },
+      {
+        "word": "cura",
+        "reading_id": "r1:curare:VER:impr+pres+2+s",
+        "lemma": "curare",
+        "upos": "VERB",
+        "mood": "Imp",
+        "opened": [
+          "imperative_construction"
+        ],
+        "closed": [
+          "needs_verb"
+        ],
+        "obligations_residual": [],
+        "status": "OK"
+      }
+    ],
+    "excluded_readings": [
+      {
+        "reading_id": "r2:curare:VER:ind+pres+3+s",
+        "reason": "mood_conflict"
+      }
+    ],
+    "NOTE": "non fondere letture; non fermarsi alla prima utile"
+  },
+  "different_outcomes": true,
+  "preserves_multiple_readings": true
+}

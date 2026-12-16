@@ -1,0 +1,32 @@
+{
+  "version": "k0.4",
+  "allow_zero_arg_application": false,
+  "operators": {
+    "NOT": {"args": ["PROP"], "result": "PROP"},
+    "AND": {"args": ["PROP", "PROP"], "result": "PROP"},
+    "AT": {"args": ["LOC_OR_TIME", "PROP"], "result": "PROP"},
+    "CHANGE": {"args": ["ENTITY"], "result": "PROP", "arg0_sorts": ["GENERIC", "ABSTRACT_STATE", "EVENT"]},
+    "ARISE": {"args": ["ENTITY"], "result": "PROP", "arg0_sorts": ["ABSTRACT_STATE", "EVENT", "GENERIC"]},
+    "LAST": {"args": ["ENTITY"], "result": "PROP", "arg0_sorts": ["ABSTRACT_STATE", "GENERIC", "EVENT"]},
+    "ATTEND": {"args": ["ENTITY"], "result": "PROP", "arg0_sorts": ["AGENT", "SENTIENT"]},
+    "HEAL": {"args": ["ENTITY", "ENTITY"], "result": "PROP"},
+    "BE": {"args": ["ENTITY", "ENTITY"], "result": "PROP"},
+    "STILL": {"args": ["ENTITY"], "result": "PROP", "arg0_sorts": ["ABSTRACT_STATE", "GENERIC"]},
+    "BECOME_CALM": {"args": ["ENTITY"], "result": "PROP", "arg0_sorts": ["SENTIENT", "AGENT"]}
+  },
+  "constants": {
+    "EVERYTHING": {"type": "ENTITY", "sort": "GENERIC"},
+    "TODAY": {"type": "TIME", "sort": "TEMPORAL"},
+    "INSIDE": {"type": "LOC", "sort": "MENTAL_INTERIOR", "note": "locativo interiore mentale solo se lettura loc_domain=mental_interior"},
+    "QUIET": {"type": "ENTITY", "sort": "ABSTRACT_STATE"},
+    "SILENCE": {"type": "ENTITY", "sort": "ABSTRACT_STATE"},
+    "MIND": {"type": "ENTITY", "sort": "SENTIENT"},
+    "TIME": {"type": "ENTITY", "sort": "GENERIC"},
+    "SKY": {"type": "ENTITY", "sort": "GENERIC"},
+    "WOUND": {"type": "ENTITY", "sort": "GENERIC"}
+  },
+  "type_aliases": {
+    "LOC_OR_TIME": ["LOC", "TIME"]
+  },
+  "licensed_preds_default": ["CHANGE", "ARISE", "LAST", "ATTEND", "STILL", "BECOME_CALM"]
+}

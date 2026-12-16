@@ -1,0 +1,9 @@
+{
+  "rc": [
+    0,
+    0
+  ],
+  "match": true,
+  "best_N": 6,
+  "clique": 11
+}

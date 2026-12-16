@@ -1,0 +1,27 @@
+{
+  "fragments": 75,
+  "words": 186,
+  "distinct_words": 129,
+  "length_counts": {
+    "1": 8,
+    "2": 36,
+    "3": 18,
+    "4": 13
+  },
+  "mean_length": 2.48,
+  "choices": 625,
+  "distinct_texts": 625,
+  "intent_counts": {
+    "RIFLESSIONE": 500,
+    "CONSIGLIO": 125
+  },
+  "unrestricted_global_paths": 15625,
+  "unrestricted_cross_family_paths": 15000,
+  "semantic_status": "AI_PROPOSED_NOT_CERTIFIED",
+  "note": "Five local products. Cross-family choices not permitted by proposed visible page rule. No assertion of semantic quality.",
+  "mattr50": {
+    "baseline": 0.6611952160788659,
+    "pilot": 0.8141605839416058,
+    "limit": "Order-dependent, tiny pilot; no extrapolation."
+  }
+}

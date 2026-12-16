@@ -11,6 +11,8 @@ Item {
     property var forms: []
     property int nPhrases: 0
     property int nForms: 0
+    property bool bootLoaded: false
+    property var guard: ({})
 
     function persist() {
         if (!bridge) return
@@ -99,6 +101,17 @@ Item {
             Layout.fillWidth: true
             font.pixelSize: 12
         }
+        Text {
+            Layout.fillWidth: true
+            wrapMode: Text.WordWrap
+            color: Theme.warn
+            font.pixelSize: 13
+            text: guard.seeds
+                  ? ("Semi: " + guard.seeds
+                     + ". Pezzi liberati: " + guard.parts_released
+                     + ". Un seme non si spezza per essere mescolato.")
+                  : ""
+        }
         DarkField {
             id: search
             placeholderText: "Filtra frase o forma…"
@@ -161,6 +174,23 @@ Item {
                                     font.pixelSize: 12
                                     font.family: Theme.serifFont
                                 }
+                                Text {
+                                    width: parent.width
+                                    visible: (modelData.review_label || "").length > 0
+                                    text: modelData.review_label || ""
+                                    color: Theme.warn
+                                    wrapMode: Text.WordWrap
+                                    font.pixelSize: 12
+                                }
+                                Text {
+                                    objectName: "splitStagingNote"
+                                    width: parent.width
+                                    visible: (modelData.staging_note || "").length > 0
+                                    text: modelData.staging_note || ""
+                                    color: Theme.warn
+                                    wrapMode: Text.WordWrap
+                                    font.pixelSize: 11
+                                }
                             }
                         }
                         Text {
@@ -222,6 +252,34 @@ Item {
                                                ? ("" + modelData.lmp_observed_n) : "?"))
                                          : "Morph senza UPOS: Mix non lo tratta come PASS"
                                 }
+                                StatusChip {
+                                    visible: !!(modelData.lmp_valence
+                                                && modelData.lmp_valence.status
+                                                && modelData.lmp_valence.status !== "NOT_APPLICABLE")
+                                    label: {
+                                        var v = modelData.lmp_valence || {}
+                                        if (v.status === "UNKNOWN") return "Val?"
+                                        if (v.object_mode === "required") return "Val+O"
+                                        if (v.object_mode === "forbidden") return "Val−O"
+                                        if (v.object_mode === "optional") return "Val±O"
+                                        return "Val"
+                                    }
+                                    tone: {
+                                        var v = modelData.lmp_valence || {}
+                                        if (v.status === "UNKNOWN") return "warn"
+                                        if (v.object_mode === "required") return "pass"
+                                        return "neutral"
+                                    }
+                                    tip: {
+                                        var v = modelData.lmp_valence || {}
+                                        return "Valenza T-PAS · "
+                                            + (v.status || "?")
+                                            + " · oggetto "
+                                            + (v.object_mode || "n/d")
+                                            + " · pattern "
+                                            + (v.pattern_n != null ? v.pattern_n : "?")
+                                    }
+                                }
                                 Text {
                                     text: "×" + (modelData.count || 1)
                                     color: Theme.textDim
@@ -241,7 +299,7 @@ Item {
                         Text {
                             anchors.centerIn: parent
                             visible: page.forms.length === 0
-                            text: "Nessuna parola."
+                            text: "Nessuna parola nel pool del libro."
                             color: Theme.textDim
                         }
                     }
@@ -259,10 +317,31 @@ Item {
             Layout.fillWidth: true
         }
     }
+    readonly property int stationIndex: 3
+
+    function isStationCurrent() {
+        return !!(bridge && bridge.station === page.stationIndex)
+    }
+
+    function ensureBootLoaded() {
+        if (page.bootLoaded || !isStationCurrent())
+            return
+        page.bootLoaded = true
+        refresh()
+    }
+
     Connections {
         target: bridge
-        function onDataChanged() { if (visible) refresh() }
+        function onDataChanged() {
+            if (isStationCurrent())
+                refresh()
+        }
+        function onStationChanged() {
+            if (isStationCurrent())
+                Qt.callLater(ensureBootLoaded)
+        }
     }
+
     Component.onCompleted: {
         if (bridge) {
             try {
@@ -271,7 +350,8 @@ Item {
                 expDraft.checked = !!prefs.experimental
                 if (prefs.query) search.text = prefs.query
             } catch (e) {}
+            guard = JSON.parse(bridge.pipelineOp("oracle_24_split_guard", "{}"))
         }
-        Qt.callLater(refresh)
+        Qt.callLater(ensureBootLoaded)
     }
 }

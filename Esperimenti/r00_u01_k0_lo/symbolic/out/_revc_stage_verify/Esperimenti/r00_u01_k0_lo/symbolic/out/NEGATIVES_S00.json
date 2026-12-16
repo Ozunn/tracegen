@@ -1,0 +1,2061 @@
+{
+  "negatives": [
+    {
+      "id": "NEG1_agreement_schema",
+      "detected": true,
+      "status": "OK",
+      "result": {
+        "words": [
+          "meriti",
+          "davvero",
+          "nuovi",
+          "occasioni"
+        ],
+        "surface": "meriti davvero nuovi occasioni",
+        "symbols_received": [
+          "square",
+          "triangle",
+          "rhombus",
+          "circle"
+        ],
+        "formal_path": {
+          "level": "formal_path",
+          "status": "PASS",
+          "complete": true,
+          "reason": null,
+          "expected_prefix": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "got": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "missing_vs_prefix": [],
+          "length": 4
+        },
+        "family": {
+          "level": "family",
+          "status": "FAIL",
+          "details": [
+            {
+              "word": "meriti",
+              "symbol": "square",
+              "in_family_slot": true,
+              "status": "PASS"
+            },
+            {
+              "word": "davvero",
+              "symbol": "triangle",
+              "in_family_slot": true,
+              "status": "PASS"
+            },
+            {
+              "word": "nuovi",
+              "symbol": "rhombus",
+              "in_family_slot": false,
+              "status": "FAIL"
+            },
+            {
+              "word": "occasioni",
+              "symbol": "circle",
+              "in_family_slot": true,
+              "status": "PASS"
+            }
+          ],
+          "roles_source": "received_symbols"
+        },
+        "schema_lock": {
+          "level": "schema_lock",
+          "status": "FAIL",
+          "details": [
+            {
+              "form": "meriti",
+              "readings_n": 5,
+              "readings": [
+                {
+                  "form": "meriti",
+                  "lemma": "meritare",
+                  "tag": "VER:ind+pres+2+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "meriti",
+                  "lemma": "meritare",
+                  "tag": "VER:sub+pres+1+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "meriti",
+                  "lemma": "meritare",
+                  "tag": "VER:sub+pres+2+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "meriti",
+                  "lemma": "meritare",
+                  "tag": "VER:sub+pres+3+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "meriti",
+                  "lemma": "merito",
+                  "tag": "NOUN-M:p",
+                  "source": "morphit_048"
+                }
+              ],
+              "require": [
+                "VER:ind+pres+2+s"
+              ],
+              "matched": [
+                {
+                  "form": "meriti",
+                  "lemma": "meritare",
+                  "tag": "VER:ind+pres+2+s",
+                  "source": "morphit_048"
+                }
+              ],
+              "status": "PASS",
+              "reason": null,
+              "word": "meriti",
+              "symbol_role": "square",
+              "failure_kind": null
+            },
+            {
+              "form": "davvero",
+              "readings_n": 1,
+              "readings": [
+                {
+                  "form": "davvero",
+                  "lemma": "davvero",
+                  "tag": "ADV",
+                  "source": "morphit_048"
+                }
+              ],
+              "require": [
+                "ADV"
+              ],
+              "matched": [
+                {
+                  "form": "davvero",
+                  "lemma": "davvero",
+                  "tag": "ADV",
+                  "source": "morphit_048"
+                }
+              ],
+              "status": "PASS",
+              "reason": null,
+              "word": "davvero",
+              "symbol_role": "triangle",
+              "failure_kind": null
+            },
+            {
+              "form": "nuovi",
+              "readings_n": 2,
+              "readings": [
+                {
+                  "form": "nuovi",
+                  "lemma": "nuovo",
+                  "tag": "ADJ:pos+m+p",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "nuovi",
+                  "lemma": "nuovo",
+                  "tag": "NOUN-M:p",
+                  "source": "morphit_048"
+                }
+              ],
+              "require": [
+                "ADJ:pos+f+p"
+              ],
+              "matched": [],
+              "status": "FAIL",
+              "reason": "required_morph_reading_absent",
+              "word": "nuovi",
+              "symbol_role": "rhombus",
+              "failure_kind": "schema_role_mismatch"
+            },
+            {
+              "form": "occasioni",
+              "readings_n": 5,
+              "readings": [
+                {
+                  "form": "occasioni",
+                  "lemma": "occasionare",
+                  "tag": "VER:ind+pres+2+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "occasioni",
+                  "lemma": "occasionare",
+                  "tag": "VER:sub+pres+1+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "occasioni",
+                  "lemma": "occasionare",
+                  "tag": "VER:sub+pres+2+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "occasioni",
+                  "lemma": "occasionare",
+                  "tag": "VER:sub+pres+3+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "occasioni",
+                  "lemma": "occasione",
+                  "tag": "NOUN-F:p",
+                  "source": "morphit_048"
+                }
+              ],
+              "require": [
+                "NOUN-F:p"
+              ],
+              "matched": [
+                {
+                  "form": "occasioni",
+                  "lemma": "occasione",
+                  "tag": "NOUN-F:p",
+                  "source": "morphit_048"
+                }
+              ],
+              "status": "PASS",
+              "reason": null,
+              "word": "occasioni",
+              "symbol_role": "circle",
+              "failure_kind": null
+            }
+          ],
+          "note": "lucchetto Morph-it su schema famiglia; violazione di schema != dimostrazione di errore grammaticale indipendente"
+        },
+        "morphosyntax": {
+          "level": "morphosyntax",
+          "status": "FAIL",
+          "reason": "aligned_schema_evidence_failed",
+          "gaps": [
+            {
+              "word": "nuovi",
+              "reason": "schema_evidence_fail",
+              "failure_kind": "schema_role_mismatch"
+            }
+          ],
+          "dependent_on": "schema_lock",
+          "note": "FAIL ereditato da evidenze di schema; non prova autonomamente un errore grammaticale italiano"
+        },
+        "valence": {
+          "level": "valence",
+          "status": "PASS",
+          "source": "T-PAS",
+          "lemma": "meritare",
+          "tpas_id": 4585,
+          "allows_nominal_object": true,
+          "matching_patterns": [
+            "[Anything1] meritare | meritarsi [Anything2] | che | di [Event]",
+            "[Anything1] meritare | far meritare [Name] | {stima | fama | onore} a [Anything2]"
+          ],
+          "license": "LICENSE_UNKNOWN",
+          "license_status": "LICENSE_UNKNOWN",
+          "not_semantic_pass": true,
+          "note": "subset S00; LICENSE_UNKNOWN su archivio Sketch Engine; pattern OD nominale != G_sem PASS su ogni sostantivo; non certificazione editoriale; presenza pattern OD non implica G_sem PASS su ogni sostantivo",
+          "perimeter": "S00_three_verbs_tpas_subset"
+        },
+        "semantic_editorial": {
+          "level": "semantic_editorial",
+          "status": "UNKNOWN",
+          "note": "audit umano/AI-assisted ammesso come sperimentale; non override formale"
+        },
+        "overall_machine": "FAIL",
+        "CERTIFIED_BOOK": false
+      },
+      "expected_level": "schema_lock",
+      "expected_status": "FAIL",
+      "got": "FAIL"
+    },
+    {
+      "id": "NEG2_person_schema",
+      "detected": true,
+      "status": "OK",
+      "result": {
+        "words": [
+          "merita",
+          "davvero",
+          "nuove",
+          "occasioni"
+        ],
+        "surface": "merita davvero nuove occasioni",
+        "symbols_received": [
+          "square",
+          "triangle",
+          "rhombus",
+          "circle"
+        ],
+        "formal_path": {
+          "level": "formal_path",
+          "status": "PASS",
+          "complete": true,
+          "reason": null,
+          "expected_prefix": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "got": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "missing_vs_prefix": [],
+          "length": 4
+        },
+        "family": {
+          "level": "family",
+          "status": "FAIL",
+          "details": [
+            {
+              "word": "merita",
+              "symbol": "square",
+              "in_family_slot": false,
+              "status": "FAIL"
+            },
+            {
+              "word": "davvero",
+              "symbol": "triangle",
+              "in_family_slot": true,
+              "status": "PASS"
+            },
+            {
+              "word": "nuove",
+              "symbol": "rhombus",
+              "in_family_slot": true,
+              "status": "PASS"
+            },
+            {
+              "word": "occasioni",
+              "symbol": "circle",
+              "in_family_slot": true,
+              "status": "PASS"
+            }
+          ],
+          "roles_source": "received_symbols"
+        },
+        "schema_lock": {
+          "level": "schema_lock",
+          "status": "FAIL",
+          "details": [
+            {
+              "form": "merita",
+              "readings_n": 2,
+              "readings": [
+                {
+                  "form": "merita",
+                  "lemma": "meritare",
+                  "tag": "VER:impr+pres+2+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "merita",
+                  "lemma": "meritare",
+                  "tag": "VER:ind+pres+3+s",
+                  "source": "morphit_048"
+                }
+              ],
+              "require": [
+                "VER:ind+pres+2+s"
+              ],
+              "matched": [],
+              "status": "FAIL",
+              "reason": "required_morph_reading_absent",
+              "word": "merita",
+              "symbol_role": "square",
+              "failure_kind": "schema_role_mismatch"
+            },
+            {
+              "form": "davvero",
+              "readings_n": 1,
+              "readings": [
+                {
+                  "form": "davvero",
+                  "lemma": "davvero",
+                  "tag": "ADV",
+                  "source": "morphit_048"
+                }
+              ],
+              "require": [
+                "ADV"
+              ],
+              "matched": [
+                {
+                  "form": "davvero",
+                  "lemma": "davvero",
+                  "tag": "ADV",
+                  "source": "morphit_048"
+                }
+              ],
+              "status": "PASS",
+              "reason": null,
+              "word": "davvero",
+              "symbol_role": "triangle",
+              "failure_kind": null
+            },
+            {
+              "form": "nuove",
+              "readings_n": 1,
+              "readings": [
+                {
+                  "form": "nuove",
+                  "lemma": "nuovo",
+                  "tag": "ADJ:pos+f+p",
+                  "source": "morphit_048"
+                }
+              ],
+              "require": [
+                "ADJ:pos+f+p"
+              ],
+              "matched": [
+                {
+                  "form": "nuove",
+                  "lemma": "nuovo",
+                  "tag": "ADJ:pos+f+p",
+                  "source": "morphit_048"
+                }
+              ],
+              "status": "PASS",
+              "reason": null,
+              "word": "nuove",
+              "symbol_role": "rhombus",
+              "failure_kind": null
+            },
+            {
+              "form": "occasioni",
+              "readings_n": 5,
+              "readings": [
+                {
+                  "form": "occasioni",
+                  "lemma": "occasionare",
+                  "tag": "VER:ind+pres+2+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "occasioni",
+                  "lemma": "occasionare",
+                  "tag": "VER:sub+pres+1+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "occasioni",
+                  "lemma": "occasionare",
+                  "tag": "VER:sub+pres+2+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "occasioni",
+                  "lemma": "occasionare",
+                  "tag": "VER:sub+pres+3+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "occasioni",
+                  "lemma": "occasione",
+                  "tag": "NOUN-F:p",
+                  "source": "morphit_048"
+                }
+              ],
+              "require": [
+                "NOUN-F:p"
+              ],
+              "matched": [
+                {
+                  "form": "occasioni",
+                  "lemma": "occasione",
+                  "tag": "NOUN-F:p",
+                  "source": "morphit_048"
+                }
+              ],
+              "status": "PASS",
+              "reason": null,
+              "word": "occasioni",
+              "symbol_role": "circle",
+              "failure_kind": null
+            }
+          ],
+          "note": "lucchetto Morph-it su schema famiglia; violazione di schema != dimostrazione di errore grammaticale indipendente"
+        },
+        "morphosyntax": {
+          "level": "morphosyntax",
+          "status": "FAIL",
+          "reason": "aligned_schema_evidence_failed",
+          "gaps": [
+            {
+              "word": "merita",
+              "reason": "schema_evidence_fail",
+              "failure_kind": "schema_role_mismatch"
+            }
+          ],
+          "dependent_on": "schema_lock",
+          "note": "FAIL ereditato da evidenze di schema; non prova autonomamente un errore grammaticale italiano"
+        },
+        "valence": {
+          "level": "valence",
+          "status": "FAIL",
+          "reason": "surface_not_in_tpas_map",
+          "surface": "merita",
+          "source": "T-PAS",
+          "perimeter": "S00_three_verbs_tpas_subset",
+          "not_semantic_pass": true,
+          "note": "presenza pattern OD non implica G_sem PASS su ogni sostantivo"
+        },
+        "semantic_editorial": {
+          "level": "semantic_editorial",
+          "status": "UNKNOWN",
+          "note": "audit umano/AI-assisted ammesso come sperimentale; non override formale"
+        },
+        "overall_machine": "FAIL",
+        "CERTIFIED_BOOK": false
+      },
+      "expected_level": "schema_lock",
+      "expected_status": "FAIL",
+      "got": "FAIL"
+    },
+    {
+      "id": "NEG3_schema_2s_not_grammar_error",
+      "detected": true,
+      "status": "OK",
+      "result": {
+        "words": [
+          "meritano",
+          "davvero",
+          "nuove",
+          "occasioni"
+        ],
+        "surface": "meritano davvero nuove occasioni",
+        "symbols_received": [
+          "square",
+          "triangle",
+          "rhombus",
+          "circle"
+        ],
+        "formal_path": {
+          "level": "formal_path",
+          "status": "PASS",
+          "complete": true,
+          "reason": null,
+          "expected_prefix": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "got": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "missing_vs_prefix": [],
+          "length": 4
+        },
+        "family": {
+          "level": "family",
+          "status": "FAIL",
+          "details": [
+            {
+              "word": "meritano",
+              "symbol": "square",
+              "in_family_slot": false,
+              "status": "FAIL"
+            },
+            {
+              "word": "davvero",
+              "symbol": "triangle",
+              "in_family_slot": true,
+              "status": "PASS"
+            },
+            {
+              "word": "nuove",
+              "symbol": "rhombus",
+              "in_family_slot": true,
+              "status": "PASS"
+            },
+            {
+              "word": "occasioni",
+              "symbol": "circle",
+              "in_family_slot": true,
+              "status": "PASS"
+            }
+          ],
+          "roles_source": "received_symbols"
+        },
+        "schema_lock": {
+          "level": "schema_lock",
+          "status": "FAIL",
+          "details": [
+            {
+              "form": "meritano",
+              "readings_n": 1,
+              "readings": [
+                {
+                  "form": "meritano",
+                  "lemma": "meritare",
+                  "tag": "VER:ind+pres+3+p",
+                  "source": "morphit_048"
+                }
+              ],
+              "require": [
+                "VER:ind+pres+2+s"
+              ],
+              "matched": [],
+              "status": "FAIL",
+              "reason": "required_morph_reading_absent",
+              "word": "meritano",
+              "symbol_role": "square",
+              "failure_kind": "schema_role_mismatch"
+            },
+            {
+              "form": "davvero",
+              "readings_n": 1,
+              "readings": [
+                {
+                  "form": "davvero",
+                  "lemma": "davvero",
+                  "tag": "ADV",
+                  "source": "morphit_048"
+                }
+              ],
+              "require": [
+                "ADV"
+              ],
+              "matched": [
+                {
+                  "form": "davvero",
+                  "lemma": "davvero",
+                  "tag": "ADV",
+                  "source": "morphit_048"
+                }
+              ],
+              "status": "PASS",
+              "reason": null,
+              "word": "davvero",
+              "symbol_role": "triangle",
+              "failure_kind": null
+            },
+            {
+              "form": "nuove",
+              "readings_n": 1,
+              "readings": [
+                {
+                  "form": "nuove",
+                  "lemma": "nuovo",
+                  "tag": "ADJ:pos+f+p",
+                  "source": "morphit_048"
+                }
+              ],
+              "require": [
+                "ADJ:pos+f+p"
+              ],
+              "matched": [
+                {
+                  "form": "nuove",
+                  "lemma": "nuovo",
+                  "tag": "ADJ:pos+f+p",
+                  "source": "morphit_048"
+                }
+              ],
+              "status": "PASS",
+              "reason": null,
+              "word": "nuove",
+              "symbol_role": "rhombus",
+              "failure_kind": null
+            },
+            {
+              "form": "occasioni",
+              "readings_n": 5,
+              "readings": [
+                {
+                  "form": "occasioni",
+                  "lemma": "occasionare",
+                  "tag": "VER:ind+pres+2+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "occasioni",
+                  "lemma": "occasionare",
+                  "tag": "VER:sub+pres+1+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "occasioni",
+                  "lemma": "occasionare",
+                  "tag": "VER:sub+pres+2+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "occasioni",
+                  "lemma": "occasionare",
+                  "tag": "VER:sub+pres+3+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "occasioni",
+                  "lemma": "occasione",
+                  "tag": "NOUN-F:p",
+                  "source": "morphit_048"
+                }
+              ],
+              "require": [
+                "NOUN-F:p"
+              ],
+              "matched": [
+                {
+                  "form": "occasioni",
+                  "lemma": "occasione",
+                  "tag": "NOUN-F:p",
+                  "source": "morphit_048"
+                }
+              ],
+              "status": "PASS",
+              "reason": null,
+              "word": "occasioni",
+              "symbol_role": "circle",
+              "failure_kind": null
+            }
+          ],
+          "note": "lucchetto Morph-it su schema famiglia; violazione di schema != dimostrazione di errore grammaticale indipendente"
+        },
+        "morphosyntax": {
+          "level": "morphosyntax",
+          "status": "FAIL",
+          "reason": "aligned_schema_evidence_failed",
+          "gaps": [
+            {
+              "word": "meritano",
+              "reason": "schema_evidence_fail",
+              "failure_kind": "schema_role_mismatch"
+            }
+          ],
+          "dependent_on": "schema_lock",
+          "note": "FAIL ereditato da evidenze di schema; non prova autonomamente un errore grammaticale italiano"
+        },
+        "valence": {
+          "level": "valence",
+          "status": "FAIL",
+          "reason": "surface_not_in_tpas_map",
+          "surface": "meritano",
+          "source": "T-PAS",
+          "perimeter": "S00_three_verbs_tpas_subset",
+          "not_semantic_pass": true,
+          "note": "presenza pattern OD non implica G_sem PASS su ogni sostantivo"
+        },
+        "semantic_editorial": {
+          "level": "semantic_editorial",
+          "status": "UNKNOWN",
+          "note": "audit umano/AI-assisted ammesso come sperimentale; non override formale"
+        },
+        "overall_machine": "FAIL",
+        "CERTIFIED_BOOK": false
+      },
+      "expected_level": "schema_lock",
+      "note": "FAIL di schema; non etichettato come errore grammaticale indipendente"
+    },
+    {
+      "id": "NEG4_sparse_accept_sets",
+      "detected": true,
+      "status": "OK",
+      "result": {
+        "accept_n": 10,
+        "product_n": 81,
+        "counts_equal": false,
+        "sets_equal": false,
+        "integral": false,
+        "only_in_accept": [],
+        "only_in_product": [
+          "cerchi ancora diverse occasioni",
+          "cerchi ancora diverse possibilità",
+          "cerchi ancora diverse prospettive",
+          "cerchi ancora migliori occasioni",
+          "cerchi ancora migliori possibilità",
+          "cerchi ancora migliori prospettive",
+          "cerchi ancora nuove occasioni",
+          "cerchi ancora nuove possibilità",
+          "cerchi ancora nuove prospettive",
+          "cerchi davvero diverse occasioni",
+          "cerchi davvero diverse possibilità",
+          "cerchi davvero diverse prospettive",
+          "cerchi davvero migliori occasioni",
+          "cerchi davvero migliori possibilità",
+          "cerchi davvero migliori prospettive",
+          "cerchi davvero nuove occasioni",
+          "cerchi davvero nuove possibilità",
+          "cerchi davvero nuove prospettive",
+          "cerchi sempre diverse occasioni",
+          "cerchi sempre diverse possibilità"
+        ],
+        "rule": "compatibilita_integrale richiede Accept == prodotto cartesiano"
+      },
+      "expected_level": "integral",
+      "rule": "Accept sparso != prodotto cartesiano"
+    },
+    {
+      "id": "NEG5_outside_family",
+      "detected": true,
+      "status": "OK",
+      "result": {
+        "words": [
+          "meriti",
+          "davvero",
+          "nuove",
+          "orizzonti"
+        ],
+        "surface": "meriti davvero nuove orizzonti",
+        "symbols_received": [
+          "square",
+          "triangle",
+          "rhombus",
+          "circle"
+        ],
+        "formal_path": {
+          "level": "formal_path",
+          "status": "PASS",
+          "complete": true,
+          "reason": null,
+          "expected_prefix": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "got": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "missing_vs_prefix": [],
+          "length": 4
+        },
+        "family": {
+          "level": "family",
+          "status": "FAIL",
+          "details": [
+            {
+              "word": "meriti",
+              "symbol": "square",
+              "in_family_slot": true,
+              "status": "PASS"
+            },
+            {
+              "word": "davvero",
+              "symbol": "triangle",
+              "in_family_slot": true,
+              "status": "PASS"
+            },
+            {
+              "word": "nuove",
+              "symbol": "rhombus",
+              "in_family_slot": true,
+              "status": "PASS"
+            },
+            {
+              "word": "orizzonti",
+              "symbol": "circle",
+              "in_family_slot": false,
+              "status": "FAIL"
+            }
+          ],
+          "roles_source": "received_symbols"
+        },
+        "schema_lock": {
+          "level": "schema_lock",
+          "status": "FAIL",
+          "details": [
+            {
+              "form": "meriti",
+              "readings_n": 5,
+              "readings": [
+                {
+                  "form": "meriti",
+                  "lemma": "meritare",
+                  "tag": "VER:ind+pres+2+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "meriti",
+                  "lemma": "meritare",
+                  "tag": "VER:sub+pres+1+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "meriti",
+                  "lemma": "meritare",
+                  "tag": "VER:sub+pres+2+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "meriti",
+                  "lemma": "meritare",
+                  "tag": "VER:sub+pres+3+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "meriti",
+                  "lemma": "merito",
+                  "tag": "NOUN-M:p",
+                  "source": "morphit_048"
+                }
+              ],
+              "require": [
+                "VER:ind+pres+2+s"
+              ],
+              "matched": [
+                {
+                  "form": "meriti",
+                  "lemma": "meritare",
+                  "tag": "VER:ind+pres+2+s",
+                  "source": "morphit_048"
+                }
+              ],
+              "status": "PASS",
+              "reason": null,
+              "word": "meriti",
+              "symbol_role": "square",
+              "failure_kind": null
+            },
+            {
+              "form": "davvero",
+              "readings_n": 1,
+              "readings": [
+                {
+                  "form": "davvero",
+                  "lemma": "davvero",
+                  "tag": "ADV",
+                  "source": "morphit_048"
+                }
+              ],
+              "require": [
+                "ADV"
+              ],
+              "matched": [
+                {
+                  "form": "davvero",
+                  "lemma": "davvero",
+                  "tag": "ADV",
+                  "source": "morphit_048"
+                }
+              ],
+              "status": "PASS",
+              "reason": null,
+              "word": "davvero",
+              "symbol_role": "triangle",
+              "failure_kind": null
+            },
+            {
+              "form": "nuove",
+              "readings_n": 1,
+              "readings": [
+                {
+                  "form": "nuove",
+                  "lemma": "nuovo",
+                  "tag": "ADJ:pos+f+p",
+                  "source": "morphit_048"
+                }
+              ],
+              "require": [
+                "ADJ:pos+f+p"
+              ],
+              "matched": [
+                {
+                  "form": "nuove",
+                  "lemma": "nuovo",
+                  "tag": "ADJ:pos+f+p",
+                  "source": "morphit_048"
+                }
+              ],
+              "status": "PASS",
+              "reason": null,
+              "word": "nuove",
+              "symbol_role": "rhombus",
+              "failure_kind": null
+            },
+            {
+              "form": "orizzonti",
+              "readings_n": 5,
+              "readings": [
+                {
+                  "form": "orizzonti",
+                  "lemma": "orizzontare",
+                  "tag": "VER:ind+pres+2+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "orizzonti",
+                  "lemma": "orizzontare",
+                  "tag": "VER:sub+pres+1+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "orizzonti",
+                  "lemma": "orizzontare",
+                  "tag": "VER:sub+pres+2+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "orizzonti",
+                  "lemma": "orizzontare",
+                  "tag": "VER:sub+pres+3+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "orizzonti",
+                  "lemma": "orizzonte",
+                  "tag": "NOUN-M:p",
+                  "source": "morphit_048"
+                }
+              ],
+              "require": [
+                "NOUN-F:p"
+              ],
+              "matched": [],
+              "status": "FAIL",
+              "reason": "required_morph_reading_absent",
+              "word": "orizzonti",
+              "symbol_role": "circle",
+              "failure_kind": "schema_role_mismatch"
+            }
+          ],
+          "note": "lucchetto Morph-it su schema famiglia; violazione di schema != dimostrazione di errore grammaticale indipendente"
+        },
+        "morphosyntax": {
+          "level": "morphosyntax",
+          "status": "FAIL",
+          "reason": "aligned_schema_evidence_failed",
+          "gaps": [
+            {
+              "word": "orizzonti",
+              "reason": "schema_evidence_fail",
+              "failure_kind": "schema_role_mismatch"
+            }
+          ],
+          "dependent_on": "schema_lock",
+          "note": "FAIL ereditato da evidenze di schema; non prova autonomamente un errore grammaticale italiano"
+        },
+        "valence": {
+          "level": "valence",
+          "status": "PASS",
+          "source": "T-PAS",
+          "lemma": "meritare",
+          "tpas_id": 4585,
+          "allows_nominal_object": true,
+          "matching_patterns": [
+            "[Anything1] meritare | meritarsi [Anything2] | che | di [Event]",
+            "[Anything1] meritare | far meritare [Name] | {stima | fama | onore} a [Anything2]"
+          ],
+          "license": "LICENSE_UNKNOWN",
+          "license_status": "LICENSE_UNKNOWN",
+          "not_semantic_pass": true,
+          "note": "subset S00; LICENSE_UNKNOWN su archivio Sketch Engine; pattern OD nominale != G_sem PASS su ogni sostantivo; non certificazione editoriale; presenza pattern OD non implica G_sem PASS su ogni sostantivo",
+          "perimeter": "S00_three_verbs_tpas_subset"
+        },
+        "semantic_editorial": {
+          "level": "semantic_editorial",
+          "status": "UNKNOWN",
+          "note": "audit umano/AI-assisted ammesso come sperimentale; non override formale"
+        },
+        "overall_machine": "FAIL",
+        "CERTIFIED_BOOK": false
+      },
+      "expected_level": "family",
+      "expected_status": "FAIL",
+      "got": "FAIL"
+    },
+    {
+      "id": "NEG6_density_gt_vocab",
+      "detected": true,
+      "status": "OK",
+      "result": {
+        "N": 2,
+        "N_declared_raw": 2,
+        "duplicate_vocab_entries": 0,
+        "declared_vocab": [
+          "a",
+          "b"
+        ],
+        "printed_vocab": [
+          "a",
+          "b"
+        ],
+        "d": 3,
+        "P_symbol": 1,
+        "P_max": 0,
+        "r_max": 2,
+        "N_required_by_r": 2,
+        "checks_theoretical": {
+          "N_ge_d": false,
+          "P_le_Pmax": false,
+          "N_ge_ceil_Pd_r": true,
+          "has_pages": true,
+          "product_slot_nonempty": true
+        },
+        "checks_actual_pages": {
+          "no_duplicate_page_sets": true,
+          "no_internal_duplicates": false,
+          "density_equals_d": true,
+          "no_forms_outside_vocab": true,
+          "max_freq_le_r_max": true,
+          "printed_subset_of_declared": true,
+          "pages_nonempty": true
+        },
+        "checks": {
+          "N_ge_d": false,
+          "P_le_Pmax": false,
+          "N_ge_ceil_Pd_r": true,
+          "has_pages": true,
+          "product_slot_nonempty": true,
+          "no_duplicate_page_sets": true,
+          "no_internal_duplicates": false,
+          "density_equals_d": true,
+          "no_forms_outside_vocab": true,
+          "max_freq_le_r_max": true,
+          "printed_subset_of_declared": true,
+          "pages_nonempty": true,
+          "no_duplicate_vocab_entries": true
+        },
+        "all_necessary_ok": false,
+        "duplicate_page_sets": 0,
+        "internal_duplicates": true,
+        "wrong_density": false,
+        "forms_outside_vocab": [],
+        "undeclared_printed": [],
+        "unused_declared_vocab": [],
+        "freq_per_form": {
+          "a": 2,
+          "b": 1
+        },
+        "max_freq": 2,
+        "jaccard_pairs": [],
+        "jaccard_mean": null,
+        "jaccard_max": null,
+        "NOTE": "N=forme distinte; dichiarato!=stampato; pagine vuote e prodotto vuoto non validi; max_freq reale deve rispettare r_max"
+      },
+      "expected_level": "all_necessary_ok",
+      "expected_status": false,
+      "got": false
+    },
+    {
+      "id": "NEG7_duplicate_page_order",
+      "detected": true,
+      "status": "OK",
+      "result": {
+        "N": 3,
+        "N_declared_raw": 3,
+        "duplicate_vocab_entries": 0,
+        "declared_vocab": [
+          "meriti",
+          "desideri",
+          "cerchi"
+        ],
+        "printed_vocab": [
+          "desideri",
+          "meriti"
+        ],
+        "d": 2,
+        "P_symbol": 2,
+        "P_max": 3,
+        "r_max": 2,
+        "N_required_by_r": 2,
+        "checks_theoretical": {
+          "N_ge_d": true,
+          "P_le_Pmax": true,
+          "N_ge_ceil_Pd_r": true,
+          "has_pages": true,
+          "product_slot_nonempty": true
+        },
+        "checks_actual_pages": {
+          "no_duplicate_page_sets": false,
+          "no_internal_duplicates": true,
+          "density_equals_d": true,
+          "no_forms_outside_vocab": true,
+          "max_freq_le_r_max": true,
+          "printed_subset_of_declared": true,
+          "pages_nonempty": true
+        },
+        "checks": {
+          "N_ge_d": true,
+          "P_le_Pmax": true,
+          "N_ge_ceil_Pd_r": true,
+          "has_pages": true,
+          "product_slot_nonempty": true,
+          "no_duplicate_page_sets": false,
+          "no_internal_duplicates": true,
+          "density_equals_d": true,
+          "no_forms_outside_vocab": true,
+          "max_freq_le_r_max": true,
+          "printed_subset_of_declared": true,
+          "pages_nonempty": true,
+          "no_duplicate_vocab_entries": true
+        },
+        "all_necessary_ok": false,
+        "duplicate_page_sets": 1,
+        "internal_duplicates": false,
+        "wrong_density": false,
+        "forms_outside_vocab": [],
+        "undeclared_printed": [],
+        "unused_declared_vocab": [
+          "cerchi"
+        ],
+        "freq_per_form": {
+          "meriti": 2,
+          "desideri": 2
+        },
+        "max_freq": 2,
+        "jaccard_pairs": [
+          1.0
+        ],
+        "jaccard_mean": 1.0,
+        "jaccard_max": 1.0,
+        "NOTE": "N=forme distinte; dichiarato!=stampato; pagine vuote e prodotto vuoto non validi; max_freq reale deve rispettare r_max"
+      },
+      "expected_level": "duplicate_page_sets"
+    },
+    {
+      "id": "NEG8_rmax_no_dup_pages",
+      "detected": true,
+      "status": "OK",
+      "result": {
+        "N": 4,
+        "N_declared_raw": 4,
+        "duplicate_vocab_entries": 0,
+        "declared_vocab": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "printed_vocab": [
+          "a",
+          "b",
+          "c"
+        ],
+        "d": 2,
+        "P_symbol": 2,
+        "P_max": 6,
+        "r_max": 1,
+        "N_required_by_r": 4,
+        "checks_theoretical": {
+          "N_ge_d": true,
+          "P_le_Pmax": true,
+          "N_ge_ceil_Pd_r": true,
+          "has_pages": true,
+          "product_slot_nonempty": true
+        },
+        "checks_actual_pages": {
+          "no_duplicate_page_sets": true,
+          "no_internal_duplicates": true,
+          "density_equals_d": true,
+          "no_forms_outside_vocab": true,
+          "max_freq_le_r_max": false,
+          "printed_subset_of_declared": true,
+          "pages_nonempty": true
+        },
+        "checks": {
+          "N_ge_d": true,
+          "P_le_Pmax": true,
+          "N_ge_ceil_Pd_r": true,
+          "has_pages": true,
+          "product_slot_nonempty": true,
+          "no_duplicate_page_sets": true,
+          "no_internal_duplicates": true,
+          "density_equals_d": true,
+          "no_forms_outside_vocab": true,
+          "max_freq_le_r_max": false,
+          "printed_subset_of_declared": true,
+          "pages_nonempty": true,
+          "no_duplicate_vocab_entries": true
+        },
+        "all_necessary_ok": false,
+        "duplicate_page_sets": 0,
+        "internal_duplicates": false,
+        "wrong_density": false,
+        "forms_outside_vocab": [],
+        "undeclared_printed": [],
+        "unused_declared_vocab": [
+          "d"
+        ],
+        "freq_per_form": {
+          "a": 2,
+          "b": 1,
+          "c": 1
+        },
+        "max_freq": 2,
+        "jaccard_pairs": [
+          0.3333333333333333
+        ],
+        "jaccard_mean": 0.3333333333333333,
+        "jaccard_max": 0.3333333333333333,
+        "NOTE": "N=forme distinte; dichiarato!=stampato; pagine vuote e prodotto vuoto non validi; max_freq reale deve rispettare r_max"
+      },
+      "expected_level": "max_freq"
+    },
+    {
+      "id": "NEG9_symbol_order_full_verify",
+      "detected": true,
+      "status": "OK",
+      "result": {
+        "words": [
+          "meriti",
+          "davvero",
+          "nuove",
+          "occasioni"
+        ],
+        "surface": "meriti davvero nuove occasioni",
+        "symbols_received": [
+          "square",
+          "rhombus",
+          "triangle",
+          "circle"
+        ],
+        "formal_path": {
+          "level": "formal_path",
+          "status": "FAIL",
+          "complete": false,
+          "reason": "symbol_order_or_identity",
+          "expected_prefix": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "got": [
+            "square",
+            "rhombus",
+            "triangle",
+            "circle"
+          ],
+          "missing_vs_prefix": [],
+          "length": 4
+        },
+        "family": {
+          "level": "family",
+          "status": "FAIL",
+          "details": [
+            {
+              "word": "meriti",
+              "symbol": "square",
+              "in_family_slot": true,
+              "status": "PASS"
+            },
+            {
+              "word": "davvero",
+              "symbol": "rhombus",
+              "in_family_slot": false,
+              "status": "FAIL"
+            },
+            {
+              "word": "nuove",
+              "symbol": "triangle",
+              "in_family_slot": false,
+              "status": "FAIL"
+            },
+            {
+              "word": "occasioni",
+              "symbol": "circle",
+              "in_family_slot": true,
+              "status": "PASS"
+            }
+          ],
+          "roles_source": "received_symbols"
+        },
+        "schema_lock": {
+          "level": "schema_lock",
+          "status": "PASS",
+          "details": [
+            {
+              "form": "meriti",
+              "readings_n": 5,
+              "readings": [
+                {
+                  "form": "meriti",
+                  "lemma": "meritare",
+                  "tag": "VER:ind+pres+2+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "meriti",
+                  "lemma": "meritare",
+                  "tag": "VER:sub+pres+1+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "meriti",
+                  "lemma": "meritare",
+                  "tag": "VER:sub+pres+2+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "meriti",
+                  "lemma": "meritare",
+                  "tag": "VER:sub+pres+3+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "meriti",
+                  "lemma": "merito",
+                  "tag": "NOUN-M:p",
+                  "source": "morphit_048"
+                }
+              ],
+              "require": [
+                "VER:ind+pres+2+s"
+              ],
+              "matched": [
+                {
+                  "form": "meriti",
+                  "lemma": "meritare",
+                  "tag": "VER:ind+pres+2+s",
+                  "source": "morphit_048"
+                }
+              ],
+              "status": "PASS",
+              "reason": null,
+              "word": "meriti",
+              "symbol_role": "square",
+              "failure_kind": null
+            },
+            {
+              "form": "davvero",
+              "readings_n": 1,
+              "readings": [
+                {
+                  "form": "davvero",
+                  "lemma": "davvero",
+                  "tag": "ADV",
+                  "source": "morphit_048"
+                }
+              ],
+              "require": [
+                "ADV"
+              ],
+              "matched": [
+                {
+                  "form": "davvero",
+                  "lemma": "davvero",
+                  "tag": "ADV",
+                  "source": "morphit_048"
+                }
+              ],
+              "status": "PASS",
+              "reason": null,
+              "word": "davvero",
+              "symbol_role": "triangle",
+              "failure_kind": null
+            },
+            {
+              "form": "nuove",
+              "readings_n": 1,
+              "readings": [
+                {
+                  "form": "nuove",
+                  "lemma": "nuovo",
+                  "tag": "ADJ:pos+f+p",
+                  "source": "morphit_048"
+                }
+              ],
+              "require": [
+                "ADJ:pos+f+p"
+              ],
+              "matched": [
+                {
+                  "form": "nuove",
+                  "lemma": "nuovo",
+                  "tag": "ADJ:pos+f+p",
+                  "source": "morphit_048"
+                }
+              ],
+              "status": "PASS",
+              "reason": null,
+              "word": "nuove",
+              "symbol_role": "rhombus",
+              "failure_kind": null
+            },
+            {
+              "form": "occasioni",
+              "readings_n": 5,
+              "readings": [
+                {
+                  "form": "occasioni",
+                  "lemma": "occasionare",
+                  "tag": "VER:ind+pres+2+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "occasioni",
+                  "lemma": "occasionare",
+                  "tag": "VER:sub+pres+1+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "occasioni",
+                  "lemma": "occasionare",
+                  "tag": "VER:sub+pres+2+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "occasioni",
+                  "lemma": "occasionare",
+                  "tag": "VER:sub+pres+3+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "occasioni",
+                  "lemma": "occasione",
+                  "tag": "NOUN-F:p",
+                  "source": "morphit_048"
+                }
+              ],
+              "require": [
+                "NOUN-F:p"
+              ],
+              "matched": [
+                {
+                  "form": "occasioni",
+                  "lemma": "occasione",
+                  "tag": "NOUN-F:p",
+                  "source": "morphit_048"
+                }
+              ],
+              "status": "PASS",
+              "reason": null,
+              "word": "occasioni",
+              "symbol_role": "circle",
+              "failure_kind": null
+            }
+          ],
+          "note": "lucchetto Morph-it su schema famiglia; violazione di schema != dimostrazione di errore grammaticale indipendente"
+        },
+        "morphosyntax": {
+          "level": "morphosyntax",
+          "status": "PASS",
+          "dependent_on": "schema_lock",
+          "note": "S00: accordo ereditato dal lucchetto Morph-it dello schema; non prova morfologica indipendente"
+        },
+        "valence": {
+          "level": "valence",
+          "status": "PASS",
+          "source": "T-PAS",
+          "lemma": "meritare",
+          "tpas_id": 4585,
+          "allows_nominal_object": true,
+          "matching_patterns": [
+            "[Anything1] meritare | meritarsi [Anything2] | che | di [Event]",
+            "[Anything1] meritare | far meritare [Name] | {stima | fama | onore} a [Anything2]"
+          ],
+          "license": "LICENSE_UNKNOWN",
+          "license_status": "LICENSE_UNKNOWN",
+          "not_semantic_pass": true,
+          "note": "subset S00; LICENSE_UNKNOWN su archivio Sketch Engine; pattern OD nominale != G_sem PASS su ogni sostantivo; non certificazione editoriale; presenza pattern OD non implica G_sem PASS su ogni sostantivo",
+          "perimeter": "S00_three_verbs_tpas_subset"
+        },
+        "semantic_editorial": {
+          "level": "semantic_editorial",
+          "status": "UNKNOWN",
+          "note": "audit umano/AI-assisted ammesso come sperimentale; non override formale"
+        },
+        "overall_machine": "FAIL",
+        "CERTIFIED_BOOK": false
+      },
+      "expected_level": "formal_path",
+      "expected_status": "FAIL",
+      "got": "FAIL"
+    },
+    {
+      "id": "NEG10_missing_reading",
+      "detected": true,
+      "status": "OK",
+      "result": {
+        "words": [
+          "tavolo",
+          "davvero",
+          "nuove",
+          "occasioni"
+        ],
+        "surface": "tavolo davvero nuove occasioni",
+        "symbols_received": [
+          "square",
+          "triangle",
+          "rhombus",
+          "circle"
+        ],
+        "formal_path": {
+          "level": "formal_path",
+          "status": "PASS",
+          "complete": true,
+          "reason": null,
+          "expected_prefix": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "got": [
+            "square",
+            "triangle",
+            "rhombus",
+            "circle"
+          ],
+          "missing_vs_prefix": [],
+          "length": 4
+        },
+        "family": {
+          "level": "family",
+          "status": "FAIL",
+          "details": [
+            {
+              "word": "tavolo",
+              "symbol": "square",
+              "in_family_slot": false,
+              "status": "FAIL"
+            },
+            {
+              "word": "davvero",
+              "symbol": "triangle",
+              "in_family_slot": true,
+              "status": "PASS"
+            },
+            {
+              "word": "nuove",
+              "symbol": "rhombus",
+              "in_family_slot": true,
+              "status": "PASS"
+            },
+            {
+              "word": "occasioni",
+              "symbol": "circle",
+              "in_family_slot": true,
+              "status": "PASS"
+            }
+          ],
+          "roles_source": "received_symbols"
+        },
+        "schema_lock": {
+          "level": "schema_lock",
+          "status": "FAIL",
+          "details": [
+            {
+              "form": "tavolo",
+              "readings_n": 1,
+              "readings": [
+                {
+                  "form": "tavolo",
+                  "lemma": "tavolo",
+                  "tag": "NOUN-M:s",
+                  "source": "morphit_048"
+                }
+              ],
+              "require": [
+                "VER:ind+pres+2+s"
+              ],
+              "matched": [],
+              "status": "FAIL",
+              "reason": "required_morph_reading_absent",
+              "word": "tavolo",
+              "symbol_role": "square",
+              "failure_kind": "schema_role_mismatch"
+            },
+            {
+              "form": "davvero",
+              "readings_n": 1,
+              "readings": [
+                {
+                  "form": "davvero",
+                  "lemma": "davvero",
+                  "tag": "ADV",
+                  "source": "morphit_048"
+                }
+              ],
+              "require": [
+                "ADV"
+              ],
+              "matched": [
+                {
+                  "form": "davvero",
+                  "lemma": "davvero",
+                  "tag": "ADV",
+                  "source": "morphit_048"
+                }
+              ],
+              "status": "PASS",
+              "reason": null,
+              "word": "davvero",
+              "symbol_role": "triangle",
+              "failure_kind": null
+            },
+            {
+              "form": "nuove",
+              "readings_n": 1,
+              "readings": [
+                {
+                  "form": "nuove",
+                  "lemma": "nuovo",
+                  "tag": "ADJ:pos+f+p",
+                  "source": "morphit_048"
+                }
+              ],
+              "require": [
+                "ADJ:pos+f+p"
+              ],
+              "matched": [
+                {
+                  "form": "nuove",
+                  "lemma": "nuovo",
+                  "tag": "ADJ:pos+f+p",
+                  "source": "morphit_048"
+                }
+              ],
+              "status": "PASS",
+              "reason": null,
+              "word": "nuove",
+              "symbol_role": "rhombus",
+              "failure_kind": null
+            },
+            {
+              "form": "occasioni",
+              "readings_n": 5,
+              "readings": [
+                {
+                  "form": "occasioni",
+                  "lemma": "occasionare",
+                  "tag": "VER:ind+pres+2+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "occasioni",
+                  "lemma": "occasionare",
+                  "tag": "VER:sub+pres+1+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "occasioni",
+                  "lemma": "occasionare",
+                  "tag": "VER:sub+pres+2+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "occasioni",
+                  "lemma": "occasionare",
+                  "tag": "VER:sub+pres+3+s",
+                  "source": "morphit_048"
+                },
+                {
+                  "form": "occasioni",
+                  "lemma": "occasione",
+                  "tag": "NOUN-F:p",
+                  "source": "morphit_048"
+                }
+              ],
+              "require": [
+                "NOUN-F:p"
+              ],
+              "matched": [
+                {
+                  "form": "occasioni",
+                  "lemma": "occasione",
+                  "tag": "NOUN-F:p",
+                  "source": "morphit_048"
+                }
+              ],
+              "status": "PASS",
+              "reason": null,
+              "word": "occasioni",
+              "symbol_role": "circle",
+              "failure_kind": null
+            }
+          ],
+          "note": "lucchetto Morph-it su schema famiglia; violazione di schema != dimostrazione di errore grammaticale indipendente"
+        },
+        "morphosyntax": {
+          "level": "morphosyntax",
+          "status": "FAIL",
+          "reason": "aligned_schema_evidence_failed",
+          "gaps": [
+            {
+              "word": "tavolo",
+              "reason": "schema_evidence_fail",
+              "failure_kind": "schema_role_mismatch"
+            }
+          ],
+          "dependent_on": "schema_lock",
+          "note": "FAIL ereditato da evidenze di schema; non prova autonomamente un errore grammaticale italiano"
+        },
+        "valence": {
+          "level": "valence",
+          "status": "FAIL",
+          "reason": "surface_not_in_tpas_map",
+          "surface": "tavolo",
+          "source": "T-PAS",
+          "perimeter": "S00_three_verbs_tpas_subset",
+          "not_semantic_pass": true,
+          "note": "presenza pattern OD non implica G_sem PASS su ogni sostantivo"
+        },
+        "semantic_editorial": {
+          "level": "semantic_editorial",
+          "status": "UNKNOWN",
+          "note": "audit umano/AI-assisted ammesso come sperimentale; non override formale"
+        },
+        "overall_machine": "FAIL",
+        "CERTIFIED_BOOK": false
+      },
+      "expected_level": "schema_lock",
+      "expected_status": "FAIL",
+      "got": "FAIL"
+    },
+    {
+      "id": "NEG11_morphosyntax_empty_evidence",
+      "detected": true,
+      "status": "OK",
+      "result": {
+        "level": "morphosyntax",
+        "status": "UNKNOWN",
+        "reason": "no_schema_evidence",
+        "note": "non trasformare assenza di evidenze in PASS"
+      },
+      "expected_level": "morphosyntax",
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "NEG12_morphosyntax_fake_pass",
+      "detected": true,
+      "status": "OK",
+      "result": {
+        "level": "morphosyntax",
+        "status": "UNKNOWN",
+        "reason": "evidence_count_mismatch",
+        "n_words": 4,
+        "n_evidence": 1
+      },
+      "expected_level": "morphosyntax"
+    },
+    {
+      "id": "NEG13_empty_pages",
+      "detected": true,
+      "status": "OK",
+      "result": {
+        "N": 3,
+        "N_declared_raw": 3,
+        "duplicate_vocab_entries": 0,
+        "declared_vocab": [
+          "a",
+          "b",
+          "c"
+        ],
+        "printed_vocab": [],
+        "d": 2,
+        "P_symbol": 0,
+        "P_max": 3,
+        "r_max": 2,
+        "N_required_by_r": 0,
+        "checks_theoretical": {
+          "N_ge_d": true,
+          "P_le_Pmax": true,
+          "N_ge_ceil_Pd_r": true,
+          "has_pages": false,
+          "product_slot_nonempty": true
+        },
+        "checks_actual_pages": {
+          "no_duplicate_page_sets": true,
+          "no_internal_duplicates": true,
+          "density_equals_d": false,
+          "no_forms_outside_vocab": true,
+          "max_freq_le_r_max": false,
+          "printed_subset_of_declared": true,
+          "pages_nonempty": false
+        },
+        "checks": {
+          "N_ge_d": true,
+          "P_le_Pmax": true,
+          "N_ge_ceil_Pd_r": true,
+          "has_pages": false,
+          "product_slot_nonempty": true,
+          "no_duplicate_page_sets": true,
+          "no_internal_duplicates": true,
+          "density_equals_d": false,
+          "no_forms_outside_vocab": true,
+          "max_freq_le_r_max": false,
+          "printed_subset_of_declared": true,
+          "pages_nonempty": false,
+          "no_duplicate_vocab_entries": true
+        },
+        "all_necessary_ok": false,
+        "duplicate_page_sets": 0,
+        "internal_duplicates": false,
+        "wrong_density": false,
+        "forms_outside_vocab": [],
+        "undeclared_printed": [],
+        "unused_declared_vocab": [
+          "a",
+          "b",
+          "c"
+        ],
+        "freq_per_form": {},
+        "max_freq": 0,
+        "jaccard_pairs": [],
+        "jaccard_mean": null,
+        "jaccard_max": null,
+        "NOTE": "N=forme distinte; dichiarato!=stampato; pagine vuote e prodotto vuoto non validi; max_freq reale deve rispettare r_max"
+      },
+      "expected_level": "has_pages"
+    },
+    {
+      "id": "NEG14_dup_vocab",
+      "detected": true,
+      "status": "OK",
+      "result": {
+        "N": 2,
+        "N_declared_raw": 3,
+        "duplicate_vocab_entries": 1,
+        "declared_vocab": [
+          "a",
+          "a",
+          "b"
+        ],
+        "printed_vocab": [
+          "a",
+          "b"
+        ],
+        "d": 2,
+        "P_symbol": 1,
+        "P_max": 1,
+        "r_max": 2,
+        "N_required_by_r": 1,
+        "checks_theoretical": {
+          "N_ge_d": true,
+          "P_le_Pmax": true,
+          "N_ge_ceil_Pd_r": true,
+          "has_pages": true,
+          "product_slot_nonempty": true
+        },
+        "checks_actual_pages": {
+          "no_duplicate_page_sets": true,
+          "no_internal_duplicates": true,
+          "density_equals_d": true,
+          "no_forms_outside_vocab": true,
+          "max_freq_le_r_max": true,
+          "printed_subset_of_declared": true,
+          "pages_nonempty": true
+        },
+        "checks": {
+          "N_ge_d": true,
+          "P_le_Pmax": true,
+          "N_ge_ceil_Pd_r": true,
+          "has_pages": true,
+          "product_slot_nonempty": true,
+          "no_duplicate_page_sets": true,
+          "no_internal_duplicates": true,
+          "density_equals_d": true,
+          "no_forms_outside_vocab": true,
+          "max_freq_le_r_max": true,
+          "printed_subset_of_declared": true,
+          "pages_nonempty": true,
+          "no_duplicate_vocab_entries": false
+        },
+        "all_necessary_ok": false,
+        "duplicate_page_sets": 0,
+        "internal_duplicates": false,
+        "wrong_density": false,
+        "forms_outside_vocab": [],
+        "undeclared_printed": [],
+        "unused_declared_vocab": [],
+        "freq_per_form": {
+          "a": 1,
+          "b": 1
+        },
+        "max_freq": 1,
+        "jaccard_pairs": [],
+        "jaccard_mean": null,
+        "jaccard_max": null,
+        "NOTE": "N=forme distinte; dichiarato!=stampato; pagine vuote e prodotto vuoto non validi; max_freq reale deve rispettare r_max"
+      },
+      "expected_level": "duplicate_vocab_entries"
+    },
+    {
+      "id": "NEG15_partial_wrong_path_fail",
+      "detected": true,
+      "status": "OK",
+      "result": {
+        "words": [
+          "meriti",
+          "davvero"
+        ],
+        "symbols_received": [
+          "square",
+          "rhombus"
+        ],
+        "formal_path": {
+          "level": "formal_path",
+          "status": "FAIL",
+          "complete": false,
+          "reason": "symbol_order_or_identity",
+          "expected_prefix": [
+            "square",
+            "triangle"
+          ],
+          "got": [
+            "square",
+            "rhombus"
+          ],
+          "missing_vs_prefix": [
+            "triangle"
+          ],
+          "length": 2
+        },
+        "family": {
+          "level": "family",
+          "status": "FAIL",
+          "details": [
+            {
+              "word": "meriti",
+              "symbol": "square",
+              "in_family_slot": true,
+              "status": "PASS"
+            },
+            {
+              "word": "davvero",
+              "symbol": "rhombus",
+              "in_family_slot": false,
+              "status": "FAIL"
+            }
+          ],
+          "roles_source": "received_symbols"
+        },
+        "schema_lock": {
+          "level": "schema_lock",
+          "status": "UNKNOWN",
+          "reason": "incomplete"
+        },
+        "morphosyntax": {
+          "level": "morphosyntax",
+          "status": "UNKNOWN"
+        },
+        "valence": {
+          "level": "valence",
+          "status": "UNKNOWN"
+        },
+        "semantic_editorial": {
+          "level": "semantic_editorial",
+          "status": "UNKNOWN"
+        },
+        "overall_machine": "FAIL",
+        "CERTIFIED_BOOK": false
+      },
+      "expected_level": "formal_path"
+    }
+  ],
+  "all_detected": true,
+  "n": 15
+}

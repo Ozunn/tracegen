@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "sizes": [
+    {
+      "font_pt": 10.5,
+      "forms": 300,
+      "word_lines": 40,
+      "word_lines_available": 38,
+      "words_fit_one_page": false,
+      "triple_lines": 43,
+      "triple_lines_available": 38,
+      "triples_fit_one_page": false,
+      "labeled_lines": 69,
+      "labeled_fit_one_page": false,
+      "diagnostic_only": true
+    },
+    {
+      "font_pt": 10.0,
+      "forms": 300,
+      "word_lines": 35,
+      "word_lines_available": 40,
+      "words_fit_one_page": true,
+      "triple_lines": 37,
+      "triple_lines_available": 40,
+      "triples_fit_one_page": true,
+      "labeled_lines": 58,
+      "labeled_fit_one_page": false,
+      "diagnostic_only": true
+    },
+    {
+      "font_pt": 9.5,
+      "forms": 300,
+      "word_lines": 35,
+      "word_lines_available": 43,
+      "words_fit_one_page": true,
+      "triple_lines": 37,
+      "triple_lines_available": 43,
+      "triples_fit_one_page": true,
+      "labeled_lines": 58,
+      "labeled_fit_one_page": false,
+      "diagnostic_only": true
+    }
+  ],
+  "distinct_forms_sampled": 300,
+  "not_a_corpus": true
+}

@@ -1,0 +1,8 @@
+{
+  "identical": true,
+  "mismatches": [],
+  "rc_A": 0,
+  "rc_B": 0,
+  "tail_A": "eck/test_m2_m3_018.py rc= 0\ncertificate/certifier_v5.py rc= 0\nmcheck/state_table_k04.py rc= 0\nbook/build_micro_book_k03.py rc= 0\ntools/parity_ui_engine_016.py rc= 0\n{\n  \"all_rc0\": true,\n  \"CLAIM\": \"CERTIFICATE_PROPOSED\",\n  \"LEVEL_B_technical\": true,\n  \"M2\": true,\n  \"M3\": true,\n  \"M4\": true,\n  \"B\": 3.0,\n  \"B_kind\": \"EXACT\",\n  \"best\": [\n    \"quiete\",\n    \"nasce\",\n    \"dentro\"\n  ],\n  \"LOCK\": false\n}\n",
+  "tail_B": "eck/test_m2_m3_018.py rc= 0\ncertificate/certifier_v5.py rc= 0\nmcheck/state_table_k04.py rc= 0\nbook/build_micro_book_k03.py rc= 0\ntools/parity_ui_engine_016.py rc= 0\n{\n  \"all_rc0\": true,\n  \"CLAIM\": \"CERTIFICATE_PROPOSED\",\n  \"LEVEL_B_technical\": true,\n  \"M2\": true,\n  \"M3\": true,\n  \"M4\": true,\n  \"B\": 3.0,\n  \"B_kind\": \"EXACT\",\n  \"best\": [\n    \"quiete\",\n    \"nasce\",\n    \"dentro\"\n  ],\n  \"LOCK\": false\n}\n"
+}

@@ -1,0 +1,15 @@
+{
+  "forms_n": 319,
+  "counts": {
+    "OPERATIVE": 6,
+    "VALIDATED": 0,
+    "PARTIAL": 311,
+    "PROFILED": 2
+  },
+  "complete_n": 6,
+  "horizon_declared_legacy": 8,
+  "max_formulation_len": 9,
+  "formulations_longer_than_8": 4,
+  "horizon_fix": "horizon operativo consigliato >= 9",
+  "EDITORIALLY_APPROVED": false
+}

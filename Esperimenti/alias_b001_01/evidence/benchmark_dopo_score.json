@@ -1,0 +1,17 @@
+{
+  "n": 28,
+  "answered": 28,
+  "correct_decisions": 28,
+  "false_accept": 0,
+  "false_reject": 0,
+  "unknown": 0,
+  "root_mismatch": 0,
+  "root_missing": 0,
+  "policy_false_accept": 0,
+  "policy_review_bypassed": 0,
+  "missing": [],
+  "errors": [],
+  "coverage": 1.0,
+  "accuracy_answered": 1.0,
+  "gate_regression_only": true
+}

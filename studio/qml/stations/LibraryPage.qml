@@ -3,80 +3,189 @@ import QtQuick.Controls
 import QtQuick.Layouts
 import QtQuick.Dialogs
 import "../components"
+import "libraryPhraseFilter.js" as PhraseFilter
 
 Item {
     id: page
+    objectName: "libraryPage"
     property var bridge
     property var rows: []
     property var sources: []
     property var hiddenRows: []
+    property var qaFlagIds: ({})
+    property var current: null
+    property string currentId: ""
     property int selected: -1
     property int hiddenN: 0
-    property bool showHidden: false
+    property int qaFlaggedN: 0
+    property int activeN: 0
+    property string visibilityMode: "active"
+    property bool onlyQa: false
     property string debugInfo: ""
-    property string cascadeMsg: ""
+    property string qaIdBlob: ""
+    property int qaInView: 0
+    property string viewNote: ""
+    property string searchText: ""
+    property bool bootLoaded: false
+    property bool prefsReady: false
+    // 0 Sorgenti · 1 Frasi · 2 Pulizia · 3 Blacklist
+    property int mainTab: 1
+    // Salto Frasi → Pulizia con frase precaricata
+    property string puliziaFocusId: ""
+    property string puliziaFocusText: ""
+    property int puliziaFocusTick: 0
 
     function persist() {
-        if (!bridge) return
-        var id = selected >= 0 && selected < rows.length ? rows[selected].id : ""
+        if (!prefsReady || !bridge) return
+        var id = page.currentId || ""
         bridge.saveUiPrefs(JSON.stringify({
-            library: { search: search.text, selected_id: id, show_hidden: page.showHidden }
+            library: {
+                search: page.searchText,
+                selected_id: id,
+                visibility_mode: page.visibilityMode,
+                show_hidden: page.visibilityMode !== "active",
+                only_qa: page.onlyQa,
+                main_tab: page.mainTab
+            }
         }))
     }
 
-    function refresh() {
-        if (!bridge) { rows = []; return }
-        try {
-            var raw = JSON.parse(bridge.listPhrasesCascade(search.text, page.showHidden))
-            var rs = raw.rows || []
-            var copy = []
-            for (var i = 0; i < rs.length; i++) {
-                copy.push({
-                    id: rs[i].id || "",
-                    n: rs[i].n || (i + 1),
-                    text: rs[i].text || "",
-                    source: rs[i].source || "",
-                    provenance: rs[i].provenance || rs[i].source || "",
-                    source_path: rs[i].source_path || "",
-                    source_url: rs[i].source_url || "",
-                    rights: rs[i].rights || "",
-                    black_hits: rs[i].black_hits || [],
-                    has_passport: !!rs[i].has_passport,
-                    cascade_hidden: !!rs[i].cascade_hidden,
-                    screen_status: rs[i].screen_status || "",
-                    screen_ok: !!rs[i].screen_ok
-                })
-            }
-            rows = copy
-            hiddenN = raw.hidden_n || 0
-            hiddenRows = raw.hidden_rows || []
-            cascadeMsg = raw.message || ""
-            debugInfo = "ok n=" + rows.length + " nascoste=" + hiddenN
-            var src = JSON.parse(bridge.listSources())
-            sources = src.rows || []
-            try {
-                var prefs = (JSON.parse(bridge.getUiPrefs()).ui_prefs || {}).library || {}
-                if (prefs.selected_id) {
-                    for (var j = 0; j < rows.length; j++) {
-                        if (rows[j].id === prefs.selected_id) { selected = j; break }
-                    }
-                }
-            } catch (e2) {}
-        } catch (e) {
-            rows = []
-            debugInfo = "err " + e
-        }
+    function setVisibility(mode) {
+        page.visibilityMode = mode
+        refresh()
+        persist()
     }
 
-    function grantPassport(pid) {
-        if (!bridge || !pid) return
-        bridge.grantPhrasePassport(pid)
-        refresh()
+    function clearSelection() {
+        selected = -1
+        current = null
+        currentId = ""
+        if (browsePane)
+            browsePane.presentSelection()
+        persist()
     }
 
     function selectRow(i) {
+        if (i < 0 || i >= rows.length) {
+            clearSelection()
+            return
+        }
+        current = Object.assign({}, rows[i])
+        currentId = current.id || ""
         selected = i
+        if (browsePane)
+            browsePane.presentSelection()
         persist()
+    }
+
+    function restoreSelection(preferredId) {
+        var want = preferredId || page.currentId || ""
+        if (want) {
+            for (var j = 0; j < rows.length; j++) {
+                if (rows[j].id === want) {
+                    selectRow(j)
+                    return
+                }
+            }
+        }
+        if (rows.length > 0)
+            selectRow(0)
+        else
+            clearSelection()
+    }
+
+    function openInPulizia(pid, text) {
+        page.puliziaFocusId = pid || ""
+        page.puliziaFocusText = text || ""
+        page.puliziaFocusTick = page.puliziaFocusTick + 1
+        page.mainTab = 2
+        page.persist()
+    }
+
+    function refreshSources() {
+        if (!bridge) return
+        try {
+            var src = JSON.parse(bridge.listSources())
+            sources = src.rows || []
+        } catch (e) {}
+    }
+
+    function refreshPhrases() {
+        if (!bridge) { rows = []; return }
+        var keepId = page.currentId || ""
+        try {
+            var raw = JSON.parse(bridge.listPhrasesVisibility(page.searchText, page.visibilityMode))
+            var got = PhraseFilter.takeRows(
+                raw.rows || [], page.qaIdBlob, page.qaFlagIds, page.onlyQa
+            )
+            rows = got.rows
+            hiddenN = raw.hidden_n || 0
+            activeN = raw.active_n || 0
+            hiddenRows = raw.hidden_rows || []
+            qaInView = got.qaHit
+            viewNote = PhraseFilter.viewNote(
+                page.visibilityMode, page.onlyQa, rows.length,
+                activeN, hiddenN, qaFlaggedN, got.qaHit
+            )
+            if (raw.diagnostic_note)
+                viewNote = viewNote + " " + raw.diagnostic_note
+            debugInfo = viewNote
+            restoreSelection(keepId)
+        } catch (e) {
+            rows = []
+            qaInView = 0
+            viewNote = "Elenco non letto"
+            debugInfo = viewNote
+        }
+    }
+
+    function refresh() {
+        // Carica solo cio' che serve alla scheda corrente (niente doppio lavoro UI).
+        if (page.mainTab === 1)
+            refreshPhrases()
+        else
+            refreshSources()
+    }
+
+    function refreshAfterMutation() {
+        // Dopo import/delete: invalida entrambe le viste.
+        refreshSources()
+        if (page.mainTab === 1 || page.mainTab === 3)
+            refreshPhrases()
+    }
+
+    function loadQaCache() {
+        if (!bridge) return
+        try {
+            var last = JSON.parse(bridge.libraryQaLast())
+            var packed = PhraseFilter.packQa(last.rows || [])
+            qaFlagIds = packed.map
+            qaIdBlob = packed.blob
+            qaFlaggedN = packed.n
+        } catch (e) {}
+    }
+
+    function runQaScan() {
+        if (!bridge) return
+        var raw = JSON.parse(bridge.scanLibraryResiduals())
+        var packed = PhraseFilter.packQa(raw.rows || [])
+        qaFlagIds = packed.map
+        qaIdBlob = packed.blob
+        qaFlaggedN = packed.n
+        refreshPhrases()
+    }
+
+    function toggleLock(pid) {
+        if (!bridge || !pid) return
+        // dataChanged dal bridge aggiorna la lista (niente secondo refresh).
+        bridge.toggleLibraryLock(pid)
+    }
+
+    function banPhrase(pid, text) {
+        if (!bridge || !pid) return
+        bridge.phraseBlacklistAdd(pid, text || "")
+        bridge.removePhrase(pid)
+        clearSelection()
     }
 
     FileDialog {
@@ -89,14 +198,14 @@ Item {
             for (var i = 0; i < selectedFiles.length; i++)
                 paths.push(selectedFiles[i].toString().replace("file:///", "").replace("file://", ""))
             bridge.importFiles(JSON.stringify(paths))
-            refresh()
+            refreshAfterMutation()
         }
     }
 
     ColumnLayout {
         anchors.fill: parent
         anchors.margins: 16
-        spacing: 10
+        spacing: 8
 
         RowLayout {
             Text {
@@ -106,240 +215,167 @@ Item {
                 font.family: Theme.serifFont
                 Layout.fillWidth: true
             }
-            StatusChip { label: page.rows.length + " frasi"; tone: "accent" }
+            StatusChip { label: page.rows.length + " in vista"; tone: "accent" }
+            StatusChip { label: page.activeN + " ammesse"; tone: "neutral" }
             StatusChip {
-                visible: page.hiddenN > 0 || page.showHidden
-                label: page.hiddenN + " nascoste"
-                tone: page.hiddenN ? "warn" : "neutral"
+                visible: page.hiddenN > 0
+                label: page.hiddenN + " non attive"
+                tone: "warn"
             }
-            DarkCheckBox {
-                text: "Mostra nascoste"
-                checked: page.showHidden
-                textColor: Theme.textDim
-                Layout.preferredWidth: 150
-                onToggled: function (on) {
-                    page.showHidden = on
-                    refresh(); persist()
-                }
+            StatusChip {
+                visible: page.qaFlaggedN > 0
+                label: page.qaInView + "/" + page.qaFlaggedN + " residui"
+                tone: "warn"
             }
             IconButton {
                 iconName: "download"
                 tip: "Importa file esterni"
-                primary: true
                 onClicked: openDlg.open()
             }
             IconButton {
                 iconName: "plus"
-                tip: "Carica tutte le sorgenti validate"
-                onClicked: { bridge.importAllValidatedSources(); refresh() }
-            }
-            IconButton {
-                iconName: "refresh-cw"
-                tip: "Aggiorna elenco"
-                onClicked: refresh()
+                tip: "Importa tutte le sorgenti validate"
+                onClicked: { bridge.importAllValidatedSources(); refreshAfterMutation() }
             }
         }
 
-        Text {
-            text: "Sorgenti validate (clic = carica). In elenco vedi soprattutto le frasi ammesse dal controllo meccanico; blacklist e quarantena restano nascoste (spunta «Mostra nascoste» per vederle)."
-                  + (page.cascadeMsg ? (" · " + page.cascadeMsg) : "")
-            color: Theme.textDim
-            wrapMode: Text.WordWrap
+        LibrarySeedBanner {
             Layout.fillWidth: true
-            font.pixelSize: 12
-        }
-
-        LibrarySourcesStrip {
             bridge: page.bridge
-            sources: page.sources
-            onImported: page.refresh()
         }
 
-        DarkField {
-            id: search
-            placeholderText: "Cerca nel testo o provenienza…"
+        TabBar {
+            id: tabs
             Layout.fillWidth: true
-            onTextChanged: { refresh(); persist() }
-        }
-
-        SplitView {
-            Layout.fillWidth: true
-            Layout.fillHeight: true
-            orientation: Qt.Horizontal
-            handle: Rectangle { implicitWidth: 4; color: Theme.border }
-
-            Rectangle {
-                SplitView.preferredWidth: parent.width * 0.42
-                SplitView.minimumWidth: 240
+            currentIndex: page.mainTab
+            onCurrentIndexChanged: {
+                page.mainTab = currentIndex
+                if (!page.prefsReady) return
+                if (currentIndex === 0)
+                    Qt.callLater(function () { sourcesPane.refresh() })
+                else if (currentIndex === 1)
+                    Qt.callLater(function () { page.refreshPhrases() })
+                else if (currentIndex === 2)
+                    Qt.callLater(function () { puliziaPane.ensureReady() })
+                else if (currentIndex === 3)
+                    Qt.callLater(function () { blPanel.refresh() })
+                page.persist()
+            }
+            background: Rectangle {
                 color: Theme.surface
                 radius: Theme.radius
                 border.color: Theme.border
-                ListView {
-                    id: list
-                    anchors.fill: parent
-                    anchors.margins: 6
-                    clip: true
-                    model: page.rows
-                    delegate: Rectangle {
-                        required property var modelData
-                        required property int index
-                        width: list.width
-                        height: 54
-                        radius: 6
-                        color: page.selected === index ? Theme.accentSoft : (index % 2 ? Theme.elevated : "transparent")
-                        border.color: page.selected === index ? Theme.accent : "transparent"
-                        MouseArea {
-                            anchors.fill: parent
-                            hoverEnabled: true
-                            cursorShape: Qt.PointingHandCursor
-                            onClicked: page.selectRow(index)
-                        }
-                        RowLayout {
-                            anchors.fill: parent
-                            anchors.margins: 8
-                            opacity: modelData.cascade_hidden ? 0.45 : 1.0
-                            Text {
-                                text: String(modelData.n)
-                                color: Theme.accent
-                                font.bold: true
-                                Layout.preferredWidth: 36
-                            }
-                            Text {
-                                Layout.fillWidth: true
-                                text: modelData.text
-                                color: modelData.cascade_hidden ? Theme.textDim : Theme.text
-                                elide: Text.ElideRight
-                                font.pixelSize: 13
-                            }
-                            StatusChip {
-                                visible: !!modelData.has_passport
-                                label: "passport"
-                                tone: "accent"
-                            }
-                            StatusChip {
-                                label: (modelData.provenance || modelData.source || "").slice(0, 16)
-                                tone: "neutral"
-                            }
-                        }
-                    }
-                }
-                Text {
-                    anchors.centerIn: parent
-                    visible: page.rows.length === 0
-                    text: "Nessuna frase.\nCarica una sorgente sopra.\n" + page.debugInfo
-                    color: Theme.textDim
-                    horizontalAlignment: Text.AlignHCenter
-                }
             }
-
-            Rectangle {
-                SplitView.fillWidth: true
-                color: Theme.panel
-                radius: Theme.radius
-                border.color: Theme.border
-                ColumnLayout {
-                    anchors.fill: parent
-                    anchors.margins: 14
-                    spacing: 10
-                    Text {
-                        text: page.selected >= 0 ? ("Frase #" + page.rows[page.selected].n) : "Anteprima"
-                        color: Theme.text
-                        font.pixelSize: 16
-                    }
-                    ScrollView {
-                        id: libPreviewScroll
-                        Layout.fillWidth: true
-                        Layout.fillHeight: true
-                        clip: true
-                        contentWidth: availableWidth
-                        Text {
-                            width: libPreviewScroll.availableWidth
-                            wrapMode: Text.WordWrap
-                            text: page.selected >= 0 ? page.rows[page.selected].text : "Seleziona una frase a sinistra"
-                            color: Theme.text
-                            font.pixelSize: 18
-                            font.family: Theme.serifFont
-                        }
-                    }
-                    Text {
-                        visible: page.selected >= 0
-                        text: "Provenienza: " + (page.rows[page.selected].provenance || page.rows[page.selected].source || "—")
-                              + (page.rows[page.selected].rights ? (" · " + page.rows[page.selected].rights) : "")
-                        color: Theme.textDim
-                        wrapMode: Text.WordWrap
-                        Layout.fillWidth: true
-                        font.pixelSize: 11
-                    }
-                    Text {
-                        visible: page.selected >= 0 && (page.rows[page.selected].black_hits || []).length > 0
-                        text: "Forme in blacklist: "
-                              + (page.rows[page.selected].black_hits || []).join(", ")
-                              + (page.rows[page.selected].has_passport
-                                 ? " · passport attivo (eccezione sulla frase)"
-                                 : " · nasconde la frase finché non dai passport o ripristini la forma")
-                        color: Theme.warn
-                        wrapMode: Text.WordWrap
-                        Layout.fillWidth: true
-                        font.pixelSize: 11
-                    }
-                    RowLayout {
-                        visible: page.selected >= 0
-                        IconButton {
-                            iconName: "lock-open"
-                            tip: page.rows[page.selected].has_passport
-                                 ? "Passport gia attivo"
-                                 : "Passport: mostra questa frase nonostante la blacklist"
-                            enabled: !page.rows[page.selected].has_passport
-                                     && (page.rows[page.selected].black_hits || []).length > 0
-                            onClicked: page.grantPassport(page.rows[page.selected].id)
-                        }
-                        IconButton {
-                            iconName: "folder"
-                            tip: "Apri cartella sorgente"
-                            enabled: !!(page.rows[page.selected].source_path)
-                            onClicked: bridge.openSourcePath(page.rows[page.selected].source_path)
-                        }
-                        IconButton {
-                            iconName: "link"
-                            tip: "Apri questa frase in Alias"
-                            primary: true
-                            onClicked: bridge.goToStation(2, page.rows[page.selected].id)
-                        }
-                        IconButton {
-                            iconName: "trash-2"
-                            tip: "Rimuovi frase"
-                            danger: true
-                            onClicked: {
-                                bridge.removePhrase(page.rows[page.selected].id)
-                                selected = -1
-                                refresh()
-                            }
-                        }
-                        Item { Layout.fillWidth: true }
-                    }
-                }
-            }
+            LibraryDarkTabButton { text: "Sorgenti" }
+            LibraryDarkTabButton { text: "Frasi" }
+            LibraryDarkTabButton { text: "Pulizia" }
+            LibraryDarkTabButton { text: "Blacklist frasi" }
         }
+
+        LibrarySourcesPane {
+            id: sourcesPane
+            visible: page.mainTab === 0
+            Layout.fillWidth: true
+            Layout.fillHeight: true
+            page: page
+        }
+
+        LibraryBrowsePane {
+            id: browsePane
+            objectName: "libraryBrowse"
+            visible: page.mainTab === 1
+            Layout.fillWidth: true
+            Layout.fillHeight: true
+            page: page
+        }
+
+        LibraryPuliziaPanel {
+            id: puliziaPane
+            visible: page.mainTab === 2
+            Layout.fillWidth: true
+            Layout.fillHeight: true
+            bridge: page.bridge
+            page: page
+            focusId: page.puliziaFocusId
+            focusText: page.puliziaFocusText
+            focusTick: page.puliziaFocusTick
+        }
+
+        LibraryPhraseBlacklistPanel {
+            id: blPanel
+            visible: page.mainTab === 3
+            Layout.fillWidth: true
+            Layout.fillHeight: true
+            bridge: page.bridge
+        }
+    }
+
+    readonly property int stationIndex: 1
+
+    function isStationCurrent() {
+        return !!(bridge && bridge.station === page.stationIndex)
+    }
+
+    function ensureBootLoaded() {
+        if (page.bootLoaded || !isStationCurrent())
+            return
+        page.bootLoaded = true
+        if (page.mainTab === 1)
+            Qt.callLater(refreshPhrases)
+        else
+            Qt.callLater(function () { sourcesPane.refresh() })
     }
 
     Connections {
         target: bridge
-        function onDataChanged() { if (visible) refresh() }
+        function onDataChanged() {
+            if (!isStationCurrent())
+                return
+            // Differisci: evita cascata sync su UI thread durante i job.
+            Qt.callLater(function () {
+                if (page.mainTab === 1)
+                    page.refreshPhrases()
+                else if (page.mainTab === 0)
+                    page.refreshSources()
+            })
+        }
+        function onStationChanged() {
+            if (isStationCurrent())
+                Qt.callLater(ensureBootLoaded)
+        }
         function onNavigateTo(i, phraseId) {
             if (i !== 1) return
-            refresh()
-            for (var j = 0; j < rows.length; j++) {
-                if (rows[j].id === phraseId) { selectRow(j); break }
-            }
+            page.mainTab = 1
+            Qt.callLater(function () {
+                page.refreshPhrases()
+                page.restoreSelection(phraseId)
+            })
         }
     }
+
     Component.onCompleted: {
         if (bridge) {
             try {
                 var prefs = (JSON.parse(bridge.getUiPrefs()).ui_prefs || {}).library || {}
-                if (prefs.search) search.text = prefs.search
-            } catch (e) {}
+                if (prefs.selected_id) page.currentId = String(prefs.selected_id)
+                if (prefs.search) page.searchText = prefs.search
+                if (prefs.visibility_mode === "hidden" || prefs.visibility_mode === "all"
+                        || prefs.visibility_mode === "active")
+                    page.visibilityMode = prefs.visibility_mode
+                else
+                    page.visibilityMode = "active"
+                if (prefs.only_qa) page.onlyQa = !!prefs.only_qa
+                if (prefs.main_tab !== undefined)
+                    page.mainTab = Math.max(0, Math.min(3, prefs.main_tab | 0))
+                else
+                    page.mainTab = 1
+            } catch (e) {
+                page.visibilityMode = "active"
+                page.mainTab = 1
+            }
+            page.loadQaCache()
         }
-        Qt.callLater(refresh)
+        page.prefsReady = true
+        Qt.callLater(ensureBootLoaded)
     }
 }

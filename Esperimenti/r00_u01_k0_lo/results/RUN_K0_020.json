@@ -1,0 +1,84 @@
+{
+  "version": "k0.6-scale-020",
+  "prompt": "020",
+  "steps": [
+    {
+      "mod": "mcheck/fix_019_metrics.py",
+      "rc": 0
+    },
+    {
+      "mod": "mcheck/capacity_bad_h.py",
+      "rc": 0
+    },
+    {
+      "mod": "mcheck/abstract_n4_019.py",
+      "rc": 0
+    },
+    {
+      "mod": "certificate/certifier_v6.py",
+      "rc": 0
+    },
+    {
+      "mod": "expansion/search_n4.py",
+      "rc": 0
+    },
+    {
+      "mod": "book/build_micro_book_expansion.py",
+      "rc": 0
+    },
+    {
+      "mod": "catalog/build_thought_catalog.py",
+      "rc": 0
+    },
+    {
+      "mod": "scale/book_scale_feasibility.py",
+      "rc": 0
+    },
+    {
+      "mod": "book/build_micro_book_scale.py",
+      "rc": 0
+    },
+    {
+      "mod": "mcheck/test_preflight_019.py",
+      "rc": 0
+    }
+  ],
+  "all_rc0": true,
+  "metrics_019_ok": true,
+  "M5_EXISTS": true,
+  "M5_ALL": false,
+  "M5_INEVITABLE": false,
+  "multisets": {
+    "3": {
+      "configs": 220,
+      "sat": 44
+    },
+    "4": {
+      "configs": 715,
+      "sat": 24
+    },
+    "5": {
+      "configs": 2002,
+      "sat": 0
+    },
+    "total_configs": 2937
+  },
+  "compact_match": true,
+  "catalog": {
+    "ORIGINAL": 15,
+    "SOURCE_DERIVED": 10,
+    "FORMALLY_VALIDATED_concepts": 6,
+    "BOOK_REACHABLE_concepts": 6,
+    "FORMALLY_VALIDATED_formulations": 30,
+    "EDITORIALLY_APPROVED": 0,
+    "concepts_n": 25,
+    "formulations_n": 30,
+    "cores": 4
+  },
+  "capacity_max_N": 4,
+  "gap_100x10": 996,
+  "LEVEL_B_FULL": false,
+  "LOCK": false,
+  "K1_official": false,
+  "CLAIM": "CAPACITY_RESEARCH_PARTIAL"
+}

@@ -1,0 +1,23 @@
+{
+  "batch_id": "B001_adapter_tagore",
+  "source_id": "tagore_uccelli_italib_jsonl",
+  "sha256": "0aee9b79a8632b30a805c233615d2806e6b3af1e637b976d89f8ad6d72fd2649",
+  "adapter": "jsonl_rows",
+  "sniff": {
+    "ok": true,
+    "path": "Esperimenti\\r00_d01_biblioteca\\Biblioteca\\ITALIAN_LIBRARY\\ITALIAN_LIBRARY.jsonl",
+    "adapter": "jsonl_rows",
+    "suffix": ".jsonl",
+    "exists": true,
+    "bytes": 562160,
+    "registry_kind": "local_jsonl"
+  },
+  "n_raw": 313,
+  "n_units_after_merge": 306,
+  "n_kept": 306,
+  "n_rejected": 0,
+  "adapter_skipped": 377,
+  "elapsed_s": 0.07,
+  "policy": "corpus_ingest_v1_fail_closed",
+  "certified_path": "studio\\data\\corpus\\batches\\B001_adapter_tagore\\50_certified\\library_ready.jsonl"
+}

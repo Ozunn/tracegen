@@ -1,0 +1,5775 @@
+{
+  "mode": "guided",
+  "strategy": "familiarity_proxy",
+  "roles": {
+    "square": {
+      "symbol": "square",
+      "mode": "guided",
+      "strategy": "familiarity_proxy",
+      "role": {
+        "pos": "VER",
+        "mood": "ind",
+        "tense": "pres",
+        "person": "2",
+        "number": "s",
+        "forbid_clitics": true,
+        "label": "V.ind.pres.2s"
+      },
+      "coverage_note": "scan stratificato A-Z per prefisso; NON ricerca globale esaustiva",
+      "metrics": {
+        "initial": 368,
+        "filtered": 364,
+        "verified": 364,
+        "incompatible": 0,
+        "unknown": 0,
+        "kept": 30,
+        "seconds": 0.588,
+        "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+        "scan": "stratified_prefix",
+        "per_bucket": 40,
+        "ranking": "familiarity_proxy",
+        "cancelled": false
+      },
+      "candidates": [
+        {
+          "form": "ricordi",
+          "lemma": "ricordare",
+          "tag": "VER:ind+pres+2+s",
+          "via": "seed_lookup",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "ricordi",
+              "lemma": "ricordare",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 5,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 88,
+          "familiarity_score": 865
+        },
+        {
+          "form": "mandi",
+          "lemma": "mandare",
+          "tag": "VER:ind+pres+2+s",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "mandi",
+              "lemma": "mandare",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 4,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 82,
+          "familiarity_score": 808
+        },
+        {
+          "form": "trovi",
+          "lemma": "trovare",
+          "tag": "VER:ind+pres+2+s",
+          "via": "seed_lookup",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "trovi",
+              "lemma": "trovare",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 4,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 82,
+          "familiarity_score": 808
+        },
+        {
+          "form": "apri",
+          "lemma": "aprire",
+          "tag": "VER:impr+pres+2+s",
+          "via": "seed_lookup",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "apri",
+              "lemma": "aprire",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 2,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 77,
+          "familiarity_score": 763
+        },
+        {
+          "form": "offri",
+          "lemma": "offrire",
+          "tag": "VER:ind+pres+2+s",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "offri",
+              "lemma": "offrire",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 2,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 76,
+          "familiarity_score": 754
+        },
+        {
+          "form": "mantieni",
+          "lemma": "mantenere",
+          "tag": "VER:ind+pres+2+s",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "mantieni",
+              "lemma": "mantenere",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 2,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 73,
+          "familiarity_score": 724
+        },
+        {
+          "form": "segui",
+          "lemma": "seguire",
+          "tag": "VER:impr+pres+2+s",
+          "via": "seed_lookup",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "segui",
+              "lemma": "seguire",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 2,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 72,
+          "familiarity_score": 714
+        },
+        {
+          "form": "saluti",
+          "lemma": "salutare",
+          "tag": "VER:ind+pres+2+s",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "saluti",
+              "lemma": "salutare",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 6,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 70,
+          "familiarity_score": 682
+        },
+        {
+          "form": "cambi",
+          "lemma": "cambiare",
+          "tag": "VER:ind+pres+2+s",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "cambi",
+              "lemma": "cambiare",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 5,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 69,
+          "familiarity_score": 675
+        },
+        {
+          "form": "garantisci",
+          "lemma": "garantire",
+          "tag": "VER:ind+pres+2+s",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "garantisci",
+              "lemma": "garantire",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 2,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 68,
+          "familiarity_score": 674
+        },
+        {
+          "form": "occupi",
+          "lemma": "occupare",
+          "tag": "VER:ind+pres+2+s",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "occupi",
+              "lemma": "occupare",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 4,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 68,
+          "familiarity_score": 668
+        },
+        {
+          "form": "ascolti",
+          "lemma": "ascoltare",
+          "tag": "VER:ind+pres+2+s",
+          "via": "seed_lookup",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "ascolti",
+              "lemma": "ascoltare",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 5,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 68,
+          "familiarity_score": 665
+        },
+        {
+          "form": "salvi",
+          "lemma": "salvare",
+          "tag": "VER:ind+pres+2+s",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "salvi",
+              "lemma": "salvare",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 5,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 68,
+          "familiarity_score": 665
+        },
+        {
+          "form": "uccidi",
+          "lemma": "uccidere",
+          "tag": "VER:ind+pres+2+s",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "uccidi",
+              "lemma": "uccidere",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 2,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 67,
+          "familiarity_score": 664
+        },
+        {
+          "form": "cancelli",
+          "lemma": "cancellare",
+          "tag": "VER:ind+pres+2+s",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "cancelli",
+              "lemma": "cancellare",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 5,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 67,
+          "familiarity_score": 655
+        },
+        {
+          "form": "utilizzi",
+          "lemma": "utilizzare",
+          "tag": "VER:ind+pres+2+s",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "utilizzi",
+              "lemma": "utilizzare",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 5,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 65,
+          "familiarity_score": 635
+        },
+        {
+          "form": "unisci",
+          "lemma": "unire",
+          "tag": "VER:ind+pres+2+s",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "unisci",
+              "lemma": "unire",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 2,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 64,
+          "familiarity_score": 634
+        },
+        {
+          "form": "mangi",
+          "lemma": "mangiare",
+          "tag": "VER:ind+pres+2+s",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "mangi",
+              "lemma": "mangiare",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 4,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 64,
+          "familiarity_score": 628
+        },
+        {
+          "form": "ignori",
+          "lemma": "ignorare",
+          "tag": "VER:ind+pres+2+s",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "ignori",
+              "lemma": "ignorare",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 4,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 63,
+          "familiarity_score": 618
+        },
+        {
+          "form": "identifichi",
+          "lemma": "identificare",
+          "tag": "VER:ind+pres+2+s",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "identifichi",
+              "lemma": "identificare",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 4,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 62,
+          "familiarity_score": 607
+        },
+        {
+          "form": "abbracci",
+          "lemma": "abbracciare",
+          "tag": "VER:ind+pres+2+s",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "abbracci",
+              "lemma": "abbracciare",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 5,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 62,
+          "familiarity_score": 605
+        },
+        {
+          "form": "getti",
+          "lemma": "gettare",
+          "tag": "VER:ind+pres+2+s",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "getti",
+              "lemma": "gettare",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 5,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 62,
+          "familiarity_score": 605
+        },
+        {
+          "form": "gestisci",
+          "lemma": "gestire",
+          "tag": "VER:ind+pres+2+s",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "gestisci",
+              "lemma": "gestire",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 2,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 61,
+          "familiarity_score": 604
+        },
+        {
+          "form": "illudi",
+          "lemma": "illudere",
+          "tag": "VER:ind+pres+2+s",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "illudi",
+              "lemma": "illudere",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 2,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 61,
+          "familiarity_score": 604
+        },
+        {
+          "form": "manifesti",
+          "lemma": "manifestare",
+          "tag": "VER:ind+pres+2+s",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "manifesti",
+              "lemma": "manifestare",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 6,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 62,
+          "familiarity_score": 602
+        },
+        {
+          "form": "elimini",
+          "lemma": "eliminare",
+          "tag": "VER:ind+pres+2+s",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "elimini",
+              "lemma": "eliminare",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 4,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 61,
+          "familiarity_score": 598
+        },
+        {
+          "form": "sacrifichi",
+          "lemma": "sacrificare",
+          "tag": "VER:ind+pres+2+s",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "sacrifichi",
+              "lemma": "sacrificare",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 4,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 61,
+          "familiarity_score": 598
+        },
+        {
+          "form": "educhi",
+          "lemma": "educare",
+          "tag": "VER:ind+pres+2+s",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "educhi",
+              "lemma": "educare",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 4,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 60,
+          "familiarity_score": 588
+        },
+        {
+          "form": "elevi",
+          "lemma": "elevare",
+          "tag": "VER:ind+pres+2+s",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "elevi",
+              "lemma": "elevare",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 4,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 60,
+          "familiarity_score": 588
+        },
+        {
+          "form": "abbandoni",
+          "lemma": "abbandonare",
+          "tag": "VER:ind+pres+2+s",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "abbandoni",
+              "lemma": "abbandonare",
+              "tag": "VER:ind+pres+2+s",
+              "parsed": {
+                "raw": "VER:ind+pres+2+s",
+                "pos": "VER",
+                "deriv": [
+                  "VER"
+                ],
+                "infl": [
+                  "ind",
+                  "pres",
+                  "2",
+                  "s"
+                ],
+                "ok": true,
+                "mood": "ind",
+                "tense": "pres",
+                "person": "2",
+                "number": "s"
+              }
+            }
+          ],
+          "readings_n": 5,
+          "pertinent_tag": "VER:ind+pres+2+s",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "VER",
+            "mood": "ind",
+            "tense": "pres",
+            "person": "2",
+            "number": "s",
+            "forbid_clitics": true,
+            "label": "V.ind.pres.2s"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 60,
+          "familiarity_score": 585
+        }
+      ],
+      "ranking_comparison": {
+        "strategy_a": "alpha_poly",
+        "strategy_b": "familiarity_proxy",
+        "top_a": [
+          "malfai",
+          "imbatti",
+          "imbestialici",
+          "apri",
+          "cadi",
+          "gemi",
+          "ungi",
+          "urgi",
+          "elidi",
+          "eludi",
+          "offri",
+          "segui",
+          "unisci",
+          "eccedi",
+          "eleggi",
+          "emergi",
+          "emetti",
+          "illudi",
+          "imbevi",
+          "uccidi"
+        ],
+        "top_b": [
+          "ricordi",
+          "mandi",
+          "trovi",
+          "apri",
+          "offri",
+          "mantieni",
+          "segui",
+          "saluti",
+          "cambi",
+          "garantisci",
+          "occupi",
+          "ascolti",
+          "salvi",
+          "uccidi",
+          "cancelli",
+          "utilizzi",
+          "unisci",
+          "mangi",
+          "ignori",
+          "identifichi"
+        ],
+        "overlap_n": 5,
+        "only_a": [
+          "malfai",
+          "imbatti",
+          "imbestialici",
+          "cadi",
+          "gemi",
+          "ungi",
+          "urgi",
+          "elidi",
+          "eludi",
+          "eccedi",
+          "eleggi",
+          "emergi",
+          "emetti",
+          "illudi",
+          "imbevi"
+        ],
+        "only_b": [
+          "ricordi",
+          "mandi",
+          "trovi",
+          "mantieni",
+          "saluti",
+          "cambi",
+          "garantisci",
+          "occupi",
+          "ascolti",
+          "salvi",
+          "cancelli",
+          "utilizzi",
+          "mangi",
+          "ignori",
+          "identifichi"
+        ],
+        "doc": {
+          "alpha_poly": "unusual,polysemy,len,alpha — bias alfabetico se scan LIMIT",
+          "familiarity_proxy": "lemma_forms_n (proxy), inverse_polysemy, length_sweetspot, alpha; scan stratificato A-Z",
+          "colfis": "STUDIED; download gratuito; no formal license -> non produttivo"
+        }
+      },
+      "incompatible_sample": [],
+      "unknown_sample": [],
+      "filters_doc": [
+        "mode guided|autonomous",
+        "autonomous: no SEED_FORMS",
+        "surface 4-16 alpha",
+        "matched_readings: form==query e ROLE_SPECS",
+        "ranking familiarity_proxy vs alpha_poly"
+      ]
+    },
+    "triangle": {
+      "symbol": "triangle",
+      "mode": "guided",
+      "strategy": "familiarity_proxy",
+      "role": {
+        "pos": "ADV",
+        "label": "ADV"
+      },
+      "coverage_note": "scan stratificato A-Z per prefisso; NON ricerca globale esaustiva",
+      "metrics": {
+        "initial": 324,
+        "filtered": 297,
+        "verified": 297,
+        "incompatible": 0,
+        "unknown": 0,
+        "kept": 30,
+        "seconds": 0.39,
+        "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+        "scan": "stratified_prefix",
+        "per_bucket": 40,
+        "ranking": "familiarity_proxy",
+        "cancelled": false
+      },
+      "candidates": [
+        {
+          "form": "certo",
+          "lemma": "certo",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "certo",
+              "lemma": "certo",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 2,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 74
+        },
+        {
+          "form": "chiaro",
+          "lemma": "chiaro",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "chiaro",
+              "lemma": "chiaro",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 2,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 74
+        },
+        {
+          "form": "sicuro",
+          "lemma": "sicuro",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "sicuro",
+              "lemma": "sicuro",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 2,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 74
+        },
+        {
+          "form": "altrettanto",
+          "lemma": "altrettanto",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "altrettanto",
+              "lemma": "altrettanto",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 2,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 73
+        },
+        {
+          "form": "manco",
+          "lemma": "manco",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "manco",
+              "lemma": "manco",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 3,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 71
+        },
+        {
+          "form": "molto",
+          "lemma": "molto",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "molto",
+              "lemma": "molto",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 3,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 71
+        },
+        {
+          "form": "salvo",
+          "lemma": "salvo",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "salvo",
+              "lemma": "salvo",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 3,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 71
+        },
+        {
+          "form": "inclemente",
+          "lemma": "inclemente",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "inclemente",
+              "lemma": "inclemente",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 3,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 6,
+          "familiarity_score": 51
+        },
+        {
+          "form": "opprimente",
+          "lemma": "opprimente",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "opprimente",
+              "lemma": "opprimente",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 5,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 6,
+          "familiarity_score": 45
+        },
+        {
+          "form": "male",
+          "lemma": "male",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "male",
+              "lemma": "male",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 3,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 3,
+          "familiarity_score": 20
+        },
+        {
+          "form": "incontro",
+          "lemma": "incontro",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "incontro",
+              "lemma": "incontro",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 3,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 2,
+          "familiarity_score": 11
+        },
+        {
+          "form": "abbastanza",
+          "lemma": "abbastanza",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "abbastanza",
+              "lemma": "abbastanza",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 1,
+          "familiarity_score": 7
+        },
+        {
+          "form": "abilmente",
+          "lemma": "abilmente",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "abilmente",
+              "lemma": "abilmente",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 1,
+          "familiarity_score": 7
+        },
+        {
+          "form": "acremente",
+          "lemma": "acremente",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "acremente",
+              "lemma": "acremente",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 1,
+          "familiarity_score": 7
+        },
+        {
+          "form": "acutamente",
+          "lemma": "acutamente",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "acutamente",
+              "lemma": "acutamente",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 1,
+          "familiarity_score": 7
+        },
+        {
+          "form": "addietro",
+          "lemma": "addietro",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "addietro",
+              "lemma": "addietro",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 1,
+          "familiarity_score": 7
+        },
+        {
+          "form": "adesso",
+          "lemma": "adesso",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "adesso",
+              "lemma": "adesso",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 1,
+          "familiarity_score": 7
+        },
+        {
+          "form": "affatto",
+          "lemma": "affatto",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "affatto",
+              "lemma": "affatto",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 1,
+          "familiarity_score": 7
+        },
+        {
+          "form": "allora",
+          "lemma": "allora",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "allora",
+              "lemma": "allora",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 1,
+          "familiarity_score": 7
+        },
+        {
+          "form": "almeno",
+          "lemma": "almeno",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "almeno",
+              "lemma": "almeno",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 1,
+          "familiarity_score": 7
+        },
+        {
+          "form": "alquanto",
+          "lemma": "alquanto",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "alquanto",
+              "lemma": "alquanto",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 1,
+          "familiarity_score": 7
+        },
+        {
+          "form": "altamente",
+          "lemma": "altamente",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "altamente",
+              "lemma": "altamente",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 1,
+          "familiarity_score": 7
+        },
+        {
+          "form": "altresì",
+          "lemma": "altresì",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "altresì",
+              "lemma": "altresì",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 1,
+          "familiarity_score": 7
+        },
+        {
+          "form": "altrimenti",
+          "lemma": "altrimenti",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "altrimenti",
+              "lemma": "altrimenti",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 1,
+          "familiarity_score": 7
+        },
+        {
+          "form": "altronde",
+          "lemma": "altronde",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "altronde",
+              "lemma": "altronde",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 1,
+          "familiarity_score": 7
+        },
+        {
+          "form": "altrove",
+          "lemma": "altrove",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "altrove",
+              "lemma": "altrove",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 1,
+          "familiarity_score": 7
+        },
+        {
+          "form": "caldamente",
+          "lemma": "caldamente",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "caldamente",
+              "lemma": "caldamente",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 1,
+          "familiarity_score": 7
+        },
+        {
+          "form": "caramente",
+          "lemma": "caramente",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "caramente",
+              "lemma": "caramente",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 1,
+          "familiarity_score": 7
+        },
+        {
+          "form": "casomai",
+          "lemma": "casomai",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "casomai",
+              "lemma": "casomai",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 1,
+          "familiarity_score": 7
+        },
+        {
+          "form": "certamente",
+          "lemma": "certamente",
+          "tag": "ADV",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "certamente",
+              "lemma": "certamente",
+              "tag": "ADV",
+              "parsed": {
+                "raw": "ADV",
+                "pos": "ADV",
+                "deriv": [
+                  "ADV"
+                ],
+                "infl": [],
+                "ok": true
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADV",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADV",
+            "label": "ADV"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 1,
+          "familiarity_score": 7
+        }
+      ],
+      "ranking_comparison": {
+        "strategy_a": "alpha_poly",
+        "strategy_b": "familiarity_proxy",
+        "top_a": [
+          "ecco",
+          "ieri",
+          "mica",
+          "okay",
+          "ormai",
+          "quasi",
+          "adesso",
+          "allora",
+          "almeno",
+          "chissà",
+          "ebbene",
+          "eccoci",
+          "eccola",
+          "eccole",
+          "eccoli",
+          "eccolo",
+          "eccome",
+          "eccomi",
+          "eccone",
+          "eccoti"
+        ],
+        "top_b": [
+          "certo",
+          "chiaro",
+          "sicuro",
+          "altrettanto",
+          "manco",
+          "molto",
+          "salvo",
+          "inclemente",
+          "opprimente",
+          "male",
+          "incontro",
+          "abbastanza",
+          "abilmente",
+          "acremente",
+          "acutamente",
+          "addietro",
+          "adesso",
+          "affatto",
+          "allora",
+          "almeno"
+        ],
+        "overlap_n": 3,
+        "only_a": [
+          "ecco",
+          "ieri",
+          "mica",
+          "okay",
+          "ormai",
+          "quasi",
+          "chissà",
+          "ebbene",
+          "eccoci",
+          "eccola",
+          "eccole",
+          "eccoli",
+          "eccolo",
+          "eccome",
+          "eccomi",
+          "eccone",
+          "eccoti"
+        ],
+        "only_b": [
+          "certo",
+          "chiaro",
+          "sicuro",
+          "altrettanto",
+          "manco",
+          "molto",
+          "salvo",
+          "inclemente",
+          "opprimente",
+          "male",
+          "incontro",
+          "abbastanza",
+          "abilmente",
+          "acremente",
+          "acutamente",
+          "addietro",
+          "affatto"
+        ],
+        "doc": {
+          "alpha_poly": "unusual,polysemy,len,alpha — bias alfabetico se scan LIMIT",
+          "familiarity_proxy": "lemma_forms_n (proxy), inverse_polysemy, length_sweetspot, alpha; scan stratificato A-Z",
+          "colfis": "STUDIED; download gratuito; no formal license -> non produttivo"
+        }
+      },
+      "incompatible_sample": [],
+      "unknown_sample": [],
+      "filters_doc": [
+        "mode guided|autonomous",
+        "autonomous: no SEED_FORMS",
+        "surface 4-16 alpha",
+        "matched_readings: form==query e ROLE_SPECS",
+        "ranking familiarity_proxy vs alpha_poly"
+      ]
+    },
+    "rhombus": {
+      "symbol": "rhombus",
+      "mode": "guided",
+      "strategy": "familiarity_proxy",
+      "role": {
+        "pos": "ADJ",
+        "degree": "pos",
+        "gender": "f",
+        "number": "p",
+        "label": "ADJ.pos.f.p"
+      },
+      "coverage_note": "scan stratificato A-Z per prefisso; NON ricerca globale esaustiva",
+      "metrics": {
+        "initial": 440,
+        "filtered": 424,
+        "verified": 424,
+        "incompatible": 0,
+        "unknown": 0,
+        "kept": 30,
+        "seconds": 0.545,
+        "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+        "scan": "stratified_prefix",
+        "per_bucket": 40,
+        "ranking": "familiarity_proxy",
+        "cancelled": false
+      },
+      "candidates": [
+        {
+          "form": "salutari",
+          "lemma": "salutare",
+          "tag": "ADJ:pos+f+p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "salutari",
+              "lemma": "salutare",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 2,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 70,
+          "familiarity_score": 694
+        },
+        {
+          "form": "vive",
+          "lemma": "vivere",
+          "tag": "VER:ind+pres+3+s",
+          "via": "seed_lookup",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "vive",
+              "lemma": "vivo",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 2,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 63,
+          "familiarity_score": 623
+        },
+        {
+          "form": "gemellari",
+          "lemma": "gemellare",
+          "tag": "ADJ:pos+f+p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "gemellari",
+              "lemma": "gemellare",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 2,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 57,
+          "familiarity_score": 564
+        },
+        {
+          "form": "profonde",
+          "lemma": "profondere",
+          "tag": "VER:ind+pres+3+s",
+          "via": "seed_lookup",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "profonde",
+              "lemma": "profondo",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 2,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 51,
+          "familiarity_score": 504
+        },
+        {
+          "form": "salubri",
+          "lemma": "salubre",
+          "tag": "ADJ:pos+f+p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "salubri",
+              "lemma": "salubre",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 2,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 10,
+          "familiarity_score": 94
+        },
+        {
+          "form": "editrici",
+          "lemma": "editore",
+          "tag": "ADJ:pos+f+p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "editrici",
+              "lemma": "editore",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 9,
+          "familiarity_score": 87
+        },
+        {
+          "form": "galantuome",
+          "lemma": "galantuomo",
+          "tag": "ADJ:pos+f+p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "galantuome",
+              "lemma": "galantuomo",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 9,
+          "familiarity_score": 87
+        },
+        {
+          "form": "abiette",
+          "lemma": "abietto",
+          "tag": "ADJ:pos+f+p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "abiette",
+              "lemma": "abietto",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 77
+        },
+        {
+          "form": "abitative",
+          "lemma": "abitativo",
+          "tag": "ADJ:pos+f+p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "abitative",
+              "lemma": "abitativo",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 77
+        },
+        {
+          "form": "abortive",
+          "lemma": "abortivo",
+          "tag": "ADJ:pos+f+p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "abortive",
+              "lemma": "abortivo",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 77
+        },
+        {
+          "form": "abrasive",
+          "lemma": "abrasivo",
+          "tag": "ADJ:pos+f+p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "abrasive",
+              "lemma": "abrasivo",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 77
+        },
+        {
+          "form": "abrogative",
+          "lemma": "abrogativo",
+          "tag": "ADJ:pos+f+p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "abrogative",
+              "lemma": "abrogativo",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 77
+        },
+        {
+          "form": "abuliche",
+          "lemma": "abulico",
+          "tag": "ADJ:pos+f+p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "abuliche",
+              "lemma": "abulico",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 77
+        },
+        {
+          "form": "abusive",
+          "lemma": "abusivo",
+          "tag": "ADJ:pos+f+p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "abusive",
+              "lemma": "abusivo",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 77
+        },
+        {
+          "form": "antiche",
+          "lemma": "antico",
+          "tag": "ADJ:pos+f+p",
+          "via": "seed_lookup",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "antiche",
+              "lemma": "antico",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 77
+        },
+        {
+          "form": "cabinate",
+          "lemma": "cabinato",
+          "tag": "ADJ:pos+f+p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "cabinate",
+              "lemma": "cabinato",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 77
+        },
+        {
+          "form": "cadaune",
+          "lemma": "cadauno",
+          "tag": "ADJ:pos+f+p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "cadaune",
+              "lemma": "cadauno",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 77
+        },
+        {
+          "form": "cadette",
+          "lemma": "cadetto",
+          "tag": "ADJ:pos+f+p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "cadette",
+              "lemma": "cadetto",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 77
+        },
+        {
+          "form": "caduche",
+          "lemma": "caduco",
+          "tag": "ADJ:pos+f+p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "caduche",
+              "lemma": "caduco",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 77
+        },
+        {
+          "form": "caffe",
+          "lemma": "caffo",
+          "tag": "ADJ:pos+f+p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "caffe",
+              "lemma": "caffo",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 77
+        },
+        {
+          "form": "cafonesche",
+          "lemma": "cafonesco",
+          "tag": "ADJ:pos+f+p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "cafonesche",
+              "lemma": "cafonesco",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 77
+        },
+        {
+          "form": "cagnesche",
+          "lemma": "cagnesco",
+          "tag": "ADJ:pos+f+p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "cagnesche",
+              "lemma": "cagnesco",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 77
+        },
+        {
+          "form": "calabre",
+          "lemma": "calabro",
+          "tag": "ADJ:pos+f+p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "calabre",
+              "lemma": "calabro",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 77
+        },
+        {
+          "form": "calamitose",
+          "lemma": "calamitoso",
+          "tag": "ADJ:pos+f+p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "calamitose",
+              "lemma": "calamitoso",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 77
+        },
+        {
+          "form": "calcaree",
+          "lemma": "calcareo",
+          "tag": "ADJ:pos+f+p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "calcaree",
+              "lemma": "calcareo",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 77
+        },
+        {
+          "form": "calde",
+          "lemma": "caldo",
+          "tag": "ADJ:pos+f+p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "calde",
+              "lemma": "caldo",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 77
+        },
+        {
+          "form": "caliginose",
+          "lemma": "caliginoso",
+          "tag": "ADJ:pos+f+p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "caliginose",
+              "lemma": "caliginoso",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 77
+        },
+        {
+          "form": "caloriche",
+          "lemma": "calorico",
+          "tag": "ADJ:pos+f+p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "caloriche",
+              "lemma": "calorico",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 77
+        },
+        {
+          "form": "calorose",
+          "lemma": "caloroso",
+          "tag": "ADJ:pos+f+p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "calorose",
+              "lemma": "caloroso",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 77
+        },
+        {
+          "form": "calunniose",
+          "lemma": "calunnioso",
+          "tag": "ADJ:pos+f+p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "calunniose",
+              "lemma": "calunnioso",
+              "tag": "ADJ:pos+f+p",
+              "parsed": {
+                "raw": "ADJ:pos+f+p",
+                "pos": "ADJ",
+                "deriv": [
+                  "ADJ"
+                ],
+                "infl": [
+                  "pos",
+                  "f",
+                  "p"
+                ],
+                "ok": true,
+                "degree": "pos",
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "ADJ:pos+f+p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "ADJ",
+            "degree": "pos",
+            "gender": "f",
+            "number": "p",
+            "label": "ADJ.pos.f.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 8,
+          "familiarity_score": 77
+        }
+      ],
+      "ranking_comparison": {
+        "strategy_a": "alpha_poly",
+        "strategy_b": "familiarity_proxy",
+        "top_a": [
+          "gaie",
+          "ulte",
+          "yoghe",
+          "caffe",
+          "calde",
+          "calve",
+          "ebbre",
+          "ebree",
+          "edite",
+          "macre",
+          "magne",
+          "obese",
+          "sacre",
+          "salde",
+          "ultre",
+          "umane",
+          "edotte",
+          "gelide",
+          "gelose",
+          "gemine"
+        ],
+        "top_b": [
+          "salutari",
+          "vive",
+          "gemellari",
+          "profonde",
+          "salubri",
+          "editrici",
+          "galantuome",
+          "abiette",
+          "abitative",
+          "abortive",
+          "abrasive",
+          "abrogative",
+          "abuliche",
+          "abusive",
+          "antiche",
+          "cabinate",
+          "cadaune",
+          "cadette",
+          "caduche",
+          "caffe"
+        ],
+        "overlap_n": 1,
+        "only_a": [
+          "gaie",
+          "ulte",
+          "yoghe",
+          "calde",
+          "calve",
+          "ebbre",
+          "ebree",
+          "edite",
+          "macre",
+          "magne",
+          "obese",
+          "sacre",
+          "salde",
+          "ultre",
+          "umane",
+          "edotte",
+          "gelide",
+          "gelose",
+          "gemine"
+        ],
+        "only_b": [
+          "salutari",
+          "vive",
+          "gemellari",
+          "profonde",
+          "salubri",
+          "editrici",
+          "galantuome",
+          "abiette",
+          "abitative",
+          "abortive",
+          "abrasive",
+          "abrogative",
+          "abuliche",
+          "abusive",
+          "antiche",
+          "cabinate",
+          "cadaune",
+          "cadette",
+          "caduche"
+        ],
+        "doc": {
+          "alpha_poly": "unusual,polysemy,len,alpha — bias alfabetico se scan LIMIT",
+          "familiarity_proxy": "lemma_forms_n (proxy), inverse_polysemy, length_sweetspot, alpha; scan stratificato A-Z",
+          "colfis": "STUDIED; download gratuito; no formal license -> non produttivo"
+        }
+      },
+      "incompatible_sample": [],
+      "unknown_sample": [],
+      "filters_doc": [
+        "mode guided|autonomous",
+        "autonomous: no SEED_FORMS",
+        "surface 4-16 alpha",
+        "matched_readings: form==query e ROLE_SPECS",
+        "ranking familiarity_proxy vs alpha_poly"
+      ]
+    },
+    "circle": {
+      "symbol": "circle",
+      "mode": "guided",
+      "strategy": "familiarity_proxy",
+      "role": {
+        "pos": "NOUN-F",
+        "number": "p",
+        "label": "NOUN-F.p"
+      },
+      "coverage_note": "scan stratificato A-Z per prefisso; NON ricerca globale esaustiva",
+      "metrics": {
+        "initial": 405,
+        "filtered": 397,
+        "verified": 397,
+        "incompatible": 0,
+        "unknown": 0,
+        "kept": 30,
+        "seconds": 0.525,
+        "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+        "scan": "stratified_prefix",
+        "per_bucket": 40,
+        "ranking": "familiarity_proxy",
+        "cancelled": false
+      },
+      "candidates": [
+        {
+          "form": "ferite",
+          "lemma": "ferire",
+          "tag": "VER:impr+pres+2+p",
+          "via": "seed_lookup",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "ferite",
+              "lemma": "ferita",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 5,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 60,
+          "familiarity_score": 585
+        },
+        {
+          "form": "occasionali",
+          "lemma": "occasionale",
+          "tag": "NOUN-F:p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "occasionali",
+              "lemma": "occasionale",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 3,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 6,
+          "familiarity_score": 50
+        },
+        {
+          "form": "calabresi",
+          "lemma": "calabrese",
+          "tag": "NOUN-F:p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "calabresi",
+              "lemma": "calabrese",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 4,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 6,
+          "familiarity_score": 48
+        },
+        {
+          "form": "ufficiali",
+          "lemma": "ufficiale",
+          "tag": "NOUN-F:p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "ufficiali",
+              "lemma": "ufficiale",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 4,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 6,
+          "familiarity_score": 48
+        },
+        {
+          "form": "ungheresi",
+          "lemma": "ungherese",
+          "tag": "NOUN-F:p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "ungheresi",
+              "lemma": "ungherese",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 4,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 6,
+          "familiarity_score": 48
+        },
+        {
+          "form": "quindicenni",
+          "lemma": "quindicenne",
+          "tag": "NOUN-F:p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "quindicenni",
+              "lemma": "quindicenne",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 4,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 6,
+          "familiarity_score": 47
+        },
+        {
+          "form": "quattordicenni",
+          "lemma": "quattordicenne",
+          "tag": "NOUN-F:p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "quattordicenni",
+              "lemma": "quattordicenne",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 4,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 6,
+          "familiarity_score": 46
+        },
+        {
+          "form": "uniformi",
+          "lemma": "uniforme",
+          "tag": "NOUN-F:p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "uniformi",
+              "lemma": "uniforme",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 7,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 6,
+          "familiarity_score": 39
+        },
+        {
+          "form": "uditrici",
+          "lemma": "uditore",
+          "tag": "NOUN-F:p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "uditrici",
+              "lemma": "uditore",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 4,
+          "familiarity_score": 37
+        },
+        {
+          "form": "calcagna",
+          "lemma": "calcagno",
+          "tag": "NOUN-F:p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "calcagna",
+              "lemma": "calcagno",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 3,
+          "familiarity_score": 27
+        },
+        {
+          "form": "tracce",
+          "lemma": "traccia",
+          "tag": "NOUN-F:p",
+          "via": "seed_lookup",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "tracce",
+              "lemma": "traccia",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 3,
+          "familiarity_score": 27
+        },
+        {
+          "form": "abbazie",
+          "lemma": "abbazia",
+          "tag": "NOUN-F:p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "abbazie",
+              "lemma": "abbazia",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 2,
+          "familiarity_score": 17
+        },
+        {
+          "form": "abbondanze",
+          "lemma": "abbondanza",
+          "tag": "NOUN-F:p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "abbondanze",
+              "lemma": "abbondanza",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 2,
+          "familiarity_score": 17
+        },
+        {
+          "form": "abiezioni",
+          "lemma": "abiezione",
+          "tag": "NOUN-F:p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "abiezioni",
+              "lemma": "abiezione",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 2,
+          "familiarity_score": 17
+        },
+        {
+          "form": "abitazioni",
+          "lemma": "abitazione",
+          "tag": "NOUN-F:p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "abitazioni",
+              "lemma": "abitazione",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 2,
+          "familiarity_score": 17
+        },
+        {
+          "form": "abitudini",
+          "lemma": "abitudine",
+          "tag": "NOUN-F:p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "abitudini",
+              "lemma": "abitudine",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 2,
+          "familiarity_score": 17
+        },
+        {
+          "form": "abiure",
+          "lemma": "abiura",
+          "tag": "NOUN-F:p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "abiure",
+              "lemma": "abiura",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 2,
+          "familiarity_score": 17
+        },
+        {
+          "form": "abolizioni",
+          "lemma": "abolizione",
+          "tag": "NOUN-F:p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "abolizioni",
+              "lemma": "abolizione",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 2,
+          "familiarity_score": 17
+        },
+        {
+          "form": "abrasioni",
+          "lemma": "abrasione",
+          "tag": "NOUN-F:p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "abrasioni",
+              "lemma": "abrasione",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 2,
+          "familiarity_score": 17
+        },
+        {
+          "form": "abulie",
+          "lemma": "abulia",
+          "tag": "NOUN-F:p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "abulie",
+              "lemma": "abulia",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 2,
+          "familiarity_score": 17
+        },
+        {
+          "form": "acacie",
+          "lemma": "acacia",
+          "tag": "NOUN-F:p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "acacie",
+              "lemma": "acacia",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 2,
+          "familiarity_score": 17
+        },
+        {
+          "form": "accademie",
+          "lemma": "accademia",
+          "tag": "NOUN-F:p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "accademie",
+              "lemma": "accademia",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 2,
+          "familiarity_score": 17
+        },
+        {
+          "form": "accensioni",
+          "lemma": "accensione",
+          "tag": "NOUN-F:p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "accensioni",
+              "lemma": "accensione",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 2,
+          "familiarity_score": 17
+        },
+        {
+          "form": "accezioni",
+          "lemma": "accezione",
+          "tag": "NOUN-F:p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "accezioni",
+              "lemma": "accezione",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 2,
+          "familiarity_score": 17
+        },
+        {
+          "form": "acciaierie",
+          "lemma": "acciaieria",
+          "tag": "NOUN-F:p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "acciaierie",
+              "lemma": "acciaieria",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 2,
+          "familiarity_score": 17
+        },
+        {
+          "form": "acciughe",
+          "lemma": "acciuga",
+          "tag": "NOUN-F:p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "acciughe",
+              "lemma": "acciuga",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 2,
+          "familiarity_score": 17
+        },
+        {
+          "form": "accortezze",
+          "lemma": "accortezza",
+          "tag": "NOUN-F:p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "accortezze",
+              "lemma": "accortezza",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 2,
+          "familiarity_score": 17
+        },
+        {
+          "form": "cabale",
+          "lemma": "cabala",
+          "tag": "NOUN-F:p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "cabale",
+              "lemma": "cabala",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 2,
+          "familiarity_score": 17
+        },
+        {
+          "form": "cabalette",
+          "lemma": "cabaletta",
+          "tag": "NOUN-F:p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "cabalette",
+              "lemma": "cabaletta",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 2,
+          "familiarity_score": 17
+        },
+        {
+          "form": "cabine",
+          "lemma": "cabina",
+          "tag": "NOUN-F:p",
+          "via": "tag_scan_stratified",
+          "unusual": false,
+          "lock_status": "PASS",
+          "matched_n": 1,
+          "matched_readings": [
+            {
+              "form": "cabine",
+              "lemma": "cabina",
+              "tag": "NOUN-F:p",
+              "parsed": {
+                "raw": "NOUN-F:p",
+                "pos": "NOUN",
+                "deriv": [
+                  "NOUN",
+                  "F"
+                ],
+                "infl": [
+                  "p"
+                ],
+                "ok": true,
+                "gender": "f",
+                "number": "p"
+              }
+            }
+          ],
+          "readings_n": 1,
+          "pertinent_tag": "NOUN-F:p",
+          "source": "morphit_048",
+          "db": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\data\\morphit_048.sqlite",
+          "role_spec": {
+            "pos": "NOUN-F",
+            "number": "p",
+            "label": "NOUN-F.p"
+          },
+          "mode": "guided",
+          "lemma_forms_n": 2,
+          "familiarity_score": 17
+        }
+      ],
+      "ranking_comparison": {
+        "strategy_a": "alpha_poly",
+        "strategy_b": "familiarity_proxy",
+        "top_a": [
+          "oche",
+          "gare",
+          "idee",
+          "iene",
+          "uova",
+          "urne",
+          "saghe",
+          "cagne",
+          "gambe",
+          "gamme",
+          "garze",
+          "gatte",
+          "gazze",
+          "icone",
+          "ielle",
+          "madri",
+          "ogive",
+          "olive",
+          "ombre",
+          "quote"
+        ],
+        "top_b": [
+          "ferite",
+          "occasionali",
+          "calabresi",
+          "ufficiali",
+          "ungheresi",
+          "quindicenni",
+          "quattordicenni",
+          "uniformi",
+          "uditrici",
+          "calcagna",
+          "tracce",
+          "abbazie",
+          "abbondanze",
+          "abiezioni",
+          "abitazioni",
+          "abitudini",
+          "abiure",
+          "abolizioni",
+          "abrasioni",
+          "abulie"
+        ],
+        "overlap_n": 0,
+        "only_a": [
+          "oche",
+          "gare",
+          "idee",
+          "iene",
+          "uova",
+          "urne",
+          "saghe",
+          "cagne",
+          "gambe",
+          "gamme",
+          "garze",
+          "gatte",
+          "gazze",
+          "icone",
+          "ielle",
+          "madri",
+          "ogive",
+          "olive",
+          "ombre",
+          "quote"
+        ],
+        "only_b": [
+          "ferite",
+          "occasionali",
+          "calabresi",
+          "ufficiali",
+          "ungheresi",
+          "quindicenni",
+          "quattordicenni",
+          "uniformi",
+          "uditrici",
+          "calcagna",
+          "tracce",
+          "abbazie",
+          "abbondanze",
+          "abiezioni",
+          "abitazioni",
+          "abitudini",
+          "abiure",
+          "abolizioni",
+          "abrasioni",
+          "abulie"
+        ],
+        "doc": {
+          "alpha_poly": "unusual,polysemy,len,alpha — bias alfabetico se scan LIMIT",
+          "familiarity_proxy": "lemma_forms_n (proxy), inverse_polysemy, length_sweetspot, alpha; scan stratificato A-Z",
+          "colfis": "STUDIED; download gratuito; no formal license -> non produttivo"
+        }
+      },
+      "incompatible_sample": [],
+      "unknown_sample": [],
+      "filters_doc": [
+        "mode guided|autonomous",
+        "autonomous: no SEED_FORMS",
+        "surface 4-16 alpha",
+        "matched_readings: form==query e ROLE_SPECS",
+        "ranking familiarity_proxy vs alpha_poly"
+      ]
+    }
+  },
+  "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+  "original_lexica": {
+    "square": [
+      "meriti",
+      "desideri",
+      "cerchi"
+    ],
+    "triangle": [
+      "davvero",
+      "ancora",
+      "sempre"
+    ],
+    "rhombus": [
+      "nuove",
+      "diverse",
+      "migliori"
+    ],
+    "circle": [
+      "occasioni",
+      "possibilità",
+      "prospettive"
+    ]
+  },
+  "current_hash_before": "902C7218B73784F3A70BFF8392DB76DB35257FE33FE59D68CD7FCA5C016D9A1F",
+  "current_hash_after": "902C7218B73784F3A70BFF8392DB76DB35257FE33FE59D68CD7FCA5C016D9A1F",
+  "current_unchanged": true
+}

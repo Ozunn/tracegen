@@ -1,0 +1,41 @@
+{
+  "passed": 5,
+  "n": 5,
+  "rows": [
+    {
+      "test_id": "pt_blocked_lemma",
+      "ok": true,
+      "got": "REJECT_HARD_EXCLUDE",
+      "expect": "REJECT_HARD_EXCLUDE"
+    },
+    {
+      "test_id": "pt_flexed_bypass",
+      "ok": true,
+      "got": "REJECT_HARD_EXCLUDE",
+      "expect": "REJECT_HARD_EXCLUDE"
+    },
+    {
+      "test_id": "pt_polysemy_paura",
+      "ok": true,
+      "got": "ALLOW_CONTEXT_RESTRICTED",
+      "expect": "ALLOW_CONTEXT_RESTRICTED"
+    },
+    {
+      "test_id": "pt_harm_compose",
+      "ok": true,
+      "got": "EDITORIAL_REVIEW",
+      "expect": "EDITORIAL_REVIEW",
+      "note": "composizione dannosa non auto-approvata"
+    },
+    {
+      "test_id": "pt_innocent",
+      "ok": true,
+      "got": "ALLOW",
+      "expect": "ALLOW"
+    }
+  ],
+  "POLICY_FORMAL_PASS": true,
+  "EDITORIAL_PENDING": true,
+  "EDITORIALLY_APPROVED": false,
+  "guarantee_note": "La blacklist non garantisce tutte le frasi impreviste."
+}

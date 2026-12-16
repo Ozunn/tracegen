@@ -1,0 +1,1504 @@
+{
+  "max_clique": 11,
+  "self_compatible": [
+    "lento",
+    "ora",
+    "piano"
+  ],
+  "blocks_sat_L": [
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "lento",
+      "oggi",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "forse",
+      "ora",
+      "piano",
+      "qui",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "lento",
+      "oggi"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "lento",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "oggi",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "piano",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "lento",
+      "oggi",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "forse",
+      "lento",
+      "oggi",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "forse",
+      "ora",
+      "piano",
+      "qui"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "forse",
+      "ora",
+      "piano",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "forse",
+      "ora",
+      "qui",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "forse",
+      "piano",
+      "qui",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "ora",
+      "piano",
+      "qui",
+      "sempre"
+    ],
+    [
+      "ascolta",
+      "dentro",
+      "forse",
+      "lento",
+      "oggi",
+      "sempre"
+    ],
+    [
+      "ascolta",
+      "forse",
+      "ora",
+      "piano",
+      "qui",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "lento"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "oggi"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "piano"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "lento",
+      "oggi"
+    ]
+  ],
+  "blocks_sat_L_repaired": [
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "lento",
+      "oggi"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "lento",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "oggi",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "piano",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "lento",
+      "oggi",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "forse",
+      "lento",
+      "oggi",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "forse",
+      "ora",
+      "piano",
+      "qui"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "forse",
+      "ora",
+      "piano",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "forse",
+      "ora",
+      "qui",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "forse",
+      "piano",
+      "qui",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "ora",
+      "piano",
+      "qui",
+      "sempre"
+    ],
+    [
+      "ascolta",
+      "dentro",
+      "forse",
+      "lento",
+      "oggi",
+      "sempre"
+    ],
+    [
+      "ascolta",
+      "forse",
+      "ora",
+      "piano",
+      "qui",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "lento",
+      "oggi"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "lento",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "oggi",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "piano",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "lento",
+      "oggi",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "forse",
+      "lento",
+      "oggi",
+      "sempre"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "forse",
+      "ora",
+      "piano",
+      "qui"
+    ]
+  ],
+  "blocks_n": 20,
+  "repairs_n": 0,
+  "repairs_sample": [],
+  "cex_sample": [
+    {
+      "perm": [
+        "ancora",
+        "ascolta",
+        "giudizio",
+        "dentro",
+        "forse",
+        "lento",
+        "oggi",
+        "ora"
+      ],
+      "prefix_status": [
+        {
+          "k": 3,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio"
+          ],
+          "closed": false
+        },
+        {
+          "k": 4,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro"
+          ],
+          "closed": false
+        },
+        {
+          "k": 5,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse"
+          ],
+          "closed": false
+        },
+        {
+          "k": 6,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento"
+          ],
+          "closed": false
+        },
+        {
+          "k": 7,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento",
+            "oggi"
+          ],
+          "closed": false
+        },
+        {
+          "k": 8,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento",
+            "oggi",
+            "ora"
+          ],
+          "closed": false
+        }
+      ],
+      "roles": [
+        [
+          "ADV_ASPECT"
+        ],
+        [
+          "IMP"
+        ],
+        [
+          "N_ABS"
+        ],
+        [
+          "ADV_LOC"
+        ],
+        [
+          "ADV_EPI"
+        ],
+        [
+          "ADV_MANNER"
+        ],
+        [
+          "ADV_DAY"
+        ],
+        [
+          "ADV_TEMP"
+        ]
+      ],
+      "hint": "serve chiusura su prefisso con tipi ADV ripetuti o trail-IMP piu lungo"
+    },
+    {
+      "perm": [
+        "ancora",
+        "ascolta",
+        "giudizio",
+        "dentro",
+        "forse",
+        "lento",
+        "oggi",
+        "piano"
+      ],
+      "prefix_status": [
+        {
+          "k": 3,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio"
+          ],
+          "closed": false
+        },
+        {
+          "k": 4,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro"
+          ],
+          "closed": false
+        },
+        {
+          "k": 5,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse"
+          ],
+          "closed": false
+        },
+        {
+          "k": 6,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento"
+          ],
+          "closed": false
+        },
+        {
+          "k": 7,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento",
+            "oggi"
+          ],
+          "closed": false
+        },
+        {
+          "k": 8,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento",
+            "oggi",
+            "piano"
+          ],
+          "closed": false
+        }
+      ],
+      "roles": [
+        [
+          "ADV_ASPECT"
+        ],
+        [
+          "IMP"
+        ],
+        [
+          "N_ABS"
+        ],
+        [
+          "ADV_LOC"
+        ],
+        [
+          "ADV_EPI"
+        ],
+        [
+          "ADV_MANNER"
+        ],
+        [
+          "ADV_DAY"
+        ],
+        [
+          "ADV_MANNER"
+        ]
+      ],
+      "hint": "serve chiusura su prefisso con tipi ADV ripetuti o trail-IMP piu lungo"
+    },
+    {
+      "perm": [
+        "ancora",
+        "ascolta",
+        "giudizio",
+        "dentro",
+        "forse",
+        "lento",
+        "oggi",
+        "qui"
+      ],
+      "prefix_status": [
+        {
+          "k": 3,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio"
+          ],
+          "closed": false
+        },
+        {
+          "k": 4,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro"
+          ],
+          "closed": false
+        },
+        {
+          "k": 5,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse"
+          ],
+          "closed": false
+        },
+        {
+          "k": 6,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento"
+          ],
+          "closed": false
+        },
+        {
+          "k": 7,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento",
+            "oggi"
+          ],
+          "closed": false
+        },
+        {
+          "k": 8,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento",
+            "oggi",
+            "qui"
+          ],
+          "closed": false
+        }
+      ],
+      "roles": [
+        [
+          "ADV_ASPECT"
+        ],
+        [
+          "IMP"
+        ],
+        [
+          "N_ABS"
+        ],
+        [
+          "ADV_LOC"
+        ],
+        [
+          "ADV_EPI"
+        ],
+        [
+          "ADV_MANNER"
+        ],
+        [
+          "ADV_DAY"
+        ],
+        [
+          "ADV_LOC"
+        ]
+      ],
+      "hint": "serve chiusura su prefisso con tipi ADV ripetuti o trail-IMP piu lungo"
+    },
+    {
+      "perm": [
+        "ancora",
+        "ascolta",
+        "giudizio",
+        "dentro",
+        "forse",
+        "lento",
+        "oggi",
+        "sempre"
+      ],
+      "prefix_status": [
+        {
+          "k": 3,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio"
+          ],
+          "closed": false
+        },
+        {
+          "k": 4,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro"
+          ],
+          "closed": false
+        },
+        {
+          "k": 5,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse"
+          ],
+          "closed": false
+        },
+        {
+          "k": 6,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento"
+          ],
+          "closed": false
+        },
+        {
+          "k": 7,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento",
+            "oggi"
+          ],
+          "closed": false
+        },
+        {
+          "k": 8,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento",
+            "oggi",
+            "sempre"
+          ],
+          "closed": false
+        }
+      ],
+      "roles": [
+        [
+          "ADV_ASPECT"
+        ],
+        [
+          "IMP"
+        ],
+        [
+          "N_ABS"
+        ],
+        [
+          "ADV_LOC"
+        ],
+        [
+          "ADV_EPI"
+        ],
+        [
+          "ADV_MANNER"
+        ],
+        [
+          "ADV_DAY"
+        ],
+        [
+          "ADV_FREQ"
+        ]
+      ],
+      "hint": "serve chiusura su prefisso con tipi ADV ripetuti o trail-IMP piu lungo"
+    },
+    {
+      "perm": [
+        "ancora",
+        "ascolta",
+        "giudizio",
+        "dentro",
+        "forse",
+        "lento",
+        "ora",
+        "piano"
+      ],
+      "prefix_status": [
+        {
+          "k": 3,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio"
+          ],
+          "closed": false
+        },
+        {
+          "k": 4,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro"
+          ],
+          "closed": false
+        },
+        {
+          "k": 5,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse"
+          ],
+          "closed": false
+        },
+        {
+          "k": 6,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento"
+          ],
+          "closed": false
+        },
+        {
+          "k": 7,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento",
+            "ora"
+          ],
+          "closed": false
+        },
+        {
+          "k": 8,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento",
+            "ora",
+            "piano"
+          ],
+          "closed": false
+        }
+      ],
+      "roles": [
+        [
+          "ADV_ASPECT"
+        ],
+        [
+          "IMP"
+        ],
+        [
+          "N_ABS"
+        ],
+        [
+          "ADV_LOC"
+        ],
+        [
+          "ADV_EPI"
+        ],
+        [
+          "ADV_MANNER"
+        ],
+        [
+          "ADV_TEMP"
+        ],
+        [
+          "ADV_MANNER"
+        ]
+      ],
+      "hint": "serve chiusura su prefisso con tipi ADV ripetuti o trail-IMP piu lungo"
+    },
+    {
+      "perm": [
+        "ancora",
+        "ascolta",
+        "giudizio",
+        "dentro",
+        "forse",
+        "lento",
+        "ora",
+        "qui"
+      ],
+      "prefix_status": [
+        {
+          "k": 3,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio"
+          ],
+          "closed": false
+        },
+        {
+          "k": 4,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro"
+          ],
+          "closed": false
+        },
+        {
+          "k": 5,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse"
+          ],
+          "closed": false
+        },
+        {
+          "k": 6,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento"
+          ],
+          "closed": false
+        },
+        {
+          "k": 7,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento",
+            "ora"
+          ],
+          "closed": false
+        },
+        {
+          "k": 8,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento",
+            "ora",
+            "qui"
+          ],
+          "closed": false
+        }
+      ],
+      "roles": [
+        [
+          "ADV_ASPECT"
+        ],
+        [
+          "IMP"
+        ],
+        [
+          "N_ABS"
+        ],
+        [
+          "ADV_LOC"
+        ],
+        [
+          "ADV_EPI"
+        ],
+        [
+          "ADV_MANNER"
+        ],
+        [
+          "ADV_TEMP"
+        ],
+        [
+          "ADV_LOC"
+        ]
+      ],
+      "hint": "serve chiusura su prefisso con tipi ADV ripetuti o trail-IMP piu lungo"
+    },
+    {
+      "perm": [
+        "ancora",
+        "ascolta",
+        "giudizio",
+        "dentro",
+        "forse",
+        "lento",
+        "ora",
+        "sempre"
+      ],
+      "prefix_status": [
+        {
+          "k": 3,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio"
+          ],
+          "closed": false
+        },
+        {
+          "k": 4,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro"
+          ],
+          "closed": false
+        },
+        {
+          "k": 5,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse"
+          ],
+          "closed": false
+        },
+        {
+          "k": 6,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento"
+          ],
+          "closed": false
+        },
+        {
+          "k": 7,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento",
+            "ora"
+          ],
+          "closed": false
+        },
+        {
+          "k": 8,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento",
+            "ora",
+            "sempre"
+          ],
+          "closed": false
+        }
+      ],
+      "roles": [
+        [
+          "ADV_ASPECT"
+        ],
+        [
+          "IMP"
+        ],
+        [
+          "N_ABS"
+        ],
+        [
+          "ADV_LOC"
+        ],
+        [
+          "ADV_EPI"
+        ],
+        [
+          "ADV_MANNER"
+        ],
+        [
+          "ADV_TEMP"
+        ],
+        [
+          "ADV_FREQ"
+        ]
+      ],
+      "hint": "serve chiusura su prefisso con tipi ADV ripetuti o trail-IMP piu lungo"
+    },
+    {
+      "perm": [
+        "ancora",
+        "ascolta",
+        "giudizio",
+        "dentro",
+        "forse",
+        "lento",
+        "piano",
+        "qui"
+      ],
+      "prefix_status": [
+        {
+          "k": 3,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio"
+          ],
+          "closed": false
+        },
+        {
+          "k": 4,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro"
+          ],
+          "closed": false
+        },
+        {
+          "k": 5,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse"
+          ],
+          "closed": false
+        },
+        {
+          "k": 6,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento"
+          ],
+          "closed": false
+        },
+        {
+          "k": 7,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento",
+            "piano"
+          ],
+          "closed": false
+        },
+        {
+          "k": 8,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento",
+            "piano",
+            "qui"
+          ],
+          "closed": false
+        }
+      ],
+      "roles": [
+        [
+          "ADV_ASPECT"
+        ],
+        [
+          "IMP"
+        ],
+        [
+          "N_ABS"
+        ],
+        [
+          "ADV_LOC"
+        ],
+        [
+          "ADV_EPI"
+        ],
+        [
+          "ADV_MANNER"
+        ],
+        [
+          "ADV_MANNER"
+        ],
+        [
+          "ADV_LOC"
+        ]
+      ],
+      "hint": "serve chiusura su prefisso con tipi ADV ripetuti o trail-IMP piu lungo"
+    },
+    {
+      "perm": [
+        "ancora",
+        "ascolta",
+        "giudizio",
+        "dentro",
+        "forse",
+        "lento",
+        "piano",
+        "sempre"
+      ],
+      "prefix_status": [
+        {
+          "k": 3,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio"
+          ],
+          "closed": false
+        },
+        {
+          "k": 4,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro"
+          ],
+          "closed": false
+        },
+        {
+          "k": 5,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse"
+          ],
+          "closed": false
+        },
+        {
+          "k": 6,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento"
+          ],
+          "closed": false
+        },
+        {
+          "k": 7,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento",
+            "piano"
+          ],
+          "closed": false
+        },
+        {
+          "k": 8,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento",
+            "piano",
+            "sempre"
+          ],
+          "closed": false
+        }
+      ],
+      "roles": [
+        [
+          "ADV_ASPECT"
+        ],
+        [
+          "IMP"
+        ],
+        [
+          "N_ABS"
+        ],
+        [
+          "ADV_LOC"
+        ],
+        [
+          "ADV_EPI"
+        ],
+        [
+          "ADV_MANNER"
+        ],
+        [
+          "ADV_MANNER"
+        ],
+        [
+          "ADV_FREQ"
+        ]
+      ],
+      "hint": "serve chiusura su prefisso con tipi ADV ripetuti o trail-IMP piu lungo"
+    },
+    {
+      "perm": [
+        "ancora",
+        "ascolta",
+        "giudizio",
+        "dentro",
+        "forse",
+        "lento",
+        "qui",
+        "sempre"
+      ],
+      "prefix_status": [
+        {
+          "k": 3,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio"
+          ],
+          "closed": false
+        },
+        {
+          "k": 4,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro"
+          ],
+          "closed": false
+        },
+        {
+          "k": 5,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse"
+          ],
+          "closed": false
+        },
+        {
+          "k": 6,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento"
+          ],
+          "closed": false
+        },
+        {
+          "k": 7,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento",
+            "qui"
+          ],
+          "closed": false
+        },
+        {
+          "k": 8,
+          "seq": [
+            "ancora",
+            "ascolta",
+            "giudizio",
+            "dentro",
+            "forse",
+            "lento",
+            "qui",
+            "sempre"
+          ],
+          "closed": false
+        }
+      ],
+      "roles": [
+        [
+          "ADV_ASPECT"
+        ],
+        [
+          "IMP"
+        ],
+        [
+          "N_ABS"
+        ],
+        [
+          "ADV_LOC"
+        ],
+        [
+          "ADV_EPI"
+        ],
+        [
+          "ADV_MANNER"
+        ],
+        [
+          "ADV_LOC"
+        ],
+        [
+          "ADV_FREQ"
+        ]
+      ],
+      "hint": "serve chiusura su prefisso con tipi ADV ripetuti o trail-IMP piu lungo"
+    }
+  ],
+  "mdd": {
+    "nodes": 697,
+    "arcs": 696,
+    "accepting_arcs": 360,
+    "forms": 6,
+    "accepting_sequences_n": 360,
+    "hub": [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "lento",
+      "oggi"
+    ]
+  },
+  "L_n": 31628,
+  "L2_n": 31628,
+  "method": "CEGIS+clique+MDD",
+  "N7": {
+    "blocks_n": 8,
+    "sample": [
+      [
+        "ancora",
+        "ascolta",
+        "dentro",
+        "forse",
+        "lento",
+        "oggi",
+        "sempre"
+      ],
+      [
+        "ancora",
+        "ascolta",
+        "forse",
+        "ora",
+        "piano",
+        "qui",
+        "sempre"
+      ],
+      [
+        "ancora",
+        "ascolta",
+        "dentro",
+        "forse",
+        "lento",
+        "oggi",
+        "sempre"
+      ],
+      [
+        "ancora",
+        "ascolta",
+        "forse",
+        "ora",
+        "piano",
+        "qui",
+        "sempre"
+      ],
+      [
+        "ancora",
+        "ascolta",
+        "dentro",
+        "forse",
+        "lento",
+        "oggi",
+        "sempre"
+      ]
+    ]
+  },
+  "success_ge6": true,
+  "EDITORIALLY_APPROVED": false
+}

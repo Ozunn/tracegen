@@ -1,0 +1,32 @@
+{
+  "passed": 5,
+  "n": 5,
+  "rows": [
+    {
+      "id": "01_Progetto_integral.png",
+      "ok": true,
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\results\\screenshots_integral\\01_Progetto_integral.png"
+    },
+    {
+      "id": "02_Vocabolario_integral.png",
+      "ok": true,
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\results\\screenshots_integral\\02_Vocabolario_integral.png"
+    },
+    {
+      "id": "03_Verifica_integral.png",
+      "ok": true,
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\results\\screenshots_integral\\03_Verifica_integral.png"
+    },
+    {
+      "id": "04_Generazione_integral.png",
+      "ok": true,
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\results\\screenshots_integral\\04_Generazione_integral.png"
+    },
+    {
+      "id": "05_BookStudio_single.png",
+      "ok": true,
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\results\\screenshots_integral\\05_BookStudio_single.png"
+    }
+  ],
+  "LOCK": false
+}

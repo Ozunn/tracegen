@@ -1,0 +1,123 @@
+{
+  "kind": "COMBINATORIAL_CONTROL_NOT_CERTIFIED_ENGINE",
+  "k0_closed": 24,
+  "imp019_closed": 552,
+  "union_closed": 576,
+  "overlap": 0,
+  "len3": 288,
+  "len4": 288,
+  "forms_n": 14,
+  "forms": [
+    "ancora",
+    "ascolta",
+    "cambia",
+    "dentro",
+    "dura",
+    "nasce",
+    "oggi",
+    "ora",
+    "osserva",
+    "piano",
+    "qui",
+    "quiete",
+    "respira",
+    "tutto"
+  ],
+  "forms_match_gpt14": true,
+  "multiset_sat": [
+    {
+      "N": 3,
+      "configs": 560,
+      "SAT": 48,
+      "examples_sat": [
+        [
+          "ancora",
+          "ascolta",
+          "dentro"
+        ],
+        [
+          "ancora",
+          "ascolta",
+          "piano"
+        ],
+        [
+          "ancora",
+          "ascolta",
+          "qui"
+        ],
+        [
+          "ancora",
+          "cambia",
+          "dentro"
+        ],
+        [
+          "ancora",
+          "cambia",
+          "piano"
+        ]
+      ],
+      "expected": [
+        560,
+        48
+      ],
+      "match": true
+    },
+    {
+      "N": 4,
+      "configs": 2380,
+      "SAT": 24,
+      "examples_sat": [
+        [
+          "ancora",
+          "ascolta",
+          "dentro",
+          "piano"
+        ],
+        [
+          "ancora",
+          "ascolta",
+          "piano",
+          "qui"
+        ],
+        [
+          "ancora",
+          "cambia",
+          "dentro",
+          "piano"
+        ],
+        [
+          "ancora",
+          "cambia",
+          "piano",
+          "qui"
+        ],
+        [
+          "ancora",
+          "dentro",
+          "osserva",
+          "piano"
+        ]
+      ],
+      "expected": [
+        2380,
+        24
+      ],
+      "match": true
+    },
+    {
+      "N": 5,
+      "configs": 8568,
+      "SAT": 0,
+      "examples_sat": [],
+      "expected": [
+        8568,
+        0
+      ],
+      "match": true
+    }
+  ],
+  "total_configs": 11508,
+  "total_sat": 72,
+  "claim": "unione aumenta formulazioni ma NON capacita massima P3 oltre N=4",
+  "gpt_match": true
+}

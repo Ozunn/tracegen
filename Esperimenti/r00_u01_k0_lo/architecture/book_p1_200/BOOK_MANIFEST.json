@@ -1,0 +1,19 @@
+{
+  "kind": "EXPERIMENTAL_P1_RING_NOT_PRODUCT",
+  "profile": "P1_RING_FIXED_EXPERIMENTAL",
+  "n_pages": 200,
+  "n_occurrences": 500,
+  "density_occ_per_page": 2.5,
+  "verification": {
+    "paths": 9600,
+    "first_close_3": 7200,
+    "first_close_4": 2400,
+    "failed": 0,
+    "B": 4,
+    "B_kind": "EXACT",
+    "first_surfaces_n": 136,
+    "sense_cores_n": 68
+  },
+  "linguistic_claim": "MODEL_019_PARTIAL_ONLY",
+  "editorial_claim": "NOT_APPROVED"
+}

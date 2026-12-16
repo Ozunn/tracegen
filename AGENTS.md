@@ -1,6 +1,6 @@
 # AGENTS.md — regole comportamentali obbligatorie (Tracegen)
 
-Leggere questo file **all'inizio di ogni task** prima di agire.
+Leggere questo file **all'inizio di ogni task** e **prima di ogni consegna**.
 Rileggere anche, se il task tocca rete/schede/vocabolario/cascata/scala libro:
 `Evergreen/METODOLOGIA_FASE_PER_FASE.md`,
 `Evergreen/CHIARIMENTO_DENSITA_E_METODO_20261211.md`,
@@ -8,11 +8,30 @@ Rileggere anche, se il task tocca rete/schede/vocabolario/cascata/scala libro:
 
 ## Protocollo permanente — supervisione e Must Review
 0. Obbligatorio: `Evergreen/PROTOCOLLO_SUPERVISIONE_E_MUST_REVIEW.md`
-   (adozione v1.0 / Must Review v2). Non duplicarlo qui.
-   Ciclo autonomo di fase, checkpoint, STOP, struttura ZIP
+   (adozione v1.0 / Must Review v2 + **Addendum supervisione GPT 2026-12-14**).
+   Non duplicarlo qui. Ciclo autonomo di fase, checkpoint, STOP, struttura ZIP
    `00_LEGGIMI` / `01_HANDOVER_TEMP` / `02_MAPPA_PROVE` / `03_AUTORE_COLLAUDO`
    + `checks.json` / `manifest.json`. Un solo ZIP ufficiale + README
    in `Must review/`. La regola 16 sotto rinvia a questo protocollo.
+
+## Protocollo permanente — Addendum supervisione GPT (2026-12-14)
+0a. **Dimostrare** il rispetto di AGENTS in ogni consegna (checklist, prove, limiti).
+0b. Risultati insufficienti: **non fermarsi** alla prima implementazione.
+    Contestare il proprio approccio, cercare alternative, correggere, ripetere esperimenti.
+0c. Se il problema persiste: aprire dialogo tecnico con GPT supervisore con
+    causa ipotizzata, codice pertinente, controesempi, tentativi, alternative,
+    domande tecniche precise. GPT puo' dare pseudocodice/algoritmi/riferimenti.
+0d. **Vietato dichiarare PASS senza prove** empiriche (test e/o GUI reale).
+0e. Studio, implementazione, collaudo e autocorrezione restano obbligatori.
+0f. GUI e revisione Libreria (REV.3 permanente):
+    - nuovi controlli rispettano Theme scuro esistente;
+    - vietate prove GUI artificiali (fixture `demo_*`, `set_panel` cosmetici come unica prova);
+    - revisione sulla **intera** Libreria (misura `limit=0`), non solo i primi N record;
+    - distinguere **sanita' meccanica** e **pertinenza del messaggio**;
+    - proteggere punteggiatura e significato durante la sanificazione;
+    - rivalutare Lock e diritti anche al momento dell'applicazione (apply).
+0g. Replay Must Review: autosufficiente (dipendenze + lessico/fixture necessari al
+    test privato), non solo unittest sul tree di lavoro.
 
 ## Lingua e chiarezza
 1. Rispondere sempre in **italiano**.

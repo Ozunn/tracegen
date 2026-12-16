@@ -718,6 +718,78 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Test: stesse coordinate delle 54 parole a 100%, 300% e 400%; scala visiva 1.0 e 3.0; il testo resta dentro il foglio
 - Limite: il corpo piccolo si legge bene solo zoomando; 54 non è 300; la prova a finestra nascosta non mostra il tema scuro dell'app aperta
 
+## Voce 085 — Chiusura fisica sperimentale di P001
+- Problema: un lettore che mescola le parole di una firma può comporre frasi fuori dal corpus; il supervisore indica un massimo di 25
+- Data: 2026-12-14
+- Fonti: audit_rectangles.py e PROVA_INDIPENDENTE.json del supervisore; colorazione di un grafo di compatibilità (un rettangolo chiuso è una clique; una colorazione propria ne limita la taglia); confronto con i modelli a percorso visibile e a chiave di gruppo
+- Decisione: riprodurre la prova; misurare A, B e C; disegnare C solo come esperimento con un numero di gruppo già nel pack; non imporlo; non usare le porte della scheda per cancellare combinazioni ancora visibili; non segnare un csv come dell'autore senza controllo
+- Implementazione: closure_models.py, closure_report.py, closure_pipeline.py, ClosureLabPanel.qml, preflight in closed_corpus_parse e pack_console
+- Test: JSON di riproduzione identico; unittest 6 OK; catena su copia 4000 token, 0 forme tolte; libreria viva invariata; 516 frasi nascoste con origine; pagina di 300 forme nel foglio; scelta «ascoltare richiede attenzione» nel corpus, su finestra Windows
+- Limite: il gruppo chiuso più ricco ha 13 forme, non 300; C non è una regola approvata; la scelta A/B/C resta all'autore
+
+## Voce 086 — Recinti visivi e scala 100×300
+- Problema: il numero del gruppo chiude il corpus ma non è semplice; il traguardo resta 100 pagine per circa 300 forme, con al massimo 5 simboli e circa 80/20
+- Data: 2026-12-14
+- Fonti: prova di colorazione già riprodotta; gestalt di prossimità (la fascia e la riga sono il recinto, non un codice); controesempio del bifoglio
+- Decisione: tenere A, B e C come prove; disegnare foglio, fascia e riga; misurare 100×300 con etichette non italiane e senza riuso; non adottare una regola
+- Implementazione: closure_scale.py, pulsanti nel pannello Chiusura
+- Test: test_closure_scale 1 OK; 30000 forme distinte, 0 ripetute, 4 simboli; riga 80/20; fascia 28 per pagina, non semplice; finestra Windows con righe e fasce leggibili
+- Limite: P001 ha 291 forme vere; il bordo del foglio non regge sul bifoglio; 297 frasi non danno 80/20 esatti; il dialogo è un documento, non una risposta del supervisore
+
+## Voce 087 — Modello numerico D (codebook, non combinadic)
+- Problema: il lettore sceglie numeri alla cieca e deve arrivare solo a pensieri già autorizzati, con al massimo una consultazione semplice
+- Data: 2026-12-14
+- Fonti: pacchetto supervisore (verify.py, due PDF A5); Knuth, sistema numerico combinatorio (combinadic) per sottoinsiemi, non per frasi già scritte; codebook a una parte (indirizzo → testo); prodotto cartesiano chiuso come base mista sulle due colonne libere
+- Decisione: non usare il combinadic (il lettore dovrebbe calcolare binomiali). D1 è un indice congelato a due banche. D3 è la base mista sul prodotto 5×5 già dimostrato. D2 è il dizionario deduplicato, contato e non adottato. Nessuna regola
+- Implementazione: oracle_edition.py, oracle_scale.py, oracle_audit.py, oracle_print.py, OracleLabPanel.qml
+- Test: verify.py solo con UTF-8; unittest 5 OK; PDF riletti 1000/0/0 e 800/200; finestra Windows, chiave 742 prima della frase, scheda 11 aperta dopo
+- Limite: pagina D1 più piena 79 forme, scheda D3 13, non 300; 5000/10000/15000 sono etichette e pagine proiettate, non libri stampati; 10007 non è biunivoco in due aree; il dialogo non è una risposta del supervisore
+
+## Voce 088 — Oracolo D4, tre numeri e lettura diretta
+- Problema: cento pagine, circa 300 parole, tre scelte indipendenti, nessun calcolo, numeri mescolati e dizionario crescente, 80/20, e la domanda se i frammenti stiano bene insieme
+- Data: 2026-12-14
+- Fonti: pacchetto supervisore D4 (verify_print.py, dictionary.json, PDF diagnostico); pilota 20×25×30; OuLiPo come analogia letteraria, non come prova; guida KDP come minimo di stampa, non come prova di leggibilità
+- Decisione: non enumerare 2,7 miliardi di frasi. Dimostrare il prodotto con i prefissi liberi. Stampare un PDF proprio e rileggerlo. Non adottare la regola. Non confondere il recupero matematico con il senso
+- Implementazione: oracle_d4.py, oracle_d4_print.py, oracle_d4_audit.py, oracle_d4_lang.py, OracleD4Panel.qml
+- Test: pytest 5 OK; PDF proprio 4200/4200; finestra Windows, numeri prima delle parole; 5 eco su 1 800 000 coppie; lotto curato 80 con 64/16; alternativa 150 numeri a pagina entra a 9,75 punti ma esce dalla fascia di parole
+- Limite: forme diverse per pagina 94–132, non 300; corpo 10,25 perché Times New Roman è più largo del modello del supervisore; Georgia nel PDF di Qt spezza le parole; 7500 frasi raggiungibili si ripetono; il dialogo non è una risposta del supervisore
+
+## Voce 089 — D4 Rev.B, lettera e tre simboli
+- Problema: i numeri lunghi sono scomodi da tenere a mente; i frammenti sono lunghi e troppo simili; si vuole una consultazione da oracolo, con densità e diversità
+- Data: 2026-12-15
+- Fonti: addendum Rev.B e verify_pilot.py; MATTR di Covington e McFall 2010 (finestra 50, dipende dall'ordine); schede LMP già nel programma (Morph e valenza T-PAS, UNKNOWN se manca la fonte)
+- Decisione: non adottare la famiglia. Tenere D4. Stampare la mappa di 100 pagine solo dove le frasi esistono. Correggere «non presuppone» in «non obbliga a» senza riscrivere il file del supervisore. Non generare sinonimi per fingere 2000 forme
+- Implementazione: oracle_d4_revb.py, layout, print, cards, OracleD4RevBPanel.qml
+- Test: pytest 3 OK; PDF 100 pagine; finestra Windows, numeri prima delle parole; geometria 300 etichette non entra a 10,5 / 10 / 9,5
+- Limite: 129 forme e 5 gusci; 19 lettere vuote; MATTR più alto del D4 non significa un lessico più ricco; il dialogo non è una risposta del supervisore
+
+## Voce 090 — PDF 24 porte, cosa si può correggere
+- Problema: il prototipo a 24 porte è pieno ma le frasi sono sorelle; si chiede se il programma possa farne una versione corretta
+- Data: 2026-12-15
+- Fonti: PDF Oracolo delle tracce 24 porte, 100 pagine, 6700 pezzi, 1792 forme in tutto, 37–135 forme diverse per pagina di testo (media circa 75), parole per pagina 285–328; Carol Bolt, Book of Answers (aprire e leggere, senza calcolo); Carolyn Lamb, A Taxonomy of Generative Poetry Techniques, Bridges 2016 (lo stampo a caselle si vede; la grammatica non dà il senso); progetto Oupoco (incollare pezzi a caso rompe la frase, e più vincoli riducono le combinazioni)
+- Decisione: non scrivere codice prima della scelta dell'autore. Non si possono chiudere insieme liste da cento, trecento forme diverse e frasi non intercambiabili. La via proposta è il dito sulla parola, liste corte uguali, stampi diversi, prova accanto a D4, senza adottarla
+- Implementazione: nessuna
+- Test: lettura del PDF, non una prova in finestra
+- Limite: il senso profondo di ogni incrocio non si certifica; 300 etichette su una pagina A5 non entrano (già misurato in voce 089)
+
+## Voce 091 — Porte, frasi chiuse e prodotto 8×8×8
+- Problema: più frasi, pezzi diversi e funzionanti, con un vincolo matematico; numeri corti; senso; policy
+- Data: 2026-12-15
+- Fonti: voce 090; Queneau, Cent mille milliards de poèmes (ogni verso è già un verso, la posizione ha un contratto); Lamb, Taxonomy of Generative Poetry, Bridges 2016 (lo stampo a caselle si vede); Oupoco (il pronome che punta fuori rompe la frase)
+- Decisione: non allungare le liste. Ogni pezzo è una frase finita. Niente pronomi che rimandano a un altro pezzo. Dentro la porta una parola piena una volta sola. Liste uguali da 8. 24×512 = 12288 letture. Non adottare. Non dichiarare 300 forme a pagina
+- Implementazione: oracle_porte.py, oracle_porte_print.py, OraclePortePanel.qml, frammenti.jsonl
+- Test: pytest 2 OK; PDF 98 pagine riletto; finestra Windows, numeri prima delle frasi, tema Ascolto, 1-1-1 coincide
+- Limite: tre frasi dello stesso tema non sono un sillogismo; il profondo non è certificato; i numeri da 1 a 8 vanno ancora tenuti a mente, come chiesto
+
+## Voce 092 — REV.C, una frase e tre porte piccole
+- Problema: i tre simboli devono comporre una sola frase; tutte le combinazioni della porta devono reggere; il tema resta nascosto; 80/20; niente modello nel programma
+- Data: 2026-12-15
+- Fonti: risposte del supervisore sul PDF 24 porte; T-PAS già in archivio locale (CC BY-NC, permesso autore 2026-12-12, uso in sola lettura); valenza in lmp_valence.py. Non è stato scaricato un T-PAS nuovo
+- Decisione: non moltiplicare stampi e non arrivare a 100 numeri. Tre contratti (N, T, D) sulle lettere A, B, C. Le altre porte restano non scritte. Il programma unisce con uno spazio e non corregge dopo. Il controllo formale non diventa un PASS semantico. UNKNOWN resta UNKNOWN
+- Implementazione: oracle_porte.py, oracle_porte_check.py, oracle_porte_print.py, OraclePortePanel.qml, frammenti.jsonl
+- Test: pytest 2 OK; 8 fixture positive e 8 negative; PDF 100 pagine; finestra Windows, frase unica «La pazienza rivela un limite.», tema assente dalla scelta
+- Limite: 160 letture, non il milione; pagina di testo più piena 13 parole e 13 forme, non 300; la compatibilità semantica è una revisione d'autore, non un esito automatico; le frasi più deboli sono «richiede una distanza» e «cerca il silenzio»
+
 
 ## Voce 076 — REV.3b addendum supervisione + prove Libreria
 - Problema: prove GUI artificiali; misura solo primi N; Theme; lock solo in misura; replay non autosufficiente
@@ -737,3 +809,106 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Decisione: lazy load su visible/bridge.station; cascade_counters usa solo peek_pool_counts; pool_counts senza sorted(165k); warm thread vocab_stats
 - Implementazione: patch QML + vocab_pool + rastrello_cascade + main.py
 - Test: first_pulse subito dopo list_phrases (~0.2s Libreria); 20 timer 50ms ~1.2s; no vocab_page a boot se station=1
+
+## Voce 093 — Porte REV.D, verificatore sulle schede
+- Problema: il controllo REV.C usava un elenco fisso di verbi; UNKNOWN non deve diventare PASS
+- Data: 2026-12-15
+- Fonti: T-PAS acquisito `tpas_secure.zip` (1165 verbi, CC BY-NC 4.0, autorizzazione autore 2026-12-12); tipi in `semantic_types.json`; morfologia MorphUD e Flexit in `lmp_sources.sqlite`; guida https://tpas.unipv.it/user-guide/
+- Decisione: la reggenza si legge dagli slot della scheda; l'accordo da MorphUD/Flexit; Anything non conta come senso verificato; un verbo assente resta UNKNOWN
+- Implementazione: `oracle_porte_tpas.py`, `oracle_porte_verify.py`
+- Test: pytest 3 OK sul verificatore; le 160 frasi REV.C sono FORMAL_PASS; 36 hanno un tipo specifico compatibile, 124 restano SEMANTIC_UNKNOWN
+- Limite: nel file non ci sono i verbi misurare e custodire, né i nomi chilometro e rimorso; lo ZIP dei 180 frammenti candidati non è nel computer
+
+## Voce 094 — Porte REV.D, 180 candidati
+- Problema: incrociare le cinque porte candidate e togliere dal dominio i pezzi che le schede non reggono
+- Data: 2026-12-15
+- Fonti: ZIP candidati GPT (non gold); T-PAS acquisito; MorphUD; Flexit
+- Decisione: 8640 incroci. 8208 formalmente accettabili. Tre triangoli esclusi dal dominio perché il verbo non c'è in T-PAS: ridimensionare, presupporre, implicare. Il senso resta UNKNOWN su tutti
+- Test: pytest verificatore 5 OK; REV.C 34 pezzi intatti
+- Limite: non è il libro; nessuna pagina densa ancora; nessun giudizio filosofico
+
+## Voce 095 — Porte REV.E, costruttore e porta da 100
+- Problema: un successo non rende un pezzo compatibile con tutti; un verbo senza oggetto non è una frase; i numeri non sono parole
+- Data: 2026-12-15
+- Fonti: CP-SAT (OR-Tools, non installato: stesso vincolo x_a + x_b + x_c <= 2, scelta leggera); T-PAS locale CC BY-NC 4.0; PDF prototipo 6700 pezzi perché lo ZIP non è sul computer
+- Decisione: per ogni terzetto sbagliato esce almeno un pezzo e si ricontrolla; la scheda mancante non è un'incompatibilità; la porta A arriva a 100 pezzi per simbolo
+- Test: pytest 11 OK; un milione di incroci formali a zero errori; pagine 443, 368 e 280 parole dei pezzi; consigli 19,61% sulle frasi accettate, non 80/20
+- Limite: la pagina degli oggetti resta a 280 parole; 40 candidati più lunghi non hanno retto; senso non certificato; non è il libro
+
+## Voce 096 — Porte REV.F, ruolo del frammento intero
+- Problema: la porta A stampata metteva soggetti nei predicati, predicati nei soggetti e predicati negli oggetti. Esempio A 1/101/1: «Un dubbio sincero Il volto le nostre priorità.» I testi distinti erano 990000, non un milione
+- Data: 2026-12-15
+- Fonti: UD italiano (nsubj, obj, det; l'articolo seleziona il nome); T-PAS user guide (argomenti obbligatori, tipo Anything non basta); audit GPT REV.E; ZIP Tracegen_D4_RevC_24_Porte, frammenti.jsonl, non il PDF
+- Metodo: tutte le letture morfologiche; se l'articolo chiude un gruppo nominale, la lettura verbale dello stesso token non fa da predicato; due analisi complete restano UNKNOWN; la scheda assente non è un via libera; un incrocio con senso contraddetto esce
+- Decisione: porta A rifatta e rinumerata 42 soggetti, 18 predicati, 29 oggetti. 21924 incroci rieseguiti: formale PASS, senso UNKNOWN su tutti, FAIL 0. Tredici verbi esclusi perché la scheda manca. Dieci predicati su diciotto portano ancora «a volte» perché nel serbatoio non c'è la forma senza avverbio. Parole dei tre elenchi: 205. Forme diverse: 109. Non è 300
+- Test: pytest 14 OK; finestra Porte, candidati, 1/1/1 mostra «La biografia conserva a volte un'affinità.»; PDF 100 pagine riletto e uguale allo snapshot
+- Hash snapshot: 9b6097415fbbe79d88643771462cb256885a80725f03b4b3f251b401e606b180
+- Hash giudizi: d73099b2323345b57d96272b18d2b0ed9c262296ab2a43f592f4fadbbc773b59
+- Limite: il senso non è verificato; le porte B-E non sono state rianalizzate né allargate; nessuna certificazione; non è il libro
+
+## Voce 097 — Renderer Ventiquattro porte, caratteri e ristampa Windows
+- Problema: il PDF del supervisore è il riferimento grafico. Sul PC non c'erano i file dei caratteri con le impronte fissate, e ReportLab mancava
+- Data: 2026-12-15
+- Fonti: EB Garamond 12, Octavio Pardo, SIL OFL 1.1, github.com/octaviopardo/EBGaramond12; Noto Sans hinted, SIL OFL, github.com/notofonts/noto-fonts; ReportLab 4.4.9 BSD
+- Metodo: scaricare solo quelle fonti, tenere i file fuori dalla repo, confrontare le impronte, ristampare con lo script fornito senza cambiare margini né scala, confrontare le 100 pagine a 72 dpi
+- Decisione: le impronte non coincidono. La differenza resta scritta. Il corpo scelto dalla scala dei punti è lo stesso su 72 pagine di testo; 8 pagine vanno a capo una riga prima. I pixel non coincidono. Il testo del master resta un candidato difettoso
+- Test: conteggio esatto 19.000.000 frasi distinte; pytest `test_oracle_24_render` 3 OK (dominio vuoto rifiutato; ristampa 100 pagine; nessuno stato di approvazione)
+- Limite: non è il libro; la finestra Libro non mostra ancora questo PDF; i caratteri del master Linux non sono stati ritrovati
+
+## 098 — Mescolamento di pensieri interi, 15 dicembre 2026
+
+- Problema: spostare un pensiero da una porta all'altra non è spostare il numero della porta. Il lettore sceglie tre pezzi in modo indipendente, quindi un prodotto cartesiano può inventare frasi.
+- Fonti: vincolo Extension di PyCSP3 (tabella positiva dei casi ammessi, https://pycsp.org/documentation/constraints/xtension/); CP-SAT di OR-Tools, vincoli interi, esito OPTIMAL solo con certificato (https://developers.google.com/optimization/cp/cp_solver).
+- Metodo: sul caso 2×2×2 il conteggio dei percorsi e la tabella dei pensieri ammessi. Il caso ha 16 combinazioni: l'enumerazione è già il certificato. Non si installa un risolutore per ripeterla.
+- Risultato: 16 restano 16; originali ancora raggiungibili 4; nuovi 12; persi 12. Il conteggio totale non è adottato. I 72 semi si possono spostare interi, con testo e numero invariati. I pezzi non si aprono. Non è il libro.
+
+## 099 — Due conteggi sullo stesso mescolamento, 15 dicembre 2026
+
+- Problema: il massimo spostamento, quando ogni porta deve restare mista, va misurato in due modi indipendenti.
+- Fonti: OR-Tools CP-SAT 9.14.6206, licenza Apache-2.0, https://developers.google.com/optimization/cp/cp_solver. Numpy è rimasto 1.26.4.
+- Metodo: enumerazione di tutte le disposizioni, e un modello a vincoli che massimizza gli spostamenti con due pensieri per porta e origini diverse. Un solo lavoratore, due secondi al massimo.
+- Risultato: entrambi OPTIMAL e concordi. Due porte: 2 su 4. Tre porte: 6 su 6. Non è una prova sull'italiano. Non è il libro.
+
+## 100 — Patrimonio Alias B001, 15 dicembre 2026
+
+- Problema: esportare fino a 1000 pensieri differenti, con autore, fonte e diritti, senza inventarne.
+- Fonti: Tagore Taglialatela 1918 e Leonardo già in casa; Guicciardini, Wikisource Ricordi serie prima e seconda, edizione Palmarocchi 1933, solo testo dell'autore, pubblico dominio; Leopardi, Pensieri, pubblico dominio, già scaricati e revisioni invariate. I Ricordi all'URL chiesto è Marco Aurelio tradotto da Moricca (1923), copia ancora da rileggere: escluso. SuttaCentral, 15 dicembre 2026, ha restituito solo il guscio del sito: licenza non letta, escluso.
+- Metodo: inventario delle fonti già presenti; niente Gold, hold-out, P001, Oracolo interno, versi spezzati del Laozi. Dedup sul testo. Verifica dello zip con la libreria standard.
+- Risultato: 928 righe, tutte ADMISSIBLE, zero duplicati. Lo zip è un export per Alias, non un libro. Guicciardini entra nel catalogo. Leopardi resta fuori dal catalogo produttivo.
+- Prova: `python -X utf8 Esperimenti\alias_b001\verify_b001.py` PASS. Zip SHA256 e7820b544385d67e255707ba446b4c10d494c1c46f90d204dfe6b683cbc5a4cd.
+- Limite: non sono 1000. L'analisi linguistica di questa tappa non è in questa voce. Nessun LOCK.
+
+## 101 — Stanza sulla frase intera, 15 dicembre 2026
+
+- Problema: capire se leggere la frase intera, prima dei pezzi, riduce gli errori già definiti. Senza mettere un modello nel programma.
+- Fonti: Stanza 1.15.1, codice Apache 2.0. Modello italiano combined addestrato su ISDT e VIT (CC BY-NC-SA 3.0), e anche TWITTIRO e PoSTWITA. Non lecito nel prodotto. T-PAS già in casa: CC BY-NC 4.0 sul file usato, pagina FBK CC BY 3.0 con modulo; non promosso.
+- Metodo: definizione scritta prima dei conteggi (`DEFINIZIONE_ERRORE.md`, impronta be69a3b0…). 72 semi e i controesempi già nel progetto. Ambiente isolato in `Esperimenti/stanza_probe/.venv`. Il riconteggio del coordinatore, senza ricaricare il modello, ridà gli stessi numeri.
+- Risultato: errori 1 prima, 4 dopo. Nessuna patch. In Mix, sotto «Candidati delle ventiquattro porte», la riga dice che la prova non è stata adottata. Schermata `Esperimenti/stanza_probe/evidence/mix_prova_frase.png`.
+- Prova: `.\.venv_tracegen\Scripts\python.exe -X utf8 Esperimenti\stanza_probe\misura_prima.py` e `confronta.py`. Controllo `studio/tests/test_stanza_probe_report.py` eseguito: PASS.
+- Limite: non è un gold set. Non è il libro. Il modello non entra nel runtime. L'audit dell'intera tappa è ancora aperto.
+
+## 102 — Letture tenute insieme, 15 dicembre 2026
+
+- Problema: il metro scartava un verbo finito se la stessa parola aveva anche una lettura di nome. «conserva» spariva. Un taglio chiuso veniva contato come giudizio formale, e gli errori di tipo diverso finivano in un solo totale.
+- Fonti: Universal Dependencies, italiano, relazioni nsubj, acl, advcl (https://universaldependencies.org/it/). Morph-it, già nel programma. Stanza e i treebank ISDT/VIT non sono usati: licenza NC. T-PAS non è usato per questa misura.
+- Metodo: si tengono tutte le letture. Il determinante chiude il nome. L'aggettivo subito dopo il nome resta nel gruppo. La subordinata e il relativo non sono il predicato della frase principale. Manca l'oggetto solo se il verbo, per la sua reggenza, lo chiede. Copula, imperativo con soggetto non detto e subordinata sono strutture, non frasi speciali.
+- Risultato: sulle 28 frasi pubbliche, il metro vecchio 25 giudizi formali giusti, 3 scarti falsi e 1 predicato sbagliato. Il metro corretto 28 su 28, predicato principale giusto. Il senso resta UNKNOWN. Nessuna patch del parser. Nessun libro.
+
+## 103 — Veto del lotto in attesa, 15 dicembre 2026
+
+- Problema: i 122 candidati non devono entrare nel libro, nemmeno se una scheda Alias viene segnata approvata e lucchettata. Un PASS del metro non è un contratto della frase.
+- Data: 2026-12-15
+- Fonti: Universal Dependencies, italiano. Il soggetto nsubj porta persona e numero (https://universaldependencies.org/it/dep/nsubj.html, https://universaldependencies.org/u/feat/Person.html, https://universaldependencies.org/u/feat/Number.html). L'articolo è un determinante DET con PronType Art (https://universaldependencies.org/it/pos/DET.html, https://universaldependencies.org/u/feat/PronType.html). Le parole si separano secondo la tokenizzazione UD (https://universaldependencies.org/it/index.html). Il testo si normalizza in NFC con la libreria Unicode di Python (https://docs.python.org/3/library/unicodedata.html, https://docs.python.org/3/howto/unicode.html). Nessuna citazione inventata: sono le pagine pubbliche di queste definizioni.
+- Decisione: usare il veto fornito, senza promuoverlo a grammatica completa. Il metro storico resta una diagnosi. La produzione non riceve un PASS. L'accordo si segnala solo se io, tu, noi o voi è la prima parola e il verbo subito dopo non ha nessuna lettura finita con la stessa persona e lo stesso numero. L'articolo finale si segnala solo se tutte le letture dell'ultima parola sono un articolo. Il resto resta «contratto non provato».
+- Test: i 13 test del plico e i 2 del metro, rifatti, PASS. Sui 122 testi veri, in una copia temporanea: 0 ingressi nel pool, 122 tagli che ricompongono, 0 contratti verificati, 122 da revisionare. Una scheda approvata e lucchettata su un testo vero resta fuori. Una bozza storica senza attesa resta ammessa.
+- Risultato: i 122 restano candidati. Non è il libro.
+
+## 104 — Giudizio del pilota B001.01, 15 dicembre 2026
+
+- Problema: le 20 frasi del pilota diagnostico vanno giudicate dal giudice già nel programma, senza un parser nuovo e senza dichiararle ammesse.
+- Data: 2026-12-15
+- Fonti: `studio/services/oracle_porte_verify.py`, struttura N (soggetto, verbo finito, complemento). Nessun parser installato. Nessun modello linguistico.
+- Decisione: chiamare `judge` su ogni tupla con la struttura N. Registrare il verdetto vero. Se la forma è accettata ma il senso è sconosciuto, la frase resta fuori dal libro.
+- Risultato: forma accettata 8, FAIL 4 (reggenza), UNKNOWN 8 (scheda assente o verbo non finito). Senso sconosciuto su tutte e 20. Ammesse: 0. Non è il libro.
+
+

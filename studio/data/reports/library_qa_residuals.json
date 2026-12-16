@@ -1,0 +1,191 @@
+{
+  "ok": true,
+  "at": 1797247605.562991,
+  "n_phrases": 951,
+  "n_flagged": 11,
+  "visible_flagged": 1,
+  "hidden_flagged": 10,
+  "flag_counts": {
+    "ocr_residue": 7,
+    "dialogue_bundle": 2,
+    "bracket_mark": 2,
+    "glyph_noise": 2
+  },
+  "rows": [
+    {
+      "id": "ph_b9329466cc97",
+      "n": 826,
+      "text": "^, er 6ua vita è fuor di rischio",
+      "flags": [
+        "glyph_noise"
+      ],
+      "black_hits": [],
+      "has_library_lock": false,
+      "cascade_hidden": false,
+      "screen_ok": false,
+      "provenance": "Laozi Regola celeste Castellani (capitoli)"
+    },
+    {
+      "id": "ph_6e3e8ff4ee89",
+      "n": 18,
+      "text": "La castità è ricchezza che deriva da esu beranza d’amore",
+      "flags": [
+        "ocr_residue"
+      ],
+      "black_hits": [
+        "che",
+        "deriva"
+      ],
+      "has_library_lock": false,
+      "cascade_hidden": true,
+      "screen_ok": true,
+      "provenance": "Tagore Uccelli migranti (unita ITALIAN_LIBRARY)"
+    },
+    {
+      "id": "ph_3228b3055856",
+      "n": 46,
+      "text": "Lo strepito del momento irride alla mu sica dell’Eterno",
+      "flags": [
+        "ocr_residue"
+      ],
+      "black_hits": [
+        "sica"
+      ],
+      "has_library_lock": false,
+      "cascade_hidden": true,
+      "screen_ok": true,
+      "provenance": "Tagore Uccelli migranti (unita ITALIAN_LIBRARY)"
+    },
+    {
+      "id": "ph_a48fcf8cbafb",
+      "n": 139,
+      "text": "“ Chi mi spinge avanti a mo’di fato ? ” “L'io che m’incalza alle spalle.”",
+      "flags": [
+        "dialogue_bundle"
+      ],
+      "black_hits": [
+        "avanti",
+        "che"
+      ],
+      "has_library_lock": false,
+      "cascade_hidden": true,
+      "screen_ok": true,
+      "provenance": "Tagore Uccelli migranti (unita ITALIAN_LIBRARY)"
+    },
+    {
+      "id": "ph_a22a1deac42a",
+      "n": 150,
+      "text": "A sera, rinverde in aureo frutto di ri cordanza",
+      "flags": [
+        "ocr_residue"
+      ],
+      "black_hits": [
+        "sera"
+      ],
+      "has_library_lock": false,
+      "cascade_hidden": true,
+      "screen_ok": true,
+      "provenance": "Tagore Uccelli migranti (unita ITALIAN_LIBRARY)"
+    },
+    {
+      "id": "ph_6675fb2b2c07",
+      "n": 230,
+      "text": "1 rova, o cuore, la tua bellezza nel mo vimento del mondo, come la barca ha gra zia dal vento e dall’onda",
+      "flags": [
+        "ocr_residue"
+      ],
+      "black_hits": [
+        "cuore"
+      ],
+      "has_library_lock": false,
+      "cascade_hidden": true,
+      "screen_ok": true,
+      "provenance": "Tagore Uccelli migranti (unita ITALIAN_LIBRARY)"
+    },
+    {
+      "id": "ph_343c602918f5",
+      "n": 284,
+      "text": "Tu attraversi le lande deserte degli ari di anni per raggiungere l’istante del com pimento",
+      "flags": [
+        "ocr_residue"
+      ],
+      "black_hits": [
+        "attraversi",
+        "ari"
+      ],
+      "has_library_lock": false,
+      "cascade_hidden": true,
+      "screen_ok": true,
+      "provenance": "Tagore Uccelli migranti (unita ITALIAN_LIBRARY)"
+    },
+    {
+      "id": "ph_5d026b54a1ba",
+      "n": 676,
+      "text": "Quando Fortuna vin, prendila [a] man salva, dinanti dico, perché direto è calva..",
+      "flags": [
+        "ocr_residue",
+        "bracket_mark"
+      ],
+      "black_hits": [
+        "man",
+        "salva"
+      ],
+      "has_library_lock": false,
+      "cascade_hidden": true,
+      "screen_ok": true,
+      "provenance": "sealed:leonardo_aforismi.jsonl"
+    },
+    {
+      "id": "ph_2223d5144601",
+      "n": 697,
+      "text": "L’anima mai si può corrompe[re] nella curuzzion del corpo, ma sta nel corpo a similitudine del vento ch’è causa del sono de l’organo, che guastandosi una cana no’resultava per quella, del vento buono ",
+      "flags": [
+        "ocr_residue",
+        "bracket_mark"
+      ],
+      "black_hits": [
+        "sta",
+        "causa",
+        "de",
+        "che"
+      ],
+      "has_library_lock": false,
+      "cascade_hidden": true,
+      "screen_ok": true,
+      "provenance": "sealed:leonardo_aforismi.jsonl"
+    },
+    {
+      "id": "ph_b074d52366cf",
+      "n": 904,
+      "text": "“ Chi mi spinge avanti a mo’ di fato ? ” “L'io che m’incalza alle spalle.”",
+      "flags": [
+        "dialogue_bundle"
+      ],
+      "black_hits": [
+        "avanti",
+        "che"
+      ],
+      "has_library_lock": false,
+      "cascade_hidden": true,
+      "screen_ok": false,
+      "provenance": "Tagore Uccelli migranti Taglialatela 1918"
+    },
+    {
+      "id": "ph_8e5ce518db4a",
+      "n": 947,
+      "text": "nel mondo tutti sanno che il leggiadro è leg2 e perciò sanno il brutto [giadro",
+      "flags": [
+        "glyph_noise"
+      ],
+      "black_hits": [
+        "che"
+      ],
+      "has_library_lock": false,
+      "cascade_hidden": true,
+      "screen_ok": false,
+      "provenance": "Laozi Regola celeste Castellani (capitoli)"
+    }
+  ],
+  "note": "Residui meccanici (OCR/garbage). Non e' giudizio artistico. Usa Lock Libreria sulle buone nascoste; rimuovi le sporche.",
+  "policy": "library_qa_scan_v1"
+}

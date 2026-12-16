@@ -42,7 +42,9 @@ Evergreen/LMP/acquired/morphud/*.tsv
 Evergreen/LMP/acquired/morphud/*.zip
 .venv_tracegen/
 studio/data/project.json
+studio/data_staging_036/project.json
 studio/data/snapshots/
+Esperimenti/r00_u01_k0_lo/p3c/data/morphit_048.sqlite
 studio/out/
 *.sqlite-wal
 *.sqlite-shm

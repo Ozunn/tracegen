@@ -1,0 +1,73 @@
+{
+  "rows": [
+    {
+      "id": "A_subj_num_Pl",
+      "closed": false,
+      "expect_false": true,
+      "pass": true
+    },
+    {
+      "id": "B_verb_features_empty",
+      "closed": false,
+      "expect_false": true,
+      "pass": true
+    },
+    {
+      "id": "C_frame_requires_OBJ",
+      "closed": false,
+      "expect_false": true,
+      "pass": true
+    },
+    {
+      "id": "D_frames_empty",
+      "closed": false,
+      "expect_false": true,
+      "loader_rejected": true,
+      "pass": true
+    },
+    {
+      "id": "E_senses_empty",
+      "closed": false,
+      "expect_false": true,
+      "loader_rejected": true,
+      "pass": true
+    },
+    {
+      "id": "F_rules_empty",
+      "closed": false,
+      "expect_false": true,
+      "loader_rejected": true,
+      "pass": true
+    },
+    {
+      "id": "G_adv_scope_NP",
+      "closed": false,
+      "expect_false": true,
+      "pass": true
+    },
+    {
+      "id": "H_subject_ok_false",
+      "closed": false,
+      "expect_false": true,
+      "pass": true
+    },
+    {
+      "id": "I_reading_REJECTED",
+      "closed": false,
+      "expect_false": true,
+      "pass": true
+    },
+    {
+      "id": "J_order_VS_only",
+      "sv_closed": false,
+      "vs_closed": true,
+      "L_has_sv": false,
+      "L_has_vs": true,
+      "ok": true,
+      "expect_false": false,
+      "pass": true
+    }
+  ],
+  "all_pass": true,
+  "baseline_closed": true
+}

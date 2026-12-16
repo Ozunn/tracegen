@@ -1,0 +1,13 @@
+{
+  "universe": "U01",
+  "status": "CANDIDATE",
+  "certificate_status": "PARTIAL",
+  "files": {
+    "sources": "9c951ec05ffef912e6bea49656cc283148a2c2fc0479f00e267ace90ef397a91",
+    "concepts": "8b44c6bb4af44f450b6a90f2c8e885a4d2c9239d1e729e938a3753f74e816303",
+    "vocabulary": "b371c05bee7558f2968ed4b3edb35777e7272c64e529dc05f32121dcd6054b48",
+    "reformulations": "1aa838c9c7ef881a4ee7f40c535b99022ac88cdec4ec2b8f14b4c823463f01c8",
+    "g1": "e77c71fd36828adfdf4eb7b52568d54c213d8852578feb70c7ab7e887d388721",
+    "config": "27135f5cc925f839b137821f98d3feaea661b797acb4455d7486499327406246"
+  }
+}

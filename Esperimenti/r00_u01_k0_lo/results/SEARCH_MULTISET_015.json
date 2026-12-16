@@ -1,0 +1,540 @@
+{
+  "historic_baseline": {
+    "n_multisets": 35,
+    "sat": 3,
+    "nonsat": 32,
+    "sat_forms": [
+      [
+        "tutto",
+        "cambia",
+        "oggi"
+      ],
+      [
+        "tutto",
+        "nasce",
+        "oggi"
+      ],
+      [
+        "tutto",
+        "dura",
+        "oggi"
+      ]
+    ],
+    "matches_gpt_3_32": true
+  },
+  "k02_profiled": {
+    "sat": 3,
+    "nonsat": 32,
+    "sat_forms": [
+      [
+        "tutto",
+        "cambia",
+        "oggi"
+      ],
+      [
+        "tutto",
+        "nasce",
+        "oggi"
+      ],
+      [
+        "tutto",
+        "dura",
+        "oggi"
+      ]
+    ],
+    "details": [
+      {
+        "forms": [
+          "tutto",
+          "tutto",
+          "tutto"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true
+      },
+      {
+        "forms": [
+          "tutto",
+          "tutto",
+          "cambia"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true
+      },
+      {
+        "forms": [
+          "tutto",
+          "tutto",
+          "nasce"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true
+      },
+      {
+        "forms": [
+          "tutto",
+          "tutto",
+          "dura"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true
+      },
+      {
+        "forms": [
+          "tutto",
+          "tutto",
+          "oggi"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true
+      },
+      {
+        "forms": [
+          "tutto",
+          "cambia",
+          "cambia"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true
+      },
+      {
+        "forms": [
+          "tutto",
+          "cambia",
+          "nasce"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true,
+        "perm_status": {
+          "tutto cambia nasce": "FALSE",
+          "tutto nasce cambia": "FALSE",
+          "cambia tutto nasce": "FALSE",
+          "cambia nasce tutto": "FALSE",
+          "nasce tutto cambia": "FALSE",
+          "nasce cambia tutto": "FALSE"
+        }
+      },
+      {
+        "forms": [
+          "tutto",
+          "cambia",
+          "dura"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true,
+        "perm_status": {
+          "tutto cambia dura": "FALSE",
+          "tutto dura cambia": "FALSE",
+          "cambia tutto dura": "FALSE",
+          "cambia dura tutto": "FALSE",
+          "dura tutto cambia": "FALSE",
+          "dura cambia tutto": "FALSE"
+        }
+      },
+      {
+        "forms": [
+          "tutto",
+          "cambia",
+          "oggi"
+        ],
+        "verifier": "M4_TRUE",
+        "enum": "M4_TRUE",
+        "B": 3.0,
+        "agree": true,
+        "perm_status": {
+          "tutto cambia oggi": "TRUE",
+          "tutto oggi cambia": "TRUE",
+          "cambia tutto oggi": "TRUE",
+          "cambia oggi tutto": "TRUE",
+          "oggi tutto cambia": "TRUE",
+          "oggi cambia tutto": "TRUE"
+        }
+      },
+      {
+        "forms": [
+          "tutto",
+          "nasce",
+          "nasce"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true
+      },
+      {
+        "forms": [
+          "tutto",
+          "nasce",
+          "dura"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true,
+        "perm_status": {
+          "tutto nasce dura": "FALSE",
+          "tutto dura nasce": "FALSE",
+          "nasce tutto dura": "FALSE",
+          "nasce dura tutto": "FALSE",
+          "dura tutto nasce": "FALSE",
+          "dura nasce tutto": "FALSE"
+        }
+      },
+      {
+        "forms": [
+          "tutto",
+          "nasce",
+          "oggi"
+        ],
+        "verifier": "M4_TRUE",
+        "enum": "M4_TRUE",
+        "B": 3.0,
+        "agree": true,
+        "perm_status": {
+          "tutto nasce oggi": "TRUE",
+          "tutto oggi nasce": "TRUE",
+          "nasce tutto oggi": "TRUE",
+          "nasce oggi tutto": "TRUE",
+          "oggi tutto nasce": "TRUE",
+          "oggi nasce tutto": "TRUE"
+        }
+      },
+      {
+        "forms": [
+          "tutto",
+          "dura",
+          "dura"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true
+      },
+      {
+        "forms": [
+          "tutto",
+          "dura",
+          "oggi"
+        ],
+        "verifier": "M4_TRUE",
+        "enum": "M4_TRUE",
+        "B": 3.0,
+        "agree": true,
+        "perm_status": {
+          "tutto dura oggi": "TRUE",
+          "tutto oggi dura": "TRUE",
+          "dura tutto oggi": "TRUE",
+          "dura oggi tutto": "TRUE",
+          "oggi tutto dura": "TRUE",
+          "oggi dura tutto": "TRUE"
+        }
+      },
+      {
+        "forms": [
+          "tutto",
+          "oggi",
+          "oggi"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true
+      },
+      {
+        "forms": [
+          "cambia",
+          "cambia",
+          "cambia"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true
+      },
+      {
+        "forms": [
+          "cambia",
+          "cambia",
+          "nasce"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true
+      },
+      {
+        "forms": [
+          "cambia",
+          "cambia",
+          "dura"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true
+      },
+      {
+        "forms": [
+          "cambia",
+          "cambia",
+          "oggi"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true
+      },
+      {
+        "forms": [
+          "cambia",
+          "nasce",
+          "nasce"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true
+      },
+      {
+        "forms": [
+          "cambia",
+          "nasce",
+          "dura"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true,
+        "perm_status": {
+          "cambia nasce dura": "FALSE",
+          "cambia dura nasce": "FALSE",
+          "nasce cambia dura": "FALSE",
+          "nasce dura cambia": "FALSE",
+          "dura cambia nasce": "FALSE",
+          "dura nasce cambia": "FALSE"
+        }
+      },
+      {
+        "forms": [
+          "cambia",
+          "nasce",
+          "oggi"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true,
+        "perm_status": {
+          "cambia nasce oggi": "FALSE",
+          "cambia oggi nasce": "FALSE",
+          "nasce cambia oggi": "FALSE",
+          "nasce oggi cambia": "FALSE",
+          "oggi cambia nasce": "FALSE",
+          "oggi nasce cambia": "FALSE"
+        }
+      },
+      {
+        "forms": [
+          "cambia",
+          "dura",
+          "dura"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true
+      },
+      {
+        "forms": [
+          "cambia",
+          "dura",
+          "oggi"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true,
+        "perm_status": {
+          "cambia dura oggi": "FALSE",
+          "cambia oggi dura": "FALSE",
+          "dura cambia oggi": "FALSE",
+          "dura oggi cambia": "FALSE",
+          "oggi cambia dura": "FALSE",
+          "oggi dura cambia": "FALSE"
+        }
+      },
+      {
+        "forms": [
+          "cambia",
+          "oggi",
+          "oggi"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true
+      },
+      {
+        "forms": [
+          "nasce",
+          "nasce",
+          "nasce"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true
+      },
+      {
+        "forms": [
+          "nasce",
+          "nasce",
+          "dura"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true
+      },
+      {
+        "forms": [
+          "nasce",
+          "nasce",
+          "oggi"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true
+      },
+      {
+        "forms": [
+          "nasce",
+          "dura",
+          "dura"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true
+      },
+      {
+        "forms": [
+          "nasce",
+          "dura",
+          "oggi"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true,
+        "perm_status": {
+          "nasce dura oggi": "FALSE",
+          "nasce oggi dura": "FALSE",
+          "dura nasce oggi": "FALSE",
+          "dura oggi nasce": "FALSE",
+          "oggi nasce dura": "FALSE",
+          "oggi dura nasce": "FALSE"
+        }
+      },
+      {
+        "forms": [
+          "nasce",
+          "oggi",
+          "oggi"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true
+      },
+      {
+        "forms": [
+          "dura",
+          "dura",
+          "dura"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true
+      },
+      {
+        "forms": [
+          "dura",
+          "dura",
+          "oggi"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true
+      },
+      {
+        "forms": [
+          "dura",
+          "oggi",
+          "oggi"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true
+      },
+      {
+        "forms": [
+          "oggi",
+          "oggi",
+          "oggi"
+        ],
+        "verifier": "M4_FALSE",
+        "enum": "M4_FALSE",
+        "B": null,
+        "agree": true
+      }
+    ]
+  },
+  "historic_candidate": {
+    "forms": [
+      "tutto",
+      "cambia",
+      "oggi"
+    ],
+    "M4_status": "M4_TRUE",
+    "B": 3.0,
+    "enum": "M4_TRUE",
+    "paths": 6,
+    "MATHEMATICAL_KERNEL_ONLY": true
+  },
+  "language_n": 24,
+  "inventory": {
+    "INDEF": [
+      "tutto"
+    ],
+    "V1": [
+      "cambia",
+      "nasce",
+      "dura",
+      "ascolta"
+    ],
+    "ADV": [
+      "oggi"
+    ]
+  }
+}

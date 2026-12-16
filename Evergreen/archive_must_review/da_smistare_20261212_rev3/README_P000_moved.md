@@ -1,0 +1,2 @@
+# P000 — primo sottolotto GPT01
+100 candidati, 80 riflessioni e 20 consigli diretti. 10 temi. JSONL canonico, TXT per lettura/importazione assistita. Non sono Gold, non sono frasi approvate dall'autore, non sono ORIGINAL_READY automaticamente. Importare in staging separato, conservare ID e provenienza, verificare diritti e somiglianze, sanità, policy e ruolo, confrontare con gli altri lotti senza accedere a hold-out. Non attribuire a fonti storiche. Eventuali modifiche vanno versionate. La presenza di 100 candidati non dimostra la fattibilità del libro.

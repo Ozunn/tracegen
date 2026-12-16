@@ -1,0 +1,7201 @@
+{
+  "ram_pct_end": 59,
+  "model_dir": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\stanza_probe\\.venv\\stanza_resources",
+  "processors": "tokenize,mwt,pos,lemma,depparse",
+  "items": [
+    {
+      "status": "astensione",
+      "signal": "oggetto_assente",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "La",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "reputazione",
+          "upos": "NOUN",
+          "lemma": "reputazione",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "non",
+          "upos": "ADV",
+          "lemma": "non",
+          "deprel": "advmod"
+        },
+        {
+          "form": "coincide",
+          "upos": "VERB",
+          "lemma": "coincidere",
+          "deprel": "root"
+        },
+        {
+          "form": "con",
+          "upos": "ADP",
+          "lemma": "con",
+          "deprel": "case"
+        },
+        {
+          "form": "la",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "nostra",
+          "upos": "DET",
+          "lemma": "nostro",
+          "deprel": "det:poss"
+        },
+        {
+          "form": "storia",
+          "upos": "NOUN",
+          "lemma": "storia",
+          "deprel": "obl"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-A-01",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "copertura",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "ritratto",
+          "upos": "NOUN",
+          "lemma": "ritratto",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "lascia",
+          "upos": "VERB",
+          "lemma": "lasciare",
+          "deprel": "root"
+        },
+        {
+          "form": "fuori",
+          "upos": "ADV",
+          "lemma": "fuori",
+          "deprel": "advmod"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "peso",
+          "upos": "NOUN",
+          "lemma": "peso",
+          "deprel": "obj"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "case"
+        },
+        {
+          "form": "le",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "contraddizioni",
+          "upos": "NOUN",
+          "lemma": "contraddizione",
+          "deprel": "nmod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-A-02",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Il ruolo che occupiamo",
+        "racconta solo in parte",
+        "ciò che desideriamo."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "ruolo",
+          "upos": "NOUN",
+          "lemma": "ruolo",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "che",
+          "upos": "PRON",
+          "lemma": "che",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "occupiamo",
+          "upos": "VERB",
+          "lemma": "occupare",
+          "deprel": "acl:relcl"
+        },
+        {
+          "form": "racconta",
+          "upos": "VERB",
+          "lemma": "raccontare",
+          "deprel": "root"
+        },
+        {
+          "form": "solo",
+          "upos": "ADV",
+          "lemma": "solo",
+          "deprel": "advmod"
+        },
+        {
+          "form": "in",
+          "upos": "ADP",
+          "lemma": "in",
+          "deprel": "case"
+        },
+        {
+          "form": "parte",
+          "upos": "NOUN",
+          "lemma": "parte",
+          "deprel": "obl"
+        },
+        {
+          "form": "ciò",
+          "upos": "PRON",
+          "lemma": "ciò",
+          "deprel": "obj"
+        },
+        {
+          "form": "che",
+          "upos": "PRON",
+          "lemma": "che",
+          "deprel": "obj"
+        },
+        {
+          "form": "desideriamo",
+          "upos": "VERB",
+          "lemma": "desiderare",
+          "deprel": "acl:relcl"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-A-03",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Dopo un lungo silenzio, certe domande",
+        "assumono",
+        "un altro peso."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Dopo",
+          "upos": "ADP",
+          "lemma": "dopo",
+          "deprel": "case"
+        },
+        {
+          "form": "un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "lungo",
+          "upos": "ADJ",
+          "lemma": "lungo",
+          "deprel": "amod"
+        },
+        {
+          "form": "silenzio",
+          "upos": "NOUN",
+          "lemma": "silenzio",
+          "deprel": "obl"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "certe",
+          "upos": "DET",
+          "lemma": "certo",
+          "deprel": "det"
+        },
+        {
+          "form": "domande",
+          "upos": "NOUN",
+          "lemma": "domanda",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "assumono",
+          "upos": "VERB",
+          "lemma": "assumere",
+          "deprel": "root"
+        },
+        {
+          "form": "un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "altro",
+          "upos": "ADJ",
+          "lemma": "altro",
+          "deprel": "amod"
+        },
+        {
+          "form": "peso",
+          "upos": "NOUN",
+          "lemma": "peso",
+          "deprel": "obj"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-B-01",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Al ritorno, i luoghi familiari",
+        "mostrano",
+        "dettagli dimenticati."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Al",
+          "upos": "ADP",
+          "lemma": "a",
+          "deprel": "case"
+        },
+        {
+          "form": "ritorno",
+          "upos": "NOUN",
+          "lemma": "ritorno",
+          "deprel": "obl"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "i",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "luoghi",
+          "upos": "NOUN",
+          "lemma": "luogo",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "familiari",
+          "upos": "ADJ",
+          "lemma": "familiare",
+          "deprel": "amod"
+        },
+        {
+          "form": "mostrano",
+          "upos": "VERB",
+          "lemma": "mostrare",
+          "deprel": "root"
+        },
+        {
+          "form": "dettagli",
+          "upos": "NOUN",
+          "lemma": "dettaglio",
+          "deprel": "obj"
+        },
+        {
+          "form": "dimenticati",
+          "upos": "ADJ",
+          "lemma": "dimenticare",
+          "deprel": "amod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-B-02",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Con gli anni, alcune priorità",
+        "smettono",
+        "di sembrare inevitabili."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Con",
+          "upos": "ADP",
+          "lemma": "con",
+          "deprel": "case"
+        },
+        {
+          "form": "gli",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "anni",
+          "upos": "NOUN",
+          "lemma": "anno",
+          "deprel": "obl"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "alcune",
+          "upos": "DET",
+          "lemma": "alcuno",
+          "deprel": "det"
+        },
+        {
+          "form": "priorità",
+          "upos": "NOUN",
+          "lemma": "priorità",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "smettono",
+          "upos": "VERB",
+          "lemma": "smettere",
+          "deprel": "root"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "mark"
+        },
+        {
+          "form": "sembrare",
+          "upos": "VERB",
+          "lemma": "sembrare",
+          "deprel": "xcomp"
+        },
+        {
+          "form": "inevitabili",
+          "upos": "ADJ",
+          "lemma": "inevitabile",
+          "deprel": "xcomp"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-B-03",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Un disaccordo rispettoso",
+        "lascia",
+        "spazio a una scelta autonoma."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "disaccordo",
+          "upos": "NOUN",
+          "lemma": "disaccordo",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "rispettoso",
+          "upos": "ADJ",
+          "lemma": "rispettoso",
+          "deprel": "amod"
+        },
+        {
+          "form": "lascia",
+          "upos": "VERB",
+          "lemma": "lasciare",
+          "deprel": "root"
+        },
+        {
+          "form": "spazio",
+          "upos": "NOUN",
+          "lemma": "spazio",
+          "deprel": "obj"
+        },
+        {
+          "form": "a",
+          "upos": "ADP",
+          "lemma": "a",
+          "deprel": "case"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "scelta",
+          "upos": "NOUN",
+          "lemma": "scelta",
+          "deprel": "obl"
+        },
+        {
+          "form": "autonoma",
+          "upos": "ADJ",
+          "lemma": "autonomo",
+          "deprel": "amod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-C-01",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Una domanda sincera",
+        "può interrompere",
+        "un equivoco antico."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "domanda",
+          "upos": "NOUN",
+          "lemma": "domanda",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "sincera",
+          "upos": "ADJ",
+          "lemma": "sincero",
+          "deprel": "amod"
+        },
+        {
+          "form": "può",
+          "upos": "AUX",
+          "lemma": "potere",
+          "deprel": "aux"
+        },
+        {
+          "form": "interrompere",
+          "upos": "VERB",
+          "lemma": "interrompere",
+          "deprel": "root"
+        },
+        {
+          "form": "un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "equivoco",
+          "upos": "NOUN",
+          "lemma": "equivoco",
+          "deprel": "obj"
+        },
+        {
+          "form": "antico",
+          "upos": "ADJ",
+          "lemma": "antico",
+          "deprel": "amod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-C-02",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Un gesto di premura",
+        "non sostituisce",
+        "il diritto di decidere."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "gesto",
+          "upos": "NOUN",
+          "lemma": "gesto",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "case"
+        },
+        {
+          "form": "premura",
+          "upos": "NOUN",
+          "lemma": "premura",
+          "deprel": "nmod"
+        },
+        {
+          "form": "non",
+          "upos": "ADV",
+          "lemma": "non",
+          "deprel": "advmod"
+        },
+        {
+          "form": "sostituisce",
+          "upos": "VERB",
+          "lemma": "sostituire",
+          "deprel": "root"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "diritto",
+          "upos": "NOUN",
+          "lemma": "diritto",
+          "deprel": "obj"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "mark"
+        },
+        {
+          "form": "decidere",
+          "upos": "VERB",
+          "lemma": "decidere",
+          "deprel": "acl"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-C-03",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "manca_soggetto",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Quanto",
+          "upos": "PRON",
+          "lemma": "quanto",
+          "deprel": "obl"
+        },
+        {
+          "form": "ci",
+          "upos": "PRON",
+          "lemma": "ci",
+          "deprel": "expl"
+        },
+        {
+          "form": "costa",
+          "upos": "VERB",
+          "lemma": "costare",
+          "deprel": "root"
+        },
+        {
+          "form": "ammettere",
+          "upos": "VERB",
+          "lemma": "ammettere",
+          "deprel": "ccomp"
+        },
+        {
+          "form": "un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "errore",
+          "upos": "NOUN",
+          "lemma": "errore",
+          "deprel": "obj"
+        },
+        {
+          "form": "davanti",
+          "upos": "ADV",
+          "lemma": "davanti",
+          "deprel": "case"
+        },
+        {
+          "form": "a",
+          "upos": "ADP",
+          "lemma": "a",
+          "deprel": "fixed"
+        },
+        {
+          "form": "gli",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "altri",
+          "upos": "PRON",
+          "lemma": "altro",
+          "deprel": "obl"
+        },
+        {
+          "form": "?",
+          "upos": "PUNCT",
+          "lemma": "?",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-D-01",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "manca_soggetto",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Che",
+          "upos": "DET",
+          "lemma": "che",
+          "deprel": "det"
+        },
+        {
+          "form": "cosa",
+          "upos": "PRON",
+          "lemma": "cosa",
+          "deprel": "obj"
+        },
+        {
+          "form": "cambia",
+          "upos": "VERB",
+          "lemma": "cambiare",
+          "deprel": "root"
+        },
+        {
+          "form": "in",
+          "upos": "ADP",
+          "lemma": "in",
+          "deprel": "case"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "rivedere",
+          "upos": "VERB",
+          "lemma": "rivedere",
+          "deprel": "obl"
+        },
+        {
+          "form": "un'",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "opinione",
+          "upos": "NOUN",
+          "lemma": "opinione",
+          "deprel": "obj"
+        },
+        {
+          "form": "quando",
+          "upos": "SCONJ",
+          "lemma": "quando",
+          "deprel": "mark"
+        },
+        {
+          "form": "arrivano",
+          "upos": "VERB",
+          "lemma": "arrivare",
+          "deprel": "advcl"
+        },
+        {
+          "form": "nuove",
+          "upos": "ADJ",
+          "lemma": "nuovo",
+          "deprel": "amod"
+        },
+        {
+          "form": "prove",
+          "upos": "NOUN",
+          "lemma": "prova",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "?",
+          "upos": "PUNCT",
+          "lemma": "?",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-D-02",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "manca_soggetto",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "A",
+          "upos": "ADP",
+          "lemma": "a",
+          "deprel": "case"
+        },
+        {
+          "form": "che",
+          "upos": "DET",
+          "lemma": "che",
+          "deprel": "det"
+        },
+        {
+          "form": "cosa",
+          "upos": "PRON",
+          "lemma": "cosa",
+          "deprel": "obl"
+        },
+        {
+          "form": "serve",
+          "upos": "VERB",
+          "lemma": "servire",
+          "deprel": "root"
+        },
+        {
+          "form": "cercare",
+          "upos": "VERB",
+          "lemma": "cercare",
+          "deprel": "ccomp"
+        },
+        {
+          "form": "un'",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "altra",
+          "upos": "ADJ",
+          "lemma": "altro",
+          "deprel": "amod"
+        },
+        {
+          "form": "spiegazione",
+          "upos": "NOUN",
+          "lemma": "spiegazione",
+          "deprel": "obj"
+        },
+        {
+          "form": "prima",
+          "upos": "ADV",
+          "lemma": "prima",
+          "deprel": "mark"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "fixed"
+        },
+        {
+          "form": "concludere",
+          "upos": "VERB",
+          "lemma": "concludere",
+          "deprel": "advcl"
+        },
+        {
+          "form": "?",
+          "upos": "PUNCT",
+          "lemma": "?",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-D-03",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Come una foglia che cade, certe abitudini",
+        "possono perdere",
+        "la loro funzione."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Come",
+          "upos": "ADP",
+          "lemma": "come",
+          "deprel": "case"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "foglia",
+          "upos": "NOUN",
+          "lemma": "foglia",
+          "deprel": "obl"
+        },
+        {
+          "form": "che",
+          "upos": "PRON",
+          "lemma": "che",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "cade",
+          "upos": "VERB",
+          "lemma": "cadere",
+          "deprel": "acl:relcl"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "certe",
+          "upos": "DET",
+          "lemma": "certo",
+          "deprel": "det"
+        },
+        {
+          "form": "abitudini",
+          "upos": "NOUN",
+          "lemma": "abitudine",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "possono",
+          "upos": "AUX",
+          "lemma": "potere",
+          "deprel": "aux"
+        },
+        {
+          "form": "perdere",
+          "upos": "VERB",
+          "lemma": "perdere",
+          "deprel": "root"
+        },
+        {
+          "form": "la",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "loro",
+          "upos": "DET",
+          "lemma": "loro",
+          "deprel": "det:poss"
+        },
+        {
+          "form": "funzione",
+          "upos": "NOUN",
+          "lemma": "funzione",
+          "deprel": "obj"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-E-01",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "oggetto_assente",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Come",
+          "upos": "ADP",
+          "lemma": "come",
+          "deprel": "case"
+        },
+        {
+          "form": "la",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "luce",
+          "upos": "NOUN",
+          "lemma": "luce",
+          "deprel": "obl"
+        },
+        {
+          "form": "tra",
+          "upos": "ADP",
+          "lemma": "tra",
+          "deprel": "case"
+        },
+        {
+          "form": "le",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "nuvole",
+          "upos": "NOUN",
+          "lemma": "nuvola",
+          "deprel": "nmod"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "possibilità",
+          "upos": "NOUN",
+          "lemma": "possibilità",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "può",
+          "upos": "AUX",
+          "lemma": "potere",
+          "deprel": "aux"
+        },
+        {
+          "form": "mostrar",
+          "upos": "VERB",
+          "lemma": "mostrare",
+          "deprel": "root"
+        },
+        {
+          "form": "si",
+          "upos": "PRON",
+          "lemma": "si",
+          "deprel": "expl"
+        },
+        {
+          "form": "per",
+          "upos": "ADP",
+          "lemma": "per",
+          "deprel": "case"
+        },
+        {
+          "form": "poco",
+          "upos": "ADV",
+          "lemma": "poco",
+          "deprel": "advmod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-E-02",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Come i cerchi nell'acqua, un gesto minimo",
+        "può avere",
+        "effetti lontani."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Come",
+          "upos": "ADP",
+          "lemma": "come",
+          "deprel": "case"
+        },
+        {
+          "form": "i",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "cerchi",
+          "upos": "NOUN",
+          "lemma": "cercare",
+          "deprel": "obl"
+        },
+        {
+          "form": "in",
+          "upos": "ADP",
+          "lemma": "in",
+          "deprel": "case"
+        },
+        {
+          "form": "l'",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "acqua",
+          "upos": "NOUN",
+          "lemma": "acqua",
+          "deprel": "nmod"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "gesto",
+          "upos": "NOUN",
+          "lemma": "gesto",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "minimo",
+          "upos": "ADJ",
+          "lemma": "minimo",
+          "deprel": "amod"
+        },
+        {
+          "form": "può",
+          "upos": "AUX",
+          "lemma": "potere",
+          "deprel": "aux"
+        },
+        {
+          "form": "avere",
+          "upos": "VERB",
+          "lemma": "avere",
+          "deprel": "root"
+        },
+        {
+          "form": "effetti",
+          "upos": "NOUN",
+          "lemma": "effetto",
+          "deprel": "obj"
+        },
+        {
+          "form": "lontani",
+          "upos": "ADJ",
+          "lemma": "lontano",
+          "deprel": "amod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-E-03",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "copertura",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Lasciare",
+          "upos": "VERB",
+          "lemma": "lasciare",
+          "deprel": "csubj"
+        },
+        {
+          "form": "un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "margine",
+          "upos": "NOUN",
+          "lemma": "margine",
+          "deprel": "obj"
+        },
+        {
+          "form": "a",
+          "upos": "ADP",
+          "lemma": "a",
+          "deprel": "case"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "caso",
+          "upos": "NOUN",
+          "lemma": "caso",
+          "deprel": "obl"
+        },
+        {
+          "form": "può",
+          "upos": "AUX",
+          "lemma": "potere",
+          "deprel": "aux"
+        },
+        {
+          "form": "aprire",
+          "upos": "VERB",
+          "lemma": "aprire",
+          "deprel": "root"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "strada",
+          "upos": "NOUN",
+          "lemma": "strada",
+          "deprel": "obj"
+        },
+        {
+          "form": "imprevista",
+          "upos": "ADJ",
+          "lemma": "imprevista",
+          "deprel": "amod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-F-01",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Disegnare senza un progetto",
+        "permette",
+        "di esplorare ciò che non sappiamo nominare."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Disegnare",
+          "upos": "VERB",
+          "lemma": "disegnare",
+          "deprel": "csubj"
+        },
+        {
+          "form": "senza",
+          "upos": "ADP",
+          "lemma": "senza",
+          "deprel": "case"
+        },
+        {
+          "form": "un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "progetto",
+          "upos": "NOUN",
+          "lemma": "progetto",
+          "deprel": "obl"
+        },
+        {
+          "form": "permette",
+          "upos": "VERB",
+          "lemma": "permettere",
+          "deprel": "root"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "mark"
+        },
+        {
+          "form": "esplorare",
+          "upos": "VERB",
+          "lemma": "esplorare",
+          "deprel": "xcomp"
+        },
+        {
+          "form": "ciò",
+          "upos": "PRON",
+          "lemma": "ciò",
+          "deprel": "obj"
+        },
+        {
+          "form": "che",
+          "upos": "PRON",
+          "lemma": "che",
+          "deprel": "obj"
+        },
+        {
+          "form": "non",
+          "upos": "ADV",
+          "lemma": "non",
+          "deprel": "advmod"
+        },
+        {
+          "form": "sappiamo",
+          "upos": "VERB",
+          "lemma": "sapere",
+          "deprel": "acl:relcl"
+        },
+        {
+          "form": "nominare",
+          "upos": "VERB",
+          "lemma": "nominare",
+          "deprel": "xcomp"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-F-02",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Accettare una bozza imperfetta",
+        "ridimensiona",
+        "il bisogno di approvazione."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Accettare",
+          "upos": "VERB",
+          "lemma": "accettare",
+          "deprel": "csubj"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "bozza",
+          "upos": "NOUN",
+          "lemma": "bozza",
+          "deprel": "obj"
+        },
+        {
+          "form": "imperfetta",
+          "upos": "ADJ",
+          "lemma": "imperfetto",
+          "deprel": "amod"
+        },
+        {
+          "form": "ridimensiona",
+          "upos": "VERB",
+          "lemma": "ridimensionare",
+          "deprel": "root"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "bisogno",
+          "upos": "NOUN",
+          "lemma": "bisogno",
+          "deprel": "obj"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "case"
+        },
+        {
+          "form": "approvazione",
+          "upos": "NOUN",
+          "lemma": "approvazione",
+          "deprel": "nmod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-F-03",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "radice_non_verbale",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "La",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "fermezza",
+          "upos": "NOUN",
+          "lemma": "fermezza",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "non",
+          "upos": "ADV",
+          "lemma": "non",
+          "deprel": "advmod"
+        },
+        {
+          "form": "legittima",
+          "upos": "ADJ",
+          "lemma": "legittimo",
+          "deprel": "root"
+        },
+        {
+          "form": "l'",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "umiliazione",
+          "upos": "NOUN",
+          "lemma": "umiliazione",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "altrui",
+          "upos": "DET",
+          "lemma": "altrui",
+          "deprel": "det:poss"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-G-01",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Il rispetto",
+        "non esige",
+        "un consenso forzato."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "rispetto",
+          "upos": "NOUN",
+          "lemma": "rispetto",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "non",
+          "upos": "ADV",
+          "lemma": "non",
+          "deprel": "advmod"
+        },
+        {
+          "form": "esige",
+          "upos": "VERB",
+          "lemma": "esigere",
+          "deprel": "root"
+        },
+        {
+          "form": "un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "consenso",
+          "upos": "NOUN",
+          "lemma": "consenso",
+          "deprel": "obj"
+        },
+        {
+          "form": "forzato",
+          "upos": "ADJ",
+          "lemma": "forzare",
+          "deprel": "amod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-G-02",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "La lealtà",
+        "non giustifica",
+        "il silenzio imposto."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "La",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "lealtà",
+          "upos": "NOUN",
+          "lemma": "lealtà",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "non",
+          "upos": "ADV",
+          "lemma": "non",
+          "deprel": "advmod"
+        },
+        {
+          "form": "giustifica",
+          "upos": "VERB",
+          "lemma": "giustificare",
+          "deprel": "root"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "silenzio",
+          "upos": "NOUN",
+          "lemma": "silenzio",
+          "deprel": "obj"
+        },
+        {
+          "form": "imposto",
+          "upos": "VERB",
+          "lemma": "imporre",
+          "deprel": "acl"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-G-03",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Un'ambizione",
+        "può nascondere",
+        "il timore di essere irrilevanti."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Un'",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "ambizione",
+          "upos": "NOUN",
+          "lemma": "ambizione",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "può",
+          "upos": "AUX",
+          "lemma": "potere",
+          "deprel": "aux"
+        },
+        {
+          "form": "nascondere",
+          "upos": "VERB",
+          "lemma": "nascondere",
+          "deprel": "root"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "timore",
+          "upos": "NOUN",
+          "lemma": "timore",
+          "deprel": "obj"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "mark"
+        },
+        {
+          "form": "essere",
+          "upos": "AUX",
+          "lemma": "essere",
+          "deprel": "cop"
+        },
+        {
+          "form": "irrilevanti",
+          "upos": "ADJ",
+          "lemma": "irrilevante",
+          "deprel": "acl"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-H-01",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "La nostalgia",
+        "mette in discussione",
+        "ciò che chiamiamo progresso."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "La",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "nostalgia",
+          "upos": "NOUN",
+          "lemma": "nostalgia",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "mette",
+          "upos": "VERB",
+          "lemma": "mettere",
+          "deprel": "root"
+        },
+        {
+          "form": "in",
+          "upos": "ADP",
+          "lemma": "in",
+          "deprel": "case"
+        },
+        {
+          "form": "discussione",
+          "upos": "NOUN",
+          "lemma": "discussione",
+          "deprel": "obl"
+        },
+        {
+          "form": "ciò",
+          "upos": "PRON",
+          "lemma": "ciò",
+          "deprel": "obj"
+        },
+        {
+          "form": "che",
+          "upos": "PRON",
+          "lemma": "che",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "chiamiamo",
+          "upos": "VERB",
+          "lemma": "chiamare",
+          "deprel": "acl:relcl"
+        },
+        {
+          "form": "progresso",
+          "upos": "NOUN",
+          "lemma": "progresso",
+          "deprel": "obj"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-H-02",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "copertura",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "bisogno",
+          "upos": "NOUN",
+          "lemma": "bisogno",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "case"
+        },
+        {
+          "form": "appartenenza",
+          "upos": "NOUN",
+          "lemma": "appartenenza",
+          "deprel": "nmod"
+        },
+        {
+          "form": "non",
+          "upos": "ADV",
+          "lemma": "non",
+          "deprel": "advmod"
+        },
+        {
+          "form": "cancella",
+          "upos": "VERB",
+          "lemma": "cancellare",
+          "deprel": "root"
+        },
+        {
+          "form": "le",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "ragioni",
+          "upos": "NOUN",
+          "lemma": "ragione",
+          "deprel": "obj"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "case"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "dissenso",
+          "upos": "NOUN",
+          "lemma": "dissenso",
+          "deprel": "nmod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-H-03",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "oggetto_assente",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Quando",
+          "upos": "SCONJ",
+          "lemma": "quando",
+          "deprel": "mark"
+        },
+        {
+          "form": "un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "progetto",
+          "upos": "NOUN",
+          "lemma": "progetto",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "si",
+          "upos": "PRON",
+          "lemma": "si",
+          "deprel": "expl"
+        },
+        {
+          "form": "interrompe",
+          "upos": "VERB",
+          "lemma": "interrompere",
+          "deprel": "advcl"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "le",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "competenze",
+          "upos": "NOUN",
+          "lemma": "competenza",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "acquisite",
+          "upos": "ADJ",
+          "lemma": "acquisito",
+          "deprel": "amod"
+        },
+        {
+          "form": "non",
+          "upos": "ADV",
+          "lemma": "non",
+          "deprel": "advmod"
+        },
+        {
+          "form": "scompaiono",
+          "upos": "VERB",
+          "lemma": "scomparire",
+          "deprel": "root"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-J-01",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Se la strada cambia, il punto di partenza",
+        "conserva",
+        "il proprio significato."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Se",
+          "upos": "SCONJ",
+          "lemma": "se",
+          "deprel": "mark"
+        },
+        {
+          "form": "la",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "strada",
+          "upos": "NOUN",
+          "lemma": "strada",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "cambia",
+          "upos": "VERB",
+          "lemma": "cambiare",
+          "deprel": "advcl"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "punto",
+          "upos": "NOUN",
+          "lemma": "punto",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "case"
+        },
+        {
+          "form": "partenza",
+          "upos": "NOUN",
+          "lemma": "partenza",
+          "deprel": "nmod"
+        },
+        {
+          "form": "conserva",
+          "upos": "VERB",
+          "lemma": "conservare",
+          "deprel": "root"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "proprio",
+          "upos": "DET",
+          "lemma": "proprio",
+          "deprel": "det:poss"
+        },
+        {
+          "form": "significato",
+          "upos": "NOUN",
+          "lemma": "significato",
+          "deprel": "obj"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-J-02",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Dopo una decisione difficile, l'incertezza",
+        "può restare",
+        "legittima."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Dopo",
+          "upos": "ADP",
+          "lemma": "dopo",
+          "deprel": "case"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "decisione",
+          "upos": "NOUN",
+          "lemma": "decisione",
+          "deprel": "obl"
+        },
+        {
+          "form": "difficile",
+          "upos": "ADJ",
+          "lemma": "difficile",
+          "deprel": "amod"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "l'",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "incertezza",
+          "upos": "NOUN",
+          "lemma": "incertezza",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "può",
+          "upos": "AUX",
+          "lemma": "potere",
+          "deprel": "aux"
+        },
+        {
+          "form": "restare",
+          "upos": "VERB",
+          "lemma": "restare",
+          "deprel": "root"
+        },
+        {
+          "form": "legittima",
+          "upos": "ADJ",
+          "lemma": "legittimo",
+          "deprel": "xcomp"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-J-03",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Ascoltare una critica",
+        "non significa",
+        "accettare ogni giudizio."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Ascoltare",
+          "upos": "VERB",
+          "lemma": "ascoltare",
+          "deprel": "csubj"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "critica",
+          "upos": "NOUN",
+          "lemma": "critica",
+          "deprel": "obj"
+        },
+        {
+          "form": "non",
+          "upos": "ADV",
+          "lemma": "non",
+          "deprel": "advmod"
+        },
+        {
+          "form": "significa",
+          "upos": "VERB",
+          "lemma": "significare",
+          "deprel": "root"
+        },
+        {
+          "form": "accettare",
+          "upos": "VERB",
+          "lemma": "accettare",
+          "deprel": "ccomp"
+        },
+        {
+          "form": "ogni",
+          "upos": "DET",
+          "lemma": "ogni",
+          "deprel": "det"
+        },
+        {
+          "form": "giudizio",
+          "upos": "NOUN",
+          "lemma": "giudizio",
+          "deprel": "obj"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-K-01",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "radice_non_verbale",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Riconoscere",
+          "upos": "VERB",
+          "lemma": "riconoscere",
+          "deprel": "csubj"
+        },
+        {
+          "form": "la",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "paura",
+          "upos": "NOUN",
+          "lemma": "paura",
+          "deprel": "obj"
+        },
+        {
+          "form": "altrui",
+          "upos": "DET",
+          "lemma": "altrui",
+          "deprel": "det:poss"
+        },
+        {
+          "form": "è",
+          "upos": "AUX",
+          "lemma": "essere",
+          "deprel": "cop"
+        },
+        {
+          "form": "diverso",
+          "upos": "ADJ",
+          "lemma": "diverso",
+          "deprel": "root"
+        },
+        {
+          "form": "da",
+          "upos": "ADP",
+          "lemma": "da",
+          "deprel": "case"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "farsene",
+          "upos": "NOUN",
+          "lemma": "farsene",
+          "deprel": "obl"
+        },
+        {
+          "form": "interamente",
+          "upos": "ADV",
+          "lemma": "interamente",
+          "deprel": "advmod"
+        },
+        {
+          "form": "carico",
+          "upos": "ADJ",
+          "lemma": "carico",
+          "deprel": "amod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-K-02",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "copertura",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Dare",
+          "upos": "VERB",
+          "lemma": "dare",
+          "deprel": "csubj"
+        },
+        {
+          "form": "tempo",
+          "upos": "NOUN",
+          "lemma": "tempo",
+          "deprel": "obj"
+        },
+        {
+          "form": "a",
+          "upos": "ADP",
+          "lemma": "a",
+          "deprel": "case"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "risposta",
+          "upos": "NOUN",
+          "lemma": "risposta",
+          "deprel": "obl"
+        },
+        {
+          "form": "lascia",
+          "upos": "VERB",
+          "lemma": "lasciare",
+          "deprel": "root"
+        },
+        {
+          "form": "aperta",
+          "upos": "ADJ",
+          "lemma": "aperto",
+          "deprel": "xcomp"
+        },
+        {
+          "form": "la",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "possibilità",
+          "upos": "NOUN",
+          "lemma": "possibilità",
+          "deprel": "obj"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "case"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "dialogo",
+          "upos": "NOUN",
+          "lemma": "dialogo",
+          "deprel": "nmod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-K-03",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "copertura",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Non",
+          "upos": "ADV",
+          "lemma": "non",
+          "deprel": "advmod"
+        },
+        {
+          "form": "tutte",
+          "upos": "DET",
+          "lemma": "tutto",
+          "deprel": "det:predet"
+        },
+        {
+          "form": "le",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "alternative",
+          "upos": "NOUN",
+          "lemma": "alternativa",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "meritano",
+          "upos": "VERB",
+          "lemma": "meritare",
+          "deprel": "root"
+        },
+        {
+          "form": "lo",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "stesso",
+          "upos": "ADJ",
+          "lemma": "stesso",
+          "deprel": "amod"
+        },
+        {
+          "form": "investimento",
+          "upos": "NOUN",
+          "lemma": "investimento",
+          "deprel": "obj"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "case"
+        },
+        {
+          "form": "energie",
+          "upos": "NOUN",
+          "lemma": "energia",
+          "deprel": "nmod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-L-01",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Una possibilità in meno",
+        "può cambiare",
+        "il modo di usare le altre."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "possibilità",
+          "upos": "NOUN",
+          "lemma": "possibilità",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "in",
+          "upos": "ADP",
+          "lemma": "in",
+          "deprel": "case"
+        },
+        {
+          "form": "meno",
+          "upos": "ADV",
+          "lemma": "meno",
+          "deprel": "advmod"
+        },
+        {
+          "form": "può",
+          "upos": "AUX",
+          "lemma": "potere",
+          "deprel": "aux"
+        },
+        {
+          "form": "cambiare",
+          "upos": "VERB",
+          "lemma": "cambiare",
+          "deprel": "root"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "modo",
+          "upos": "NOUN",
+          "lemma": "modo",
+          "deprel": "obj"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "mark"
+        },
+        {
+          "form": "usare",
+          "upos": "VERB",
+          "lemma": "usare",
+          "deprel": "acl"
+        },
+        {
+          "form": "le",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "altre",
+          "upos": "PRON",
+          "lemma": "altro",
+          "deprel": "obj"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-L-02",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "oggetto_assente",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "diritto",
+          "upos": "NOUN",
+          "lemma": "diritto",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "mark"
+        },
+        {
+          "form": "scegliere",
+          "upos": "VERB",
+          "lemma": "scegliere",
+          "deprel": "acl"
+        },
+        {
+          "form": "convive",
+          "upos": "VERB",
+          "lemma": "convivere",
+          "deprel": "root"
+        },
+        {
+          "form": "con",
+          "upos": "ADP",
+          "lemma": "con",
+          "deprel": "case"
+        },
+        {
+          "form": "le",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "conseguenze",
+          "upos": "NOUN",
+          "lemma": "conseguenza",
+          "deprel": "obl"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "case"
+        },
+        {
+          "form": "le",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "proprie",
+          "upos": "DET",
+          "lemma": "proprio",
+          "deprel": "det:poss"
+        },
+        {
+          "form": "azioni",
+          "upos": "NOUN",
+          "lemma": "azione",
+          "deprel": "nmod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-L-03",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "copertura",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Confutare",
+          "upos": "VERB",
+          "lemma": "confutare",
+          "deprel": "csubj"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "supposizione",
+          "upos": "NOUN",
+          "lemma": "supposizione",
+          "deprel": "obj"
+        },
+        {
+          "form": "rende",
+          "upos": "VERB",
+          "lemma": "rendere",
+          "deprel": "root"
+        },
+        {
+          "form": "visibile",
+          "upos": "ADJ",
+          "lemma": "visibile",
+          "deprel": "xcomp"
+        },
+        {
+          "form": "un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "limite",
+          "upos": "NOUN",
+          "lemma": "limite",
+          "deprel": "obj"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "case"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "nostro",
+          "upos": "DET",
+          "lemma": "nostro",
+          "deprel": "det:poss"
+        },
+        {
+          "form": "ragionamento",
+          "upos": "NOUN",
+          "lemma": "ragionamento",
+          "deprel": "nmod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-M-01",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Cambiare metodo",
+        "può rivelare",
+        "una domanda formulata male."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Cambiare",
+          "upos": "VERB",
+          "lemma": "cambiare",
+          "deprel": "csubj"
+        },
+        {
+          "form": "metodo",
+          "upos": "NOUN",
+          "lemma": "metodo",
+          "deprel": "obj"
+        },
+        {
+          "form": "può",
+          "upos": "AUX",
+          "lemma": "potere",
+          "deprel": "aux"
+        },
+        {
+          "form": "rivelare",
+          "upos": "VERB",
+          "lemma": "rivelare",
+          "deprel": "root"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "domanda",
+          "upos": "NOUN",
+          "lemma": "domanda",
+          "deprel": "obj"
+        },
+        {
+          "form": "formulata",
+          "upos": "VERB",
+          "lemma": "formulare",
+          "deprel": "acl"
+        },
+        {
+          "form": "male",
+          "upos": "ADV",
+          "lemma": "male",
+          "deprel": "advmod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-M-02",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Ripetere una prova",
+        "aiuta",
+        "a distinguere il caso da una regolarità."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Ripetere",
+          "upos": "VERB",
+          "lemma": "ripetere",
+          "deprel": "csubj"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "prova",
+          "upos": "NOUN",
+          "lemma": "prova",
+          "deprel": "obj"
+        },
+        {
+          "form": "aiuta",
+          "upos": "VERB",
+          "lemma": "aiutare",
+          "deprel": "root"
+        },
+        {
+          "form": "a",
+          "upos": "ADP",
+          "lemma": "a",
+          "deprel": "mark"
+        },
+        {
+          "form": "distinguere",
+          "upos": "VERB",
+          "lemma": "distinguere",
+          "deprel": "xcomp"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "caso",
+          "upos": "NOUN",
+          "lemma": "caso",
+          "deprel": "obj"
+        },
+        {
+          "form": "da",
+          "upos": "ADP",
+          "lemma": "da",
+          "deprel": "case"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "regolarità",
+          "upos": "NOUN",
+          "lemma": "regolarità",
+          "deprel": "obl"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-M-03",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Quando tutto sembra urgente, una pausa",
+        "può restituire",
+        "proporzione."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Quando",
+          "upos": "SCONJ",
+          "lemma": "quando",
+          "deprel": "mark"
+        },
+        {
+          "form": "tutto",
+          "upos": "PRON",
+          "lemma": "tutto",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "sembra",
+          "upos": "VERB",
+          "lemma": "sembrare",
+          "deprel": "advcl"
+        },
+        {
+          "form": "urgente",
+          "upos": "ADJ",
+          "lemma": "urgente",
+          "deprel": "xcomp"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "pausa",
+          "upos": "NOUN",
+          "lemma": "pausa",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "può",
+          "upos": "AUX",
+          "lemma": "potere",
+          "deprel": "aux"
+        },
+        {
+          "form": "restituire",
+          "upos": "VERB",
+          "lemma": "restituire",
+          "deprel": "root"
+        },
+        {
+          "form": "proporzione",
+          "upos": "NOUN",
+          "lemma": "proporzione",
+          "deprel": "obj"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-N-01",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "radice_non_verbale",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "In",
+          "upos": "ADP",
+          "lemma": "in",
+          "deprel": "case"
+        },
+        {
+          "form": "la",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "scelta",
+          "upos": "NOUN",
+          "lemma": "scelta",
+          "deprel": "obl"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "case"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "necessario",
+          "upos": "ADJ",
+          "lemma": "necessario",
+          "deprel": "nmod"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "superfluo",
+          "upos": "NOUN",
+          "lemma": "superfluo",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "non",
+          "upos": "ADV",
+          "lemma": "non",
+          "deprel": "advmod"
+        },
+        {
+          "form": "è",
+          "upos": "AUX",
+          "lemma": "essere",
+          "deprel": "cop"
+        },
+        {
+          "form": "sempre",
+          "upos": "ADV",
+          "lemma": "sempre",
+          "deprel": "advmod"
+        },
+        {
+          "form": "un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "nemico",
+          "upos": "NOUN",
+          "lemma": "nemico",
+          "deprel": "root"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-N-02",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Davanti a troppi impegni, il limite",
+        "può diventare",
+        "una priorità esplicita."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Davanti",
+          "upos": "ADV",
+          "lemma": "davanti",
+          "deprel": "case"
+        },
+        {
+          "form": "a",
+          "upos": "ADP",
+          "lemma": "a",
+          "deprel": "fixed"
+        },
+        {
+          "form": "troppi",
+          "upos": "DET",
+          "lemma": "troppo",
+          "deprel": "det"
+        },
+        {
+          "form": "impegni",
+          "upos": "NOUN",
+          "lemma": "impegno",
+          "deprel": "obl"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "limite",
+          "upos": "NOUN",
+          "lemma": "limite",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "può",
+          "upos": "AUX",
+          "lemma": "potere",
+          "deprel": "aux"
+        },
+        {
+          "form": "diventare",
+          "upos": "VERB",
+          "lemma": "diventare",
+          "deprel": "root"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "priorità",
+          "upos": "NOUN",
+          "lemma": "priorità",
+          "deprel": "xcomp"
+        },
+        {
+          "form": "esplicita",
+          "upos": "ADJ",
+          "lemma": "esplicito",
+          "deprel": "amod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-N-03",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Chiedere sostegno",
+        "non diminuisce",
+        "la dignità personale."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Chiedere",
+          "upos": "VERB",
+          "lemma": "chiedere",
+          "deprel": "csubj"
+        },
+        {
+          "form": "sostegno",
+          "upos": "NOUN",
+          "lemma": "sostegno",
+          "deprel": "obj"
+        },
+        {
+          "form": "non",
+          "upos": "ADV",
+          "lemma": "non",
+          "deprel": "advmod"
+        },
+        {
+          "form": "diminuisce",
+          "upos": "VERB",
+          "lemma": "diminuire",
+          "deprel": "root"
+        },
+        {
+          "form": "la",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "dignità",
+          "upos": "NOUN",
+          "lemma": "dignità",
+          "deprel": "obj"
+        },
+        {
+          "form": "personale",
+          "upos": "ADJ",
+          "lemma": "personale",
+          "deprel": "amod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-P-01",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Un passo prudente",
+        "non esclude",
+        "una decisione coraggiosa."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "passo",
+          "upos": "NOUN",
+          "lemma": "passo",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "prudente",
+          "upos": "ADJ",
+          "lemma": "prudente",
+          "deprel": "amod"
+        },
+        {
+          "form": "non",
+          "upos": "ADV",
+          "lemma": "non",
+          "deprel": "advmod"
+        },
+        {
+          "form": "esclude",
+          "upos": "VERB",
+          "lemma": "escludere",
+          "deprel": "root"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "decisione",
+          "upos": "NOUN",
+          "lemma": "decisione",
+          "deprel": "obj"
+        },
+        {
+          "form": "coraggiosa",
+          "upos": "ADJ",
+          "lemma": "coraggioso",
+          "deprel": "amod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-P-02",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Esprimere un timore",
+        "può chiarire",
+        "la posta in gioco."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Esprimere",
+          "upos": "VERB",
+          "lemma": "esprimere",
+          "deprel": "csubj"
+        },
+        {
+          "form": "un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "timore",
+          "upos": "NOUN",
+          "lemma": "timore",
+          "deprel": "obj"
+        },
+        {
+          "form": "può",
+          "upos": "AUX",
+          "lemma": "potere",
+          "deprel": "aux"
+        },
+        {
+          "form": "chiarire",
+          "upos": "VERB",
+          "lemma": "chiarire",
+          "deprel": "root"
+        },
+        {
+          "form": "la",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "posta",
+          "upos": "NOUN",
+          "lemma": "posta",
+          "deprel": "obj"
+        },
+        {
+          "form": "in",
+          "upos": "ADP",
+          "lemma": "in",
+          "deprel": "case"
+        },
+        {
+          "form": "gioco",
+          "upos": "NOUN",
+          "lemma": "gioco",
+          "deprel": "nmod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-P-03",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "manca_soggetto",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Che",
+          "upos": "DET",
+          "lemma": "che",
+          "deprel": "det"
+        },
+        {
+          "form": "cosa",
+          "upos": "NOUN",
+          "lemma": "cosa",
+          "deprel": "obj"
+        },
+        {
+          "form": "perdiamo",
+          "upos": "VERB",
+          "lemma": "perdere",
+          "deprel": "root"
+        },
+        {
+          "form": "in",
+          "upos": "ADP",
+          "lemma": "in",
+          "deprel": "case"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "pretendere",
+          "upos": "VERB",
+          "lemma": "pretendere",
+          "deprel": "obl"
+        },
+        {
+          "form": "risposte",
+          "upos": "NOUN",
+          "lemma": "risposta",
+          "deprel": "obj"
+        },
+        {
+          "form": "definitive",
+          "upos": "ADJ",
+          "lemma": "definitivo",
+          "deprel": "amod"
+        },
+        {
+          "form": "a",
+          "upos": "ADP",
+          "lemma": "a",
+          "deprel": "case"
+        },
+        {
+          "form": "ogni",
+          "upos": "DET",
+          "lemma": "ogni",
+          "deprel": "det"
+        },
+        {
+          "form": "domanda",
+          "upos": "NOUN",
+          "lemma": "domanda",
+          "deprel": "obl"
+        },
+        {
+          "form": "?",
+          "upos": "PUNCT",
+          "lemma": "?",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-Q-01",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "radice_non_verbale",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "È",
+          "upos": "AUX",
+          "lemma": "essere",
+          "deprel": "cop"
+        },
+        {
+          "form": "necessario",
+          "upos": "ADJ",
+          "lemma": "necessario",
+          "deprel": "root"
+        },
+        {
+          "form": "prendere",
+          "upos": "VERB",
+          "lemma": "prendere",
+          "deprel": "csubj"
+        },
+        {
+          "form": "posizione",
+          "upos": "NOUN",
+          "lemma": "posizione",
+          "deprel": "obj"
+        },
+        {
+          "form": "prima",
+          "upos": "ADV",
+          "lemma": "prima",
+          "deprel": "mark"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "fixed"
+        },
+        {
+          "form": "avere",
+          "upos": "VERB",
+          "lemma": "avere",
+          "deprel": "advcl"
+        },
+        {
+          "form": "elementi",
+          "upos": "NOUN",
+          "lemma": "elemento",
+          "deprel": "obj"
+        },
+        {
+          "form": "sufficienti",
+          "upos": "ADJ",
+          "lemma": "sufficiente",
+          "deprel": "amod"
+        },
+        {
+          "form": "?",
+          "upos": "PUNCT",
+          "lemma": "?",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-Q-02",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "oggetto_assente",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Quale",
+          "upos": "DET",
+          "lemma": "quale",
+          "deprel": "det"
+        },
+        {
+          "form": "libertà",
+          "upos": "NOUN",
+          "lemma": "libertà",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "resta",
+          "upos": "VERB",
+          "lemma": "restare",
+          "deprel": "root"
+        },
+        {
+          "form": "in",
+          "upos": "ADP",
+          "lemma": "in",
+          "deprel": "case"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "sospendere",
+          "upos": "VERB",
+          "lemma": "sospendere",
+          "deprel": "obl"
+        },
+        {
+          "form": "un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "giudizio",
+          "upos": "NOUN",
+          "lemma": "giudizio",
+          "deprel": "obj"
+        },
+        {
+          "form": "davanti",
+          "upos": "ADV",
+          "lemma": "davanti",
+          "deprel": "case"
+        },
+        {
+          "form": "a",
+          "upos": "ADP",
+          "lemma": "a",
+          "deprel": "fixed"
+        },
+        {
+          "form": "un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "fatto",
+          "upos": "NOUN",
+          "lemma": "fatto",
+          "deprel": "obl"
+        },
+        {
+          "form": "ambiguo",
+          "upos": "ADJ",
+          "lemma": "ambiguo",
+          "deprel": "amod"
+        },
+        {
+          "form": "?",
+          "upos": "PUNCT",
+          "lemma": "?",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-Q-03",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Una vicinanza autentica",
+        "può rispettare",
+        "il bisogno di solitudine."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "vicinanza",
+          "upos": "NOUN",
+          "lemma": "vicinanza",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "autentica",
+          "upos": "ADJ",
+          "lemma": "autentico",
+          "deprel": "amod"
+        },
+        {
+          "form": "può",
+          "upos": "AUX",
+          "lemma": "potere",
+          "deprel": "aux"
+        },
+        {
+          "form": "rispettare",
+          "upos": "VERB",
+          "lemma": "rispettare",
+          "deprel": "root"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "bisogno",
+          "upos": "NOUN",
+          "lemma": "bisogno",
+          "deprel": "obj"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "case"
+        },
+        {
+          "form": "solitudine",
+          "upos": "NOUN",
+          "lemma": "solitudine",
+          "deprel": "nmod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-R-01",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "La confidenza",
+        "non autorizza",
+        "una curiosità indiscreta."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "La",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "confidenza",
+          "upos": "NOUN",
+          "lemma": "confidenza",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "non",
+          "upos": "ADV",
+          "lemma": "non",
+          "deprel": "advmod"
+        },
+        {
+          "form": "autorizza",
+          "upos": "VERB",
+          "lemma": "autorizzare",
+          "deprel": "root"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "curiosità",
+          "upos": "NOUN",
+          "lemma": "curiosità",
+          "deprel": "obj"
+        },
+        {
+          "form": "indiscreta",
+          "upos": "ADJ",
+          "lemma": "indiscreto",
+          "deprel": "amod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-R-02",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Una distanza scelta",
+        "lascia",
+        "spazio a un legame meno invadente."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "distanza",
+          "upos": "NOUN",
+          "lemma": "distanza",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "scelta",
+          "upos": "ADJ",
+          "lemma": "scelto",
+          "deprel": "amod"
+        },
+        {
+          "form": "lascia",
+          "upos": "VERB",
+          "lemma": "lasciare",
+          "deprel": "root"
+        },
+        {
+          "form": "spazio",
+          "upos": "NOUN",
+          "lemma": "spazio",
+          "deprel": "obj"
+        },
+        {
+          "form": "a",
+          "upos": "ADP",
+          "lemma": "a",
+          "deprel": "case"
+        },
+        {
+          "form": "un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "legame",
+          "upos": "NOUN",
+          "lemma": "legame",
+          "deprel": "obl"
+        },
+        {
+          "form": "meno",
+          "upos": "ADV",
+          "lemma": "meno",
+          "deprel": "advmod"
+        },
+        {
+          "form": "invadente",
+          "upos": "ADJ",
+          "lemma": "invadente",
+          "deprel": "amod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-R-03",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "oggetto_assente",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Dopo",
+          "upos": "ADP",
+          "lemma": "dopo",
+          "deprel": "case"
+        },
+        {
+          "form": "un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "addio",
+          "upos": "NOUN",
+          "lemma": "addio",
+          "deprel": "obl"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "ricordo",
+          "upos": "NOUN",
+          "lemma": "ricordo",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "può",
+          "upos": "AUX",
+          "lemma": "potere",
+          "deprel": "aux"
+        },
+        {
+          "form": "cambiare",
+          "upos": "VERB",
+          "lemma": "cambiare",
+          "deprel": "root"
+        },
+        {
+          "form": "senza",
+          "upos": "ADP",
+          "lemma": "senza",
+          "deprel": "mark"
+        },
+        {
+          "form": "svanire",
+          "upos": "VERB",
+          "lemma": "svanire",
+          "deprel": "advcl"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-S-01",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Davanti a ciò che finisce, una parola",
+        "conserva",
+        "il suo valore."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Davanti",
+          "upos": "ADV",
+          "lemma": "davanti",
+          "deprel": "case"
+        },
+        {
+          "form": "a",
+          "upos": "ADP",
+          "lemma": "a",
+          "deprel": "fixed"
+        },
+        {
+          "form": "ciò",
+          "upos": "PRON",
+          "lemma": "ciò",
+          "deprel": "obl"
+        },
+        {
+          "form": "che",
+          "upos": "PRON",
+          "lemma": "che",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "finisce",
+          "upos": "VERB",
+          "lemma": "finire",
+          "deprel": "acl:relcl"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "parola",
+          "upos": "NOUN",
+          "lemma": "parola",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "conserva",
+          "upos": "VERB",
+          "lemma": "conservare",
+          "deprel": "root"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "suo",
+          "upos": "DET",
+          "lemma": "suo",
+          "deprel": "det:poss"
+        },
+        {
+          "form": "valore",
+          "upos": "NOUN",
+          "lemma": "valore",
+          "deprel": "obj"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-S-02",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "radice_non_verbale",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "In",
+          "upos": "ADP",
+          "lemma": "in",
+          "deprel": "case"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "tempo",
+          "upos": "NOUN",
+          "lemma": "tempo",
+          "deprel": "obl"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "case"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "lutto",
+          "upos": "NOUN",
+          "lemma": "lutto",
+          "deprel": "nmod"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "silenzio",
+          "upos": "NOUN",
+          "lemma": "silenzio",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "non",
+          "upos": "ADV",
+          "lemma": "non",
+          "deprel": "advmod"
+        },
+        {
+          "form": "è",
+          "upos": "AUX",
+          "lemma": "essere",
+          "deprel": "cop"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "mancanza",
+          "upos": "NOUN",
+          "lemma": "mancanza",
+          "deprel": "root"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "case"
+        },
+        {
+          "form": "affetto",
+          "upos": "NOUN",
+          "lemma": "affetto",
+          "deprel": "nmod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-S-03",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Una regola condivisa",
+        "ha",
+        "bisogno di ragioni comprensibili."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "regola",
+          "upos": "NOUN",
+          "lemma": "regola",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "condivisa",
+          "upos": "ADJ",
+          "lemma": "condiviso",
+          "deprel": "amod"
+        },
+        {
+          "form": "ha",
+          "upos": "VERB",
+          "lemma": "avere",
+          "deprel": "root"
+        },
+        {
+          "form": "bisogno",
+          "upos": "NOUN",
+          "lemma": "bisogno",
+          "deprel": "obj"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "case"
+        },
+        {
+          "form": "ragioni",
+          "upos": "NOUN",
+          "lemma": "ragione",
+          "deprel": "nmod"
+        },
+        {
+          "form": "comprensibili",
+          "upos": "ADJ",
+          "lemma": "comprensibile",
+          "deprel": "amod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-T-01",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Il dissenso civile",
+        "può proteggere",
+        "una decisione comune."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "dissenso",
+          "upos": "NOUN",
+          "lemma": "dissenso",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "civile",
+          "upos": "ADJ",
+          "lemma": "civile",
+          "deprel": "amod"
+        },
+        {
+          "form": "può",
+          "upos": "AUX",
+          "lemma": "potere",
+          "deprel": "aux"
+        },
+        {
+          "form": "proteggere",
+          "upos": "VERB",
+          "lemma": "proteggere",
+          "deprel": "root"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "decisione",
+          "upos": "NOUN",
+          "lemma": "decisione",
+          "deprel": "obj"
+        },
+        {
+          "form": "comune",
+          "upos": "ADJ",
+          "lemma": "comune",
+          "deprel": "amod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-T-02",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "L'ospitalità",
+        "non annulla",
+        "le differenze di chi arriva."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "L'",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "ospitalità",
+          "upos": "NOUN",
+          "lemma": "ospitalità",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "non",
+          "upos": "ADV",
+          "lemma": "non",
+          "deprel": "advmod"
+        },
+        {
+          "form": "annulla",
+          "upos": "VERB",
+          "lemma": "annullare",
+          "deprel": "root"
+        },
+        {
+          "form": "le",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "differenze",
+          "upos": "NOUN",
+          "lemma": "differenza",
+          "deprel": "obj"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "case"
+        },
+        {
+          "form": "chi",
+          "upos": "PRON",
+          "lemma": "chi",
+          "deprel": "nmod"
+        },
+        {
+          "form": "arriva",
+          "upos": "VERB",
+          "lemma": "arrivare",
+          "deprel": "acl:relcl"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-T-03",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "copertura",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "crepa",
+          "upos": "NOUN",
+          "lemma": "crepa",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "in",
+          "upos": "ADP",
+          "lemma": "in",
+          "deprel": "case"
+        },
+        {
+          "form": "la",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "pietra",
+          "upos": "NOUN",
+          "lemma": "pietra",
+          "deprel": "nmod"
+        },
+        {
+          "form": "racconta",
+          "upos": "VERB",
+          "lemma": "raccontare",
+          "deprel": "root"
+        },
+        {
+          "form": "un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "cambiamento",
+          "upos": "NOUN",
+          "lemma": "cambiamento",
+          "deprel": "obj"
+        },
+        {
+          "form": "quasi",
+          "upos": "ADV",
+          "lemma": "quasi",
+          "deprel": "advmod"
+        },
+        {
+          "form": "invisibile",
+          "upos": "ADJ",
+          "lemma": "invisibile",
+          "deprel": "amod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-U-01",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "copertura",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "rumore",
+          "upos": "NOUN",
+          "lemma": "rumore",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "inatteso",
+          "upos": "ADJ",
+          "lemma": "inatteso",
+          "deprel": "amod"
+        },
+        {
+          "form": "interrompe",
+          "upos": "VERB",
+          "lemma": "interrompere",
+          "deprel": "root"
+        },
+        {
+          "form": "l'",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "abitudine",
+          "upos": "NOUN",
+          "lemma": "abitudine",
+          "deprel": "obj"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "case"
+        },
+        {
+          "form": "lo",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "sguardo",
+          "upos": "NOUN",
+          "lemma": "sguardo",
+          "deprel": "nmod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-U-02",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Un dettaglio trascurato",
+        "può ridisegnare",
+        "il significato di un insieme."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "dettaglio",
+          "upos": "NOUN",
+          "lemma": "dettaglio",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "trascurato",
+          "upos": "ADJ",
+          "lemma": "trascurato",
+          "deprel": "amod"
+        },
+        {
+          "form": "può",
+          "upos": "AUX",
+          "lemma": "potere",
+          "deprel": "aux"
+        },
+        {
+          "form": "ridisegnare",
+          "upos": "VERB",
+          "lemma": "ridisegnare",
+          "deprel": "root"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "significato",
+          "upos": "NOUN",
+          "lemma": "significato",
+          "deprel": "obj"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "case"
+        },
+        {
+          "form": "un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "insieme",
+          "upos": "NOUN",
+          "lemma": "insieme",
+          "deprel": "nmod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-U-03",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "manca_soggetto",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Quando",
+          "upos": "SCONJ",
+          "lemma": "quando",
+          "deprel": "mark"
+        },
+        {
+          "form": "ti",
+          "upos": "PRON",
+          "lemma": "ti",
+          "deprel": "obj"
+        },
+        {
+          "form": "senti",
+          "upos": "VERB",
+          "lemma": "sentire",
+          "deprel": "advcl"
+        },
+        {
+          "form": "sopraffatto",
+          "upos": "ADJ",
+          "lemma": "sopraffare",
+          "deprel": "xcomp"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "concediti",
+          "upos": "VERB",
+          "lemma": "concedere",
+          "deprel": "root"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "pausa",
+          "upos": "NOUN",
+          "lemma": "pausa",
+          "deprel": "obj"
+        },
+        {
+          "form": "prima",
+          "upos": "ADV",
+          "lemma": "prima",
+          "deprel": "mark"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "fixed"
+        },
+        {
+          "form": "decidere",
+          "upos": "VERB",
+          "lemma": "decidere",
+          "deprel": "advcl"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-V-01",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "manca_soggetto",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Se",
+          "upos": "SCONJ",
+          "lemma": "se",
+          "deprel": "mark"
+        },
+        {
+          "form": "hai",
+          "upos": "VERB",
+          "lemma": "avere",
+          "deprel": "advcl"
+        },
+        {
+          "form": "bisogno",
+          "upos": "NOUN",
+          "lemma": "bisogno",
+          "deprel": "obj"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "case"
+        },
+        {
+          "form": "sostegno",
+          "upos": "NOUN",
+          "lemma": "sostegno",
+          "deprel": "nmod"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "prova",
+          "upos": "VERB",
+          "lemma": "provare",
+          "deprel": "root"
+        },
+        {
+          "form": "a",
+          "upos": "ADP",
+          "lemma": "a",
+          "deprel": "mark"
+        },
+        {
+          "form": "formulare",
+          "upos": "VERB",
+          "lemma": "formulare",
+          "deprel": "xcomp"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "richiesta",
+          "upos": "NOUN",
+          "lemma": "richiesta",
+          "deprel": "obj"
+        },
+        {
+          "form": "concreta",
+          "upos": "ADJ",
+          "lemma": "concreto",
+          "deprel": "amod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-V-02",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "manca_soggetto",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Al",
+          "upos": "ADP",
+          "lemma": "a",
+          "deprel": "case"
+        },
+        {
+          "form": "termine",
+          "upos": "NOUN",
+          "lemma": "termine",
+          "deprel": "obl"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "case"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "giornata",
+          "upos": "NOUN",
+          "lemma": "giornata",
+          "deprel": "nmod"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "riconosci",
+          "upos": "VERB",
+          "lemma": "riconoscere",
+          "deprel": "root"
+        },
+        {
+          "form": "un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "limite",
+          "upos": "NOUN",
+          "lemma": "limite",
+          "deprel": "obj"
+        },
+        {
+          "form": "che",
+          "upos": "PRON",
+          "lemma": "che",
+          "deprel": "obj"
+        },
+        {
+          "form": "hai",
+          "upos": "AUX",
+          "lemma": "avere",
+          "deprel": "aux"
+        },
+        {
+          "form": "rispettato",
+          "upos": "VERB",
+          "lemma": "rispettare",
+          "deprel": "acl:relcl"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-V-03",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "manca_soggetto",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Prima",
+          "upos": "ADV",
+          "lemma": "prima",
+          "deprel": "case"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "fixed"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "scelta",
+          "upos": "NOUN",
+          "lemma": "scelta",
+          "deprel": "obl"
+        },
+        {
+          "form": "importante",
+          "upos": "ADJ",
+          "lemma": "importante",
+          "deprel": "amod"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "considera",
+          "upos": "VERB",
+          "lemma": "considerare",
+          "deprel": "root"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "costo",
+          "upos": "NOUN",
+          "lemma": "costo",
+          "deprel": "obj"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "case"
+        },
+        {
+          "form": "le",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "alternative",
+          "upos": "NOUN",
+          "lemma": "alternativa",
+          "deprel": "nmod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-W-01",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "manca_soggetto",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Se",
+          "upos": "SCONJ",
+          "lemma": "se",
+          "deprel": "mark"
+        },
+        {
+          "form": "due",
+          "upos": "NUM",
+          "lemma": "due",
+          "deprel": "nummod"
+        },
+        {
+          "form": "strade",
+          "upos": "NOUN",
+          "lemma": "strada",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "ti",
+          "upos": "PRON",
+          "lemma": "ti",
+          "deprel": "obj"
+        },
+        {
+          "form": "attirano",
+          "upos": "VERB",
+          "lemma": "attirare",
+          "deprel": "advcl"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "distingui",
+          "upos": "VERB",
+          "lemma": "distinguere",
+          "deprel": "root"
+        },
+        {
+          "form": "i",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "desideri",
+          "upos": "NOUN",
+          "lemma": "desidero",
+          "deprel": "obj"
+        },
+        {
+          "form": "da",
+          "upos": "ADP",
+          "lemma": "da",
+          "deprel": "case"
+        },
+        {
+          "form": "le",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "aspettative",
+          "upos": "NOUN",
+          "lemma": "aspettativa",
+          "deprel": "obl"
+        },
+        {
+          "form": "altrui",
+          "upos": "DET",
+          "lemma": "altrui",
+          "deprel": "det:poss"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-W-02",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "manca_soggetto",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "In",
+          "upos": "ADP",
+          "lemma": "in",
+          "deprel": "case"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "dubbio",
+          "upos": "NOUN",
+          "lemma": "dubbio",
+          "deprel": "obl"
+        },
+        {
+          "form": "su",
+          "upos": "ADP",
+          "lemma": "su",
+          "deprel": "case"
+        },
+        {
+          "form": "un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "impegno",
+          "upos": "NOUN",
+          "lemma": "impegno",
+          "deprel": "nmod"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "valuta",
+          "upos": "VERB",
+          "lemma": "valutare",
+          "deprel": "root"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "tempo",
+          "upos": "NOUN",
+          "lemma": "tempo",
+          "deprel": "obj"
+        },
+        {
+          "form": "che",
+          "upos": "PRON",
+          "lemma": "che",
+          "deprel": "obj"
+        },
+        {
+          "form": "puoi",
+          "upos": "AUX",
+          "lemma": "potere",
+          "deprel": "aux"
+        },
+        {
+          "form": "dedicar",
+          "upos": "VERB",
+          "lemma": "dedicare",
+          "deprel": "acl:relcl"
+        },
+        {
+          "form": "vi",
+          "upos": "PRON",
+          "lemma": "vi",
+          "deprel": "obj"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-W-03",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "manca_soggetto",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Prima",
+          "upos": "ADV",
+          "lemma": "prima",
+          "deprel": "mark"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "fixed"
+        },
+        {
+          "form": "attribuire",
+          "upos": "VERB",
+          "lemma": "attribuire",
+          "deprel": "advcl"
+        },
+        {
+          "form": "intenzioni",
+          "upos": "NOUN",
+          "lemma": "intenzione",
+          "deprel": "obj"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "verifica",
+          "upos": "VERB",
+          "lemma": "verificare",
+          "deprel": "root"
+        },
+        {
+          "form": "ciò",
+          "upos": "PRON",
+          "lemma": "ciò",
+          "deprel": "obj"
+        },
+        {
+          "form": "che",
+          "upos": "PRON",
+          "lemma": "che",
+          "deprel": "obj"
+        },
+        {
+          "form": "hai",
+          "upos": "AUX",
+          "lemma": "avere",
+          "deprel": "aux"
+        },
+        {
+          "form": "compreso",
+          "upos": "VERB",
+          "lemma": "comprendere",
+          "deprel": "acl:relcl"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-X-01",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "manca_soggetto",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Durante",
+          "upos": "ADP",
+          "lemma": "durante",
+          "deprel": "case"
+        },
+        {
+          "form": "un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "disaccordo",
+          "upos": "NOUN",
+          "lemma": "disaccordo",
+          "deprel": "obl"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "esprimi",
+          "upos": "VERB",
+          "lemma": "esprimere",
+          "deprel": "root"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "bisogno",
+          "upos": "NOUN",
+          "lemma": "bisogno",
+          "deprel": "obj"
+        },
+        {
+          "form": "che",
+          "upos": "SCONJ",
+          "lemma": "che",
+          "deprel": "mark"
+        },
+        {
+          "form": "vuoi",
+          "upos": "AUX",
+          "lemma": "volere",
+          "deprel": "aux"
+        },
+        {
+          "form": "difendere",
+          "upos": "VERB",
+          "lemma": "difendere",
+          "deprel": "acl"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-X-02",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "manca_soggetto",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Se",
+          "upos": "SCONJ",
+          "lemma": "se",
+          "deprel": "mark"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "richiesta",
+          "upos": "NOUN",
+          "lemma": "richiesta",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "ti",
+          "upos": "PRON",
+          "lemma": "ti",
+          "deprel": "obj"
+        },
+        {
+          "form": "mette",
+          "upos": "VERB",
+          "lemma": "mettere",
+          "deprel": "advcl"
+        },
+        {
+          "form": "a",
+          "upos": "ADP",
+          "lemma": "a",
+          "deprel": "case"
+        },
+        {
+          "form": "disagio",
+          "upos": "NOUN",
+          "lemma": "disagio",
+          "deprel": "obl"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "chiarisci",
+          "upos": "VERB",
+          "lemma": "chiarire",
+          "deprel": "root"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "confine",
+          "upos": "NOUN",
+          "lemma": "confine",
+          "deprel": "obj"
+        },
+        {
+          "form": "che",
+          "upos": "PRON",
+          "lemma": "che",
+          "deprel": "obj"
+        },
+        {
+          "form": "desideri",
+          "upos": "VERB",
+          "lemma": "desiderare",
+          "deprel": "acl:relcl"
+        },
+        {
+          "form": "mantenere",
+          "upos": "VERB",
+          "lemma": "mantenere",
+          "deprel": "xcomp"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-X-03",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "manca_soggetto",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Quando",
+          "upos": "SCONJ",
+          "lemma": "quando",
+          "deprel": "mark"
+        },
+        {
+          "form": "un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "metodo",
+          "upos": "NOUN",
+          "lemma": "metodo",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "non",
+          "upos": "ADV",
+          "lemma": "non",
+          "deprel": "advmod"
+        },
+        {
+          "form": "funziona",
+          "upos": "VERB",
+          "lemma": "funzionare",
+          "deprel": "advcl"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "prova",
+          "upos": "VERB",
+          "lemma": "provare",
+          "deprel": "root"
+        },
+        {
+          "form": "a",
+          "upos": "ADP",
+          "lemma": "a",
+          "deprel": "mark"
+        },
+        {
+          "form": "isolare",
+          "upos": "VERB",
+          "lemma": "isolare",
+          "deprel": "xcomp"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "variabile",
+          "upos": "NOUN",
+          "lemma": "variabile",
+          "deprel": "obj"
+        },
+        {
+          "form": "a",
+          "upos": "ADP",
+          "lemma": "a",
+          "deprel": "case"
+        },
+        {
+          "form": "la",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "volta",
+          "upos": "NOUN",
+          "lemma": "volta",
+          "deprel": "obl"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-Y-01",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "manca_soggetto",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Davanti",
+          "upos": "ADV",
+          "lemma": "davanti",
+          "deprel": "case"
+        },
+        {
+          "form": "a",
+          "upos": "ADP",
+          "lemma": "a",
+          "deprel": "fixed"
+        },
+        {
+          "form": "un'",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "idea",
+          "upos": "NOUN",
+          "lemma": "idea",
+          "deprel": "obl"
+        },
+        {
+          "form": "nuova",
+          "upos": "ADJ",
+          "lemma": "nuovo",
+          "deprel": "amod"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "cerca",
+          "upos": "VERB",
+          "lemma": "cercare",
+          "deprel": "root"
+        },
+        {
+          "form": "un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "esempio",
+          "upos": "NOUN",
+          "lemma": "esempio",
+          "deprel": "obj"
+        },
+        {
+          "form": "che",
+          "upos": "PRON",
+          "lemma": "che",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "la",
+          "upos": "PRON",
+          "lemma": "la",
+          "deprel": "obj"
+        },
+        {
+          "form": "metta",
+          "upos": "VERB",
+          "lemma": "mettere",
+          "deprel": "acl:relcl"
+        },
+        {
+          "form": "a",
+          "upos": "ADP",
+          "lemma": "a",
+          "deprel": "case"
+        },
+        {
+          "form": "la",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "prova",
+          "upos": "NOUN",
+          "lemma": "prova",
+          "deprel": "obl"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-Y-02",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "manca_soggetto",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Se",
+          "upos": "SCONJ",
+          "lemma": "se",
+          "deprel": "mark"
+        },
+        {
+          "form": "qualcosa",
+          "upos": "PRON",
+          "lemma": "qualcosa",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "ti",
+          "upos": "PRON",
+          "lemma": "ti",
+          "deprel": "obj"
+        },
+        {
+          "form": "sorprende",
+          "upos": "VERB",
+          "lemma": "sorprendere",
+          "deprel": "advcl"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "annota",
+          "upos": "VERB",
+          "lemma": "annotare",
+          "deprel": "root"
+        },
+        {
+          "form": "mentalmente",
+          "upos": "ADV",
+          "lemma": "mentalmente",
+          "deprel": "advmod"
+        },
+        {
+          "form": "la",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "domanda",
+          "upos": "NOUN",
+          "lemma": "domanda",
+          "deprel": "obj"
+        },
+        {
+          "form": "che",
+          "upos": "PRON",
+          "lemma": "che",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "ne",
+          "upos": "PRON",
+          "lemma": "ne",
+          "deprel": "iobj"
+        },
+        {
+          "form": "nasce",
+          "upos": "VERB",
+          "lemma": "nascere",
+          "deprel": "acl:relcl"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-Y-03",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "manca_soggetto",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Dopo",
+          "upos": "ADP",
+          "lemma": "dopo",
+          "deprel": "case"
+        },
+        {
+          "form": "un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "tentativo",
+          "upos": "NOUN",
+          "lemma": "tentativo",
+          "deprel": "obl"
+        },
+        {
+          "form": "fallito",
+          "upos": "ADJ",
+          "lemma": "fallito",
+          "deprel": "amod"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "identifica",
+          "upos": "VERB",
+          "lemma": "identificare",
+          "deprel": "root"
+        },
+        {
+          "form": "ciò",
+          "upos": "PRON",
+          "lemma": "ciò",
+          "deprel": "obj"
+        },
+        {
+          "form": "che",
+          "upos": "PRON",
+          "lemma": "che",
+          "deprel": "obj"
+        },
+        {
+          "form": "puoi",
+          "upos": "AUX",
+          "lemma": "potere",
+          "deprel": "aux"
+        },
+        {
+          "form": "ancora",
+          "upos": "ADV",
+          "lemma": "ancora",
+          "deprel": "advmod"
+        },
+        {
+          "form": "cambiare",
+          "upos": "VERB",
+          "lemma": "cambiare",
+          "deprel": "acl:relcl"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-Z-01",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "manca_soggetto",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Se",
+          "upos": "SCONJ",
+          "lemma": "se",
+          "deprel": "mark"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "progetto",
+          "upos": "NOUN",
+          "lemma": "progetto",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "è",
+          "upos": "AUX",
+          "lemma": "essere",
+          "deprel": "cop"
+        },
+        {
+          "form": "troppo",
+          "upos": "ADV",
+          "lemma": "troppo",
+          "deprel": "advmod"
+        },
+        {
+          "form": "grande",
+          "upos": "ADJ",
+          "lemma": "grande",
+          "deprel": "advcl"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "individua",
+          "upos": "VERB",
+          "lemma": "individuare",
+          "deprel": "root"
+        },
+        {
+          "form": "un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "passo",
+          "upos": "NOUN",
+          "lemma": "passo",
+          "deprel": "obj"
+        },
+        {
+          "form": "realisticamente",
+          "upos": "ADV",
+          "lemma": "realisticamente",
+          "deprel": "advmod"
+        },
+        {
+          "form": "possibile",
+          "upos": "ADJ",
+          "lemma": "possibile",
+          "deprel": "amod"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-Z-02",
+      "kind": "seed"
+    },
+    {
+      "status": "astensione",
+      "signal": "manca_soggetto",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Quando",
+          "upos": "SCONJ",
+          "lemma": "quando",
+          "deprel": "mark"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "meta",
+          "upos": "NOUN",
+          "lemma": "meta",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "perde",
+          "upos": "VERB",
+          "lemma": "perdere",
+          "deprel": "advcl"
+        },
+        {
+          "form": "senso",
+          "upos": "NOUN",
+          "lemma": "senso",
+          "deprel": "obj"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "riesamina",
+          "upos": "VERB",
+          "lemma": "riesaminare",
+          "deprel": "root"
+        },
+        {
+          "form": "le",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "ragioni",
+          "upos": "NOUN",
+          "lemma": "ragione",
+          "deprel": "obj"
+        },
+        {
+          "form": "che",
+          "upos": "PRON",
+          "lemma": "che",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "ti",
+          "upos": "PRON",
+          "lemma": "ti",
+          "deprel": "iobj"
+        },
+        {
+          "form": "avevano",
+          "upos": "AUX",
+          "lemma": "avere",
+          "deprel": "aux"
+        },
+        {
+          "form": "guidato",
+          "upos": "VERB",
+          "lemma": "guidare",
+          "deprel": "acl:relcl"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "GPT-SEM-Z-03",
+      "kind": "seed"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Ricordi",
+        "custodisce",
+        "esperienze."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Ricordi",
+          "upos": "NOUN",
+          "lemma": "ricordo",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "custodisce",
+          "upos": "VERB",
+          "lemma": "custodire",
+          "deprel": "root"
+        },
+        {
+          "form": "esperienze",
+          "upos": "NOUN",
+          "lemma": "esperienza",
+          "deprel": "obj"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "jsonl-1",
+      "kind": "counter"
+    },
+    {
+      "status": "astensione",
+      "signal": "oggetto_assente",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "La",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "pazienza",
+          "upos": "NOUN",
+          "lemma": "pazienza",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "rivela",
+          "upos": "VERB",
+          "lemma": "rivelare",
+          "deprel": "root"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "jsonl-2",
+      "kind": "counter"
+    },
+    {
+      "status": "astensione",
+      "signal": "due_frasi",
+      "parts": [],
+      "labels": [],
+      "tokens": [],
+      "sentences": 2,
+      "id": "jsonl-3",
+      "kind": "counter"
+    },
+    {
+      "status": "astensione",
+      "signal": "modale_senza_infinito",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "In",
+          "upos": "ADP",
+          "lemma": "in",
+          "deprel": "case"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "silenzio",
+          "upos": "NOUN",
+          "lemma": "silenzio",
+          "deprel": "obl"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "pensiero",
+          "upos": "NOUN",
+          "lemma": "pensiero",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "può",
+          "upos": "VERB",
+          "lemma": "potere",
+          "deprel": "root"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "jsonl-4",
+      "kind": "counter"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "La cura",
+        "richiede",
+        "tre chilometri."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "La",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "cura",
+          "upos": "NOUN",
+          "lemma": "cura",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "richiede",
+          "upos": "VERB",
+          "lemma": "richiedere",
+          "deprel": "root"
+        },
+        {
+          "form": "tre",
+          "upos": "NUM",
+          "lemma": "tre",
+          "deprel": "nummod"
+        },
+        {
+          "form": "chilometri",
+          "upos": "NOUN",
+          "lemma": "chilometro",
+          "deprel": "obj"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "jsonl-5",
+      "kind": "counter"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "La cura",
+        "ascolta",
+        "un limite."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "La",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "cura",
+          "upos": "NOUN",
+          "lemma": "cura",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "ascolta",
+          "upos": "VERB",
+          "lemma": "ascoltare",
+          "deprel": "root"
+        },
+        {
+          "form": "un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "limite",
+          "upos": "NOUN",
+          "lemma": "limite",
+          "deprel": "obj"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "jsonl-6",
+      "kind": "counter"
+    },
+    {
+      "status": "astensione",
+      "signal": "oggetto_assente",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "In",
+          "upos": "ADP",
+          "lemma": "in",
+          "deprel": "case"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "silenzio",
+          "upos": "NOUN",
+          "lemma": "silenzio",
+          "deprel": "obl"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "pensiero",
+          "upos": "NOUN",
+          "lemma": "pensiero",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "rivela",
+          "upos": "VERB",
+          "lemma": "rivelare",
+          "deprel": "root"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "silenzio",
+      "kind": "counter"
+    },
+    {
+      "status": "astensione",
+      "signal": "radice_non_verbale",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "dubbio",
+          "upos": "NOUN",
+          "lemma": "dubbio",
+          "deprel": "root"
+        },
+        {
+          "form": "sincero",
+          "upos": "ADJ",
+          "lemma": "sincero",
+          "deprel": "amod"
+        },
+        {
+          "form": "Il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "volto",
+          "upos": "NOUN",
+          "lemma": "volto",
+          "deprel": "nmod"
+        },
+        {
+          "form": "le",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "nostre",
+          "upos": "DET",
+          "lemma": "nostro",
+          "deprel": "det:poss"
+        },
+        {
+          "form": "priorità",
+          "upos": "NOUN",
+          "lemma": "priorità",
+          "deprel": "conj"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "revf-0",
+      "kind": "counter"
+    },
+    {
+      "status": "astensione",
+      "signal": "radice_non_verbale",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "dubbio",
+          "upos": "NOUN",
+          "lemma": "dubbio",
+          "deprel": "root"
+        },
+        {
+          "form": "sincero",
+          "upos": "ADJ",
+          "lemma": "sincero",
+          "deprel": "amod"
+        },
+        {
+          "form": "Il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "ricordo",
+          "upos": "NOUN",
+          "lemma": "ricordo",
+          "deprel": "nmod"
+        },
+        {
+          "form": "le",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "nostre",
+          "upos": "DET",
+          "lemma": "nostro",
+          "deprel": "det:poss"
+        },
+        {
+          "form": "priorità",
+          "upos": "NOUN",
+          "lemma": "priorità",
+          "deprel": "conj"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "revf-1",
+      "kind": "counter"
+    },
+    {
+      "status": "astensione",
+      "signal": "manca_soggetto",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "può",
+          "upos": "AUX",
+          "lemma": "potere",
+          "deprel": "aux"
+        },
+        {
+          "form": "gradualmente",
+          "upos": "ADV",
+          "lemma": "gradualmente",
+          "deprel": "advmod"
+        },
+        {
+          "form": "mettere",
+          "upos": "VERB",
+          "lemma": "mettere",
+          "deprel": "root"
+        },
+        {
+          "form": "in",
+          "upos": "ADP",
+          "lemma": "in",
+          "deprel": "case"
+        },
+        {
+          "form": "risalto",
+          "upos": "NOUN",
+          "lemma": "risalto",
+          "deprel": "obl"
+        },
+        {
+          "form": "Il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "volto",
+          "upos": "NOUN",
+          "lemma": "volto",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "a",
+          "upos": "ADP",
+          "lemma": "a",
+          "deprel": "case"
+        },
+        {
+          "form": "volte",
+          "upos": "NOUN",
+          "lemma": "volta",
+          "deprel": "obl"
+        },
+        {
+          "form": "può",
+          "upos": "AUX",
+          "lemma": "potere",
+          "deprel": "aux"
+        },
+        {
+          "form": "affinar",
+          "upos": "VERB",
+          "lemma": "affinare",
+          "deprel": "ccomp"
+        },
+        {
+          "form": "si",
+          "upos": "PRON",
+          "lemma": "si",
+          "deprel": "expl"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "revf-2",
+      "kind": "counter"
+    },
+    {
+      "status": "astensione",
+      "signal": "oggetto_assente",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Un",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "dubbio",
+          "upos": "NOUN",
+          "lemma": "dubbio",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "sincero",
+          "upos": "ADJ",
+          "lemma": "sincero",
+          "deprel": "amod"
+        },
+        {
+          "form": "può",
+          "upos": "AUX",
+          "lemma": "potere",
+          "deprel": "aux"
+        },
+        {
+          "form": "mettere",
+          "upos": "VERB",
+          "lemma": "mettere",
+          "deprel": "root"
+        },
+        {
+          "form": "in",
+          "upos": "ADP",
+          "lemma": "in",
+          "deprel": "case"
+        },
+        {
+          "form": "discussione",
+          "upos": "NOUN",
+          "lemma": "discussione",
+          "deprel": "obl"
+        },
+        {
+          "form": "a",
+          "upos": "ADP",
+          "lemma": "a",
+          "deprel": "case"
+        },
+        {
+          "form": "volte",
+          "upos": "NOUN",
+          "lemma": "volta",
+          "deprel": "obl"
+        },
+        {
+          "form": "può",
+          "upos": "AUX",
+          "lemma": "potere",
+          "deprel": "aux"
+        },
+        {
+          "form": "affinar",
+          "upos": "VERB",
+          "lemma": "affinare",
+          "deprel": "advcl"
+        },
+        {
+          "form": "si",
+          "upos": "PRON",
+          "lemma": "si",
+          "deprel": "expl"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "revf-3",
+      "kind": "counter"
+    },
+    {
+      "status": "astensione",
+      "signal": "due_frasi",
+      "parts": [],
+      "labels": [],
+      "tokens": [],
+      "sentences": 2,
+      "id": "revf-4",
+      "kind": "counter"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "La pazienza",
+        "richiede",
+        "una distanza."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "La",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "pazienza",
+          "upos": "NOUN",
+          "lemma": "pazienza",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "richiede",
+          "upos": "VERB",
+          "lemma": "richiedere",
+          "deprel": "root"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "distanza",
+          "upos": "NOUN",
+          "lemma": "distanza",
+          "deprel": "obj"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "debole-0",
+      "kind": "weak"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "Il silenzio",
+        "richiede",
+        "una distanza."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "Il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "silenzio",
+          "upos": "NOUN",
+          "lemma": "silenzio",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "richiede",
+          "upos": "VERB",
+          "lemma": "richiedere",
+          "deprel": "root"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "distanza",
+          "upos": "NOUN",
+          "lemma": "distanza",
+          "deprel": "obj"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "debole-1",
+      "kind": "weak"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "La cura",
+        "richiede",
+        "una distanza."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "La",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "cura",
+          "upos": "NOUN",
+          "lemma": "cura",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "richiede",
+          "upos": "VERB",
+          "lemma": "richiedere",
+          "deprel": "root"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "distanza",
+          "upos": "NOUN",
+          "lemma": "distanza",
+          "deprel": "obj"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "debole-2",
+      "kind": "weak"
+    },
+    {
+      "status": "chiuso",
+      "signal": "",
+      "parts": [
+        "L'attenzione",
+        "richiede",
+        "una distanza."
+      ],
+      "labels": [
+        "nominal",
+        "predicate",
+        "nominal"
+      ],
+      "tokens": [
+        {
+          "form": "L'",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "attenzione",
+          "upos": "NOUN",
+          "lemma": "attenzione",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "richiede",
+          "upos": "VERB",
+          "lemma": "richiedere",
+          "deprel": "root"
+        },
+        {
+          "form": "una",
+          "upos": "DET",
+          "lemma": "uno",
+          "deprel": "det"
+        },
+        {
+          "form": "distanza",
+          "upos": "NOUN",
+          "lemma": "distanza",
+          "deprel": "obj"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "debole-3",
+      "kind": "weak"
+    },
+    {
+      "status": "astensione",
+      "signal": "manca_soggetto",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Se",
+          "upos": "SCONJ",
+          "lemma": "se",
+          "deprel": "mark"
+        },
+        {
+          "form": "la",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "scelta",
+          "upos": "NOUN",
+          "lemma": "scelta",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "pesa",
+          "upos": "VERB",
+          "lemma": "pesare",
+          "deprel": "advcl"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "cerca",
+          "upos": "VERB",
+          "lemma": "cercare",
+          "deprel": "root"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "silenzio",
+          "upos": "NOUN",
+          "lemma": "silenzio",
+          "deprel": "obj"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "debole-4",
+      "kind": "weak"
+    },
+    {
+      "status": "astensione",
+      "signal": "manca_soggetto",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Prima",
+          "upos": "ADV",
+          "lemma": "prima",
+          "deprel": "mark"
+        },
+        {
+          "form": "di",
+          "upos": "ADP",
+          "lemma": "di",
+          "deprel": "fixed"
+        },
+        {
+          "form": "rispondere",
+          "upos": "VERB",
+          "lemma": "rispondere",
+          "deprel": "advcl"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "cerca",
+          "upos": "VERB",
+          "lemma": "cercare",
+          "deprel": "root"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "silenzio",
+          "upos": "NOUN",
+          "lemma": "silenzio",
+          "deprel": "obj"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "debole-5",
+      "kind": "weak"
+    },
+    {
+      "status": "astensione",
+      "signal": "manca_soggetto",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "In",
+          "upos": "ADP",
+          "lemma": "in",
+          "deprel": "case"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "bisogno",
+          "upos": "NOUN",
+          "lemma": "bisogno",
+          "deprel": "obl"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "cerca",
+          "upos": "VERB",
+          "lemma": "cercare",
+          "deprel": "root"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "silenzio",
+          "upos": "NOUN",
+          "lemma": "silenzio",
+          "deprel": "obj"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "debole-6",
+      "kind": "weak"
+    },
+    {
+      "status": "astensione",
+      "signal": "manca_soggetto",
+      "parts": [],
+      "labels": [],
+      "tokens": [
+        {
+          "form": "Quando",
+          "upos": "SCONJ",
+          "lemma": "quando",
+          "deprel": "mark"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "passo",
+          "upos": "NOUN",
+          "lemma": "passo",
+          "deprel": "nsubj"
+        },
+        {
+          "form": "è",
+          "upos": "AUX",
+          "lemma": "essere",
+          "deprel": "cop"
+        },
+        {
+          "form": "incerto",
+          "upos": "ADJ",
+          "lemma": "incerto",
+          "deprel": "advcl"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT",
+          "lemma": ",",
+          "deprel": "punct"
+        },
+        {
+          "form": "cerca",
+          "upos": "VERB",
+          "lemma": "cercare",
+          "deprel": "root"
+        },
+        {
+          "form": "il",
+          "upos": "DET",
+          "lemma": "il",
+          "deprel": "det"
+        },
+        {
+          "form": "silenzio",
+          "upos": "NOUN",
+          "lemma": "silenzio",
+          "deprel": "obj"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT",
+          "lemma": ".",
+          "deprel": "punct"
+        }
+      ],
+      "sentences": 1,
+      "id": "debole-7",
+      "kind": "weak"
+    }
+  ]
+}

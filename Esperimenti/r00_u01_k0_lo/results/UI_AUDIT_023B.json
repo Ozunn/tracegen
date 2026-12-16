@@ -1,0 +1,206 @@
+{
+  "passed": 36,
+  "n": 36,
+  "rows": [
+    {
+      "id": "page_contrast",
+      "ok": true,
+      "kind": "DESKTOP_TEST",
+      "fg": "#F5F2EA",
+      "bg": "#242A31"
+    },
+    {
+      "id": "qss_no_global_qwidget_bg",
+      "ok": true,
+      "kind": "STATIC_TEST"
+    },
+    {
+      "id": "shot_initial",
+      "ok": true,
+      "kind": "DESKTOP_TEST",
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\results\\screenshots_023b\\audit_before_select.png"
+    },
+    {
+      "id": "select_no_window_grow",
+      "ok": true,
+      "kind": "DESKTOP_TEST",
+      "before": 1366,
+      "after": 1366
+    },
+    {
+      "id": "trace_has_word",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "undo_clears_word",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "redo_restores_word",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "next_page",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "hist_back",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "hist_fwd",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "browse_keeps_trace",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "reset",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "nav_project",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "nav_library",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "nav_thoughts",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "nav_vocab",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "nav_grammar",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "nav_generation",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "nav_verify",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "nav_export",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "nav_book",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "right_panel_fixed_width",
+      "ok": true,
+      "kind": "DESKTOP_TEST",
+      "w": 280
+    },
+    {
+      "id": "shot_1920",
+      "ok": true,
+      "kind": "DESKTOP_TEST",
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\results\\screenshots_023b\\audit_1920.png"
+    },
+    {
+      "id": "shot_readable",
+      "ok": true,
+      "kind": "DESKTOP_TEST",
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\results\\screenshots_023b\\audit_readable.png"
+    },
+    {
+      "id": "page_canvas_present",
+      "ok": true,
+      "kind": "DESKTOP_TEST",
+      "n": 2
+    },
+    {
+      "id": "page_pixels_bright_text",
+      "ok": true,
+      "kind": "DESKTOP_TEST",
+      "bright": 85,
+      "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\results\\screenshots_023b\\audit_contrast_proof.png"
+    },
+    {
+      "id": "btn_Annulla",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "btn_Ripeti",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "btn_‹ Pagina",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "btn_Pagina ›",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "btn_Precedente",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "btn_Successiva",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "btn_Casuale",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "btn_Vai",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "btn_Nuova traccia",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    },
+    {
+      "id": "btn_Esporta traccia",
+      "ok": true,
+      "kind": "DESKTOP_TEST"
+    }
+  ],
+  "root_causes_fixed": [
+    "QSS globale QWidget background scuro ricopriva le pagine",
+    "colonna destra senza larghezza fissa allargava la finestra con la traccia"
+  ],
+  "screenshots": [
+    "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\results\\screenshots_023b\\audit_before_select.png",
+    "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\results\\screenshots_023b\\audit_1920.png",
+    "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\results\\screenshots_023b\\audit_readable.png"
+  ]
+}

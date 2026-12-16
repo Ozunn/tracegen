@@ -1,2 +1,4 @@
 # Ambiente locale Tracegen Desktop Research Studio (non installare globalmente)
 PySide6>=6.6,<6.9
+wordfreq>=3.0,<4
+# wordfreq: frequenza IT come preferenza Vocabolario/Mix (non esclusione dura); CC BY-SA dati

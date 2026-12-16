@@ -9,6 +9,7 @@ from typing import Any, Callable
 
 from studio.services.mix_verify import verify_family_product
 from studio.services.project_store import load_project, load_snapshot, save_project
+from studio.services.quality_coda_audit import run_coda_audit
 
 _LAB = Path(__file__).resolve().parents[2] / "Esperimenti" / "r00_u01_k0_lo"
 if str(_LAB) not in sys.path:
@@ -26,6 +27,20 @@ def run_quality(*, cancel: CancelFn | None = None) -> dict[str, Any]:
     snap = load_snapshot(sid)
     if not snap:
         return {"ok": False, "reason": "snapshot_mancante", "status": "BLOCKED"}
+    if snap.get("kind") in ("p001_corpus_sandbox", "pack_pages", "closure_experiment"):
+        stored = dict(snap.get("p001_quality") or {})
+        stored["ok"] = True
+        stored["snapshot_id"] = sid
+        stored["committed"] = True
+        stored["CERTIFIED_BOOK"] = False
+        stored["quality_gate"] = False
+        stored["note"] = str(
+            snap.get("note")
+            or "Pagine del pack. Non certifica il libro e non chiude le 100 pagine."
+        )
+        proj.setdefault("quality", {})["last_report"] = stored
+        save_project(proj)
+        return stored
     if cancel and cancel():
         return {"ok": False, "status": "CANCELLED", "cancelled": True, "committed": False}
 
@@ -52,6 +67,7 @@ def run_quality(*, cancel: CancelFn | None = None) -> dict[str, Any]:
         traces.append(
             {
                 **ch,
+                "path": list(ch.get("path") or path),
                 "pages_n": len(pages),
                 "forms_printed_distinct": len(forms_printed),
                 "samples": ch.get("fail_samples") or [],
@@ -70,6 +86,30 @@ def run_quality(*, cancel: CancelFn | None = None) -> dict[str, Any]:
     if cancel and cancel():
         return {"ok": False, "status": "CANCELLED", "cancelled": True, "committed": False}
 
+    coda = run_coda_audit(snap)
+    coda_ok = bool(coda.get("ok"))
+    # Gate prodotto dichiarato: macchina integrale + coda hard (no soft).
+    quality_gate = bool(book_machine_valid and coda_ok)
+
+    # Target annotazione: page_id reali dello snapshot (GUI Pensieri)
+    annotate_targets: list[dict[str, Any]] = []
+    seen_t: set[str] = set()
+    for p in snap.get("pages") or []:
+        pid = str(p.get("page_id") or p.get("occurrence_id") or "")
+        if not pid or pid in seen_t:
+            continue
+        seen_t.add(pid)
+        annotate_targets.append(
+            {
+                "id": pid,
+                "family_id": p.get("family_id"),
+                "symbol": p.get("symbol"),
+                "forms": list(p.get("forms") or [])[:6],
+            }
+        )
+        if len(annotate_targets) >= 40:
+            break
+
     report = {
         "ok": True,
         "snapshot_id": sid,
@@ -82,19 +122,43 @@ def run_quality(*, cancel: CancelFn | None = None) -> dict[str, Any]:
         "coverage": coverage,
         "book_machine_valid": book_machine_valid,
         "book_machine_integral": book_machine_valid,
+        "coda": coda,
+        "coda_ok": coda_ok,
+        "coda_issues": list(coda.get("issues") or []),
+        "quality_gate": quality_gate,
+        "product_density": (coda.get("product_density") or {}).get("scale"),
+        "annotate_targets": annotate_targets,
         "editorial_scale": "S0-S3_HUMAN_UNKNOWN",
         "CERTIFIED_BOOK": False,
         "morph_is_not_semantic_cert": True,
         "ts": time.time(),
         "committed": True,
         "note": (
-            "book_machine_valid=True solo se coverage full e PASS==theoretical senza FAIL/UNKNOWN"
+            "ok=report prodotto; quality_gate=macchina+coda hard; "
+            "coda_ok=zero leak blacklist e percorsi LMP chiusi; "
+            "nessun PASS artistico automatico / CERTIFIED_BOOK=false."
         ),
     }
     proj["quality"]["last_report"] = report
-    proj["pipeline"]["P5"] = "ready"
+    proj["pipeline"]["P5"] = "ready" if quality_gate else "review_coda"
     save_project(proj)
     return report
+
+
+def list_annotations(*, snapshot_id: str = "", limit: int = 200) -> dict[str, Any]:
+    """Elenco annotazioni umane (S0-S3); filtrabili per snapshot."""
+    proj = load_project()
+    sid_filter = (snapshot_id or "").strip()
+    rows = list((proj.get("quality") or {}).get("annotations") or [])
+    if sid_filter:
+        rows = [a for a in rows if str(a.get("snapshot_id") or "") == sid_filter]
+    rows = rows[-max(1, int(limit)) :]
+    return {
+        "ok": True,
+        "n": len(rows),
+        "annotations": rows,
+        "snapshot_id": sid_filter or proj.get("snapshot_id"),
+    }
 
 
 def add_annotation(

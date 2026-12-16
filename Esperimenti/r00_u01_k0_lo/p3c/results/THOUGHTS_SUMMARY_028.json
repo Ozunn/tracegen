@@ -1,0 +1,26 @@
+{
+  "concepts_n": 300,
+  "formulations_n": 1500,
+  "hand_curated": 30,
+  "approved": 0,
+  "editorial_pending": 300,
+  "themes": [
+    "cambiamento",
+    "identita",
+    "tempo",
+    "memoria",
+    "relazioni",
+    "accettazione",
+    "consapevolezza",
+    "liberta",
+    "paura",
+    "fiducia",
+    "fragilita",
+    "presenza",
+    "coraggio",
+    "incertezza",
+    "impermanenza"
+  ],
+  "EDITORIALLY_APPROVED": false,
+  "note": "Lotti per supervisione GPT/autore; non approvazione automatica."
+}

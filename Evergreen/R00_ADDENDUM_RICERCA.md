@@ -202,8 +202,76 @@ Supervisione: D02 PARTIAL; G1 precedente **FAIL/INVALIDATED** (blacklist regex s
 - Architettura raccomandata: GF + Feature Grammar indipendente + Morph-it.
 - **D02-B NON auto-approvata.** D03 non avviata.
 
+## 17c. D02-C — CNL espressivo (10/12/2026)
+
+Strategia: Controlled Natural Language (non parser universale; non frasi scolastiche uniche).
+- Baseline git locale `baseline-pre-d02c` (`f3fc862…`); nessun remote.
+- Riproducibilità REVIEW_FIXTURE: `portable/tokenize.py`, `morph_it.py`, fixture stesso formato Morph-it.
+- Articoli: allomorfia su parola immediatamente successiva; elisione femminile facoltativa nel registro Tracegen.
+- Copertura input integrale: token non WORD non ignorati → REJECTED.
+- Valenze multiple dichiarative in `valency/frames.jsonl`.
+- Costruzioni: C1 negazione, C2 copula, C3 PP, C4 modalità+inf, C5 coordinazione (composition).
+- GF: 312 linearizzazioni reali (`GF_LINEARIZATION`); sample G1 77/80.
+- Mutazioni sistematiche 16/16; composition 6/7 SUPPORTED; dual-run hash identico fp=0.
+- Letterario: unità complete 0/35; estratto autentico verificato *Il cielo dura.*
+- T-PAS: non scaricato indiscriminatamente; utile solo se licenza/permessi commerciali chiari.
+- **D02-C PARTIAL, NON auto-approvata.** STOP supervisione GPT. D03/D04/R01 non avviati.
+
+## 17d. U01 — Micro-universo 001 (10/12/2026)
+
+Cambio metodologico: cicli verticali completi invece di D02→D03→D04 sequenziali isolate.
+- 10 fonti documentate (Tagore/Zappa/estratto Castellani); CONCEPT_LIBRARY compositiva.
+- Vocabolario CANDIDATE; 10 riformulazioni G1-PASS; L enumerato ~16920.
+- Verificatore esatto M0–M4; controllo GPT 336=P(8,3); P0 M4 sì; P3 M4 no (controesempi SVO).
+- MICRO_BOOK_U01.html autonomo; certificato PARTIAL; LOCK non proposto.
+- **U01 NON auto-approvato.** U02 non avviato.
+
+## 17e. K0 / LO — Lexical Objects (10/12/2026)
+
+Documenti: `Evergreen/R00_U01_K0_LO/00–05`.
+- Verificatore corretto: EXISTS=OR, ALL_PATHS=AND; fixture ABC M4=FALSE.
+- Oggetti lessicali versionati; spike CCG; regola R_FLEX {INDEF,V1,ADV}.
+- Nucleo P3 SAT: `tutto cambia oggi` (+5 permutazioni), B=3. Level A+B candidate storico; non C; non LOCK.
+- Lab: `Esperimenti/r00_u01_k0_lo`. Ritorno a K0 senza aprire K1/U02.
+
+## 17f. K0.2 consolidamento PROMPT 015 (10/12/2026)
+
+- LO = ramo tecnico **CONCLUSO**; evidenze in K0; LO2 non aperto.
+- K0.1 congelato (`results_k01_frozen/`); revisione K0.2.
+- UNKNOWN a tre valori: M4_UNKNOWN ≠ controesempio; suite GPT 6/6.
+- Profili Lexical Objects guidano il motore (ablation 8/8); G2 tipizzato; semantica AT(TIME,PRED(ENTITY)).
+- Certificatore fail-closed su tampers reali.
+- Fonte: candidato storico = MATHEMATICAL_KERNEL_ONLY; LEVEL C no.
+- Claim: **KERNEL_PASS / SOURCE_PIPELINE_PARTIAL**. LOCK no. K1/U02/R01 no.
+
+## 17g. K0.3 source-to-book PROMPT 016 (10/12/2026)
+
+- Proprietà LexDB rese operative (ablation A–J); L_CLOSED ≡ CLOSED; certificatore schema chiuso.
+- Nucleo autentico candidato: U01-S08 extract → `{dentro, nasce, quiete}` / `AT(INSIDE, ARISE(QUIET))`.
+- Kind: SOURCE_CONCEPT_EXTRACT; LEVEL C non dichiarato; LOCK no.
+- Pressione N=4 storica: M4_FALSE 12/12.
+- Claim: LEVEL_B_TECHNICAL_PASS / SOURCE_PIPELINE_EXTRACT_CANDIDATE. Non pipeline integralmente verde.
+
+## 17h. K0.4 gate finale PROMPT 017 (10/12/2026)
+
+- Correzioni proprieta/regole/feature/certificatore; R_LOC licenze per famiglia d'ordine.
+- Nucleo extract U01-S08: CERTIFICATE_PROPOSED tecnico; EDITORIAL PENDING.
+- Teorema famiglie disgiunte; N>=4 M4_FALSE nel dominio dichiarato.
+- K1_EXPANSION_REQUIREMENTS.md redatto senza aprire K1.
+- LEVEL C ammissibile come extract autonomo documentato, non ancora approvato.
+
+## 17i. Prompt 027 — verifica libro intero (10/12/2026)
+
+- Errore composizione: blocchi SAT 025/026 ≠ `BOOK_M4_GLOBAL`.
+- Controesempi GPT riprodotti sui bundle 026; metriche forme/eccesso corrette.
+- Teorema IMP/ADV (dominio probe): N≤7.
+- CEGIS reale su molteplicita; MDD/DFA ridotto con parita; bench OR-Tools/Z3 locali.
+- Contratti: `BOOK_GLOBAL_SYNTHESIS_CONTRACT.md`, `SOLVER_BENCHMARKS.md`.
+- Distanza target 100–200: non dimostrata sotto P3 globale.
+
 ## 18. Decisioni aperte e STOP
 
-Confermati: Italian-only; source-independent; decisioni editoriali sezione 16.
-Aperti: ampliamento costruzioni GF; G2/G3; D03–D06; freeze contratto.
-Non congelare il contratto. Non chiudere R00. Non avviare R01. Non avviare D03 senza supervisione.
+Confermati: Italian-only; universi incrementali; LO concluso; K0 CERTIFICATE_PROPOSED.
+Aperti: Level B FULL; Level C editoriale; LOCK; freeze contratto; scelta strategia K1;
+profilo navigazione non-P3; espansione LexDB oltre IMP/ADV; densita/doppioni editoriali.
+Non congelare il contratto. Non chiudere R00. Non avviare R01/K1/U02 senza supervisione.

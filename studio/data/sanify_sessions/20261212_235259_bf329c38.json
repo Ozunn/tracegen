@@ -1,0 +1,41 @@
+{
+  "session_id": "20261212_235259_bf329c38",
+  "label": "ui_cmd",
+  "created": "2026-12-12T23:52:59",
+  "status": "MEASURED",
+  "rows": [
+    {
+      "ok": true,
+      "unit_id": "gui1",
+      "raw": "Una pe7sona nel 2026 ascolta le do nne sapienti.",
+      "raw_sha256": "19323c724b8faaa0c1a9673bc6e21577eef92dfe692e4af058f5a77e15d72cbd",
+      "proposed_text": "Una persona nel 2026 ascolta le donne sapienti.",
+      "auto_safe_text": "Una pe7sona nel 2026 ascolta le do nne sapienti.",
+      "action": "PROPOSE_REPAIR",
+      "confidence": "medium",
+      "reasons": [
+        "digit_in_word",
+        "split_join"
+      ],
+      "edits": [
+        {
+          "kind": "digit_in_word",
+          "from": "pe7sona",
+          "to": "persona",
+          "confidence": "propose"
+        },
+        {
+          "kind": "split_join",
+          "from": "do nne",
+          "to": "donne"
+        }
+      ],
+      "pipeline": "sanify_service_v1",
+      "source": "",
+      "decision": null,
+      "applied_text": null,
+      "stale": false
+    }
+  ],
+  "ok": true
+}

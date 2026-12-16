@@ -1,0 +1,365 @@
+{
+  "n": 111,
+  "by_pipeline": {
+    "B0": {
+      "seconds": 0.058,
+      "exact_vs_ref": 12,
+      "n_with_ref": 85,
+      "exact_rate_ref": 0.1412,
+      "exact_repairable": 0,
+      "n_repairable": 69,
+      "exact_repairable_rate": 0.0,
+      "mean_cer": 0.1542,
+      "mean_wer": 0.2605,
+      "action_matchish": 35,
+      "false_repair_on_abstain": 0,
+      "healthy_regressed": 0,
+      "meaning_risk_cer_gt_015": 23
+    },
+    "B1": {
+      "seconds": 0.0608,
+      "exact_vs_ref": 14,
+      "n_with_ref": 85,
+      "exact_rate_ref": 0.1647,
+      "exact_repairable": 0,
+      "n_repairable": 69,
+      "exact_repairable_rate": 0.0,
+      "mean_cer": 0.1529,
+      "mean_wer": 0.2569,
+      "action_matchish": 35,
+      "false_repair_on_abstain": 0,
+      "healthy_regressed": 0,
+      "meaning_risk_cer_gt_015": 23
+    },
+    "B2": {
+      "seconds": 0.0582,
+      "exact_vs_ref": 63,
+      "n_with_ref": 85,
+      "exact_rate_ref": 0.7412,
+      "exact_repairable": 48,
+      "n_repairable": 69,
+      "exact_repairable_rate": 0.6957,
+      "mean_cer": 0.0044,
+      "mean_wer": 0.0531,
+      "action_matchish": 88,
+      "false_repair_on_abstain": 0,
+      "healthy_regressed": 0,
+      "meaning_risk_cer_gt_015": 0
+    },
+    "B3": {
+      "seconds": 0.0706,
+      "exact_vs_ref": 63,
+      "n_with_ref": 85,
+      "exact_rate_ref": 0.7412,
+      "exact_repairable": 48,
+      "n_repairable": 69,
+      "exact_repairable_rate": 0.6957,
+      "mean_cer": 0.0044,
+      "mean_wer": 0.0531,
+      "action_matchish": 88,
+      "false_repair_on_abstain": 0,
+      "healthy_regressed": 0,
+      "meaning_risk_cer_gt_015": 0
+    }
+  },
+  "by_mutation": {
+    "B2": {
+      "TRUNCATED_WITH_MARK": {
+        "n": 22,
+        "exact": 0
+      },
+      "INSERT_EDITORIAL_META": {
+        "n": 22,
+        "exact": 22
+      },
+      "DIGIT_SUBSTITUTION": {
+        "n": 23,
+        "exact": 20
+      },
+      "SPLIT_WORD": {
+        "n": 24,
+        "exact": 6
+      },
+      "NONE": {
+        "n": 20,
+        "exact": 15
+      }
+    }
+  },
+  "deps": {
+    "ftfy": {
+      "available": true,
+      "version": "6.3.1",
+      "error": null
+    },
+    "rapidfuzz": {
+      "available": true,
+      "version": "3.14.7",
+      "error": null
+    },
+    "pysbd": {
+      "available": true,
+      "version": "0.3.4",
+      "error": null
+    },
+    "symspellpy": {
+      "available": true,
+      "version": null,
+      "error": null
+    },
+    "lingua": {
+      "available": false,
+      "version": null,
+      "error": "No module named 'lingua'"
+    },
+    "fasttext": {
+      "available": false,
+      "version": null,
+      "error": "No module named 'fasttext'"
+    },
+    "language_tool_python": {
+      "available": false,
+      "version": null,
+      "error": "No module named 'language_tool_python'"
+    },
+    "morphit_sqlite": {
+      "available": true,
+      "path": "Esperimenti/r00_u01_k0_lo/p3c/data/morphit_048.sqlite"
+    },
+    "tesseract": {
+      "available": false,
+      "note": "NOT_TESTED_no_scan_batch_in_prep2"
+    },
+    "ocrd": {
+      "available": false,
+      "note": "methodology_only_not_runtime"
+    }
+  },
+  "sample_misses_B2": [
+    {
+      "id": "g7-0481",
+      "mutation": "SPLIT_WORD",
+      "expected": "REPAIR_CANDIDATE",
+      "action": "KEEP",
+      "exact": false,
+      "cer": 0.0161
+    },
+    {
+      "id": "g7-0450",
+      "mutation": "DIGIT_SUBSTITUTION",
+      "expected": "REPAIR_CANDIDATE",
+      "action": "PROPOSE_REPAIR",
+      "exact": false,
+      "cer": 0.0169
+    },
+    {
+      "id": "g7-0437",
+      "mutation": "SPLIT_WORD",
+      "expected": "REPAIR_CANDIDATE",
+      "action": "KEEP",
+      "exact": false,
+      "cer": 0.0167
+    },
+    {
+      "id": "g7-0469",
+      "mutation": "SPLIT_WORD",
+      "expected": "REPAIR_CANDIDATE",
+      "action": "KEEP",
+      "exact": false,
+      "cer": 0.0217
+    },
+    {
+      "id": "g7-0497",
+      "mutation": "SPLIT_WORD",
+      "expected": "REPAIR_CANDIDATE",
+      "action": "KEEP",
+      "exact": false,
+      "cer": 0.0175
+    },
+    {
+      "id": "g7-0533",
+      "mutation": "SPLIT_WORD",
+      "expected": "REPAIR_CANDIDATE",
+      "action": "KEEP",
+      "exact": false,
+      "cer": 0.0156
+    },
+    {
+      "id": "g7-0441",
+      "mutation": "SPLIT_WORD",
+      "expected": "REPAIR_CANDIDATE",
+      "action": "KEEP",
+      "exact": false,
+      "cer": 0.0161
+    },
+    {
+      "id": "g7-0509",
+      "mutation": "SPLIT_WORD",
+      "expected": "REPAIR_CANDIDATE",
+      "action": "KEEP",
+      "exact": false,
+      "cer": 0.0149
+    },
+    {
+      "id": "g7-0530",
+      "mutation": "DIGIT_SUBSTITUTION",
+      "expected": "REPAIR_CANDIDATE",
+      "action": "PROPOSE_REPAIR",
+      "exact": false,
+      "cer": 0.0167
+    },
+    {
+      "id": "g7-0465",
+      "mutation": "SPLIT_WORD",
+      "expected": "REPAIR_CANDIDATE",
+      "action": "KEEP",
+      "exact": false,
+      "cer": 0.0127
+    },
+    {
+      "id": "g7-0505",
+      "mutation": "SPLIT_WORD",
+      "expected": "REPAIR_CANDIDATE",
+      "action": "KEEP",
+      "exact": false,
+      "cer": 0.0141
+    },
+    {
+      "id": "g7-0525",
+      "mutation": "SPLIT_WORD",
+      "expected": "REPAIR_CANDIDATE",
+      "action": "KEEP",
+      "exact": false,
+      "cer": 0.0145
+    }
+  ],
+  "pysbd_probe": [
+    {
+      "id": "g7-0511",
+      "ok": true,
+      "n_units": 1,
+      "units": [
+        "Talvolta una certezza … [testo interrotto]"
+      ]
+    },
+    {
+      "id": "g7-0516",
+      "ok": true,
+      "n_units": 2,
+      "units": [
+        "Il bisogno di riposo rivela una volontà insufficiente. ",
+        "[p. 112, nota del curatore]"
+      ]
+    },
+    {
+      "id": "g7-0435",
+      "ok": true,
+      "n_units": 1,
+      "units": [
+        "Le persone vicine … [testo interrotto]"
+      ]
+    },
+    {
+      "id": "g7-0478",
+      "ok": true,
+      "n_units": 1,
+      "units": [
+        "Una pe7sona anziana non ha più nulla da insegnare."
+      ]
+    },
+    {
+      "id": "g7-0479",
+      "ok": true,
+      "n_units": 1,
+      "units": [
+        "Ogni amicizia va … [testo interrotto]"
+      ]
+    },
+    {
+      "id": "g7-0468",
+      "ok": true,
+      "n_units": 2,
+      "units": [
+        "La misura di un gesto dipende anche da ciò che lascia intatto. ",
+        "[p. 64, nota del curatore]"
+      ]
+    },
+    {
+      "id": "g7-0455",
+      "ok": true,
+      "n_units": 1,
+      "units": [
+        "Custodire un ricordo … [testo interrotto]"
+      ]
+    },
+    {
+      "id": "g7-0539",
+      "ok": true,
+      "n_units": 1,
+      "units": [
+        "Che cosa cambia … [testo interrotto]"
+      ]
+    },
+    {
+      "id": "g7-0459",
+      "ok": true,
+      "n_units": 1,
+      "units": [
+        "Non sempre la … [testo interrotto]"
+      ]
+    },
+    {
+      "id": "g7-0540",
+      "ok": true,
+      "n_units": 2,
+      "units": [
+        "Una scelta passata non contiene tutta la nostra identità. ",
+        "[p. 136, nota del curatore]"
+      ]
+    },
+    {
+      "id": "g7-0528",
+      "ok": true,
+      "n_units": 2,
+      "units": [
+        "Un limite flessibile può resistere meglio di una certezza rigida. ",
+        "[p. 124, nota del curatore]"
+      ]
+    },
+    {
+      "id": "g7-0463",
+      "ok": true,
+      "n_units": 1,
+      "units": [
+        "L'ignoto può essere … [testo interrotto]"
+      ]
+    },
+    {
+      "id": "g7-0482",
+      "ok": true,
+      "n_units": 1,
+      "units": [
+        "Il se7sore misura la temperatura all'interno del contenitore."
+      ]
+    },
+    {
+      "id": "g7-0491",
+      "ok": true,
+      "n_units": 1,
+      "units": [
+        "La tua prossima … [testo interrotto]"
+      ]
+    },
+    {
+      "id": "g7-0481",
+      "ok": true,
+      "n_units": 1,
+      "units": [
+        "Le do nne non dovrebbero avere opinioni sulle decisioni comuni."
+      ]
+    }
+  ],
+  "morph_forms": 404710,
+  "wall_seconds": 0.3707,
+  "note": "Calibrazione train_cal only; nessun hold-out. B3 RapidFuzz e' PROPOSE_REPAIR non AUTO_SAFE."
+}

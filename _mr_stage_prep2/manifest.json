@@ -1,0 +1,129 @@
+{
+  "schema": "must_review_v2",
+  "mandate": "FASE7_PREP2_SANIFICAZIONE",
+  "zip_name": "MustReview_FASE7_PREP2_Sanify_20261212_225224_HANDOVER.zip",
+  "created": "20261212_225224",
+  "file_count_regular": 23,
+  "baseline": "working_tree_prep2_no_live_corpus_touch",
+  "status": "STOP_SUPERVISIONE_PREP2",
+  "replay": "python studio/spikes/sanify_prep2/run_spike_calib.py",
+  "files": [
+    {
+      "path": "00_LEGGIMI.md",
+      "sha256": "F3197F1A2A430DCFE1373CFB13253304BD602B881BAEB842C008DA284D8D0516",
+      "bytes": 695
+    },
+    {
+      "path": "01_HANDOVER_TEMP.md",
+      "sha256": "F7E8C2EE50D7A30CD94AAB45B73884B03716CBDCE1A0C43CEE3317F519CCDBD9",
+      "bytes": 1278
+    },
+    {
+      "path": "02_MAPPA_PROVE.md",
+      "sha256": "F0A93845C98B803135325FA5E1405FE583B409716135152CDC05002984FFD6EB",
+      "bytes": 736
+    },
+    {
+      "path": "03_AUTORE_COLLAUDO.md",
+      "sha256": "10CA908DFD785ABE4C2087CB539C450C99739611393DD68FB2BC83353B3931F6",
+      "bytes": 562
+    },
+    {
+      "path": "checks.json",
+      "sha256": "0D3A5DDA8B9726936B38B7235AD55E0A2251F4008DEDF0AF6F46F6F6ED991D50",
+      "bytes": 586
+    },
+    {
+      "path": "evergreen/CONTRATTO_SANIFICAZIONE_E_ALIAS_80_20.md",
+      "sha256": "EAECA49D51B60677EA515EC35755F9F2C9A1D0BA01CCEBCF2656CF789C54E719",
+      "bytes": 13414
+    },
+    {
+      "path": "evergreen/CONTRATTO_SANIFICAZIONE_E_ALIAS_80_20_INDEX.md",
+      "sha256": "F215846C281E426B72F681C933C39EBF7E0415507504BE205C296BAB14A85FF4",
+      "bytes": 352
+    },
+    {
+      "path": "evergreen/LMP/RESEARCH_LEDGER.md",
+      "sha256": "4FBF588C2458B96809059A0711135C4CB6420A37F371594DC8F0F60EACEE056B",
+      "bytes": 47855
+    },
+    {
+      "path": "evergreen/PILASTRO_ORIGINALE_E_ORIGINAL_READY_SPEC.md",
+      "sha256": "0687B1C9EDD57640DA30126B42911951A6BB4979CD730107BD90816EBCE5BFD2",
+      "bytes": 3272
+    },
+    {
+      "path": "evergreen/PROTOCOLLO_SUPERVISIONE_E_MUST_REVIEW.md",
+      "sha256": "0DF3C0FC3833113139946BBDE6CB7B1C23022BCA6ECF45E9AE128E3FEEDD4AFD",
+      "bytes": 13905
+    },
+    {
+      "path": "evergreen/RICALIBRAZIONE_RASTRELLO_REVISIONE_PREP2.md",
+      "sha256": "2AAE0329711FFFD4207B9C1AEFCC810173CB4EC87A410330DFE0319E868D0067",
+      "bytes": 2237
+    },
+    {
+      "path": "evidence/spike_calib_report.json",
+      "sha256": "6F18FFA058DBD657C0F3A790D1201C611D4084D3396CC3A14C354DDC9B268811",
+      "bytes": 8349
+    },
+    {
+      "path": "evidence/spike_calib_report.md",
+      "sha256": "F0CB0E6FC12F4A14F8A211AC6CB5FFE405E201E184E7F469305C0647BE3A14E1",
+      "bytes": 1399
+    },
+    {
+      "path": "evidence/tests/SPIKE_SANIFY_STDOUT.txt",
+      "sha256": "835B06FD9417290FDBABA45C7B2F455A024F5F1252D74A6F95450B61361F4E36",
+      "bytes": 1758
+    },
+    {
+      "path": "replay/SANIFY_CALIBRAZIONE.jsonl",
+      "sha256": "A42141264FAD7729E39C337B65406AC8943DEAB7E94776EC2906AECF0C7388CF",
+      "bytes": 39133
+    },
+    {
+      "path": "sources/Piani/05_Schede_Cascata_Libro/11_CHECKLIST_AVANZAMENTO.md",
+      "sha256": "FFBB053AD12E11A618CD8479DC5F3D18842D8145F19500A7086603074315E72D",
+      "bytes": 17425
+    },
+    {
+      "path": "sources/Piani/05_Schede_Cascata_Libro/prep2/MANDATO_FASE7_SANIFICAZIONE_PREP.md",
+      "sha256": "0A9D3C0949DC2AA86CB3E03CB63303201A65437666ACD9DA03ABFFD921EBED32",
+      "bytes": 7466
+    },
+    {
+      "path": "sources/Piani/05_Schede_Cascata_Libro/prep2/README_PREP2.md",
+      "sha256": "BD17B4851E63F07D62300F9E74DDE913F99B6FFCC353E227322844211F22E8F8",
+      "bytes": 265
+    },
+    {
+      "path": "sources/Piani/05_Schede_Cascata_Libro/prep2/SPIKE_SANIFY_EMPIRICO.md",
+      "sha256": "34AC731ED304A77E84359E8DE0FA1E7D302DAB286BC4E63DFAF715D430263B7F",
+      "bytes": 2698
+    },
+    {
+      "path": "sources/studio/services/corpus_ocr.py",
+      "sha256": "878D7BBD254360B656B78B892F6C7B37F11B1810825F3AA17686014479577BC7",
+      "bytes": 2729
+    },
+    {
+      "path": "sources/studio/spikes/sanify_prep2/run_spike_calib.py",
+      "sha256": "58FA9E211A54B4BCA973A48F2EEF3401959A89F5D7874FEB97E85C3924B19CB6",
+      "bytes": 8869
+    },
+    {
+      "path": "sources/studio/spikes/sanify_prep2/sanify_baselines.py",
+      "sha256": "70C241E40CADE57C669B1B5C3755D62F82FDFF4A34AF3DF4285F8ABDD88364FB",
+      "bytes": 7679
+    }
+  ],
+  "excluded": [
+    "vendor/",
+    "Morph-it sqlite",
+    "Libreria DB",
+    "hold-out"
+  ],
+  "licenses_note": "spike vendor isolato; non runtime Tracegen"
+}

@@ -1,0 +1,35 @@
+{
+  "sha256_ok": true,
+  "forms_n": 32,
+  "formulations_n": 390,
+  "unique_formulations": 390,
+  "open_nonempty_prefixes": 134,
+  "successor_sets_nonempty_open": 7,
+  "successor_sets_including_root": 8,
+  "singletons": [
+    "aiutare",
+    "cambiare"
+  ],
+  "mandatory": [
+    "aiutare",
+    "cambiare"
+  ],
+  "pages_200": {
+    "n": 200,
+    "unique": 200,
+    "words_per_page": 10,
+    "checks": 27000,
+    "PASS": true
+  },
+  "expected_match": {
+    "forms_32": true,
+    "formulations_390": true,
+    "open_134": true,
+    "succ_open_7": true,
+    "succ_all_8": true,
+    "mandatory_pair": true,
+    "pages_200_pass": true
+  },
+  "reconstructed_baseline_kept": true,
+  "EDITORIALLY_APPROVED": false
+}

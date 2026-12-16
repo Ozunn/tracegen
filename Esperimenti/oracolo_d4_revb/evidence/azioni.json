@@ -1,0 +1,54 @@
+[
+  {
+    "shot": "revb_numeri.png",
+    "bytes": 73308,
+    "picks": "Scelte:  A   —    —    —",
+    "verdict": "Numeri mescolati. Le parole stanno sulle pagine del testo, in ordine crescente.",
+    "thought": "",
+    "steps": "Passaggi: 0"
+  },
+  {
+    "click": "zona0-1",
+    "ok": true
+  },
+  {
+    "click": "zona1-1",
+    "ok": true
+  },
+  {
+    "click": "zona2-1",
+    "ok": true
+  },
+  {
+    "shot": "revb_scelte.png",
+    "bytes": 73339,
+    "picks": "Scelte:  A   1    1    1",
+    "verdict": "Numeri scelti. Non sommarli. Le parole arrivano quando leggi.",
+    "thought": "",
+    "steps": "Passaggi: 3"
+  },
+  {
+    "click": "revbSeek",
+    "ok": true
+  },
+  {
+    "shot": "revb_frase.png",
+    "bytes": 79199,
+    "picks": "Scelte:  A   1    1    1",
+    "verdict": "Lettera A. Non è un giudizio.",
+    "thought": "L’ascolto rende visibili bisogni inespressi.",
+    "steps": "Passaggi: 4"
+  },
+  {
+    "click": "lettera F",
+    "ok": true
+  },
+  {
+    "shot": "revb_vuota.png",
+    "bytes": 71440,
+    "picks": "Scelte:  F   —    —    —",
+    "verdict": "Questa famiglia non è scritta. Non ci sono numeri da cercare.",
+    "thought": "",
+    "steps": "Passaggi: 5"
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "shot": "05_LIBRERIA_SANIFICATA",
+    "note": "Libreria attiva (stato reale)",
+    "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\studio\\out\\screens_fase7_rev3\\05_LIBRERIA_SANIFICATA.png",
+    "bytes": 131378
+  },
+  {
+    "shot": "01_IMPORTAZIONE_FONTE",
+    "note": "status import con sorgente live",
+    "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\studio\\out\\screens_fase7_rev3\\01_IMPORTAZIONE_FONTE.png",
+    "bytes": 135393
+  },
+  {
+    "shot": "04_RICOSTRUZIONE_CONTESTO",
+    "note": "campo originale grezzo",
+    "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\studio\\out\\screens_fase7_rev3\\04_RICOSTRUZIONE_CONTESTO.png",
+    "bytes": 132799
+  },
+  {
+    "shot": "02_SANIFICAZIONE_PRIMA_DOPO",
+    "note": "dopo analizza SAMPLE",
+    "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\studio\\out\\screens_fase7_rev3\\02_SANIFICAZIONE_PRIMA_DOPO.png",
+    "bytes": 137040
+  },
+  {
+    "shot": "03_CORREZIONE_INCERTA",
+    "note": "NEEDS_CONTEXT reale",
+    "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\studio\\out\\screens_fase7_rev3\\03_CORREZIONE_INCERTA.png",
+    "bytes": 135733
+  },
+  {
+    "shot": "11_APPLICAZIONE_E_RIPRISTINO",
+    "note": "dopo apply staging",
+    "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\studio\\out\\screens_fase7_rev3\\11_APPLICAZIONE_E_RIPRISTINO.png",
+    "bytes": 136318
+  },
+  {
+    "shot": "07_REVISIONE_PANORAMICA",
+    "note": "misura intera libreria",
+    "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\studio\\out\\screens_fase7_rev3\\07_REVISIONE_PANORAMICA.png",
+    "bytes": 143487
+  },
+  {
+    "shot": "08_PROPOSTA_RECUPERO",
+    "note": "CORREGGI reale (RECUPERA assente in corpus)",
+    "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\studio\\out\\screens_fase7_rev3\\08_PROPOSTA_RECUPERO.png",
+    "bytes": 142743
+  },
+  {
+    "shot": "09_PROPOSTA_SOSPENSIONE",
+    "note": "VERIFICA_CONTESTO al posto di SOSPENDI assente",
+    "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\studio\\out\\screens_fase7_rev3\\09_PROPOSTA_SOSPENSIONE.png",
+    "bytes": 136695
+  },
+  {
+    "shot": "12_IMPORTAZIONE_PILASTRI",
+    "note": "dopo import P000 (status reale)",
+    "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\studio\\out\\screens_fase7_rev3\\12_IMPORTAZIONE_PILASTRI.png",
+    "bytes": 148993
+  },
+  {
+    "shot": "14_REPORT_PATRIMONIO",
+    "note": "report P000 in pannello",
+    "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\studio\\out\\screens_fase7_rev3\\14_REPORT_PATRIMONIO.png",
+    "bytes": 148068
+  },
+  {
+    "shot": "10_LOCK_PROTETTO",
+    "note": "dopo grant_lock",
+    "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\studio\\out\\screens_fase7_rev3\\10_LOCK_PROTETTO.png",
+    "bytes": 147363
+  },
+  {
+    "shot": "06_RASTRELLO",
+    "note": "tab Rastrello attiva",
+    "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\studio\\out\\screens_fase7_rev3\\06_RASTRELLO.png",
+    "bytes": 162240
+  },
+  {
+    "shot": "13_ALIAS_ORIGINAL_READY",
+    "note": "stazione Alias",
+    "path": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\studio\\out\\screens_fase7_rev3\\13_ALIAS_ORIGINAL_READY.png",
+    "bytes": 117660
+  }
+]

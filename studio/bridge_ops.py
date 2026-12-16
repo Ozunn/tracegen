@@ -100,10 +100,18 @@ def preview_rastrello(enabled_json: str = "") -> dict[str, Any]:
     return RST.preview_rastrello(ids)
 
 
-def list_phrases_cascade(query: str = "", show_hidden: bool = False) -> dict[str, Any]:
+def list_phrases_cascade(
+    query: str = "",
+    show_hidden: bool = False,
+    visibility: str | None = None,
+) -> dict[str, Any]:
     from studio.services import rastrello_cascade as RC
 
-    return RC.list_phrases_view(query, show_hidden=bool(show_hidden))
+    return RC.list_phrases_view(
+        query,
+        show_hidden=bool(show_hidden),
+        visibility=visibility,
+    )
 
 
 def list_pairs_cascade(query: str = "", show_hidden: bool = False) -> dict[str, Any]:
@@ -113,15 +121,75 @@ def list_pairs_cascade(query: str = "", show_hidden: bool = False) -> dict[str, 
 
 
 def grant_phrase_passport(phrase_id: str) -> dict[str, Any]:
-    from studio.services import rastrello_cascade as RC
+    from studio.services import library_lock as LL
 
-    return RC.grant_passport(phrase_id)
+    return LL.grant_library_lock(phrase_id)
 
 
 def revoke_phrase_passport(phrase_id: str) -> dict[str, Any]:
-    from studio.services import rastrello_cascade as RC
+    from studio.services import library_lock as LL
 
-    return RC.revoke_passport(phrase_id)
+    return LL.revoke_library_lock(phrase_id)
+
+
+def toggle_library_lock(phrase_id: str) -> dict[str, Any]:
+    from studio.services import library_lock as LL
+
+    return LL.toggle_library_lock(phrase_id)
+
+
+def scan_library_residuals() -> dict[str, Any]:
+    from studio.services import library_qa_scan as LQA
+
+    return LQA.scan_library_residuals(persist=True)
+
+
+def library_qa_last() -> dict[str, Any]:
+    from studio.services import library_qa_scan as LQA
+
+    return LQA.last_scan_summary()
+
+
+def scan_library_anomalies() -> dict[str, Any]:
+    from studio.services import library_anomaly_scan as LAS
+
+    return LAS.scan_library_anomalies(persist=True)
+
+
+def library_anomalies_last() -> dict[str, Any]:
+    from studio.services import library_anomaly_scan as LAS
+
+    return LAS.last_anomalies()
+
+
+def phrase_blacklist_list() -> dict[str, Any]:
+    from studio.services import phrase_blacklist as PBL
+
+    return PBL.list_entries()
+
+
+def phrase_blacklist_scan() -> dict[str, Any]:
+    from studio.services import phrase_blacklist as PBL
+
+    return PBL.scan_candidates()
+
+
+def phrase_blacklist_purge(hard_remove: bool = True) -> dict[str, Any]:
+    from studio.services import phrase_blacklist as PBL
+
+    return PBL.purge_nonsense(hard_remove=bool(hard_remove))
+
+
+def phrase_blacklist_add(phrase_id: str, text: str = "") -> dict[str, Any]:
+    from studio.services import phrase_blacklist as PBL
+
+    return PBL.add_phrase(phrase_id, text=text or "", reasons=["manual"])
+
+
+def phrase_blacklist_remove(phrase_id: str) -> dict[str, Any]:
+    from studio.services import phrase_blacklist as PBL
+
+    return PBL.remove_entry(phrase_id)
 
 
 def cascade_counters() -> dict[str, Any]:
@@ -243,6 +311,12 @@ def import_catalog_source(source_id: str) -> dict[str, Any]:
     return SC.import_source(source_id)
 
 
+def remove_catalog_source_from_library(source_id: str) -> dict[str, Any]:
+    from studio.services import source_catalog as SC
+
+    return SC.remove_source_from_library(source_id)
+
+
 def import_all_validated() -> dict[str, Any]:
     from studio.services import source_catalog as SC
 
@@ -315,6 +389,15 @@ def restore_exclusion(exclusion_id: str) -> dict[str, Any]:
     return EX.restore_exclusion(exclusion_id, persist=True)
 
 
+
+
+from studio.bridge_book_ops import (
+    current_mix_payload,
+    last_quality_report,
+    validate_choice_payload,
+)
+
+
 def pipeline_op(kind: str, payload_json: str = "{}") -> dict[str, Any]:
     """Dispatch operazioni 036 (screening/esclusioni) senza gonfiare bridge.py."""
     try:
@@ -342,41 +425,5 @@ def pipeline_op(kind: str, payload_json: str = "{}") -> dict[str, Any]:
         )
     if k == "restore_exclusion":
         return restore_exclusion(str(payload.get("id") or ""))
-    if k in {"preview_mix", "commit_mix"}:
-        from studio.services import mix_service as MX
-
-        keys = (
-            "n_pages",
-            "density",
-            "words_per_page",
-            "max_occ",
-            "verb_bias",
-            "adv_bias",
-            "adj_bias",
-            "noun_bias",
-            "family_balance",
-        )
-        kw = {x: int(payload[x]) for x in keys if x in payload and payload[x] is not None}
-        if "kdp_preset" in payload and payload.get("kdp_preset"):
-            kw["kdp_preset"] = str(payload["kdp_preset"])
-        return MX.update_mix(persist=(k == "commit_mix"), **kw)
-    if k == "classify_sample":
-        from studio.services import editorial_classify as EC
-
-        return EC.classify_inventory_sample(
-            limit=int(payload.get("limit") or 5000),
-            offset=int(payload.get("offset") or 0),
-        )
-    if k == "guardian_check":
-        from studio.services import guardian as GU
-
-        return GU.check_project_consistency()
-    if k == "guardian_book":
-        from studio.services import guardian as GU
-
-        return GU.check_snapshot_book(payload.get("snapshot_id"))
-    if k == "trace_form":
-        from studio.services import provenance as PV
-
-        return PV.trace_form(str(payload.get("form") or ""), snapshot_id=payload.get("snapshot_id"))
-    return {"ok": False, "reason": "op_unknown", "got": k}
+    from studio import bridge_fase7 as F7
+    return F7.run(k, payload)

@@ -1,0 +1,10 @@
+PASS
+righe: 928
+autori: {"Rabindranath Tagore": 285, "Leonardo da Vinci": 129, "Francesco Guicciardini": 403, "Giacomo Leopardi": 111}
+vuoti: 0
+diritti_non_admissible: 0
+campi_mancanti: 0
+duplicati_testo: 0
+duplicati_id: 0
+marker: 0
+jsonl_sha: d951783be0b57773ad1b3df6581121a7cfdb59ec4b3c078dda1bbf30c671dcb8

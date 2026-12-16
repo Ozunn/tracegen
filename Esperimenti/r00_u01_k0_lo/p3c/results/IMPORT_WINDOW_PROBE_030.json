@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "sha256_ok": true,
+  "zip": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\pilot\\Tracegen_prova_finestre_030.zip",
+  "work_dir": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\pilot\\window_probe_030\\extracted",
+  "runs": {
+    "build_windows.py": {
+      "code": 0,
+      "stdout_tail": "n\": 3,\n    \"frequency_max\": 25,\n    \"words_on_every_page\": 0,\n    \"starts_per_page_min\": 2,\n    \"nearest_distance_counts\": {\n      \"0\": 9838,\n      \"1\": 18597,\n      \"2\": 9078,\n      \"3\": 187\n    },\n    \"max_nearest_distance\": 3,\n    \"first_closure_targets\": 76\n  },\n  \"balanced\": {\n    \"window\": 5,\n    \"n_pages\": 100,\n    \"density\": 60,\n    \"distinct_pages\": 100,\n    \"forms\": 281,\n    \"catalogue\": 76,\n    \"open_prefixes_including_root\": 377,\n    \"start_forms\": 32,\n    \"window_checks\": 36192,\n    \"frequency_min\": 21,\n    \"frequency_max\": 22,\n    \"words_on_every_page\": 0,\n    \"starts_per_page_min\": 4,\n    \"nearest_distance_counts\": {\n      \"0\": 8871,\n      \"1\": 16116,\n      \"2\": 12376,\n      \"3\": 226,\n      \"4\": 111\n    },\n    \"max_nearest_distance\": 4,\n    \"first_closure_targets\": 76\n  }\n}\n",
+      "stderr_tail": ""
+    },
+    "verify_windows.py": {
+      "code": 0,
+      "stdout_tail": "es_including_root\": 377,\n  \"start_forms\": 32,\n  \"window_checks\": 36569,\n  \"frequency_min\": 3,\n  \"frequency_max\": 25,\n  \"words_on_every_page\": 0,\n  \"starts_per_page_min\": 2,\n  \"nearest_distance_counts\": {\n    \"0\": 9838,\n    \"1\": 18597,\n    \"2\": 9078,\n    \"3\": 187\n  },\n  \"max_nearest_distance\": 3,\n  \"first_closure_targets\": 76\n}\n{\n  \"window\": 5,\n  \"n_pages\": 100,\n  \"density\": 60,\n  \"distinct_pages\": 100,\n  \"forms\": 281,\n  \"catalogue\": 76,\n  \"open_prefixes_including_root\": 377,\n  \"start_forms\": 32,\n  \"window_checks\": 36192,\n  \"frequency_min\": 21,\n  \"frequency_max\": 22,\n  \"words_on_every_page\": 0,\n  \"starts_per_page_min\": 4,\n  \"nearest_distance_counts\": {\n    \"0\": 8871,\n    \"1\": 16116,\n    \"2\": 12376,\n    \"3\": 226,\n    \"4\": 111\n  },\n  \"max_nearest_distance\": 4,\n  \"first_closure_targets\": 76\n}\n",
+      "stderr_tail": ""
+    },
+    "solve_core.py": {
+      "code": 1,
+      "stdout_tail": "",
+      "stderr_tail": "Traceback (most recent call last):\n  File \"D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\p3c\\pilot\\window_probe_030\\extracted\\solve_core.py\", line 3, in <module>\n    from scipy.optimize import milp, Bounds, LinearConstraint\nModuleNotFoundError: No module named 'scipy'\n"
+    }
+  },
+  "files": [
+    "CATALOG.json",
+    "CORE.json",
+    "MANIFEST_SHA256.txt",
+    "PAGES.json",
+    "PAGES_BALANCED.json",
+    "README.md",
+    "REPORT.json",
+    "VERIFICATION.json",
+    "build_windows.py",
+    "solve_core.py",
+    "verify_windows.py"
+  ],
+  "EDITORIALLY_APPROVED": false,
+  "P3C_STRICT": false
+}

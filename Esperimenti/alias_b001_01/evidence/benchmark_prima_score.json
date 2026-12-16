@@ -1,0 +1,34 @@
+{
+  "n": 28,
+  "answered": 28,
+  "correct_decisions": 25,
+  "false_accept": 0,
+  "false_reject": 3,
+  "unknown": 0,
+  "root_mismatch": 1,
+  "root_missing": 0,
+  "policy_false_accept": 0,
+  "policy_review_bypassed": 0,
+  "missing": [],
+  "errors": [
+    [
+      "C01",
+      "false_reject"
+    ],
+    [
+      "C02",
+      "root_mismatch"
+    ],
+    [
+      "C03",
+      "false_reject"
+    ],
+    [
+      "C22",
+      "false_reject"
+    ]
+  ],
+  "coverage": 1.0,
+  "accuracy_answered": 0.8928571428571429,
+  "gate_regression_only": false
+}

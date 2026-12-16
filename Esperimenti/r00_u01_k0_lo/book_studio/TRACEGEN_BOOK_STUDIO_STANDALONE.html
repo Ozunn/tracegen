@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>TRACEGEN — BOOK STUDIO (standalone)</title>
+<style>
+:root {
+  --bg: #e7e1d2;
+  --ink: #1b1914;
+  --panel: rgba(255, 255, 255, 0.62);
+  --line: #b9c3ba;
+  --paper: #fbfaf6;
+  --spine: #c9b8a0;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: "Palatino Linotype", Palatino, "Book Antiqua", serif;
+  background: linear-gradient(155deg, #d5e0d9, #f1ebe2 55%, #e4dccf);
+  min-height: 100vh;
+}
+.topbar {
+  padding: 0.55rem 1rem;
+  border-bottom: 1px solid var(--line);
+  background: rgba(255,255,255,0.35);
+  display: flex;
+  gap: 1rem;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+.topbar h1 { margin: 0; font-size: 1.15rem; letter-spacing: 0.04em; }
+.topbar .sub { color: #5a635c; font-size: 0.9rem; }
+.layout {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1.5fr) 320px;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  min-height: calc(100vh - 3rem);
+}
+@media (max-width: 1100px) {
+  .layout { grid-template-columns: 1fr; }
+}
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 0.75rem;
+  overflow: auto;
+}
+.panel h2 { margin: 0 0 0.5rem; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.06em; }
+label { display: block; font-size: 0.85rem; margin-top: 0.45rem; }
+select, button, input[type="number"] {
+  width: 100%;
+  margin-top: 0.2rem;
+  padding: 0.35rem 0.45rem;
+  font: inherit;
+}
+button.row { width: auto; margin: 0.2rem 0.2rem 0 0; }
+.book-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 70vh;
+}
+.spread {
+  display: flex;
+  width: min(720px, 96%);
+  aspect-ratio: 1.45 / 1;
+  box-shadow: 0 18px 40px rgba(40, 35, 25, 0.18);
+  border: 1px solid #cfc4b4;
+  background: #ddd2c3;
+  position: relative;
+}
+.page {
+  flex: 1;
+  background: var(--paper);
+  padding: 8% 7%;
+  position: relative;
+  overflow: hidden;
+}
+.page.left { border-right: 1px solid var(--spine); box-shadow: inset -10px 0 18px rgba(80,60,40,0.05); }
+.page.right { box-shadow: inset 10px 0 18px rgba(80,60,40,0.05); }
+.sym-mini {
+  font-size: 0.75rem;
+  letter-spacing: 0.35em;
+  color: #6a6358;
+  margin-bottom: 0.35rem;
+  text-align: center;
+}
+.sym-main {
+  font-size: 2.4rem;
+  text-align: center;
+  margin: 0.4rem 0 1rem;
+  line-height: 1;
+}
+.page .pnum {
+  position: absolute;
+  bottom: 4%;
+  font-size: 0.75rem;
+  color: #7a746a;
+}
+.page.left .pnum { left: 8%; }
+.page.right .pnum { right: 8%; }
+.block {
+  text-align: justify;
+  hyphens: auto;
+  font-size: clamp(0.95rem, 1.55vw, 1.2rem);
+  line-height: 1.7;
+  color: #1a1814;
+  margin: 0;
+}
+.block .w {
+  cursor: pointer;
+  border-bottom: 1px solid transparent;
+  padding: 0;
+  margin: 0;
+  background: none;
+  border-left: 0;
+  border-right: 0;
+  border-top: 0;
+  font: inherit;
+  color: inherit;
+}
+.block .w:hover { border-bottom-color: #8a8072; }
+.block .w:disabled { opacity: 0.28; cursor: not-allowed; border-bottom-color: transparent; }
+.block .w.used { opacity: 0.35; text-decoration: line-through; }
+.navrow { margin-top: 0.7rem; display: flex; flex-wrap: wrap; gap: 0.35rem; justify-content: center; }
+.trace {
+  font-size: 1.15rem;
+  min-height: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+.lab {
+  font-family: Consolas, monospace;
+  font-size: 0.75rem;
+  background: #1c211d;
+  color: #e8eee8;
+  padding: 0.55rem;
+  white-space: pre-wrap;
+  max-height: 42vh;
+  overflow: auto;
+}
+.badge {
+  display: inline-block;
+  border: 1px solid #98a79b;
+  padding: 0.1rem 0.4rem;
+  margin-right: 0.25rem;
+  font-size: 0.78rem;
+}
+.warn {
+  font-size: 0.8rem;
+  color: #6a3b2a;
+  margin-top: 0.5rem;
+}
+.hidden { display: none !important; }
+
+</style>
+</head>
+<body>
+  <div class="topbar">
+    <h1>TRACEGEN — BOOK STUDIO</h1>
+    <div class="sub">Versione HTML autonoma · bundle inline · offline</div>
+  </div>
+  <div class="layout">
+    <aside class="panel" id="left">
+      <h2>Controlli</h2>
+      <label>Libro / configurazione
+        <select id="cfg"></select>
+      </label>
+      <label>Modalita
+        <select id="mode"><option value="reader">Lettore</option><option value="lab">Laboratorio</option></select>
+      </label>
+      <label>Direzione (P1)
+        <select id="dir"><option value="1">avanti</option><option value="-1">indietro</option></select>
+      </label>
+      <p><strong>Profilo:</strong> <span id="profileInfo">—</span></p>
+      <p class="warn" id="genInfo">—</p>
+      <button type="button" id="reset">Nuova traccia / Reset</button>
+      <button type="button" id="export">Esporta traccia</button>
+      <button type="button" id="playPath">Apri percorso catalogo (Lab)</button>
+      <p class="warn">Standalone: una sola configurazione inline. Per tutte: Avvia_Tracegen_Book_Studio.cmd</p>
+    </aside>
+    <main class="panel book-stage">
+      <div id="bookScale" class="spread" aria-label="Libro a doppia pagina">
+        <div class="page left" id="pageL"></div>
+        <div class="page right" id="pageR"></div>
+      </div>
+      <div class="navrow">
+        <button class="row" type="button" id="prev">Precedente</button>
+        <button class="row" type="button" id="next">Successiva</button>
+        <button class="row" type="button" id="rand">Apertura casuale</button>
+        <input id="gotoNum" type="number" min="1" style="width:4.5rem" placeholder="pag"/>
+        <button class="row" type="button" id="goto">Vai</button>
+        <button class="row" type="button" id="zoomOut">Zoom -</button>
+        <button class="row" type="button" id="zoomIn">Zoom +</button>
+      </div>
+      <div id="spreadLabel" class="sub"></div>
+    </main>
+    <aside class="panel" id="right">
+      <h2>Traccia</h2>
+      <div class="trace" id="trace">(vuota)</div>
+      <div id="flags"></div>
+      <div class="lab hidden" id="lab"></div>
+    </aside>
+  </div>
+<script>
+window.TRACEGEN_INDEX = {"version": "standalone_022", "configs": [{"id": "CURRENT", "title": "Micro-oracolo simbolico S00 (CANDIDATE)", "profile": "SYMBOLIC_PATH", "tags": ["symbolic", "s00", "candidate"], "bundle": "inline", "n_pages": 12, "n_occ": 24}]};
+window.TRACEGEN_BUNDLE = {"id": "CURRENT", "title": "Micro-oracolo simbolico S00 (CANDIDATE)", "profile": "SYMBOLIC_PATH", "family_id": "S0_SUPERVISOR_V2S_ADJFP", "family_status": "CANDIDATE", "schema": "V.ind.pres.2s + ADV + ADJ.fp + NOUN.fp", "tags": ["symbolic", "s00", "candidate"], "engine": {"engine_id": "symbolic_path", "builder": "symbolic/build_book.py", "language_version": "S00_V2S_ADJFP"}, "seed": 32001, "pages": [{"page_id": "p_square_cerchidesideri", "symbol": "square", "symbol_label": "quadrato", "sequence_miniature": ["square", "triangle", "rhombus", "circle"], "occurrences": [{"occ_id": "p_square_cerchidesideri_o0", "form": "desideri", "page_id": "p_square_cerchidesideri", "symbol": "square", "family_id": "S0_SUPERVISOR_V2S_ADJFP"}, {"occ_id": "p_square_cerchidesideri_o1", "form": "cerchi", "page_id": "p_square_cerchidesideri", "symbol": "square", "family_id": "S0_SUPERVISOR_V2S_ADJFP"}], "multiset": ["desideri", "cerchi"], "form_set": ["cerchi", "desideri"], "page_index": 0, "page_number": 1}, {"page_id": "p_rhombus_migliorinuove", "symbol": "rhombus", "symbol_label": "rombo", "sequence_miniature": ["square", "triangle", "rhombus", "circle"], "occurrences": [{"occ_id": "p_rhombus_migliorinuove_o0", "form": "migliori", "page_id": "p_rhombus_migliorinuove", "symbol": "rhombus", "family_id": "S0_SUPERVISOR_V2S_ADJFP"}, {"occ_id": "p_rhombus_migliorinuove_o1", "form": "nuove", "page_id": "p_rhombus_migliorinuove", "symbol": "rhombus", "family_id": "S0_SUPERVISOR_V2S_ADJFP"}], "multiset": ["migliori", "nuove"], "form_set": ["migliori", "nuove"], "page_index": 1, "page_number": 2}, {"page_id": "p_rhombus_diversenuove", "symbol": "rhombus", "symbol_label": "rombo", "sequence_miniature": ["square", "triangle", "rhombus", "circle"], "occurrences": [{"occ_id": "p_rhombus_diversenuove_o0", "form": "diverse", "page_id": "p_rhombus_diversenuove", "symbol": "rhombus", "family_id": "S0_SUPERVISOR_V2S_ADJFP"}, {"occ_id": "p_rhombus_diversenuove_o1", "form": "nuove", "page_id": "p_rhombus_diversenuove", "symbol": "rhombus", "family_id": "S0_SUPERVISOR_V2S_ADJFP"}], "multiset": ["diverse", "nuove"], "form_set": ["diverse", "nuove"], "page_index": 2, "page_number": 3}, {"page_id": "p_circle_possibilitàprospettive", "symbol": "circle", "symbol_label": "cerchio", "sequence_miniature": ["square", "triangle", "rhombus", "circle"], "occurrences": [{"occ_id": "p_circle_possibilitàprospettive_o0", "form": "possibilità", "page_id": "p_circle_possibilitàprospettive", "symbol": "circle", "family_id": "S0_SUPERVISOR_V2S_ADJFP"}, {"occ_id": "p_circle_possibilitàprospettive_o1", "form": "prospettive", "page_id": "p_circle_possibilitàprospettive", "symbol": "circle", "family_id": "S0_SUPERVISOR_V2S_ADJFP"}], "multiset": ["possibilità", "prospettive"], "form_set": ["possibilità", "prospettive"], "page_index": 3, "page_number": 4}, {"page_id": "p_square_desiderimeriti", "symbol": "square", "symbol_label": "quadrato", "sequence_miniature": ["square", "triangle", "rhombus", "circle"], "occurrences": [{"occ_id": "p_square_desiderimeriti_o0", "form": "meriti", "page_id": "p_square_desiderimeriti", "symbol": "square", "family_id": "S0_SUPERVISOR_V2S_ADJFP"}, {"occ_id": "p_square_desiderimeriti_o1", "form": "desideri", "page_id": "p_square_desiderimeriti", "symbol": "square", "family_id": "S0_SUPERVISOR_V2S_ADJFP"}], "multiset": ["meriti", "desideri"], "form_set": ["desideri", "meriti"], "page_index": 4, "page_number": 5}, {"page_id": "p_circle_occasionipossibilità", "symbol": "circle", "symbol_label": "cerchio", "sequence_miniature": ["square", "triangle", "rhombus", "circle"], "occurrences": [{"occ_id": "p_circle_occasionipossibilità_o0", "form": "possibilità", "page_id": "p_circle_occasionipossibilità", "symbol": "circle", "family_id": "S0_SUPERVISOR_V2S_ADJFP"}, {"occ_id": "p_circle_occasionipossibilità_o1", "form": "occasioni", "page_id": "p_circle_occasionipossibilità", "symbol": "circle", "family_id": "S0_SUPERVISOR_V2S_ADJFP"}], "multiset": ["possibilità", "occasioni"], "form_set": ["occasioni", "possibilità"], "page_index": 5, "page_number": 6}, {"page_id": "p_triangle_ancorasempre", "symbol": "triangle", "symbol_label": "triangolo", "sequence_miniature": ["square", "triangle", "rhombus", "circle"], "occurrences": [{"occ_id": "p_triangle_ancorasempre_o0", "form": "sempre", "page_id": "p_triangle_ancorasempre", "symbol": "triangle", "family_id": "S0_SUPERVISOR_V2S_ADJFP"}, {"occ_id": "p_triangle_ancorasempre_o1", "form": "ancora", "page_id": "p_triangle_ancorasempre", "symbol": "triangle", "family_id": "S0_SUPERVISOR_V2S_ADJFP"}], "multiset": ["sempre", "ancora"], "form_set": ["ancora", "sempre"], "page_index": 6, "page_number": 7}, {"page_id": "p_square_cerchimeriti", "symbol": "square", "symbol_label": "quadrato", "sequence_miniature": ["square", "triangle", "rhombus", "circle"], "occurrences": [{"occ_id": "p_square_cerchimeriti_o0", "form": "cerchi", "page_id": "p_square_cerchimeriti", "symbol": "square", "family_id": "S0_SUPERVISOR_V2S_ADJFP"}, {"occ_id": "p_square_cerchimeriti_o1", "form": "meriti", "page_id": "p_square_cerchimeriti", "symbol": "square", "family_id": "S0_SUPERVISOR_V2S_ADJFP"}], "multiset": ["cerchi", "meriti"], "form_set": ["cerchi", "meriti"], "page_index": 7, "page_number": 8}, {"page_id": "p_rhombus_diversemigliori", "symbol": "rhombus", "symbol_label": "rombo", "sequence_miniature": ["square", "triangle", "rhombus", "circle"], "occurrences": [{"occ_id": "p_rhombus_diversemigliori_o0", "form": "diverse", "page_id": "p_rhombus_diversemigliori", "symbol": "rhombus", "family_id": "S0_SUPERVISOR_V2S_ADJFP"}, {"occ_id": "p_rhombus_diversemigliori_o1", "form": "migliori", "page_id": "p_rhombus_diversemigliori", "symbol": "rhombus", "family_id": "S0_SUPERVISOR_V2S_ADJFP"}], "multiset": ["diverse", "migliori"], "form_set": ["diverse", "migliori"], "page_index": 8, "page_number": 9}, {"page_id": "p_circle_occasioniprospettive", "symbol": "circle", "symbol_label": "cerchio", "sequence_miniature": ["square", "triangle", "rhombus", "circle"], "occurrences": [{"occ_id": "p_circle_occasioniprospettive_o0", "form": "occasioni", "page_id": "p_circle_occasioniprospettive", "symbol": "circle", "family_id": "S0_SUPERVISOR_V2S_ADJFP"}, {"occ_id": "p_circle_occasioniprospettive_o1", "form": "prospettive", "page_id": "p_circle_occasioniprospettive", "symbol": "circle", "family_id": "S0_SUPERVISOR_V2S_ADJFP"}], "multiset": ["occasioni", "prospettive"], "form_set": ["occasioni", "prospettive"], "page_index": 9, "page_number": 10}, {"page_id": "p_triangle_ancoradavvero", "symbol": "triangle", "symbol_label": "triangolo", "sequence_miniature": ["square", "triangle", "rhombus", "circle"], "occurrences": [{"occ_id": "p_triangle_ancoradavvero_o0", "form": "davvero", "page_id": "p_triangle_ancoradavvero", "symbol": "triangle", "family_id": "S0_SUPERVISOR_V2S_ADJFP"}, {"occ_id": "p_triangle_ancoradavvero_o1", "form": "ancora", "page_id": "p_triangle_ancoradavvero", "symbol": "triangle", "family_id": "S0_SUPERVISOR_V2S_ADJFP"}], "multiset": ["davvero", "ancora"], "form_set": ["ancora", "davvero"], "page_index": 10, "page_number": 11}, {"page_id": "p_triangle_davverosempre", "symbol": "triangle", "symbol_label": "triangolo", "sequence_miniature": ["square", "triangle", "rhombus", "circle"], "occurrences": [{"occ_id": "p_triangle_davverosempre_o0", "form": "davvero", "page_id": "p_triangle_davverosempre", "symbol": "triangle", "family_id": "S0_SUPERVISOR_V2S_ADJFP"}, {"occ_id": "p_triangle_davverosempre_o1", "form": "sempre", "page_id": "p_triangle_davverosempre", "symbol": "triangle", "family_id": "S0_SUPERVISOR_V2S_ADJFP"}], "multiset": ["davvero", "sempre"], "form_set": ["davvero", "sempre"], "page_index": 11, "page_number": 12}], "closed_surfaces": ["meriti davvero nuove occasioni", "meriti davvero nuove possibilità", "meriti davvero nuove prospettive", "meriti davvero diverse occasioni", "meriti davvero diverse possibilità", "meriti davvero diverse prospettive", "meriti davvero migliori occasioni", "meriti davvero migliori possibilità", "meriti davvero migliori prospettive", "meriti ancora nuove occasioni", "meriti ancora nuove possibilità", "meriti ancora nuove prospettive", "meriti ancora diverse occasioni", "meriti ancora diverse possibilità", "meriti ancora diverse prospettive", "meriti ancora migliori occasioni", "meriti ancora migliori possibilità", "meriti ancora migliori prospettive", "meriti sempre nuove occasioni", "meriti sempre nuove possibilità", "meriti sempre nuove prospettive", "meriti sempre diverse occasioni", "meriti sempre diverse possibilità", "meriti sempre diverse prospettive", "meriti sempre migliori occasioni", "meriti sempre migliori possibilità", "meriti sempre migliori prospettive", "desideri davvero nuove occasioni", "desideri davvero nuove possibilità", "desideri davvero nuove prospettive", "desideri davvero diverse occasioni", "desideri davvero diverse possibilità", "desideri davvero diverse prospettive", "desideri davvero migliori occasioni", "desideri davvero migliori possibilità", "desideri davvero migliori prospettive", "desideri ancora nuove occasioni", "desideri ancora nuove possibilità", "desideri ancora nuove prospettive", "desideri ancora diverse occasioni", "desideri ancora diverse possibilità", "desideri ancora diverse prospettive", "desideri ancora migliori occasioni", "desideri ancora migliori possibilità", "desideri ancora migliori prospettive", "desideri sempre nuove occasioni", "desideri sempre nuove possibilità", "desideri sempre nuove prospettive", "desideri sempre diverse occasioni", "desideri sempre diverse possibilità", "desideri sempre diverse prospettive", "desideri sempre migliori occasioni", "desideri sempre migliori possibilità", "desideri sempre migliori prospettive", "cerchi davvero nuove occasioni", "cerchi davvero nuove possibilità", "cerchi davvero nuove prospettive", "cerchi davvero diverse occasioni", "cerchi davvero diverse possibilità", "cerchi davvero diverse prospettive", "cerchi davvero migliori occasioni", "cerchi davvero migliori possibilità", "cerchi davvero migliori prospettive", "cerchi ancora nuove occasioni", "cerchi ancora nuove possibilità", "cerchi ancora nuove prospettive", "cerchi ancora diverse occasioni", "cerchi ancora diverse possibilità", "cerchi ancora diverse prospettive", "cerchi ancora migliori occasioni", "cerchi ancora migliori possibilità", "cerchi ancora migliori prospettive", "cerchi sempre nuove occasioni", "cerchi sempre nuove possibilità", "cerchi sempre nuove prospettive", "cerchi sempre diverse occasioni", "cerchi sempre diverse possibilità", "cerchi sempre diverse prospettive", "cerchi sempre migliori occasioni", "cerchi sempre migliori possibilità", "cerchi sempre migliori prospettive"], "closed_surfaces_n": 81, "thoughts": [{"surface": "meriti davvero nuove occasioni", "status": "GENERATED_PRODUCT"}, {"surface": "meriti davvero nuove possibilità", "status": "GENERATED_PRODUCT"}, {"surface": "meriti davvero nuove prospettive", "status": "GENERATED_PRODUCT"}, {"surface": "meriti davvero diverse occasioni", "status": "GENERATED_PRODUCT"}, {"surface": "meriti davvero diverse possibilità", "status": "GENERATED_PRODUCT"}, {"surface": "meriti davvero diverse prospettive", "status": "GENERATED_PRODUCT"}, {"surface": "meriti davvero migliori occasioni", "status": "GENERATED_PRODUCT"}, {"surface": "meriti davvero migliori possibilità", "status": "GENERATED_PRODUCT"}, {"surface": "meriti davvero migliori prospettive", "status": "GENERATED_PRODUCT"}, {"surface": "meriti ancora nuove occasioni", "status": "GENERATED_PRODUCT"}, {"surface": "meriti ancora nuove possibilità", "status": "GENERATED_PRODUCT"}, {"surface": "meriti ancora nuove prospettive", "status": "GENERATED_PRODUCT"}, {"surface": "meriti ancora diverse occasioni", "status": "GENERATED_PRODUCT"}, {"surface": "meriti ancora diverse possibilità", "status": "GENERATED_PRODUCT"}, {"surface": "meriti ancora diverse prospettive", "status": "GENERATED_PRODUCT"}, {"surface": "meriti ancora migliori occasioni", "status": "GENERATED_PRODUCT"}, {"surface": "meriti ancora migliori possibilità", "status": "GENERATED_PRODUCT"}, {"surface": "meriti ancora migliori prospettive", "status": "GENERATED_PRODUCT"}, {"surface": "meriti sempre nuove occasioni", "status": "GENERATED_PRODUCT"}, {"surface": "meriti sempre nuove possibilità", "status": "GENERATED_PRODUCT"}, {"surface": "meriti sempre nuove prospettive", "status": "GENERATED_PRODUCT"}, {"surface": "meriti sempre diverse occasioni", "status": "GENERATED_PRODUCT"}, {"surface": "meriti sempre diverse possibilità", "status": "GENERATED_PRODUCT"}, {"surface": "meriti sempre diverse prospettive", "status": "GENERATED_PRODUCT"}, {"surface": "meriti sempre migliori occasioni", "status": "GENERATED_PRODUCT"}, {"surface": "meriti sempre migliori possibilità", "status": "GENERATED_PRODUCT"}, {"surface": "meriti sempre migliori prospettive", "status": "GENERATED_PRODUCT"}, {"surface": "desideri davvero nuove occasioni", "status": "GENERATED_PRODUCT"}, {"surface": "desideri davvero nuove possibilità", "status": "GENERATED_PRODUCT"}, {"surface": "desideri davvero nuove prospettive", "status": "GENERATED_PRODUCT"}, {"surface": "desideri davvero diverse occasioni", "status": "GENERATED_PRODUCT"}, {"surface": "desideri davvero diverse possibilità", "status": "GENERATED_PRODUCT"}, {"surface": "desideri davvero diverse prospettive", "status": "GENERATED_PRODUCT"}, {"surface": "desideri davvero migliori occasioni", "status": "GENERATED_PRODUCT"}, {"surface": "desideri davvero migliori possibilità", "status": "GENERATED_PRODUCT"}, {"surface": "desideri davvero migliori prospettive", "status": "GENERATED_PRODUCT"}, {"surface": "desideri ancora nuove occasioni", "status": "GENERATED_PRODUCT"}, {"surface": "desideri ancora nuove possibilità", "status": "GENERATED_PRODUCT"}, {"surface": "desideri ancora nuove prospettive", "status": "GENERATED_PRODUCT"}, {"surface": "desideri ancora diverse occasioni", "status": "GENERATED_PRODUCT"}, {"surface": "desideri ancora diverse possibilità", "status": "GENERATED_PRODUCT"}, {"surface": "desideri ancora diverse prospettive", "status": "GENERATED_PRODUCT"}, {"surface": "desideri ancora migliori occasioni", "status": "GENERATED_PRODUCT"}, {"surface": "desideri ancora migliori possibilità", "status": "GENERATED_PRODUCT"}, {"surface": "desideri ancora migliori prospettive", "status": "GENERATED_PRODUCT"}, {"surface": "desideri sempre nuove occasioni", "status": "GENERATED_PRODUCT"}, {"surface": "desideri sempre nuove possibilità", "status": "GENERATED_PRODUCT"}, {"surface": "desideri sempre nuove prospettive", "status": "GENERATED_PRODUCT"}, {"surface": "desideri sempre diverse occasioni", "status": "GENERATED_PRODUCT"}, {"surface": "desideri sempre diverse possibilità", "status": "GENERATED_PRODUCT"}, {"surface": "desideri sempre diverse prospettive", "status": "GENERATED_PRODUCT"}, {"surface": "desideri sempre migliori occasioni", "status": "GENERATED_PRODUCT"}, {"surface": "desideri sempre migliori possibilità", "status": "GENERATED_PRODUCT"}, {"surface": "desideri sempre migliori prospettive", "status": "GENERATED_PRODUCT"}, {"surface": "cerchi davvero nuove occasioni", "status": "GENERATED_PRODUCT"}, {"surface": "cerchi davvero nuove possibilità", "status": "GENERATED_PRODUCT"}, {"surface": "cerchi davvero nuove prospettive", "status": "GENERATED_PRODUCT"}, {"surface": "cerchi davvero diverse occasioni", "status": "GENERATED_PRODUCT"}, {"surface": "cerchi davvero diverse possibilità", "status": "GENERATED_PRODUCT"}, {"surface": "cerchi davvero diverse prospettive", "status": "GENERATED_PRODUCT"}, {"surface": "cerchi davvero migliori occasioni", "status": "GENERATED_PRODUCT"}, {"surface": "cerchi davvero migliori possibilità", "status": "GENERATED_PRODUCT"}, {"surface": "cerchi davvero migliori prospettive", "status": "GENERATED_PRODUCT"}, {"surface": "cerchi ancora nuove occasioni", "status": "GENERATED_PRODUCT"}, {"surface": "cerchi ancora nuove possibilità", "status": "GENERATED_PRODUCT"}, {"surface": "cerchi ancora nuove prospettive", "status": "GENERATED_PRODUCT"}, {"surface": "cerchi ancora diverse occasioni", "status": "GENERATED_PRODUCT"}, {"surface": "cerchi ancora diverse possibilità", "status": "GENERATED_PRODUCT"}, {"surface": "cerchi ancora diverse prospettive", "status": "GENERATED_PRODUCT"}, {"surface": "cerchi ancora migliori occasioni", "status": "GENERATED_PRODUCT"}, {"surface": "cerchi ancora migliori possibilità", "status": "GENERATED_PRODUCT"}, {"surface": "cerchi ancora migliori prospettive", "status": "GENERATED_PRODUCT"}, {"surface": "cerchi sempre nuove occasioni", "status": "GENERATED_PRODUCT"}, {"surface": "cerchi sempre nuove possibilità", "status": "GENERATED_PRODUCT"}, {"surface": "cerchi sempre nuove prospettive", "status": "GENERATED_PRODUCT"}, {"surface": "cerchi sempre diverse occasioni", "status": "GENERATED_PRODUCT"}, {"surface": "cerchi sempre diverse possibilità", "status": "GENERATED_PRODUCT"}, {"surface": "cerchi sempre diverse prospettive", "status": "GENERATED_PRODUCT"}, {"surface": "cerchi sempre migliori occasioni", "status": "GENERATED_PRODUCT"}, {"surface": "cerchi sempre migliori possibilità", "status": "GENERATED_PRODUCT"}, {"surface": "cerchi sempre migliori prospettive", "status": "GENERATED_PRODUCT"}], "manifest": {"metrics": {"n_pages": 12, "n_forms": 12, "n_occ": 24, "product_n": 81, "symbols": ["square", "triangle", "rhombus", "circle"]}, "lexica": {"square": ["meriti", "desideri", "cerchi"], "triangle": ["davvero", "ancora", "sempre"], "rhombus": ["nuove", "diverse", "migliori"], "circle": ["occasioni", "possibilità", "prospettive"]}, "lock": {"square": {"role": "V", "require_tag_substr": ["VER:ind+pres+2+s"]}, "triangle": {"role": "ADV", "require_tag_substr": ["ADV"]}, "rhombus": {"role": "ADJ", "require_tag_substr": ["ADJ:pos+f+p"]}, "circle": {"role": "NOUN", "require_tag_substr": ["NOUN-F:p"]}}}, "verification": {"preflight": {"symbols": {"square": {"N": 3, "d": 2, "P_symbol": 3, "P_max": 3, "r_max": 2, "N_required_by_r": 3, "checks": {"N_ge_d": true, "P_le_Pmax": true, "N_ge_ceil_Pd_r": true}, "all_necessary_ok": true, "duplicate_page_sets": 0, "internal_duplicates": false, "wrong_density": false, "forms_outside_vocab": [], "freq_per_form": {"cerchi": 2, "desideri": 2, "meriti": 2}, "max_freq": 2, "jaccard_pairs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333], "jaccard_mean": 0.3333333333333333, "jaccard_max": 0.3333333333333333, "NOTE": "bound r non implica densita commerciale; necessarie != sufficienti"}, "triangle": {"N": 3, "d": 2, "P_symbol": 3, "P_max": 3, "r_max": 2, "N_required_by_r": 3, "checks": {"N_ge_d": true, "P_le_Pmax": true, "N_ge_ceil_Pd_r": true}, "all_necessary_ok": true, "duplicate_page_sets": 0, "internal_duplicates": false, "wrong_density": false, "forms_outside_vocab": [], "freq_per_form": {"ancora": 2, "sempre": 2, "davvero": 2}, "max_freq": 2, "jaccard_pairs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333], "jaccard_mean": 0.3333333333333333, "jaccard_max": 0.3333333333333333, "NOTE": "bound r non implica densita commerciale; necessarie != sufficienti"}, "rhombus": {"N": 3, "d": 2, "P_symbol": 3, "P_max": 3, "r_max": 2, "N_required_by_r": 3, "checks": {"N_ge_d": true, "P_le_Pmax": true, "N_ge_ceil_Pd_r": true}, "all_necessary_ok": true, "duplicate_page_sets": 0, "internal_duplicates": false, "wrong_density": false, "forms_outside_vocab": [], "freq_per_form": {"migliori": 2, "nuove": 2, "diverse": 2}, "max_freq": 2, "jaccard_pairs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333], "jaccard_mean": 0.3333333333333333, "jaccard_max": 0.3333333333333333, "NOTE": "bound r non implica densita commerciale; necessarie != sufficienti"}, "circle": {"N": 3, "d": 2, "P_symbol": 3, "P_max": 3, "r_max": 2, "N_required_by_r": 3, "checks": {"N_ge_d": true, "P_le_Pmax": true, "N_ge_ceil_Pd_r": true}, "all_necessary_ok": true, "duplicate_page_sets": 0, "internal_duplicates": false, "wrong_density": false, "forms_outside_vocab": [], "freq_per_form": {"possibilità": 2, "prospettive": 2, "occasioni": 2}, "max_freq": 2, "jaccard_pairs": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333], "jaccard_mean": 0.3333333333333333, "jaccard_max": 0.3333333333333333, "NOTE": "bound r non implica densita commerciale; necessarie != sufficienti"}}, "product_theoretical": 81, "preflight_pass": true}, "machine_pass_n": 81, "machine_total": 81, "CERTIFIED": false, "EDITORIAL_APPROVED": false, "SCALE_100x60_DEMONSTRATED": false}, "limits": {"note": "micro-gate S00; non scala commerciale", "no_digital_filter_for_reader": true}};
+/* TRACEGEN Book Studio — carica solo bundle compilati */
+(function () {
+  const state = {
+    index: null,
+    bundle: null,
+    spread: 0,
+    used: new Set(),
+    seq: [],
+    dir: 1,
+    started: false,
+    mode: "reader",
+    zoom: 1,
+  };
+
+  const $ = (id) => document.getElementById(id);
+
+  const SYM_ORDER = ["square", "triangle", "rhombus", "circle"];
+  const SYM_GLYPH = { square: "□", triangle: "△", rhombus: "◇", circle: "○" };
+
+  function isSymbolic() {
+    const p = state.bundle?.profile || "";
+    const tags = state.bundle?.tags || [];
+    return p === "SYMBOLIC_PATH" || tags.includes("symbolic");
+  }
+
+  function expectedSymbol() {
+    if (state.seq.length >= SYM_ORDER.length) return null;
+    return SYM_ORDER[state.seq.length];
+  }
+
+  function statusOfTrace() {
+    const surface = state.seq.map((x) => x.form).join(" ");
+    if (!state.bundle) return "NOT_EVALUATED";
+    if (!surface) return "NOT_EVALUATED";
+    if ((state.bundle.closed_surfaces || []).includes(surface)) return "CLOSED";
+    if (isSymbolic()) {
+      const pref = (state.bundle.closed_surfaces || []).some((s) => s.startsWith(surface + " "));
+      if (pref && state.seq.length < 4) return "OPEN";
+      const allow = selectableIds();
+      if (allow.size === 0 && state.seq.length < 4) return "DEAD";
+      return state.seq.length < 4 ? "OPEN" : "UNKNOWN";
+    }
+    const pref = (state.bundle.closed_surfaces || []).some((s) => s.startsWith(surface + " ") || s === surface);
+    if (pref) return "OPEN";
+    const allow = selectableIds();
+    if (allow.size === 0) return "DEAD";
+    return "UNKNOWN";
+  }
+
+  function selectableIds() {
+    if (!state.bundle) return new Set();
+    const all = state.bundle.pages.flatMap((p) => p.occurrences.map((o) => o.occ_id));
+    const unused = all.filter((id) => !state.used.has(id));
+    const profile = state.bundle.profile || "";
+    if (isSymbolic()) {
+      const exp = expectedSymbol();
+      if (!exp) return new Set();
+      const ids = [];
+      state.bundle.pages.forEach((p) => {
+        if (p.symbol !== exp) return;
+        (p.occurrences || []).forEach((o) => {
+          if (!state.used.has(o.occ_id)) ids.push(o.occ_id);
+        });
+      });
+      return new Set(ids);
+    }
+    if (profile.startsWith("P3") || profile === "P3") return new Set(unused);
+    if (profile.includes("P1")) {
+      if (!state.started) return new Set(unused);
+      const n = state.bundle.pages.length;
+      const cur = state.seq.length ? pageIndexOf(state.seq[state.seq.length - 1].page_id) : 0;
+      const nxt = (cur + state.dir + n) % n;
+      const ids = state.bundle.pages[nxt].occurrences.map((o) => o.occ_id).filter((id) => !state.used.has(id));
+      return new Set(ids);
+    }
+    return new Set(unused);
+  }
+
+  function pageIndexOf(pid) {
+    return state.bundle.pages.findIndex((p) => p.page_id === pid);
+  }
+
+  function renderControls() {
+    const sel = $("cfg");
+    if (sel.options.length === 0 && state.index) {
+      state.index.configs.forEach((c, i) => {
+        const o = document.createElement("option");
+        o.value = c.bundle;
+        o.textContent = c.title + " (" + c.n_pages + "p)";
+        sel.appendChild(o);
+        if (i === 0) sel.value = c.bundle;
+      });
+    }
+    $("profileInfo").textContent = state.bundle ? state.bundle.profile : "—";
+    $("genInfo").textContent = state.bundle
+      ? JSON.stringify(state.bundle.manifest?.metrics || state.bundle.verification || {}, null, 0).slice(0, 220)
+      : "—";
+  }
+
+  function renderSpread() {
+    if (!state.bundle) return;
+    const pages = state.bundle.pages;
+    if (state.spread < 0) state.spread = 0;
+    const left = state.spread * 2;
+    const right = left + 1;
+    const allow = selectableIds();
+    const mk = (idx, side) => {
+      const el = $(side);
+      if (idx < 0 || idx >= pages.length) {
+        el.innerHTML = '<p class="block">(vuota)</p><div class="pnum"></div>';
+        return;
+      }
+      const p = pages[idx];
+      const words = p.occurrences.map((o) => {
+        const dis = state.used.has(o.occ_id) || !allow.has(o.occ_id);
+        const cls = state.used.has(o.occ_id) ? "w used" : "w";
+        return `<button type="button" class="${cls}" data-oid="${o.occ_id}" ${dis ? "disabled" : ""}>${o.form}</button>`;
+      }).join(" ");
+      let head = "";
+      if (isSymbolic() && p.symbol) {
+        const mini = (p.sequence_miniature || SYM_ORDER).map((s) => SYM_GLYPH[s] || s).join(" ");
+        head = `<div class="sym-mini">${mini}</div><div class="sym-main">${SYM_GLYPH[p.symbol] || p.symbol}</div>`;
+      }
+      el.innerHTML = `${head}<p class="block">${words}</p><div class="pnum">${idx + 1}</div>`;
+      el.querySelectorAll("button.w").forEach((btn) => {
+        btn.onclick = () => choose(btn.getAttribute("data-oid"));
+      });
+    };
+    mk(left, "pageL");
+    mk(right, "pageR");
+    $("spreadLabel").textContent = "Pagine " + (left + 1) + "–" + Math.min(right + 1, pages.length) + " / " + pages.length;
+    $("bookScale").style.transform = "scale(" + state.zoom + ")";
+  }
+
+  function choose(oid) {
+    const o = state.bundle.pages.flatMap((p) => p.occurrences).find((x) => x.occ_id === oid);
+    if (!o || state.used.has(oid)) return;
+    if ((state.bundle.profile || "").includes("P1")) {
+      if (!state.started) {
+        state.started = true;
+        state.dir = parseInt($("dir").value, 10) || 1;
+        $("dir").disabled = true;
+      }
+    }
+    state.used.add(oid);
+    if (!o.page_id) {
+      const host = state.bundle.pages.find((p) => p.occurrences.some((x) => x.occ_id === oid));
+      if (host) o = Object.assign({}, o, { page_id: host.page_id });
+    }
+    state.seq.push(o);
+    // visual jump to page containing word
+    const idx = pageIndexOf(o.page_id);
+    if (idx >= 0) state.spread = Math.floor(idx / 2);
+    renderAll();
+  }
+
+  function renderTrace() {
+    const st = statusOfTrace();
+    $("trace").textContent = state.seq.map((x) => x.form).join(" · ") || "(vuota)";
+    const exp = expectedSymbol();
+    const nextLab = isSymbolic() ? (exp ? ("prossimo: " + (SYM_GLYPH[exp] || exp)) : "completo") : "";
+    $("flags").innerHTML =
+      '<span class="badge">' + st + '</span><span class="badge">' + (state.bundle?.profile || "") + "</span>" +
+      (nextLab ? '<span class="badge">' + nextLab + "</span>" : "");
+    const lab = $("lab");
+    if (state.mode === "reader") {
+      lab.classList.add("hidden");
+    } else {
+      lab.classList.remove("hidden");
+      const hit = (state.bundle.thoughts || []).find((t) => t.surface === state.seq.map((x) => x.form).join(" "));
+      lab.textContent = JSON.stringify({
+        status: st,
+        path: state.seq,
+        next_symbol: exp,
+        interpretation: hit?.interpretation || null,
+        evidence_path: hit?.evidence_path || null,
+        limits: state.bundle.limits,
+        verification: state.bundle.verification,
+        family_id: state.bundle.family_id,
+      }, null, 2);
+    }
+  }
+
+  function renderAll() {
+    renderControls();
+    renderSpread();
+    renderTrace();
+  }
+
+  async function loadBundle(path) {
+    if (path === "inline" || (window.TRACEGEN_BUNDLE && !path)) {
+      state.bundle = window.TRACEGEN_BUNDLE;
+    } else if (window.TRACEGEN_BUNDLE && path === "inline") {
+      state.bundle = window.TRACEGEN_BUNDLE;
+    } else {
+      try {
+        const res = await fetch(path);
+        state.bundle = await res.json();
+      } catch (e) {
+        state.bundle = window.TRACEGEN_BUNDLE;
+      }
+    }
+    state.spread = 0;
+    state.used = new Set();
+    state.seq = [];
+    state.started = false;
+    $("dir").disabled = false;
+    renderAll();
+  }
+
+  async function boot() {
+    state.index = window.TRACEGEN_INDEX;
+    state.bundle = window.TRACEGEN_BUNDLE;
+    renderControls();
+    renderAll();
+  }
+
+  $("cfg").onchange = () => loadBundle($("cfg").value);
+  $("mode").onchange = () => { state.mode = $("mode").value; renderAll(); };
+  $("dir").onchange = () => {
+    if (state.started) {
+      alert("In P1 la direzione non si cambia a traccia iniziata. Usa Reset.");
+      $("dir").value = String(state.dir);
+      return;
+    }
+    state.dir = parseInt($("dir").value, 10);
+  };
+  $("prev").onclick = () => { state.spread = Math.max(0, state.spread - 1); renderSpread(); };
+  $("next").onclick = () => {
+    const max = Math.floor((state.bundle.pages.length - 1) / 2);
+    state.spread = Math.min(max, state.spread + 1);
+    renderSpread();
+  };
+  $("rand").onclick = () => {
+    const max = Math.floor((state.bundle.pages.length - 1) / 2);
+    state.spread = Math.floor(Math.random() * (max + 1));
+    renderSpread();
+  };
+  $("goto").onclick = () => {
+    const n = parseInt($("gotoNum").value, 10);
+    if (!n || n < 1 || n > state.bundle.pages.length) return;
+    state.spread = Math.floor((n - 1) / 2);
+    renderSpread();
+  };
+  $("reset").onclick = () => {
+    state.used = new Set();
+    state.seq = [];
+    state.started = false;
+    $("dir").disabled = false;
+    renderAll();
+  };
+  $("export").onclick = () => {
+    const blob = new Blob([JSON.stringify({ seq: state.seq, status: statusOfTrace(), config: state.bundle.id }, null, 2)], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "trace_book_studio.json";
+    a.click();
+  };
+  $("zoomIn").onclick = () => { state.zoom = Math.min(1.4, state.zoom + 0.1); renderSpread(); };
+  $("zoomOut").onclick = () => { state.zoom = Math.max(0.7, state.zoom - 0.1); renderSpread(); };
+  $("playPath").onclick = () => {
+    const t = (state.bundle.thoughts || []).find((x) => x.evidence_path && x.evidence_path.length);
+    if (!t) { alert("Nessun evidence_path nel bundle"); return; }
+    state.used = new Set();
+    state.seq = [];
+    state.started = false;
+    t.evidence_path.forEach((step) => {
+      state.used.add(step.occ_id);
+      state.seq.push(step);
+    });
+    state.mode = "lab";
+    $("mode").value = "lab";
+    const idx = pageIndexOf(state.seq[0].page_id);
+    state.spread = Math.floor(Math.max(0, idx) / 2);
+    renderAll();
+  };
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowLeft") $("prev").click();
+    if (e.key === "ArrowRight") $("next").click();
+    if (e.key === "Home") { state.spread = 0; renderSpread(); }
+    if (e.key === "End" && state.bundle) {
+      state.spread = Math.floor((state.bundle.pages.length - 1) / 2);
+      renderSpread();
+    }
+  });
+
+  boot();
+})();
+
+</script>
+</body>
+</html>

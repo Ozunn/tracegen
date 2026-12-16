@@ -1,0 +1,49 @@
+{
+  "compact": {
+    "window": 4,
+    "n_pages": 100,
+    "density": 60,
+    "distinct_pages": 100,
+    "forms": 281,
+    "catalogue": 76,
+    "open_prefixes_including_root": 377,
+    "start_forms": 32,
+    "window_checks": 36569,
+    "frequency_min": 3,
+    "frequency_max": 25,
+    "words_on_every_page": 0,
+    "starts_per_page_min": 2,
+    "nearest_distance_counts": {
+      "0": 9838,
+      "1": 18597,
+      "2": 9078,
+      "3": 187
+    },
+    "max_nearest_distance": 3,
+    "first_closure_targets": 76
+  },
+  "balanced": {
+    "window": 5,
+    "n_pages": 100,
+    "density": 60,
+    "distinct_pages": 100,
+    "forms": 281,
+    "catalogue": 76,
+    "open_prefixes_including_root": 377,
+    "start_forms": 32,
+    "window_checks": 36192,
+    "frequency_min": 21,
+    "frequency_max": 22,
+    "words_on_every_page": 0,
+    "starts_per_page_min": 4,
+    "nearest_distance_counts": {
+      "0": 8871,
+      "1": 16116,
+      "2": 12376,
+      "3": 226,
+      "4": 111
+    },
+    "max_nearest_distance": 4,
+    "first_closure_targets": 76
+  }
+}

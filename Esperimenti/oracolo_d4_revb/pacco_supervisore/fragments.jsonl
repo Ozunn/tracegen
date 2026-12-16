@@ -1,0 +1,75 @@
+{"family": "A", "role": "SQUARE", "number": 1, "text": "L’ascolto", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "A", "role": "SQUARE", "number": 2, "text": "La pazienza", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "A", "role": "SQUARE", "number": 3, "text": "La curiosità", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "A", "role": "SQUARE", "number": 4, "text": "La gentilezza", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "A", "role": "SQUARE", "number": 5, "text": "La disponibilità", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "A", "role": "TRIANGLE", "number": 1, "text": "rende visibili", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "A", "role": "TRIANGLE", "number": 2, "text": "fa emergere", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "A", "role": "TRIANGLE", "number": 3, "text": "lascia affiorare", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "A", "role": "TRIANGLE", "number": 4, "text": "può svelare", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "A", "role": "TRIANGLE", "number": 5, "text": "aiuta a riconoscere", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "A", "role": "CIRCLE", "number": 1, "text": "bisogni inespressi.", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "A", "role": "CIRCLE", "number": 2, "text": "sfumature inattese.", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "A", "role": "CIRCLE", "number": 3, "text": "possibilità trascurate.", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "A", "role": "CIRCLE", "number": 4, "text": "ragioni profonde.", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "A", "role": "CIRCLE", "number": 5, "text": "differenze sottili.", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "B", "role": "SQUARE", "number": 1, "text": "Cambiare idea", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "B", "role": "SQUARE", "number": 2, "text": "Accettare un limite", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "B", "role": "SQUARE", "number": 3, "text": "Riconoscere un errore", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "B", "role": "SQUARE", "number": 4, "text": "Rivedere una scelta", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "B", "role": "SQUARE", "number": 5, "text": "Ammettere un dubbio", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "B", "role": "TRIANGLE", "number": 1, "text": "non significa", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "B", "role": "TRIANGLE", "number": 2, "text": "non vuol dire", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "B", "role": "TRIANGLE", "number": 3, "text": "non implica necessariamente", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "B", "role": "TRIANGLE", "number": 4, "text": "non comporta per forza", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "B", "role": "TRIANGLE", "number": 5, "text": "non presuppone", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "B", "role": "CIRCLE", "number": 1, "text": "rinunciare a sé.", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "B", "role": "CIRCLE", "number": 2, "text": "perdere dignità.", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "B", "role": "CIRCLE", "number": 3, "text": "tradire i propri valori.", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "B", "role": "CIRCLE", "number": 4, "text": "essere incoerenti.", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "B", "role": "CIRCLE", "number": 5, "text": "smettere di credere.", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "C", "role": "SQUARE", "number": 1, "text": "Un incontro", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "C", "role": "SQUARE", "number": 2, "text": "Una perdita", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "C", "role": "SQUARE", "number": 3, "text": "Un’attesa", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "C", "role": "SQUARE", "number": 4, "text": "Una distanza", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "C", "role": "SQUARE", "number": 5, "text": "Un cambiamento", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "C", "role": "TRIANGLE", "number": 1, "text": "può modificare", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "C", "role": "TRIANGLE", "number": 2, "text": "talvolta cambia", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "C", "role": "TRIANGLE", "number": 3, "text": "contribuisce a ridefinire", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "C", "role": "TRIANGLE", "number": 4, "text": "può trasformare", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "C", "role": "TRIANGLE", "number": 5, "text": "influenza", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "C", "role": "CIRCLE", "number": 1, "text": "ciò che conta.", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "C", "role": "CIRCLE", "number": 2, "text": "il senso delle priorità.", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "C", "role": "CIRCLE", "number": 3, "text": "il nostro sguardo.", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "C", "role": "CIRCLE", "number": 4, "text": "la percezione del tempo.", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "C", "role": "CIRCLE", "number": 5, "text": "le nostre aspettative.", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "D", "role": "SQUARE", "number": 1, "text": "La quiete", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "D", "role": "SQUARE", "number": 2, "text": "L’attesa", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "D", "role": "SQUARE", "number": 3, "text": "La distanza", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "D", "role": "SQUARE", "number": 4, "text": "La rinuncia", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "D", "role": "SQUARE", "number": 5, "text": "L’esitazione", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "D", "role": "TRIANGLE", "number": 1, "text": "non coincide necessariamente con", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "D", "role": "TRIANGLE", "number": 2, "text": "non è sempre", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "D", "role": "TRIANGLE", "number": 3, "text": "non implica per forza", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "D", "role": "TRIANGLE", "number": 4, "text": "non corrisponde sempre a", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "D", "role": "TRIANGLE", "number": 5, "text": "non va confusa con", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "D", "role": "CIRCLE", "number": 1, "text": "una resa.", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "D", "role": "CIRCLE", "number": 2, "text": "una chiusura.", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "D", "role": "CIRCLE", "number": 3, "text": "un rifiuto.", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "D", "role": "CIRCLE", "number": 4, "text": "un segno di debolezza.", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "D", "role": "CIRCLE", "number": 5, "text": "una perdita di tempo.", "intent": "RIFLESSIONE", "status": "AI_PROPOSED"}
+{"family": "E", "role": "SQUARE", "number": 1, "text": "Prima di giudicare,", "intent": "CONSIGLIO", "status": "AI_PROPOSED"}
+{"family": "E", "role": "SQUARE", "number": 2, "text": "Nel dubbio,", "intent": "CONSIGLIO", "status": "AI_PROPOSED"}
+{"family": "E", "role": "SQUARE", "number": 3, "text": "Quando qualcosa ti sorprende,", "intent": "CONSIGLIO", "status": "AI_PROPOSED"}
+{"family": "E", "role": "SQUARE", "number": 4, "text": "Se incontri un ostacolo,", "intent": "CONSIGLIO", "status": "AI_PROPOSED"}
+{"family": "E", "role": "SQUARE", "number": 5, "text": "Davanti a una scelta,", "intent": "CONSIGLIO", "status": "AI_PROPOSED"}
+{"family": "E", "role": "TRIANGLE", "number": 1, "text": "osserva", "intent": "CONSIGLIO", "status": "AI_PROPOSED"}
+{"family": "E", "role": "TRIANGLE", "number": 2, "text": "ascolta", "intent": "CONSIGLIO", "status": "AI_PROPOSED"}
+{"family": "E", "role": "TRIANGLE", "number": 3, "text": "rifletti", "intent": "CONSIGLIO", "status": "AI_PROPOSED"}
+{"family": "E", "role": "TRIANGLE", "number": 4, "text": "esplora altre prospettive", "intent": "CONSIGLIO", "status": "AI_PROPOSED"}
+{"family": "E", "role": "TRIANGLE", "number": 5, "text": "cerca un confronto", "intent": "CONSIGLIO", "status": "AI_PROPOSED"}
+{"family": "E", "role": "CIRCLE", "number": 1, "text": "con calma.", "intent": "CONSIGLIO", "status": "AI_PROPOSED"}
+{"family": "E", "role": "CIRCLE", "number": 2, "text": "senza pregiudizi.", "intent": "CONSIGLIO", "status": "AI_PROPOSED"}
+{"family": "E", "role": "CIRCLE", "number": 3, "text": "con curiosità.", "intent": "CONSIGLIO", "status": "AI_PROPOSED"}
+{"family": "E", "role": "CIRCLE", "number": 4, "text": "senza imporre risposte.", "intent": "CONSIGLIO", "status": "AI_PROPOSED"}
+{"family": "E", "role": "CIRCLE", "number": 5, "text": "con rispetto.", "intent": "CONSIGLIO", "status": "AI_PROPOSED"}

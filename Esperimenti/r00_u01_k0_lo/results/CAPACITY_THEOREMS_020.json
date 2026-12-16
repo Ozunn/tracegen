@@ -1,0 +1,101 @@
+{
+  "theorems": {
+    "FIRST_L": "P3: ogni forma stampata deve appartenere a FIRST(L) se si vuole M4.",
+    "P3_LAYOUT_INDEPENDENCE": "A multinsieme fisso, il layout non elimina percorsi avversi P3.",
+    "FAMILY_NECESSARY": "Se ogni chiusura richiede famiglia F e Q occorrenze non-F: B>=Q+1.",
+    "TWO_DISJOINT": {
+      "premises": [
+        "Ogni occorrenza in A o B, A∩B=∅",
+        "Ogni chiusura richiede >=1 A e >=1 B",
+        "Nessuna forma multifunzione tra A e B"
+      ],
+      "bound": "B >= max(|A|,|B|)+1 >= ceil(N/2)+1",
+      "not_generalized_to": "forme multifunzione o chiusure che non richiedono entrambe"
+    },
+    "REPETITION_H": "Se w^H non chiude e m[w]>=H, garanzia entro H fallisce.",
+    "BAD_H_P3": {
+      "statement": "Per L binario completo, P3, N>=H: M4 entro H ⇔ per ogni BAD_H esiste i: m[i]<b[i]",
+      "necessity": "Se b<=m allora BAD_H realizzabile ⇒ violazione H",
+      "sufficiency": "Se ogni BAD_H e bloccato da molteplicita, nessuna traccia di len H evita chiusure",
+      "note": "BAD_H non prova impossibilita globale se chiusure >H ammesse"
+    },
+    "PROBE019_N5": {
+      "domain": "1 IMP + ADV tipi disgiunti, no ripetizione categoria in chiusura, Hmax=4",
+      "claim": "N>=5 ⇒ M4_FALSE nel dominio frozen 019"
+    }
+  },
+  "probe019_limit": {
+    "no_imp_N5_M4": "M4_FALSE",
+    "bad_H4_on_4alphabet": 178,
+    "unknown_H4": 0,
+    "example_N5_extra_qui": {
+      "forms": [
+        "respira",
+        "qui",
+        "ora",
+        "piano",
+        "qui"
+      ],
+      "realizable_BAD_H4": true,
+      "n_realizable_bad": 24,
+      "sample_bad": [
+        "ora",
+        "piano",
+        "qui",
+        "qui"
+      ]
+    },
+    "exhaustive_N5_sat_expected": 0
+  },
+  "bad_h_demo": {
+    "m_one_each_avoids_bad": true,
+    "m_all_qui_avoids_bad": false,
+    "n_bad_H4": 178,
+    "n_unk_H4": 0
+  },
+  "compact_vs_enum": [
+    {
+      "forms": [
+        "respira",
+        "qui",
+        "ora"
+      ],
+      "enum_M4": "M4_TRUE",
+      "compact_M4": "M4_TRUE",
+      "match": true,
+      "compact_states": 16,
+      "B_enum": 3,
+      "B_compact": 3
+    },
+    {
+      "forms": [
+        "respira",
+        "qui",
+        "ora",
+        "piano"
+      ],
+      "enum_M4": "M4_TRUE",
+      "compact_M4": "M4_TRUE",
+      "match": true,
+      "compact_states": 47,
+      "B_enum": 4,
+      "B_compact": 4
+    },
+    {
+      "forms": [
+        "qui",
+        "ora",
+        "piano",
+        "ancora"
+      ],
+      "enum_M4": "M4_FALSE",
+      "compact_M4": "M4_FALSE",
+      "match": true,
+      "compact_states": 65,
+      "B_enum": null,
+      "B_compact": null
+    }
+  ],
+  "compact_all_match": true,
+  "status": "UNSAT_PROVEN_IN_DOMAIN"
+}

@@ -1,0 +1,6 @@
+{"id":"D1","change":"singolare/plurale N/A flex","text":"tutto cambia oggi","expect":"PASS_IN_DOMAIN"}
+{"id":"D2","change":"remove ADV property","text":"tutto cambia","expect":"FAIL_IN_DOMAIN","reason":"min_len_and_cats"}
+{"id":"D3","change":"unknown token","text":"tutto xyz oggi","expect":"OUT_OF_DOMAIN"}
+{"id":"D4","change":"article allomorphy historical","text":"il quiete cambia","expect":"FAIL_IN_DOMAIN","engine":"g1_u01_not_k0_flex"}
+{"id":"D5","change":"copula gender","text":"il tempo è nuova","expect":"FAIL_IN_DOMAIN","engine":"g1_u01"}
+{"id":"D6","change":"ablation INDEF->N","text":"tempo cambia oggi","expect":"FAIL_IN_DOMAIN","note":"categoria N non soddisfa R_FLEX"}

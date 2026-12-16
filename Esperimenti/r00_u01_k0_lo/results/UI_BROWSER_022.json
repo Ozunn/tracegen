@@ -1,0 +1,15 @@
+{
+  "browser_automation": true,
+  "url": "http://127.0.0.1:8766/book_studio/",
+  "checks": {
+    "layout_three_panels": true,
+    "book_center_dual_page": true,
+    "select_word_updates_trace": true,
+    "browse_does_not_append": true,
+    "k0_reaches_CLOSED": true,
+    "p1_100_loads": true,
+    "goto_page_100": true,
+    "page_id_missing_fixed": true
+  },
+  "note": "Porta 8766 (8765 occupata da altra app sul PC)."
+}

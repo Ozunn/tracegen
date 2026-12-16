@@ -1,0 +1,10 @@
+{
+  "schema_id": "tracegen_lexical_objects_v1",
+  "version": "1.0",
+  "entities": ["Lexeme", "Form", "Reading", "Frame", "Sense", "Rule", "Occurrence", "Evidence"],
+  "required_separations": ["LEXEME", "FORM", "READING", "FRAME", "SENSE", "RULE", "EVIDENCE", "OCCURRENCE"],
+  "feature_states": ["APPLICABLE_VALUE", "NOT_APPLICABLE", "UNKNOWN", "AMBIGUOUS", "CONFLICT"],
+  "evidence_status": ["IMPORTED", "DERIVED_CANDIDATE", "TESTED_IN_DOMAIN", "VERIFIED_IN_DOMAIN", "UNKNOWN", "INVALIDATED", "QUARANTINED"],
+  "fail_closed": true,
+  "notes": "UNKNOWN non e' wildcard di compatibilita"
+}

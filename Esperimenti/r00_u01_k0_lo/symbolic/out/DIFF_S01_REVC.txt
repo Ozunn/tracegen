@@ -1,0 +1,2315 @@
+# DIFF_S01_REVC — unified vs working tree / baseline dich.
+# baseline={"id": "S01_REVB_20261211_1245", "zip": "Must review/MustReview_R00_20261211_1245_K0_033_S01_REVB.zip", "zip_sha256_declared": "4FAE5A279AA599664FC9197F8B74EEE786037D2E368CED79304EB0518AB05EB2", "current_book_sha256": "902C7218B73784F3A70BFF8392DB76DB35257FE33FE59D68CD7FCA5C016D9A1F"}
+# HEAD mobile non e' baseline; riferirsi a REV.B zip + CURRENT hash.
+
+
+## app/views/symbolic_lab.py
+diff --git a/app/views/symbolic_lab.py b/app/views/symbolic_lab.py
+new file mode 100644
+index 0000000..f84683e
+--- /dev/null
++++ b/app/views/symbolic_lab.py
+@@ -0,0 +1,386 @@
++"""Laboratorio S00/S01 — worker annullabili, preview navigabile, corpus."""
++from __future__ import annotations
++
++import json
++import sys
++from pathlib import Path
++
++from PySide6.QtCore import Qt
++from PySide6.QtWidgets import (
++    QComboBox, QFileDialog, QFormLayout, QHBoxLayout, QLabel, QMessageBox,
++    QPlainTextEdit, QPushButton, QSpinBox, QSplitter, QTableWidget,
++    QTableWidgetItem, QVBoxLayout, QWidget,
++)
++
++from app.adapters.paths import LAB
++from app.services import s01_actions as S01
++from app.services import symbolic_experiment as SX
++from app.views.section_base import SectionBase
++from app.views.symbolic_lab_jobs import JobWorker
++
++OUT, ORDER = LAB / "symbolic" / "out", ("square", "triangle", "rhombus", "circle")
++LABELS = {"square": "Quadrato", "triangle": "Triangolo", "rhombus": "Rombo", "circle": "Cerchio"}
++class SymbolicLabView(SectionBase):
++    def __init__(self) -> None:
++        super().__init__("Oracolo simbolico (laboratorio S00/S01)")
++        self._rows: list[dict] = []
++        self._view_rows: list[dict] = []
++        self._negs: list[dict] = []
++        self._cands: list[dict] = []
++        self._pages: list[dict] = []
++        self._worker: JobWorker | None = None
++        self._corpus = "S00"
++        self._exp_lex: dict[str, list[str]] = dict(SX.POS_PRESET)
++        top = QHBoxLayout()
++        for label, slot in [
++            ("Ricarica", self.refresh), ("Verifica", self._verify_exp),
++            ("Config +", self._load_pos), ("Config -", self._load_neg),
++            ("Cerca", self._search), ("Annulla", self._cancel),
++            ("Micro-gate", self._micro_gate), ("+ candidato", self._add_cand),
++            ("- parola", self._remove_word), ("Import", self._import_ed),
++            ("Esporta", self._export_ed),
++        ]:
++            b = QPushButton(label)
++            b.clicked.connect(slot)
++            top.addWidget(b)
++        self.v.addLayout(top)
++
++        bar = QHBoxLayout()
++        self.corpus_box = QComboBox()
++        self.corpus_box.addItem("Corpus S00 (81)", "S00")
++        self.corpus_box.addItem("Corpus S01 sperimentale", "S01")
++        self.corpus_box.currentIndexChanged.connect(self.refresh)
++        self.mode_box = QComboBox()
++        self.mode_box.addItem("Ricerca autonoma (B)", "autonomous")
++        self.mode_box.addItem("Ricerca guidata (A)", "guided")
++        self.role_box = QComboBox()
++        for s in ORDER:
++            self.role_box.addItem(LABELS[s], s)
++        self.role_box.addItem("Tutti", "")
++        self.filter_box = QComboBox()
++        self.filter_box.addItem("Tutte le tracce", "all")
++        self.filter_box.addItem("Solo FAIL", "FAIL")
++        self.filter_box.addItem("Solo UNKNOWN valence", "valence_unknown")
++        self.filter_box.currentIndexChanged.connect(self._fill_table)
++        self.spin_d = QSpinBox()
++        self.spin_d.setRange(1, 8)
++        self.spin_d.setValue(2)
++        self.spin_r = QSpinBox()
++        self.spin_r.setRange(1, 20)
++        self.spin_r.setValue(2)
++        for w in (
++            QLabel("Corpus"), self.corpus_box, QLabel("Modo"), self.mode_box,
++            QLabel("Ruolo"), self.role_box, QLabel("Filtro"), self.filter_box,
++            QLabel("d"), self.spin_d, QLabel("r"), self.spin_r,
++        ):
++            bar.addWidget(w)
++        self.v.addLayout(bar)
++        self.summary = QLabel("—")
++        self.summary.setWordWrap(True)
++        self.v.addWidget(self.summary)
++
++        split = QSplitter(Qt.Orientation.Horizontal)
++        left = QWidget()
++        lv = QVBoxLayout(left)
++        form = QFormLayout()
++        self.lex_edits: dict[str, QPlainTextEdit] = {}
++        for sym in ORDER:
++            ed = QPlainTextEdit(", ".join(SX.POS_PRESET[sym]))
++            ed.setFixedHeight(40)
++            self.lex_edits[sym] = ed
++            form.addRow(LABELS[sym], ed)
++        lv.addLayout(form)
++        self.exp_lab = QLabel("Esito: —")
++        self.exp_lab.setWordWrap(True)
++        lv.addWidget(self.exp_lab)
++        self.exp_detail = QPlainTextEdit()
++        self.exp_detail.setReadOnly(True)
++        self.exp_detail.setFixedHeight(90)
++        lv.addWidget(self.exp_detail)
++        self.cand_table = QTableWidget(0, 6)
++        self.cand_table.setHorizontalHeaderLabels(
++            ["simbolo", "forma", "via", "tag", "fam", "crescita"]
++        )
++        lv.addWidget(QLabel("Candidati"))
++        lv.addWidget(self.cand_table, 1)
++        prev_bar = QHBoxLayout()
++        self.page_spin = QSpinBox()
++        self.page_spin.setMinimum(1)
++        self.page_spin.valueChanged.connect(self._show_page)
++        prev_bar.addWidget(QLabel("Pagina sperim."))
++        prev_bar.addWidget(self.page_spin)
++        self.page_total = QLabel("/ 0")
++        prev_bar.addWidget(self.page_total)
++        lv.addLayout(prev_bar)
++        self.preview = QPlainTextEdit()
++        self.preview.setReadOnly(True)
++        self.preview.setFixedHeight(70)
++        lv.addWidget(self.preview)
++        split.addWidget(left)
++
++        right = QWidget()
++        rv = QVBoxLayout(right)
++        self.table = QTableWidget(0, 5)
++        self.table.setHorizontalHeaderLabels(["id", "traccia", "macchina", "livelli", "note"])
++        self.table.itemSelectionChanged.connect(self._on_select)
++        rv.addWidget(self.table, 2)
++        self.detail = QPlainTextEdit()
++        self.detail.setReadOnly(True)
++        rv.addWidget(self.detail, 2)
++        self.neg_list = QTableWidget(0, 3)
++        self.neg_list.setHorizontalHeaderLabels(["id", "rilevato", "stato"])
++        self.neg_list.itemSelectionChanged.connect(self._on_neg)
++        rv.addWidget(self.neg_list, 1)
++        self.neg_detail = QPlainTextEdit()
++        self.neg_detail.setReadOnly(True)
++        rv.addWidget(self.neg_detail, 1)
++        split.addWidget(right)
++        split.setSizes([480, 700])
++        self.v.addWidget(split, 1)
++        self.refresh()
++
++    def _set_lex(self, lex: dict[str, list[str]]) -> None:
++        self._exp_lex = {s: list(lex.get(s) or []) for s in ORDER}
++        for sym in ORDER:
++            self.lex_edits[sym].setPlainText(", ".join(self._exp_lex[sym]))
++
++    def _load_pos(self) -> None:
++        self._set_lex(SX.POS_PRESET)
++
++    def _load_neg(self) -> None:
++        self._set_lex(SX.NEG_PRESET)  # preset negativo laboratorio
++
++    def _lex_from_ui(self) -> tuple[dict[str, list[str]], str]:
++        lex, notes = {}, []
++        for s in ORDER:
++            rep = SX.parse_lex_field_report(self.lex_edits[s].toPlainText())
++            lex[s] = list(rep["unique"])
++            if rep["had_duplicates"]:
++                notes.append(f"{s}: {rep['normalization']}")
++        self._exp_lex = lex
++        return lex, "; ".join(notes)
++
++    def _family(self) -> dict:
++        return {"symbols": list(ORDER), "lexica": dict(self._exp_lex), "lock": None}
++
++    def refresh(self) -> None:
++        self._corpus = self.corpus_box.currentData() or "S00"
++        self._rows = S01.load_corpus(self._corpus)
++        self.summary.setText(
++            f"Corpus {self._corpus}: {len(self._rows)} · CURRENT protetto · "
++            "PASS_MACHINE ≠ linguistica completa"
++        )
++        self._fill_table()
++        negp = OUT / "NEGATIVES_S00.json"
++        self._negs = []
++        if negp.exists():
++            self._negs = json.loads(negp.read_text(encoding="utf-8")).get("negatives") or []
++        self.neg_list.setRowCount(len(self._negs))
++        for i, n in enumerate(self._negs):
++            self.neg_list.setItem(i, 0, QTableWidgetItem(str(n.get("id", ""))))
++            self.neg_list.setItem(i, 1, QTableWidgetItem(str(n.get("detected"))))
++            self.neg_list.setItem(i, 2, QTableWidgetItem(str(n.get("status", "OK"))))
++        self._load_preview()
++
++    def _fill_table(self) -> None:
++        filt = self.filter_box.currentData() or "all"
++        rows = self._rows
++        if filt == "FAIL":
++            rows = [r for r in rows if r.get("overall_machine") == "FAIL"]
++        elif filt == "valence_unknown":
++            rows = [r for r in rows if r.get("valence") == "UNKNOWN"]
++        self._view_rows = rows
++        self.table.setRowCount(len(rows))
++        for i, r in enumerate(rows):
++            lv = f"F={r.get('PASS_FORMAL')} S={r.get('PASS_SCHEMA')} V={r.get('valence')}"
++            vals = [r.get("trace_id", ""), r.get("surface", ""), r.get("overall_machine", ""),
++                    lv, r.get("notes", "")]
++            for j, val in enumerate(vals):
++                self.table.setItem(i, j, QTableWidgetItem(str(val)))
++
++    def _load_preview(self) -> None:
++        p = OUT / "S01_EXPERIMENTAL_PAGES.json"
++        self._pages = []
++        if p.exists():
++            self._pages = json.loads(p.read_text(encoding="utf-8")).get("pages") or []
++        n = len(self._pages)
++        self.page_spin.blockSignals(True)
++        self.page_spin.setMaximum(max(1, n))
++        self.page_spin.setValue(1)
++        self.page_spin.blockSignals(False)
++        self.page_total.setText(f"/ {n}")
++        self._show_page(1)
++
++    def _show_page(self, idx: int) -> None:
++        if not self._pages:
++            self.preview.setPlainText("Nessuna preview. Esegui Micro-gate.")
++            return
++        i = max(0, min(idx - 1, len(self._pages) - 1))
++        page = self._pages[i]
++        self.preview.setPlainText(
++            f"{page.get('page_id')} · {page.get('symbol')}\n"
++            f"{', '.join(page.get('form_set') or [])}"
++        )
++
++    def _fill_cands(self, payload: dict) -> None:
++        roles = payload.get("roles") or {}
++        rows = []
++        for sym, block in roles.items():
++            base = len(self._exp_lex.get(sym) or [])
++            others = [len(self._exp_lex[s]) for s in ORDER if s != sym]
++            for c in block.get("candidates") or []:
++                g = S01.combinatorial_growth(base, 1, others)
++                rows.append((sym, c, g))
++        self._cands = rows
++        self.cand_table.setRowCount(len(rows))
++        for i, (sym, c, g) in enumerate(rows):
++            vals = [sym, c.get("form"), c.get("via"), c.get("pertinent_tag"),
++                    c.get("familiarity_score"), f"+{g['tuples_added']}"]
++            for j, v in enumerate(vals):
++                self.cand_table.setItem(i, j, QTableWidgetItem(str(v)))
++
++    def _on_select(self) -> None:
++        idxs = self.table.selectedIndexes()
++        if not idxs:
++            return
++        r = self._view_rows[idxs[0].row()]
++        words = r.get("words") or str(r.get("surface", "")).split()
++        if str(LAB) not in sys.path:
++            sys.path.insert(0, str(LAB))
++        from symbolic.verify_trace import verify_trace
++
++        fam = self._family()
++        pages = OUT / "S01_EXPERIMENTAL_PAGES.json"
++        if self._corpus == "S01" and pages.exists():
++            fam["lexica"] = (
++                json.loads(pages.read_text(encoding="utf-8")).get("lexica") or fam["lexica"]
++            )
++        vr = verify_trace(list(words), list(ORDER), family=fam)
++        self.detail.setPlainText(
++            f"traccia={r.get('surface')}\noverall={vr.get('overall_machine')} "
++            f"F={vr.get('PASS_FORMAL')} S={vr.get('PASS_SCHEMA')} "
++            f"V={vr.get('valence', {}).get('status')}\n"
++            f"{vr.get('compatibility_note')}\n"
++            + json.dumps({"valence": vr.get("valence")}, ensure_ascii=False, indent=2)[:1200]
++        )
++
++    def _on_neg(self) -> None:
++        idxs = self.neg_list.selectedIndexes()
++        if idxs:
++            self.neg_detail.setPlainText(
++                json.dumps(self._negs[idxs[0].row()], ensure_ascii=False, indent=2)
++            )
++
++    def _verify_exp(self) -> None:
++        lex, norm = self._lex_from_ui()
++        res = SX.verify_experiment(lex, d=self.spin_d.value(), r_max=self.spin_r.value())
++        self.exp_lab.setText((norm + " · " if norm else "") + (res.get("human") or ""))
++        self.exp_detail.setPlainText(json.dumps(res.get("counts"), ensure_ascii=False))
++
++    def _start_job(self, kind: str, **kwargs) -> None:
++        if self._worker and self._worker.isRunning():
++            QMessageBox.information(self, "Lavoro", "Già in corso — Annulla o attendi.")
++            return
++        self.exp_lab.setText(f"{kind} in corso…")
++        self._worker = JobWorker(kind, **kwargs)
++        self._worker.done.connect(self._on_job_done)
++        self._worker.failed.connect(lambda e: self.exp_lab.setText("Errore: " + e))
++        self._worker.start()
++
++    def _search(self) -> None:
++        self._start_job(
++            "search",
++            mode=self.mode_box.currentData() or "autonomous",
++            symbol=self.role_box.currentData() or None,
++        )
++
++    def _micro_gate(self) -> None:
++        self._start_job("gate")
++
++    def _cancel(self) -> None:
++        if self._worker:
++            self._worker.cancel()
++            self.exp_lab.setText("Annullamento richiesto.")
++
++    def _on_job_done(self, payload: dict) -> None:
++        if payload.get("cancelled"):
++            self.exp_lab.setText("Operazione annullata.")
++            return
++        if "roles" in payload:
++            self._fill_cands(payload)
++            self.exp_lab.setText(
++                f"Ricerca {payload.get('mode')} ok · CURRENT={payload.get('current_unchanged')}"
++            )
++            roles = payload.get("roles") or {}
++            self.exp_detail.setPlainText(json.dumps({
++                "metrics": {s: roles.get(s, {}).get("metrics") for s in ORDER},
++                "ranking_comparison": {
++                    s: roles.get(s, {}).get("ranking_comparison") for s in ORDER
++                },
++            }, ensure_ascii=False, indent=2))
++            return
++        self.exp_lab.setText(
++            f"Micro-gate {payload.get('status')} nuove={payload.get('auto_new_per_symbol')} "
++            f"CURRENT={payload.get('current_unchanged')}"
++        )
++        self.exp_detail.setPlainText(json.dumps({
++            "product": payload.get("product"),
++            "levels": payload.get("levels_summary"),
++            "matched": payload.get("matched_readings"),
++        }, ensure_ascii=False, indent=2))
++        prop = payload.get("proposal") or {}
++        if prop.get("expanded_lexica"):
++            self._set_lex(prop["expanded_lexica"])
++        self.corpus_box.setCurrentIndex(1)
++        self.refresh()
++
++    def _add_cand(self) -> None:
++        idxs = self.cand_table.selectedIndexes()
++        if not idxs:
++            QMessageBox.information(self, "Candidati", "Seleziona una riga.")
++            return
++        sym, c, _ = self._cands[idxs[0].row()]
++        lex, _ = self._lex_from_ui()
++        form = c.get("form")
++        if form and form not in lex[sym]:
++            lex[sym].append(form)
++            self._set_lex(lex)
++        self.detail.setPlainText(json.dumps(c, ensure_ascii=False, indent=2)[:1500])
++
++    def _remove_word(self) -> None:
++        lex, _ = self._lex_from_ui()
++        sym = self.role_box.currentData() or "square"
++        if lex[sym]:
++            lex[sym] = lex[sym][:-1]
++            self._set_lex(lex)
++
++    def _export_ed(self) -> None:
++        path, _ = QFileDialog.getSaveFileName(
++            self, "Esporta", str(OUT / f"export_{self._corpus}.jsonl")
++        )
++        if path:
++            Path(path).write_text(
++                "\n".join(json.dumps(r, ensure_ascii=False) for r in self._rows) + "\n",
++                encoding="utf-8",
++            )
++
++    def _import_ed(self) -> None:
++        path, _ = QFileDialog.getOpenFileName(self, "Importa", str(OUT))
++        if not path:
++            return
++        from app.services import editorial_io as EO
++
++        rows = [
++            json.loads(l)
++            for l in Path(path).read_text(encoding="utf-8").splitlines()
++            if l.strip()
++        ]
++        target = OUT / (
++            "TRACES_S01_EDITORIAL.jsonl" if self._corpus == "S01" else "TRACES_81_EDITORIAL.jsonl"
++        )
++        existing = EO.load_editorial(target)
++        rep = EO.merge_editorial(rows, existing, target_path=target)
++        self.refresh()
++        QMessageBox.information(
++            self, "Import", f"accettate={rep['accepted']} rifiutate={rep['rejected_n']}"
++        )
+
+## app/views/symbolic_lab_jobs.py
+diff --git a/app/views/symbolic_lab_jobs.py b/app/views/symbolic_lab_jobs.py
+new file mode 100644
+index 0000000..e28d250
+--- /dev/null
++++ b/app/views/symbolic_lab_jobs.py
+@@ -0,0 +1,37 @@
++"""Worker QThread per ricerca/micro-gate S01 (annullabili)."""
++from __future__ import annotations
++
++from PySide6.QtCore import QThread, Signal
++
++from app.services import s01_actions as S01
++
++
++class JobWorker(QThread):
++    done = Signal(dict)
++    failed = Signal(str)
++
++    def __init__(self, kind: str, **kwargs) -> None:
++        super().__init__()
++        self.kind = kind
++        self.kwargs = kwargs
++        self.cancel_flag = [False]
++
++    def cancel(self) -> None:
++        self.cancel_flag[0] = True
++
++    def run(self) -> None:
++        try:
++            if self.kind == "search":
++                payload = S01.search_candidates(
++                    self.kwargs.get("symbol"),
++                    mode=self.kwargs.get("mode") or "autonomous",
++                    cancel_flag=self.cancel_flag,
++                )
++            else:
++                payload = S01.run_micro_gate(cancel_flag=self.cancel_flag)
++            if self.cancel_flag[0]:
++                self.done.emit({"cancelled": True, "kind": self.kind})
++            else:
++                self.done.emit(payload)
++        except Exception as e:  # noqa: BLE001
++            self.failed.emit(str(e))
+
+## app/services/s01_actions.py
+diff --git a/app/services/s01_actions.py b/app/services/s01_actions.py
+new file mode 100644
+index 0000000..a0b6cf7
+--- /dev/null
++++ b/app/services/s01_actions.py
+@@ -0,0 +1,96 @@
++"""Azioni laboratorio S01 (ricerca/espansione) senza toccare CURRENT."""
++from __future__ import annotations
++
++import json
++from typing import Any
++
++from app.adapters.paths import LAB, ensure_lab_on_path
++from app.services.symbolic_experiment import current_book_hash, verify_experiment
++
++OUT = LAB / "symbolic" / "out"
++ORDER = ("square", "triangle", "rhombus", "circle")
++
++
++def search_candidates(
++    symbol: str | None = None,
++    *,
++    mode: str = "autonomous",
++    strategy: str = "familiarity_proxy",
++    cancel_flag: list | None = None,
++) -> dict[str, Any]:
++    ensure_lab_on_path()
++    from symbolic.candidate_search import query_role_candidates, search_all_roles
++
++    h0 = current_book_hash()
++    if symbol:
++        data = {
++            symbol: query_role_candidates(
++                symbol,
++                mode=mode,  # type: ignore[arg-type]
++                max_keep=30,
++                strategy=strategy,  # type: ignore[arg-type]
++                cancel_flag=cancel_flag,
++            )
++        }
++        payload: dict[str, Any] = {
++            "roles": data,
++            "mode": mode,
++            "strategy": strategy,
++            "symbol": symbol,
++        }
++    else:
++        payload = search_all_roles(
++            mode=mode,  # type: ignore[arg-type]
++            exclude_original=True,
++            max_keep=30,
++            strategy=strategy,  # type: ignore[arg-type]
++            cancel_flag=cancel_flag,
++        )
++    payload["current_hash_before"] = h0
++    payload["current_hash_after"] = current_book_hash()
++    payload["current_unchanged"] = payload["current_hash_before"] == payload["current_hash_after"]
++    OUT.mkdir(parents=True, exist_ok=True)
++    name = "S01_CANDIDATES_AUTO.json" if mode == "autonomous" else "S01_CANDIDATES_GUIDED.json"
++    (OUT / name).write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
++    (OUT / "S01_CANDIDATES.json").write_text(
++        json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8"
++    )
++    return payload
++
++
++def run_micro_gate(cancel_flag: list | None = None) -> dict[str, Any]:
++    ensure_lab_on_path()
++    from symbolic.expansion_s01 import micro_gate_s01
++
++    h0 = current_book_hash()
++    report = micro_gate_s01(cancel_flag=cancel_flag)
++    report["current_hash_before"] = h0
++    report["current_hash_after"] = current_book_hash()
++    report["current_unchanged"] = report["current_hash_before"] == report["current_hash_after"]
++    return report
++
++
++def verify_expanded_lexica(lexica: dict[str, list[str]], *, d: int, r_max: int) -> dict[str, Any]:
++    return verify_experiment(lexica, d=d, r_max=r_max)
++
++
++def combinatorial_growth(base_n: int, new_n: int, other_sizes: list[int]) -> dict[str, int]:
++    prod_base = base_n
++    for x in other_sizes:
++        prod_base *= x
++    prod_new = base_n + new_n
++    for x in other_sizes:
++        prod_new *= x
++    return {
++        "tuples_before": prod_base,
++        "tuples_after": prod_new,
++        "tuples_added": prod_new - prod_base,
++    }
++
++
++def load_corpus(name: str) -> list[dict]:
++    from app.services.editorial_io import load_editorial
++
++    if name == "S01":
++        return load_editorial(OUT / "TRACES_S01_EDITORIAL.jsonl")
++    return load_editorial(OUT / "TRACES_81_EDITORIAL.jsonl")
+
+## app/services/editorial_io.py
+diff --git a/app/services/editorial_io.py b/app/services/editorial_io.py
+new file mode 100644
+index 0000000..1cc6f9b
+--- /dev/null
++++ b/app/services/editorial_io.py
+@@ -0,0 +1,105 @@
++"""Import/export annotazioni editoriali (scala S0-S3/UNKNOWN)."""
++from __future__ import annotations
++
++import json
++from pathlib import Path
++from typing import Any
++
++from app.adapters.paths import LAB
++
++OUT = LAB / "symbolic" / "out"
++EDITORIAL_SCALE = {"S0", "S1", "S2", "S3", "UNKNOWN"}
++
++
++def load_editorial(path: Path | None = None) -> list[dict]:
++    ep = path or (OUT / "TRACES_81_EDITORIAL.jsonl")
++    rows = []
++    if not ep.exists():
++        return rows
++    for line in ep.read_text(encoding="utf-8").splitlines():
++        if line.strip():
++            rows.append(json.loads(line))
++    return rows
++
++
++def save_editorial(rows: list[dict], path: Path | None = None) -> Path:
++    ep = path or (OUT / "TRACES_81_EDITORIAL.jsonl")
++    ep.write_text(
++        "\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n",
++        encoding="utf-8",
++    )
++    return ep
++
++
++def validate_editorial_row(row: dict, known_ids: set[str], known_surfaces: set[str]) -> str | None:
++    if not isinstance(row, dict):
++        return "not_object"
++    tid = row.get("trace_id")
++    surf = row.get("surface")
++    if not tid or not isinstance(tid, str):
++        return "missing_trace_id"
++    if not surf or not isinstance(surf, str):
++        return "missing_surface"
++    if known_ids and tid not in known_ids:
++        return "unknown_trace_id"
++    if known_surfaces and surf not in known_surfaces:
++        return "surface_not_in_canon"
++    if "S_human" in row and row.get("S_human") not in EDITORIAL_SCALE:
++        return "invalid_S_human_scale"
++    if "S_ai_assisted" in row and row.get("S_ai_assisted") is not None:
++        if row.get("S_ai_assisted") not in EDITORIAL_SCALE:
++            return "invalid_S_ai_assisted_scale"
++    if "provenance" in row and row.get("provenance") is not None:
++        if not isinstance(row.get("provenance"), str):
++            return "invalid_provenance_type"
++    for key in ("notes", "editorial_tags"):
++        if key in row and row[key] is not None and not isinstance(row[key], (str, list)):
++            return f"invalid_{key}_type"
++    return None
++
++
++def merge_editorial(
++    incoming: list[dict],
++    existing: list[dict] | None = None,
++    *,
++    target_path: Path | None = None,
++) -> dict[str, Any]:
++    base = existing if existing is not None else load_editorial(target_path)
++    by_id = {str(r.get("trace_id")): dict(r) for r in base if r.get("trace_id")}
++    known_ids = set(by_id)
++    known_surfaces = {str(r.get("surface")) for r in base if r.get("surface")}
++    accepted = 0
++    rejected = []
++    for row in incoming:
++        err = validate_editorial_row(row, known_ids, known_surfaces)
++        if err:
++            rejected.append({"row": row, "reason": err})
++            continue
++        tid = str(row["trace_id"])
++        cur = by_id.get(tid)
++        if cur is None:
++            rejected.append({"row": row, "reason": "unknown_trace_id"})
++            continue
++        # valida superficie PRIMA di mutare il record
++        if row.get("surface") != cur.get("surface"):
++            rejected.append({"row": row, "reason": "surface_mismatch_canon"})
++            continue
++        updated = dict(cur)
++        for key in ("S_human", "S_ai_assisted", "notes", "editorial_tags", "provenance"):
++            if key in row:
++                updated[key] = row[key]
++        by_id[tid] = updated
++        accepted += 1
++    merged = list(by_id.values())
++    order = [str(r.get("trace_id")) for r in base]
++    if order:
++        pos = {t: i for i, t in enumerate(order)}
++        merged.sort(key=lambda r: pos.get(str(r.get("trace_id")), 10**9))
++    path = save_editorial(merged, target_path)
++    return {
++        "path": str(path),
++        "accepted": accepted,
++        "rejected_n": len(rejected),
++        "rejected": rejected[:20],
++        "preserved_previous": True,
++    }
+
+## Esperimenti/r00_u01_k0_lo/symbolic/candidate_search.py
+diff --git a/Esperimenti/r00_u01_k0_lo/symbolic/candidate_search.py b/Esperimenti/r00_u01_k0_lo/symbolic/candidate_search.py
+new file mode 100644
+index 0000000..fcce5fc
+--- /dev/null
++++ b/Esperimenti/r00_u01_k0_lo/symbolic/candidate_search.py
+@@ -0,0 +1,323 @@
++"""Ricerca candidati Morph-it: guidata (A) vs autonoma (B); ranking confrontabile."""
++from __future__ import annotations
++
++import re
++import time
++from itertools import product as iproduct
++from typing import Any, Literal
++
++from symbolic import family_spec as FS
++from symbolic.freq_rank import (
++    compare_strategies,
++    enrich_candidate,
++    sort_candidates,
++    stratified_prefixes,
++)
++from symbolic.morph_lock import connect, lock_word, resolve_db
++from symbolic.morph_tags import ROLE_SPECS, sql_patterns_for_role
++from symbolic.verify_trace import verify_trace
++
++Mode = Literal["guided", "autonomous"]
++Strategy = Literal["alpha_poly", "familiarity_proxy"]
++
++_RE_OK = re.compile(r"^[A-Za-zÀ-ÖØ-öø-ÿ']+$")
++_BLACK_SUB = ("ndranghet", "mafia", "camorr", "drog", "porno", "http", "www")
++ORDER = list(FS.SYMBOLS)
++MAX_CROSS = 400
++
++SEED_FORMS: dict[str, tuple[str, ...]] = {
++    "square": ("ascolti", "trovi", "custodisci", "ricordi", "segui", "apri"),
++    "triangle": ("lentamente", "pienamente", "sinceramente", "fortemente"),
++    "rhombus": ("profonde", "antiche", "silenziose", "segrete", "aperte", "vive"),
++    "circle": ("ferite", "tracce", "memorie", "parole", "soglie", "radici"),
++}
++
++
++def _unusual(form: str, lemma: str) -> bool:
++    if any(ch.isdigit() for ch in form) or "-" in form or form.startswith("'"):
++        return True
++    if len(form) > 16 or len(form) < 4:
++        return True
++    low = (form + " " + lemma).lower()
++    return any(b in low for b in _BLACK_SUB)
++
++
++def _acceptable_surface(form: str) -> bool:
++    if not form or not _RE_OK.match(form):
++        return False
++    if any(ch.isdigit() for ch in form) or (form[0].isupper() and "." in form):
++        return False
++    return 4 <= len(form) <= 16
++
++
++def _matched_summary(lock_res: dict) -> list[dict]:
++    out = []
++    for m in lock_res.get("matched") or []:
++        out.append(
++            {
++                "form": m.get("form"),
++                "lemma": m.get("lemma"),
++                "tag": m.get("tag"),
++                "parsed": m.get("parsed"),
++            }
++        )
++    return out
++
++
++def _scan_stratified(con, patterns: list[str], per_bucket: int) -> list[tuple]:
++    """Campiona per prefisso A-Z: non equivale a ricerca globale esaustiva."""
++    rows_out: list[tuple] = []
++    seen: set[str] = set()
++    prefixes = stratified_prefixes(13)
++    for pat in patterns:
++        for pref in prefixes:
++            if pat == "ADV":
++                sql = (
++                    "SELECT form, lemma, tag FROM morph WHERE tag = ? "
++                    "AND lower(substr(form,1,1)) = ? "
++                    "ORDER BY form COLLATE NOCASE LIMIT ?"
++                )
++                rows = con.execute(sql, (pat, pref, per_bucket)).fetchall()
++            else:
++                sql = (
++                    "SELECT form, lemma, tag FROM morph WHERE (tag = ? OR tag LIKE ?) "
++                    "AND lower(substr(form,1,1)) = ? "
++                    "ORDER BY form COLLATE NOCASE LIMIT ?"
++                )
++                rows = con.execute(sql, (pat, pat + "+%", pref, per_bucket)).fetchall()
++            for form, lemma, tag in rows:
++                if form in seen:
++                    continue
++                seen.add(form)
++                rows_out.append((form, lemma, tag, "tag_scan_stratified"))
++    return rows_out
++
++
++def query_role_candidates(
++    symbol: str,
++    *,
++    mode: Mode = "autonomous",
++    per_bucket: int = 40,
++    max_keep: int = 40,
++    exclude: set[str] | None = None,
++    strategy: Strategy = "familiarity_proxy",
++    con=None,
++    cancel_flag: list | None = None,
++) -> dict[str, Any]:
++    t0 = time.perf_counter()
++    own = con is None
++    if own:
++        con = connect()
++    exclude = set(exclude or [])
++    patterns = sql_patterns_for_role(symbol)
++    initial: list[dict[str, Any]] = []
++    seen: set[str] = set()
++    try:
++        db_path = str(resolve_db())
++        if mode == "guided":
++            for form in SEED_FORMS.get(symbol) or ():
++                if cancel_flag and cancel_flag[0]:
++                    break
++                rows = con.execute(
++                    "SELECT form, lemma, tag FROM morph WHERE form = ?", (form,)
++                ).fetchall()
++                for f, lemma, tag in rows:
++                    if f in seen:
++                        continue
++                    seen.add(f)
++                    initial.append(
++                        {"form": f, "lemma": lemma, "tag": tag, "via": "seed_lookup"}
++                    )
++        for form, lemma, tag, via in _scan_stratified(con, patterns, per_bucket):
++            if cancel_flag and cancel_flag[0]:
++                break
++            if form in seen:
++                continue
++            seen.add(form)
++            initial.append({"form": form, "lemma": lemma, "tag": tag, "via": via})
++        filtered = []
++        for row in initial:
++            if row["form"] in exclude or not _acceptable_surface(row["form"]):
++                continue
++            filtered.append(
++                {**row, "unusual": _unusual(row["form"], row["lemma"] or "")}
++            )
++        verified = []
++        incompatible = []
++        unknown = []
++        for row in filtered:
++            if cancel_flag and cancel_flag[0]:
++                break
++            r = lock_word(row["form"], FS.LOCK[symbol], con, symbol=symbol)
++            matched = _matched_summary(r)
++            # coerenza: matched.form deve coincidere con la forma interrogata
++            matched = [m for m in matched if m.get("form") == row["form"]]
++            entry = enrich_candidate(
++                {
++                    **row,
++                    "lock_status": r["status"] if matched or r["status"] != "PASS" else "FAIL",
++                    "matched_n": len(matched),
++                    "matched_readings": matched,
++                    "readings_n": r.get("readings_n"),
++                    "pertinent_tag": (matched[0]["tag"] if matched else None),
++                    "source": "morphit_048",
++                    "db": db_path,
++                    "role_spec": ROLE_SPECS.get(symbol),
++                    "mode": mode,
++                },
++                con,
++            )
++            if r["status"] == "PASS" and matched:
++                entry["lock_status"] = "PASS"
++                verified.append(entry)
++            elif r["status"] == "UNKNOWN":
++                unknown.append(entry)
++            else:
++                incompatible.append(entry)
++        kept = sort_candidates(verified, strategy=strategy)[:max_keep]
++        cmp = compare_strategies(verified, top_n=min(20, len(verified)))
++        return {
++            "symbol": symbol,
++            "mode": mode,
++            "strategy": strategy,
++            "role": ROLE_SPECS.get(symbol),
++            "coverage_note": (
++                "scan stratificato A-Z per prefisso; NON ricerca globale esaustiva"
++            ),
++            "metrics": {
++                "initial": len(initial),
++                "filtered": len(filtered),
++                "verified": len(verified),
++                "incompatible": len(incompatible),
++                "unknown": len(unknown),
++                "kept": len(kept),
++                "seconds": round(time.perf_counter() - t0, 3),
++                "db": db_path,
++                "scan": "stratified_prefix",
++                "per_bucket": per_bucket,
++                "ranking": strategy,
++                "cancelled": bool(cancel_flag and cancel_flag[0]),
++            },
++            "candidates": kept,
++            "ranking_comparison": cmp,
++            "incompatible_sample": incompatible[:8],
++            "unknown_sample": unknown[:5],
++            "filters_doc": [
++                "mode guided|autonomous",
++                "autonomous: no SEED_FORMS",
++                "surface 4-16 alpha",
++                "matched_readings: form==query e ROLE_SPECS",
++                "ranking familiarity_proxy vs alpha_poly",
++            ],
++        }
++    finally:
++        if own:
++            con.close()
++
++
++def cross_check_with_family(
++    symbol: str,
++    form: str,
++    base_lexica: dict[str, list[str]] | None = None,
++    *,
++    max_traces: int = MAX_CROSS,
++) -> dict[str, Any]:
++    lex = {k: list(v) for k, v in (base_lexica or FS.LEXICA).items()}
++    if form not in lex[symbol]:
++        lex[symbol] = list(lex[symbol]) + [form]
++    pools = []
++    for s in ORDER:
++        if s == symbol:
++            pools.append([form])
++        else:
++            pools.append(list(lex[s]))
++    theoretical = 1
++    for p in pools:
++        theoretical *= max(len(p), 0)
++    if theoretical == 0:
++        return {
++            "symbol": symbol,
++            "form": form,
++            "combos_total_theoretical": 0,
++            "combos_checked": 0,
++            "compatible": False,
++            "status": "INVALID",
++            "reason": "empty_product",
++        }
++    if theoretical > max_traces:
++        return {
++            "symbol": symbol,
++            "form": form,
++            "combos_total_theoretical": theoretical,
++            "combos_checked": 0,
++            "compatible": False,
++            "status": "BLOCKED",
++            "reason": f"theoretical={theoretical}>{max_traces}",
++        }
++    family = {"symbols": ORDER, "lexica": lex, "lock": FS.LOCK}
++    traces = [
++        verify_trace(list(t), list(ORDER), family=family) for t in iproduct(*pools)
++    ]
++    n_pass = sum(1 for t in traces if t.get("overall_machine") == "PASS_MACHINE")
++    n_fail = sum(1 for t in traces if t.get("overall_machine") == "FAIL")
++    n_val_unk = sum(
++        1 for t in traces if (t.get("valence") or {}).get("status") == "UNKNOWN"
++    )
++    n_val_pass = sum(
++        1 for t in traces if (t.get("valence") or {}).get("status") == "PASS"
++    )
++    compatible_machine = n_fail == 0 and n_pass == len(traces) and len(traces) > 0
++    compatible_valence = compatible_machine and n_val_unk == 0 and n_val_pass == len(traces)
++    return {
++        "symbol": symbol,
++        "form": form,
++        "combos_checked": len(traces),
++        "combos_total_theoretical": theoretical,
++        "pass": n_pass,
++        "fail": n_fail,
++        "unknown_valence_traces": n_val_unk,
++        "valence_pass_traces": n_val_pass,
++        "other": len(traces) - n_pass - n_fail,
++        "compatible_machine": compatible_machine,
++        "compatible_valence_documented": compatible_valence,
++        # selezione espansione: richiede anche valenza documentata
++        "compatible": compatible_valence,
++        "status": "FULL",
++        "sample_fail": [
++            t.get("surface") for t in traces if t.get("overall_machine") == "FAIL"
++        ][:5],
++    }
++
++
++def search_all_roles(
++    *,
++    mode: Mode = "autonomous",
++    exclude_original: bool = True,
++    max_keep: int = 25,
++    strategy: Strategy = "familiarity_proxy",
++    cancel_flag: list | None = None,
++) -> dict[str, Any]:
++    exclude_map = {s: set(FS.LEXICA[s]) if exclude_original else set() for s in ORDER}
++    con = connect()
++    try:
++        by = {
++            sym: query_role_candidates(
++                sym,
++                mode=mode,
++                max_keep=max_keep,
++                exclude=exclude_map[sym],
++                strategy=strategy,
++                con=con,
++                cancel_flag=cancel_flag,
++            )
++            for sym in ORDER
++        }
++        return {
++            "mode": mode,
++            "strategy": strategy,
++            "roles": by,
++            "family_id": FS.FAMILY_ID,
++            "original_lexica": FS.LEXICA,
++        }
++    finally:
++        con.close()
+
+## Esperimenti/r00_u01_k0_lo/symbolic/expansion_s01.py
+diff --git a/Esperimenti/r00_u01_k0_lo/symbolic/expansion_s01.py b/Esperimenti/r00_u01_k0_lo/symbolic/expansion_s01.py
+new file mode 100644
+index 0000000..7431d0d
+--- /dev/null
++++ b/Esperimenti/r00_u01_k0_lo/symbolic/expansion_s01.py
+@@ -0,0 +1,378 @@
++"""Espansione S01 — retry candidati entro budget; gate = autonomous."""
++from __future__ import annotations
++
++import hashlib
++import json
++import time
++from pathlib import Path
++from typing import Any
++
++from symbolic import family_spec as FS
++from symbolic.candidate_search import cross_check_with_family, search_all_roles
++from symbolic.combinatorics import cartesian, subsets
++from symbolic.freq_rank import compare_strategies
++from symbolic.preflight import preflight_book, preflight_symbol
++from symbolic.valence_rules import check_od_frame
++from symbolic.verify_trace import verify_trace
++
++ROOT = Path(__file__).resolve().parents[1]
++OUT = ROOT / "symbolic" / "out"
++ORDER = list(FS.SYMBOLS)
++ATTEMPT_BUDGET = 40  # tentativi per ruolo (indipendente da max_new)
++
++
++def stable_trace_id(family_id: str, words: list[str], symbols: list[str]) -> str:
++    raw = family_id + "|" + "|".join(symbols) + "|" + "|".join(words)
++    return "tr_" + hashlib.sha256(raw.encode("utf-8")).hexdigest()[:16]
++
++
++def _pick_autonomous(
++    candidates: list[dict],
++    *,
++    require_valence_pass: bool = False,
++) -> tuple[dict | None, str]:
++    for c in candidates:
++        if c.get("via") == "seed_lookup":
++            continue
++        if require_valence_pass and not _valence_ok_for_square(c.get("form") or ""):
++            continue
++        if not c.get("unusual") and c.get("matched_readings"):
++            return c, "autonomous_familiarity_rank"
++    for c in candidates:
++        if c.get("via") == "seed_lookup":
++            continue
++        if require_valence_pass and not _valence_ok_for_square(c.get("form") or ""):
++            continue
++        return c, "autonomous_fallback"
++    return None, "none"
++
++
++def _pick_guided(candidates: list[dict]) -> tuple[dict | None, str]:
++    for c in candidates:
++        if c.get("via") == "seed_lookup" and c.get("matched_readings"):
++            return c, "guided_seed_preferred"
++    if candidates:
++        return candidates[0], "guided_rank_fallback"
++    return None, "none"
++
++
++def _valence_ok_for_square(form: str) -> bool:
++    st = check_od_frame(form).get("status")
++    return st == "PASS"  # UNKNOWN/FAIL non selezionati per espansione square
++
++
++def propose_expansion(
++    max_new_per_role: int = 1,
++    *,
++    mode: str = "autonomous",
++    attempt_budget: int = ATTEMPT_BUDGET,
++    cancel_flag: list | None = None,
++) -> dict[str, Any]:
++    t0 = time.perf_counter()
++    search = search_all_roles(
++        mode=mode,  # type: ignore[arg-type]
++        exclude_original=True,
++        max_keep=80,
++        strategy="familiarity_proxy",
++        cancel_flag=cancel_flag,
++    )
++    proposed: dict[str, list[dict]] = {}
++    notes = []
++    context_incompat: list[dict] = []
++    attempts_log: list[dict] = []
++    for sym in ORDER:
++        if cancel_flag and cancel_flag[0]:
++            break
++        cands = list(search["roles"][sym]["candidates"])
++        chosen = []
++        used: set[str] = set()
++        attempts = 0
++        while len(chosen) < max_new_per_role and attempts < attempt_budget:
++            if cancel_flag and cancel_flag[0]:
++                break
++            pool = [c for c in cands if c["form"] not in used]
++            need_val = sym == "square" and mode == "autonomous"
++            pick, how = (
++                _pick_autonomous(pool, require_valence_pass=need_val)
++                if mode == "autonomous"
++                else _pick_guided(pool)
++            )
++            if not pick:
++                attempts_log.append({"symbol": sym, "stop": "no_more_candidates"})
++                break
++            attempts += 1
++            used.add(pick["form"])
++            # lessico temporaneo con gia' scelti in questo round
++            tmp = {s: list(FS.LEXICA[s]) for s in ORDER}
++            for s2, items in proposed.items():
++                for it in items:
++                    if it["form"] not in tmp[s2]:
++                        tmp[s2].append(it["form"])
++            for it in chosen:
++                if it["form"] not in tmp[sym]:
++                    tmp[sym].append(it["form"])
++            cross = cross_check_with_family(sym, pick["form"], tmp)
++            item = {
++                "form": pick["form"],
++                "lemma": pick.get("lemma"),
++                "via": pick.get("via"),
++                "mode": mode,
++                "selection": how,
++                "matched_readings": pick.get("matched_readings"),
++                "pertinent_tag": pick.get("pertinent_tag"),
++                "familiarity_score": pick.get("familiarity_score"),
++                "cross_check": cross,
++                "auto_discovered": mode == "autonomous" and pick.get("via") != "seed_lookup",
++                "editorial_human": "UNKNOWN",
++                "attempt_n": attempts,
++            }
++            if not cross.get("compatible"):
++                context_incompat.append(
++                    {
++                        "symbol": sym,
++                        "form": pick["form"],
++                        "kept_in_general_lexicon": True,
++                        "incompatible_in_family_context": True,
++                        "cross": cross,
++                    }
++                )
++                attempts_log.append(
++                    {"symbol": sym, "form": pick["form"], "reject": "cross_fail", "attempt": attempts}
++                )
++                continue
++            chosen.append(item)
++            notes.append(
++                f"{sym}:{pick['form']} via={pick.get('via')} sel={how} "
++                f"fam={pick.get('familiarity_score')} cross={cross.get('status')}"
++            )
++            attempts_log.append(
++                {"symbol": sym, "form": pick["form"], "accept": True, "attempt": attempts}
++            )
++        proposed[sym] = chosen
++    expanded = {s: list(FS.LEXICA[s]) + [c["form"] for c in proposed[s]] for s in ORDER}
++    # compatibilita' multi-new insieme
++    multi = None
++    if all(proposed[s] for s in ORDER):
++        multi = verify_lexica_product(expanded, max_product=400, label="multi_new_together")
++    rank_cmp = {
++        s: (search["roles"][s].get("ranking_comparison") or {}) for s in ORDER
++    }
++    return {
++        "mode": mode,
++        "attempt_budget": attempt_budget,
++        "attempts_log": attempts_log,
++        "search_metrics": {s: search["roles"][s]["metrics"] for s in ORDER},
++        "ranking_comparison": rank_cmp,
++        "proposed": proposed,
++        "expanded_lexica": expanded,
++        "original_lexica": dict(FS.LEXICA),
++        "multi_new_product": multi,
++        "editorial_notes": notes,
++        "context_incompatibilities": context_incompat,
++        "seconds": round(time.perf_counter() - t0, 3),
++        "note": (
++            "Gate = autonomous; retry entro attempt_budget; "
++            "square richiede valence PASS (evidenza positiva)."
++        ),
++    }
++
++
++def verify_lexica_product(
++    lexica: dict[str, list[str]],
++    *,
++    max_product: int = 400,
++    label: str = "exp",
++) -> dict[str, Any]:
++    sizes = [len(lexica[s]) for s in ORDER]
++    est = 1
++    for n in sizes:
++        est *= n
++    family = {"symbols": ORDER, "lexica": lexica, "lock": FS.LOCK}
++    if est == 0:
++        return {"ok": False, "reason": "empty_product", "product_n": 0}
++    if est > max_product:
++        return {
++            "ok": False,
++            "reason": "BLOCKED",
++            "product_n": est,
++            "verification_mode": "BLOCKED",
++        }
++    product = list(cartesian([lexica[s] for s in ORDER]))
++    traces = [verify_trace(list(t), list(ORDER), family=family) for t in product]
++    n_pass = sum(1 for t in traces if t["overall_machine"] == "PASS_MACHINE")
++    n_fail = sum(1 for t in traces if t["overall_machine"] == "FAIL")
++    n_formal = sum(1 for t in traces if t.get("PASS_FORMAL"))
++    n_schema = sum(1 for t in traces if t.get("PASS_SCHEMA"))
++    n_val_pass = sum(1 for t in traces if (t.get("valence") or {}).get("status") == "PASS")
++    n_val_unk = sum(
++        1 for t in traces if (t.get("valence") or {}).get("status") == "UNKNOWN"
++    )
++    ok_machine = n_fail == 0 and n_pass == len(traces) and len(traces) > 0
++    ok_valence = ok_machine and n_val_unk == 0 and n_val_pass == len(traces)
++    return {
++        "label": label,
++        "ok_machine": ok_machine,
++        "ok_valence_documented": ok_valence,
++        "ok": ok_valence,  # non vendere ok senza valenza documentata
++        "product_n": len(product),
++        "pass": n_pass,
++        "fail": n_fail,
++        "pass_formal_n": n_formal,
++        "pass_schema_n": n_schema,
++        "valence_pass_n": n_val_pass,
++        "valence_unknown_n": n_val_unk,
++        "verification_mode": "FULL",
++        "editorial_quality": "UNKNOWN_NOT_CERTIFIED",
++        "counterexamples": [
++            {"surface": t.get("surface"), "overall": t.get("overall_machine")}
++            for t in traces
++            if t["overall_machine"] == "FAIL"
++        ][:20],
++        "sizes": {s: len(lexica[s]) for s in ORDER},
++    }
++
++
++def micro_gate_s01(
++    *,
++    d: int = 2,
++    r_max: int = 3,
++    cancel_flag: list | None = None,
++) -> dict[str, Any]:
++    prop = propose_expansion(
++        max_new_per_role=1, mode="autonomous", cancel_flag=cancel_flag
++    )
++    guided = propose_expansion(
++        max_new_per_role=1, mode="guided", cancel_flag=cancel_flag
++    )
++    lex = prop["expanded_lexica"]
++    n_new = sum(len(prop["proposed"][s]) for s in ORDER)
++    pages_forms: dict[str, list[list[str]]] = {}
++    pre_reports = {}
++    for s in ORDER:
++        vocab = lex[s]
++        pages = [list(x) for x in subsets(vocab, d)] if len(set(vocab)) >= d else []
++        pages_forms[s] = pages
++        pre_reports[s] = preflight_symbol(vocab, pages, d=d, r_max=r_max)
++    product_n = 1
++    for s in ORDER:
++        product_n *= len(lex[s])
++    pre = preflight_book(pre_reports, product_n)
++    prod = verify_lexica_product(lex, max_product=400, label="micro_gate_auto")
++    auto_ok = all(len(prop["proposed"][s]) >= 1 for s in ORDER)
++    all_auto = all(
++        c.get("auto_discovered") for s in ORDER for c in prop["proposed"][s]
++    )
++    status = "PASS_MACHINE_EXPANSION"
++    if not auto_ok or not all_auto:
++        status = "PARTIAL"
++    if not pre.get("preflight_pass") or not prod.get("ok_machine"):
++        status = "PARTIAL"
++    # valenza UNKNOWN su tuple -> non dichiarare espansione pienamente documentata
++    if (prod.get("valence_unknown_n") or 0) > 0 or not prod.get("ok_valence_documented"):
++        status = "PARTIAL"
++    exp_pages = []
++    for s in ORDER:
++        for i, forms in enumerate(pages_forms[s]):
++            exp_pages.append(
++                {
++                    "page_id": f"s01_{s}_{i}",
++                    "symbol": s,
++                    "form_set": forms,
++                    "experimental": True,
++                }
++            )
++    family = {"symbols": ORDER, "lexica": lex, "lock": FS.LOCK}
++    rows = []
++    if prod.get("verification_mode") == "FULL":
++        for t in cartesian([lex[s] for s in ORDER]):
++            vr = verify_trace(list(t), list(ORDER), family=family)
++            tid = stable_trace_id(FS.FAMILY_ID + "_S01EXP", list(t), list(ORDER))
++            rows.append(
++                {
++                    "trace_id": tid,
++                    "surface": vr.get("surface"),
++                    "words": list(t),
++                    "overall_machine": vr.get("overall_machine"),
++                    "PASS_FORMAL": vr.get("PASS_FORMAL"),
++                    "PASS_SCHEMA": vr.get("PASS_SCHEMA"),
++                    "valence": (vr.get("valence") or {}).get("status"),
++                    "S_human": "UNKNOWN",
++                    "notes": "",
++                    "gate": "S01",
++                    "family_id": FS.FAMILY_ID + "_S01EXP",
++                }
++            )
++        prev_path = OUT / "TRACES_S01_EDITORIAL.jsonl"
++        prev = {}
++        if prev_path.is_file():
++            for line in prev_path.read_text(encoding="utf-8").splitlines():
++                if line.strip():
++                    old = json.loads(line)
++                    prev[old.get("trace_id")] = old
++        for r in rows:
++            old = prev.get(r["trace_id"]) or {}
++            for k in ("S_human", "S_ai_assisted", "notes", "editorial_tags", "provenance"):
++                if old.get(k) is not None:
++                    r[k] = old[k]
++        OUT.mkdir(parents=True, exist_ok=True)
++        prev_path.write_text(
++            "\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n",
++            encoding="utf-8",
++        )
++    # campione editoriale assistito (non certificazione)
++    editorial_sample = [
++        {"surface": r["surface"], "note": "UNKNOWN_human"} for r in rows[:8]
++    ]
++    report = {
++        "status": status,
++        "mode_gate": "autonomous",
++        "n_new_words": n_new,
++        "auto_new_per_symbol": {s: [c["form"] for c in prop["proposed"][s]] for s in ORDER},
++        "matched_readings": {
++            s: (prop["proposed"][s][0].get("matched_readings") if prop["proposed"][s] else None)
++            for s in ORDER
++        },
++        "guided_comparison": {
++            s: [c["form"] for c in guided["proposed"][s]] for s in ORDER
++        },
++        "proposal": prop,
++        "preflight": pre,
++        "product": prod,
++        "levels_summary": {
++            "formal_ok": prod.get("pass_formal_n"),
++            "schema_ok": prod.get("pass_schema_n"),
++            "valence_pass": prod.get("valence_pass_n"),
++            "valence_unknown": prod.get("valence_unknown_n"),
++            "editorial": "UNKNOWN_NOT_CERTIFIED",
++        },
++        "editorial_assist_sample": editorial_sample,
++        "experimental_pages": exp_pages,
++        "traces_n": len(rows),
++        "CERTIFIED": False,
++        "touches_current": False,
++        "R00": "PARTIAL",
++        "S01": True,
++        "S02": False,
++        "LOCK": False,
++    }
++    (OUT / "S01_EXPANSION_REPORT.json").write_text(
++        json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8"
++    )
++    (OUT / "S01_EXPERIMENTAL_PAGES.json").write_text(
++        json.dumps({"pages": exp_pages, "lexica": lex}, ensure_ascii=False, indent=2),
++        encoding="utf-8",
++    )
++    return report
++
++
++def incremental_one_slot(symbol: str, form: str) -> dict[str, Any]:
++    lex = {s: list(FS.LEXICA[s]) for s in ORDER}
++    if form not in lex[symbol]:
++        lex[symbol].append(form)
++    return {
++        "symbol": symbol,
++        "form": form,
++        "baseline": verify_lexica_product(FS.LEXICA, label="baseline_81"),
++        "expanded": verify_lexica_product(lex, label=f"plus_{symbol}_{form}"),
++        "cross": cross_check_with_family(symbol, form, FS.LEXICA),
++    }
+
+## Esperimenti/r00_u01_k0_lo/symbolic/valence_rules.py
+diff --git a/Esperimenti/r00_u01_k0_lo/symbolic/valence_rules.py b/Esperimenti/r00_u01_k0_lo/symbolic/valence_rules.py
+new file mode 100644
+index 0000000..f3a2001
+--- /dev/null
++++ b/Esperimenti/r00_u01_k0_lo/symbolic/valence_rules.py
+@@ -0,0 +1,233 @@
++"""
++Checker valenziale S01 — evidenza POSITIVA (non sola blacklist).
++
++PASS solo se lemma in TRANSITIVE_OD_EVIDENCE (documentato).
++FAIL se in INTRANSITIVE_NO_OD_LEMMAS.
++UNKNOWN altrimenti (assenza di evidenza != PASS).
++
++Fonte: grammatica scolastica IT + lemmi famiglia S00 documentati.
++Non usa T-PAS LICENSE_UNKNOWN come fondamento produttivo.
++Non e' G_sem / giudizio editoriale.
++"""
++from __future__ import annotations
++
++from typing import Any
++
++# Evidenza positiva: verbi che ammettono OD nominale nel frame S01.
++TRANSITIVE_OD_EVIDENCE = frozenset(
++    {
++        "meritare",
++        "desiderare",
++        "cercare",
++        "ascoltare",
++        "aprire",
++        "trovare",
++        "dire",
++        "ricordare",
++        "seguire",
++        "custodire",
++        "vedere",
++        "sentire",
++        "leggere",
++        "scrivere",
++        "prendere",
++        "lasciare",
++        "chiedere",
++        "portare",
++        "mostrare",
++        "conoscere",
++        "capire",
++        "amare",
++        "odiare",
++        "scegliere",
++        "creare",
++        "costruire",
++        "distruggere",
++        "guardare",
++        "toccare",
++        "usare",
++        "mandare",
++        "mantenere",
++        "salutare",
++        "cambiare",
++        "garantire",
++        "offrire",
++        "ricevere",
++        "perdere",
++        "vincere",
++        "pagare",
++        "vendere",
++        "comprare",
++        "chiamare",
++        "invitare",
++        "aiutare",
++        "fermare",
++        "iniziare",
++        "finire",
++        "continuare",
++        "preferire",
++        "permettere",
++        "impedire",
++        "spiegare",
++        "raccontare",
++        "narrare",
++        "citare",
++        "descrivere",
++        "disegnare",
++        "preparare",
++        "organizzare",
++        "considerare",
++        "valutare",
++        "giudicare",
++        "risolvere",
++        "affrontare",
++        "superare",
++        "raggiungere",
++        "abbandonare",
++        "accogliere",
++        "rifiutare",
++        "accettare",
++        "provare",
++        "tentare",
++        "studiare",
++        "insegnare",
++        "imparare",
++        "scoprire",
++        "inventare",
++        "produrre",
++        "generare",
++        "causare",
++        "evitare",
++        "includere",
++        "escludere",
++        "contenere",
++        "possedere",
++        "ottenere",
++        "richiedere",
++        "domandare",
++        "rispondere",
++        "confermare",
++        "negare",
++        "affermare",
++        "dichiarare",
++        "annunciare",
++        "promettere",
++        "augurare",
++        "desiderare",
++    }
++)
++
++INTRANSITIVE_NO_OD_LEMMAS = frozenset(
++    {
++        "dormire",
++        "correre",
++        "nascere",
++        "morire",
++        "arrivare",
++        "partire",
++        "andare",
++        "venire",
++        "uscire",
++        "entrare",
++        "cadere",
++        "restare",
++        "rimanere",
++        "sorridere",
++        "piangere",
++        "ridere",
++        "essere",
++        "esistere",
++        "divenire",
++        "sembrare",
++        "apparire",
++    }
++)
++
++RULE_ID = "S01_OD_FRAME_V2_POSITIVE"
++RULE_DOC = (
++    "PASS richiede lemma in TRANSITIVE_OD_EVIDENCE (evidenza positiva). "
++    "FAIL se intransitivo noto. "
++    "UNKNOWN se assente evidenza (non trasformare in PASS). "
++    "Copertura: solo sottoinsieme documentato; non grammatica italiana completa."
++)
++UNSUPPORTED = [
++    "clitici OD",
++    "dativo / OD preposizionale",
++    "passivo",
++    "causativi",
++    "verbi a schema multiplo non in lista",
++]
++
++
++def lemma_from_readings(readings: list[dict], *, prefer_ver: bool = True) -> str | None:
++    if not readings:
++        return None
++    if prefer_ver:
++        for r in readings:
++            tag = (r.get("tag") or "")
++            if tag.startswith("VER:"):
++                return r.get("lemma")
++        return None  # lettura solo nominale/altro -> no lemma verbale
++    return readings[0].get("lemma")
++
++
++def check_od_frame(
++    verb_form: str,
++    *,
++    readings: list[dict] | None = None,
++) -> dict[str, Any]:
++    rs = list(readings or [])
++    if not rs:
++        try:
++            from symbolic.morph_lock import readings as morph_readings
++
++            rs = morph_readings(verb_form)
++        except Exception:  # noqa: BLE001
++            rs = []
++    base = {
++        "level": "valence",
++        "surface": verb_form,
++        "rule_id": RULE_ID,
++        "source": "valence_rules_s01_v2",
++        "productive_ok": True,
++        "not_semantic_pass": True,
++        "note": RULE_DOC,
++        "unsupported_phenomena": list(UNSUPPORTED),
++        "coverage": {
++            "positive_n": len(TRANSITIVE_OD_EVIDENCE),
++            "negative_n": len(INTRANSITIVE_NO_OD_LEMMAS),
++            "complete_italian": False,
++        },
++    }
++    if not rs:
++        return {**base, "status": "UNKNOWN", "reason": "verb_form_unknown"}
++    lemma = lemma_from_readings(rs, prefer_ver=True)
++    if not lemma:
++        return {
++            **base,
++            "status": "UNKNOWN",
++            "reason": "no_ver_lemma_positive_evidence_absent",
++            "readings_sample": [r.get("tag") for r in rs[:3]],
++        }
++    if lemma in INTRANSITIVE_NO_OD_LEMMAS:
++        return {
++            **base,
++            "status": "FAIL",
++            "reason": "intransitive_no_od_in_s01_frame",
++            "lemma": lemma,
++        }
++    if lemma in TRANSITIVE_OD_EVIDENCE:
++        return {
++            **base,
++            "status": "PASS",
++            "reason": "positive_od_evidence_listed",
++            "lemma": lemma,
++            "pass_kind": "DOCUMENTED_OD_EVIDENCE",
++            "note": RULE_DOC + " PASS != ogni sostantivo accettabile.",
++        }
++    return {
++        **base,
++        "status": "UNKNOWN",
++        "reason": "no_positive_od_evidence",
++        "lemma": lemma,
++    }
+
+## Esperimenti/r00_u01_k0_lo/symbolic/freq_rank.py
+diff --git a/Esperimenti/r00_u01_k0_lo/symbolic/freq_rank.py b/Esperimenti/r00_u01_k0_lo/symbolic/freq_rank.py
+new file mode 100644
+index 0000000..a237878
+--- /dev/null
++++ b/Esperimenti/r00_u01_k0_lo/symbolic/freq_rank.py
+@@ -0,0 +1,116 @@
++"""
++Ranking candidati S01 — due strategie confrontabili sullo stesso pool.
++
++Strategia ALPHA_POLY (REV.B): unusual, polisemia, lunghezza, alfa.
++Strategia FAMILIARITY_PROXY (REV.C): familiarita' euristica da Morph-it
++  (conteggio forme del lemma + bassa polisemia + lunghezza 5-10)
++  + campionamento stratificato per prefisso (riduce bias alfabetico).
++
++CoLFIS: accesso gratuito ma licenza formale assente (LICENSE_GAP).
++Non acquisito come fondamento produttivo in questo mandato.
++"""
++from __future__ import annotations
++
++from typing import Any, Literal
++
++Strategy = Literal["alpha_poly", "familiarity_proxy"]
++
++DOC = {
++    "alpha_poly": "unusual,polysemy,len,alpha — bias alfabetico se scan LIMIT",
++    "familiarity_proxy": (
++        "lemma_forms_n (proxy), inverse_polysemy, length_sweetspot, alpha; "
++        "scan stratificato A-Z"
++    ),
++    "colfis": "STUDIED; download gratuito; no formal license -> non produttivo",
++}
++
++
++def length_sweet(form: str) -> int:
++    n = len(form or "")
++    if 5 <= n <= 10:
++        return 0
++    if 4 <= n <= 12:
++        return 1
++    return 2
++
++
++def lemma_form_count(con, lemma: str) -> int:
++    if not lemma:
++        return 0
++    row = con.execute(
++        "SELECT COUNT(DISTINCT form) FROM morph WHERE lemma = ?", (lemma,)
++    ).fetchone()
++    return int(row[0] or 0) if row else 0
++
++
++def enrich_candidate(c: dict[str, Any], con) -> dict[str, Any]:
++    out = dict(c)
++    lemma = out.get("lemma") or ""
++    if "lemma_forms_n" not in out:
++        out["lemma_forms_n"] = lemma_form_count(con, lemma)
++    poly = int(out.get("readings_n") or 99)
++    forms_n = int(out.get("lemma_forms_n") or 0)
++    # familiarita': piu' forme del lemma -> tipicamente paradigma piu' comune
++    out["familiarity_score"] = forms_n * 10 - poly * 3 - length_sweet(out.get("form") or "")
++    return out
++
++
++def rank_key_alpha_poly(c: dict[str, Any]) -> tuple:
++    return (
++        1 if c.get("unusual") else 0,
++        int(c.get("readings_n") or 99),
++        len(c.get("form") or ""),
++        len(c.get("lemma") or ""),
++        (c.get("form") or "").lower(),
++    )
++
++
++def rank_key_familiarity(c: dict[str, Any]) -> tuple:
++    # maggiore familiarity_score prima -> invertire con negazione
++    return (
++        1 if c.get("unusual") else 0,
++        -int(c.get("familiarity_score") or 0),
++        int(c.get("readings_n") or 99),
++        length_sweet(c.get("form") or ""),
++        (c.get("form") or "").lower(),
++    )
++
++
++def sort_candidates(
++    items: list[dict[str, Any]],
++    *,
++    strategy: Strategy = "familiarity_proxy",
++) -> list[dict[str, Any]]:
++    key = rank_key_familiarity if strategy == "familiarity_proxy" else rank_key_alpha_poly
++    return sorted(items, key=key)
++
++
++def stratified_prefixes(n_buckets: int = 13) -> list[str]:
++    """Prefissi A-Z raggruppati per ridurre bias sulle sole 'a…'."""
++    letters = "abcdefghijklmnopqrstuvwxyz"
++    step = max(1, len(letters) // n_buckets)
++    out = []
++    for i in range(0, len(letters), step):
++        out.append(letters[i])
++    return out
++
++
++def compare_strategies(
++    pool: list[dict[str, Any]],
++    *,
++    top_n: int = 20,
++) -> dict[str, Any]:
++    a = sort_candidates(pool, strategy="alpha_poly")[:top_n]
++    b = sort_candidates(pool, strategy="familiarity_proxy")[:top_n]
++    fa = [c.get("form") for c in a]
++    fb = [c.get("form") for c in b]
++    return {
++        "strategy_a": "alpha_poly",
++        "strategy_b": "familiarity_proxy",
++        "top_a": fa,
++        "top_b": fb,
++        "overlap_n": len(set(fa) & set(fb)),
++        "only_a": [x for x in fa if x not in fb],
++        "only_b": [x for x in fb if x not in fa],
++        "doc": DOC,
++    }
+
+## Esperimenti/r00_u01_k0_lo/symbolic/verify_trace.py
+diff --git a/Esperimenti/r00_u01_k0_lo/symbolic/verify_trace.py b/Esperimenti/r00_u01_k0_lo/symbolic/verify_trace.py
+new file mode 100644
+index 0000000..c1da3bc
+--- /dev/null
++++ b/Esperimenti/r00_u01_k0_lo/symbolic/verify_trace.py
+@@ -0,0 +1,373 @@
++"""Verifica multilivello di una traccia (non promuove POS a certificazione)."""
++from __future__ import annotations
++
++from typing import Any
++
++from symbolic import family_spec as FS
++from symbolic.morph_lock import lock_word, connect
++from symbolic.morph_tags import ROLE_SPECS, reading_matches_spec
++from symbolic.valence_rules import check_od_frame
++
++ALLOWED_ROLES = set(FS.SYMBOLS)
++
++
++def resolve_family(family: dict[str, Any] | None) -> dict[str, Any]:
++    """Famiglia esplicita o default FS; non muta FS."""
++    if family is None:
++        return {
++            "symbols": list(FS.SYMBOLS),
++            "lexica": {k: list(v) for k, v in FS.LEXICA.items()},
++            "lock": {k: dict(v) for k, v in FS.LOCK.items()},
++        }
++    symbols = list(family.get("symbols") or FS.SYMBOLS)
++    lexica = family.get("lexica") or {}
++    lock = family.get("lock") or FS.LOCK
++    return {
++        "symbols": symbols,
++        "lexica": {k: list(lexica.get(k) or []) for k in symbols},
++        "lock": {k: dict(lock.get(k) or FS.LOCK.get(k) or {}) for k in symbols},
++    }
++
++
++def verify_path_symbols(symbols_chosen: list[str], expected: list[str] | None = None) -> dict[str, Any]:
++    exp = list(expected if expected is not None else FS.SYMBOLS)
++    if not isinstance(symbols_chosen, list):
++        return {
++            "level": "formal_path",
++            "status": "FAIL",
++            "reason": "symbols_not_list",
++            "got": symbols_chosen,
++            "expected": exp,
++        }
++    if len(symbols_chosen) > len(exp):
++        return {
++            "level": "formal_path",
++            "status": "FAIL",
++            "reason": "too_many_symbols",
++            "got": symbols_chosen,
++            "expected": exp,
++        }
++    missing = [s for s in exp[: len(symbols_chosen)] if s not in symbols_chosen]
++    ok = symbols_chosen == exp[: len(symbols_chosen)]
++    return {
++        "level": "formal_path",
++        "status": "PASS" if ok else "FAIL",
++        "complete": symbols_chosen == exp,
++        "reason": None if ok else "symbol_order_or_identity",
++        "expected_prefix": exp[: len(symbols_chosen)],
++        "got": list(symbols_chosen),
++        "missing_vs_prefix": missing if not ok else [],
++        "length": len(symbols_chosen),
++    }
++
++
++def verify_family_membership(
++    words: list[str],
++    symbols: list[str] | None,
++    family: dict[str, Any] | None = None,
++) -> dict[str, Any]:
++    fam = resolve_family(family)
++    if not words:
++        return {"level": "family", "status": "FAIL", "reason": "empty"}
++    if symbols is not None and len(symbols) != len(words):
++        return {
++            "level": "family",
++            "status": "FAIL",
++            "reason": "len_mismatch_words_symbols",
++            "n_words": len(words),
++            "n_symbols": len(symbols),
++        }
++    roles = symbols if symbols is not None else list(fam["symbols"][: len(words)])
++    details = []
++    ok = True
++    for i, w in enumerate(words):
++        if i >= len(roles):
++            details.append({"word": w, "status": "FAIL", "reason": "no_role"})
++            ok = False
++            continue
++        sym = roles[i]
++        hit = w in set(fam["lexica"].get(sym) or [])
++        details.append(
++            {"word": w, "symbol": sym, "in_family_slot": hit, "status": "PASS" if hit else "FAIL"}
++        )
++        if not hit:
++            ok = False
++    return {
++        "level": "family",
++        "status": "PASS" if ok else "FAIL",
++        "details": details,
++        "roles_source": "received_symbols" if symbols is not None else "assumed_family_order",
++    }
++
++
++def verify_schema(
++    words: list[str],
++    symbols: list[str] | None = None,
++    con=None,
++    family: dict[str, Any] | None = None,
++) -> dict[str, Any]:
++    fam = resolve_family(family)
++    if len(words) != 4:
++        return {"level": "schema_lock", "status": "FAIL", "reason": "need_4_words"}
++    roles = list(fam["symbols"])
++    details = []
++    statuses = []
++    for sym, w in zip(roles, words):
++        r = lock_word(w, fam["lock"][sym], con, symbol=sym)
++        r = dict(r)
++        r["form"] = w
++        r["word"] = w
++        r["symbol_role"] = sym
++        if r["status"] == "PASS":
++            r["failure_kind"] = None
++        elif r["status"] == "UNKNOWN":
++            r["failure_kind"] = r.get("failure_kind") or "unknown_form"
++        else:
++            r["failure_kind"] = r.get("failure_kind") or "schema_role_mismatch"
++        details.append(r)
++        statuses.append(r["status"])
++    if any(s == "FAIL" for s in statuses):
++        st = "FAIL"
++    elif any(s == "UNKNOWN" for s in statuses):
++        st = "UNKNOWN"
++    else:
++        st = "PASS"
++    return {
++        "level": "schema_lock",
++        "status": st,
++        "details": details,
++        "note": (
++            "lucchetto Morph-it su schema famiglia (strutturato); "
++            "UNKNOWN=forma assente; FAIL=letture presenti ma ruolo incompatibile; "
++            "violazione di schema != errore grammaticale indipendente"
++        ),
++    }
++
++
++def _evidence_ok(d: dict, word: str, expected_role: str | None) -> tuple[bool, str | None]:
++    form = d.get("form") or d.get("word")
++    if form != word:
++        return False, "evidence_word_misaligned"
++    role = d.get("symbol_role")
++    if not role:
++        return False, "missing_symbol_role"
++    if role not in ALLOWED_ROLES:
++        return False, "symbol_role_not_in_family"
++    if expected_role and role != expected_role:
++        return False, "symbol_role_mismatch_expected"
++    readings = d.get("readings")
++    matched = d.get("matched")
++    if not isinstance(readings, list) or len(readings) == 0:
++        return False, "readings_empty_or_missing"
++    if not isinstance(matched, list) or len(matched) == 0:
++        return False, "matched_empty_or_missing"
++    # ogni matched deve riferirsi alla forma controllata
++    for m in matched:
++        if not isinstance(m, dict):
++            return False, "matched_entry_invalid"
++        if m.get("form") not in (None, word) and m.get("form") != word:
++            return False, "matched_form_mismatch_word"
++        if m.get("form") is None and m.get("lemma") is None and not m.get("tag"):
++            return False, "matched_empty_fields"
++    # letture grezze: se dichiarano form, deve coincidere
++    for r in readings:
++        if isinstance(r, dict) and r.get("form") not in (None, word) and r.get("form") != word:
++            return False, "reading_form_mismatch_word"
++    spec = ROLE_SPECS.get(expected_role or role or "")
++    ok_match = False
++    for m in matched:
++        tag = m.get("tag")
++        if not tag:
++            return False, "matched_lacks_morph_traits"
++        # lemma di matched deve apparire tra le readings della stessa forma
++        lem = m.get("lemma")
++        if lem is not None:
++            lemmas = {x.get("lemma") for x in readings if isinstance(x, dict)}
++            if lem not in lemmas:
++                return False, "matched_lemma_not_in_readings"
++        if spec and reading_matches_spec(tag, spec):
++            ok_match = True
++        elif not spec:
++            ok_match = True
++    if spec and not ok_match:
++        return False, "matched_tags_fail_role_spec"
++    if d.get("status") != "PASS":
++        return False, "schema_evidence_status_not_pass"
++    return True, None
++
++
++def verify_morphosyntax(
++    words: list[str],
++    details_schema: list[dict],
++    *,
++    expected_roles: list[str] | None = None,
++) -> dict[str, Any]:
++    """Non si fida delle sole etichette PASS: richiede ruoli, letture, tratti reali."""
++    if len(words) != 4:
++        return {"level": "morphosyntax", "status": "FAIL", "reason": "need_4_words"}
++    if not details_schema:
++        return {
++            "level": "morphosyntax",
++            "status": "UNKNOWN",
++            "reason": "no_schema_evidence",
++        }
++    if len(details_schema) != len(words):
++        return {
++            "level": "morphosyntax",
++            "status": "UNKNOWN",
++            "reason": "evidence_count_mismatch",
++            "n_words": len(words),
++            "n_evidence": len(details_schema),
++        }
++    roles = expected_roles or list(FS.SYMBOLS)
++    gaps = []
++    hard_fail = False
++    for i, (w, d) in enumerate(zip(words, details_schema)):
++        exp = roles[i] if i < len(roles) else None
++        ok, reason = _evidence_ok(d, w, exp)
++        if not ok:
++            gaps.append({"word": w, "reason": reason, "symbol_role": d.get("symbol_role")})
++            if reason in {"schema_evidence_status_not_pass"} or d.get("status") == "FAIL":
++                hard_fail = True
++            if d.get("status") == "FAIL":
++                hard_fail = True
++    if gaps and hard_fail:
++        return {
++            "level": "morphosyntax",
++            "status": "FAIL",
++            "reason": "aligned_schema_evidence_failed",
++            "gaps": gaps,
++            "dependent_on": "schema_lock",
++            "note": "FAIL ereditato; non grammatica indipendente",
++        }
++    if gaps:
++        return {
++            "level": "morphosyntax",
++            "status": "UNKNOWN",
++            "reason": "incomplete_or_untrusted_evidence",
++            "gaps": gaps,
++            "note": "etichetta PASS senza tratti/ruoli validi non basta",
++        }
++    return {
++        "level": "morphosyntax",
++        "status": "PASS",
++        "dependent_on": "schema_lock",
++        "note": "evidenze strutturate allineate; non prova semantica editoriale",
++    }
++
++
++def verify_valence(words: list[str], schema_details: list[dict] | None = None) -> dict[str, Any]:
++    """Valenza produttiva = regole S01 (non T-PAS LICENSE_UNKNOWN)."""
++    if not words:
++        return {"level": "valence", "status": "FAIL", "reason": "empty_trace"}
++    readings = None
++    if schema_details and schema_details[0].get("readings"):
++        readings = schema_details[0].get("readings")
++    r = dict(check_od_frame(words[0], readings=readings))
++    r["perimeter"] = "S01_od_frame_rules"
++    r["experimental_tpas_not_used"] = True
++    return r
++
++
++def _merge_status(statuses: list[str]) -> str:
++    if any(s == "FAIL" for s in statuses):
++        return "FAIL"
++    if any(s == "UNKNOWN" for s in statuses):
++        return "UNKNOWN"
++    if all(s == "PASS" for s in statuses):
++        return "PASS"
++    return "PARTIAL"
++
++
++def _overall(path, fam, schema, morph, val, *, incomplete: bool) -> str:
++    # Valenza regole S01: FAIL blocca; UNKNOWN non blocca.
++    hard = [path.get("status"), fam.get("status"), schema.get("status"), morph.get("status")]
++    if any(s == "FAIL" for s in hard) or val.get("status") == "FAIL":
++        return "FAIL"
++    if incomplete:
++        return "PARTIAL"
++    if all(s == "PASS" for s in hard):
++        return "PASS_MACHINE"
++    if path.get("status") == "UNKNOWN" and all(
++        s in {"PASS", "UNKNOWN"} for s in hard
++    ) and fam.get("status") == "PASS" and schema.get("status") == "PASS" and morph.get(
++        "status"
++    ) == "PASS":
++        return "PASS_LINGUISTIC"
++    return "PARTIAL"
++
++
++def verify_trace(
++    words: list[str],
++    symbols: list[str] | None = None,
++    family: dict[str, Any] | None = None,
++) -> dict[str, Any]:
++    fam_spec = resolve_family(family)
++    con = connect()
++    try:
++        if symbols is None:
++            path = {
++                "level": "formal_path",
++                "status": "UNKNOWN",
++                "reason": "no_physical_path_provided",
++                "got": None,
++            }
++            fam = verify_family_membership(words, None, fam_spec)
++        else:
++            path = verify_path_symbols(list(symbols), fam_spec["symbols"])
++            fam = verify_family_membership(words, list(symbols), fam_spec)
++
++        if len(words) < 4:
++            overall = _overall(
++                path, fam, {"status": "UNKNOWN"}, {"status": "UNKNOWN"}, {"status": "UNKNOWN"},
++                incomplete=True,
++            )
++            if path.get("status") == "FAIL" or fam.get("status") == "FAIL":
++                overall = "FAIL"
++            return {
++                "words": words,
++                "symbols_received": symbols,
++                "formal_path": path,
++                "family": fam,
++                "schema_lock": {"level": "schema_lock", "status": "UNKNOWN", "reason": "incomplete"},
++                "morphosyntax": {"level": "morphosyntax", "status": "UNKNOWN"},
++                "valence": {"level": "valence", "status": "UNKNOWN", "experimental": True},
++                "semantic_editorial": {"level": "semantic_editorial", "status": "UNKNOWN"},
++                "overall_machine": overall,
++                "CERTIFIED_BOOK": False,
++            }
++
++        schema = verify_schema(words, symbols, con, fam_spec)
++        morph = verify_morphosyntax(
++            words, schema.get("details") or [], expected_roles=list(fam_spec["symbols"])
++        )
++        val = verify_valence(words, schema.get("details") or [])
++        sem = {
++            "level": "semantic_editorial",
++            "status": "UNKNOWN",
++            "note": "scala S0-S3 umana; non override formale",
++        }
++        overall = _overall(path, fam, schema, morph, val, incomplete=False)
++        pass_formal = path.get("status") == "PASS" and fam.get("status") == "PASS"
++        pass_schema = schema.get("status") == "PASS" and morph.get("status") == "PASS"
++        return {
++            "words": words,
++            "surface": " ".join(words),
++            "symbols_received": symbols,
++            "formal_path": path,
++            "family": fam,
++            "schema_lock": schema,
++            "morphosyntax": morph,
++            "valence": val,
++            "semantic_editorial": sem,
++            "PASS_FORMAL": pass_formal,
++            "PASS_SCHEMA": pass_schema,
++            "overall_machine": overall,
++            "compatibility_note": (
++                "PASS_MACHINE = percorso+famiglia+schema+morfo (+valenza se FAIL assente); "
++                "non e' compatibilita' linguistica integrale ne' qualita' editoriale"
++            ),
++            "CERTIFIED_BOOK": False,
++        }
++    finally:
++        con.close()
+
+## Esperimenti/r00_u01_k0_lo/symbolic/tests_s01_revc.py
+diff --git a/Esperimenti/r00_u01_k0_lo/symbolic/tests_s01_revc.py b/Esperimenti/r00_u01_k0_lo/symbolic/tests_s01_revc.py
+new file mode 100644
+index 0000000..ec75ede
+--- /dev/null
++++ b/Esperimenti/r00_u01_k0_lo/symbolic/tests_s01_revc.py
+@@ -0,0 +1,184 @@
++"""Test Prompt 033 / S01 REV.C — gate A–E e avversariali."""
++from __future__ import annotations
++
++import sys
++import unittest
++from pathlib import Path
++
++ROOT = Path(__file__).resolve().parents[1]
++TRACE = ROOT.parents[1]
++if str(ROOT) not in sys.path:
++    sys.path.insert(0, str(ROOT))
++if str(TRACE) not in sys.path:
++    sys.path.insert(0, str(TRACE))
++
++from symbolic import family_spec as FS
++from symbolic.candidate_search import query_role_candidates
++from symbolic.expansion_s01 import micro_gate_s01, propose_expansion
++from symbolic.freq_rank import compare_strategies
++from symbolic.valence_rules import check_od_frame
++from symbolic.verify_trace import verify_morphosyntax, verify_trace
++
++
++class TestS01RevC(unittest.TestCase):
++    def test_essere_not_valence_pass(self):
++        self.assertNotEqual(check_od_frame("sei").get("status"), "PASS")
++
++    def test_esistere_fail_or_unknown(self):
++        st = check_od_frame("esisti").get("status")
++        self.assertIn(st, {"FAIL", "UNKNOWN"})
++
++    def test_noun_only_unknown(self):
++        # lettura solo nominale non deve dare PASS valenziale
++        fake = [{"lemma": "tavolo", "tag": "NOUN-M:s"}]
++        r = check_od_frame("tavoli", readings=fake)
++        self.assertEqual(r["status"], "UNKNOWN")
++
++    def test_positive_od_pass(self):
++        self.assertEqual(check_od_frame("meriti")["status"], "PASS")
++        self.assertEqual(check_od_frame("dici")["status"], "PASS")
++
++    def test_dormi_fail(self):
++        self.assertEqual(check_od_frame("dormi")["status"], "FAIL")
++
++    def test_unknown_not_pass(self):
++        r = check_od_frame("zzzznotaword")
++        self.assertEqual(r["status"], "UNKNOWN")
++
++    def test_matched_form_mismatch_rejected(self):
++        words = ["meriti", "davvero", "nuove", "occasioni"]
++        fake = []
++        for w, role in zip(words, FS.SYMBOLS):
++            fake.append(
++                {
++                    "status": "PASS",
++                    "symbol_role": role,
++                    "form": w,
++                    "word": w,
++                    "readings": [{"form": w, "lemma": "x", "tag": "VER:ind+pres+2+s"}],
++                    "matched": [
++                        {"form": "ALTRO", "lemma": "x", "tag": "VER:ind+pres+2+s"}
++                    ],
++                }
++            )
++        # forza tag corretti ma form mismatched sul matched
++        fake[0]["matched"] = [{"form": "ALTRO", "lemma": "meritare", "tag": "VER:ind+pres+2+s"}]
++        fake[0]["readings"] = [{"form": "meriti", "lemma": "meritare", "tag": "VER:ind+pres+2+s"}]
++        fake[1]["matched"] = [{"form": "davvero", "lemma": "davvero", "tag": "ADV"}]
++        fake[1]["readings"] = [{"form": "davvero", "lemma": "davvero", "tag": "ADV"}]
++        fake[2]["matched"] = [{"form": "nuove", "lemma": "nuovo", "tag": "ADJ:pos+f+p"}]
++        fake[2]["readings"] = [{"form": "nuove", "lemma": "nuovo", "tag": "ADJ:pos+f+p"}]
++        fake[3]["matched"] = [{"form": "occasioni", "lemma": "occasione", "tag": "NOUN-F:p"}]
++        fake[3]["readings"] = [{"form": "occasioni", "lemma": "occasione", "tag": "NOUN-F:p"}]
++        m = verify_morphosyntax(words, fake, expected_roles=list(FS.SYMBOLS))
++        self.assertNotEqual(m["status"], "PASS")
++
++    def test_ranking_strategies_differ_or_documented(self):
++        q = query_role_candidates("square", mode="autonomous", max_keep=30)
++        cmp = q.get("ranking_comparison") or {}
++        self.assertIn("strategy_a", cmp)
++        self.assertIn("strategy_b", cmp)
++        self.assertIn("coverage_note", q)
++        self.assertIn("NON ricerca globale", q["coverage_note"])
++
++    def test_expansion_retries(self):
++        prop = propose_expansion(max_new_per_role=1, mode="autonomous", attempt_budget=12)
++        self.assertGreaterEqual(prop.get("attempt_budget"), 12)
++        self.assertTrue(isinstance(prop.get("attempts_log"), list))
++
++    def test_micro_gate_levels(self):
++        from app.services.symbolic_experiment import current_book_hash
++
++        h0 = current_book_hash()
++        gate = micro_gate_s01()
++        self.assertIn(gate.get("status"), {"PASS_MACHINE_EXPANSION", "PARTIAL"})
++        self.assertTrue(gate.get("levels_summary"))
++        self.assertEqual(gate.get("levels_summary", {}).get("editorial"), "UNKNOWN_NOT_CERTIFIED")
++        for s, forms in (gate.get("auto_new_per_symbol") or {}).items():
++            for f in forms:
++                self.assertNotIn(f, FS.LEXICA[s])
++        # square auto deve avere valence PASS se presente
++        sq = (gate.get("auto_new_per_symbol") or {}).get("square") or []
++        if sq:
++            self.assertEqual(check_od_frame(sq[0])["status"], "PASS")
++        self.assertEqual(current_book_hash(), h0)
++
++    def test_empty_and_dup_input(self):
++        r = verify_trace([], list(FS.SYMBOLS))
++        self.assertIn(r.get("overall_machine"), {"FAIL", "PARTIAL"})
++        from app.services.symbolic_experiment import parse_lex_field_report
++
++        rep = parse_lex_field_report("meriti, meriti, davvero")
++        self.assertTrue(rep.get("had_duplicates") or len(rep.get("unique")) < 3)
++
++    def test_compatible_requires_valence_documented(self):
++        from symbolic.candidate_search import cross_check_with_family
++
++        # verbo non in lista positiva -> UNKNOWN valenza -> compatible False
++        cross = cross_check_with_family("square", "balli", FS.LEXICA, max_traces=400)
++        if cross.get("status") == "FULL":
++            self.assertFalse(cross.get("compatible"))
++            self.assertTrue(cross.get("compatible_machine") or cross.get("fail", 0) > 0)
++            if cross.get("compatible_machine"):
++                self.assertGreater(cross.get("unknown_valence_traces") or 0, 0)
++                self.assertFalse(cross.get("compatible_valence_documented"))
++
++    def test_merge_editorial_target_path(self):
++        from app.services import editorial_io as EO
++        from app.services.symbolic_experiment import OUT
++        import tempfile
++
++        target = OUT / "_tmp_s01_merge_test.jsonl"
++        try:
++            existing = [
++                {
++                    "trace_id": "t1",
++                    "surface": "meriti davvero nuove occasioni",
++                    "S_human": "UNKNOWN",
++                    "editorial_tags": ["keep"],
++                }
++            ]
++            EO.save_editorial(existing, target)
++            # non deve scrivere su TRACES_81
++            s00 = OUT / "TRACES_81_EDITORIAL.jsonl"
++            before = s00.read_text(encoding="utf-8") if s00.is_file() else None
++            rep = EO.merge_editorial(
++                [{"trace_id": "t1", "surface": "meriti davvero nuove occasioni", "S_human": "S2"}],
++                existing,
++                target_path=target,
++            )
++            self.assertEqual(rep["accepted"], 1)
++            rows = EO.load_editorial(target)
++            self.assertEqual(rows[0]["S_human"], "S2")
++            after = s00.read_text(encoding="utf-8") if s00.is_file() else None
++            self.assertEqual(before, after)
++        finally:
++            if target.is_file():
++                target.unlink()
++
++    def test_editorial_tags_preserved_on_gate(self):
++        from symbolic.expansion_s01 import OUT, stable_trace_id, micro_gate_s01
++        from symbolic import family_spec as FS
++        import json
++
++        # crea un ID stabile noto dopo un gate minimo: preservazione sulla riscrittura
++        gate = micro_gate_s01()
++        path = OUT / "TRACES_S01_EDITORIAL.jsonl"
++        self.assertTrue(path.is_file())
++        rows = [json.loads(l) for l in path.read_text(encoding="utf-8").splitlines() if l.strip()]
++        self.assertTrue(rows)
++        tid = rows[0]["trace_id"]
++        rows[0]["editorial_tags"] = ["audit_tag"]
++        path.write_text(
++            "\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n",
++            encoding="utf-8",
++        )
++        gate2 = micro_gate_s01()
++        rows2 = [json.loads(l) for l in path.read_text(encoding="utf-8").splitlines() if l.strip()]
++        by = {r["trace_id"]: r for r in rows2}
++        self.assertEqual(by.get(tid, {}).get("editorial_tags"), ["audit_tag"])
++        self.assertTrue(gate2.get("status"))
++
++
++if __name__ == "__main__":
++    unittest.main()

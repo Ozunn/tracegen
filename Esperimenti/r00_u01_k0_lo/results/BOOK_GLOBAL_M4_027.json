@@ -1,0 +1,633 @@
+{
+  "feasible_026_book100.json": {
+    "book_id": "feasible_026_book100",
+    "profile": "P3_STUDY",
+    "min_len": 3,
+    "horizon_bundle": 7,
+    "horizon_analysis": 7,
+    "horizon_note": null,
+    "metrics": {
+      "n_pages": 100,
+      "n_occ": 321,
+      "distinct_forms": 10,
+      "form_counts": {
+        "ancora": 50,
+        "ascolta": 50,
+        "forse": 44,
+        "sempre": 42,
+        "dentro": 41,
+        "lento": 41,
+        "oggi": 41,
+        "ora": 5,
+        "piano": 4,
+        "qui": 3
+      },
+      "copies_excess_first": 311,
+      "excess_ratio": 0.9688,
+      "density_mean": 3.21,
+      "PAGE_LOCAL_PROPERTY": {
+        "distinct_page_multisets": 100,
+        "all_pages_distinct": true
+      },
+      "roles": {
+        "n": 321,
+        "count_IMP": 50,
+        "count_ADV": 271,
+        "count_other": 0,
+        "distinct_forms": [
+          "ancora",
+          "ascolta",
+          "dentro",
+          "forse",
+          "lento",
+          "oggi",
+          "ora",
+          "piano",
+          "qui",
+          "sempre"
+        ],
+        "distinct_IMP": [
+          "ascolta"
+        ],
+        "distinct_ADV": [
+          "ancora",
+          "dentro",
+          "forse",
+          "lento",
+          "oggi",
+          "ora",
+          "piano",
+          "qui",
+          "sempre"
+        ],
+        "distinct_n": 10
+      }
+    },
+    "theorem_imp_adv": {
+      "domain": "IMP_ADV_family_MODEL_025_closed_expand",
+      "max_len": 7,
+      "count_IMP_max": 1,
+      "count_ADV_max": 6,
+      "N_max": 7,
+      "note": "Non generalizzare a tutto MODEL_025 ne all'italiano.",
+      "count_IMP": 50,
+      "count_ADV": 271,
+      "N": 321,
+      "violates_IMP": true,
+      "violates_ADV": true,
+      "N_le_bound": false,
+      "BOOK_M4_GLOBAL_under_premises": false
+    },
+    "BLOCK_M4": {
+      "declared_blocks_n": 5,
+      "note": "appartenenza a blocchi SAT non certifica M4 globale"
+    },
+    "PAGE_LOCAL_PROPERTY": {
+      "distinct_page_multisets": 100,
+      "all_pages_distinct": true
+    },
+    "BOOK_M4_WITHIN_H": "BOOK_M4_FALSE",
+    "BOOK_M4_GLOBAL": "BOOK_M4_FALSE",
+    "P3_BLOCK_SAT_PASS": true,
+    "P3_BOOK_M4_TRUE": false,
+    "gpt_counterexamples": [
+      {
+        "id": "gpt_ascolta_ascolta",
+        "forms": [
+          "ascolta",
+          "ascolta"
+        ],
+        "occs": [
+          {
+            "page_id": "p0",
+            "occ_id": "o1",
+            "form": "ascolta"
+          },
+          {
+            "page_id": "p1",
+            "occ_id": "o3",
+            "form": "ascolta"
+          }
+        ],
+        "first_closure": null,
+        "prefix_status": [
+          {
+            "k": 1,
+            "seq": [
+              "ascolta"
+            ],
+            "closed": false,
+            "status": "SHORT"
+          },
+          {
+            "k": 2,
+            "seq": [
+              "ascolta",
+              "ascolta"
+            ],
+            "closed": false,
+            "status": "SHORT"
+          }
+        ],
+        "closed_within_path": false,
+        "fails_recovery": true
+      },
+      {
+        "id": "gpt_seven_adv",
+        "forms": [
+          "ancora",
+          "dentro",
+          "forse",
+          "lento",
+          "oggi",
+          "sempre",
+          "ora"
+        ],
+        "occs": [
+          {
+            "page_id": "p0",
+            "occ_id": "o0",
+            "form": "ancora"
+          },
+          {
+            "page_id": "p1",
+            "occ_id": "o4",
+            "form": "dentro"
+          },
+          {
+            "page_id": "p2",
+            "occ_id": "o8",
+            "form": "forse"
+          },
+          {
+            "page_id": "p3",
+            "occ_id": "o12",
+            "form": "lento"
+          },
+          {
+            "page_id": "p4",
+            "occ_id": "o16",
+            "form": "oggi"
+          },
+          {
+            "page_id": "p5",
+            "occ_id": "o20",
+            "form": "sempre"
+          },
+          {
+            "page_id": "p91",
+            "occ_id": "o290",
+            "form": "ora"
+          }
+        ],
+        "first_closure": null,
+        "prefix_status": [
+          {
+            "k": 1,
+            "seq": [
+              "ancora"
+            ],
+            "closed": false,
+            "status": "SHORT"
+          },
+          {
+            "k": 2,
+            "seq": [
+              "ancora",
+              "dentro"
+            ],
+            "closed": false,
+            "status": "SHORT"
+          },
+          {
+            "k": 3,
+            "seq": [
+              "ancora",
+              "dentro",
+              "forse"
+            ],
+            "closed": false,
+            "status": "FALSE"
+          },
+          {
+            "k": 4,
+            "seq": [
+              "ancora",
+              "dentro",
+              "forse",
+              "lento"
+            ],
+            "closed": false,
+            "status": "FALSE"
+          },
+          {
+            "k": 5,
+            "seq": [
+              "ancora",
+              "dentro",
+              "forse",
+              "lento",
+              "oggi"
+            ],
+            "closed": false,
+            "status": "FALSE"
+          },
+          {
+            "k": 6,
+            "seq": [
+              "ancora",
+              "dentro",
+              "forse",
+              "lento",
+              "oggi",
+              "sempre"
+            ],
+            "closed": false,
+            "status": "FALSE"
+          },
+          {
+            "k": 7,
+            "seq": [
+              "ancora",
+              "dentro",
+              "forse",
+              "lento",
+              "oggi",
+              "sempre",
+              "ora"
+            ],
+            "closed": false,
+            "status": "FALSE"
+          }
+        ],
+        "closed_within_path": false,
+        "fails_recovery": true
+      }
+    ],
+    "theorem_counterexample": {
+      "id": "theorem_two_IMP",
+      "forms": [
+        "ascolta",
+        "ascolta"
+      ],
+      "occs": [
+        {
+          "page_id": "p0",
+          "occ_id": "o1",
+          "form": "ascolta"
+        },
+        {
+          "page_id": "p1",
+          "occ_id": "o3",
+          "form": "ascolta"
+        }
+      ],
+      "first_closure": null,
+      "prefix_status": [
+        {
+          "k": 1,
+          "seq": [
+            "ascolta"
+          ],
+          "closed": false,
+          "status": "SHORT"
+        },
+        {
+          "k": 2,
+          "seq": [
+            "ascolta",
+            "ascolta"
+          ],
+          "closed": false,
+          "status": "SHORT"
+        }
+      ],
+      "closed_within_path": false
+    },
+    "bfs_search": {
+      "status": "RESOURCE_LIMIT",
+      "states": 150001,
+      "cex": null
+    },
+    "COVERAGE": "L_SOUND_SUBSET_MODEL_025",
+    "EDITORIAL_STATUS": "NOT_APPROVED",
+    "composition_error": "Unione di multinsiemi SAT non preserva M4 sul libro intero. P3_BLOCK_SAT_PASS non implica P3_BOOK_M4_TRUE."
+  },
+  "feasible_026_book200.json": {
+    "book_id": "feasible_026_book200",
+    "profile": "P3_STUDY",
+    "min_len": 3,
+    "horizon_bundle": 7,
+    "horizon_analysis": 7,
+    "horizon_note": null,
+    "metrics": {
+      "n_pages": 200,
+      "n_occ": 646,
+      "distinct_forms": 11,
+      "form_counts": {
+        "ancora": 91,
+        "forse": 86,
+        "sempre": 84,
+        "ascolta": 75,
+        "dentro": 57,
+        "lento": 51,
+        "oggi": 50,
+        "ora": 41,
+        "piano": 41,
+        "qui": 41,
+        "cambia": 29
+      },
+      "copies_excess_first": 635,
+      "excess_ratio": 0.983,
+      "density_mean": 3.23,
+      "PAGE_LOCAL_PROPERTY": {
+        "distinct_page_multisets": 200,
+        "all_pages_distinct": true
+      },
+      "roles": {
+        "n": 646,
+        "count_IMP": 104,
+        "count_ADV": 542,
+        "count_other": 0,
+        "distinct_forms": [
+          "ancora",
+          "ascolta",
+          "cambia",
+          "dentro",
+          "forse",
+          "lento",
+          "oggi",
+          "ora",
+          "piano",
+          "qui",
+          "sempre"
+        ],
+        "distinct_IMP": [
+          "ascolta",
+          "cambia"
+        ],
+        "distinct_ADV": [
+          "ancora",
+          "dentro",
+          "forse",
+          "lento",
+          "oggi",
+          "ora",
+          "piano",
+          "qui",
+          "sempre"
+        ],
+        "distinct_n": 11
+      }
+    },
+    "theorem_imp_adv": {
+      "domain": "IMP_ADV_family_MODEL_025_closed_expand",
+      "max_len": 7,
+      "count_IMP_max": 1,
+      "count_ADV_max": 6,
+      "N_max": 7,
+      "note": "Non generalizzare a tutto MODEL_025 ne all'italiano.",
+      "count_IMP": 104,
+      "count_ADV": 542,
+      "N": 646,
+      "violates_IMP": true,
+      "violates_ADV": true,
+      "N_le_bound": false,
+      "BOOK_M4_GLOBAL_under_premises": false
+    },
+    "BLOCK_M4": {
+      "declared_blocks_n": 5,
+      "note": "appartenenza a blocchi SAT non certifica M4 globale"
+    },
+    "PAGE_LOCAL_PROPERTY": {
+      "distinct_page_multisets": 200,
+      "all_pages_distinct": true
+    },
+    "BOOK_M4_WITHIN_H": "BOOK_M4_FALSE",
+    "BOOK_M4_GLOBAL": "BOOK_M4_FALSE",
+    "P3_BLOCK_SAT_PASS": true,
+    "P3_BOOK_M4_TRUE": false,
+    "gpt_counterexamples": [
+      {
+        "id": "gpt_ascolta_ascolta",
+        "forms": [
+          "ascolta",
+          "ascolta"
+        ],
+        "occs": [
+          {
+            "page_id": "p0",
+            "occ_id": "o1",
+            "form": "ascolta"
+          },
+          {
+            "page_id": "p1",
+            "occ_id": "o3",
+            "form": "ascolta"
+          }
+        ],
+        "first_closure": null,
+        "prefix_status": [
+          {
+            "k": 1,
+            "seq": [
+              "ascolta"
+            ],
+            "closed": false,
+            "status": "SHORT"
+          },
+          {
+            "k": 2,
+            "seq": [
+              "ascolta",
+              "ascolta"
+            ],
+            "closed": false,
+            "status": "SHORT"
+          }
+        ],
+        "closed_within_path": false,
+        "fails_recovery": true
+      },
+      {
+        "id": "gpt_seven_adv",
+        "forms": [
+          "ancora",
+          "dentro",
+          "forse",
+          "lento",
+          "oggi",
+          "sempre",
+          "ora"
+        ],
+        "occs": [
+          {
+            "page_id": "p0",
+            "occ_id": "o0",
+            "form": "ancora"
+          },
+          {
+            "page_id": "p1",
+            "occ_id": "o4",
+            "form": "dentro"
+          },
+          {
+            "page_id": "p2",
+            "occ_id": "o8",
+            "form": "forse"
+          },
+          {
+            "page_id": "p3",
+            "occ_id": "o12",
+            "form": "lento"
+          },
+          {
+            "page_id": "p4",
+            "occ_id": "o16",
+            "form": "oggi"
+          },
+          {
+            "page_id": "p5",
+            "occ_id": "o20",
+            "form": "sempre"
+          },
+          {
+            "page_id": "p91",
+            "occ_id": "o290",
+            "form": "ora"
+          }
+        ],
+        "first_closure": null,
+        "prefix_status": [
+          {
+            "k": 1,
+            "seq": [
+              "ancora"
+            ],
+            "closed": false,
+            "status": "SHORT"
+          },
+          {
+            "k": 2,
+            "seq": [
+              "ancora",
+              "dentro"
+            ],
+            "closed": false,
+            "status": "SHORT"
+          },
+          {
+            "k": 3,
+            "seq": [
+              "ancora",
+              "dentro",
+              "forse"
+            ],
+            "closed": false,
+            "status": "FALSE"
+          },
+          {
+            "k": 4,
+            "seq": [
+              "ancora",
+              "dentro",
+              "forse",
+              "lento"
+            ],
+            "closed": false,
+            "status": "FALSE"
+          },
+          {
+            "k": 5,
+            "seq": [
+              "ancora",
+              "dentro",
+              "forse",
+              "lento",
+              "oggi"
+            ],
+            "closed": false,
+            "status": "FALSE"
+          },
+          {
+            "k": 6,
+            "seq": [
+              "ancora",
+              "dentro",
+              "forse",
+              "lento",
+              "oggi",
+              "sempre"
+            ],
+            "closed": false,
+            "status": "FALSE"
+          },
+          {
+            "k": 7,
+            "seq": [
+              "ancora",
+              "dentro",
+              "forse",
+              "lento",
+              "oggi",
+              "sempre",
+              "ora"
+            ],
+            "closed": false,
+            "status": "FALSE"
+          }
+        ],
+        "closed_within_path": false,
+        "fails_recovery": true
+      }
+    ],
+    "theorem_counterexample": {
+      "id": "theorem_two_IMP",
+      "forms": [
+        "ascolta",
+        "ascolta"
+      ],
+      "occs": [
+        {
+          "page_id": "p0",
+          "occ_id": "o1",
+          "form": "ascolta"
+        },
+        {
+          "page_id": "p1",
+          "occ_id": "o3",
+          "form": "ascolta"
+        }
+      ],
+      "first_closure": null,
+      "prefix_status": [
+        {
+          "k": 1,
+          "seq": [
+            "ascolta"
+          ],
+          "closed": false,
+          "status": "SHORT"
+        },
+        {
+          "k": 2,
+          "seq": [
+            "ascolta",
+            "ascolta"
+          ],
+          "closed": false,
+          "status": "SHORT"
+        }
+      ],
+      "closed_within_path": false
+    },
+    "bfs_search": {
+      "status": "RESOURCE_LIMIT",
+      "states": 150001,
+      "cex": null
+    },
+    "COVERAGE": "L_SOUND_SUBSET_MODEL_025",
+    "EDITORIAL_STATUS": "NOT_APPROVED",
+    "composition_error": "Unione di multinsiemi SAT non preserva M4 sul libro intero. P3_BLOCK_SAT_PASS non implica P3_BOOK_M4_TRUE."
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "config": [
+    "tutto",
+    "cambia",
+    "oggi",
+    "nasce"
+  ],
+  "rule": "R_FLEX exact len=3 only",
+  "n_paths": 24,
+  "paths_with_closure": 12,
+  "paths_without_closure": 12,
+  "expected": {
+    "with": 12,
+    "without": 12,
+    "M4": "M4_FALSE"
+  },
+  "matches_expected": true,
+  "live_M4": "M4_FALSE",
+  "principle": "Se tutte le chiusure hanno lunghezza esatta 3, ogni tripla fisicamente selezionabile deve essere chiusura valida in tutti gli ordini legali. Aggiungere 'nasce' crea triple {tutto,nasce,oggi} ecc. che non sono R_FLEX complete in tutti gli ordini del percorso completo N=4; M4 fallisce.",
+  "sample_fail_paths": [
+    {
+      "path": [
+        "tutto",
+        "cambia",
+        "nasce",
+        "oggi"
+      ],
+      "closed_at": null
+    },
+    {
+      "path": [
+        "tutto",
+        "nasce",
+        "cambia",
+        "oggi"
+      ],
+      "closed_at": null
+    },
+    {
+      "path": [
+        "cambia",
+        "tutto",
+        "nasce",
+        "oggi"
+      ],
+      "closed_at": null
+    },
+    {
+      "path": [
+        "cambia",
+        "oggi",
+        "nasce",
+        "tutto"
+      ],
+      "closed_at": null
+    },
+    {
+      "path": [
+        "cambia",
+        "nasce",
+        "tutto",
+        "oggi"
+      ],
+      "closed_at": null
+    }
+  ]
+}

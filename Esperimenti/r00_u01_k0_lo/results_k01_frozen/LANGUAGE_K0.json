@@ -1,0 +1,55 @@
+{
+  "n": 18,
+  "surfaces": [
+    "cambia oggi tutto",
+    "cambia tutto oggi",
+    "dura oggi tutto",
+    "dura tutto oggi",
+    "nasce oggi tutto",
+    "nasce tutto oggi",
+    "oggi cambia tutto",
+    "oggi dura tutto",
+    "oggi nasce tutto",
+    "oggi tutto cambia",
+    "oggi tutto dura",
+    "oggi tutto nasce",
+    "tutto cambia oggi",
+    "tutto dura oggi",
+    "tutto nasce oggi",
+    "tutto oggi cambia",
+    "tutto oggi dura",
+    "tutto oggi nasce"
+  ],
+  "FIRST": [
+    "cambia",
+    "dura",
+    "nasce",
+    "oggi",
+    "tutto"
+  ],
+  "LAST": [
+    "cambia",
+    "dura",
+    "nasce",
+    "oggi",
+    "tutto"
+  ],
+  "H": 3,
+  "rules": [
+    {
+      "rule_id": "R_FLEX_INDEF_V1_ADV",
+      "version": "k0.1",
+      "input_categories": [
+        "INDEF",
+        "V1",
+        "ADV"
+      ],
+      "order": "ANY_PERMUTATION",
+      "output": "S",
+      "semantics": "CHANGE(EVERYTHING) @ TODAY",
+      "status": "TESTED_IN_DOMAIN"
+    }
+  ],
+  "sha256": "c53d0a0912c773d4fe98a36d40530186c26083babfad9bcfb9f40425f533c59e",
+  "completeness_claim": "enumeration of all triples matching R_FLEX over CAT inventory"
+}

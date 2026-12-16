@@ -1,0 +1,39 @@
+{
+  "form_id": "form:cura",
+  "surface": "cura",
+  "readings_demo": [
+    {
+      "id": "cura:n:sg",
+      "lemma": "cura",
+      "pos": "N",
+      "features": {
+        "gender": "F",
+        "number": "SG"
+      },
+      "type": "N",
+      "status": "DERIVED_CANDIDATE"
+    },
+    {
+      "id": "curare:v:ind:3sg",
+      "lemma": "curare",
+      "pos": "V",
+      "features": {
+        "person": 3,
+        "number": "SG"
+      },
+      "type": "(S\\NP)/NP",
+      "status": "DERIVED_CANDIDATE"
+    },
+    {
+      "id": "curare:v:imp:2sg",
+      "lemma": "curare",
+      "pos": "V",
+      "features": {
+        "person": 2,
+        "mood": "IMP"
+      },
+      "type": null,
+      "status": "UNKNOWN"
+    }
+  ]
+}

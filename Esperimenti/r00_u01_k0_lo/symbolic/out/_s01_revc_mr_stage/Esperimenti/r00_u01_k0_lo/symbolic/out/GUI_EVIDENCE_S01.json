@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "rows": [
+    {
+      "step": "lab",
+      "ok": true
+    },
+    {
+      "step": "corpus_s00",
+      "ok": true,
+      "n": 81
+    },
+    {
+      "step": "search_worker",
+      "ok": true,
+      "cand_rows": 30
+    },
+    {
+      "step": "micro_gate_worker",
+      "ok": true,
+      "n_traces": 256,
+      "label": "Micro-gate PASS_MACHINE_EXPANSION nuove={'circle': ['occasionali'], 'rhombus': ['salutari'], 'square': ['mandi'], 'triangle': ['certo']} CURRENT=True"
+    },
+    {
+      "step": "preview_nav",
+      "ok": true,
+      "pages": 24,
+      "preview": "s01_square_4 · square\ndesideri, meriti"
+    },
+    {
+      "step": "detail",
+      "ok": true
+    },
+    {
+      "step": "cancel_api",
+      "ok": true
+    },
+    {
+      "step": "current_hash",
+      "ok": true,
+      "hash": "902C7218B73784F3A70BFF8392DB76DB35257FE33FE59D68CD7FCA5C016D9A1F"
+    }
+  ],
+  "rev": "033_REVC"
+}

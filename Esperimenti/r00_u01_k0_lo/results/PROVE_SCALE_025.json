@@ -1,0 +1,318 @@
+{
+  "baseline_024": {
+    "max_clique": 4,
+    "N5_SAT": 0,
+    "self": 0,
+    "closed": 576,
+    "forms": 14
+  },
+  "now_025": {
+    "forms_n": 27,
+    "closed_n": 31628,
+    "max_clique": 11,
+    "self_compatible_n": 3,
+    "self_compatible": [
+      "lento",
+      "ora",
+      "piano"
+    ],
+    "best_SAT_N": 6,
+    "best_SAT_distinct": 6
+  },
+  "delta": {
+    "clique": 7,
+    "N5_SAT": true,
+    "N6_SAT": true,
+    "closed_factor": 54.91,
+    "forms_delta": 13
+  },
+  "sat_rows": [
+    {
+      "forms": [
+        "ancora",
+        "ascolta",
+        "dentro",
+        "forse",
+        "piano"
+      ],
+      "N": 5,
+      "distinct": 5,
+      "SAT": true
+    },
+    {
+      "forms": [
+        "ancora",
+        "ascolta",
+        "dentro",
+        "forse",
+        "piano",
+        "sempre"
+      ],
+      "N": 6,
+      "distinct": 6,
+      "SAT": true
+    },
+    {
+      "forms": [
+        "ancora",
+        "ascolta",
+        "dentro",
+        "forse",
+        "piano",
+        "qui"
+      ],
+      "N": 6,
+      "distinct": 6,
+      "SAT": false
+    },
+    {
+      "forms": [
+        "ancora",
+        "forse",
+        "osserva",
+        "piano",
+        "qui",
+        "sempre"
+      ],
+      "N": 6,
+      "distinct": 6,
+      "SAT": true
+    },
+    {
+      "forms": [
+        "forse",
+        "ora",
+        "piano",
+        "qui",
+        "respira",
+        "sempre"
+      ],
+      "N": 6,
+      "distinct": 6,
+      "SAT": true
+    },
+    {
+      "forms": [
+        "ancora",
+        "ascolta",
+        "dentro",
+        "forse",
+        "lento",
+        "sempre"
+      ],
+      "N": 6,
+      "distinct": 6,
+      "SAT": true
+    },
+    {
+      "forms": [
+        "ancora",
+        "cambia",
+        "dentro",
+        "forse",
+        "oggi",
+        "piano"
+      ],
+      "N": 6,
+      "distinct": 6,
+      "SAT": false
+    },
+    {
+      "forms": [
+        "ancora",
+        "ascolta",
+        "dentro",
+        "forse",
+        "piano",
+        "qui",
+        "sempre"
+      ],
+      "N": 7,
+      "distinct": 7,
+      "SAT": false
+    },
+    {
+      "forms": [
+        "ancora",
+        "dentro",
+        "forse",
+        "lento",
+        "osserva",
+        "piano",
+        "sempre"
+      ],
+      "N": 7,
+      "distinct": 7,
+      "SAT": false
+    },
+    {
+      "forms": [
+        "ancora",
+        "ascolta",
+        "dentro",
+        "forse",
+        "piano",
+        "quiete"
+      ],
+      "N": 6,
+      "distinct": 6,
+      "SAT": false
+    },
+    {
+      "forms": [
+        "ancora",
+        "ascolta",
+        "dentro",
+        "forse",
+        "piano",
+        "piano"
+      ],
+      "N": 6,
+      "distinct": 5,
+      "SAT": false
+    },
+    {
+      "forms": [
+        "ancora",
+        "ancora",
+        "ascolta",
+        "dentro",
+        "forse",
+        "piano"
+      ],
+      "N": 6,
+      "distinct": 5,
+      "SAT": false
+    }
+  ],
+  "examples_sat_ge5": [
+    {
+      "forms": [
+        "ancora",
+        "ascolta",
+        "dentro",
+        "forse",
+        "piano"
+      ],
+      "N": 5,
+      "distinct": 5,
+      "SAT": true
+    },
+    {
+      "forms": [
+        "ancora",
+        "ascolta",
+        "dentro",
+        "forse",
+        "piano",
+        "sempre"
+      ],
+      "N": 6,
+      "distinct": 6,
+      "SAT": true
+    },
+    {
+      "forms": [
+        "ancora",
+        "forse",
+        "osserva",
+        "piano",
+        "qui",
+        "sempre"
+      ],
+      "N": 6,
+      "distinct": 6,
+      "SAT": true
+    },
+    {
+      "forms": [
+        "forse",
+        "ora",
+        "piano",
+        "qui",
+        "respira",
+        "sempre"
+      ],
+      "N": 6,
+      "distinct": 6,
+      "SAT": true
+    },
+    {
+      "forms": [
+        "ancora",
+        "ascolta",
+        "dentro",
+        "forse",
+        "lento",
+        "sempre"
+      ],
+      "N": 6,
+      "distinct": 6,
+      "SAT": true
+    }
+  ],
+  "scale_estimate": {
+    "density_2_0": {
+      "pages_conservative": 3.0,
+      "pages_ambitious": 9.0
+    },
+    "density_2_5": {
+      "pages_conservative": 2.4,
+      "pages_ambitious": 7.2
+    },
+    "density_1_5": {
+      "pages_conservative": 4.0,
+      "pages_ambitious": 12.0
+    },
+    "note": "stima da capacita combinatoria del blocco SAT; 100-200 pagine richiedono piu blocchi tematici + self-compat + pagine miste distinte"
+  },
+  "feasibility_100_200": {
+    "target_100_200": true,
+    "empirical_gate": true,
+    "strong_gate": true,
+    "path": "blocchi SAT da 6 forme distinte; self-compatibili globali=['lento', 'ora', 'piano']; pagine = composizione di finestre locali P3-SAT senza ripetere la stessa pagina",
+    "need_occ_for_100p_d2_5": 250,
+    "need_occ_for_200p_d2_5": 500,
+    "blocks_needed_approx": {
+      "100p": 51,
+      "200p": 101
+    }
+  },
+  "book_demo": {
+    "id": "expand_025_block6_12pages",
+    "n_pages": 12,
+    "n_occ": 28,
+    "distinct_pages": 12
+  },
+  "sample_deep_surfaces": [
+    "ancora ascolta forse",
+    "ancora cambia forse",
+    "ancora cambia pazienza",
+    "ancora cambia quiete",
+    "ancora cambia silenzio",
+    "ancora dentro forse ascolta",
+    "ancora dentro forse cambia",
+    "ancora dentro forse lento ascolta",
+    "ancora dentro forse lento cambia",
+    "ancora dentro forse lento oggi ascolta",
+    "ancora dentro forse lento oggi cambia",
+    "ancora dentro forse lento oggi osserva",
+    "ancora dentro forse lento oggi respira",
+    "ancora dentro forse lento oggi sempre ascolta",
+    "ancora dentro forse lento oggi sempre cambia",
+    "ancora dentro forse lento oggi sempre osserva",
+    "ancora dentro forse lento oggi sempre respira",
+    "ancora dentro forse lento osserva",
+    "ancora dentro forse lento piano ascolta",
+    "ancora dentro forse lento piano cambia",
+    "ancora dentro forse lento piano osserva",
+    "ancora dentro forse lento piano respira",
+    "ancora dentro forse lento piano sempre ascolta",
+    "ancora dentro forse lento piano sempre cambia",
+    "ancora dentro forse lento piano sempre osserva"
+  ],
+  "drastic_improvement": true,
+  "EDITORIALLY_APPROVED": false,
+  "G0_G3_FORMALLY_VALIDATED": false,
+  "LOCK": false
+}

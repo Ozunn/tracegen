@@ -1,0 +1,114 @@
+{
+  "files": [
+    {
+      "path": "MANDATO_CURSOR.md",
+      "sha256": "d5c5b107140a74db147c59d704f8014c2e84072cb41408695fbf96989456f039",
+      "bytes": 2566
+    },
+    {
+      "path": "Oracolo_B001_01_DIAGNOSTICO.pdf",
+      "sha256": "f3a14d6206cb86a5abb8b46fefc99bb2092971d2c315b0117b0e90f1be0063d1",
+      "bytes": 263685
+    },
+    {
+      "path": "README.md",
+      "sha256": "45279f9a1a87066d94856b942a7d5a764450f0fb7a0dee7732a37227ed452217",
+      "bytes": 2485
+    },
+    {
+      "path": "Revisione_autore_B001_01.html",
+      "sha256": "afb7258e68bf2e8ac25061a6fabe9de0a6e29cc3a261a92e00f9e1f375b5d6e3",
+      "bytes": 40830
+    },
+    {
+      "path": "data/families.json",
+      "sha256": "4151c352139547ef8b68eff816061b81c304aee825bc8496cc2453998a7bc90b",
+      "bytes": 2881
+    },
+    {
+      "path": "data/lettura.txt",
+      "sha256": "d40bcb7d97a87a8ff6dbe0777500db0502dc291482831c729a0a0c44fb8c1da3",
+      "bytes": 1872
+    },
+    {
+      "path": "data/pilot.json",
+      "sha256": "388ab336ce98760ff27bbc316babd2d8e9ebc949b9676bb8929389608e53f060",
+      "bytes": 20799
+    },
+    {
+      "path": "data/review_items.json",
+      "sha256": "13beb6112b3429dbd2d8919083e4905fba88db9eef1d5bd1ca2598b74359e8eb",
+      "bytes": 36152
+    },
+    {
+      "path": "page_manifest.json",
+      "sha256": "bc1cad0b68b5af2dc52c976b97c98ec6188d968f33d21b5c2cccf156e5a66b61",
+      "bytes": 19963
+    },
+    {
+      "path": "patch/undo_lot.diff",
+      "sha256": "3481be23f97b10e3e8ce568771a8662f3e23941589ba513a7a4de30867f13514",
+      "bytes": 3861
+    },
+    {
+      "path": "replay/incoming/alias_output.jsonl",
+      "sha256": "0f7eabf754690409fc8e84d5138b39da30e30cd84e776c605279faf9f48b4b29",
+      "bytes": 153242
+    },
+    {
+      "path": "replay/incoming/source_decisions.jsonl",
+      "sha256": "78820d004bf82653fdbe38bc95a39a5dfafe3d2f43a699ac7a91f7c1e9eb0806",
+      "bytes": 108565
+    },
+    {
+      "path": "replay/incoming/source_index.json",
+      "sha256": "1bc5e11063a8ea9de2d03533cab03bf089f3f8f07e48e5a09a9249a5c62019eb",
+      "bytes": 524866
+    },
+    {
+      "path": "replay/pilot_results.json",
+      "sha256": "70e1e1a355909efb9cbbe2f3c141c151e04bc43b4b6e462561c53b8c4d2d6a9a",
+      "bytes": 365
+    },
+    {
+      "path": "replay/render_diagnostic.py",
+      "sha256": "488e4843bb46afcd41df50aa2c5744d0f3d13190cef0e9e5565cfb00841c63c0",
+      "bytes": 9403
+    },
+    {
+      "path": "replay/store_fixture/studio/services/alias_b001_staging.py",
+      "sha256": "a06ae25a1019b5eae6b18fac2486f08f508fb292ccf82c68296363cedaa4e057",
+      "bytes": 15062
+    },
+    {
+      "path": "replay/store_fixture/studio/services/alias_staging_guard.py",
+      "sha256": "a7093dca9638064bcd62006fcf5ff4021f6f533cd3fb62ad1007c746b02f0c8a",
+      "bytes": 4764
+    },
+    {
+      "path": "replay/store_fixture/studio/services/identity_pool.py",
+      "sha256": "e54caef90464f9d5d220d59c87248f637095a00c2df7e4d2a6e4f7188b22345f",
+      "bytes": 4363
+    },
+    {
+      "path": "replay/store_fixture/studio/services/project_store.py",
+      "sha256": "892da77aa58c5d8906506951a4442ab99dee191e94c427c5688dfc7ffb3d97f6",
+      "bytes": 4598
+    },
+    {
+      "path": "replay/test_undo.py",
+      "sha256": "4091f0266d74791f1cf35d5cee27430fa6c2c1c475646c20293d9ee0f74036a7",
+      "bytes": 3040
+    },
+    {
+      "path": "replay/undo_results.txt",
+      "sha256": "06f6487581ab3eb769d494c51c1247a5ee1de7b08782769a128d69195c1fc49c",
+      "bytes": 618
+    },
+    {
+      "path": "replay/verify_pilot.py",
+      "sha256": "a35b7f19d4939ed8369956889c386bfe51af67c0740247e4e5dae01117da9741",
+      "bytes": 3815
+    }
+  ]
+}

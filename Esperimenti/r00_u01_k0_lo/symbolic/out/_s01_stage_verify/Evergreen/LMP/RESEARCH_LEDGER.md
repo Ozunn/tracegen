@@ -1,0 +1,103 @@
+# RESEARCH_LEDGER — protocollo permanente (Prompt 031)
+
+Ogni ricerca scientifica rilevante per Tracegen va registrata qui e in `RESEARCH_LEDGER.jsonl`.
+
+## Voce 031-001 — Pacchetto LMP Evergreen
+- Problema: specifica operativa permanente LMP
+- Data: 2026-12-10
+- Fonti: LMP_SPEC.md, LMP_FIELDS.json (173), LMP_SOURCES.md
+- Decisione: importare integralmente in `Evergreen/LMP/`
+- Implementazione: import + integrita' file SHA256
+- Test: `LMP_IMPORT_INTEGRITY.json`
+
+## Voce 031-002 — Inventario risorse LMP_SOURCES
+- Problema: nessuna risorsa ignorata
+- Fonti: tutte le righe di LMP_SOURCES + extra (FCA, HPSG, CCG, Pareto, CEGIS…)
+- Decisione: registry con stati distinti STUDIED/ACQUIRED/ENGINE_CONNECTED/…
+- T-PAS/CompL-it/ItalWordNet: STUDIED, non acquisiti (licenza/accesso)
+- Morph-it/LexDB/GF/CP-SAT: collegati al motore dove indicato
+
+## Voce 031-003 — Limite F >= D * b^(m-1)
+- Problema: matematica preventiva libro
+- Fonti: LMP_SPEC §7; arxiv/automi; OR-Tools
+- Decisione: implementare `lmp/capacity_lmp.py` + fixture
+- Test: esempio 100/60/25 → D=240, K1 F=3840, K2 F=15360
+
+## Voce 031-004 — Unificazione letture (cura)
+- Problema: polisemia operativa
+- Fonti: Morph-it; HPSG/unificazione come riferimento
+- Decisione: `lmp/unifier.py` considera tutte le letture; conflitto elimina solo la lettura
+- Test: demo cura nome vs imperativo
+
+## Voce 033-S01 — Laboratorio espansione lessicale
+- Problema: scoperta automatica parole compatibili per ruoli S00; prereq A–F
+- Data: 2026-12-11
+- Fonti: Morph-it 0.4.8 (CC BY-SA 2.0/LGPL); T-PAS FBK CC BY 3.0 vs UniPV BY-NC; LexIt L12-1356 (valutato, non integrato)
+- Metodi: parse tag strutturato; query SQLite reale; cross-check prodotto; micro-gate 4×4
+- Software/dati: morphit_048.sqlite; subset T-PAS sperimentale LICENSE_UNKNOWN
+- Proprieta': UNKNOWN≠FAIL; OD≠G_sem; unifier escluso
+- Decisione: S01 lab in GUI; CURRENT intatto; no S02/LOCK; T-PAS non produttivo
+- Implementazione: morph_tags, candidate_search, expansion_s01, s01_actions, lab GUI
+- Test: tests_s01 + regressioni 39 OK; GUI_EVIDENCE_S01; 256/256 PASS
+- Risultati: ascolti/lentamente/profonde/ferite; PASS_MACHINE_EXPANSION
+
+## Voce 032-REVC — Chiusura tecnica mirata S00
+- Problema: laboratorio false PASS; morphosyntax fake PASS; T-PAS assente nel Must Review; fixture Morph-it delete preventivo; licenza T-PAS ambigua
+- Data: 2026-12-11
+- Fonti: Prompt 032 REV.C; tpas.fbk.eu/download (CC BY 3.0); tpas.unipv.it/download (CC BY-NC 4.0); Sketch Engine archive (licenza non in zip); Morph-it CC BY-SA 2.0
+- Metodi: verify con famiglia esplicita; enum completa piccole; livelli LAYOUT/SCHEMA/MORFO/VALENZA/FORMALE/EDITORIALE; merge annotazioni sicuro
+- Software/dati: subset `tpas_s00_frames.json`; fixture morph 8192 B / 52 rows; no ZIP 36 MB obbligatorio
+- Proprieta': Accept==prodotto = formale ≠ linguistico; OD nominale ≠ G_sem PASS
+- Decisione: `LICENSE_UNKNOWN` su archivio Sketch Engine; nessuna integrazione produttiva non autorizzata; no LOCK/S01
+- Implementazione: symbolic_experiment, verify_trace, preflight, morph_fixture, lab GUI, tests_revc
+- Test: 29 unit + GUI_EVIDENCE_REVC; CURRENT hash invariato
+- Risultati: POS ok; NEG supervisore FAIL 81/81; R00 PARTIAL
+
+## Voce 032-REVB — Consolidamento S00 (supervisor PARTIAL)
+- Problema: FIX01–09 su verify/preflight/NEG/PDF/lab/Evergreen/riproducibilita'
+- Data: 2026-12-11
+- Fonti: MustReview S00; Morph-it CC BY-SA 2.0; Qt PDF; contratti simbolici
+- Decisione: correggere radici; famiglia invariata; no LOCK/S01; R00 PARTIAL
+- Implementazione: verify_trace path-faithful; preflight max_freq; NEG ERROR; PDF vettoriale; lab parametrico; CONTRATTO v0.5
+- Test: tests_s00 + tests_revb (18) + GUI_EVIDENCE_REVB + 1296 CLOSED
+- Limiti: non certificato; unifier/morph_map non patchati (aggirati da morph_lock)
+
+## Voce 032-TPAS — Acquisizione sicura T-PAS + valenza S00
+- Problema: download T-PAS senza form HTTP non sicuro (`hltdistributor.fbk.eu`)
+- Data: 2026-12-11
+- Fonti: Sketch Engine SkEma `https://tpas.sketchengine.eu/`; endpoint `tpas.cgi/download_archive?corpname=tpas` (HTTPS+HSTS); FBK page CC BY 3.0; UniPV page CC BY-NC 4.0; paper/user-guide T-PAS
+- Metodi: reverse engineering UI tag `skema.tag` → `download_archive`; verifica magic ZIP; estrazione `datbase.json`
+- Software/dati: archive SHA256 `030F2BD7B63968A9356E48699A4CD98E2636FC6DFC94EFB5F1730E062F8002F4` (~36.6 MB); subset `data/tpas/tpas_s00_frames.json`
+- Proprieta': 1165 verbi in archive; S00 lemmi meritare/desiderare/cercare tutti con pattern OD nominale
+- Vantaggi: nessun PII su HTTP; canale riproducibile; runtime snello
+- Limiti: licenza archivio Sketch Engine **non dichiarata nel zip** → `LICENSE_UNKNOWN` (REV.C); subset non = ontologia intera; OD ≠ G_sem
+- Decisione: subset ricerca in `verify_valence`; non integrazione produttiva non autorizzata; non usare «Invia comunque» su HTTP
+- Implementazione: `fetch_tpas_https.py`, `tpas_valence.py`, hook in `verify_trace.py`; report `Evergreen/TPAS_LICENSE_REPORT_REVC.md`
+- Test: `symbolic/tests_s00.py`, `symbolic/tests_revc.py`
+- Risultati: ENGINE_CONNECTED (ricerca); LICENSE_UNKNOWN; no LOCK
+
+## Voce 032-S00 — Implementazione micro-oracolo simbolico
+- Problema: S00 navigabile + contratti simbolici
+- Data: 2026-12-11
+- Fonti: UD Italian; MDPI 2226-471X/7/4/255 (bare nouns); T-PAS FBK CC BY 3.0 + user-guide UniPV; LexIt L12-1356; GF synopsis (T-PAS acquisito dopo in 032-TPAS)
+- Decisione: famiglia V.2s+ADV+ADJ.fp+NOUN.fp; Accept=prodotto; Book Studio SYMBOLIC_PATH
+- Implementazione: `Esperimenti/r00_u01_k0_lo/symbolic/`, Evergreen SYMBOLIC_*, AGENTS 23-24
+- Test: `symbolic/tests_s00.py`
+- Limiti: CANDIDATE; no LOCK; no 100x60
+- Risultati: vedi `symbolic/out/RUN_S00_SUMMARY.json`
+
+## Voce 032-PRE — Oracolo simbolico (confronto preliminare, no implementazione)
+- Problema: nuova direzione autoriale (simboli geometrici, inizio□ fine○, no all-start globale) vs P3C vigente
+- Data: 2026-12-11
+- Fonti primarie: Montessori AMI grammatical symbols; Ebbels SHAPE Coding; Bryan Colourful Semantics; Kuhn CNL J14-1005; T-PAS; GF RGL; McDougall et al. 2000 PMID 11218339; Vitale Libro Rosso; Kingdom of Fools; Queneau; Magnetic Poetry IT; Mozzi Oracolo; Wudz Libro risposte letterarie
+- Metodi: audit repo (029, Evergreen, Morph-it, GF 3.12, unifier bug); formalizzazione G_nav/G_gram/G_sem
+- Software/dati: `FORMULATIONS_EDITORIAL_029.jsonl` (100 candidate; **0** a 4 forme); `unifier.py` mood bypass
+- Proprieta': percorso simbolico ≠ POS Montessori; cerchio Montessori=verbo ≠ chiusura proposta
+- Vantaggi: sblocca all-start 0; rito chiaro; micro-esperimento Book Studio possibile
+- Limiti: "liberta' massima + zero errori" non dimostrabile insieme; 029 non remap; conflitti Evergreen ALL_START/P3C/BOOK_STUDIO_UX
+- Decisione: **nessun LOCK / nessun Prompt 032**; documento `Evergreen/SCIENTIFIC_DIALOGUE_SYMBOLIC_ORACLE_20261211.md`; attendere risposte accordo
+- Implementazione: nessuna in questa fase
+- Test: N/A (solo confronto)
+- Risultati: preferenza analitica Alt-1 catalogo Accept chiuso per primo esperimento
+
+Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.

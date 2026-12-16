@@ -1,0 +1,126 @@
+{
+  "live_verify": {
+    "verdict": "OK",
+    "failures": [],
+    "live": {
+      "M0": true,
+      "M2": true,
+      "M3": true,
+      "M4": true,
+      "M4_status": "M4_TRUE",
+      "B": 3.0,
+      "B_kind": "EXACT"
+    }
+  },
+  "tampers": [
+    {
+      "id": "version_BOGUS",
+      "rejected": true,
+      "failures": [
+        "field_invalid:version:BOGUS",
+        "mismatch:version"
+      ]
+    },
+    {
+      "id": "schema_BOGUS",
+      "rejected": true,
+      "failures": [
+        "field_invalid:schema:BOGUS",
+        "mismatch:schema"
+      ]
+    },
+    {
+      "id": "semantic_BOGUS",
+      "rejected": true,
+      "failures": [
+        "field_invalid:semantic_model:BOGUS",
+        "mismatch:semantic_model"
+      ]
+    },
+    {
+      "id": "profiles_BOGUS",
+      "rejected": true,
+      "failures": [
+        "field_invalid:profiles_version:BOGUS",
+        "mismatch:profiles_version"
+      ]
+    },
+    {
+      "id": "schema_missing",
+      "rejected": true,
+      "failures": [
+        "keys_mismatch:['schema']",
+        "field_invalid:schema:None",
+        "mismatch:schema"
+      ]
+    },
+    {
+      "id": "extra_hash",
+      "rejected": true,
+      "failures": [
+        "hashes_keys_mismatch",
+        "mismatch:hashes_sha256"
+      ]
+    },
+    {
+      "id": "True_as_1",
+      "rejected": true,
+      "failures": [
+        "prop_type:M4:need_bool",
+        "mismatch:properties"
+      ]
+    },
+    {
+      "id": "profile_P1",
+      "rejected": true,
+      "failures": [
+        "field_invalid:profile:P1",
+        "mismatch:profile",
+        "profile_vs_config"
+      ]
+    },
+    {
+      "id": "B_999",
+      "rejected": true,
+      "failures": [
+        "mismatch:properties"
+      ]
+    },
+    {
+      "id": "file_tamper",
+      "rejected": true,
+      "failures": [
+        "mismatch:hashes_sha256"
+      ]
+    }
+  ],
+  "all_tampers_rejected": true,
+  "fail_closed": true,
+  "editorial": {
+    "kind": "EDITORIAL_ATTESTATION",
+    "status": "PENDING",
+    "LEVEL_B_FULL": null,
+    "LEVEL_C": null,
+    "LOCK": null,
+    "note": "Non auto-approvata dal certificatore tecnico"
+  },
+  "props": {
+    "M0": true,
+    "M1": "SEE_SOURCE_RECORD",
+    "M2": true,
+    "M2_status": "M2_TRUE",
+    "M3": true,
+    "M3_status": "M3_TRUE",
+    "M4": true,
+    "M4_status": "M4_TRUE",
+    "B": 3.0,
+    "B_kind": "EXACT",
+    "EXISTS_CLOSE": "TRUE",
+    "ALL_PATHS_CLOSE": "TRUE",
+    "NO_POST_CLOSURE_MOVES": true,
+    "enum_M4_status": "M4_TRUE",
+    "paths": 6,
+    "min_len": 3,
+    "L_closed_n": 24
+  }
+}

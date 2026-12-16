@@ -1,0 +1,92 @@
+{
+  "ok": true,
+  "counts": {
+    "OPEN": 3,
+    "CLOSED": 1,
+    "DEAD": 12,
+    "UNKNOWN": 0
+  },
+  "sample": [
+    {
+      "seq_ids": [],
+      "forms": [],
+      "closed_pred": "FALSE",
+      "label": "OPEN",
+      "legal_moves": [
+        {
+          "occ_id": "A",
+          "form": "A"
+        },
+        {
+          "occ_id": "B",
+          "form": "B"
+        },
+        {
+          "occ_id": "C",
+          "form": "C"
+        }
+      ],
+      "NO_POST_CLOSURE_MOVES": false,
+      "recoverable": true
+    },
+    {
+      "seq_ids": [
+        "A",
+        "B",
+        "C"
+      ],
+      "forms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "closed_pred": "TRUE",
+      "label": "CLOSED",
+      "legal_moves": [],
+      "NO_POST_CLOSURE_MOVES": true,
+      "recoverable": true
+    },
+    {
+      "seq_ids": [
+        "A",
+        "C"
+      ],
+      "forms": [
+        "A",
+        "C"
+      ],
+      "closed_pred": "FALSE",
+      "label": "DEAD",
+      "legal_moves": [
+        {
+          "occ_id": "B",
+          "form": "B"
+        }
+      ],
+      "NO_POST_CLOSURE_MOVES": false,
+      "recoverable": false
+    },
+    {
+      "seq_ids": [
+        "B"
+      ],
+      "forms": [
+        "B"
+      ],
+      "closed_pred": "FALSE",
+      "label": "DEAD",
+      "legal_moves": [
+        {
+          "occ_id": "A",
+          "form": "A"
+        },
+        {
+          "occ_id": "C",
+          "form": "C"
+        }
+      ],
+      "NO_POST_CLOSURE_MOVES": false,
+      "recoverable": false
+    }
+  ]
+}

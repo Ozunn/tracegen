@@ -1,16 +1,35 @@
-# CURRENT STATUS — 10/12/2026 — R00-D02-B (PARTIAL, attende supervisione GPT)
+# CURRENT STATUS — 11/12/2026 — post chiarimento densità/metodo
 
-**R00 NON completata. Contratto NON congelato. R01 NON avviata. D03 NON autorizzato. D02 NON auto-approvato.**
+**R00 PARTIAL.** **S02 PARTIAL.**  
+**036 REV.A:** chiuso in **PARTIAL STOP-B** (addendum rispettato).  
+**Nessun LOCK. Nessuna certificazione. CURRENT protetto. S03 chiusa.**
 
-## Verdetto ciclo D02-B
-- Precedente G1 (blacklist regex): **INVALIDATED**
-- Nuovo G1: FeatureEarleyChartParser + Morph-it + valenze documentate; **0 FP** sulle regressioni supervisore
-- GF: paradigma `aprire_102` → *aprono* (non *apriscono*)
-- NLTK Feature Grammar: utile come verificatore indipendente
-- Corpus letterario pilota: copertura sintattica Level A ≈ 0% (OOD documentato)
+## Target Evergreen attivo (chiarimento 11/12/2026)
+≥100 pagine A5 × **~300 forme distinte/pagina**, vincoli rispettati, PDF fedele.  
+Fonte: `PRODUCT_TARGET_BOOK_SCALE.md` v1.1 · `CHIARIMENTO_DENSITA_E_METODO_20261211.md`.  
+(~60 = stima prudente GPT storica / prove intermedie, **non** obiettivo corrente.)
 
-## Decisioni editoriali (invariate)
-Tagore APPROVED; Zappa/Castellani APPROVED_WITH_EXCLUSIONS; Heusos QUARANTINE.
+## Metodo
+Obbligatorio: `METODOLOGIA_FASE_PER_FASE.md` + piano `Piani/05_Schede_Cascata_Libro/`.  
+Non greenfield: ricollegare setaccio, schede LMP, cascata, Qualità su Tracegen esistente.
 
-## Prossimo passo
-**STOP.** Attendi supervisione GPT. Nessuna D03/D04/R01.
+## Classi di esito (036 REV.A — fotografia)
+| Classe | Esito |
+|--------|--------|
+| Abstract LAYOUT 100×60 | **FEASIBLE** (scala intermedia / stima storica) |
+| Solver senza DENSITY_MAX | **PASS** |
+| Linguistico 32×4 + PDF_VALID | **FEASIBLE** (migliore conforme allora) |
+| Linguistico 100×60 (pool/lock di allora) | **INFEASIBLE** (VERB lock ~7) |
+| Linguistico 100×300 | **non ancora tentato** sotto rete LMP collegata |
+| Ottimalita' | non dimostrata |
+| 104×2 | **INVALID_DIAGNOSTIC** |
+
+## Must Review (ultimo ZIP 036)
+`Must review/MustReview_036_REVA_Pipeline_20261211_211320_PARTIAL.zip`  
+SHA256 `A05CBDDE0CE1ADA40FD5E26B3E065B5AAC394EC2343529BCD4A0530565FF81AB`
+
+## Prossimo (rigoroso)
+Traccia: `Piani/05_Schede_Cascata_Libro/11_CHECKLIST_AVANZAMENTO.md`  
+(**fase 0–2 porte FATTO**; **fase 1 cascata codice+test FATTO**; collaudo GUI autore in sospeso).  
+Contratto: `RASTRELLO_CASCADE_CONTRACT.md`.  
+**Fase 3:** dopo tuo collaudo GUI cascata (checklist punto 10). Nessun LOCK.

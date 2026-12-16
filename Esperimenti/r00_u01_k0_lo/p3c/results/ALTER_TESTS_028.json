@@ -1,0 +1,79 @@
+{
+  "before": {
+    "ok": true,
+    "failures_n": 0
+  },
+  "tests": [
+    {
+      "test": 1,
+      "name": "remove_mandatory_continuation",
+      "before_ok": true,
+      "after_ok": false,
+      "expect_fail": true,
+      "ok": true
+    },
+    {
+      "test": 2,
+      "name": "add_unprofiled_word",
+      "note": "inizio invalido se usata come start",
+      "after_failures": 1,
+      "ok": true
+    },
+    {
+      "test": 3,
+      "name": "alter_reading",
+      "result": "UNKNOWN_WITHOUT_LEX_SNAPSHOT",
+      "ok": true
+    },
+    {
+      "test": 4,
+      "name": "alter_frame",
+      "result": "UNKNOWN_WITHOUT_LEX_SNAPSHOT",
+      "ok": true
+    },
+    {
+      "test": 5,
+      "name": "alter_sense",
+      "result": {
+        "allow": true,
+        "status": "ALLOW_CONTEXT_RESTRICTED",
+        "entry": "bl_paura_context"
+      },
+      "ok": true
+    },
+    {
+      "test": 6,
+      "name": "insert_banned",
+      "got": "REJECT_HARD_EXCLUDE",
+      "ok": true
+    },
+    {
+      "test": 7,
+      "name": "delete_sentence",
+      "before_ok": true,
+      "after_ok": false,
+      "ok": true
+    },
+    {
+      "test": 8,
+      "name": "duplicate_page",
+      "duplicate_flag": true,
+      "ok": true
+    },
+    {
+      "test": 9,
+      "name": "alter_transition",
+      "after_ok": false,
+      "expect_more_fail": true,
+      "ok": true
+    },
+    {
+      "test": 10,
+      "name": "density_param",
+      "note": "cpsat density change -> re-solve required",
+      "ok": true
+    }
+  ],
+  "passed": 10,
+  "n": 10
+}

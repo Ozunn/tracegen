@@ -22,6 +22,11 @@ class TestRastrelloCascade(unittest.TestCase):
         self._ctx = temporary_data_dir(Path(self._tmp.name))
         self._ctx.__enter__()
         proj = empty_project()
+        _scr = {
+            "status": "AMMESSA_MECCANICA",
+            "ok_mechanical": True,
+            "reasons": [],
+        }
         proj["phrases"] = [
             {
                 "id": "ph_cascade_1",
@@ -29,6 +34,7 @@ class TestRastrelloCascade(unittest.TestCase):
                 "text": "boh e mistero",
                 "source": "test",
                 "provenance": "test",
+                "screen": dict(_scr),
             },
             {
                 "id": "ph_cascade_2",
@@ -36,6 +42,7 @@ class TestRastrelloCascade(unittest.TestCase):
                 "text": "luce e silenzio",
                 "source": "test",
                 "provenance": "test",
+                "screen": dict(_scr),
             },
         ]
         proj["aliases"] = {

@@ -1,0 +1,56 @@
+{
+  "elapsed_s": 37.7886,
+  "metrics": {
+    "dictionary_forms_n": 405399,
+    "candidates_n": 1011,
+    "candidates_profiled_n": 1011,
+    "candidates_validated_n": 1004,
+    "readings_n": 4524,
+    "frames_pertinenti_n": 17,
+    "senses_n": 23,
+    "unknown_properties_n": 5045,
+    "operative_words_n": 31,
+    "profile_coverage_pct": 100.0,
+    "validated_pct_of_candidates": 99.31,
+    "empty_profiles_counted_as_complete": false,
+    "goal_100pct_candidate_sheets": true,
+    "goal_100pct_ops_validated": false,
+    "cura_multiple_readings_n": 8,
+    "cura_sample_categories": [
+      "",
+      "N",
+      "SOSTANTIVO",
+      "V",
+      "VERBO",
+      "VERBO_IMPERATIVO"
+    ]
+  },
+  "resources": {
+    "Morph-it!": {
+      "integrated": true,
+      "limits": "morfologia; non semantica completa"
+    },
+    "LexDB": {
+      "integrated": true,
+      "limits": "copertura LexDB piccola: forms=45"
+    },
+    "GF_RGL": {
+      "integrated": true,
+      "limits": "PGF D02 presente; non usato come oracolo di fattibilita libro"
+    },
+    "T-PAS": {
+      "integrated": true,
+      "limits": "subset 3 lemmi S00; non ontologia completa; no LOCK"
+    }
+  },
+  "discovery_status": "INFEASIBLE",
+  "discovery_reason": "all_start_core_empty",
+  "bidir_proposals_n": 120,
+  "auto_approved_formulations": 0,
+  "single_active_book": true,
+  "LOCK": false,
+  "EDITORIALLY_APPROVED": false,
+  "P3C_WINDOW_NOT_ADOPTED": true,
+  "ALL_START_REQUIREMENT": true,
+  "INTEGRAL_PROFILING_CONTRACT": true
+}

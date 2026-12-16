@@ -1,0 +1,125 @@
+{
+  "schema": "tracegen_corpus_registry_v1",
+  "policy_ref": "Evergreen/EDITORIAL_POLICY.md",
+  "note": "Ogni acquisizione richiede un pin. Hash vuoto = da calcolare al primo fetch e poi congelare.",
+  "rejected_authors_or_sources": [
+    "Epitteto",
+    "Leopardi",
+    "Bilara",
+    "SuttaCentral",
+    "Tatoeba",
+    "OCR Giusti",
+    "Sun Tzu come Epitteto"
+  ],
+  "rejected_genres": [
+    "proverbi_inflazionati",
+    "motivazionali_slogan",
+    "manuali_religiosi_prescrittivi"
+  ],
+  "sources": [
+    {
+      "id": "tagore_uccelli_italib_jsonl",
+      "title": "Tagore Uccelli migranti (unita ITALIAN_LIBRARY)",
+      "kind": "local_jsonl",
+      "path_rel": "Esperimenti/r00_d01_biblioteca/Biblioteca/ITALIAN_LIBRARY/ITALIAN_LIBRARY.jsonl",
+      "filter_author": "Rabindranath Tagore",
+      "rights": "ADMISSIBLE",
+      "license": "PD-IT-UE-translator-1918",
+      "rights_verified": true,
+      "policy_status": "APPROVED",
+      "sha256_pin": "0aee9b79a8632b30a805c233615d2806e6b3af1e637b976d89f8ad6d72fd2649",
+      "quality_notes": "OCR storico: richiede zona 20 (1'->l', ri spose, merge spezzate)",
+      "batch_eligible": true,
+      "default_genre": "aforisma",
+      "theme": "esistenziale"
+    },
+    {
+      "id": "laozi_castellani_djvu",
+      "title": "Laozi Regola celeste Castellani OCR capitoli",
+      "kind": "local_txt",
+      "path_rel": "Esperimenti/r00_d01_biblioteca/Biblioteca/ITALIAN_LIBRARY/raw/castellani_ia_djvu.txt",
+      "rights": "ADMISSIBLE",
+      "license": "PD-IT-UE-translator-1927",
+      "rights_verified": true,
+      "policy_status": "APPROVED_CHAPTERS_ONLY",
+      "sha256_pin": "",
+      "quality_notes": "Solo versi capitolo; intro OCR esclusa",
+      "batch_eligible": true,
+      "default_genre": "capitolo_verso",
+      "theme": "contemplativo"
+    },
+    {
+      "id": "leonardo_wikisource_seed",
+      "title": "Leonardo aforismi (seed locale da Wikisource)",
+      "kind": "local_txt",
+      "path_rel": "studio/data/sources/curated/_leonardo_seed.txt",
+      "rights": "ADMISSIBLE",
+      "license": "PD-IT-UE-author-1519",
+      "rights_verified": true,
+      "policy_status": "APPROVED",
+      "source_url": "https://it.wikisource.org/wiki/Aforismi,_novelle_e_profezie",
+      "sha256_pin": "",
+      "batch_eligible": true,
+      "default_genre": "aforisma",
+      "theme": "psicologia_vita"
+    },
+    {
+      "id": "oracolo_riflessioni_v1",
+      "title": "Oracolo riflessioni author_owned",
+      "kind": "local_jsonl",
+      "path_rel": "studio/data/sources/curated/oracolo_riflessioni.jsonl",
+      "rights": "author_owned",
+      "license": "author_owned",
+      "rights_verified": true,
+      "policy_status": "AUTHOR_OWNED",
+      "sha256_pin": "",
+      "batch_eligible": true,
+      "default_genre": "aforisma",
+      "theme": "riflessione_vita"
+    },
+    {
+      "id": "florio_giardino_pg48530",
+      "title": "Florio Giardino di Ricreatione (proverbi)",
+      "kind": "remote_gutenberg",
+      "source_url": "https://www.gutenberg.org/ebooks/48530",
+      "policy_status": "REJECTED_GENRE",
+      "reject_reason": "proverbi_inflazionati / EDITORIAL_POLICY esclusione",
+      "batch_eligible": false
+    },
+    {
+      "id": "leopardi_zibaldone",
+      "title": "Leopardi Zibaldone / Pensieri",
+      "kind": "remote",
+      "policy_status": "REJECTED",
+      "reject_reason": "EDITORIAL_POLICY REJECTED Pensieri di Leopardi",
+      "batch_eligible": false
+    },
+    {
+      "id": "wikiquote_it_pages_articles",
+      "title": "Wikiquote Italia pages-articles dump",
+      "kind": "wikiquote_xml",
+      "path_rel": "studio/data/corpus/10_raw_downloads/itwikiquote-pages-articles.xml.bz2",
+      "source_url": "https://dumps.wikimedia.org/itwikiquote/latest/itwikiquote-latest-pages-articles.xml.bz2",
+      "rights": "WIKIMEDIA_COMPAT_CHECK",
+      "license": "CC-BY-SA-3.0",
+      "rights_verified": false,
+      "policy_status": "ALLOW_WITH_PIN",
+      "default_genre": "citazione",
+      "theme": "citazioni",
+      "sha256_pin": "",
+      "batch_eligible": false,
+      "quality_notes": "Abilitare batch_eligible solo dopo download+hash pin+smoke test adapter. Esclude Proverbi."
+    },
+    {
+      "id": "gutenberg_it_work_pin_required",
+      "title": "Project Gutenberg IT (opera-per-opera pin)",
+      "kind": "gutenberg_txt",
+      "path_rel": "studio/data/corpus/10_raw_downloads/gutenberg_WORK.txt",
+      "source_url": "https://www.gutenberg.org/browse/languages/it",
+      "policy_status": "ALLOW_WITH_PIN",
+      "batch_eligible": false,
+      "default_genre": "prosa_riflessiva",
+      "quality_notes": "Mai dump intero catalogo: una path_rel per opera con sha256."
+    }
+  ]
+}

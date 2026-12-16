@@ -1,0 +1,71 @@
+{
+  "config_id": "iter4_two_lasts_p1",
+  "pages": [
+    {
+      "page_id": "p1",
+      "occurrences": [
+        {
+          "occ_id": "o0",
+          "form": "il"
+        }
+      ]
+    },
+    {
+      "page_id": "p2",
+      "occurrences": [
+        {
+          "occ_id": "o1",
+          "form": "cielo"
+        }
+      ]
+    },
+    {
+      "page_id": "p3",
+      "occurrences": [
+        {
+          "occ_id": "o2",
+          "form": "dura"
+        }
+      ]
+    },
+    {
+      "page_id": "p4",
+      "occurrences": [
+        {
+          "occ_id": "o3",
+          "form": "la"
+        }
+      ]
+    },
+    {
+      "page_id": "p5",
+      "occurrences": [
+        {
+          "occ_id": "o4",
+          "form": "terra"
+        }
+      ]
+    },
+    {
+      "page_id": "p6",
+      "occurrences": [
+        {
+          "occ_id": "o5",
+          "form": "dura"
+        }
+      ]
+    }
+  ],
+  "target_surfaces": [
+    "il cielo dura",
+    "la terra dura"
+  ],
+  "forms_multiset": [
+    "il",
+    "cielo",
+    "dura",
+    "la",
+    "terra",
+    "dura"
+  ]
+}

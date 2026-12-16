@@ -1,0 +1,12 @@
+{
+  "ORIGINAL": 25,
+  "SOURCE_DERIVED": 10,
+  "MODEL_VALIDATED_concepts": 5,
+  "G0_G3_FORMALLY_VALIDATED_concepts": 1,
+  "BOOK_REACHABLE_concepts": 5,
+  "EDITORIALLY_APPROVED": 0,
+  "AUTH03_not_validated": true,
+  "concepts_n": 35,
+  "formulations_n": 30,
+  "cores": 4
+}

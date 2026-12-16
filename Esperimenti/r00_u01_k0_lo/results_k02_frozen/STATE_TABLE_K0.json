@@ -1,0 +1,346 @@
+{
+  "n_states": 16,
+  "counts": {
+    "OPEN": 10,
+    "CLOSED": 6,
+    "DEAD": 0,
+    "UNKNOWN": 0
+  },
+  "states": [
+    {
+      "seq_ids": [],
+      "forms": [],
+      "remaining": [
+        "tutto",
+        "cambia",
+        "oggi"
+      ],
+      "closed_pred": "FALSE",
+      "label": "OPEN",
+      "legal_moves": [
+        {
+          "occ_id": "o0",
+          "form": "tutto"
+        },
+        {
+          "occ_id": "o1",
+          "form": "cambia"
+        },
+        {
+          "occ_id": "o2",
+          "form": "oggi"
+        }
+      ],
+      "NO_POST_CLOSURE_MOVES": false
+    },
+    {
+      "seq_ids": [
+        "o0"
+      ],
+      "forms": [
+        "tutto"
+      ],
+      "remaining": [
+        "cambia",
+        "oggi"
+      ],
+      "closed_pred": "FALSE",
+      "label": "OPEN",
+      "legal_moves": [
+        {
+          "occ_id": "o1",
+          "form": "cambia"
+        },
+        {
+          "occ_id": "o2",
+          "form": "oggi"
+        }
+      ],
+      "NO_POST_CLOSURE_MOVES": false
+    },
+    {
+      "seq_ids": [
+        "o0",
+        "o1"
+      ],
+      "forms": [
+        "tutto",
+        "cambia"
+      ],
+      "remaining": [
+        "oggi"
+      ],
+      "closed_pred": "FALSE",
+      "label": "OPEN",
+      "legal_moves": [
+        {
+          "occ_id": "o2",
+          "form": "oggi"
+        }
+      ],
+      "NO_POST_CLOSURE_MOVES": false
+    },
+    {
+      "seq_ids": [
+        "o0",
+        "o1",
+        "o2"
+      ],
+      "forms": [
+        "tutto",
+        "cambia",
+        "oggi"
+      ],
+      "remaining": [],
+      "closed_pred": "TRUE",
+      "label": "CLOSED",
+      "legal_moves": [],
+      "NO_POST_CLOSURE_MOVES": true
+    },
+    {
+      "seq_ids": [
+        "o0",
+        "o2"
+      ],
+      "forms": [
+        "tutto",
+        "oggi"
+      ],
+      "remaining": [
+        "cambia"
+      ],
+      "closed_pred": "FALSE",
+      "label": "OPEN",
+      "legal_moves": [
+        {
+          "occ_id": "o1",
+          "form": "cambia"
+        }
+      ],
+      "NO_POST_CLOSURE_MOVES": false
+    },
+    {
+      "seq_ids": [
+        "o0",
+        "o2",
+        "o1"
+      ],
+      "forms": [
+        "tutto",
+        "oggi",
+        "cambia"
+      ],
+      "remaining": [],
+      "closed_pred": "TRUE",
+      "label": "CLOSED",
+      "legal_moves": [],
+      "NO_POST_CLOSURE_MOVES": true
+    },
+    {
+      "seq_ids": [
+        "o1"
+      ],
+      "forms": [
+        "cambia"
+      ],
+      "remaining": [
+        "tutto",
+        "oggi"
+      ],
+      "closed_pred": "FALSE",
+      "label": "OPEN",
+      "legal_moves": [
+        {
+          "occ_id": "o0",
+          "form": "tutto"
+        },
+        {
+          "occ_id": "o2",
+          "form": "oggi"
+        }
+      ],
+      "NO_POST_CLOSURE_MOVES": false
+    },
+    {
+      "seq_ids": [
+        "o1",
+        "o0"
+      ],
+      "forms": [
+        "cambia",
+        "tutto"
+      ],
+      "remaining": [
+        "oggi"
+      ],
+      "closed_pred": "FALSE",
+      "label": "OPEN",
+      "legal_moves": [
+        {
+          "occ_id": "o2",
+          "form": "oggi"
+        }
+      ],
+      "NO_POST_CLOSURE_MOVES": false
+    },
+    {
+      "seq_ids": [
+        "o1",
+        "o0",
+        "o2"
+      ],
+      "forms": [
+        "cambia",
+        "tutto",
+        "oggi"
+      ],
+      "remaining": [],
+      "closed_pred": "TRUE",
+      "label": "CLOSED",
+      "legal_moves": [],
+      "NO_POST_CLOSURE_MOVES": true
+    },
+    {
+      "seq_ids": [
+        "o1",
+        "o2"
+      ],
+      "forms": [
+        "cambia",
+        "oggi"
+      ],
+      "remaining": [
+        "tutto"
+      ],
+      "closed_pred": "FALSE",
+      "label": "OPEN",
+      "legal_moves": [
+        {
+          "occ_id": "o0",
+          "form": "tutto"
+        }
+      ],
+      "NO_POST_CLOSURE_MOVES": false
+    },
+    {
+      "seq_ids": [
+        "o1",
+        "o2",
+        "o0"
+      ],
+      "forms": [
+        "cambia",
+        "oggi",
+        "tutto"
+      ],
+      "remaining": [],
+      "closed_pred": "TRUE",
+      "label": "CLOSED",
+      "legal_moves": [],
+      "NO_POST_CLOSURE_MOVES": true
+    },
+    {
+      "seq_ids": [
+        "o2"
+      ],
+      "forms": [
+        "oggi"
+      ],
+      "remaining": [
+        "tutto",
+        "cambia"
+      ],
+      "closed_pred": "FALSE",
+      "label": "OPEN",
+      "legal_moves": [
+        {
+          "occ_id": "o0",
+          "form": "tutto"
+        },
+        {
+          "occ_id": "o1",
+          "form": "cambia"
+        }
+      ],
+      "NO_POST_CLOSURE_MOVES": false
+    },
+    {
+      "seq_ids": [
+        "o2",
+        "o0"
+      ],
+      "forms": [
+        "oggi",
+        "tutto"
+      ],
+      "remaining": [
+        "cambia"
+      ],
+      "closed_pred": "FALSE",
+      "label": "OPEN",
+      "legal_moves": [
+        {
+          "occ_id": "o1",
+          "form": "cambia"
+        }
+      ],
+      "NO_POST_CLOSURE_MOVES": false
+    },
+    {
+      "seq_ids": [
+        "o2",
+        "o0",
+        "o1"
+      ],
+      "forms": [
+        "oggi",
+        "tutto",
+        "cambia"
+      ],
+      "remaining": [],
+      "closed_pred": "TRUE",
+      "label": "CLOSED",
+      "legal_moves": [],
+      "NO_POST_CLOSURE_MOVES": true
+    },
+    {
+      "seq_ids": [
+        "o2",
+        "o1"
+      ],
+      "forms": [
+        "oggi",
+        "cambia"
+      ],
+      "remaining": [
+        "tutto"
+      ],
+      "closed_pred": "FALSE",
+      "label": "OPEN",
+      "legal_moves": [
+        {
+          "occ_id": "o0",
+          "form": "tutto"
+        }
+      ],
+      "NO_POST_CLOSURE_MOVES": false
+    },
+    {
+      "seq_ids": [
+        "o2",
+        "o1",
+        "o0"
+      ],
+      "forms": [
+        "oggi",
+        "cambia",
+        "tutto"
+      ],
+      "remaining": [],
+      "closed_pred": "TRUE",
+      "label": "CLOSED",
+      "legal_moves": [],
+      "NO_POST_CLOSURE_MOVES": true
+    }
+  ]
+}

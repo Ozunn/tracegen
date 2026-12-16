@@ -1,0 +1,17 @@
+{
+  "fragments": 180,
+  "unique_fragments": 180,
+  "paths": 8640,
+  "unique_texts": 8640,
+  "intents": {
+    "RIFLESSIONE": 6912,
+    "CONSIGLIO": 1728
+  },
+  "word_occurrences": 644,
+  "distinct_forms": 323,
+  "mean_fragment_words": 3.577777777777778,
+  "semantic_universal": "NOT_PROVEN",
+  "formal_validation_lmp": "NOT_RUN",
+  "editorial_approval": "NONE",
+  "notes": "Whitespace join, no runtime correction; no production import. Intent labels assigned by structure, not independently validated."
+}

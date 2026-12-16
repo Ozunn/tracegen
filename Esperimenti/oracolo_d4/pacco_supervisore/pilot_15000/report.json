@@ -1,0 +1,18 @@
+{
+  "domains": [
+    20,
+    25,
+    30
+  ],
+  "fragments": 75,
+  "printed_words_without_numbers": 345,
+  "distinct_complete_formulations": 15000,
+  "unreachable_ids": 0,
+  "editorial_intent_counts": {
+    "RIFLESSIONE": 12000,
+    "CONSIGLIO": 3000
+  },
+  "semantic_approval": "NOT_TESTED",
+  "grammar_contract": "reflection colon + infinitive + adjunct / direct invitation + infinitive + adjunct",
+  "universal_human_approval": false
+}

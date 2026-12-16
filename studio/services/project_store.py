@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import time
 import uuid
 from contextlib import contextmanager
@@ -17,6 +18,10 @@ _mem: dict[str, Any] = {"path": "", "mtime_ns": -1, "proj": None}
 
 
 def data_dir() -> Path:
+    # Replay/test: TRACEGEN_DATA_DIR punta a una cartella con project.json minimo.
+    env = (os.environ.get("TRACEGEN_DATA_DIR") or "").strip()
+    if env and _ctx["data"] == _DEFAULT_DATA:
+        return Path(env)
     return _ctx["data"]
 
 

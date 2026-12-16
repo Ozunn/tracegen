@@ -1,0 +1,79 @@
+{
+  "summary": {
+    "steps_ok": true,
+    "level_A": true,
+    "level_B": true,
+    "level_C": false,
+    "M4": true,
+    "B": 3.0,
+    "dual": {
+      "run1_rc": 0,
+      "run2_rc": 0,
+      "identical_rc": true
+    },
+    "cert_verifier_rc": 0
+  },
+  "steps": [
+    {
+      "mod": "mcheck/abstract_fixtures.py",
+      "rc": 0,
+      "seconds": 0.114,
+      "tail": "{\n  \"passed\": 7,\n  \"n\": 7,\n  \"level_A\": true\n}\n"
+    },
+    {
+      "mod": "semantics/g2_v2.py",
+      "rc": 0,
+      "seconds": 0.105,
+      "tail": "  ],\n        \"status\": \"PASS_IN_DOMAIN\",\n        \"ast\": \"BE(SKY, FRAGILE)\"\n      },\n      \"ok\": true\n    },\n    {\n      \"formula\": \"HEAL(QUIET, WOUND)\",\n      \"result\": {\n        \"WELL_TYPED\": true,\n        \"SEMANTICALLY_LICENSED\": true,\n        \"predicates\": [\n          \"HEAL\"\n        ],\n        \"status\": \"PASS_IN_DOMAIN\",\n        \"ast\": \"HEAL(QUIET, WOUND)\"\n      },\n      \"ok\": true\n    }\n  ]\n}\n"
+    },
+    {
+      "mod": "lexobj/build_from_u01.py",
+      "rc": 0,
+      "seconds": 0.085,
+      "tail": "{\n  \"lexemes\": 37,\n  \"forms\": 38,\n  \"readings\": 40\n}\n"
+    },
+    {
+      "mod": "compose/ccg_spike.py",
+      "rc": 0,
+      "seconds": 1.747,
+      "tail": "{\n  \"ccg_available\": true,\n  \"flex_all_six\": true\n}\n"
+    },
+    {
+      "mod": "compose/language_k0.py",
+      "rc": 0,
+      "seconds": 0.092,
+      "tail": "{\n  \"n\": 18,\n  \"FIRST\": [\n    \"cambia\",\n    \"dura\",\n    \"nasce\",\n    \"oggi\",\n    \"tutto\"\n  ],\n  \"sample\": [\n    \"cambia oggi tutto\",\n    \"cambia tutto oggi\",\n    \"dura oggi tutto\",\n    \"dura tutto oggi\",\n    \"nasce oggi tutto\",\n    \"nasce tutto oggi\"\n  ]\n}\n"
+    },
+    {
+      "mod": "semantics/source_k0.py",
+      "rc": 0,
+      "seconds": 0.084,
+      "tail": "{\n  \"primary\": \"tutto cambia oggi\",\n  \"s09_hash\": \"95c13777fbe7c8ea75f164df87ad7ba73a84d289ac80f6f8e12b6012e33299ae\"\n}\n"
+    },
+    {
+      "mod": "search/inverse_k0.py",
+      "rc": 0,
+      "seconds": 0.105,
+      "tail": "{\n  \"status\": \"SAT\",\n  \"sat\": 3,\n  \"best\": {\n    \"forms\": [\n      \"tutto\",\n      \"cambia\",\n      \"oggi\"\n    ],\n    \"M4_v\": true,\n    \"M4_e\": true,\n    \"B\": 3.0,\n    \"agree\": true,\n    \"paths\": 6\n  }\n}\n"
+    },
+    {
+      "mod": "book/build_micro_book_k0.py",
+      "rc": 0,
+      "seconds": 0.078,
+      "tail": "wrote D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\MICRO_BOOK_K0.html 5241\n"
+    },
+    {
+      "dual": {
+        "run1_rc": 0,
+        "run2_rc": 0,
+        "identical_rc": true
+      }
+    },
+    {
+      "mod": "certificate/CERTIFICATE_VERIFIER.py",
+      "rc": 0,
+      "seconds": 0.102,
+      "tail": "7014e2c92b7c3f867c9984bdf6f8db4cae79077d911b1df063684388f2c9a\"\n    },\n    {\n      \"key\": \"concept\",\n      \"match\": true,\n      \"got\": \"14edce5bb1a10745a308fe989b5a1d51b539b3191ebe7705479e0d1947cbf0b8\"\n    }\n  ],\n  \"live_M4_verifier\": true,\n  \"live_M4_enum\": true,\n  \"live_B\": 3.0,\n  \"agree\": true,\n  \"claim_M4\": true,\n  \"claim_matches_live\": true,\n  \"tamper_test_detected\": true,\n  \"verdict\": \"OK\"\n}\n"
+    }
+  ]
+}

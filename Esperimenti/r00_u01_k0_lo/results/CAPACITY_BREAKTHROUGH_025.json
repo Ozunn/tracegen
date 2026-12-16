@@ -1,0 +1,551 @@
+{
+  "kind": "RESEARCH_EXPAND_025_NOT_EDITORIAL_LOCK",
+  "baseline_024": {
+    "forms": 14,
+    "closed": 576,
+    "max_clique": 4,
+    "self": 0,
+    "N5_SAT": 0
+  },
+  "k0_closed": 24,
+  "expand_closed": 3996,
+  "imp019_closed": 552,
+  "union_research_closed": 3996,
+  "overlap_k0_expand": 24,
+  "forms_n": 27,
+  "forms": [
+    "ancora",
+    "ascolta",
+    "ascoltare",
+    "cambia",
+    "cambiare",
+    "dentro",
+    "dura",
+    "forse",
+    "giudizio",
+    "lento",
+    "nasce",
+    "oggi",
+    "ora",
+    "osserva",
+    "osservare",
+    "pazienza",
+    "piano",
+    "puo",
+    "qui",
+    "quiete",
+    "respira",
+    "respirare",
+    "sempre",
+    "senza",
+    "serve",
+    "silenzio",
+    "tutto"
+  ],
+  "prefix2_n": 376,
+  "edges_n": 183,
+  "max_clique": 6,
+  "max_cliques_n": 480,
+  "max_cliques_sample": [
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "giudizio",
+      "lento"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "giudizio",
+      "piano"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "lento",
+      "pazienza"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "lento",
+      "quiete"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "lento",
+      "silenzio"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "lento",
+      "tutto"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "pazienza",
+      "piano"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "piano",
+      "quiete"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "piano",
+      "silenzio"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "dentro",
+      "forse",
+      "piano",
+      "tutto"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "forse",
+      "giudizio",
+      "lento",
+      "qui"
+    ],
+    [
+      "ancora",
+      "ascolta",
+      "forse",
+      "giudizio",
+      "piano",
+      "qui"
+    ]
+  ],
+  "self_compatible_n": 6,
+  "self_compatible": [
+    "ancora",
+    "lento",
+    "oggi",
+    "ora",
+    "piano",
+    "sempre"
+  ],
+  "sat_on_probe": [
+    {
+      "N": 3,
+      "probe_forms": [
+        "ancora",
+        "ascolta",
+        "dentro",
+        "forse",
+        "giudizio",
+        "lento",
+        "cambia",
+        "dura",
+        "nasce",
+        "oggi"
+      ],
+      "configs": 220,
+      "SAT": 33,
+      "examples_sat": [
+        [
+          "ancora",
+          "ascolta",
+          "dentro"
+        ],
+        [
+          "ancora",
+          "ascolta",
+          "forse"
+        ],
+        [
+          "ancora",
+          "ascolta",
+          "lento"
+        ],
+        [
+          "ancora",
+          "cambia",
+          "dentro"
+        ],
+        [
+          "ancora",
+          "cambia",
+          "forse"
+        ],
+        [
+          "ancora",
+          "cambia",
+          "giudizio"
+        ],
+        [
+          "ancora",
+          "cambia",
+          "lento"
+        ],
+        [
+          "ancora",
+          "dura",
+          "giudizio"
+        ]
+      ]
+    },
+    {
+      "N": 4,
+      "probe_forms": [
+        "ancora",
+        "ascolta",
+        "dentro",
+        "forse",
+        "giudizio",
+        "lento",
+        "cambia",
+        "dura",
+        "nasce",
+        "oggi"
+      ],
+      "configs": 715,
+      "SAT": 14,
+      "examples_sat": [
+        [
+          "ancora",
+          "ascolta",
+          "dentro",
+          "forse"
+        ],
+        [
+          "ancora",
+          "ascolta",
+          "dentro",
+          "lento"
+        ],
+        [
+          "ancora",
+          "ascolta",
+          "forse",
+          "lento"
+        ],
+        [
+          "ancora",
+          "cambia",
+          "dentro",
+          "forse"
+        ],
+        [
+          "ancora",
+          "cambia",
+          "dentro",
+          "lento"
+        ],
+        [
+          "ancora",
+          "cambia",
+          "forse",
+          "lento"
+        ],
+        [
+          "ascolta",
+          "dentro",
+          "forse",
+          "lento"
+        ],
+        [
+          "ascolta",
+          "dentro",
+          "forse",
+          "oggi"
+        ]
+      ]
+    },
+    {
+      "N": 5,
+      "probe_forms": [
+        "ancora",
+        "ascolta",
+        "dentro",
+        "forse",
+        "giudizio",
+        "lento",
+        "cambia",
+        "dura",
+        "nasce",
+        "oggi"
+      ],
+      "configs": 2002,
+      "SAT": 0,
+      "examples_sat": []
+    },
+    {
+      "N": 6,
+      "probe_forms": [
+        "ancora",
+        "ascolta",
+        "dentro",
+        "forse",
+        "giudizio",
+        "lento",
+        "cambia",
+        "dura",
+        "nasce",
+        "oggi"
+      ],
+      "configs": 5005,
+      "SAT": 0,
+      "examples_sat": []
+    },
+    {
+      "N": 7,
+      "probe_forms": [
+        "ancora",
+        "ascolta",
+        "dentro",
+        "forse",
+        "giudizio",
+        "lento",
+        "cambia",
+        "dura",
+        "nasce",
+        "oggi"
+      ],
+      "configs": 11440,
+      "SAT": 0,
+      "examples_sat": []
+    },
+    {
+      "N": 8,
+      "probe_forms": [
+        "ancora",
+        "ascolta",
+        "dentro",
+        "forse",
+        "giudizio",
+        "lento",
+        "cambia",
+        "dura",
+        "nasce",
+        "oggi"
+      ],
+      "configs": 24310,
+      "SAT": 0,
+      "examples_sat": []
+    }
+  ],
+  "clique_sat": [
+    {
+      "forms": [
+        "ancora",
+        "ascolta",
+        "dentro",
+        "forse",
+        "giudizio"
+      ],
+      "SAT": false
+    },
+    {
+      "forms": [
+        "ancora",
+        "ascolta",
+        "dentro",
+        "forse",
+        "lento"
+      ],
+      "SAT": false
+    },
+    {
+      "forms": [
+        "ancora",
+        "ascolta",
+        "dentro",
+        "giudizio",
+        "lento"
+      ],
+      "SAT": false
+    },
+    {
+      "forms": [
+        "ancora",
+        "ascolta",
+        "forse",
+        "giudizio",
+        "lento"
+      ],
+      "SAT": false
+    },
+    {
+      "forms": [
+        "ancora",
+        "dentro",
+        "forse",
+        "giudizio",
+        "lento"
+      ],
+      "SAT": false
+    },
+    {
+      "forms": [
+        "ascolta",
+        "dentro",
+        "forse",
+        "giudizio",
+        "lento"
+      ],
+      "SAT": false
+    },
+    {
+      "forms": [
+        "ancora",
+        "ascolta",
+        "dentro",
+        "forse",
+        "giudizio",
+        "lento"
+      ],
+      "SAT": false
+    }
+  ],
+  "repetition_sat": [
+    {
+      "multi": [
+        "ancora",
+        "ancora",
+        "ascolta",
+        "dentro",
+        "forse"
+      ],
+      "SAT": false,
+      "note": "usa self-compatible"
+    },
+    {
+      "multi": [
+        "ancora",
+        "ancora",
+        "ascolta",
+        "dentro",
+        "forse"
+      ],
+      "SAT": false,
+      "note": "usa self-compatible"
+    },
+    {
+      "multi": [
+        "ancora",
+        "ancora",
+        "ascolta",
+        "dentro",
+        "forse"
+      ],
+      "SAT": false,
+      "note": "usa self-compatible"
+    },
+    {
+      "multi": [
+        "ancora",
+        "ascolta",
+        "dentro",
+        "lento",
+        "lento"
+      ],
+      "SAT": false,
+      "note": "usa self-compatible"
+    },
+    {
+      "multi": [
+        "ancora",
+        "ascolta",
+        "dentro",
+        "lento",
+        "lento"
+      ],
+      "SAT": false,
+      "note": "usa self-compatible"
+    },
+    {
+      "multi": [
+        "ancora",
+        "ascolta",
+        "dentro",
+        "piano",
+        "piano"
+      ],
+      "SAT": false,
+      "note": "usa self-compatible"
+    }
+  ],
+  "best_verified_N": 4,
+  "pages_estimate_d2_5": null,
+  "breakthrough_vs_024": true,
+  "delta": {
+    "clique": 2,
+    "self": 6,
+    "closed": 3420,
+    "forms": 13
+  },
+  "sample_surfaces": [
+    "ancora ancora ascolta",
+    "ancora ancora cambia",
+    "ancora ancora osserva",
+    "ancora ancora respira",
+    "ancora ascolta dentro",
+    "ancora ascolta forse",
+    "ancora ascolta lento",
+    "ancora ascolta piano",
+    "ancora ascolta qui",
+    "ancora cambia dentro",
+    "ancora cambia forse",
+    "ancora cambia giudizio",
+    "ancora cambia lento",
+    "ancora cambia pazienza",
+    "ancora cambia piano",
+    "ancora cambia qui",
+    "ancora cambia quiete",
+    "ancora cambia silenzio",
+    "ancora cambia tutto",
+    "ancora dentro ascolta",
+    "ancora dentro cambia",
+    "ancora dentro forse ascolta",
+    "ancora dentro forse cambia",
+    "ancora dentro forse osserva",
+    "ancora dentro forse respira",
+    "ancora dentro lento ascolta",
+    "ancora dentro lento cambia",
+    "ancora dentro lento osserva",
+    "ancora dentro lento respira",
+    "ancora dentro osserva",
+    "ancora dentro piano ascolta",
+    "ancora dentro piano cambia",
+    "ancora dentro piano osserva",
+    "ancora dentro piano respira",
+    "ancora dentro respira",
+    "ancora dura giudizio",
+    "ancora dura pazienza",
+    "ancora dura quiete",
+    "ancora dura silenzio",
+    "ancora dura tutto"
+  ],
+  "G0_G3_FORMALLY_VALIDATED": false,
+  "EDITORIALLY_APPROVED": false,
+  "claim": "si puo superare N=4 sul linguaggio di ricerca 025"
+}

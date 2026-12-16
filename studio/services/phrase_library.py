@@ -120,12 +120,20 @@ def import_paths(
     provenance: str = "",
     source_url: str = "",
     split_sentences: bool = False,
+    sanify: bool = True,
 ) -> dict[str, Any]:
+    """Import GUI. Con sanify=True: RAW conservato; AUTO_SAFE applicato;
+    PROPOSE/NEEDS restano sul testo grezzo + metadati sanify_* (niente silenzio)."""
+    from studio.services.sanify_service import propose_sanify
+
     proj = load_project()
     existing = {_norm(p.get("text") or "").lower() for p in proj["phrases"]}
     added = 0
     dup = 0
     skipped = 0
+    sanify_propose_n = 0
+    sanify_auto_n = 0
+    sanify_needs_n = 0
     errors: list[str] = []
     preview: list[dict] = []
     for ps in paths:
@@ -151,10 +159,29 @@ def import_paths(
                     continue
                 existing.add(key)
                 n = len(proj["phrases"]) + 1
+                deposit = text
+                san_meta: dict[str, Any] = {}
+                if sanify:
+                    prop = propose_sanify(text, unit_id=f"import_{n}")
+                    san_meta = {
+                        "sanify_action": prop.get("action"),
+                        "sanify_proposed": prop.get("proposed_text"),
+                        "sanify_reasons": prop.get("reasons") or [],
+                        "sanify_confidence": prop.get("confidence"),
+                        "text_raw": text,
+                    }
+                    act = prop.get("action")
+                    if act == "AUTO_SAFE":
+                        deposit = str(prop.get("proposed_text") or text)
+                        sanify_auto_n += 1
+                    elif act == "NEEDS_CONTEXT":
+                        sanify_needs_n += 1
+                    elif act in ("PROPOSE_REPAIR", "UNKNOWN"):
+                        sanify_propose_n += 1
                 item = {
                     "id": new_phrase_id(),
                     "n": n,
-                    "text": text,
+                    "text": deposit,
                     "theme": row.get("theme") or row.get("collection_id") or "",
                     "author": str(row.get("author") or ""),
                     "source": path.name,
@@ -175,9 +202,17 @@ def import_paths(
                     "rights_verified": bool(row.get("rights_verified")),
                     "translator_verified": bool(row.get("translator_verified")),
                     "status": "imported",
+                    **san_meta,
                 }
                 proj["phrases"].append(item)
-                preview.append({"id": item["id"], "n": n, "text": text[:80]})
+                preview.append(
+                    {
+                        "id": item["id"],
+                        "n": n,
+                        "text": deposit[:80],
+                        "sanify_action": san_meta.get("sanify_action"),
+                    }
+                )
                 added += 1
     for i, p in enumerate(proj["phrases"], 1):
         p["n"] = i
@@ -191,6 +226,12 @@ def import_paths(
         "errors": errors[:40],
         "total": len(proj["phrases"]),
         "preview": preview[:20],
+        "sanify": {
+            "enabled": sanify,
+            "auto_safe_applied": sanify_auto_n,
+            "propose_pending": sanify_propose_n,
+            "needs_context": sanify_needs_n,
+        },
         "experimental": True,
     }
 

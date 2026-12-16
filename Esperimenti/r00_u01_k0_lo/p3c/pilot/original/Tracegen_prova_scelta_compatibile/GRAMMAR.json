@@ -1,0 +1,137 @@
+{
+  "patterns": {
+    "R1": [
+      "M2",
+      "I",
+      "T"
+    ],
+    "R2": [
+      "T",
+      "M2",
+      "I"
+    ],
+    "R3": [
+      "I",
+      "M3",
+      "H"
+    ],
+    "R4": [
+      "S",
+      "M3",
+      "C"
+    ],
+    "R5": [
+      "M3",
+      "C",
+      "S"
+    ],
+    "R6": [
+      "H",
+      "M3",
+      "C",
+      "S"
+    ]
+  },
+  "meaning_families": {
+    "R1": "possibilità personale nel tempo",
+    "R2": "possibilità personale nel tempo",
+    "R3": "possibile utilità di una pratica",
+    "R4": "possibilità di trasformazione",
+    "R5": "possibilità di trasformazione",
+    "R6": "possibile effetto dell’aiuto"
+  },
+  "min_len": 3,
+  "max_len": 4,
+  "status": "PILOT_EDITORIAL_PENDING",
+  "role_constraints": {
+    "M2": {
+      "features": {
+        "category": "MOD",
+        "person": 2,
+        "number": "SG"
+      },
+      "frame_kind": [
+        "MOD_INF"
+      ],
+      "semantic_class": [
+        "POSSIBILITY"
+      ]
+    },
+    "M3": {
+      "features": {
+        "category": "MOD",
+        "person": 3,
+        "number": "SG"
+      },
+      "frame_kind": [
+        "MOD_INF"
+      ],
+      "semantic_class": [
+        "POSSIBILITY"
+      ]
+    },
+    "S": {
+      "features": {
+        "category": "PRON",
+        "person": 3,
+        "number": "SG"
+      },
+      "frame_kind": [
+        "INDEF_SUBJECT"
+      ],
+      "semantic_class": [
+        "INDEFINITE"
+      ]
+    },
+    "T": {
+      "features": {
+        "category": "ADV",
+        "scope": "TEMP"
+      },
+      "frame_kind": [
+        "TEMPORAL"
+      ],
+      "semantic_class": [
+        "TIME"
+      ]
+    },
+    "I": {
+      "features": {
+        "category": "VERB",
+        "mood": "INF"
+      },
+      "frame_kind": [
+        "ABSOLUTE",
+        "CHANGE_ABSOLUTE"
+      ],
+      "semantic_class": [
+        "PRACTICE",
+        "CHANGE"
+      ]
+    },
+    "C": {
+      "features": {
+        "category": "VERB",
+        "mood": "INF"
+      },
+      "frame_kind": [
+        "CHANGE_ABSOLUTE"
+      ],
+      "semantic_class": [
+        "CHANGE"
+      ]
+    },
+    "H": {
+      "features": {
+        "category": "VERB",
+        "mood": "INF"
+      },
+      "frame_kind": [
+        "HELP_ABSOLUTE"
+      ],
+      "semantic_class": [
+        "HELP"
+      ]
+    }
+  }
+}

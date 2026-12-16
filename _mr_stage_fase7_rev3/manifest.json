@@ -1,0 +1,359 @@
+{
+  "schema": "must_review_v2",
+  "mandate": "FASE7_REV3",
+  "zip_name": "MustReview_FASE7_REV3_LibSanify_20261214_114813_HANDOVER.zip",
+  "created": "20261214_114813",
+  "status": "STOP_SUPERVISIONE_REV3_READY_FOR_HOLD_OUT",
+  "files": [
+    {
+      "path": "00_LEGGIMI.md",
+      "sha256": "4BE9F796484D9BA64E0913B587C6B3D199826F458EDEBE6257F98D950AB77280",
+      "bytes": 493
+    },
+    {
+      "path": "01_HANDOVER_TEMP.md",
+      "sha256": "2E4C1A1C8BDE11C147D6A3C1C2DAC1728EC56CE484349AA01F76E7721750EB37",
+      "bytes": 761
+    },
+    {
+      "path": "02_MAPPA_PROVE.md",
+      "sha256": "EDF25AB56393EF40C741F34C4DF1893A0A04E8CFD6773E0984A107C7657E8D6D",
+      "bytes": 703
+    },
+    {
+      "path": "03_AUTORE_COLLAUDO.md",
+      "sha256": "95615BAA0D5BD28D0E623AB849EB81B03CB5E3880D5B9A15F290DC0D024DDB89",
+      "bytes": 254
+    },
+    {
+      "path": "checks.json",
+      "sha256": "BF1314272AEE2636B370FE62AD9D10678E4555605FA524318305CD3D122C42D6",
+      "bytes": 1405
+    },
+    {
+      "path": "evidence/01_IMPORTAZIONE_FONTE.png",
+      "sha256": "C043A84F905F3468B714913B9F345558E8398870059CF0771BD71F051AE186AD",
+      "bytes": 135393
+    },
+    {
+      "path": "evidence/02_SANIFICAZIONE_PRIMA_DOPO.png",
+      "sha256": "F9E33558B24ACB8BF23DE4A5819859DC2C325ECB1F004BD2C840D48AAC3352CE",
+      "bytes": 137040
+    },
+    {
+      "path": "evidence/03_CORREZIONE_INCERTA.png",
+      "sha256": "772C60DE7B4654F6C26A39E82DD5280170D40E21F03458774EF8AFF2EC24E2B5",
+      "bytes": 135733
+    },
+    {
+      "path": "evidence/04_RICOSTRUZIONE_CONTESTO.png",
+      "sha256": "1B8A2B4A03903B41CA8973E25D9E208CA1154CA20019F2BEB6E216E0A24992A0",
+      "bytes": 132799
+    },
+    {
+      "path": "evidence/05_LIBRERIA_SANIFICATA.png",
+      "sha256": "F41B4014BA154F6D665B24DB0C22D2FA1BB475A692DF485AD952A79AFAEB420A",
+      "bytes": 131378
+    },
+    {
+      "path": "evidence/06_RASTRELLO.png",
+      "sha256": "059EF68793CF29EBD9E5CA72CCAFC7434AB56332B4F4E2783A11924196C18882",
+      "bytes": 162240
+    },
+    {
+      "path": "evidence/07_REVISIONE_PANORAMICA.png",
+      "sha256": "DD139FF9A7BAA0809BB273C8216E02BE0F387A725B185190039AA28948D2820F",
+      "bytes": 143487
+    },
+    {
+      "path": "evidence/08_PROPOSTA_RECUPERO.png",
+      "sha256": "0DF57614801F8F64D994D2FFCD03F8C284BCFDFFB9ABBAA0F30B32271A7B091E",
+      "bytes": 142743
+    },
+    {
+      "path": "evidence/09_PROPOSTA_SOSPENSIONE.png",
+      "sha256": "999C683B4543741764C276F1270358F125252F31556A7527C0FB1CAA6F44AD2F",
+      "bytes": 136695
+    },
+    {
+      "path": "evidence/10_LOCK_PROTETTO.png",
+      "sha256": "E297BC490275EEF4298A4965CB0C6BAF5A25F95C7802DCD07EA0FDA5BE2334F0",
+      "bytes": 147363
+    },
+    {
+      "path": "evidence/11_APPLICAZIONE_E_RIPRISTINO.png",
+      "sha256": "942CA7D9B2F2EC0D285D8B09F44127E431278B12998BCB06C0A7C7ECFCAB30F2",
+      "bytes": 136318
+    },
+    {
+      "path": "evidence/12_IMPORTAZIONE_PILASTRI.png",
+      "sha256": "E7777ABD23A12D37874317774CBD541BBEDB43540EAC5F52073955BC4EF8E638",
+      "bytes": 148993
+    },
+    {
+      "path": "evidence/13_ALIAS_ORIGINAL_READY.png",
+      "sha256": "ECC5B13A8C5A568F76E12472F75414D7BE9D392CB54E67FD40EAE6E9E3AA826B",
+      "bytes": 117660
+    },
+    {
+      "path": "evidence/14_REPORT_PATRIMONIO.png",
+      "sha256": "CF1F7FFC5E0D9177109D2CA0E685205AD71F4BE1DDD525513E9F9C4A5033DBCE",
+      "bytes": 148068
+    },
+    {
+      "path": "evidence/GUI_ACTIONS_LOG.json",
+      "sha256": "C180D6F070AA6E16454EADB8D37D176A782D80D605BC69FC01D9644DE82F272B",
+      "bytes": 4116
+    },
+    {
+      "path": "evidence/pilastri_20261212_231437.jsonl",
+      "sha256": "8FCEE4A275C095C5B177813D5F983839787C9437EFB70B8BA4739B8E91345981",
+      "bytes": 69047
+    },
+    {
+      "path": "evidence/UNITTEST_REV3.txt",
+      "sha256": "2C8EBCE963660947B111C3A66C8234B522C0AAAA499CFA98D403A4A3B7E28E2B",
+      "bytes": 2819
+    },
+    {
+      "path": "sources/AGENTS.md",
+      "sha256": "1FCFAB4F870D7EB902D1755A84E71A9F9DBEFFBB376C2D7481CE5EC9A4155F26",
+      "bytes": 11033
+    },
+    {
+      "path": "sources/Evergreen/CONTRATTO_SANIFICAZIONE_E_ALIAS_80_20.md",
+      "sha256": "EAECA49D51B60677EA515EC35755F9F2C9A1D0BA01CCEBCF2656CF789C54E719",
+      "bytes": 13414
+    },
+    {
+      "path": "sources/Evergreen/LMP/RESEARCH_LEDGER.md",
+      "sha256": "423EB053E860902129712F325987F11DD0714B6767F2C18C318ADB3A2CD30869",
+      "bytes": 50725
+    },
+    {
+      "path": "sources/Evergreen/PILASTRO_ORIGINALE_E_ORIGINAL_READY_SPEC.md",
+      "sha256": "D93AD303F08EA7B9AB8E8D046A6AEA682FD99D90900F88851E723407C1047D0A",
+      "bytes": 4442
+    },
+    {
+      "path": "sources/Evergreen/PROTOCOLLO_SUPERVISIONE_E_MUST_REVIEW.md",
+      "sha256": "965224B94005403FDFE8C555DC7C6B9A249670CB7A7EFB83CCFECDDDF0B30CAF",
+      "bytes": 16397
+    },
+    {
+      "path": "sources/Evergreen/RICALIBRAZIONE_RASTRELLO_REVISIONE_PREP2.md",
+      "sha256": "B7A6ACD0391DE8E8953D11B1C06AEBE40AC0975BDF23D566F04ACDFEDEA7C675",
+      "bytes": 3471
+    },
+    {
+      "path": "sources/Piani/05_Schede_Cascata_Libro/11_CHECKLIST_AVANZAMENTO.md",
+      "sha256": "C4011FCE363FD12E510FFB1291D17461BE9BE6FCCFEC2C2791821B720D62F311",
+      "bytes": 19303
+    },
+    {
+      "path": "sources/Piani/05_Schede_Cascata_Libro/prep2/EMPIRICO_REV3_VS_PREP2.md",
+      "sha256": "1750141A64949793B1A2FF3716C520C2A2496E9A5CE3507631B0CDCEC0EF5A81",
+      "bytes": 1025
+    },
+    {
+      "path": "sources/studio/__init__.py",
+      "sha256": "EB4CC28AB194C2EA439BDF9A42099B3C58B571230570B59B79780A9C49A27F39",
+      "bytes": 61
+    },
+    {
+      "path": "sources/studio/bridge_fase7.py",
+      "sha256": "0C7A752C57FA5F3C4EE9A737D008081F5D842B5865ED36124FD4A108698DAE01",
+      "bytes": 6062
+    },
+    {
+      "path": "sources/studio/data/replay/morphit_min.sqlite",
+      "sha256": "8F6DD6485EF93165A70E297B9B446BAD057291E9FD9A7DEE755169287C4BF8EA",
+      "bytes": 8192
+    },
+    {
+      "path": "sources/studio/data/replay/project_min/project.json",
+      "sha256": "DBD4D7A3AFF58851D43F10A83203992E40DDBFBCAF7E012774C2FEBB3D2437DD",
+      "bytes": 1666
+    },
+    {
+      "path": "sources/studio/main.py",
+      "sha256": "57B26111CE67023E797789A30DB9E77EEB2BC4729C58A75A5C0D60E10200193B",
+      "bytes": 4492
+    },
+    {
+      "path": "sources/studio/qml/components/LibraryFase7Panel.qml",
+      "sha256": "0A078409EB6664DD1B4D8F0EE18E1C34A5D6F0AD16622DDB7EF9C7C919E443EF",
+      "bytes": 12304
+    },
+    {
+      "path": "sources/studio/qml/main.qml",
+      "sha256": "6F04AC6313E171054A0590BD46EF2E70CC6EAC4E01EF858DE12826FFF797FABF",
+      "bytes": 5411
+    },
+    {
+      "path": "sources/studio/qml/stations/LibraryPage.qml",
+      "sha256": "8C815EFAFC2BC1C7AABAE89FFB420012E91EACA7FE52C5E17C6509DF8B71A592",
+      "bytes": 14422
+    },
+    {
+      "path": "sources/studio/qml/stations/VocabDoorsPanel.qml",
+      "sha256": "9188F2F6C9BFAC1273F12D91FDDD55FDD3B042B21D2976709009CDFE95CAC28D",
+      "bytes": 4103
+    },
+    {
+      "path": "sources/studio/qml/stations/VocabProfilesPanel.qml",
+      "sha256": "CDF0B703815BB0C46D979C3755A777EA548AFDCBFA5D2EBE37A4A7F582A04D33",
+      "bytes": 15401
+    },
+    {
+      "path": "sources/studio/qml/stations/VocabRastrelloPanel.qml",
+      "sha256": "98A2C3416788794D693912699DB5DA6D608FA5021FCE7FE69D369803F5DBD9FF",
+      "bytes": 12629
+    },
+    {
+      "path": "sources/studio/qml/stations/VocabularyPage.qml",
+      "sha256": "9913050DABB52724F2DDB1D2889AA734D8F3994EB60A96C3760EF708301674C9",
+      "bytes": 13126
+    },
+    {
+      "path": "sources/studio/services/__init__.py",
+      "sha256": "ED4AE5E72DE47E1450C90967B0FF7CA9899CE0E0630531F23225E648D59D7C79",
+      "bytes": 41
+    },
+    {
+      "path": "sources/studio/services/alias_service.py",
+      "sha256": "5108A18BC72E5B41A9B72A82224DE8406935136EAB5C59C1BC256CB597C2B290",
+      "bytes": 12600
+    },
+    {
+      "path": "sources/studio/services/corpus_ocr.py",
+      "sha256": "878D7BBD254360B656B78B892F6C7B37F11B1810825F3AA17686014479577BC7",
+      "bytes": 2729
+    },
+    {
+      "path": "sources/studio/services/exclusion_registry.py",
+      "sha256": "2166EEE9BEC749645CD093BAA9AA0D767762FD1B55C48755E5CA986019CD9F0F",
+      "bytes": 11862
+    },
+    {
+      "path": "sources/studio/services/fase7_ui_cmd.py",
+      "sha256": "A81D463377886260F3CC76A70CAFA4EE65E62BC0255710AA4B2B0F8D10C15022",
+      "bytes": 5320
+    },
+    {
+      "path": "sources/studio/services/identity_pool.py",
+      "sha256": "8084120F109B5048433687EA390755816E12FFED7D06C3939246CD5826FCBD85",
+      "bytes": 2194
+    },
+    {
+      "path": "sources/studio/services/library_lock.py",
+      "sha256": "3497C7537FA1B404A9F7AEFB42FD538ED4E44E3BBD47F460AA17420258021215",
+      "bytes": 3172
+    },
+    {
+      "path": "sources/studio/services/library_review.py",
+      "sha256": "E3DCB4F44FC1E9F8851F4DB45BD6CF7C276B9A9192F1322B04005A3D9E83C0F3",
+      "bytes": 11219
+    },
+    {
+      "path": "sources/studio/services/phrase_library.py",
+      "sha256": "E6B5B7C0432CEA4E19B4C8A61B13E46F8A59DFCD0A1EE966A8FF15AF52D8C8CD",
+      "bytes": 8973
+    },
+    {
+      "path": "sources/studio/services/phrase_screening.py",
+      "sha256": "46910AA3CE31B91F120DE0B8199B670A651CE18778399F4F1B530B9054635160",
+      "bytes": 8519
+    },
+    {
+      "path": "sources/studio/services/pilastro_import.py",
+      "sha256": "BB176F1B7B2452AFEE4F24C44E8398C1900A2EF6C1F0A61B4335A02E00AF957C",
+      "bytes": 6390
+    },
+    {
+      "path": "sources/studio/services/pilastro_report.py",
+      "sha256": "CD36742A04AF0FA77143D7B41ACEF18A2956030C08EE882621AB6AC6289FD054",
+      "bytes": 2837
+    },
+    {
+      "path": "sources/studio/services/project_store.py",
+      "sha256": "892DA77AA58C5D8906506951A4442AB99DEE191E94C427C5688DFC7FFB3D97F6",
+      "bytes": 4598
+    },
+    {
+      "path": "sources/studio/services/rastrello_cascade.py",
+      "sha256": "2EA50B0C8E479CA607A73B7FDC7A9F6CA1808D3EB1CA679415DF2457BB6BD639",
+      "bytes": 14106
+    },
+    {
+      "path": "sources/studio/services/rights_screening.py",
+      "sha256": "801EA3790E3EF15F8515A0D338A1BCB1C4E13426B4463DF61A8E0750A592BACE",
+      "bytes": 3615
+    },
+    {
+      "path": "sources/studio/services/sanify_service.py",
+      "sha256": "AB1F190034FBAC1D526A3CBC300A0941E31255F8BC41583FE338483673E800DF",
+      "bytes": 11732
+    },
+    {
+      "path": "sources/studio/services/sanify_session.py",
+      "sha256": "E90F2CE31B5A6EF9726F283EB8E6B77DA004D6E51E0C3F77CB168D4EDFC2C16B",
+      "bytes": 5368
+    },
+    {
+      "path": "sources/studio/services/ui_prefs.py",
+      "sha256": "A6601AC9425D890FB1433FD28DC5261B68D698C271B860B2036211A2343C8CF0",
+      "bytes": 3883
+    },
+    {
+      "path": "sources/studio/services/vocab_pool.py",
+      "sha256": "AAE60C77DCEB8B8DCE9B116E19D215925674595FFE06D3343D1D04E56CDDD329",
+      "bytes": 5493
+    },
+    {
+      "path": "sources/studio/tests/__init__.py",
+      "sha256": "9A9B054831F1692016CE7F8E5823C5FB75B183AA8DFDDCBDFC894C20C4AEAFD2",
+      "bytes": 53
+    },
+    {
+      "path": "sources/studio/tests/test_fase7_adversarial.py",
+      "sha256": "CFC0BF8B83E6E52EA50D4109986B954BB04B8C000F37A53D0ECD64D67FB7FFA6",
+      "bytes": 3509
+    },
+    {
+      "path": "sources/studio/tests/test_fase7_rev3_gates.py",
+      "sha256": "F97A88556ADCAB83BAE355853B67989E7F26A990C21190C4EE1467A847992F67",
+      "bytes": 1677
+    },
+    {
+      "path": "sources/studio/tests/test_library_review_rev3b.py",
+      "sha256": "73BD0F32336953BB72A96C5414EE902FCB4CE21186BE566413CBC207BFECE20E",
+      "bytes": 3260
+    },
+    {
+      "path": "sources/studio/tests/test_sanify_service_rev3.py",
+      "sha256": "FA79808586E82B42E60FFEA2FF91C593F4235C443835A68F8FBD8FECBC090FF5",
+      "bytes": 2482
+    },
+    {
+      "path": "sources/studio/tools/fase7_gui_shot_pack.py",
+      "sha256": "481D9BB5DFF767779D0BE6B7B7FF77D4AFA2A802E955D4BC75EF47E8D6FE7D0C",
+      "bytes": 11357
+    },
+    {
+      "path": "sources/studio/tools/replay_must_review_fase7.py",
+      "sha256": "786597276F9599BF08AE57755FFB46CE1778BDE71F999FB5F7E2B053E1D3FD29",
+      "bytes": 4662
+    },
+    {
+      "path": "sources/studio/tools/review_external_entry.py",
+      "sha256": "6E339CC0EB9E08D93F6FD471E779960D26B0BEEF7DF023A92DE02D216D545289",
+      "bytes": 2054
+    },
+    {
+      "path": "sources/studio/tools/sanify_external_entry.py",
+      "sha256": "2F0D3D6647B5906E8A00C4B8CF2D369D7EE4D955F4A4968BF1953AD009B4C75B",
+      "bytes": 1219
+    }
+  ]
+}

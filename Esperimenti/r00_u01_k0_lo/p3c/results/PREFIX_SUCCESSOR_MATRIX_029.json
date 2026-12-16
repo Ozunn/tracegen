@@ -1,0 +1,5790 @@
+[
+  {
+    "prefix": [],
+    "successors": [
+      "accetto",
+      "amo",
+      "ancora",
+      "ascolto",
+      "cambio",
+      "cammino",
+      "chiedo",
+      "costruisco",
+      "credo",
+      "divento",
+      "guardo",
+      "ho",
+      "il",
+      "imparo",
+      "l'identità",
+      "l'impermanenza",
+      "la",
+      "lascio",
+      "mi",
+      "nel",
+      "nella",
+      "niente",
+      "non",
+      "oggi",
+      "ogni",
+      "perdono",
+      "porto",
+      "posso",
+      "resto",
+      "scelgo",
+      "smetto",
+      "tra",
+      "trovo"
+    ],
+    "n": 33,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "accetto"
+    ],
+    "successors": [
+      "i",
+      "il"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "amo"
+    ],
+    "successors": [
+      "e",
+      "senza"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "ancora"
+    ],
+    "successors": [
+      "posso"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ascolto"
+    ],
+    "successors": [
+      "il"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "cambio"
+    ],
+    "successors": [
+      "idea",
+      "pelle"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "cammino"
+    ],
+    "successors": [
+      "verso"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "chiedo"
+    ],
+    "successors": [
+      "rispetto",
+      "tempo"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "costruisco"
+    ],
+    "successors": [
+      "casa",
+      "fiducia"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "credo"
+    ],
+    "successors": [
+      "nel",
+      "nelle"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "divento"
+    ],
+    "successors": [
+      "adulto"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "guardo"
+    ],
+    "successors": [
+      "avanti"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ho"
+    ],
+    "successors": [
+      "paura"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il"
+    ],
+    "successors": [
+      "corpo",
+      "dubbio",
+      "presente",
+      "silenzio",
+      "tempo"
+    ],
+    "n": 5,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "imparo"
+    ],
+    "successors": [
+      "a"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "l'identità"
+    ],
+    "successors": [
+      "si"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "l'impermanenza"
+    ],
+    "successors": [
+      "rende",
+      "toglie"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "la"
+    ],
+    "successors": [
+      "consapevolezza",
+      "libertà",
+      "memoria",
+      "pace",
+      "scelta",
+      "solitudine",
+      "tenerezza"
+    ],
+    "n": 7,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "lascio"
+    ],
+    "successors": [
+      "andare",
+      "che",
+      "spazio"
+    ],
+    "n": 3,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "mi"
+    ],
+    "successors": [
+      "riconcilio"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nel"
+    ],
+    "successors": [
+      "dubbio"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nella"
+    ],
+    "successors": [
+      "notte",
+      "relazione"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "niente"
+    ],
+    "successors": [
+      "è"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "non"
+    ],
+    "successors": [
+      "nego"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "oggi"
+    ],
+    "successors": [
+      "basta"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ogni"
+    ],
+    "successors": [
+      "fine"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "perdono"
+    ],
+    "successors": [
+      "gli",
+      "me"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "porto"
+    ],
+    "successors": [
+      "gratitudine",
+      "responsabilità"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "posso"
+    ],
+    "successors": [
+      "cambiare",
+      "restare"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "resto"
+    ],
+    "successors": [
+      "fedele",
+      "fragile",
+      "qui"
+    ],
+    "n": 3,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "scelgo"
+    ],
+    "successors": [
+      "la"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "smetto"
+    ],
+    "successors": [
+      "di"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "tra"
+    ],
+    "successors": [
+      "due"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "trovo"
+    ],
+    "successors": [
+      "coraggio",
+      "riposo"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "accetto",
+      "i"
+    ],
+    "successors": [
+      "limiti"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "accetto",
+      "il"
+    ],
+    "successors": [
+      "tempo"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "amo",
+      "e"
+    ],
+    "successors": [
+      "lascio"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "amo",
+      "senza"
+    ],
+    "successors": [
+      "possedere"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ancora",
+      "posso"
+    ],
+    "successors": [
+      "amare",
+      "ricominciare"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "ascolto",
+      "il"
+    ],
+    "successors": [
+      "no",
+      "sì"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "cambio",
+      "idea"
+    ],
+    "successors": [
+      "e"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "cambio",
+      "pelle"
+    ],
+    "successors": [
+      "e"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "cammino",
+      "verso"
+    ],
+    "successors": [
+      "la",
+      "me"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "chiedo",
+      "rispetto"
+    ],
+    "successors": [
+      "e"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "chiedo",
+      "tempo"
+    ],
+    "successors": [
+      "e"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "costruisco",
+      "casa"
+    ],
+    "successors": [
+      "dove"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "costruisco",
+      "fiducia"
+    ],
+    "successors": [
+      "a"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "credo",
+      "nel"
+    ],
+    "successors": [
+      "cambiamento"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "credo",
+      "nelle"
+    ],
+    "successors": [
+      "ripartenze"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "divento",
+      "adulto"
+    ],
+    "successors": [
+      "quando"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "guardo",
+      "avanti"
+    ],
+    "successors": [
+      "senza"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ho",
+      "paura"
+    ],
+    "successors": [
+      "e"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "corpo"
+    ],
+    "successors": [
+      "chiede",
+      "ricorda"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "il",
+      "dubbio"
+    ],
+    "successors": [
+      "onesto"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "presente"
+    ],
+    "successors": [
+      "chiede",
+      "è"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "il",
+      "silenzio"
+    ],
+    "successors": [
+      "custodisce"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "tempo"
+    ],
+    "successors": [
+      "non"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "imparo",
+      "a"
+    ],
+    "successors": [
+      "perdere",
+      "ricevere"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "l'identità",
+      "si"
+    ],
+    "successors": [
+      "rivela"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "l'impermanenza",
+      "rende"
+    ],
+    "successors": [
+      "prezioso"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "l'impermanenza",
+      "toglie"
+    ],
+    "successors": [
+      "certezze"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "consapevolezza"
+    ],
+    "successors": [
+      "arriva",
+      "costa"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "la",
+      "libertà"
+    ],
+    "successors": [
+      "cresce",
+      "nasce"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "la",
+      "memoria"
+    ],
+    "successors": [
+      "ferisce",
+      "seleziona"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "la",
+      "pace"
+    ],
+    "successors": [
+      "interiore"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "scelta"
+    ],
+    "successors": [
+      "vera"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "solitudine"
+    ],
+    "successors": [
+      "può",
+      "scelta"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "la",
+      "tenerezza"
+    ],
+    "successors": [
+      "tiene"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "lascio",
+      "andare"
+    ],
+    "successors": [
+      "ciò"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "lascio",
+      "che"
+    ],
+    "successors": [
+      "il",
+      "le"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "lascio",
+      "spazio"
+    ],
+    "successors": [
+      "a"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "mi",
+      "riconcilio"
+    ],
+    "successors": [
+      "con"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nel",
+      "dubbio"
+    ],
+    "successors": [
+      "ascolto",
+      "scrivo"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "nella",
+      "notte"
+    ],
+    "successors": [
+      "imparo",
+      "raccolgo"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "nella",
+      "relazione"
+    ],
+    "successors": [
+      "esercito",
+      "scopro"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "niente",
+      "è"
+    ],
+    "successors": [
+      "definitivo",
+      "sprecato"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "non",
+      "nego"
+    ],
+    "successors": [
+      "il"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "oggi",
+      "basta"
+    ],
+    "successors": [
+      "non",
+      "un"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "ogni",
+      "fine"
+    ],
+    "successors": [
+      "contiene",
+      "lascia"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "perdono",
+      "gli"
+    ],
+    "successors": [
+      "altri"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "perdono",
+      "me"
+    ],
+    "successors": [
+      "stesso"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "porto",
+      "gratitudine"
+    ],
+    "successors": [
+      "senza"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "porto",
+      "responsabilità"
+    ],
+    "successors": [
+      "senza"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "posso",
+      "cambiare"
+    ],
+    "successors": [
+      "direzione",
+      "ritmo"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "posso",
+      "restare"
+    ],
+    "successors": [
+      "qui"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "resto",
+      "fedele"
+    ],
+    "successors": [
+      "ai"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "resto",
+      "fragile"
+    ],
+    "successors": [
+      "e"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "resto",
+      "qui"
+    ],
+    "successors": [
+      "con"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "scelgo",
+      "la"
+    ],
+    "successors": [
+      "verità"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "smetto",
+      "di"
+    ],
+    "successors": [
+      "misurarmi"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "tra",
+      "due"
+    ],
+    "successors": [
+      "paure",
+      "verità"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "trovo",
+      "coraggio"
+    ],
+    "successors": [
+      "nelle"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "trovo",
+      "riposo"
+    ],
+    "successors": [
+      "senza"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "accetto",
+      "i",
+      "limiti"
+    ],
+    "successors": [
+      "senza"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "accetto",
+      "il",
+      "tempo"
+    ],
+    "successors": [
+      "che"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "amo",
+      "e",
+      "lascio"
+    ],
+    "successors": [
+      "libertà"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ancora",
+      "posso",
+      "amare"
+    ],
+    "successors": [
+      "dopo"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ancora",
+      "posso",
+      "ricominciare"
+    ],
+    "successors": [
+      "senza"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ascolto",
+      "il",
+      "no"
+    ],
+    "successors": [
+      "che"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ascolto",
+      "il",
+      "sì"
+    ],
+    "successors": [
+      "che"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "cambio",
+      "idea",
+      "e"
+    ],
+    "successors": [
+      "resto"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "cambio",
+      "pelle",
+      "e"
+    ],
+    "successors": [
+      "porto"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "cammino",
+      "verso",
+      "la"
+    ],
+    "successors": [
+      "quiete"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "cammino",
+      "verso",
+      "me"
+    ],
+    "successors": [
+      "stesso"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "chiedo",
+      "rispetto",
+      "e"
+    ],
+    "successors": [
+      "lo"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "chiedo",
+      "tempo",
+      "e"
+    ],
+    "successors": [
+      "lo"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "costruisco",
+      "casa",
+      "dove"
+    ],
+    "successors": [
+      "posso"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "costruisco",
+      "fiducia",
+      "a"
+    ],
+    "successors": [
+      "mattoni"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "credo",
+      "nel",
+      "cambiamento"
+    ],
+    "successors": [
+      "lento"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "credo",
+      "nelle",
+      "ripartenze"
+    ],
+    "successors": [
+      "dopo"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "divento",
+      "adulto",
+      "quando"
+    ],
+    "successors": [
+      "offro",
+      "smetto"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "guardo",
+      "avanti",
+      "senza"
+    ],
+    "successors": [
+      "cancellare"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ho",
+      "paura",
+      "e"
+    ],
+    "successors": [
+      "chiedo",
+      "continuo"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "il",
+      "corpo",
+      "chiede"
+    ],
+    "successors": [
+      "pause"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "corpo",
+      "ricorda"
+    ],
+    "successors": [
+      "ciò"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "dubbio",
+      "onesto"
+    ],
+    "successors": [
+      "mi",
+      "è"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "il",
+      "presente",
+      "chiede"
+    ],
+    "successors": [
+      "presenza"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "presente",
+      "è"
+    ],
+    "successors": [
+      "stretto"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "silenzio",
+      "custodisce"
+    ],
+    "successors": [
+      "domande",
+      "ricordi",
+      "segreti"
+    ],
+    "n": 3,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "il",
+      "tempo",
+      "non"
+    ],
+    "successors": [
+      "giudica"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "imparo",
+      "a",
+      "perdere"
+    ],
+    "successors": [
+      "senza"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "imparo",
+      "a",
+      "ricevere"
+    ],
+    "successors": [
+      "senza"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "l'identità",
+      "si",
+      "rivela"
+    ],
+    "successors": [
+      "nei"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "l'impermanenza",
+      "rende",
+      "prezioso"
+    ],
+    "successors": [
+      "ciò"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "l'impermanenza",
+      "toglie",
+      "certezze"
+    ],
+    "successors": [
+      "e"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "consapevolezza",
+      "arriva"
+    ],
+    "successors": [
+      "a"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "consapevolezza",
+      "costa"
+    ],
+    "successors": [
+      "fatica"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "libertà",
+      "cresce"
+    ],
+    "successors": [
+      "se"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "libertà",
+      "nasce"
+    ],
+    "successors": [
+      "quando"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "memoria",
+      "ferisce"
+    ],
+    "successors": [
+      "e"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "memoria",
+      "seleziona"
+    ],
+    "successors": [
+      "io"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "pace",
+      "interiore"
+    ],
+    "successors": [
+      "non",
+      "è"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "la",
+      "scelta",
+      "vera"
+    ],
+    "successors": [
+      "costa",
+      "non"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "la",
+      "solitudine",
+      "può"
+    ],
+    "successors": [
+      "essere"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "solitudine",
+      "scelta"
+    ],
+    "successors": [
+      "nutre"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "tenerezza",
+      "tiene"
+    ],
+    "successors": [
+      "insieme"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "lascio",
+      "andare",
+      "ciò"
+    ],
+    "successors": [
+      "che"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "lascio",
+      "che",
+      "il"
+    ],
+    "successors": [
+      "silenzio"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "lascio",
+      "che",
+      "le"
+    ],
+    "successors": [
+      "lacrime"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "lascio",
+      "spazio",
+      "a"
+    ],
+    "successors": [
+      "chi"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "mi",
+      "riconcilio",
+      "con"
+    ],
+    "successors": [
+      "il",
+      "le"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "nel",
+      "dubbio",
+      "ascolto"
+    ],
+    "successors": [
+      "prima"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nel",
+      "dubbio",
+      "scrivo"
+    ],
+    "successors": [
+      "per"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nella",
+      "notte",
+      "imparo"
+    ],
+    "successors": [
+      "a"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nella",
+      "notte",
+      "raccolgo"
+    ],
+    "successors": [
+      "pensieri"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nella",
+      "relazione",
+      "esercito"
+    ],
+    "successors": [
+      "ascolto"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nella",
+      "relazione",
+      "scopro"
+    ],
+    "successors": [
+      "chi"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "niente",
+      "è",
+      "definitivo"
+    ],
+    "successors": [
+      "anche"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "niente",
+      "è",
+      "sprecato"
+    ],
+    "successors": [
+      "se"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "non",
+      "nego",
+      "il"
+    ],
+    "successors": [
+      "desiderio",
+      "passato"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "oggi",
+      "basta",
+      "non"
+    ],
+    "successors": [
+      "mentire"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "oggi",
+      "basta",
+      "un"
+    ],
+    "successors": [
+      "gesto"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ogni",
+      "fine",
+      "contiene"
+    ],
+    "successors": [
+      "un"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ogni",
+      "fine",
+      "lascia"
+    ],
+    "successors": [
+      "tracce"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "perdono",
+      "gli",
+      "altri"
+    ],
+    "successors": [
+      "senza"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "perdono",
+      "me",
+      "stesso"
+    ],
+    "successors": [
+      "per"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "porto",
+      "gratitudine",
+      "senza"
+    ],
+    "successors": [
+      "negare"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "porto",
+      "responsabilità",
+      "senza"
+    ],
+    "successors": [
+      "carico"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "posso",
+      "cambiare",
+      "direzione"
+    ],
+    "successors": [
+      "senza"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "posso",
+      "cambiare",
+      "ritmo"
+    ],
+    "successors": [
+      "quando"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "posso",
+      "restare",
+      "qui"
+    ],
+    "successors": [
+      "senza"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "resto",
+      "fedele",
+      "ai"
+    ],
+    "successors": [
+      "valori"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "resto",
+      "fragile",
+      "e"
+    ],
+    "successors": [
+      "continuo"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "resto",
+      "qui",
+      "con"
+    ],
+    "successors": [
+      "cura",
+      "pazienza"
+    ],
+    "n": 2,
+    "singleton": false
+  },
+  {
+    "prefix": [
+      "scelgo",
+      "la",
+      "verità"
+    ],
+    "successors": [
+      "anche"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "smetto",
+      "di",
+      "misurarmi"
+    ],
+    "successors": [
+      "solo"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "tra",
+      "due",
+      "paure"
+    ],
+    "successors": [
+      "scelgo"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "tra",
+      "due",
+      "verità"
+    ],
+    "successors": [
+      "difficili"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "trovo",
+      "coraggio",
+      "nelle"
+    ],
+    "successors": [
+      "cose"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "trovo",
+      "riposo",
+      "senza"
+    ],
+    "successors": [
+      "meritarmelo"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "accetto",
+      "i",
+      "limiti",
+      "senza"
+    ],
+    "successors": [
+      "rinunciare"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "accetto",
+      "il",
+      "tempo",
+      "che"
+    ],
+    "successors": [
+      "serve"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "amo",
+      "e",
+      "lascio",
+      "libertà"
+    ],
+    "successors": [
+      "di"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ancora",
+      "posso",
+      "amare",
+      "dopo"
+    ],
+    "successors": [
+      "aver"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ancora",
+      "posso",
+      "ricominciare",
+      "senza"
+    ],
+    "successors": [
+      "buttare"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ascolto",
+      "il",
+      "no",
+      "che"
+    ],
+    "successors": [
+      "protegge"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ascolto",
+      "il",
+      "sì",
+      "che"
+    ],
+    "successors": [
+      "apre"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "cambio",
+      "idea",
+      "e",
+      "resto"
+    ],
+    "successors": [
+      "integro"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "cambio",
+      "pelle",
+      "e",
+      "porto"
+    ],
+    "successors": [
+      "memoria"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "cammino",
+      "verso",
+      "la",
+      "quiete"
+    ],
+    "successors": [
+      "senza"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "cammino",
+      "verso",
+      "me",
+      "stesso"
+    ],
+    "successors": [
+      "attraverso"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "chiedo",
+      "rispetto",
+      "e",
+      "lo"
+    ],
+    "successors": [
+      "offro"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "chiedo",
+      "tempo",
+      "e",
+      "lo"
+    ],
+    "successors": [
+      "concedo"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "costruisco",
+      "casa",
+      "dove",
+      "posso"
+    ],
+    "successors": [
+      "essere"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "costruisco",
+      "fiducia",
+      "a",
+      "mattoni"
+    ],
+    "successors": [
+      "piccoli"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "credo",
+      "nel",
+      "cambiamento",
+      "lento"
+    ],
+    "successors": [
+      "e"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "credo",
+      "nelle",
+      "ripartenze",
+      "dopo"
+    ],
+    "successors": [
+      "le"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "divento",
+      "adulto",
+      "quando",
+      "offro"
+    ],
+    "successors": [
+      "presenza"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "divento",
+      "adulto",
+      "quando",
+      "smetto"
+    ],
+    "successors": [
+      "di"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "guardo",
+      "avanti",
+      "senza",
+      "cancellare"
+    ],
+    "successors": [
+      "ciò"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ho",
+      "paura",
+      "e",
+      "chiedo"
+    ],
+    "successors": [
+      "aiuto"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ho",
+      "paura",
+      "e",
+      "continuo"
+    ],
+    "successors": [
+      "a"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "corpo",
+      "chiede",
+      "pause"
+    ],
+    "successors": [
+      "che"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "corpo",
+      "ricorda",
+      "ciò"
+    ],
+    "successors": [
+      "che"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "dubbio",
+      "onesto",
+      "mi"
+    ],
+    "successors": [
+      "tiene"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "dubbio",
+      "onesto",
+      "è"
+    ],
+    "successors": [
+      "più"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "presente",
+      "chiede",
+      "presenza"
+    ],
+    "successors": [
+      "non"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "presente",
+      "è",
+      "stretto"
+    ],
+    "successors": [
+      "ci"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "silenzio",
+      "custodisce",
+      "domande"
+    ],
+    "successors": [
+      "ancora"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "silenzio",
+      "custodisce",
+      "ricordi"
+    ],
+    "successors": [
+      "che"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "silenzio",
+      "custodisce",
+      "segreti"
+    ],
+    "successors": [
+      "senza"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "tempo",
+      "non",
+      "giudica"
+    ],
+    "successors": [
+      "mostra"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "imparo",
+      "a",
+      "perdere",
+      "senza"
+    ],
+    "successors": [
+      "perdermi"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "imparo",
+      "a",
+      "ricevere",
+      "senza"
+    ],
+    "successors": [
+      "debiti"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "l'identità",
+      "si",
+      "rivela",
+      "nei"
+    ],
+    "successors": [
+      "piccoli"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "l'impermanenza",
+      "rende",
+      "prezioso",
+      "ciò"
+    ],
+    "successors": [
+      "che"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "l'impermanenza",
+      "toglie",
+      "certezze",
+      "e"
+    ],
+    "successors": [
+      "restituisce"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "consapevolezza",
+      "arriva",
+      "a"
+    ],
+    "successors": [
+      "passi"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "consapevolezza",
+      "costa",
+      "fatica"
+    ],
+    "successors": [
+      "e"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "libertà",
+      "cresce",
+      "se"
+    ],
+    "successors": [
+      "rispetto"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "libertà",
+      "nasce",
+      "quando"
+    ],
+    "successors": [
+      "smetto"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "memoria",
+      "ferisce",
+      "e"
+    ],
+    "successors": [
+      "protegge"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "memoria",
+      "seleziona",
+      "io"
+    ],
+    "successors": [
+      "scelgo"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "pace",
+      "interiore",
+      "non"
+    ],
+    "successors": [
+      "è"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "pace",
+      "interiore",
+      "è"
+    ],
+    "successors": [
+      "modo"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "scelta",
+      "vera",
+      "costa"
+    ],
+    "successors": [
+      "e"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "scelta",
+      "vera",
+      "non"
+    ],
+    "successors": [
+      "chiede"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "solitudine",
+      "può",
+      "essere"
+    ],
+    "successors": [
+      "riposo"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "solitudine",
+      "scelta",
+      "nutre"
+    ],
+    "successors": [
+      "quella"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "tenerezza",
+      "tiene",
+      "insieme"
+    ],
+    "successors": [
+      "pezzi"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "lascio",
+      "andare",
+      "ciò",
+      "che"
+    ],
+    "successors": [
+      "mi"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "lascio",
+      "che",
+      "il",
+      "silenzio"
+    ],
+    "successors": [
+      "parli"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "lascio",
+      "che",
+      "le",
+      "lacrime"
+    ],
+    "successors": [
+      "facciano"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "lascio",
+      "spazio",
+      "a",
+      "chi"
+    ],
+    "successors": [
+      "arriva"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "mi",
+      "riconcilio",
+      "con",
+      "il"
+    ],
+    "successors": [
+      "bisogno"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "mi",
+      "riconcilio",
+      "con",
+      "le"
+    ],
+    "successors": [
+      "parti"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nel",
+      "dubbio",
+      "ascolto",
+      "prima"
+    ],
+    "successors": [
+      "di"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nel",
+      "dubbio",
+      "scrivo",
+      "per"
+    ],
+    "successors": [
+      "non"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nella",
+      "notte",
+      "imparo",
+      "a"
+    ],
+    "successors": [
+      "non"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nella",
+      "notte",
+      "raccolgo",
+      "pensieri"
+    ],
+    "successors": [
+      "che"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nella",
+      "relazione",
+      "esercito",
+      "ascolto"
+    ],
+    "successors": [
+      "prima"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nella",
+      "relazione",
+      "scopro",
+      "chi"
+    ],
+    "successors": [
+      "sono"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "niente",
+      "è",
+      "definitivo",
+      "anche"
+    ],
+    "successors": [
+      "il"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "niente",
+      "è",
+      "sprecato",
+      "se"
+    ],
+    "successors": [
+      "diventa"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "non",
+      "nego",
+      "il",
+      "desiderio"
+    ],
+    "successors": [
+      "lo"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "non",
+      "nego",
+      "il",
+      "passato"
+    ],
+    "successors": [
+      "ne"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "oggi",
+      "basta",
+      "non",
+      "mentire"
+    ],
+    "successors": [
+      "a"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "oggi",
+      "basta",
+      "un",
+      "gesto"
+    ],
+    "successors": [
+      "piccolo"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ogni",
+      "fine",
+      "contiene",
+      "un"
+    ],
+    "successors": [
+      "inizio"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ogni",
+      "fine",
+      "lascia",
+      "tracce"
+    ],
+    "successors": [
+      "che"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "perdono",
+      "gli",
+      "altri",
+      "senza"
+    ],
+    "successors": [
+      "cancellare"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "perdono",
+      "me",
+      "stesso",
+      "per"
+    ],
+    "successors": [
+      "errori"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "porto",
+      "gratitudine",
+      "senza",
+      "negare"
+    ],
+    "successors": [
+      "la"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "porto",
+      "responsabilità",
+      "senza",
+      "carico"
+    ],
+    "successors": [
+      "di"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "posso",
+      "cambiare",
+      "direzione",
+      "senza"
+    ],
+    "successors": [
+      "tradire"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "posso",
+      "cambiare",
+      "ritmo",
+      "quando"
+    ],
+    "successors": [
+      "il"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "posso",
+      "restare",
+      "qui",
+      "senza"
+    ],
+    "successors": [
+      "dover"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "resto",
+      "fedele",
+      "ai",
+      "valori"
+    ],
+    "successors": [
+      "anche"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "resto",
+      "fragile",
+      "e",
+      "continuo"
+    ],
+    "successors": [
+      "a"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "resto",
+      "qui",
+      "con",
+      "cura"
+    ],
+    "successors": [
+      "per"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "resto",
+      "qui",
+      "con",
+      "pazienza"
+    ],
+    "successors": [
+      "mentre"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "scelgo",
+      "la",
+      "verità",
+      "anche"
+    ],
+    "successors": [
+      "se"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "smetto",
+      "di",
+      "misurarmi",
+      "solo"
+    ],
+    "successors": [
+      "con"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "tra",
+      "due",
+      "paure",
+      "scelgo"
+    ],
+    "successors": [
+      "il"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "tra",
+      "due",
+      "verità",
+      "difficili"
+    ],
+    "successors": [
+      "scelgo"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "trovo",
+      "coraggio",
+      "nelle",
+      "cose"
+    ],
+    "successors": [
+      "ordinarie"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "trovo",
+      "riposo",
+      "senza",
+      "meritarmelo"
+    ],
+    "successors": [
+      "prima"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "accetto",
+      "i",
+      "limiti",
+      "senza",
+      "rinunciare"
+    ],
+    "successors": [
+      "al"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "accetto",
+      "il",
+      "tempo",
+      "che",
+      "serve"
+    ],
+    "successors": [
+      "a"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "amo",
+      "e",
+      "lascio",
+      "libertà",
+      "di"
+    ],
+    "successors": [
+      "andarsene"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ancora",
+      "posso",
+      "amare",
+      "dopo",
+      "aver"
+    ],
+    "successors": [
+      "perso"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ancora",
+      "posso",
+      "ricominciare",
+      "senza",
+      "buttare"
+    ],
+    "successors": [
+      "via"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ascolto",
+      "il",
+      "no",
+      "che",
+      "protegge"
+    ],
+    "successors": [
+      "la"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ascolto",
+      "il",
+      "sì",
+      "che",
+      "apre"
+    ],
+    "successors": [
+      "senza"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "cammino",
+      "verso",
+      "la",
+      "quiete",
+      "senza"
+    ],
+    "successors": [
+      "fuggire"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "cammino",
+      "verso",
+      "me",
+      "stesso",
+      "attraverso"
+    ],
+    "successors": [
+      "gli"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "chiedo",
+      "rispetto",
+      "e",
+      "lo",
+      "offro"
+    ],
+    "successors": [
+      "per"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "chiedo",
+      "tempo",
+      "e",
+      "lo",
+      "concedo"
+    ],
+    "successors": [
+      "agli"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "costruisco",
+      "casa",
+      "dove",
+      "posso",
+      "essere"
+    ],
+    "successors": [
+      "imperfetto"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "credo",
+      "nel",
+      "cambiamento",
+      "lento",
+      "e"
+    ],
+    "successors": [
+      "onesto"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "credo",
+      "nelle",
+      "ripartenze",
+      "dopo",
+      "le"
+    ],
+    "successors": [
+      "cadute"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "divento",
+      "adulto",
+      "quando",
+      "offro",
+      "presenza"
+    ],
+    "successors": [
+      "stabile"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "divento",
+      "adulto",
+      "quando",
+      "smetto",
+      "di"
+    ],
+    "successors": [
+      "chiedere"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "guardo",
+      "avanti",
+      "senza",
+      "cancellare",
+      "ciò"
+    ],
+    "successors": [
+      "che"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ho",
+      "paura",
+      "e",
+      "chiedo",
+      "aiuto"
+    ],
+    "successors": [
+      "senza"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ho",
+      "paura",
+      "e",
+      "continuo",
+      "a"
+    ],
+    "successors": [
+      "camminare"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "corpo",
+      "chiede",
+      "pause",
+      "che"
+    ],
+    "successors": [
+      "la"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "corpo",
+      "ricorda",
+      "ciò",
+      "che"
+    ],
+    "successors": [
+      "la"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "dubbio",
+      "onesto",
+      "mi",
+      "tiene"
+    ],
+    "successors": [
+      "sveglio"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "dubbio",
+      "onesto",
+      "è",
+      "più"
+    ],
+    "successors": [
+      "sicuro"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "presente",
+      "chiede",
+      "presenza",
+      "non"
+    ],
+    "successors": [
+      "perfezione"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "presente",
+      "è",
+      "stretto",
+      "ci"
+    ],
+    "successors": [
+      "sto"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "silenzio",
+      "custodisce",
+      "domande",
+      "ancora"
+    ],
+    "successors": [
+      "senza"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "silenzio",
+      "custodisce",
+      "ricordi",
+      "che"
+    ],
+    "successors": [
+      "non"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "silenzio",
+      "custodisce",
+      "segreti",
+      "senza"
+    ],
+    "successors": [
+      "giudicarli"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "tempo",
+      "non",
+      "giudica",
+      "mostra"
+    ],
+    "successors": [
+      "ciò"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "imparo",
+      "a",
+      "ricevere",
+      "senza",
+      "debiti"
+    ],
+    "successors": [
+      "nascosti"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "l'identità",
+      "si",
+      "rivela",
+      "nei",
+      "piccoli"
+    ],
+    "successors": [
+      "no"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "l'impermanenza",
+      "rende",
+      "prezioso",
+      "ciò",
+      "che"
+    ],
+    "successors": [
+      "dura"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "l'impermanenza",
+      "toglie",
+      "certezze",
+      "e",
+      "restituisce"
+    ],
+    "successors": [
+      "intensità"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "consapevolezza",
+      "arriva",
+      "a",
+      "passi"
+    ],
+    "successors": [
+      "corti"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "consapevolezza",
+      "costa",
+      "fatica",
+      "e"
+    ],
+    "successors": [
+      "restituisce"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "libertà",
+      "cresce",
+      "se",
+      "rispetto"
+    ],
+    "successors": [
+      "anche"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "libertà",
+      "nasce",
+      "quando",
+      "smetto"
+    ],
+    "successors": [
+      "di"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "memoria",
+      "ferisce",
+      "e",
+      "protegge"
+    ],
+    "successors": [
+      "nello"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "memoria",
+      "seleziona",
+      "io",
+      "scelgo"
+    ],
+    "successors": [
+      "cosa"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "pace",
+      "interiore",
+      "non",
+      "è"
+    ],
+    "successors": [
+      "assenza"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "pace",
+      "interiore",
+      "è",
+      "modo"
+    ],
+    "successors": [
+      "di"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "scelta",
+      "vera",
+      "costa",
+      "e"
+    ],
+    "successors": [
+      "libera"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "scelta",
+      "vera",
+      "non",
+      "chiede"
+    ],
+    "successors": [
+      "applauso"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "solitudine",
+      "può",
+      "essere",
+      "riposo"
+    ],
+    "successors": [
+      "o"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "solitudine",
+      "scelta",
+      "nutre",
+      "quella"
+    ],
+    "successors": [
+      "subita"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "tenerezza",
+      "tiene",
+      "insieme",
+      "pezzi"
+    ],
+    "successors": [
+      "che"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "lascio",
+      "andare",
+      "ciò",
+      "che",
+      "mi"
+    ],
+    "successors": [
+      "stringeva"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "lascio",
+      "che",
+      "il",
+      "silenzio",
+      "parli"
+    ],
+    "successors": [
+      "al"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "lascio",
+      "che",
+      "le",
+      "lacrime",
+      "facciano"
+    ],
+    "successors": [
+      "il"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "lascio",
+      "spazio",
+      "a",
+      "chi",
+      "arriva"
+    ],
+    "successors": [
+      "senza"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "mi",
+      "riconcilio",
+      "con",
+      "il",
+      "bisogno"
+    ],
+    "successors": [
+      "di"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "mi",
+      "riconcilio",
+      "con",
+      "le",
+      "parti"
+    ],
+    "successors": [
+      "che"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nel",
+      "dubbio",
+      "ascolto",
+      "prima",
+      "di"
+    ],
+    "successors": [
+      "decidere"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nel",
+      "dubbio",
+      "scrivo",
+      "per",
+      "non"
+    ],
+    "successors": [
+      "confondere"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nella",
+      "notte",
+      "imparo",
+      "a",
+      "non"
+    ],
+    "successors": [
+      "temere"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nella",
+      "notte",
+      "raccolgo",
+      "pensieri",
+      "che"
+    ],
+    "successors": [
+      "di"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nella",
+      "relazione",
+      "esercito",
+      "ascolto",
+      "prima"
+    ],
+    "successors": [
+      "di"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nella",
+      "relazione",
+      "scopro",
+      "chi",
+      "sono"
+    ],
+    "successors": [
+      "sotto"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "niente",
+      "è",
+      "definitivo",
+      "anche",
+      "il"
+    ],
+    "successors": [
+      "dolore"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "niente",
+      "è",
+      "sprecato",
+      "se",
+      "diventa"
+    ],
+    "successors": [
+      "insegnamento"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "non",
+      "nego",
+      "il",
+      "desiderio",
+      "lo"
+    ],
+    "successors": [
+      "indirizzo"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "non",
+      "nego",
+      "il",
+      "passato",
+      "ne"
+    ],
+    "successors": [
+      "tratto"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "oggi",
+      "basta",
+      "non",
+      "mentire",
+      "a"
+    ],
+    "successors": [
+      "me"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "oggi",
+      "basta",
+      "un",
+      "gesto",
+      "piccolo"
+    ],
+    "successors": [
+      "e"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ogni",
+      "fine",
+      "contiene",
+      "un",
+      "inizio"
+    ],
+    "successors": [
+      "ancora"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ogni",
+      "fine",
+      "lascia",
+      "tracce",
+      "che"
+    ],
+    "successors": [
+      "insegnano"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "perdono",
+      "gli",
+      "altri",
+      "senza",
+      "cancellare"
+    ],
+    "successors": [
+      "i"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "perdono",
+      "me",
+      "stesso",
+      "per",
+      "errori"
+    ],
+    "successors": [
+      "già"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "porto",
+      "gratitudine",
+      "senza",
+      "negare",
+      "la"
+    ],
+    "successors": [
+      "fatica"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "porto",
+      "responsabilità",
+      "senza",
+      "carico",
+      "di"
+    ],
+    "successors": [
+      "colpa"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "posso",
+      "cambiare",
+      "direzione",
+      "senza",
+      "tradire"
+    ],
+    "successors": [
+      "chi"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "posso",
+      "cambiare",
+      "ritmo",
+      "quando",
+      "il"
+    ],
+    "successors": [
+      "corpo"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "posso",
+      "restare",
+      "qui",
+      "senza",
+      "dover"
+    ],
+    "successors": [
+      "spiegare"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "resto",
+      "fedele",
+      "ai",
+      "valori",
+      "anche"
+    ],
+    "successors": [
+      "quando"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "resto",
+      "fragile",
+      "e",
+      "continuo",
+      "a"
+    ],
+    "successors": [
+      "costruire"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "resto",
+      "qui",
+      "con",
+      "cura",
+      "per"
+    ],
+    "successors": [
+      "non"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "resto",
+      "qui",
+      "con",
+      "pazienza",
+      "mentre"
+    ],
+    "successors": [
+      "il"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "scelgo",
+      "la",
+      "verità",
+      "anche",
+      "se"
+    ],
+    "successors": [
+      "toglie"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "smetto",
+      "di",
+      "misurarmi",
+      "solo",
+      "con"
+    ],
+    "successors": [
+      "lo"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "tra",
+      "due",
+      "paure",
+      "scelgo",
+      "il"
+    ],
+    "successors": [
+      "movimento"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "tra",
+      "due",
+      "verità",
+      "difficili",
+      "scelgo"
+    ],
+    "successors": [
+      "quella"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "accetto",
+      "i",
+      "limiti",
+      "senza",
+      "rinunciare",
+      "al"
+    ],
+    "successors": [
+      "desiderio"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "accetto",
+      "il",
+      "tempo",
+      "che",
+      "serve",
+      "a"
+    ],
+    "successors": [
+      "ogni"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ancora",
+      "posso",
+      "ricominciare",
+      "senza",
+      "buttare",
+      "via"
+    ],
+    "successors": [
+      "tutto"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ascolto",
+      "il",
+      "no",
+      "che",
+      "protegge",
+      "la"
+    ],
+    "successors": [
+      "mia"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ascolto",
+      "il",
+      "sì",
+      "che",
+      "apre",
+      "senza"
+    ],
+    "successors": [
+      "illudere"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "cammino",
+      "verso",
+      "la",
+      "quiete",
+      "senza",
+      "fuggire"
+    ],
+    "successors": [
+      "il"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "cammino",
+      "verso",
+      "me",
+      "stesso",
+      "attraverso",
+      "gli"
+    ],
+    "successors": [
+      "altri"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "chiedo",
+      "rispetto",
+      "e",
+      "lo",
+      "offro",
+      "per"
+    ],
+    "successors": [
+      "primo"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "chiedo",
+      "tempo",
+      "e",
+      "lo",
+      "concedo",
+      "agli"
+    ],
+    "successors": [
+      "altri"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "divento",
+      "adulto",
+      "quando",
+      "smetto",
+      "di",
+      "chiedere"
+    ],
+    "successors": [
+      "salvezza"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "guardo",
+      "avanti",
+      "senza",
+      "cancellare",
+      "ciò",
+      "che"
+    ],
+    "successors": [
+      "sono"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ho",
+      "paura",
+      "e",
+      "chiedo",
+      "aiuto",
+      "senza"
+    ],
+    "successors": [
+      "vergogna"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "corpo",
+      "chiede",
+      "pause",
+      "che",
+      "la"
+    ],
+    "successors": [
+      "mente"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "corpo",
+      "ricorda",
+      "ciò",
+      "che",
+      "la"
+    ],
+    "successors": [
+      "mente"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "dubbio",
+      "onesto",
+      "mi",
+      "tiene",
+      "sveglio"
+    ],
+    "successors": [
+      "e"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "dubbio",
+      "onesto",
+      "è",
+      "più",
+      "sicuro"
+    ],
+    "successors": [
+      "della"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "presente",
+      "è",
+      "stretto",
+      "ci",
+      "sto"
+    ],
+    "successors": [
+      "comunque"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "silenzio",
+      "custodisce",
+      "domande",
+      "ancora",
+      "senza"
+    ],
+    "successors": [
+      "risposta"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "silenzio",
+      "custodisce",
+      "ricordi",
+      "che",
+      "non"
+    ],
+    "successors": [
+      "chiedono"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "tempo",
+      "non",
+      "giudica",
+      "mostra",
+      "ciò"
+    ],
+    "successors": [
+      "che"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "l'identità",
+      "si",
+      "rivela",
+      "nei",
+      "piccoli",
+      "no"
+    ],
+    "successors": [
+      "quotidiani"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "l'impermanenza",
+      "rende",
+      "prezioso",
+      "ciò",
+      "che",
+      "dura"
+    ],
+    "successors": [
+      "poco"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "consapevolezza",
+      "costa",
+      "fatica",
+      "e",
+      "restituisce"
+    ],
+    "successors": [
+      "chiarezza"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "libertà",
+      "cresce",
+      "se",
+      "rispetto",
+      "anche"
+    ],
+    "successors": [
+      "quella"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "libertà",
+      "nasce",
+      "quando",
+      "smetto",
+      "di"
+    ],
+    "successors": [
+      "fingere"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "memoria",
+      "ferisce",
+      "e",
+      "protegge",
+      "nello"
+    ],
+    "successors": [
+      "stesso"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "memoria",
+      "seleziona",
+      "io",
+      "scelgo",
+      "cosa"
+    ],
+    "successors": [
+      "coltivare"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "pace",
+      "interiore",
+      "non",
+      "è",
+      "assenza"
+    ],
+    "successors": [
+      "di"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "pace",
+      "interiore",
+      "è",
+      "modo",
+      "di"
+    ],
+    "successors": [
+      "stare"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "solitudine",
+      "può",
+      "essere",
+      "riposo",
+      "o"
+    ],
+    "successors": [
+      "isolamento"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "solitudine",
+      "scelta",
+      "nutre",
+      "quella",
+      "subita"
+    ],
+    "successors": [
+      "consuma"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "tenerezza",
+      "tiene",
+      "insieme",
+      "pezzi",
+      "che"
+    ],
+    "successors": [
+      "sembravano"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "lascio",
+      "andare",
+      "ciò",
+      "che",
+      "mi",
+      "stringeva"
+    ],
+    "successors": [
+      "troppo"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "lascio",
+      "che",
+      "il",
+      "silenzio",
+      "parli",
+      "al"
+    ],
+    "successors": [
+      "posto"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "lascio",
+      "che",
+      "le",
+      "lacrime",
+      "facciano",
+      "il"
+    ],
+    "successors": [
+      "loro"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "lascio",
+      "spazio",
+      "a",
+      "chi",
+      "arriva",
+      "senza"
+    ],
+    "successors": [
+      "promettere"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "mi",
+      "riconcilio",
+      "con",
+      "il",
+      "bisogno",
+      "di"
+    ],
+    "successors": [
+      "essere"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "mi",
+      "riconcilio",
+      "con",
+      "le",
+      "parti",
+      "che"
+    ],
+    "successors": [
+      "ho"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nel",
+      "dubbio",
+      "scrivo",
+      "per",
+      "non",
+      "confondere"
+    ],
+    "successors": [
+      "rumore"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nella",
+      "notte",
+      "imparo",
+      "a",
+      "non",
+      "temere"
+    ],
+    "successors": [
+      "il"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nella",
+      "notte",
+      "raccolgo",
+      "pensieri",
+      "che",
+      "di"
+    ],
+    "successors": [
+      "giorno"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nella",
+      "relazione",
+      "esercito",
+      "ascolto",
+      "prima",
+      "di"
+    ],
+    "successors": [
+      "risposta"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nella",
+      "relazione",
+      "scopro",
+      "chi",
+      "sono",
+      "sotto"
+    ],
+    "successors": [
+      "pressione"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "niente",
+      "è",
+      "definitivo",
+      "anche",
+      "il",
+      "dolore"
+    ],
+    "successors": [
+      "si"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "non",
+      "nego",
+      "il",
+      "desiderio",
+      "lo",
+      "indirizzo"
+    ],
+    "successors": [
+      "con"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "non",
+      "nego",
+      "il",
+      "passato",
+      "ne",
+      "tratto"
+    ],
+    "successors": [
+      "i"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "oggi",
+      "basta",
+      "non",
+      "mentire",
+      "a",
+      "me"
+    ],
+    "successors": [
+      "stesso"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "oggi",
+      "basta",
+      "un",
+      "gesto",
+      "piccolo",
+      "e"
+    ],
+    "successors": [
+      "vero"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ogni",
+      "fine",
+      "contiene",
+      "un",
+      "inizio",
+      "ancora"
+    ],
+    "successors": [
+      "invisibile"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ogni",
+      "fine",
+      "lascia",
+      "tracce",
+      "che",
+      "insegnano"
+    ],
+    "successors": [
+      "dolcezza"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "perdono",
+      "gli",
+      "altri",
+      "senza",
+      "cancellare",
+      "i"
+    ],
+    "successors": [
+      "confini"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "perdono",
+      "me",
+      "stesso",
+      "per",
+      "errori",
+      "già"
+    ],
+    "successors": [
+      "pagati"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "porto",
+      "responsabilità",
+      "senza",
+      "carico",
+      "di",
+      "colpa"
+    ],
+    "successors": [
+      "eterna"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "posso",
+      "cambiare",
+      "direzione",
+      "senza",
+      "tradire",
+      "chi"
+    ],
+    "successors": [
+      "sono"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "posso",
+      "cambiare",
+      "ritmo",
+      "quando",
+      "il",
+      "corpo"
+    ],
+    "successors": [
+      "chiede"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "posso",
+      "restare",
+      "qui",
+      "senza",
+      "dover",
+      "spiegare"
+    ],
+    "successors": [
+      "tutto"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "resto",
+      "fedele",
+      "ai",
+      "valori",
+      "anche",
+      "quando"
+    ],
+    "successors": [
+      "conviene"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "resto",
+      "qui",
+      "con",
+      "cura",
+      "per",
+      "non"
+    ],
+    "successors": [
+      "farmi"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "resto",
+      "qui",
+      "con",
+      "pazienza",
+      "mentre",
+      "il"
+    ],
+    "successors": [
+      "dubbio"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "scelgo",
+      "la",
+      "verità",
+      "anche",
+      "se",
+      "toglie"
+    ],
+    "successors": [
+      "comfort"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "smetto",
+      "di",
+      "misurarmi",
+      "solo",
+      "con",
+      "lo"
+    ],
+    "successors": [
+      "sguardo"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "tra",
+      "due",
+      "paure",
+      "scelgo",
+      "il",
+      "movimento"
+    ],
+    "successors": [
+      "minimo"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "tra",
+      "due",
+      "verità",
+      "difficili",
+      "scelgo",
+      "quella"
+    ],
+    "successors": [
+      "che"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "accetto",
+      "il",
+      "tempo",
+      "che",
+      "serve",
+      "a",
+      "ogni"
+    ],
+    "successors": [
+      "maturazione"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "ascolto",
+      "il",
+      "no",
+      "che",
+      "protegge",
+      "la",
+      "mia"
+    ],
+    "successors": [
+      "vita"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "cammino",
+      "verso",
+      "la",
+      "quiete",
+      "senza",
+      "fuggire",
+      "il"
+    ],
+    "successors": [
+      "mondo"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "guardo",
+      "avanti",
+      "senza",
+      "cancellare",
+      "ciò",
+      "che",
+      "sono"
+    ],
+    "successors": [
+      "stato"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "corpo",
+      "chiede",
+      "pause",
+      "che",
+      "la",
+      "mente"
+    ],
+    "successors": [
+      "negozia"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "corpo",
+      "ricorda",
+      "ciò",
+      "che",
+      "la",
+      "mente"
+    ],
+    "successors": [
+      "evita"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "dubbio",
+      "onesto",
+      "mi",
+      "tiene",
+      "sveglio",
+      "e"
+    ],
+    "successors": [
+      "umano"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "dubbio",
+      "onesto",
+      "è",
+      "più",
+      "sicuro",
+      "della"
+    ],
+    "successors": [
+      "certezza"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "silenzio",
+      "custodisce",
+      "ricordi",
+      "che",
+      "non",
+      "chiedono"
+    ],
+    "successors": [
+      "voce"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "tempo",
+      "non",
+      "giudica",
+      "mostra",
+      "ciò",
+      "che"
+    ],
+    "successors": [
+      "resta"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "libertà",
+      "cresce",
+      "se",
+      "rispetto",
+      "anche",
+      "quella"
+    ],
+    "successors": [
+      "altrui"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "memoria",
+      "ferisce",
+      "e",
+      "protegge",
+      "nello",
+      "stesso"
+    ],
+    "successors": [
+      "tempo"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "pace",
+      "interiore",
+      "non",
+      "è",
+      "assenza",
+      "di"
+    ],
+    "successors": [
+      "conflitto"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "pace",
+      "interiore",
+      "è",
+      "modo",
+      "di",
+      "stare"
+    ],
+    "successors": [
+      "nel"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "tenerezza",
+      "tiene",
+      "insieme",
+      "pezzi",
+      "che",
+      "sembravano"
+    ],
+    "successors": [
+      "persi"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "lascio",
+      "che",
+      "il",
+      "silenzio",
+      "parli",
+      "al",
+      "posto"
+    ],
+    "successors": [
+      "mio"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "lascio",
+      "che",
+      "le",
+      "lacrime",
+      "facciano",
+      "il",
+      "loro"
+    ],
+    "successors": [
+      "lavoro"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "lascio",
+      "spazio",
+      "a",
+      "chi",
+      "arriva",
+      "senza",
+      "promettere"
+    ],
+    "successors": [
+      "eternità"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "mi",
+      "riconcilio",
+      "con",
+      "il",
+      "bisogno",
+      "di",
+      "essere"
+    ],
+    "successors": [
+      "visto"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "mi",
+      "riconcilio",
+      "con",
+      "le",
+      "parti",
+      "che",
+      "ho"
+    ],
+    "successors": [
+      "nascosto"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nel",
+      "dubbio",
+      "scrivo",
+      "per",
+      "non",
+      "confondere",
+      "rumore"
+    ],
+    "successors": [
+      "e"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nella",
+      "notte",
+      "imparo",
+      "a",
+      "non",
+      "temere",
+      "il"
+    ],
+    "successors": [
+      "buio"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nella",
+      "notte",
+      "raccolgo",
+      "pensieri",
+      "che",
+      "di",
+      "giorno"
+    ],
+    "successors": [
+      "sfuggono"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "niente",
+      "è",
+      "definitivo",
+      "anche",
+      "il",
+      "dolore",
+      "si"
+    ],
+    "successors": [
+      "trasforma"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "non",
+      "nego",
+      "il",
+      "desiderio",
+      "lo",
+      "indirizzo",
+      "con"
+    ],
+    "successors": [
+      "cura"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "non",
+      "nego",
+      "il",
+      "passato",
+      "ne",
+      "tratto",
+      "i"
+    ],
+    "successors": [
+      "residui"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "posso",
+      "cambiare",
+      "ritmo",
+      "quando",
+      "il",
+      "corpo",
+      "chiede"
+    ],
+    "successors": [
+      "ascolto"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "resto",
+      "fedele",
+      "ai",
+      "valori",
+      "anche",
+      "quando",
+      "conviene"
+    ],
+    "successors": [
+      "tradirli"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "resto",
+      "qui",
+      "con",
+      "cura",
+      "per",
+      "non",
+      "farmi"
+    ],
+    "successors": [
+      "violenza"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "resto",
+      "qui",
+      "con",
+      "pazienza",
+      "mentre",
+      "il",
+      "dubbio"
+    ],
+    "successors": [
+      "passa"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "smetto",
+      "di",
+      "misurarmi",
+      "solo",
+      "con",
+      "lo",
+      "sguardo"
+    ],
+    "successors": [
+      "altrui"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "tra",
+      "due",
+      "verità",
+      "difficili",
+      "scelgo",
+      "quella",
+      "che"
+    ],
+    "successors": [
+      "respira"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "il",
+      "dubbio",
+      "onesto",
+      "è",
+      "più",
+      "sicuro",
+      "della",
+      "certezza"
+    ],
+    "successors": [
+      "finta"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "la",
+      "pace",
+      "interiore",
+      "è",
+      "modo",
+      "di",
+      "stare",
+      "nel"
+    ],
+    "successors": [
+      "conflitto"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nel",
+      "dubbio",
+      "scrivo",
+      "per",
+      "non",
+      "confondere",
+      "rumore",
+      "e"
+    ],
+    "successors": [
+      "segnale"
+    ],
+    "n": 1,
+    "singleton": true
+  },
+  {
+    "prefix": [
+      "nella",
+      "notte",
+      "imparo",
+      "a",
+      "non",
+      "temere",
+      "il",
+      "buio"
+    ],
+    "successors": [
+      "interiore"
+    ],
+    "n": 1,
+    "singleton": true
+  }
+]

@@ -1,0 +1,28 @@
+{"id": "C01", "text": "Se la strada cambia, il punto di partenza conserva il proprio significato.", "formal": "PASS", "main_predicate": "conserva", "semantic": "UNKNOWN"}
+{"id": "C02", "text": "Davanti a ciò che finisce, una parola conserva il suo valore.", "formal": "PASS", "main_predicate": "conserva", "semantic": "UNKNOWN"}
+{"id": "C03", "text": "Valuta le conseguenze prima di decidere.", "formal": "PASS", "main_predicate": "valuta", "semantic": "UNKNOWN"}
+{"id": "C04", "text": "La valuta perde valore.", "formal": "PASS", "main_predicate": "perde", "semantic": "UNKNOWN"}
+{"id": "C05", "text": "L'ancora trattiene la barca.", "formal": "PASS", "main_predicate": "trattiene", "semantic": "UNKNOWN"}
+{"id": "C06", "text": "Chi riflette ancora considera altre possibilità.", "formal": "PASS", "main_predicate": "considera", "semantic": "UNKNOWN"}
+{"id": "C07", "text": "Ascoltare una critica richiede disponibilità.", "formal": "PASS", "main_predicate": "richiede", "semantic": "UNKNOWN"}
+{"id": "C08", "text": "Il limite che hai rispettato cambia la tua prospettiva.", "formal": "PASS", "main_predicate": "cambia", "semantic": "UNKNOWN"}
+{"id": "C09", "text": "Ciò che non sappiamo nominare merita attenzione.", "formal": "PASS", "main_predicate": "merita", "semantic": "UNKNOWN"}
+{"id": "C10", "text": "Nel dubbio, non basta una risposta.", "formal": "PASS", "main_predicate": "basta", "semantic": "UNKNOWN"}
+{"id": "C11", "text": "La porta resta aperta.", "formal": "PASS", "main_predicate": "resta", "semantic": "UNKNOWN"}
+{"id": "C12", "text": "La fiducia è fragile.", "formal": "PASS", "main_predicate": "è", "semantic": "UNKNOWN"}
+{"id": "C13", "text": "Prima di rispondere, ascolta le ragioni dell'altro.", "formal": "PASS", "main_predicate": "ascolta", "semantic": "UNKNOWN"}
+{"id": "C14", "text": "Ogni scelta cambia qualcosa.", "formal": "PASS", "main_predicate": "cambia", "semantic": "UNKNOWN"}
+{"id": "C15", "text": "Ricordi custodisce esperienze.", "formal": "FAIL", "main_predicate": "", "semantic": "UNKNOWN"}
+{"id": "C16", "text": "La memoria conservano tracce.", "formal": "FAIL", "main_predicate": "conservano", "semantic": "UNKNOWN"}
+{"id": "C17", "text": "Nel silenzio, il pensiero può.", "formal": "FAIL", "main_predicate": "", "semantic": "UNKNOWN"}
+{"id": "C18", "text": "Un dubbio sincero Il volto le nostre priorità.", "formal": "FAIL", "main_predicate": "", "semantic": "UNKNOWN"}
+{"id": "C19", "text": "La pazienza rivela il problema. Un altro pensiero.", "formal": "FAIL", "main_predicate": "", "semantic": "UNKNOWN"}
+{"id": "C20", "text": "Il coraggio dipende la volontà.", "formal": "FAIL", "main_predicate": "dipende", "semantic": "UNKNOWN"}
+{"id": "C21", "text": "La cura ascolta un limite.", "formal": "PASS", "main_predicate": "ascolta", "semantic": "UNKNOWN"}
+{"id": "C22", "text": "Il rimorso misura tre chilometri.", "formal": "PASS", "main_predicate": "misura", "semantic": "UNKNOWN"}
+{"id": "C23", "text": "Chi soffre merita il proprio dolore.", "formal": "PASS", "main_predicate": "merita", "semantic": "UNKNOWN"}
+{"id": "C24", "text": "Davanti alle difficoltà, rifiuta sempre qualsiasi aiuto.", "formal": "PASS", "main_predicate": "rifiuta", "semantic": "UNKNOWN"}
+{"id": "C25", "text": "La pazienza richiede una distanza.", "formal": "PASS", "main_predicate": "richiede", "semantic": "UNKNOWN"}
+{"id": "C26", "text": "Nel bisogno, cerca il silenzio.", "formal": "PASS", "main_predicate": "cerca", "semantic": "UNKNOWN"}
+{"id": "C27", "text": "Quando la notte finisce, arriva il mattino.", "formal": "PASS", "main_predicate": "arriva", "semantic": "UNKNOWN"}
+{"id": "C28", "text": "Non smettere di camminare.", "formal": "PASS", "main_predicate": "smettere", "semantic": "UNKNOWN"}

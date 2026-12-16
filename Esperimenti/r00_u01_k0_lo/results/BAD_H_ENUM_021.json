@@ -1,0 +1,12 @@
+{
+  "alphabet_n": 10,
+  "sequences_H4": 10000,
+  "BAD_H": 7216,
+  "distinct_bad_vectors": 691,
+  "UNKNOWN": 0,
+  "multisets_N4": 715,
+  "sat_N4": 24,
+  "nonsat_N4": 691,
+  "gpt_match": true,
+  "note": "nonsat_N4 == distinct_bad_vectors (GPT)"
+}

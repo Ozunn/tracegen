@@ -1,0 +1,64 @@
+{
+  "run_A": {
+    "codes": {
+      "thoughts_editorial_029.py": 0,
+      "reproduce_gpt_d40_029.py": 0,
+      "cpsat_book_029.py": 0,
+      "scale_analysis_029.py": 0,
+      "verify_independent_029.py": 0,
+      "alter_tests_029.py": 0,
+      "test_p3c_catalog_029.py": 0
+    },
+    "hashes": {
+      "REPRO_GPT_D40_029.json": "376b204c81f34d27aa26968376e060a872b24a168aac273842b7428291c999e6",
+      "CPSAT_RUNS_029.json": "2ee33391613eec11fdf05dc3e2d2d02fad542c79f12c61e0de8dd5632fb0087c",
+      "THOUGHTS_EDITORIAL_SUMMARY_029.json": "bbc099fbfd236bb09b2189f7895d9354d3c9d4af574661397eaa28961686aee3",
+      "PROFILES_MATRIX_SUMMARY_029.json": "d5044d72fe0132bf3f74c8d093c21a0c2f8e10e2e7b3c79258f5b729fac94570",
+      "SCALE_ANALYSIS_029.json": "9a51d4bcc22ae482df028ba22398084fc8f742d3af89185b642eb1928fdc05a6",
+      "VERIFY_INDEPENDENT_029.json": "7118e79fcd3be9d8e540278f6a728181cb0854bfbfecfed3342ff16b981c5198",
+      "ALTER_TESTS_029.json": "edcf19bc210837650031adfe6b5e0addabd318c912871e044f7af8ddcc3da0c1",
+      "P3C_CATALOG_ENGINE_TESTS_029.json": "34390c07c4e6a8fdcb3eb78785259af496a4b1a42cffda2ba462c367126ba755",
+      "p3c_rebuilt_d40_100distinct.json": "60f912aef5e6da202a041953197ba1b5e53edae4a60f6056ddf8d59864a3b0f8",
+      "p3c_original_pilot_200.json": "e9da21c17f8abb792e24677a0a739a8f81b21d2516c9e6991006d5562be5eb2a"
+    }
+  },
+  "run_B": {
+    "codes": {
+      "thoughts_editorial_029.py": 0,
+      "reproduce_gpt_d40_029.py": 0,
+      "cpsat_book_029.py": 0,
+      "scale_analysis_029.py": 0,
+      "verify_independent_029.py": 0,
+      "alter_tests_029.py": 0,
+      "test_p3c_catalog_029.py": 0
+    },
+    "hashes": {
+      "REPRO_GPT_D40_029.json": "376b204c81f34d27aa26968376e060a872b24a168aac273842b7428291c999e6",
+      "CPSAT_RUNS_029.json": "2ee33391613eec11fdf05dc3e2d2d02fad542c79f12c61e0de8dd5632fb0087c",
+      "THOUGHTS_EDITORIAL_SUMMARY_029.json": "bbc099fbfd236bb09b2189f7895d9354d3c9d4af574661397eaa28961686aee3",
+      "PROFILES_MATRIX_SUMMARY_029.json": "d5044d72fe0132bf3f74c8d093c21a0c2f8e10e2e7b3c79258f5b729fac94570",
+      "SCALE_ANALYSIS_029.json": "9a51d4bcc22ae482df028ba22398084fc8f742d3af89185b642eb1928fdc05a6",
+      "VERIFY_INDEPENDENT_029.json": "7118e79fcd3be9d8e540278f6a728181cb0854bfbfecfed3342ff16b981c5198",
+      "ALTER_TESTS_029.json": "edcf19bc210837650031adfe6b5e0addabd318c912871e044f7af8ddcc3da0c1",
+      "P3C_CATALOG_ENGINE_TESTS_029.json": "34390c07c4e6a8fdcb3eb78785259af496a4b1a42cffda2ba462c367126ba755",
+      "p3c_rebuilt_d40_100distinct.json": "60f912aef5e6da202a041953197ba1b5e53edae4a60f6056ddf8d59864a3b0f8",
+      "p3c_original_pilot_200.json": "e9da21c17f8abb792e24677a0a739a8f81b21d2516c9e6991006d5562be5eb2a"
+    }
+  },
+  "content_stable": {
+    "VERIFY_INDEPENDENT_029.json": true,
+    "ALTER_TESTS_029.json": true,
+    "p3c_original_pilot_200.json": true,
+    "THOUGHTS_EDITORIAL_SUMMARY_029.json": true,
+    "CPSAT_RUNS_029.json": true,
+    "REPRO_GPT_D40_029.json": true,
+    "p3c_rebuilt_d40_100distinct.json": true,
+    "SCALE_ANALYSIS_029.json": true,
+    "PROFILES_MATRIX_SUMMARY_029.json": true,
+    "P3C_CATALOG_ENGINE_TESTS_029.json": true
+  },
+  "all_content_stable": true,
+  "codes_A_zero": true,
+  "codes_B_zero": true,
+  "NOTE": "Confronto SHA256 degli artefatti, non solo exit code."
+}

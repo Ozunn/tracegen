@@ -1,0 +1,24 @@
+{
+  "pdf": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Esperimenti\\r00_u01_k0_lo\\symbolic\\out\\MICRO_ORACOLO_S00_A6.pdf",
+  "pages_n": 13,
+  "text_extract_available": true,
+  "forms_expected_n": 12,
+  "forms_missing_in_extract": [
+    "ancora",
+    "cerchi",
+    "davvero",
+    "desideri",
+    "diverse",
+    "meriti",
+    "migliori",
+    "nuove",
+    "occasioni",
+    "possibilità",
+    "prospettive",
+    "sempre"
+  ],
+  "accent_forms": [
+    "possibilità"
+  ],
+  "note": "se text_extract_available=false, verifica Qt drawText Unicode resta comunque usata in make_pdf"
+}

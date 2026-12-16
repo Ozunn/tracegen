@@ -16,6 +16,8 @@
 | 04_Produzione/12_Checklist.md | Unica checklist operativa |
 | 04_Produzione/13_Protocollo_Cursor.md | Vincoli permanenti e Must review |
 | 02_Ricerca/14_Biblioteca_concettuale.md | Fonti, diritti, estrazione e realizzazione simbolica |
-| 03_Tecnica/15_GUI_portable.md | Workspace moderno, portable e gate UX |
+| 03_Tecnica/15_GUI_portable.md | Workspace moderno, portable e gate UX (storico 023) |
+| 03_Tecnica/16_PIPELINE_GUI.md | **Attivo** Mandato 035 REV.A Editorial Studio QML |
+| **05_Schede_Cascata_Libro/** | **Attivo (2026-12-11)** Schede LMP, setaccio, cascata; densità **~300**; metodo + STOP decisionale; [avanzamento fasi](05_Schede_Cascata_Libro/11_CHECKLIST_AVANZAMENTO.md) — [indice](05_Schede_Cascata_Libro/00_INDICE.md) |
 
 Le fasi sono una roadmap di ricerca, non un piano di implementazione già approvato. Le ricerche qui svolte precedono questa roadmap, ma ogni singola fase deve rivalidare le fonti, installare/provare le candidate, confrontare i risultati e ottenere GO sul piano esecutivo prima di scrivere codice di produzione.

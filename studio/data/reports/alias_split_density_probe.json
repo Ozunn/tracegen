@@ -1,0 +1,578 @@
+{
+  "ok": true,
+  "elapsed_s": 95.68,
+  "seeded": {
+    "drafted": 877,
+    "with_text": 877,
+    "phrases": 877
+  },
+  "split": {
+    "n_tokens": 8104,
+    "roles": {
+      "ADV": 560,
+      "UNKNOWN": 4993,
+      "NOUN": 1077,
+      "VERB": 1053,
+      "ADJ": 421
+    },
+    "lmp_ready_n": 6766,
+    "skipped_blacklist": 1598,
+    "skipped_identity": 0,
+    "mode": "experimental_drafts"
+  },
+  "ladder": {
+    "pool_sizes": {
+      "VERB": 491,
+      "ADV": 44,
+      "ADJ": 197,
+      "NOUN": 466
+    },
+    "tokens_n": 8104,
+    "max_feasible": {
+      "label": "micro_8x2",
+      "n_pages": 8,
+      "density": 2,
+      "ok": true,
+      "feas_ok": true,
+      "build_ok": true,
+      "reason": "",
+      "message": "",
+      "pools": {
+        "VERB": 491,
+        "ADV": 44,
+        "ADJ": 197,
+        "NOUN": 466
+      },
+      "typo_vs_density": null,
+      "density_soft_warn": false,
+      "bound_A_VERB": {
+        "ok": true,
+        "need": 4,
+        "N": 491
+      },
+      "bound_A_ADV": {
+        "ok": true,
+        "need": 4,
+        "N": 44
+      },
+      "bound_A_ADJ": {
+        "ok": true,
+        "need": 4,
+        "N": 197
+      },
+      "bound_A_NOUN": {
+        "ok": true,
+        "need": 4,
+        "N": 466
+      },
+      "bound_B_ADV": {
+        "ok": true,
+        "need": 4,
+        "N": 44
+      },
+      "bound_B_VERB": {
+        "ok": true,
+        "need": 4,
+        "N": 491
+      },
+      "bound_B_ADJ": {
+        "ok": true,
+        "need": 4,
+        "N": 197
+      },
+      "bound_B_NOUN": {
+        "ok": true,
+        "need": 4,
+        "N": 466
+      }
+    },
+    "first_blocked": {
+      "label": "small_16x4",
+      "n_pages": 16,
+      "density": 4,
+      "ok": false,
+      "feas_ok": false,
+      "build_ok": false,
+      "reason": "insufficient_distinct_forms",
+      "message": "Patrimonio insufficiente: N=3 d=4 P=2 C(N,d)=0. Servono almeno ~8 forme distinte lock-pass (r=1).",
+      "pools": {
+        "VERB": 491,
+        "ADV": 44,
+        "ADJ": 197,
+        "NOUN": 466
+      },
+      "typo_vs_density": null,
+      "density_soft_warn": false,
+      "bound_A_VERB": {
+        "ok": true,
+        "need": 16,
+        "N": 491
+      },
+      "bound_A_ADV": {
+        "ok": true,
+        "need": 16,
+        "N": 44
+      },
+      "bound_A_ADJ": {
+        "ok": true,
+        "need": 16,
+        "N": 197
+      },
+      "bound_A_NOUN": {
+        "ok": true,
+        "need": 16,
+        "N": 466
+      },
+      "bound_B_ADV": {
+        "ok": true,
+        "need": 16,
+        "N": 44
+      },
+      "bound_B_VERB": {
+        "ok": true,
+        "need": 16,
+        "N": 491
+      },
+      "bound_B_ADJ": {
+        "ok": true,
+        "need": 16,
+        "N": 197
+      },
+      "bound_B_NOUN": {
+        "ok": true,
+        "need": 16,
+        "N": 466
+      }
+    },
+    "product_target": {
+      "pages": 100,
+      "density": 300,
+      "demonstrated": false
+    },
+    "claims_100x300": false,
+    "steps": [
+      {
+        "label": "micro_8x2",
+        "n_pages": 8,
+        "density": 2,
+        "ok": true,
+        "feas_ok": true,
+        "build_ok": true,
+        "reason": "",
+        "message": "",
+        "pools": {
+          "VERB": 491,
+          "ADV": 44,
+          "ADJ": 197,
+          "NOUN": 466
+        },
+        "typo_vs_density": null,
+        "density_soft_warn": false,
+        "bound_A_VERB": {
+          "ok": true,
+          "need": 4,
+          "N": 491
+        },
+        "bound_A_ADV": {
+          "ok": true,
+          "need": 4,
+          "N": 44
+        },
+        "bound_A_ADJ": {
+          "ok": true,
+          "need": 4,
+          "N": 197
+        },
+        "bound_A_NOUN": {
+          "ok": true,
+          "need": 4,
+          "N": 466
+        },
+        "bound_B_ADV": {
+          "ok": true,
+          "need": 4,
+          "N": 44
+        },
+        "bound_B_VERB": {
+          "ok": true,
+          "need": 4,
+          "N": 491
+        },
+        "bound_B_ADJ": {
+          "ok": true,
+          "need": 4,
+          "N": 197
+        },
+        "bound_B_NOUN": {
+          "ok": true,
+          "need": 4,
+          "N": 466
+        }
+      },
+      {
+        "label": "small_16x4",
+        "n_pages": 16,
+        "density": 4,
+        "ok": false,
+        "feas_ok": false,
+        "build_ok": false,
+        "reason": "insufficient_distinct_forms",
+        "message": "Patrimonio insufficiente: N=3 d=4 P=2 C(N,d)=0. Servono almeno ~8 forme distinte lock-pass (r=1).",
+        "pools": {
+          "VERB": 491,
+          "ADV": 44,
+          "ADJ": 197,
+          "NOUN": 466
+        },
+        "typo_vs_density": null,
+        "density_soft_warn": false,
+        "bound_A_VERB": {
+          "ok": true,
+          "need": 16,
+          "N": 491
+        },
+        "bound_A_ADV": {
+          "ok": true,
+          "need": 16,
+          "N": 44
+        },
+        "bound_A_ADJ": {
+          "ok": true,
+          "need": 16,
+          "N": 197
+        },
+        "bound_A_NOUN": {
+          "ok": true,
+          "need": 16,
+          "N": 466
+        },
+        "bound_B_ADV": {
+          "ok": true,
+          "need": 16,
+          "N": 44
+        },
+        "bound_B_VERB": {
+          "ok": true,
+          "need": 16,
+          "N": 491
+        },
+        "bound_B_ADJ": {
+          "ok": true,
+          "need": 16,
+          "N": 197
+        },
+        "bound_B_NOUN": {
+          "ok": true,
+          "need": 16,
+          "N": 466
+        }
+      },
+      {
+        "label": "mid_32x8",
+        "n_pages": 32,
+        "density": 8,
+        "ok": false,
+        "feas_ok": false,
+        "build_ok": false,
+        "reason": "insufficient_distinct_forms",
+        "message": "Patrimonio insufficiente: N=11 d=8 P=4 C(N,d)=165. Servono almeno ~32 forme distinte lock-pass (r=1).",
+        "pools": {
+          "VERB": 491,
+          "ADV": 44,
+          "ADJ": 197,
+          "NOUN": 466
+        },
+        "typo_vs_density": null,
+        "density_soft_warn": false,
+        "bound_A_VERB": {
+          "ok": true,
+          "need": 64,
+          "N": 491
+        },
+        "bound_A_ADV": {
+          "ok": false,
+          "need": 64,
+          "N": 44
+        },
+        "bound_A_ADJ": {
+          "ok": true,
+          "need": 64,
+          "N": 197
+        },
+        "bound_A_NOUN": {
+          "ok": true,
+          "need": 64,
+          "N": 466
+        },
+        "bound_B_ADV": {
+          "ok": false,
+          "need": 64,
+          "N": 44
+        },
+        "bound_B_VERB": {
+          "ok": true,
+          "need": 64,
+          "N": 491
+        },
+        "bound_B_ADJ": {
+          "ok": true,
+          "need": 64,
+          "N": 197
+        },
+        "bound_B_NOUN": {
+          "ok": true,
+          "need": 64,
+          "N": 466
+        }
+      },
+      {
+        "label": "mid_64x16",
+        "n_pages": 64,
+        "density": 16,
+        "ok": false,
+        "feas_ok": false,
+        "build_ok": false,
+        "reason": "insufficient_distinct_forms",
+        "message": "Patrimonio insufficiente: N=11 d=16 P=8 C(N,d)=0. Servono almeno ~128 forme distinte lock-pass (r=1).",
+        "pools": {
+          "VERB": 491,
+          "ADV": 44,
+          "ADJ": 197,
+          "NOUN": 466
+        },
+        "typo_vs_density": null,
+        "density_soft_warn": false,
+        "bound_A_VERB": {
+          "ok": true,
+          "need": 256,
+          "N": 491
+        },
+        "bound_A_ADV": {
+          "ok": false,
+          "need": 256,
+          "N": 44
+        },
+        "bound_A_ADJ": {
+          "ok": false,
+          "need": 256,
+          "N": 197
+        },
+        "bound_A_NOUN": {
+          "ok": true,
+          "need": 256,
+          "N": 466
+        },
+        "bound_B_ADV": {
+          "ok": false,
+          "need": 256,
+          "N": 44
+        },
+        "bound_B_VERB": {
+          "ok": true,
+          "need": 256,
+          "N": 491
+        },
+        "bound_B_ADJ": {
+          "ok": false,
+          "need": 256,
+          "N": 197
+        },
+        "bound_B_NOUN": {
+          "ok": true,
+          "need": 256,
+          "N": 466
+        }
+      },
+      {
+        "label": "hist_96x60",
+        "n_pages": 96,
+        "density": 60,
+        "ok": false,
+        "feas_ok": false,
+        "build_ok": false,
+        "reason": "insufficient_distinct_forms",
+        "message": "Patrimonio insufficiente: N=11 d=60 P=12 C(N,d)=0. Servono almeno ~720 forme distinte lock-pass (r=1).",
+        "pools": {
+          "VERB": 491,
+          "ADV": 44,
+          "ADJ": 197,
+          "NOUN": 466
+        },
+        "typo_vs_density": null,
+        "density_soft_warn": false,
+        "bound_A_VERB": {
+          "ok": false,
+          "need": 1440,
+          "N": 491
+        },
+        "bound_A_ADV": {
+          "ok": false,
+          "need": 1440,
+          "N": 44
+        },
+        "bound_A_ADJ": {
+          "ok": false,
+          "need": 1440,
+          "N": 197
+        },
+        "bound_A_NOUN": {
+          "ok": false,
+          "need": 1440,
+          "N": 466
+        },
+        "bound_B_ADV": {
+          "ok": false,
+          "need": 1440,
+          "N": 44
+        },
+        "bound_B_VERB": {
+          "ok": false,
+          "need": 1440,
+          "N": 491
+        },
+        "bound_B_ADJ": {
+          "ok": false,
+          "need": 1440,
+          "N": 197
+        },
+        "bound_B_NOUN": {
+          "ok": false,
+          "need": 1440,
+          "N": 466
+        }
+      },
+      {
+        "label": "stretch_104x120",
+        "n_pages": 104,
+        "density": 120,
+        "ok": false,
+        "feas_ok": false,
+        "build_ok": false,
+        "reason": "insufficient_distinct_forms",
+        "message": "Patrimonio insufficiente: N=11 d=120 P=13 C(N,d)=0. Servono almeno ~1560 forme distinte lock-pass (r=1).",
+        "pools": {
+          "VERB": 491,
+          "ADV": 44,
+          "ADJ": 197,
+          "NOUN": 466
+        },
+        "typo_vs_density": null,
+        "density_soft_warn": false,
+        "bound_A_VERB": {
+          "ok": false,
+          "need": 3120,
+          "N": 491
+        },
+        "bound_A_ADV": {
+          "ok": false,
+          "need": 3120,
+          "N": 44
+        },
+        "bound_A_ADJ": {
+          "ok": false,
+          "need": 3120,
+          "N": 197
+        },
+        "bound_A_NOUN": {
+          "ok": false,
+          "need": 3120,
+          "N": 466
+        },
+        "bound_B_ADV": {
+          "ok": false,
+          "need": 3120,
+          "N": 44
+        },
+        "bound_B_VERB": {
+          "ok": false,
+          "need": 3120,
+          "N": 491
+        },
+        "bound_B_ADJ": {
+          "ok": false,
+          "need": 3120,
+          "N": 197
+        },
+        "bound_B_NOUN": {
+          "ok": false,
+          "need": 3120,
+          "N": 466
+        }
+      },
+      {
+        "label": "target_104x300",
+        "n_pages": 104,
+        "density": 300,
+        "ok": false,
+        "feas_ok": false,
+        "build_ok": false,
+        "reason": "insufficient_distinct_forms",
+        "message": "Patrimonio insufficiente: N=11 d=300 P=13 C(N,d)=0. Servono almeno ~3900 forme distinte lock-pass (r=1).",
+        "pools": {
+          "VERB": 491,
+          "ADV": 44,
+          "ADJ": 197,
+          "NOUN": 466
+        },
+        "typo_vs_density": null,
+        "density_soft_warn": true,
+        "bound_A_VERB": {
+          "ok": false,
+          "need": 7800,
+          "N": 491
+        },
+        "bound_A_ADV": {
+          "ok": false,
+          "need": 7800,
+          "N": 44
+        },
+        "bound_A_ADJ": {
+          "ok": false,
+          "need": 7800,
+          "N": 197
+        },
+        "bound_A_NOUN": {
+          "ok": false,
+          "need": 7800,
+          "N": 466
+        },
+        "bound_B_ADV": {
+          "ok": false,
+          "need": 7800,
+          "N": 44
+        },
+        "bound_B_VERB": {
+          "ok": false,
+          "need": 7800,
+          "N": 491
+        },
+        "bound_B_ADJ": {
+          "ok": false,
+          "need": 7800,
+          "N": 197
+        },
+        "bound_B_NOUN": {
+          "ok": false,
+          "need": 7800,
+          "N": 466
+        }
+      }
+    ]
+  },
+  "estimate_aux": {
+    "note": "usar ladder_probe come verita'; stima ruolo sotto solo informativa",
+    "per_role_P_if_d_equals_density": {
+      "VERB": 1,
+      "ADV": 0,
+      "ADJ": 0,
+      "NOUN": 1
+    },
+    "weakest_role": "ADV",
+    "weakest_P": 0
+  },
+  "verdict": {
+    "target": ">=100 pagine x ~300 forme/pagina",
+    "aliases_status": "BOZZA sperimentale (non APPROVATO_AUTORE)",
+    "demonstrated_100x300": false
+  }
+}

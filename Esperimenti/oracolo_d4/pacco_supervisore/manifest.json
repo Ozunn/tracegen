@@ -1,0 +1,19 @@
+{
+  "report_model.json": "b7252ae21013bdd5cd79acdddcbdb5d2fbf0ea9266df3ae8157941c1f34d2422",
+  "Oracolo_D4_100p_A5_DIAGNOSTICO.pdf": "f49b94e18780809f4adff91bfd83fcc039a836dca2d2686d503ddc542466b404",
+  "verify_print.py": "af2efd8573b78a437f8780791c00571eb2826503c12f2161ebb1b3584e725028",
+  "build_model.py": "177601b58fdb9c604bebd51fe0252fed61c1827c574dea989dd9c0c3809a764e",
+  "README.md": "7f7e6e691a32e5a99acc1cfde0e5420d909663d4cb442bd14679b3db22f2bf28",
+  "verification.json": "2f6eef2a9de425173c660109bd3eeac43600727b919d13b268f22f8ac2b99012",
+  "MANDATO_CURSOR.md": "5fb14c9f837c6ba9d0852218083505d43d18374401fee739232ef7d9f9279d90",
+  "build_banks.py": "461c8f1f07c08757019644d89f2d17cf7ec0ed0641b8fb52a1e54964960b4e48",
+  "dictionary.json": "ab9a8b16f74aa071bf7a9e6ade7e9608cfd30abfc23252bacdced7ba61bfd96b",
+  "page_manifest.json": "4729a4195dc8e773a68375bce9f8c992dc5d365abafed9cfc99c5422e9c456ed",
+  "sample100.json": "8e8b850888df2449c8f91c3d81c26c9433ee0ebd54af7bc8e860ba25283e7cd2",
+  "print_book.py": "b037a5395c6327d02faf9a194f09051ffbac1c9f1a4328d3a83c4ace42c20488",
+  "pilot_15000/combinazioni_15000.csv": "cfc8b44e82dd9e7d9054c033db7e751be1ebbffafd10187f4e8475e0dd903542",
+  "pilot_15000/model.py": "c93ccfbecc91c69909a11cb19b6246714d60cd8beac3b011b3e411d4abc6b6a5",
+  "pilot_15000/report.json": "1174038c849f177355f1ebeae6fe27a9c73aa63b25c9b50aa8a35ded8bdedc5e",
+  "pilot_15000/dictionary.json": "6d948f086fa3621edafb2c8ce9aea31766d95e699ba52235e0a98cbb6ed7d057",
+  "pilot_15000/banks.json": "9ca6c0e27593fdfae12b47bab83d913e984430494d20e29bcc10ae2f436cc48d"
+}

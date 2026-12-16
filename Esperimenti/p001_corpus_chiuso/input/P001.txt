@@ -1,0 +1,1000 @@
+Ascoltare richiede pazienza.
+Ascoltare richiede attenzione.
+Ascoltare richiede misura.
+Ascoltare richiede presenza.
+Ascoltare richiede coraggio.
+Attendere richiede pazienza.
+Attendere richiede attenzione.
+Attendere richiede misura.
+Attendere richiede presenza.
+Attendere richiede coraggio.
+Osservare richiede pazienza.
+Osservare richiede attenzione.
+Osservare richiede misura.
+Osservare richiede presenza.
+Osservare richiede coraggio.
+Tacere richiede pazienza.
+Tacere richiede attenzione.
+Tacere richiede misura.
+Tacere richiede presenza.
+Tacere richiede coraggio.
+Riflettere richiede pazienza.
+Riflettere richiede attenzione.
+Riflettere richiede misura.
+Riflettere richiede presenza.
+Riflettere richiede coraggio.
+Cambiare comporta incertezza.
+Cambiare comporta fatica.
+Cambiare comporta rischi.
+Cambiare comporta rinunce.
+Cambiare comporta sorprese.
+Ricominciare comporta incertezza.
+Ricominciare comporta fatica.
+Ricominciare comporta rischi.
+Ricominciare comporta rinunce.
+Ricominciare comporta sorprese.
+Crescere comporta incertezza.
+Crescere comporta fatica.
+Crescere comporta rischi.
+Crescere comporta rinunce.
+Crescere comporta sorprese.
+Maturare comporta incertezza.
+Maturare comporta fatica.
+Maturare comporta rischi.
+Maturare comporta rinunce.
+Maturare comporta sorprese.
+Esplorare comporta incertezza.
+Esplorare comporta fatica.
+Esplorare comporta rischi.
+Esplorare comporta rinunce.
+Esplorare comporta sorprese.
+Dubbi rivelano bisogni.
+Dubbi rivelano fragilità.
+Dubbi rivelano priorità.
+Dubbi rivelano confini.
+Dubbi rivelano possibilità.
+Limiti rivelano bisogni.
+Limiti rivelano fragilità.
+Limiti rivelano priorità.
+Limiti rivelano confini.
+Limiti rivelano possibilità.
+Errori rivelano bisogni.
+Errori rivelano fragilità.
+Errori rivelano priorità.
+Errori rivelano confini.
+Errori rivelano possibilità.
+Contrasti rivelano bisogni.
+Contrasti rivelano fragilità.
+Contrasti rivelano priorità.
+Contrasti rivelano confini.
+Contrasti rivelano possibilità.
+Ostacoli rivelano bisogni.
+Ostacoli rivelano fragilità.
+Ostacoli rivelano priorità.
+Ostacoli rivelano confini.
+Ostacoli rivelano possibilità.
+Ricordi ridisegnano legami.
+Ricordi ridisegnano confini.
+Ricordi ridisegnano prospettive.
+Ricordi ridisegnano abitudini.
+Ricordi ridisegnano priorità.
+Assenze ridisegnano legami.
+Assenze ridisegnano confini.
+Assenze ridisegnano prospettive.
+Assenze ridisegnano abitudini.
+Assenze ridisegnano priorità.
+Incontri ridisegnano legami.
+Incontri ridisegnano confini.
+Incontri ridisegnano prospettive.
+Incontri ridisegnano abitudini.
+Incontri ridisegnano priorità.
+Addii ridisegnano legami.
+Addii ridisegnano confini.
+Addii ridisegnano prospettive.
+Addii ridisegnano abitudini.
+Addii ridisegnano priorità.
+Ritorni ridisegnano legami.
+Ritorni ridisegnano confini.
+Ritorni ridisegnano prospettive.
+Ritorni ridisegnano abitudini.
+Ritorni ridisegnano priorità.
+Fiducia favorisce dialogo.
+Fiducia favorisce intesa.
+Fiducia favorisce vicinanza.
+Fiducia favorisce confronto.
+Fiducia favorisce reciprocità.
+Empatia favorisce dialogo.
+Empatia favorisce intesa.
+Empatia favorisce vicinanza.
+Empatia favorisce confronto.
+Empatia favorisce reciprocità.
+Rispetto favorisce dialogo.
+Rispetto favorisce intesa.
+Rispetto favorisce vicinanza.
+Rispetto favorisce confronto.
+Rispetto favorisce reciprocità.
+Cura favorisce dialogo.
+Cura favorisce intesa.
+Cura favorisce vicinanza.
+Cura favorisce confronto.
+Cura favorisce reciprocità.
+Ascolto favorisce dialogo.
+Ascolto favorisce intesa.
+Ascolto favorisce vicinanza.
+Ascolto favorisce confronto.
+Ascolto favorisce reciprocità.
+Solitudine offre tregua.
+Solitudine offre chiarezza.
+Solitudine offre spazio.
+Solitudine offre respiro.
+Solitudine offre distanza.
+Quiete offre tregua.
+Quiete offre chiarezza.
+Quiete offre spazio.
+Quiete offre respiro.
+Quiete offre distanza.
+Attesa offre tregua.
+Attesa offre chiarezza.
+Attesa offre spazio.
+Attesa offre respiro.
+Attesa offre distanza.
+Lentezza offre tregua.
+Lentezza offre chiarezza.
+Lentezza offre spazio.
+Lentezza offre respiro.
+Lentezza offre distanza.
+Silenzio offre tregua.
+Silenzio offre chiarezza.
+Silenzio offre spazio.
+Silenzio offre respiro.
+Silenzio offre distanza.
+Ogni scelta lascia tracce.
+Ogni scelta lascia segni.
+Ogni scelta lascia impronte.
+Ogni scelta lascia echi.
+Ogni scelta lascia conseguenze.
+Ogni incontro lascia tracce.
+Ogni incontro lascia segni.
+Ogni incontro lascia impronte.
+Ogni incontro lascia echi.
+Ogni incontro lascia conseguenze.
+Ogni errore lascia tracce.
+Ogni errore lascia segni.
+Ogni errore lascia impronte.
+Ogni errore lascia echi.
+Ogni errore lascia conseguenze.
+Ogni rinuncia lascia tracce.
+Ogni rinuncia lascia segni.
+Ogni rinuncia lascia impronte.
+Ogni rinuncia lascia echi.
+Ogni rinuncia lascia conseguenze.
+Ogni viaggio lascia tracce.
+Ogni viaggio lascia segni.
+Ogni viaggio lascia impronte.
+Ogni viaggio lascia echi.
+Ogni viaggio lascia conseguenze.
+Anche dubbi offrono occasioni.
+Anche dubbi offrono spunti.
+Anche dubbi offrono insegnamenti.
+Anche dubbi offrono prospettive.
+Anche dubbi offrono alternative.
+Anche limiti offrono occasioni.
+Anche limiti offrono spunti.
+Anche limiti offrono insegnamenti.
+Anche limiti offrono prospettive.
+Anche limiti offrono alternative.
+Anche contrasti offrono occasioni.
+Anche contrasti offrono spunti.
+Anche contrasti offrono insegnamenti.
+Anche contrasti offrono prospettive.
+Anche contrasti offrono alternative.
+Anche ritardi offrono occasioni.
+Anche ritardi offrono spunti.
+Anche ritardi offrono insegnamenti.
+Anche ritardi offrono prospettive.
+Anche ritardi offrono alternative.
+Anche errori offrono occasioni.
+Anche errori offrono spunti.
+Anche errori offrono insegnamenti.
+Anche errori offrono prospettive.
+Anche errori offrono alternative.
+La memoria modifica percezioni.
+La memoria modifica aspettative.
+La memoria modifica giudizi.
+La memoria modifica priorità.
+La memoria modifica abitudini.
+La nostalgia modifica percezioni.
+La nostalgia modifica aspettative.
+La nostalgia modifica giudizi.
+La nostalgia modifica priorità.
+La nostalgia modifica abitudini.
+La paura modifica percezioni.
+La paura modifica aspettative.
+La paura modifica giudizi.
+La paura modifica priorità.
+La paura modifica abitudini.
+La curiosità modifica percezioni.
+La curiosità modifica aspettative.
+La curiosità modifica giudizi.
+La curiosità modifica priorità.
+La curiosità modifica abitudini.
+La solitudine modifica percezioni.
+La solitudine modifica aspettative.
+La solitudine modifica giudizi.
+La solitudine modifica priorità.
+La solitudine modifica abitudini.
+Il tempo ridimensiona pretese.
+Il tempo ridimensiona timori.
+Il tempo ridimensiona aspettative.
+Il tempo ridimensiona urgenze.
+Il tempo ridimensiona certezze.
+Il silenzio ridimensiona pretese.
+Il silenzio ridimensiona timori.
+Il silenzio ridimensiona aspettative.
+Il silenzio ridimensiona urgenze.
+Il silenzio ridimensiona certezze.
+Il distacco ridimensiona pretese.
+Il distacco ridimensiona timori.
+Il distacco ridimensiona aspettative.
+Il distacco ridimensiona urgenze.
+Il distacco ridimensiona certezze.
+Il confronto ridimensiona pretese.
+Il confronto ridimensiona timori.
+Il confronto ridimensiona aspettative.
+Il confronto ridimensiona urgenze.
+Il confronto ridimensiona certezze.
+Il riposo ridimensiona pretese.
+Il riposo ridimensiona timori.
+Il riposo ridimensiona aspettative.
+Il riposo ridimensiona urgenze.
+Il riposo ridimensiona certezze.
+Talvolta rinunciare significa scegliere.
+Talvolta rinunciare significa proteggersi.
+Talvolta rinunciare significa ascoltare.
+Talvolta rinunciare significa comprendere.
+Talvolta rinunciare significa maturare.
+Talvolta aspettare significa scegliere.
+Talvolta aspettare significa proteggersi.
+Talvolta aspettare significa ascoltare.
+Talvolta aspettare significa comprendere.
+Talvolta aspettare significa maturare.
+Talvolta tacere significa scegliere.
+Talvolta tacere significa proteggersi.
+Talvolta tacere significa ascoltare.
+Talvolta tacere significa comprendere.
+Talvolta tacere significa maturare.
+Talvolta fermarsi significa scegliere.
+Talvolta fermarsi significa proteggersi.
+Talvolta fermarsi significa ascoltare.
+Talvolta fermarsi significa comprendere.
+Talvolta fermarsi significa maturare.
+Talvolta rallentare significa scegliere.
+Talvolta rallentare significa proteggersi.
+Talvolta rallentare significa ascoltare.
+Talvolta rallentare significa comprendere.
+Talvolta rallentare significa maturare.
+Certi incontri custodiscono affetto.
+Certi incontri custodiscono dolore.
+Certi incontri custodiscono speranza.
+Certi incontri custodiscono gratitudine.
+Certi incontri custodiscono tenerezza.
+Certi silenzi custodiscono affetto.
+Certi silenzi custodiscono dolore.
+Certi silenzi custodiscono speranza.
+Certi silenzi custodiscono gratitudine.
+Certi silenzi custodiscono tenerezza.
+Certi gesti custodiscono affetto.
+Certi gesti custodiscono dolore.
+Certi gesti custodiscono speranza.
+Certi gesti custodiscono gratitudine.
+Certi gesti custodiscono tenerezza.
+Certi sguardi custodiscono affetto.
+Certi sguardi custodiscono dolore.
+Certi sguardi custodiscono speranza.
+Certi sguardi custodiscono gratitudine.
+Certi sguardi custodiscono tenerezza.
+Certi ricordi custodiscono affetto.
+Certi ricordi custodiscono dolore.
+Certi ricordi custodiscono speranza.
+Certi ricordi custodiscono gratitudine.
+Certi ricordi custodiscono tenerezza.
+Le ferite cambiano prospettive.
+Le ferite cambiano priorità.
+Le ferite cambiano equilibri.
+Le ferite cambiano abitudini.
+Le ferite cambiano aspettative.
+Le perdite cambiano prospettive.
+Le perdite cambiano priorità.
+Le perdite cambiano equilibri.
+Le perdite cambiano abitudini.
+Le perdite cambiano aspettative.
+Le distanze cambiano prospettive.
+Le distanze cambiano priorità.
+Le distanze cambiano equilibri.
+Le distanze cambiano abitudini.
+Le distanze cambiano aspettative.
+Le assenze cambiano prospettive.
+Le assenze cambiano priorità.
+Le assenze cambiano equilibri.
+Le assenze cambiano abitudini.
+Le assenze cambiano aspettative.
+Le delusioni cambiano prospettive.
+Le delusioni cambiano priorità.
+Le delusioni cambiano equilibri.
+Le delusioni cambiano abitudini.
+Le delusioni cambiano aspettative.
+Una domanda apre varchi.
+Una domanda apre prospettive.
+Una domanda apre orizzonti.
+Una domanda apre possibilità.
+Una domanda apre spiragli.
+Una pausa apre varchi.
+Una pausa apre prospettive.
+Una pausa apre orizzonti.
+Una pausa apre possibilità.
+Una pausa apre spiragli.
+Una lettura apre varchi.
+Una lettura apre prospettive.
+Una lettura apre orizzonti.
+Una lettura apre possibilità.
+Una lettura apre spiragli.
+Una conversazione apre varchi.
+Una conversazione apre prospettive.
+Una conversazione apre orizzonti.
+Una conversazione apre possibilità.
+Una conversazione apre spiragli.
+Una passeggiata apre varchi.
+Una passeggiata apre prospettive.
+Una passeggiata apre orizzonti.
+Una passeggiata apre possibilità.
+Una passeggiata apre spiragli.
+I confini chiariscono bisogni.
+I confini chiariscono intenzioni.
+I confini chiariscono priorità.
+I confini chiariscono differenze.
+I confini chiariscono responsabilità.
+I limiti chiariscono bisogni.
+I limiti chiariscono intenzioni.
+I limiti chiariscono priorità.
+I limiti chiariscono differenze.
+I limiti chiariscono responsabilità.
+I contrasti chiariscono bisogni.
+I contrasti chiariscono intenzioni.
+I contrasti chiariscono priorità.
+I contrasti chiariscono differenze.
+I contrasti chiariscono responsabilità.
+I dissensi chiariscono bisogni.
+I dissensi chiariscono intenzioni.
+I dissensi chiariscono priorità.
+I dissensi chiariscono differenze.
+I dissensi chiariscono responsabilità.
+I errori chiariscono bisogni.
+I errori chiariscono intenzioni.
+I errori chiariscono priorità.
+I errori chiariscono differenze.
+I errori chiariscono responsabilità.
+Alcune risposte richiedono verifica.
+Alcune risposte richiedono revisione.
+Alcune risposte richiedono ripensamento.
+Alcune risposte richiedono prudenza.
+Alcune risposte richiedono tempo.
+Alcune scelte richiedono verifica.
+Alcune scelte richiedono revisione.
+Alcune scelte richiedono ripensamento.
+Alcune scelte richiedono prudenza.
+Alcune scelte richiedono tempo.
+Alcune decisioni richiedono verifica.
+Alcune decisioni richiedono revisione.
+Alcune decisioni richiedono ripensamento.
+Alcune decisioni richiedono prudenza.
+Alcune decisioni richiedono tempo.
+Alcune abitudini richiedono verifica.
+Alcune abitudini richiedono revisione.
+Alcune abitudini richiedono ripensamento.
+Alcune abitudini richiedono prudenza.
+Alcune abitudini richiedono tempo.
+Alcune convinzioni richiedono verifica.
+Alcune convinzioni richiedono revisione.
+Alcune convinzioni richiedono ripensamento.
+Alcune convinzioni richiedono prudenza.
+Alcune convinzioni richiedono tempo.
+Anche incertezze meritano ascolto.
+Anche incertezze meritano rispetto.
+Anche incertezze meritano comprensione.
+Anche incertezze meritano attenzione.
+Anche incertezze meritano accoglienza.
+Anche fragilità meritano ascolto.
+Anche fragilità meritano rispetto.
+Anche fragilità meritano comprensione.
+Anche fragilità meritano attenzione.
+Anche fragilità meritano accoglienza.
+Anche esitazioni meritano ascolto.
+Anche esitazioni meritano rispetto.
+Anche esitazioni meritano comprensione.
+Anche esitazioni meritano attenzione.
+Anche esitazioni meritano accoglienza.
+Anche paure meritano ascolto.
+Anche paure meritano rispetto.
+Anche paure meritano comprensione.
+Anche paure meritano attenzione.
+Anche paure meritano accoglienza.
+Anche contraddizioni meritano ascolto.
+Anche contraddizioni meritano rispetto.
+Anche contraddizioni meritano comprensione.
+Anche contraddizioni meritano attenzione.
+Anche contraddizioni meritano accoglienza.
+La calma restituisce respiro.
+La calma restituisce prospettiva.
+La calma restituisce spazio.
+La calma restituisce misura.
+La calma restituisce lucidità.
+La quiete restituisce respiro.
+La quiete restituisce prospettiva.
+La quiete restituisce spazio.
+La quiete restituisce misura.
+La quiete restituisce lucidità.
+La lentezza restituisce respiro.
+La lentezza restituisce prospettiva.
+La lentezza restituisce spazio.
+La lentezza restituisce misura.
+La lentezza restituisce lucidità.
+La solitudine restituisce respiro.
+La solitudine restituisce prospettiva.
+La solitudine restituisce spazio.
+La solitudine restituisce misura.
+La solitudine restituisce lucidità.
+La contemplazione restituisce respiro.
+La contemplazione restituisce prospettiva.
+La contemplazione restituisce spazio.
+La contemplazione restituisce misura.
+La contemplazione restituisce lucidità.
+Ogni libertà comporta responsabilità.
+Ogni libertà comporta incertezza.
+Ogni libertà comporta conseguenze.
+Ogni libertà comporta possibilità.
+Ogni libertà comporta limiti.
+Ogni scelta comporta responsabilità.
+Ogni scelta comporta incertezza.
+Ogni scelta comporta conseguenze.
+Ogni scelta comporta possibilità.
+Ogni scelta comporta limiti.
+Ogni promessa comporta responsabilità.
+Ogni promessa comporta incertezza.
+Ogni promessa comporta conseguenze.
+Ogni promessa comporta possibilità.
+Ogni promessa comporta limiti.
+Ogni partenza comporta responsabilità.
+Ogni partenza comporta incertezza.
+Ogni partenza comporta conseguenze.
+Ogni partenza comporta possibilità.
+Ogni partenza comporta limiti.
+Ogni decisione comporta responsabilità.
+Ogni decisione comporta incertezza.
+Ogni decisione comporta conseguenze.
+Ogni decisione comporta possibilità.
+Ogni decisione comporta limiti.
+Il dialogo richiede libertà.
+Il dialogo richiede tempo.
+Il dialogo richiede ascolto.
+Il dialogo richiede misura.
+Il dialogo richiede consapevolezza.
+Il rispetto richiede libertà.
+Il rispetto richiede tempo.
+Il rispetto richiede ascolto.
+Il rispetto richiede misura.
+Il rispetto richiede consapevolezza.
+Il perdono richiede libertà.
+Il perdono richiede tempo.
+Il perdono richiede ascolto.
+Il perdono richiede misura.
+Il perdono richiede consapevolezza.
+Il dissenso richiede libertà.
+Il dissenso richiede tempo.
+Il dissenso richiede ascolto.
+Il dissenso richiede misura.
+Il dissenso richiede consapevolezza.
+Il confronto richiede libertà.
+Il confronto richiede tempo.
+Il confronto richiede ascolto.
+Il confronto richiede misura.
+Il confronto richiede consapevolezza.
+Gli errori insegnano prudenza.
+Gli errori insegnano umiltà.
+Gli errori insegnano pazienza.
+Gli errori insegnano flessibilità.
+Gli errori insegnano discernimento.
+Gli imprevisti insegnano prudenza.
+Gli imprevisti insegnano umiltà.
+Gli imprevisti insegnano pazienza.
+Gli imprevisti insegnano flessibilità.
+Gli imprevisti insegnano discernimento.
+Gli ostacoli insegnano prudenza.
+Gli ostacoli insegnano umiltà.
+Gli ostacoli insegnano pazienza.
+Gli ostacoli insegnano flessibilità.
+Gli ostacoli insegnano discernimento.
+Gli incontri insegnano prudenza.
+Gli incontri insegnano umiltà.
+Gli incontri insegnano pazienza.
+Gli incontri insegnano flessibilità.
+Gli incontri insegnano discernimento.
+Gli insuccessi insegnano prudenza.
+Gli insuccessi insegnano umiltà.
+Gli insuccessi insegnano pazienza.
+Gli insuccessi insegnano flessibilità.
+Gli insuccessi insegnano discernimento.
+Ogni stagione conosce mutamenti.
+Ogni stagione conosce limiti.
+Ogni stagione conosce passaggi.
+Ogni stagione conosce confini.
+Ogni stagione conosce trasformazioni.
+Ogni radice conosce mutamenti.
+Ogni radice conosce limiti.
+Ogni radice conosce passaggi.
+Ogni radice conosce confini.
+Ogni radice conosce trasformazioni.
+Ogni riva conosce mutamenti.
+Ogni riva conosce limiti.
+Ogni riva conosce passaggi.
+Ogni riva conosce confini.
+Ogni riva conosce trasformazioni.
+Ogni onda conosce mutamenti.
+Ogni onda conosce limiti.
+Ogni onda conosce passaggi.
+Ogni onda conosce confini.
+Ogni onda conosce trasformazioni.
+Ogni ombra conosce mutamenti.
+Ogni ombra conosce limiti.
+Ogni ombra conosce passaggi.
+Ogni ombra conosce confini.
+Ogni ombra conosce trasformazioni.
+Certi desideri nascondono bisogni.
+Certi desideri nascondono domande.
+Certi desideri nascondono aspettative.
+Certi desideri nascondono contraddizioni.
+Certi desideri nascondono fragilità.
+Certi progetti nascondono bisogni.
+Certi progetti nascondono domande.
+Certi progetti nascondono aspettative.
+Certi progetti nascondono contraddizioni.
+Certi progetti nascondono fragilità.
+Certi sogni nascondono bisogni.
+Certi sogni nascondono domande.
+Certi sogni nascondono aspettative.
+Certi sogni nascondono contraddizioni.
+Certi sogni nascondono fragilità.
+Certi timori nascondono bisogni.
+Certi timori nascondono domande.
+Certi timori nascondono aspettative.
+Certi timori nascondono contraddizioni.
+Certi timori nascondono fragilità.
+Certi rimpianti nascondono bisogni.
+Certi rimpianti nascondono domande.
+Certi rimpianti nascondono aspettative.
+Certi rimpianti nascondono contraddizioni.
+Certi rimpianti nascondono fragilità.
+Le scelte raccontano valori.
+Le scelte raccontano timori.
+Le scelte raccontano desideri.
+Le scelte raccontano bisogni.
+Le scelte raccontano aspirazioni.
+Le abitudini raccontano valori.
+Le abitudini raccontano timori.
+Le abitudini raccontano desideri.
+Le abitudini raccontano bisogni.
+Le abitudini raccontano aspirazioni.
+Le esitazioni raccontano valori.
+Le esitazioni raccontano timori.
+Le esitazioni raccontano desideri.
+Le esitazioni raccontano bisogni.
+Le esitazioni raccontano aspirazioni.
+Le rinunce raccontano valori.
+Le rinunce raccontano timori.
+Le rinunce raccontano desideri.
+Le rinunce raccontano bisogni.
+Le rinunce raccontano aspirazioni.
+Le preferenze raccontano valori.
+Le preferenze raccontano timori.
+Le preferenze raccontano desideri.
+Le preferenze raccontano bisogni.
+Le preferenze raccontano aspirazioni.
+Nessuna promessa garantisce armonia.
+Nessuna promessa garantisce serenità.
+Nessuna promessa garantisce reciprocità.
+Nessuna promessa garantisce stabilità.
+Nessuna promessa garantisce comprensione.
+Nessuna certezza garantisce armonia.
+Nessuna certezza garantisce serenità.
+Nessuna certezza garantisce reciprocità.
+Nessuna certezza garantisce stabilità.
+Nessuna certezza garantisce comprensione.
+Nessuna convinzione garantisce armonia.
+Nessuna convinzione garantisce serenità.
+Nessuna convinzione garantisce reciprocità.
+Nessuna convinzione garantisce stabilità.
+Nessuna convinzione garantisce comprensione.
+Nessuna previsione garantisce armonia.
+Nessuna previsione garantisce serenità.
+Nessuna previsione garantisce reciprocità.
+Nessuna previsione garantisce stabilità.
+Nessuna previsione garantisce comprensione.
+Nessuna intenzione garantisce armonia.
+Nessuna intenzione garantisce serenità.
+Nessuna intenzione garantisce reciprocità.
+Nessuna intenzione garantisce stabilità.
+Nessuna intenzione garantisce comprensione.
+Il mondo conserva segreti.
+Il mondo conserva sorprese.
+Il mondo conserva enigmi.
+Il mondo conserva tracce.
+Il mondo conserva misteri.
+Il passato conserva segreti.
+Il passato conserva sorprese.
+Il passato conserva enigmi.
+Il passato conserva tracce.
+Il passato conserva misteri.
+Il silenzio conserva segreti.
+Il silenzio conserva sorprese.
+Il silenzio conserva enigmi.
+Il silenzio conserva tracce.
+Il silenzio conserva misteri.
+Il mare conserva segreti.
+Il mare conserva sorprese.
+Il mare conserva enigmi.
+Il mare conserva tracce.
+Il mare conserva misteri.
+Il bosco conserva segreti.
+Il bosco conserva sorprese.
+Il bosco conserva enigmi.
+Il bosco conserva tracce.
+Il bosco conserva misteri.
+La fretta può offuscare giudizi.
+La fretta può offuscare percezioni.
+La fretta può offuscare ricordi.
+La fretta può offuscare priorità.
+La fretta può offuscare intenzioni.
+La paura può offuscare giudizi.
+La paura può offuscare percezioni.
+La paura può offuscare ricordi.
+La paura può offuscare priorità.
+La paura può offuscare intenzioni.
+La rabbia può offuscare giudizi.
+La rabbia può offuscare percezioni.
+La rabbia può offuscare ricordi.
+La rabbia può offuscare priorità.
+La rabbia può offuscare intenzioni.
+La nostalgia può offuscare giudizi.
+La nostalgia può offuscare percezioni.
+La nostalgia può offuscare ricordi.
+La nostalgia può offuscare priorità.
+La nostalgia può offuscare intenzioni.
+La stanchezza può offuscare giudizi.
+La stanchezza può offuscare percezioni.
+La stanchezza può offuscare ricordi.
+La stanchezza può offuscare priorità.
+La stanchezza può offuscare intenzioni.
+Il dolore non decide tutto.
+Il dolore non spiega tutto.
+Il dolore non definisce tutto.
+Il dolore non determina tutto.
+Il dolore non racconta tutto.
+Il rimpianto non decide tutto.
+Il rimpianto non spiega tutto.
+Il rimpianto non definisce tutto.
+Il rimpianto non determina tutto.
+Il rimpianto non racconta tutto.
+Il dubbio non decide tutto.
+Il dubbio non spiega tutto.
+Il dubbio non definisce tutto.
+Il dubbio non determina tutto.
+Il dubbio non racconta tutto.
+Il timore non decide tutto.
+Il timore non spiega tutto.
+Il timore non definisce tutto.
+Il timore non determina tutto.
+Il timore non racconta tutto.
+Il fallimento non decide tutto.
+Il fallimento non spiega tutto.
+Il fallimento non definisce tutto.
+Il fallimento non determina tutto.
+Il fallimento non racconta tutto.
+Anche incertezze possono diventare occasioni.
+Anche incertezze possono diventare svolte.
+Anche incertezze possono diventare aperture.
+Anche incertezze possono diventare inizi.
+Anche incertezze possono diventare passaggi.
+Anche rinunce possono diventare occasioni.
+Anche rinunce possono diventare svolte.
+Anche rinunce possono diventare aperture.
+Anche rinunce possono diventare inizi.
+Anche rinunce possono diventare passaggi.
+Anche difficoltà possono diventare occasioni.
+Anche difficoltà possono diventare svolte.
+Anche difficoltà possono diventare aperture.
+Anche difficoltà possono diventare inizi.
+Anche difficoltà possono diventare passaggi.
+Anche soste possono diventare occasioni.
+Anche soste possono diventare svolte.
+Anche soste possono diventare aperture.
+Anche soste possono diventare inizi.
+Anche soste possono diventare passaggi.
+Anche interruzioni possono diventare occasioni.
+Anche interruzioni possono diventare svolte.
+Anche interruzioni possono diventare aperture.
+Anche interruzioni possono diventare inizi.
+Anche interruzioni possono diventare passaggi.
+La vicinanza non annulla differenze.
+La vicinanza non annulla confini.
+La vicinanza non annulla distanze.
+La vicinanza non annulla contrasti.
+La vicinanza non annulla incertezze.
+La fiducia non annulla differenze.
+La fiducia non annulla confini.
+La fiducia non annulla distanze.
+La fiducia non annulla contrasti.
+La fiducia non annulla incertezze.
+La tenerezza non annulla differenze.
+La tenerezza non annulla confini.
+La tenerezza non annulla distanze.
+La tenerezza non annulla contrasti.
+La tenerezza non annulla incertezze.
+La comprensione non annulla differenze.
+La comprensione non annulla confini.
+La comprensione non annulla distanze.
+La comprensione non annulla contrasti.
+La comprensione non annulla incertezze.
+La convivenza non annulla differenze.
+La convivenza non annulla confini.
+La convivenza non annulla distanze.
+La convivenza non annulla contrasti.
+La convivenza non annulla incertezze.
+Il riposo può restituire lucidità.
+Il riposo può restituire fiducia.
+Il riposo può restituire prospettiva.
+Il riposo può restituire energia.
+Il riposo può restituire equilibrio.
+Il silenzio può restituire lucidità.
+Il silenzio può restituire fiducia.
+Il silenzio può restituire prospettiva.
+Il silenzio può restituire energia.
+Il silenzio può restituire equilibrio.
+Il distacco può restituire lucidità.
+Il distacco può restituire fiducia.
+Il distacco può restituire prospettiva.
+Il distacco può restituire energia.
+Il distacco può restituire equilibrio.
+Il viaggio può restituire lucidità.
+Il viaggio può restituire fiducia.
+Il viaggio può restituire prospettiva.
+Il viaggio può restituire energia.
+Il viaggio può restituire equilibrio.
+Il confronto può restituire lucidità.
+Il confronto può restituire fiducia.
+Il confronto può restituire prospettiva.
+Il confronto può restituire energia.
+Il confronto può restituire equilibrio.
+Molte certezze cambiano col tempo.
+Molte certezze cambiano col confronto.
+Molte certezze cambiano col dialogo.
+Molte certezze cambiano col viaggio.
+Molte certezze cambiano col distacco.
+Molte convinzioni cambiano col tempo.
+Molte convinzioni cambiano col confronto.
+Molte convinzioni cambiano col dialogo.
+Molte convinzioni cambiano col viaggio.
+Molte convinzioni cambiano col distacco.
+Molte aspettative cambiano col tempo.
+Molte aspettative cambiano col confronto.
+Molte aspettative cambiano col dialogo.
+Molte aspettative cambiano col viaggio.
+Molte aspettative cambiano col distacco.
+Molte preferenze cambiano col tempo.
+Molte preferenze cambiano col confronto.
+Molte preferenze cambiano col dialogo.
+Molte preferenze cambiano col viaggio.
+Molte preferenze cambiano col distacco.
+Molte interpretazioni cambiano col tempo.
+Molte interpretazioni cambiano col confronto.
+Molte interpretazioni cambiano col dialogo.
+Molte interpretazioni cambiano col viaggio.
+Molte interpretazioni cambiano col distacco.
+Riconosci i limiti.
+Riconosci i dubbi.
+Riconosci i bisogni.
+Riconosci i sentimenti.
+Riconosci i timori.
+Rispetta i limiti.
+Rispetta i dubbi.
+Rispetta i bisogni.
+Rispetta i sentimenti.
+Rispetta i timori.
+Accogli i limiti.
+Accogli i dubbi.
+Accogli i bisogni.
+Accogli i sentimenti.
+Accogli i timori.
+Esplora i limiti.
+Esplora i dubbi.
+Esplora i bisogni.
+Esplora i sentimenti.
+Esplora i timori.
+Considera i limiti.
+Considera i dubbi.
+Considera i bisogni.
+Considera i sentimenti.
+Considera i timori.
+Coltiva la curiosità.
+Coltiva la fiducia.
+Coltiva la gentilezza.
+Coltiva la calma.
+Coltiva la creatività.
+Nutri la curiosità.
+Nutri la fiducia.
+Nutri la gentilezza.
+Nutri la calma.
+Nutri la creatività.
+Proteggi la curiosità.
+Proteggi la fiducia.
+Proteggi la gentilezza.
+Proteggi la calma.
+Proteggi la creatività.
+Custodisci la curiosità.
+Custodisci la fiducia.
+Custodisci la gentilezza.
+Custodisci la calma.
+Custodisci la creatività.
+Riscopri la curiosità.
+Riscopri la fiducia.
+Riscopri la gentilezza.
+Riscopri la calma.
+Riscopri la creatività.
+Esplora con curiosità dubbi.
+Esplora con curiosità confini.
+Esplora con curiosità bisogni.
+Esplora con curiosità sentimenti.
+Esplora con curiosità possibilità.
+Esplora con calma dubbi.
+Esplora con calma confini.
+Esplora con calma bisogni.
+Esplora con calma sentimenti.
+Esplora con calma possibilità.
+Esplora con attenzione dubbi.
+Esplora con attenzione confini.
+Esplora con attenzione bisogni.
+Esplora con attenzione sentimenti.
+Esplora con attenzione possibilità.
+Esplora con rispetto dubbi.
+Esplora con rispetto confini.
+Esplora con rispetto bisogni.
+Esplora con rispetto sentimenti.
+Esplora con rispetto possibilità.
+Esplora con pazienza dubbi.
+Esplora con pazienza confini.
+Esplora con pazienza bisogni.
+Esplora con pazienza sentimenti.
+Esplora con pazienza possibilità.
+Esamina le tue convinzioni.
+Esamina le tue aspettative.
+Esamina le tue priorità.
+Esamina le tue abitudini.
+Esamina le tue reazioni.
+Riconsidera le tue convinzioni.
+Riconsidera le tue aspettative.
+Riconsidera le tue priorità.
+Riconsidera le tue abitudini.
+Riconsidera le tue reazioni.
+Interroga le tue convinzioni.
+Interroga le tue aspettative.
+Interroga le tue priorità.
+Interroga le tue abitudini.
+Interroga le tue reazioni.
+Osserva le tue convinzioni.
+Osserva le tue aspettative.
+Osserva le tue priorità.
+Osserva le tue abitudini.
+Osserva le tue reazioni.
+Rivedi le tue convinzioni.
+Rivedi le tue aspettative.
+Rivedi le tue priorità.
+Rivedi le tue abitudini.
+Rivedi le tue reazioni.
+Rifletti sui tuoi desideri.
+Rifletti sui tuoi bisogni.
+Rifletti sui tuoi valori.
+Rifletti sui tuoi progetti.
+Rifletti sui tuoi dubbi.
+Soffermati sui tuoi desideri.
+Soffermati sui tuoi bisogni.
+Soffermati sui tuoi valori.
+Soffermati sui tuoi progetti.
+Soffermati sui tuoi dubbi.
+Interrogati sui tuoi desideri.
+Interrogati sui tuoi bisogni.
+Interrogati sui tuoi valori.
+Interrogati sui tuoi progetti.
+Interrogati sui tuoi dubbi.
+Concentrati sui tuoi desideri.
+Concentrati sui tuoi bisogni.
+Concentrati sui tuoi valori.
+Concentrati sui tuoi progetti.
+Concentrati sui tuoi dubbi.
+Torna sui tuoi desideri.
+Torna sui tuoi bisogni.
+Torna sui tuoi valori.
+Torna sui tuoi progetti.
+Torna sui tuoi dubbi.
+Scegli con cura parole.
+Scegli con cura gesti.
+Scegli con cura impegni.
+Scegli con cura priorità.
+Scegli con cura percorsi.
+Scegli con calma parole.
+Scegli con calma gesti.
+Scegli con calma impegni.
+Scegli con calma priorità.
+Scegli con calma percorsi.
+Scegli con attenzione parole.
+Scegli con attenzione gesti.
+Scegli con attenzione impegni.
+Scegli con attenzione priorità.
+Scegli con attenzione percorsi.
+Scegli con libertà parole.
+Scegli con libertà gesti.
+Scegli con libertà impegni.
+Scegli con libertà priorità.
+Scegli con libertà percorsi.
+Scegli con consapevolezza parole.
+Scegli con consapevolezza gesti.
+Scegli con consapevolezza impegni.
+Scegli con consapevolezza priorità.
+Scegli con consapevolezza percorsi.
+Prova a riconoscere i bisogni.
+Prova a riconoscere i dubbi.
+Prova a riconoscere i limiti.
+Prova a riconoscere i timori.
+Prova a riconoscere i desideri.
+Prova a ascoltare i bisogni.
+Prova a ascoltare i dubbi.
+Prova a ascoltare i limiti.
+Prova a ascoltare i timori.
+Prova a ascoltare i desideri.
+Prova a accogliere i bisogni.
+Prova a accogliere i dubbi.
+Prova a accogliere i limiti.
+Prova a accogliere i timori.
+Prova a accogliere i desideri.
+Prova a comprendere i bisogni.
+Prova a comprendere i dubbi.
+Prova a comprendere i limiti.
+Prova a comprendere i timori.
+Prova a comprendere i desideri.
+Prova a esplorare i bisogni.
+Prova a esplorare i dubbi.
+Prova a esplorare i limiti.
+Prova a esplorare i timori.
+Prova a esplorare i desideri.
+Concediti una pausa per riflettere.
+Concediti una pausa per riposare.
+Concediti una pausa per ascoltarti.
+Concediti una pausa per respirare.
+Concediti una pausa per rallentare.
+Concediti una sosta per riflettere.
+Concediti una sosta per riposare.
+Concediti una sosta per ascoltarti.
+Concediti una sosta per respirare.
+Concediti una sosta per rallentare.
+Concediti una tregua per riflettere.
+Concediti una tregua per riposare.
+Concediti una tregua per ascoltarti.
+Concediti una tregua per respirare.
+Concediti una tregua per rallentare.
+Concediti una parentesi per riflettere.
+Concediti una parentesi per riposare.
+Concediti una parentesi per ascoltarti.
+Concediti una parentesi per respirare.
+Concediti una parentesi per rallentare.
+Concediti una mattina per riflettere.
+Concediti una mattina per riposare.
+Concediti una mattina per ascoltarti.
+Concediti una mattina per respirare.
+Concediti una mattina per rallentare.

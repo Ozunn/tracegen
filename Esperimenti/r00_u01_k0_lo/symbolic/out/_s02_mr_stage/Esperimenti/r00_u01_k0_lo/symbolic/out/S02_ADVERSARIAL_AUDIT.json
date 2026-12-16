@@ -1,0 +1,52 @@
+{
+  "mandate": "034_S02",
+  "reviewer": "implementer_second_pass_after_external_subagent_failed_usage_limit",
+  "external_subagent": "FAILED_USAGE_LIMIT",
+  "blockers_found_and_fixed": [
+    {
+      "id": "search_s00_bound",
+      "severity": "MAJOR",
+      "finding": "GUI/search usava ROLE_SPECS/FS.LOCK S00 anche con famiglia S02 selezionata",
+      "fix": "s01_actions.search_candidates(family_id=...) passa role_spec/lock famiglia",
+      "evidence": "probe search_s02_square → ADV candidates (certo, chiaro, ...)"
+    },
+    {
+      "id": "verify_trace_over_399",
+      "severity": "MAJOR",
+      "finding": "verify_trace 447 righe",
+      "fix": "split verify_morpho + import; 323 righe",
+      "evidence": "line count"
+    },
+    {
+      "id": "cancel_write_on_search",
+      "severity": "MAJOR",
+      "finding": "search scriveva JSON anche se cancellato",
+      "fix": "s01_actions skip write se cancelled; JobWorker emette CANCELLED",
+      "evidence": "tests_gui_cancel"
+    }
+  ],
+  "pass_confirmed": [
+    "cancel KeyError square assente → CANCELLED",
+    "fixture balli presente; compatible=False con UNKNOWN valence",
+    "schema ignoto / lock incompleto → UNKNOWN/BLOCKED",
+    "contaminazione famiglie rilevata",
+    "page_id non collidono; simboli non intercambiabili",
+    "S02 valence su rhombus/scoprirai",
+    "S02 product 81/81 PASS_MACHINE laboratorio",
+    "mixed book 24 pages ok, no dead ends",
+    "CURRENT hash invariato 902C7218…9A1F",
+    "paradigm_breadth documentato NON frequenza corpus",
+    "22/22 tests gate0+gui+adversarial"
+  ],
+  "residuals_not_blockers": [
+    "wordfreq/PAROLE non acquisiti (STUDIED)",
+    "qualita editoriale UNKNOWN",
+    "FUTURE_OD euristica riusa lista OD S01",
+    "ranking assistito ≠ certificazione umana",
+    "terza famiglia grammaticale non implementata (minimo 2 soddisfatto)",
+    "GUI preview testuale con simboli/miniatura stringa, non renderer Book Studio pixel-perfect"
+  ],
+  "CERTIFIED_BOOK": false,
+  "LOCK": false,
+  "S03": false
+}

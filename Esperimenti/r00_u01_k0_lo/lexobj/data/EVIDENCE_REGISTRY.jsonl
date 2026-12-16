@@ -1,0 +1,12 @@
+{"evidence_id": "ev:k0:flex", "kind": "domain"}
+{"evidence_id": "ev:k0:cura_poly", "kind": "polysemy"}
+{"evidence_id": "ev:k0:s08", "kind": "source", "source_id": "U01-S08"}
+{"evidence_id": "ev:u01:V_CAMBIA", "kind": "vocab"}
+{"evidence_id": "ev:u01:V_NASCE", "kind": "vocab"}
+{"evidence_id": "ev:u01:V_DURA", "kind": "vocab"}
+{"evidence_id": "ev:u01:V_ASCOLTA", "kind": "vocab"}
+{"evidence_id": "ev:u01:V_CURA", "kind": "vocab"}
+{"evidence_id": "ev:k022:imp", "source": "Treccani Imperativo", "status": "DOCUMENTED"}
+{"evidence_id": "ev:k022:adv", "source": "Treccani Avverbi", "status": "DOCUMENTED"}
+{"evidence_id": "ev:k024:imp", "source": "Treccani Imperativo + probe 019", "status": "DOCUMENTED"}
+{"evidence_id": "ev:k024:adv", "source": "Treccani Avverbi + probe 019", "status": "DOCUMENTED"}

@@ -1,0 +1,574 @@
+{
+  "review_sha256": "4fe702d52d4fa175e9ed294c30aa299f1ca43d656837b27c15a84ad910c25d7f",
+  "source_sha256": "c8478d9dcc3274bad176611fd6963f4389375a49cf061a37133c903e6168eab5",
+  "manifest_verified": 31,
+  "source_rows": 6700,
+  "pdf_pages": 100,
+  "text_pages": 15,
+  "empty_pages": 57,
+  "printed_paths": 1000000,
+  "distinct_printed_texts": 990000,
+  "domains": [
+    {
+      "page": 29,
+      "role": "square",
+      "size": 100,
+      "max_number": 188,
+      "words_whitespace": 443,
+      "distinct_forms_whitespace": 178,
+      "original_only_other_role": 32,
+      "role_mismatch_records": [
+        {
+          "number": 108,
+          "text": "può gradualmente mettere in risalto",
+          "source_roles": [
+            "triangle"
+          ]
+        },
+        {
+          "number": 110,
+          "text": "può talvolta mettere in risalto",
+          "source_roles": [
+            "triangle"
+          ]
+        },
+        {
+          "number": 116,
+          "text": "riesce a mettere in risalto",
+          "source_roles": [
+            "triangle"
+          ]
+        },
+        {
+          "number": 119,
+          "text": "può talvolta portare alla luce",
+          "source_roles": [
+            "triangle"
+          ]
+        },
+        {
+          "number": 120,
+          "text": "mette in risalto a volte",
+          "source_roles": [
+            "triangle"
+          ]
+        },
+        {
+          "number": 121,
+          "text": "riesce a portare alla luce",
+          "source_roles": [
+            "triangle"
+          ]
+        },
+        {
+          "number": 124,
+          "text": "può ancora mettere in risalto",
+          "source_roles": [
+            "triangle"
+          ]
+        },
+        {
+          "number": 125,
+          "text": "può ancora portare alla luce",
+          "source_roles": [
+            "triangle"
+          ]
+        },
+        {
+          "number": 129,
+          "text": "può gradualmente portare alla luce",
+          "source_roles": [
+            "triangle"
+          ]
+        },
+        {
+          "number": 131,
+          "text": "porta alla luce a volte",
+          "source_roles": [
+            "triangle"
+          ]
+        },
+        {
+          "number": 133,
+          "text": "almeno un aspetto del carattere.",
+          "source_roles": [
+            "circle"
+          ]
+        },
+        {
+          "number": 137,
+          "text": "almeno un frammento di verità.",
+          "source_roles": [
+            "circle"
+          ]
+        },
+        {
+          "number": 138,
+          "text": "può talvolta rimettere in discussione",
+          "source_roles": [
+            "triangle"
+          ]
+        },
+        {
+          "number": 141,
+          "text": "rimette in discussione a volte",
+          "source_roles": [
+            "triangle"
+          ]
+        },
+        {
+          "number": 142,
+          "text": "può ancora rimettere in discussione",
+          "source_roles": [
+            "triangle"
+          ]
+        },
+        {
+          "number": 143,
+          "text": "può gradualmente rimettere in discussione",
+          "source_roles": [
+            "triangle"
+          ]
+        },
+        {
+          "number": 144,
+          "text": "riesce a rimettere in discussione",
+          "source_roles": [
+            "triangle"
+          ]
+        },
+        {
+          "number": 147,
+          "text": "la nostra capacità di cambiare",
+          "source_roles": [
+            "triangle"
+          ]
+        },
+        {
+          "number": 148,
+          "text": "porta alla luce a volte",
+          "source_roles": [
+            "triangle"
+          ]
+        },
+        {
+          "number": 149,
+          "text": "il significato di un gesto.",
+          "source_roles": [
+            "circle"
+          ]
+        },
+        {
+          "number": 150,
+          "text": "può ancora contribuire a costruire",
+          "source_roles": [
+            "triangle"
+          ]
+        },
+        {
+          "number": 151,
+          "text": "può talvolta mettere in luce",
+          "source_roles": [
+            "triangle"
+          ]
+        },
+        {
+          "number": 153,
+          "text": "riesce a mettere in forma",
+          "source_roles": [
+            "triangle"
+          ]
+        },
+        {
+          "number": 156,
+          "text": "può gradualmente mettere in luce",
+          "source_roles": [
+            "triangle"
+          ]
+        },
+        {
+          "number": 158,
+          "text": "può ancora mettere in luce",
+          "source_roles": [
+            "triangle"
+          ]
+        },
+        {
+          "number": 159,
+          "text": "mette in luce a volte",
+          "source_roles": [
+            "triangle"
+          ]
+        },
+        {
+          "number": 161,
+          "text": "può ancora portare con sé",
+          "source_roles": [
+            "triangle"
+          ]
+        },
+        {
+          "number": 162,
+          "text": "porta con sé a volte",
+          "source_roles": [
+            "triangle"
+          ]
+        },
+        {
+          "number": 165,
+          "text": "può ancora invitare a riscoprire",
+          "source_roles": [
+            "triangle"
+          ]
+        },
+        {
+          "number": 167,
+          "text": "può ancora aiutare a comprendere",
+          "source_roles": [
+            "triangle"
+          ]
+        },
+        {
+          "number": 182,
+          "text": "di fronte a una differenza?",
+          "source_roles": [
+            "circle"
+          ]
+        },
+        {
+          "number": 186,
+          "text": "nel corso di un progetto?",
+          "source_roles": [
+            "circle"
+          ]
+        }
+      ],
+      "duplicate_texts": [
+        {
+          "text": "porta alla luce a volte",
+          "numbers": [
+            131,
+            148
+          ]
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "role": "triangle",
+      "size": 100,
+      "max_number": 331,
+      "words_whitespace": 367,
+      "distinct_forms_whitespace": 115,
+      "original_only_other_role": 31,
+      "role_mismatch_records": [
+        {
+          "number": 101,
+          "text": "Il volto",
+          "source_roles": [
+            "square"
+          ]
+        },
+        {
+          "number": 102,
+          "text": "La traccia",
+          "source_roles": [
+            "square"
+          ]
+        },
+        {
+          "number": 110,
+          "text": "Il volto antico",
+          "source_roles": [
+            "square"
+          ]
+        },
+        {
+          "number": 114,
+          "text": "Anche il volto ricorrente",
+          "source_roles": [
+            "square"
+          ]
+        },
+        {
+          "number": 123,
+          "text": "Anche la traccia sincera",
+          "source_roles": [
+            "square"
+          ]
+        },
+        {
+          "number": 133,
+          "text": "Anche il ricordo incerto",
+          "source_roles": [
+            "square"
+          ]
+        },
+        {
+          "number": 216,
+          "text": "un aspetto del carattere.",
+          "source_roles": [
+            "circle"
+          ]
+        },
+        {
+          "number": 218,
+          "text": "almeno un tratto personale.",
+          "source_roles": [
+            "circle"
+          ]
+        },
+        {
+          "number": 219,
+          "text": "soprattutto una riserva inesplorata.",
+          "source_roles": [
+            "circle"
+          ]
+        },
+        {
+          "number": 224,
+          "text": "in parte una qualità.",
+          "source_roles": [
+            "circle"
+          ]
+        },
+        {
+          "number": 226,
+          "text": "un tratto personale.",
+          "source_roles": [
+            "circle"
+          ]
+        },
+        {
+          "number": 227,
+          "text": "un tratto inatteso.",
+          "source_roles": [
+            "circle"
+          ]
+        },
+        {
+          "number": 233,
+          "text": "una riserva.",
+          "source_roles": [
+            "circle"
+          ]
+        },
+        {
+          "number": 235,
+          "text": "soprattutto una riserva irripetibile.",
+          "source_roles": [
+            "circle"
+          ]
+        },
+        {
+          "number": 241,
+          "text": "almeno un tratto inatteso.",
+          "source_roles": [
+            "circle"
+          ]
+        },
+        {
+          "number": 244,
+          "text": "una parte di noi.",
+          "source_roles": [
+            "circle"
+          ]
+        },
+        {
+          "number": 248,
+          "text": "almeno un aspetto del carattere.",
+          "source_roles": [
+            "circle"
+          ]
+        },
+        {
+          "number": 249,
+          "text": "in parte una peculiarità.",
+          "source_roles": [
+            "circle"
+          ]
+        },
+        {
+          "number": 262,
+          "text": "Anche il risveglio rapido",
+          "source_roles": [
+            "square"
+          ]
+        },
+        {
+          "number": 272,
+          "text": "Il ritardo",
+          "source_roles": [
+            "square"
+          ]
+        },
+        {
+          "number": 273,
+          "text": "Il trascorrere sereno",
+          "source_roles": [
+            "square"
+          ]
+        },
+        {
+          "number": 281,
+          "text": "Anche il ritorno sereno",
+          "source_roles": [
+            "square"
+          ]
+        },
+        {
+          "number": 282,
+          "text": "La lontananza improvvisa",
+          "source_roles": [
+            "square"
+          ]
+        },
+        {
+          "number": 284,
+          "text": "Anche il momento improvviso",
+          "source_roles": [
+            "square"
+          ]
+        },
+        {
+          "number": 295,
+          "text": "Il respiro",
+          "source_roles": [
+            "square"
+          ]
+        },
+        {
+          "number": 299,
+          "text": "Anche il respiro improvviso",
+          "source_roles": [
+            "square"
+          ]
+        },
+        {
+          "number": 301,
+          "text": "Il respiro ostinato",
+          "source_roles": [
+            "square"
+          ]
+        },
+        {
+          "number": 308,
+          "text": "Il risveglio",
+          "source_roles": [
+            "square"
+          ]
+        },
+        {
+          "number": 309,
+          "text": "Anche la tregua improvvisa",
+          "source_roles": [
+            "square"
+          ]
+        },
+        {
+          "number": 311,
+          "text": "La transizione improvvisa",
+          "source_roles": [
+            "square"
+          ]
+        },
+        {
+          "number": 318,
+          "text": "Il ritorno",
+          "source_roles": [
+            "square"
+          ]
+        }
+      ],
+      "duplicate_texts": []
+    },
+    {
+      "page": 31,
+      "role": "circle",
+      "size": 100,
+      "max_number": 895,
+      "words_whitespace": 280,
+      "distinct_forms_whitespace": 118,
+      "original_only_other_role": 0,
+      "role_mismatch_records": [],
+      "duplicate_texts": []
+    }
+  ],
+  "counterexamples": [
+    {
+      "coordinates": [
+        1,
+        101,
+        1
+      ],
+      "parts": [
+        "Un dubbio sincero",
+        "Il volto",
+        "le nostre priorità."
+      ],
+      "text": "Un dubbio sincero Il volto le nostre priorità.",
+      "expected": "NOT_FORMAL_PASS",
+      "label_source": "GPT inspection of printed text; not a full grammar oracle"
+    },
+    {
+      "coordinates": [
+        1,
+        108,
+        1
+      ],
+      "parts": [
+        "Un dubbio sincero",
+        "Il ricordo",
+        "le nostre priorità."
+      ],
+      "text": "Un dubbio sincero Il ricordo le nostre priorità.",
+      "expected": "NOT_FORMAL_PASS",
+      "label_source": "GPT inspection of printed text; not a full grammar oracle"
+    },
+    {
+      "coordinates": [
+        108,
+        101,
+        265
+      ],
+      "parts": [
+        "può gradualmente mettere in risalto",
+        "Il volto",
+        "a volte può affinarsi."
+      ],
+      "text": "può gradualmente mettere in risalto Il volto a volte può affinarsi.",
+      "expected": "NOT_FORMAL_PASS",
+      "label_source": "GPT inspection of printed text; not a full grammar oracle"
+    },
+    {
+      "coordinates": [
+        1,
+        1,
+        265
+      ],
+      "parts": [
+        "Un dubbio sincero",
+        "può mettere in discussione",
+        "a volte può affinarsi."
+      ],
+      "text": "Un dubbio sincero può mettere in discussione a volte può affinarsi.",
+      "expected": "NOT_FORMAL_PASS",
+      "label_source": "GPT inspection of printed text; not a full grammar oracle"
+    },
+    {
+      "coordinates": [
+        1,
+        216,
+        1
+      ],
+      "parts": [
+        "Un dubbio sincero",
+        "un aspetto del carattere.",
+        "le nostre priorità."
+      ],
+      "text": "Un dubbio sincero un aspetto del carattere. le nostre priorità.",
+      "expected": "NOT_FORMAL_PASS",
+      "label_source": "GPT inspection of printed text; not a full grammar oracle"
+    }
+  ]
+}

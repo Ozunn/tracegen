@@ -1,0 +1,18 @@
+{
+  "banks": [
+    1500,
+    1500,
+    1200
+  ],
+  "fragments": 4200,
+  "text_words": 26220,
+  "distinct_normalized_whitespace_tokens": 519,
+  "distinct_complete_formulations": 2700000000,
+  "proof": "prefix-free first and second banks; unique third bank; direct product; no filtering",
+  "editorial_intent_counts": {
+    "RIFLESSIONE": 2160000000,
+    "CONSIGLIO": 540000000
+  },
+  "semantic_status": "NOT_CERTIFIED",
+  "construction": "controlled templates; not individually authored or reviewed"
+}

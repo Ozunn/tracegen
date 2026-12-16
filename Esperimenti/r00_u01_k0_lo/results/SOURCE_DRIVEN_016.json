@@ -1,0 +1,247 @@
+{
+  "concepts": [
+    {
+      "concept_id": "K0-C-S08-QUIET-ARISE",
+      "SOURCE": "U01-S08",
+      "source_text": "La sua mente si placa internamente, si stabilizza, si raccoglie, e si concentra.",
+      "span": "La sua mente si placa internamente, si stabilizza, si raccoglie, e si concentra.",
+      "locator": "mn20:3.3",
+      "INTERPRETATION": "Emergere della quiete interiore (stabilizzazione della mente)",
+      "kind": "SOURCE_CONCEPT_EXTRACT",
+      "FORMAL_CONCEPT": "AT(INSIDE, ARISE(QUIET))",
+      "preserved": [
+        "interiorita",
+        "emergere",
+        "quiete_come_stato"
+      ],
+      "excluded": [
+        "si_placa_clitico",
+        "si_stabilizza",
+        "si_raccoglie",
+        "si_concentra",
+        "mente_esplicita_come_NP"
+      ],
+      "autonomy_reason": "La fonte elenca processi di quiete interiore; l'emergere della quiete e' una relazione autonoma ispezionabile, non l'intera catena verbale riflessiva.",
+      "LEXICAL_REQUIREMENTS": [
+        "dentro:LOC_ADV",
+        "nasce:V1_unaccusative",
+        "quiete:N_bare_subject"
+      ],
+      "candidate_multiset": [
+        "dentro",
+        "nasce",
+        "quiete"
+      ],
+      "NOT_FULL_SOURCE_INTERPRETATION": true,
+      "perm": {
+        "dentro nasce quiete": {
+          "status": "PASS_IN_DOMAIN",
+          "mark": "MARKED_BUT_LICENSED",
+          "formula": "AT(INSIDE, ARISE(QUIET))",
+          "reason": null,
+          "construction": "LOC"
+        },
+        "dentro quiete nasce": {
+          "status": "PASS_IN_DOMAIN",
+          "mark": "MARKED_BUT_LICENSED",
+          "formula": "AT(INSIDE, ARISE(QUIET))",
+          "reason": null,
+          "construction": "LOC"
+        },
+        "nasce dentro quiete": {
+          "status": "PASS_IN_DOMAIN",
+          "mark": "MARKED_BUT_LICENSED",
+          "formula": "AT(INSIDE, ARISE(QUIET))",
+          "reason": null,
+          "construction": "LOC"
+        },
+        "nasce quiete dentro": {
+          "status": "PASS_IN_DOMAIN",
+          "mark": "UNMARKED",
+          "formula": "AT(INSIDE, ARISE(QUIET))",
+          "reason": null,
+          "construction": "LOC"
+        },
+        "quiete dentro nasce": {
+          "status": "PASS_IN_DOMAIN",
+          "mark": "MARKED_BUT_LICENSED",
+          "formula": "AT(INSIDE, ARISE(QUIET))",
+          "reason": null,
+          "construction": "LOC"
+        },
+        "quiete nasce dentro": {
+          "status": "PASS_IN_DOMAIN",
+          "mark": "UNMARKED",
+          "formula": "AT(INSIDE, ARISE(QUIET))",
+          "reason": null,
+          "construction": "LOC"
+        }
+      },
+      "n_pass": 6,
+      "n_perm": 6,
+      "M4_status": "M4_TRUE",
+      "B": 3.0,
+      "B_kind": "EXACT",
+      "paths": 6,
+      "paths_with": 6
+    },
+    {
+      "concept_id": "K0-C-S08-SILENCE",
+      "SOURCE": "U01-S08",
+      "kind": "PARTIAL_THEME_ONLY",
+      "FORMAL_CONCEPT": "AT(INSIDE, ARISE(SILENCE))",
+      "candidate_multiset": [
+        "dentro",
+        "nasce",
+        "silenzio"
+      ],
+      "note": "tema affine, non sinonimo di quiete mentale",
+      "perm": {
+        "dentro nasce silenzio": {
+          "status": "OUT_OF_DOMAIN",
+          "mark": null,
+          "formula": null,
+          "reason": "no_reading",
+          "construction": null
+        },
+        "dentro silenzio nasce": {
+          "status": "OUT_OF_DOMAIN",
+          "mark": null,
+          "formula": null,
+          "reason": "no_reading",
+          "construction": null
+        },
+        "nasce dentro silenzio": {
+          "status": "OUT_OF_DOMAIN",
+          "mark": null,
+          "formula": null,
+          "reason": "no_reading",
+          "construction": null
+        },
+        "nasce silenzio dentro": {
+          "status": "OUT_OF_DOMAIN",
+          "mark": null,
+          "formula": null,
+          "reason": "no_reading",
+          "construction": null
+        },
+        "silenzio dentro nasce": {
+          "status": "OUT_OF_DOMAIN",
+          "mark": null,
+          "formula": null,
+          "reason": "no_reading",
+          "construction": null
+        },
+        "silenzio nasce dentro": {
+          "status": "OUT_OF_DOMAIN",
+          "mark": null,
+          "formula": null,
+          "reason": "no_reading",
+          "construction": null
+        }
+      },
+      "n_pass": 0,
+      "n_perm": 6,
+      "M4_status": "M4_FALSE",
+      "B": null,
+      "B_kind": "UNKNOWN",
+      "paths": 6,
+      "paths_with": 0
+    },
+    {
+      "concept_id": "K0-C-HISTORIC",
+      "SOURCE": "U01-S06",
+      "kind": "DIFFERENT_CONCEPT",
+      "FORMAL_CONCEPT": "AT(TODAY, CHANGE(EVERYTHING))",
+      "candidate_multiset": [
+        "tutto",
+        "cambia",
+        "oggi"
+      ],
+      "status": "MATHEMATICAL_KERNEL_ONLY",
+      "note": "regressione storica; non fedele a S06",
+      "perm": {
+        "tutto cambia oggi": {
+          "status": "PASS_IN_DOMAIN",
+          "mark": "UNMARKED",
+          "formula": "AT(TODAY, CHANGE(EVERYTHING))",
+          "reason": null,
+          "construction": "FLEX"
+        },
+        "tutto oggi cambia": {
+          "status": "PASS_IN_DOMAIN",
+          "mark": "MARKED_BUT_LICENSED",
+          "formula": "AT(TODAY, CHANGE(EVERYTHING))",
+          "reason": null,
+          "construction": "FLEX"
+        },
+        "cambia tutto oggi": {
+          "status": "PASS_IN_DOMAIN",
+          "mark": "MARKED_BUT_LICENSED",
+          "formula": "AT(TODAY, CHANGE(EVERYTHING))",
+          "reason": null,
+          "construction": "FLEX"
+        },
+        "cambia oggi tutto": {
+          "status": "PASS_IN_DOMAIN",
+          "mark": "MARKED_BUT_LICENSED",
+          "formula": "AT(TODAY, CHANGE(EVERYTHING))",
+          "reason": null,
+          "construction": "FLEX"
+        },
+        "oggi tutto cambia": {
+          "status": "PASS_IN_DOMAIN",
+          "mark": "MARKED_BUT_LICENSED",
+          "formula": "AT(TODAY, CHANGE(EVERYTHING))",
+          "reason": null,
+          "construction": "FLEX"
+        },
+        "oggi cambia tutto": {
+          "status": "PASS_IN_DOMAIN",
+          "mark": "MARKED_BUT_LICENSED",
+          "formula": "AT(TODAY, CHANGE(EVERYTHING))",
+          "reason": null,
+          "construction": "FLEX"
+        }
+      },
+      "n_pass": 6,
+      "n_perm": 6,
+      "M4_status": "M4_TRUE",
+      "B": 3.0,
+      "B_kind": "EXACT",
+      "paths": 6,
+      "paths_with": 6
+    }
+  ],
+  "decision": {
+    "best_nucleus": "K0-C-S08-QUIET-ARISE",
+    "LEVEL_C_candidate": true,
+    "LEVEL_C_claim": false,
+    "LEVEL_C_kind_if_any": "SOURCE_CONCEPT_EXTRACT",
+    "historic_kernel_M4": "M4_TRUE",
+    "note": "Se best esiste: pipeline source-extract → L → M4; non equivalenza integrale U01-S08."
+  },
+  "L_closed_n": 30,
+  "L_closed_sample": [
+    "ascolta oggi tutto",
+    "ascolta tutto oggi",
+    "cambia oggi tutto",
+    "cambia tutto oggi",
+    "dentro nasce quiete",
+    "dentro quiete nasce",
+    "dura oggi tutto",
+    "dura tutto oggi",
+    "nasce dentro quiete",
+    "nasce oggi tutto",
+    "nasce quiete dentro",
+    "nasce tutto oggi",
+    "oggi ascolta tutto",
+    "oggi cambia tutto",
+    "oggi dura tutto",
+    "oggi nasce tutto",
+    "oggi tutto ascolta",
+    "oggi tutto cambia",
+    "oggi tutto dura",
+    "oggi tutto nasce"
+  ]
+}

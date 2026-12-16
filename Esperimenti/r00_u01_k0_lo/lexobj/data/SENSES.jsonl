@@ -1,0 +1,18 @@
+{"sense_id": "EVERYTHING", "predicate": "EVERYTHING", "result_type": "ENTITY", "constant": true}
+{"sense_id": "TODAY", "predicate": "TODAY", "result_type": "TIME", "constant": true, "scope_required": "clausal"}
+{"sense_id": "INSIDE", "predicate": "INSIDE", "result_type": "LOC", "constant": true, "scope_required": "clausal"}
+{"sense_id": "QUIET", "predicate": "QUIET", "result_type": "ENTITY", "constant": true}
+{"sense_id": "SILENCE", "predicate": "SILENCE", "result_type": "ENTITY", "constant": true}
+{"sense_id": "CHANGE", "predicate": "CHANGE", "result_type": "PROP", "arity": 1, "arg0": "ENTITY"}
+{"sense_id": "ARISE", "predicate": "ARISE", "result_type": "PROP", "arity": 1, "arg0": "ENTITY"}
+{"sense_id": "LAST", "predicate": "LAST", "result_type": "PROP", "arity": 1, "arg0": "ENTITY"}
+{"sense_id": "ATTEND", "predicate": "ATTEND", "result_type": "PROP", "arity": 1, "arg0": "ENTITY"}
+{"sense_id": "CARE_N", "predicate": "CARE_N", "result_type": "ENTITY", "constant": true}
+{"sense_id": "CARE_V", "predicate": "HEAL", "result_type": "PROP", "arity": 2}
+{"sense_id": "DEFINITE", "predicate": "DEFINITE", "result_type": "ENTITY", "constant": true}
+{"sense_id": "BREATHE", "predicate": "BREATHE", "result_type": "PROP", "arity": 1, "arg0": "ENTITY"}
+{"sense_id": "OBSERVE", "predicate": "OBSERVE", "result_type": "PROP", "arity": 1, "arg0": "ENTITY"}
+{"sense_id": "HERE", "predicate": "HERE", "result_type": "LOC", "constant": true}
+{"sense_id": "NOW", "predicate": "NOW", "result_type": "TIME", "constant": true}
+{"sense_id": "SOFTLY", "predicate": "SOFTLY", "result_type": "MANNER", "constant": true}
+{"sense_id": "STILL", "predicate": "STILL", "result_type": "TIME", "constant": true}

@@ -1,0 +1,35 @@
+{
+  "kind": "MATH_CONTROL",
+  "claim": "MATH_CONTROL_PASS",
+  "enum": {
+    "paths": 24,
+    "paths_with_closure": 24,
+    "M4_status": "M4_TRUE",
+    "B": 4,
+    "B_kind": "EXACT",
+    "EXISTS_CLOSE": "TRUE"
+  },
+  "by_k_paths": {
+    "3": 18,
+    "4": 6
+  },
+  "frontier": {
+    "n_paths": 24,
+    "by_k_paths": {
+      "3": 18,
+      "4": 6
+    },
+    "unique_first": 24,
+    "prefix_free": true,
+    "coverage_sum": 24,
+    "n_factorial": 24,
+    "coverage_eq_nfact": true
+  },
+  "M2_BEFORE": true,
+  "M3": "M3_TRUE",
+  "M4": "M4_TRUE",
+  "M5": "M5_EXISTS_FALSE",
+  "M5_note": "non automatica; con chiusura a 3 resta 1 token",
+  "targets_n": 24,
+  "ok": true
+}

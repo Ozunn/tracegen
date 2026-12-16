@@ -1,0 +1,82 @@
+{
+  "steps": [
+    {
+      "script": "audit_gate029_030.py",
+      "code": 0,
+      "stdout_tail": "{\n  \"texts\": null,\n  \"active_forms\": 319,\n  \"singletons\": 251\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "allstart_proof_030.py",
+      "code": 0,
+      "stdout_tail": "{\n  \"starts\": 33,\n  \"S\": 251,\n  \"S_not_start\": 236,\n  \"verdict\": \"INFEASIBLE\",\n  \"witness\": [\n    \"custodisce\"\n  ],\n  \"custodisce_start\": false\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "exact_cover_cpsat_030.py",
+      "code": 0,
+      "stdout_tail": "{\n  \"greedy_upper\": 267,\n  \"singleton_lower\": 251,\n  \"M_EXACT\": 267,\n  \"status\": \"OPTIMAL\",\n  \"all_start\": \"INFEASIBLE\",\n  \"witness_n\": 267\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "import_window_probe_030.py",
+      "code": 0,
+      "stdout_tail": "{\n  \"ok\": true,\n  \"work\": \"D:\\\\Work PERSONAL\\\\PROGETTI\\\\Alter-Eco\\\\LAVORI\\\\2026\\\\COLLANA - LIBRI DA SCRIVERE\\\\La traccia\\\\Tracegen\\\\Esperimenti\\\\r00_u01_k0_lo\\\\p3c\\\\pilot\\\\window_probe_030\\\\extracted\",\n  \"build\": 0,\n  \"verify\": 0\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "families_editorial_030.py",
+      "code": 0,
+      "stdout_tail": "{\n  \"thoughts\": 100,\n  \"active\": 88,\n  \"branching\": 19,\n  \"S\": 251,\n  \"starts\": 33\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "profiles_operative_030.py",
+      "code": 0,
+      "stdout_tail": "{\n  \"forms_n\": 319,\n  \"counts\": {\n    \"OPERATIVE\": 6,\n    \"VALIDATED\": 0,\n    \"PARTIAL\": 311,\n    \"PROFILED\": 2\n  },\n  \"complete_n\": 6,\n  \"horizon_declared_legacy\": 8,\n  \"max_formulation_len\": 9,\n  \"formulations_longer_than_8\": 4,\n  \"horizon_fix\": \"horizon operativo consigliato >= 9\",\n  \"EDITORIALLY_APPROVED\": false\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "policy_path_030.py",
+      "code": 0,
+      "stdout_tail": "{\n  \"PASS\": 4,\n  \"FAIL\": 0,\n  \"rejected\": 1\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "window_contract_030.py",
+      "code": 0,
+      "stdout_tail": "{\n  \"runs\": 3,\n  \"missing\": false\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "register_books_030.py",
+      "code": 0,
+      "stdout_tail": "{\n  \"registered\": [\n    \"GPT_WINDOW4_100_D60\",\n    \"GPT_WINDOW5_100_D60\"\n  ],\n  \"extras\": [],\n  \"ZIP_missing\": false\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "compare_profiles_030.py",
+      "code": 0,
+      "stdout_tail": "{\n  \"A\": \"INFEASIBLE\",\n  \"B_M\": 267,\n  \"C_import\": true,\n  \"D_import\": true\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "alter_tests_030.py",
+      "code": 0,
+      "stdout_tail": "{\n  \"PASS\": 5,\n  \"FAIL\": 0,\n  \"NOT_RUN\": 0\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "script": "verify_independent_030.py",
+      "code": 0,
+      "stdout_tail": "{\n  \"PASS\": 4,\n  \"FAIL\": 0,\n  \"NOT_RUN\": 0,\n  \"editorial_horizon\": {\n    \"max_len\": 10,\n    \"formulations_len_9\": 4,\n    \"declared_legacy_horizon\": 8,\n    \"fix\": \"horizon bundle/engine >= max formulation length\"\n  }\n}\n",
+      "stderr_tail": ""
+    }
+  ],
+  "critical_ok": true,
+  "zip_import_code": 0,
+  "LOCK": false,
+  "EDITORIALLY_APPROVED": false,
+  "P3_UNIVERSAL": "SUSPENDED",
+  "PLAN_B": "NOT_ACTIVATED"
+}

@@ -1,0 +1,111 @@
+{
+  "passed": 19,
+  "n": 19,
+  "rows": [
+    {
+      "id": "k0_engine_id",
+      "ok": true,
+      "kind": "ENGINE_PARITY_TEST"
+    },
+    {
+      "id": "k0_perm_dentro_nasce_quiete",
+      "ok": true,
+      "kind": "ENGINE_PARITY_TEST",
+      "engine": "TRUE"
+    },
+    {
+      "id": "k0_perm_dentro_quiete_nasce",
+      "ok": true,
+      "kind": "ENGINE_PARITY_TEST",
+      "engine": "TRUE"
+    },
+    {
+      "id": "k0_perm_nasce_dentro_quiete",
+      "ok": true,
+      "kind": "ENGINE_PARITY_TEST",
+      "engine": "TRUE"
+    },
+    {
+      "id": "k0_perm_nasce_quiete_dentro",
+      "ok": true,
+      "kind": "ENGINE_PARITY_TEST",
+      "engine": "TRUE"
+    },
+    {
+      "id": "k0_perm_quiete_dentro_nasce",
+      "ok": true,
+      "kind": "ENGINE_PARITY_TEST",
+      "engine": "TRUE"
+    },
+    {
+      "id": "k0_perm_quiete_nasce_dentro",
+      "ok": true,
+      "kind": "ENGINE_PARITY_TEST",
+      "engine": "TRUE"
+    },
+    {
+      "id": "k0_eval_closed",
+      "ok": true,
+      "kind": "ENGINE_PARITY_TEST"
+    },
+    {
+      "id": "p1_loaded",
+      "ok": true,
+      "kind": "ENGINE_PARITY_TEST"
+    },
+    {
+      "id": "p1_engine_019",
+      "ok": true,
+      "kind": "ENGINE_PARITY_TEST"
+    },
+    {
+      "id": "imp_len4",
+      "ok": true,
+      "kind": "ENGINE_PARITY_TEST",
+      "engine": "TRUE"
+    },
+    {
+      "id": "imp_closed_sample40",
+      "ok": true,
+      "kind": "ENGINE_PARITY_TEST",
+      "n": 40
+    },
+    {
+      "id": "mixed_cex_not_true",
+      "ok": true,
+      "kind": "ENGINE_PARITY_TEST",
+      "engine": "FALSE"
+    },
+    {
+      "id": "mixed_engine_id_019",
+      "ok": true,
+      "kind": "ENGINE_PARITY_TEST"
+    },
+    {
+      "id": "empty_not_evaluated",
+      "ok": true,
+      "kind": "ENGINE_PARITY_TEST"
+    },
+    {
+      "id": "orphan_not_evaluated",
+      "ok": true,
+      "kind": "ENGINE_PARITY_TEST"
+    },
+    {
+      "id": "replay_k0_ok",
+      "ok": true,
+      "kind": "ENGINE_PARITY_TEST"
+    },
+    {
+      "id": "replay_reject_reuse",
+      "ok": true,
+      "kind": "ENGINE_PARITY_TEST"
+    },
+    {
+      "id": "nav_profile_preserved",
+      "ok": true,
+      "kind": "ENGINE_PARITY_TEST"
+    }
+  ],
+  "kind": "ENGINE_PARITY_TEST"
+}

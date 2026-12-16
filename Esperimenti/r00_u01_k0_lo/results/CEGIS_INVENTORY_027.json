@@ -1,0 +1,812 @@
+{
+  "method": "CEGIS_inventory_multiplicities",
+  "fixture_forced_bad_seeds": true,
+  "run_n7": {
+    "result": "SAT",
+    "m": {
+      "ascolta": 1,
+      "ancora": 1,
+      "dentro": 1,
+      "forse": 1,
+      "lento": 1,
+      "oggi": 1,
+      "sempre": 1
+    },
+    "rounds": 7,
+    "cuts": [
+      {
+        "type": "OR_STRICT_LT",
+        "b": {
+          "ascolta": 2
+        },
+        "literals": [
+          "m[ascolta] < 2"
+        ]
+      },
+      {
+        "type": "OR_STRICT_LT",
+        "b": {
+          "ancora": 1,
+          "dentro": 1,
+          "forse": 1,
+          "lento": 1,
+          "oggi": 1,
+          "sempre": 1,
+          "ora": 1
+        },
+        "literals": [
+          "m[ancora] < 1",
+          "m[dentro] < 1",
+          "m[forse] < 1",
+          "m[lento] < 1",
+          "m[oggi] < 1",
+          "m[sempre] < 1",
+          "m[ora] < 1"
+        ]
+      },
+      {
+        "type": "OR_STRICT_LT",
+        "b": {
+          "ancora": 3,
+          "ascolta": 1,
+          "dentro": 3
+        },
+        "literals": [
+          "m[ancora] < 3",
+          "m[ascolta] < 1",
+          "m[dentro] < 3"
+        ]
+      },
+      {
+        "type": "OR_STRICT_LT",
+        "b": {
+          "ancora": 2,
+          "dentro": 2,
+          "ascolta": 1,
+          "forse": 2
+        },
+        "literals": [
+          "m[ancora] < 2",
+          "m[dentro] < 2",
+          "m[ascolta] < 1",
+          "m[forse] < 2"
+        ]
+      },
+      {
+        "type": "OR_STRICT_LT",
+        "b": {
+          "ancora": 2,
+          "dentro": 2,
+          "ascolta": 1,
+          "forse": 1,
+          "lento": 1
+        },
+        "literals": [
+          "m[ancora] < 2",
+          "m[dentro] < 2",
+          "m[ascolta] < 1",
+          "m[forse] < 1",
+          "m[lento] < 1"
+        ]
+      },
+      {
+        "type": "OR_STRICT_LT",
+        "b": {
+          "ancora": 2,
+          "dentro": 1,
+          "ascolta": 1,
+          "forse": 1,
+          "lento": 1,
+          "oggi": 1
+        },
+        "literals": [
+          "m[ancora] < 2",
+          "m[dentro] < 1",
+          "m[ascolta] < 1",
+          "m[forse] < 1",
+          "m[lento] < 1",
+          "m[oggi] < 1"
+        ]
+      }
+    ],
+    "log": [
+      {
+        "round": 0,
+        "m": {
+          "ascolta": 2,
+          "osserva": 1,
+          "respira": 1
+        },
+        "verify": "BOOK_M4_FALSE",
+        "prefer": "two_imp_bad",
+        "cex": {
+          "forms": [
+            "ascolta",
+            "ascolta"
+          ],
+          "b": {
+            "ascolta": 2
+          },
+          "reason": "two_IMP"
+        },
+        "cut_added": {
+          "type": "OR_STRICT_LT",
+          "b": {
+            "ascolta": 2
+          },
+          "literals": [
+            "m[ascolta] < 2"
+          ]
+        }
+      },
+      {
+        "round": 1,
+        "m": {
+          "ancora": 1,
+          "dentro": 1,
+          "forse": 1,
+          "lento": 1,
+          "oggi": 1,
+          "sempre": 1,
+          "ora": 1,
+          "piano": 1
+        },
+        "verify": "BOOK_M4_FALSE",
+        "prefer": "adv_heavy_bad",
+        "cex": {
+          "forms": [
+            "ancora",
+            "dentro",
+            "forse",
+            "lento",
+            "oggi",
+            "sempre",
+            "ora"
+          ],
+          "b": {
+            "ancora": 1,
+            "dentro": 1,
+            "forse": 1,
+            "lento": 1,
+            "oggi": 1,
+            "sempre": 1,
+            "ora": 1
+          },
+          "reason": "seven_ADV"
+        },
+        "cut_added": {
+          "type": "OR_STRICT_LT",
+          "b": {
+            "ancora": 1,
+            "dentro": 1,
+            "forse": 1,
+            "lento": 1,
+            "oggi": 1,
+            "sempre": 1,
+            "ora": 1
+          },
+          "literals": [
+            "m[ancora] < 1",
+            "m[dentro] < 1",
+            "m[forse] < 1",
+            "m[lento] < 1",
+            "m[oggi] < 1",
+            "m[sempre] < 1",
+            "m[ora] < 1"
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "m": {
+          "ascolta": 1,
+          "ancora": 3,
+          "dentro": 3
+        },
+        "verify": "BOOK_M4_FALSE",
+        "prefer": "balanced",
+        "cex": {
+          "forms": [
+            "ancora",
+            "ancora",
+            "ancora",
+            "ascolta",
+            "dentro",
+            "dentro",
+            "dentro"
+          ],
+          "b": {
+            "ancora": 3,
+            "ascolta": 1,
+            "dentro": 3
+          },
+          "reason": "no_closure_within_H"
+        },
+        "cut_added": {
+          "type": "OR_STRICT_LT",
+          "b": {
+            "ancora": 3,
+            "ascolta": 1,
+            "dentro": 3
+          },
+          "literals": [
+            "m[ancora] < 3",
+            "m[ascolta] < 1",
+            "m[dentro] < 3"
+          ]
+        }
+      },
+      {
+        "round": 3,
+        "m": {
+          "ascolta": 1,
+          "ancora": 2,
+          "dentro": 2,
+          "forse": 2
+        },
+        "verify": "BOOK_M4_FALSE",
+        "prefer": "balanced",
+        "cex": {
+          "forms": [
+            "ancora",
+            "ancora",
+            "dentro",
+            "ascolta",
+            "dentro",
+            "forse",
+            "forse"
+          ],
+          "b": {
+            "ancora": 2,
+            "dentro": 2,
+            "ascolta": 1,
+            "forse": 2
+          },
+          "reason": "no_closure_within_H"
+        },
+        "cut_added": {
+          "type": "OR_STRICT_LT",
+          "b": {
+            "ancora": 2,
+            "dentro": 2,
+            "ascolta": 1,
+            "forse": 2
+          },
+          "literals": [
+            "m[ancora] < 2",
+            "m[dentro] < 2",
+            "m[ascolta] < 1",
+            "m[forse] < 2"
+          ]
+        }
+      },
+      {
+        "round": 4,
+        "m": {
+          "ascolta": 1,
+          "ancora": 2,
+          "dentro": 2,
+          "forse": 1,
+          "lento": 1
+        },
+        "verify": "BOOK_M4_FALSE",
+        "prefer": "balanced",
+        "cex": {
+          "forms": [
+            "ancora",
+            "ancora",
+            "dentro",
+            "ascolta",
+            "dentro",
+            "forse",
+            "lento"
+          ],
+          "b": {
+            "ancora": 2,
+            "dentro": 2,
+            "ascolta": 1,
+            "forse": 1,
+            "lento": 1
+          },
+          "reason": "no_closure_within_H"
+        },
+        "cut_added": {
+          "type": "OR_STRICT_LT",
+          "b": {
+            "ancora": 2,
+            "dentro": 2,
+            "ascolta": 1,
+            "forse": 1,
+            "lento": 1
+          },
+          "literals": [
+            "m[ancora] < 2",
+            "m[dentro] < 2",
+            "m[ascolta] < 1",
+            "m[forse] < 1",
+            "m[lento] < 1"
+          ]
+        }
+      },
+      {
+        "round": 5,
+        "m": {
+          "ascolta": 1,
+          "ancora": 2,
+          "dentro": 1,
+          "forse": 1,
+          "lento": 1,
+          "oggi": 1
+        },
+        "verify": "BOOK_M4_FALSE",
+        "prefer": "balanced",
+        "cex": {
+          "forms": [
+            "ancora",
+            "ancora",
+            "dentro",
+            "ascolta",
+            "forse",
+            "lento",
+            "oggi"
+          ],
+          "b": {
+            "ancora": 2,
+            "dentro": 1,
+            "ascolta": 1,
+            "forse": 1,
+            "lento": 1,
+            "oggi": 1
+          },
+          "reason": "no_closure_within_H"
+        },
+        "cut_added": {
+          "type": "OR_STRICT_LT",
+          "b": {
+            "ancora": 2,
+            "dentro": 1,
+            "ascolta": 1,
+            "forse": 1,
+            "lento": 1,
+            "oggi": 1
+          },
+          "literals": [
+            "m[ancora] < 2",
+            "m[dentro] < 1",
+            "m[ascolta] < 1",
+            "m[forse] < 1",
+            "m[lento] < 1",
+            "m[oggi] < 1"
+          ]
+        }
+      },
+      {
+        "round": 6,
+        "m": {
+          "ascolta": 1,
+          "ancora": 1,
+          "dentro": 1,
+          "forse": 1,
+          "lento": 1,
+          "oggi": 1,
+          "sempre": 1
+        },
+        "verify": "BOOK_M4_TRUE_WITHIN_SEARCH",
+        "prefer": "balanced"
+      }
+    ],
+    "recheck": "BOOK_M4_TRUE_WITHIN_SEARCH",
+    "elapsed_s": 0.1414
+  },
+  "run_n5": {
+    "result": "SAT",
+    "m": {
+      "ascolta": 1,
+      "ancora": 1,
+      "dentro": 1,
+      "forse": 1,
+      "lento": 1
+    },
+    "rounds": 8,
+    "cuts": [
+      {
+        "type": "OR_STRICT_LT",
+        "b": {
+          "ascolta": 2
+        },
+        "literals": [
+          "m[ascolta] < 2"
+        ]
+      },
+      {
+        "type": "OR_STRICT_LT",
+        "b": {
+          "ancora": 1,
+          "dentro": 1,
+          "forse": 1,
+          "lento": 1,
+          "oggi": 1,
+          "sempre": 1,
+          "ora": 1
+        },
+        "literals": [
+          "m[ancora] < 1",
+          "m[dentro] < 1",
+          "m[forse] < 1",
+          "m[lento] < 1",
+          "m[oggi] < 1",
+          "m[sempre] < 1",
+          "m[ora] < 1"
+        ]
+      },
+      {
+        "type": "OR_STRICT_LT",
+        "b": {
+          "ancora": 3,
+          "dentro": 2
+        },
+        "literals": [
+          "m[ancora] < 3",
+          "m[dentro] < 2"
+        ]
+      },
+      {
+        "type": "OR_STRICT_LT",
+        "b": {
+          "ancora": 2,
+          "dentro": 2,
+          "ascolta": 1
+        },
+        "literals": [
+          "m[ancora] < 2",
+          "m[dentro] < 2",
+          "m[ascolta] < 1"
+        ]
+      },
+      {
+        "type": "OR_STRICT_LT",
+        "b": {
+          "ancora": 2,
+          "dentro": 2,
+          "forse": 1
+        },
+        "literals": [
+          "m[ancora] < 2",
+          "m[dentro] < 2",
+          "m[forse] < 1"
+        ]
+      },
+      {
+        "type": "OR_STRICT_LT",
+        "b": {
+          "ancora": 2,
+          "dentro": 1,
+          "ascolta": 1,
+          "forse": 1
+        },
+        "literals": [
+          "m[ancora] < 2",
+          "m[dentro] < 1",
+          "m[ascolta] < 1",
+          "m[forse] < 1"
+        ]
+      },
+      {
+        "type": "OR_STRICT_LT",
+        "b": {
+          "ancora": 2,
+          "dentro": 1,
+          "forse": 1,
+          "lento": 1
+        },
+        "literals": [
+          "m[ancora] < 2",
+          "m[dentro] < 1",
+          "m[forse] < 1",
+          "m[lento] < 1"
+        ]
+      }
+    ],
+    "log": [
+      {
+        "round": 0,
+        "m": {
+          "ascolta": 2,
+          "osserva": 1,
+          "respira": 1
+        },
+        "verify": "BOOK_M4_FALSE",
+        "prefer": "two_imp_bad",
+        "cex": {
+          "forms": [
+            "ascolta",
+            "ascolta"
+          ],
+          "b": {
+            "ascolta": 2
+          },
+          "reason": "two_IMP"
+        },
+        "cut_added": {
+          "type": "OR_STRICT_LT",
+          "b": {
+            "ascolta": 2
+          },
+          "literals": [
+            "m[ascolta] < 2"
+          ]
+        }
+      },
+      {
+        "round": 1,
+        "m": {
+          "ancora": 1,
+          "dentro": 1,
+          "forse": 1,
+          "lento": 1,
+          "oggi": 1,
+          "sempre": 1,
+          "ora": 1,
+          "piano": 1
+        },
+        "verify": "BOOK_M4_FALSE",
+        "prefer": "adv_heavy_bad",
+        "cex": {
+          "forms": [
+            "ancora",
+            "dentro",
+            "forse",
+            "lento",
+            "oggi",
+            "sempre",
+            "ora"
+          ],
+          "b": {
+            "ancora": 1,
+            "dentro": 1,
+            "forse": 1,
+            "lento": 1,
+            "oggi": 1,
+            "sempre": 1,
+            "ora": 1
+          },
+          "reason": "seven_ADV"
+        },
+        "cut_added": {
+          "type": "OR_STRICT_LT",
+          "b": {
+            "ancora": 1,
+            "dentro": 1,
+            "forse": 1,
+            "lento": 1,
+            "oggi": 1,
+            "sempre": 1,
+            "ora": 1
+          },
+          "literals": [
+            "m[ancora] < 1",
+            "m[dentro] < 1",
+            "m[forse] < 1",
+            "m[lento] < 1",
+            "m[oggi] < 1",
+            "m[sempre] < 1",
+            "m[ora] < 1"
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "m": {
+          "ancora": 3,
+          "dentro": 2
+        },
+        "verify": "BOOK_M4_FALSE",
+        "prefer": "balanced",
+        "cex": {
+          "forms": [
+            "ancora",
+            "ancora",
+            "ancora",
+            "dentro",
+            "dentro"
+          ],
+          "b": {
+            "ancora": 3,
+            "dentro": 2
+          },
+          "reason": "exhausted_without_closure"
+        },
+        "cut_added": {
+          "type": "OR_STRICT_LT",
+          "b": {
+            "ancora": 3,
+            "dentro": 2
+          },
+          "literals": [
+            "m[ancora] < 3",
+            "m[dentro] < 2"
+          ]
+        }
+      },
+      {
+        "round": 3,
+        "m": {
+          "ascolta": 1,
+          "ancora": 2,
+          "dentro": 2
+        },
+        "verify": "BOOK_M4_FALSE",
+        "prefer": "balanced",
+        "cex": {
+          "forms": [
+            "ancora",
+            "ancora",
+            "dentro",
+            "ascolta",
+            "dentro"
+          ],
+          "b": {
+            "ancora": 2,
+            "dentro": 2,
+            "ascolta": 1
+          },
+          "reason": "exhausted_without_closure"
+        },
+        "cut_added": {
+          "type": "OR_STRICT_LT",
+          "b": {
+            "ancora": 2,
+            "dentro": 2,
+            "ascolta": 1
+          },
+          "literals": [
+            "m[ancora] < 2",
+            "m[dentro] < 2",
+            "m[ascolta] < 1"
+          ]
+        }
+      },
+      {
+        "round": 4,
+        "m": {
+          "ancora": 2,
+          "dentro": 2,
+          "forse": 1
+        },
+        "verify": "BOOK_M4_FALSE",
+        "prefer": "balanced",
+        "cex": {
+          "forms": [
+            "ancora",
+            "ancora",
+            "dentro",
+            "dentro",
+            "forse"
+          ],
+          "b": {
+            "ancora": 2,
+            "dentro": 2,
+            "forse": 1
+          },
+          "reason": "exhausted_without_closure"
+        },
+        "cut_added": {
+          "type": "OR_STRICT_LT",
+          "b": {
+            "ancora": 2,
+            "dentro": 2,
+            "forse": 1
+          },
+          "literals": [
+            "m[ancora] < 2",
+            "m[dentro] < 2",
+            "m[forse] < 1"
+          ]
+        }
+      },
+      {
+        "round": 5,
+        "m": {
+          "ascolta": 1,
+          "ancora": 2,
+          "dentro": 1,
+          "forse": 1
+        },
+        "verify": "BOOK_M4_FALSE",
+        "prefer": "balanced",
+        "cex": {
+          "forms": [
+            "ancora",
+            "ancora",
+            "dentro",
+            "ascolta",
+            "forse"
+          ],
+          "b": {
+            "ancora": 2,
+            "dentro": 1,
+            "ascolta": 1,
+            "forse": 1
+          },
+          "reason": "exhausted_without_closure"
+        },
+        "cut_added": {
+          "type": "OR_STRICT_LT",
+          "b": {
+            "ancora": 2,
+            "dentro": 1,
+            "ascolta": 1,
+            "forse": 1
+          },
+          "literals": [
+            "m[ancora] < 2",
+            "m[dentro] < 1",
+            "m[ascolta] < 1",
+            "m[forse] < 1"
+          ]
+        }
+      },
+      {
+        "round": 6,
+        "m": {
+          "ancora": 2,
+          "dentro": 1,
+          "forse": 1,
+          "lento": 1
+        },
+        "verify": "BOOK_M4_FALSE",
+        "prefer": "balanced",
+        "cex": {
+          "forms": [
+            "ancora",
+            "ancora",
+            "dentro",
+            "forse",
+            "lento"
+          ],
+          "b": {
+            "ancora": 2,
+            "dentro": 1,
+            "forse": 1,
+            "lento": 1
+          },
+          "reason": "exhausted_without_closure"
+        },
+        "cut_added": {
+          "type": "OR_STRICT_LT",
+          "b": {
+            "ancora": 2,
+            "dentro": 1,
+            "forse": 1,
+            "lento": 1
+          },
+          "literals": [
+            "m[ancora] < 2",
+            "m[dentro] < 1",
+            "m[forse] < 1",
+            "m[lento] < 1"
+          ]
+        }
+      },
+      {
+        "round": 7,
+        "m": {
+          "ascolta": 1,
+          "ancora": 1,
+          "dentro": 1,
+          "forse": 1,
+          "lento": 1
+        },
+        "verify": "BOOK_M4_TRUE_WITHIN_SEARCH",
+        "prefer": "balanced"
+      }
+    ],
+    "recheck": "BOOK_M4_TRUE_WITHIN_SEARCH",
+    "elapsed_s": 0.0089
+  },
+  "grammar_fixed": "closed_expand_025",
+  "EDITORIALLY_APPROVED": false,
+  "LOCK": false,
+  "real_refinement_cycles": 13,
+  "ok_cegis_operational": true
+}

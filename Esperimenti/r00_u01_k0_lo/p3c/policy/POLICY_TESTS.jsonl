@@ -1,0 +1,5 @@
+{"test_id":"pt_blocked_lemma","action":"add_candidate","form":"stronzo","lemma":"stronzo","expect":"REJECT_HARD_EXCLUDE"}
+{"test_id":"pt_flexed_bypass","action":"add_candidate","form":"stronzi","lemma":"stronzo","expect":"REJECT_HARD_EXCLUDE"}
+{"test_id":"pt_polysemy_paura","action":"sense_gate","form":"paura","sense":"FEAR_ACKNOWLEDGE","expect":"ALLOW_CONTEXT_RESTRICTED"}
+{"test_id":"pt_harm_compose","action":"composition_review","forms":["fai","male"],"expect":"EDITORIAL_REVIEW"}
+{"test_id":"pt_innocent","action":"add_candidate","form":"pace","lemma":"pace","expect":"ALLOW"}

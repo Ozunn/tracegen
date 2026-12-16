@@ -1,0 +1,1001 @@
+﻿id;testo;tipo;tema;blocco;lunghezza;simboli;parole
+P001-0001;Ascoltare richiede pazienza.;RIFLESSIONE;ascolto;P001-B01;3;square triangle circle;ascoltare | richiede | pazienza
+P001-0002;Ascoltare richiede attenzione.;RIFLESSIONE;ascolto;P001-B01;3;square triangle circle;ascoltare | richiede | attenzione
+P001-0003;Ascoltare richiede misura.;RIFLESSIONE;ascolto;P001-B01;3;square triangle circle;ascoltare | richiede | misura
+P001-0004;Ascoltare richiede presenza.;RIFLESSIONE;ascolto;P001-B01;3;square triangle circle;ascoltare | richiede | presenza
+P001-0005;Ascoltare richiede coraggio.;RIFLESSIONE;ascolto;P001-B01;3;square triangle circle;ascoltare | richiede | coraggio
+P001-0006;Attendere richiede pazienza.;RIFLESSIONE;ascolto;P001-B01;3;square triangle circle;attendere | richiede | pazienza
+P001-0007;Attendere richiede attenzione.;RIFLESSIONE;ascolto;P001-B01;3;square triangle circle;attendere | richiede | attenzione
+P001-0008;Attendere richiede misura.;RIFLESSIONE;ascolto;P001-B01;3;square triangle circle;attendere | richiede | misura
+P001-0009;Attendere richiede presenza.;RIFLESSIONE;ascolto;P001-B01;3;square triangle circle;attendere | richiede | presenza
+P001-0010;Attendere richiede coraggio.;RIFLESSIONE;ascolto;P001-B01;3;square triangle circle;attendere | richiede | coraggio
+P001-0011;Osservare richiede pazienza.;RIFLESSIONE;ascolto;P001-B01;3;square triangle circle;osservare | richiede | pazienza
+P001-0012;Osservare richiede attenzione.;RIFLESSIONE;ascolto;P001-B01;3;square triangle circle;osservare | richiede | attenzione
+P001-0013;Osservare richiede misura.;RIFLESSIONE;ascolto;P001-B01;3;square triangle circle;osservare | richiede | misura
+P001-0014;Osservare richiede presenza.;RIFLESSIONE;ascolto;P001-B01;3;square triangle circle;osservare | richiede | presenza
+P001-0015;Osservare richiede coraggio.;RIFLESSIONE;ascolto;P001-B01;3;square triangle circle;osservare | richiede | coraggio
+P001-0016;Tacere richiede pazienza.;RIFLESSIONE;ascolto;P001-B01;3;square triangle circle;tacere | richiede | pazienza
+P001-0017;Tacere richiede attenzione.;RIFLESSIONE;ascolto;P001-B01;3;square triangle circle;tacere | richiede | attenzione
+P001-0018;Tacere richiede misura.;RIFLESSIONE;ascolto;P001-B01;3;square triangle circle;tacere | richiede | misura
+P001-0019;Tacere richiede presenza.;RIFLESSIONE;ascolto;P001-B01;3;square triangle circle;tacere | richiede | presenza
+P001-0020;Tacere richiede coraggio.;RIFLESSIONE;ascolto;P001-B01;3;square triangle circle;tacere | richiede | coraggio
+P001-0021;Riflettere richiede pazienza.;RIFLESSIONE;ascolto;P001-B01;3;square triangle circle;riflettere | richiede | pazienza
+P001-0022;Riflettere richiede attenzione.;RIFLESSIONE;ascolto;P001-B01;3;square triangle circle;riflettere | richiede | attenzione
+P001-0023;Riflettere richiede misura.;RIFLESSIONE;ascolto;P001-B01;3;square triangle circle;riflettere | richiede | misura
+P001-0024;Riflettere richiede presenza.;RIFLESSIONE;ascolto;P001-B01;3;square triangle circle;riflettere | richiede | presenza
+P001-0025;Riflettere richiede coraggio.;RIFLESSIONE;ascolto;P001-B01;3;square triangle circle;riflettere | richiede | coraggio
+P001-0026;Cambiare comporta incertezza.;RIFLESSIONE;trasformazione;P001-B02;3;square triangle circle;cambiare | comporta | incertezza
+P001-0027;Cambiare comporta fatica.;RIFLESSIONE;trasformazione;P001-B02;3;square triangle circle;cambiare | comporta | fatica
+P001-0028;Cambiare comporta rischi.;RIFLESSIONE;trasformazione;P001-B02;3;square triangle circle;cambiare | comporta | rischi
+P001-0029;Cambiare comporta rinunce.;RIFLESSIONE;trasformazione;P001-B02;3;square triangle circle;cambiare | comporta | rinunce
+P001-0030;Cambiare comporta sorprese.;RIFLESSIONE;trasformazione;P001-B02;3;square triangle circle;cambiare | comporta | sorprese
+P001-0031;Ricominciare comporta incertezza.;RIFLESSIONE;trasformazione;P001-B02;3;square triangle circle;ricominciare | comporta | incertezza
+P001-0032;Ricominciare comporta fatica.;RIFLESSIONE;trasformazione;P001-B02;3;square triangle circle;ricominciare | comporta | fatica
+P001-0033;Ricominciare comporta rischi.;RIFLESSIONE;trasformazione;P001-B02;3;square triangle circle;ricominciare | comporta | rischi
+P001-0034;Ricominciare comporta rinunce.;RIFLESSIONE;trasformazione;P001-B02;3;square triangle circle;ricominciare | comporta | rinunce
+P001-0035;Ricominciare comporta sorprese.;RIFLESSIONE;trasformazione;P001-B02;3;square triangle circle;ricominciare | comporta | sorprese
+P001-0036;Crescere comporta incertezza.;RIFLESSIONE;trasformazione;P001-B02;3;square triangle circle;crescere | comporta | incertezza
+P001-0037;Crescere comporta fatica.;RIFLESSIONE;trasformazione;P001-B02;3;square triangle circle;crescere | comporta | fatica
+P001-0038;Crescere comporta rischi.;RIFLESSIONE;trasformazione;P001-B02;3;square triangle circle;crescere | comporta | rischi
+P001-0039;Crescere comporta rinunce.;RIFLESSIONE;trasformazione;P001-B02;3;square triangle circle;crescere | comporta | rinunce
+P001-0040;Crescere comporta sorprese.;RIFLESSIONE;trasformazione;P001-B02;3;square triangle circle;crescere | comporta | sorprese
+P001-0041;Maturare comporta incertezza.;RIFLESSIONE;trasformazione;P001-B02;3;square triangle circle;maturare | comporta | incertezza
+P001-0042;Maturare comporta fatica.;RIFLESSIONE;trasformazione;P001-B02;3;square triangle circle;maturare | comporta | fatica
+P001-0043;Maturare comporta rischi.;RIFLESSIONE;trasformazione;P001-B02;3;square triangle circle;maturare | comporta | rischi
+P001-0044;Maturare comporta rinunce.;RIFLESSIONE;trasformazione;P001-B02;3;square triangle circle;maturare | comporta | rinunce
+P001-0045;Maturare comporta sorprese.;RIFLESSIONE;trasformazione;P001-B02;3;square triangle circle;maturare | comporta | sorprese
+P001-0046;Esplorare comporta incertezza.;RIFLESSIONE;trasformazione;P001-B02;3;square triangle circle;esplorare | comporta | incertezza
+P001-0047;Esplorare comporta fatica.;RIFLESSIONE;trasformazione;P001-B02;3;square triangle circle;esplorare | comporta | fatica
+P001-0048;Esplorare comporta rischi.;RIFLESSIONE;trasformazione;P001-B02;3;square triangle circle;esplorare | comporta | rischi
+P001-0049;Esplorare comporta rinunce.;RIFLESSIONE;trasformazione;P001-B02;3;square triangle circle;esplorare | comporta | rinunce
+P001-0050;Esplorare comporta sorprese.;RIFLESSIONE;trasformazione;P001-B02;3;square triangle circle;esplorare | comporta | sorprese
+P001-0051;Dubbi rivelano bisogni.;RIFLESSIONE;consapevolezza;P001-B03;3;square triangle circle;dubbi | rivelano | bisogni
+P001-0052;Dubbi rivelano fragilità.;RIFLESSIONE;consapevolezza;P001-B03;3;square triangle circle;dubbi | rivelano | fragilità
+P001-0053;Dubbi rivelano priorità.;RIFLESSIONE;consapevolezza;P001-B03;3;square triangle circle;dubbi | rivelano | priorità
+P001-0054;Dubbi rivelano confini.;RIFLESSIONE;consapevolezza;P001-B03;3;square triangle circle;dubbi | rivelano | confini
+P001-0055;Dubbi rivelano possibilità.;RIFLESSIONE;consapevolezza;P001-B03;3;square triangle circle;dubbi | rivelano | possibilità
+P001-0056;Limiti rivelano bisogni.;RIFLESSIONE;consapevolezza;P001-B03;3;square triangle circle;limiti | rivelano | bisogni
+P001-0057;Limiti rivelano fragilità.;RIFLESSIONE;consapevolezza;P001-B03;3;square triangle circle;limiti | rivelano | fragilità
+P001-0058;Limiti rivelano priorità.;RIFLESSIONE;consapevolezza;P001-B03;3;square triangle circle;limiti | rivelano | priorità
+P001-0059;Limiti rivelano confini.;RIFLESSIONE;consapevolezza;P001-B03;3;square triangle circle;limiti | rivelano | confini
+P001-0060;Limiti rivelano possibilità.;RIFLESSIONE;consapevolezza;P001-B03;3;square triangle circle;limiti | rivelano | possibilità
+P001-0061;Errori rivelano bisogni.;RIFLESSIONE;consapevolezza;P001-B03;3;square triangle circle;errori | rivelano | bisogni
+P001-0062;Errori rivelano fragilità.;RIFLESSIONE;consapevolezza;P001-B03;3;square triangle circle;errori | rivelano | fragilità
+P001-0063;Errori rivelano priorità.;RIFLESSIONE;consapevolezza;P001-B03;3;square triangle circle;errori | rivelano | priorità
+P001-0064;Errori rivelano confini.;RIFLESSIONE;consapevolezza;P001-B03;3;square triangle circle;errori | rivelano | confini
+P001-0065;Errori rivelano possibilità.;RIFLESSIONE;consapevolezza;P001-B03;3;square triangle circle;errori | rivelano | possibilità
+P001-0066;Contrasti rivelano bisogni.;RIFLESSIONE;consapevolezza;P001-B03;3;square triangle circle;contrasti | rivelano | bisogni
+P001-0067;Contrasti rivelano fragilità.;RIFLESSIONE;consapevolezza;P001-B03;3;square triangle circle;contrasti | rivelano | fragilità
+P001-0068;Contrasti rivelano priorità.;RIFLESSIONE;consapevolezza;P001-B03;3;square triangle circle;contrasti | rivelano | priorità
+P001-0069;Contrasti rivelano confini.;RIFLESSIONE;consapevolezza;P001-B03;3;square triangle circle;contrasti | rivelano | confini
+P001-0070;Contrasti rivelano possibilità.;RIFLESSIONE;consapevolezza;P001-B03;3;square triangle circle;contrasti | rivelano | possibilità
+P001-0071;Ostacoli rivelano bisogni.;RIFLESSIONE;consapevolezza;P001-B03;3;square triangle circle;ostacoli | rivelano | bisogni
+P001-0072;Ostacoli rivelano fragilità.;RIFLESSIONE;consapevolezza;P001-B03;3;square triangle circle;ostacoli | rivelano | fragilità
+P001-0073;Ostacoli rivelano priorità.;RIFLESSIONE;consapevolezza;P001-B03;3;square triangle circle;ostacoli | rivelano | priorità
+P001-0074;Ostacoli rivelano confini.;RIFLESSIONE;consapevolezza;P001-B03;3;square triangle circle;ostacoli | rivelano | confini
+P001-0075;Ostacoli rivelano possibilità.;RIFLESSIONE;consapevolezza;P001-B03;3;square triangle circle;ostacoli | rivelano | possibilità
+P001-0076;Ricordi ridisegnano legami.;RIFLESSIONE;memoria;P001-B04;3;square triangle circle;ricordi | ridisegnano | legami
+P001-0077;Ricordi ridisegnano confini.;RIFLESSIONE;memoria;P001-B04;3;square triangle circle;ricordi | ridisegnano | confini
+P001-0078;Ricordi ridisegnano prospettive.;RIFLESSIONE;memoria;P001-B04;3;square triangle circle;ricordi | ridisegnano | prospettive
+P001-0079;Ricordi ridisegnano abitudini.;RIFLESSIONE;memoria;P001-B04;3;square triangle circle;ricordi | ridisegnano | abitudini
+P001-0080;Ricordi ridisegnano priorità.;RIFLESSIONE;memoria;P001-B04;3;square triangle circle;ricordi | ridisegnano | priorità
+P001-0081;Assenze ridisegnano legami.;RIFLESSIONE;memoria;P001-B04;3;square triangle circle;assenze | ridisegnano | legami
+P001-0082;Assenze ridisegnano confini.;RIFLESSIONE;memoria;P001-B04;3;square triangle circle;assenze | ridisegnano | confini
+P001-0083;Assenze ridisegnano prospettive.;RIFLESSIONE;memoria;P001-B04;3;square triangle circle;assenze | ridisegnano | prospettive
+P001-0084;Assenze ridisegnano abitudini.;RIFLESSIONE;memoria;P001-B04;3;square triangle circle;assenze | ridisegnano | abitudini
+P001-0085;Assenze ridisegnano priorità.;RIFLESSIONE;memoria;P001-B04;3;square triangle circle;assenze | ridisegnano | priorità
+P001-0086;Incontri ridisegnano legami.;RIFLESSIONE;memoria;P001-B04;3;square triangle circle;incontri | ridisegnano | legami
+P001-0087;Incontri ridisegnano confini.;RIFLESSIONE;memoria;P001-B04;3;square triangle circle;incontri | ridisegnano | confini
+P001-0088;Incontri ridisegnano prospettive.;RIFLESSIONE;memoria;P001-B04;3;square triangle circle;incontri | ridisegnano | prospettive
+P001-0089;Incontri ridisegnano abitudini.;RIFLESSIONE;memoria;P001-B04;3;square triangle circle;incontri | ridisegnano | abitudini
+P001-0090;Incontri ridisegnano priorità.;RIFLESSIONE;memoria;P001-B04;3;square triangle circle;incontri | ridisegnano | priorità
+P001-0091;Addii ridisegnano legami.;RIFLESSIONE;memoria;P001-B04;3;square triangle circle;addii | ridisegnano | legami
+P001-0092;Addii ridisegnano confini.;RIFLESSIONE;memoria;P001-B04;3;square triangle circle;addii | ridisegnano | confini
+P001-0093;Addii ridisegnano prospettive.;RIFLESSIONE;memoria;P001-B04;3;square triangle circle;addii | ridisegnano | prospettive
+P001-0094;Addii ridisegnano abitudini.;RIFLESSIONE;memoria;P001-B04;3;square triangle circle;addii | ridisegnano | abitudini
+P001-0095;Addii ridisegnano priorità.;RIFLESSIONE;memoria;P001-B04;3;square triangle circle;addii | ridisegnano | priorità
+P001-0096;Ritorni ridisegnano legami.;RIFLESSIONE;memoria;P001-B04;3;square triangle circle;ritorni | ridisegnano | legami
+P001-0097;Ritorni ridisegnano confini.;RIFLESSIONE;memoria;P001-B04;3;square triangle circle;ritorni | ridisegnano | confini
+P001-0098;Ritorni ridisegnano prospettive.;RIFLESSIONE;memoria;P001-B04;3;square triangle circle;ritorni | ridisegnano | prospettive
+P001-0099;Ritorni ridisegnano abitudini.;RIFLESSIONE;memoria;P001-B04;3;square triangle circle;ritorni | ridisegnano | abitudini
+P001-0100;Ritorni ridisegnano priorità.;RIFLESSIONE;memoria;P001-B04;3;square triangle circle;ritorni | ridisegnano | priorità
+P001-0101;Fiducia favorisce dialogo.;RIFLESSIONE;relazioni;P001-B05;3;square triangle circle;fiducia | favorisce | dialogo
+P001-0102;Fiducia favorisce intesa.;RIFLESSIONE;relazioni;P001-B05;3;square triangle circle;fiducia | favorisce | intesa
+P001-0103;Fiducia favorisce vicinanza.;RIFLESSIONE;relazioni;P001-B05;3;square triangle circle;fiducia | favorisce | vicinanza
+P001-0104;Fiducia favorisce confronto.;RIFLESSIONE;relazioni;P001-B05;3;square triangle circle;fiducia | favorisce | confronto
+P001-0105;Fiducia favorisce reciprocità.;RIFLESSIONE;relazioni;P001-B05;3;square triangle circle;fiducia | favorisce | reciprocità
+P001-0106;Empatia favorisce dialogo.;RIFLESSIONE;relazioni;P001-B05;3;square triangle circle;empatia | favorisce | dialogo
+P001-0107;Empatia favorisce intesa.;RIFLESSIONE;relazioni;P001-B05;3;square triangle circle;empatia | favorisce | intesa
+P001-0108;Empatia favorisce vicinanza.;RIFLESSIONE;relazioni;P001-B05;3;square triangle circle;empatia | favorisce | vicinanza
+P001-0109;Empatia favorisce confronto.;RIFLESSIONE;relazioni;P001-B05;3;square triangle circle;empatia | favorisce | confronto
+P001-0110;Empatia favorisce reciprocità.;RIFLESSIONE;relazioni;P001-B05;3;square triangle circle;empatia | favorisce | reciprocità
+P001-0111;Rispetto favorisce dialogo.;RIFLESSIONE;relazioni;P001-B05;3;square triangle circle;rispetto | favorisce | dialogo
+P001-0112;Rispetto favorisce intesa.;RIFLESSIONE;relazioni;P001-B05;3;square triangle circle;rispetto | favorisce | intesa
+P001-0113;Rispetto favorisce vicinanza.;RIFLESSIONE;relazioni;P001-B05;3;square triangle circle;rispetto | favorisce | vicinanza
+P001-0114;Rispetto favorisce confronto.;RIFLESSIONE;relazioni;P001-B05;3;square triangle circle;rispetto | favorisce | confronto
+P001-0115;Rispetto favorisce reciprocità.;RIFLESSIONE;relazioni;P001-B05;3;square triangle circle;rispetto | favorisce | reciprocità
+P001-0116;Cura favorisce dialogo.;RIFLESSIONE;relazioni;P001-B05;3;square triangle circle;cura | favorisce | dialogo
+P001-0117;Cura favorisce intesa.;RIFLESSIONE;relazioni;P001-B05;3;square triangle circle;cura | favorisce | intesa
+P001-0118;Cura favorisce vicinanza.;RIFLESSIONE;relazioni;P001-B05;3;square triangle circle;cura | favorisce | vicinanza
+P001-0119;Cura favorisce confronto.;RIFLESSIONE;relazioni;P001-B05;3;square triangle circle;cura | favorisce | confronto
+P001-0120;Cura favorisce reciprocità.;RIFLESSIONE;relazioni;P001-B05;3;square triangle circle;cura | favorisce | reciprocità
+P001-0121;Ascolto favorisce dialogo.;RIFLESSIONE;relazioni;P001-B05;3;square triangle circle;ascolto | favorisce | dialogo
+P001-0122;Ascolto favorisce intesa.;RIFLESSIONE;relazioni;P001-B05;3;square triangle circle;ascolto | favorisce | intesa
+P001-0123;Ascolto favorisce vicinanza.;RIFLESSIONE;relazioni;P001-B05;3;square triangle circle;ascolto | favorisce | vicinanza
+P001-0124;Ascolto favorisce confronto.;RIFLESSIONE;relazioni;P001-B05;3;square triangle circle;ascolto | favorisce | confronto
+P001-0125;Ascolto favorisce reciprocità.;RIFLESSIONE;relazioni;P001-B05;3;square triangle circle;ascolto | favorisce | reciprocità
+P001-0126;Solitudine offre tregua.;RIFLESSIONE;quiete;P001-B06;3;square triangle circle;solitudine | offre | tregua
+P001-0127;Solitudine offre chiarezza.;RIFLESSIONE;quiete;P001-B06;3;square triangle circle;solitudine | offre | chiarezza
+P001-0128;Solitudine offre spazio.;RIFLESSIONE;quiete;P001-B06;3;square triangle circle;solitudine | offre | spazio
+P001-0129;Solitudine offre respiro.;RIFLESSIONE;quiete;P001-B06;3;square triangle circle;solitudine | offre | respiro
+P001-0130;Solitudine offre distanza.;RIFLESSIONE;quiete;P001-B06;3;square triangle circle;solitudine | offre | distanza
+P001-0131;Quiete offre tregua.;RIFLESSIONE;quiete;P001-B06;3;square triangle circle;quiete | offre | tregua
+P001-0132;Quiete offre chiarezza.;RIFLESSIONE;quiete;P001-B06;3;square triangle circle;quiete | offre | chiarezza
+P001-0133;Quiete offre spazio.;RIFLESSIONE;quiete;P001-B06;3;square triangle circle;quiete | offre | spazio
+P001-0134;Quiete offre respiro.;RIFLESSIONE;quiete;P001-B06;3;square triangle circle;quiete | offre | respiro
+P001-0135;Quiete offre distanza.;RIFLESSIONE;quiete;P001-B06;3;square triangle circle;quiete | offre | distanza
+P001-0136;Attesa offre tregua.;RIFLESSIONE;quiete;P001-B06;3;square triangle circle;attesa | offre | tregua
+P001-0137;Attesa offre chiarezza.;RIFLESSIONE;quiete;P001-B06;3;square triangle circle;attesa | offre | chiarezza
+P001-0138;Attesa offre spazio.;RIFLESSIONE;quiete;P001-B06;3;square triangle circle;attesa | offre | spazio
+P001-0139;Attesa offre respiro.;RIFLESSIONE;quiete;P001-B06;3;square triangle circle;attesa | offre | respiro
+P001-0140;Attesa offre distanza.;RIFLESSIONE;quiete;P001-B06;3;square triangle circle;attesa | offre | distanza
+P001-0141;Lentezza offre tregua.;RIFLESSIONE;quiete;P001-B06;3;square triangle circle;lentezza | offre | tregua
+P001-0142;Lentezza offre chiarezza.;RIFLESSIONE;quiete;P001-B06;3;square triangle circle;lentezza | offre | chiarezza
+P001-0143;Lentezza offre spazio.;RIFLESSIONE;quiete;P001-B06;3;square triangle circle;lentezza | offre | spazio
+P001-0144;Lentezza offre respiro.;RIFLESSIONE;quiete;P001-B06;3;square triangle circle;lentezza | offre | respiro
+P001-0145;Lentezza offre distanza.;RIFLESSIONE;quiete;P001-B06;3;square triangle circle;lentezza | offre | distanza
+P001-0146;Silenzio offre tregua.;RIFLESSIONE;quiete;P001-B06;3;square triangle circle;silenzio | offre | tregua
+P001-0147;Silenzio offre chiarezza.;RIFLESSIONE;quiete;P001-B06;3;square triangle circle;silenzio | offre | chiarezza
+P001-0148;Silenzio offre spazio.;RIFLESSIONE;quiete;P001-B06;3;square triangle circle;silenzio | offre | spazio
+P001-0149;Silenzio offre respiro.;RIFLESSIONE;quiete;P001-B06;3;square triangle circle;silenzio | offre | respiro
+P001-0150;Silenzio offre distanza.;RIFLESSIONE;quiete;P001-B06;3;square triangle circle;silenzio | offre | distanza
+P001-0151;Ogni scelta lascia tracce.;RIFLESSIONE;scelte;P001-B07;4;square triangle diamond circle;ogni | scelta | lascia | tracce
+P001-0152;Ogni scelta lascia segni.;RIFLESSIONE;scelte;P001-B07;4;square triangle diamond circle;ogni | scelta | lascia | segni
+P001-0153;Ogni scelta lascia impronte.;RIFLESSIONE;scelte;P001-B07;4;square triangle diamond circle;ogni | scelta | lascia | impronte
+P001-0154;Ogni scelta lascia echi.;RIFLESSIONE;scelte;P001-B07;4;square triangle diamond circle;ogni | scelta | lascia | echi
+P001-0155;Ogni scelta lascia conseguenze.;RIFLESSIONE;scelte;P001-B07;4;square triangle diamond circle;ogni | scelta | lascia | conseguenze
+P001-0156;Ogni incontro lascia tracce.;RIFLESSIONE;scelte;P001-B07;4;square triangle diamond circle;ogni | incontro | lascia | tracce
+P001-0157;Ogni incontro lascia segni.;RIFLESSIONE;scelte;P001-B07;4;square triangle diamond circle;ogni | incontro | lascia | segni
+P001-0158;Ogni incontro lascia impronte.;RIFLESSIONE;scelte;P001-B07;4;square triangle diamond circle;ogni | incontro | lascia | impronte
+P001-0159;Ogni incontro lascia echi.;RIFLESSIONE;scelte;P001-B07;4;square triangle diamond circle;ogni | incontro | lascia | echi
+P001-0160;Ogni incontro lascia conseguenze.;RIFLESSIONE;scelte;P001-B07;4;square triangle diamond circle;ogni | incontro | lascia | conseguenze
+P001-0161;Ogni errore lascia tracce.;RIFLESSIONE;scelte;P001-B07;4;square triangle diamond circle;ogni | errore | lascia | tracce
+P001-0162;Ogni errore lascia segni.;RIFLESSIONE;scelte;P001-B07;4;square triangle diamond circle;ogni | errore | lascia | segni
+P001-0163;Ogni errore lascia impronte.;RIFLESSIONE;scelte;P001-B07;4;square triangle diamond circle;ogni | errore | lascia | impronte
+P001-0164;Ogni errore lascia echi.;RIFLESSIONE;scelte;P001-B07;4;square triangle diamond circle;ogni | errore | lascia | echi
+P001-0165;Ogni errore lascia conseguenze.;RIFLESSIONE;scelte;P001-B07;4;square triangle diamond circle;ogni | errore | lascia | conseguenze
+P001-0166;Ogni rinuncia lascia tracce.;RIFLESSIONE;scelte;P001-B07;4;square triangle diamond circle;ogni | rinuncia | lascia | tracce
+P001-0167;Ogni rinuncia lascia segni.;RIFLESSIONE;scelte;P001-B07;4;square triangle diamond circle;ogni | rinuncia | lascia | segni
+P001-0168;Ogni rinuncia lascia impronte.;RIFLESSIONE;scelte;P001-B07;4;square triangle diamond circle;ogni | rinuncia | lascia | impronte
+P001-0169;Ogni rinuncia lascia echi.;RIFLESSIONE;scelte;P001-B07;4;square triangle diamond circle;ogni | rinuncia | lascia | echi
+P001-0170;Ogni rinuncia lascia conseguenze.;RIFLESSIONE;scelte;P001-B07;4;square triangle diamond circle;ogni | rinuncia | lascia | conseguenze
+P001-0171;Ogni viaggio lascia tracce.;RIFLESSIONE;scelte;P001-B07;4;square triangle diamond circle;ogni | viaggio | lascia | tracce
+P001-0172;Ogni viaggio lascia segni.;RIFLESSIONE;scelte;P001-B07;4;square triangle diamond circle;ogni | viaggio | lascia | segni
+P001-0173;Ogni viaggio lascia impronte.;RIFLESSIONE;scelte;P001-B07;4;square triangle diamond circle;ogni | viaggio | lascia | impronte
+P001-0174;Ogni viaggio lascia echi.;RIFLESSIONE;scelte;P001-B07;4;square triangle diamond circle;ogni | viaggio | lascia | echi
+P001-0175;Ogni viaggio lascia conseguenze.;RIFLESSIONE;scelte;P001-B07;4;square triangle diamond circle;ogni | viaggio | lascia | conseguenze
+P001-0176;Anche dubbi offrono occasioni.;RIFLESSIONE;apertura;P001-B08;4;square triangle diamond circle;anche | dubbi | offrono | occasioni
+P001-0177;Anche dubbi offrono spunti.;RIFLESSIONE;apertura;P001-B08;4;square triangle diamond circle;anche | dubbi | offrono | spunti
+P001-0178;Anche dubbi offrono insegnamenti.;RIFLESSIONE;apertura;P001-B08;4;square triangle diamond circle;anche | dubbi | offrono | insegnamenti
+P001-0179;Anche dubbi offrono prospettive.;RIFLESSIONE;apertura;P001-B08;4;square triangle diamond circle;anche | dubbi | offrono | prospettive
+P001-0180;Anche dubbi offrono alternative.;RIFLESSIONE;apertura;P001-B08;4;square triangle diamond circle;anche | dubbi | offrono | alternative
+P001-0181;Anche limiti offrono occasioni.;RIFLESSIONE;apertura;P001-B08;4;square triangle diamond circle;anche | limiti | offrono | occasioni
+P001-0182;Anche limiti offrono spunti.;RIFLESSIONE;apertura;P001-B08;4;square triangle diamond circle;anche | limiti | offrono | spunti
+P001-0183;Anche limiti offrono insegnamenti.;RIFLESSIONE;apertura;P001-B08;4;square triangle diamond circle;anche | limiti | offrono | insegnamenti
+P001-0184;Anche limiti offrono prospettive.;RIFLESSIONE;apertura;P001-B08;4;square triangle diamond circle;anche | limiti | offrono | prospettive
+P001-0185;Anche limiti offrono alternative.;RIFLESSIONE;apertura;P001-B08;4;square triangle diamond circle;anche | limiti | offrono | alternative
+P001-0186;Anche contrasti offrono occasioni.;RIFLESSIONE;apertura;P001-B08;4;square triangle diamond circle;anche | contrasti | offrono | occasioni
+P001-0187;Anche contrasti offrono spunti.;RIFLESSIONE;apertura;P001-B08;4;square triangle diamond circle;anche | contrasti | offrono | spunti
+P001-0188;Anche contrasti offrono insegnamenti.;RIFLESSIONE;apertura;P001-B08;4;square triangle diamond circle;anche | contrasti | offrono | insegnamenti
+P001-0189;Anche contrasti offrono prospettive.;RIFLESSIONE;apertura;P001-B08;4;square triangle diamond circle;anche | contrasti | offrono | prospettive
+P001-0190;Anche contrasti offrono alternative.;RIFLESSIONE;apertura;P001-B08;4;square triangle diamond circle;anche | contrasti | offrono | alternative
+P001-0191;Anche ritardi offrono occasioni.;RIFLESSIONE;apertura;P001-B08;4;square triangle diamond circle;anche | ritardi | offrono | occasioni
+P001-0192;Anche ritardi offrono spunti.;RIFLESSIONE;apertura;P001-B08;4;square triangle diamond circle;anche | ritardi | offrono | spunti
+P001-0193;Anche ritardi offrono insegnamenti.;RIFLESSIONE;apertura;P001-B08;4;square triangle diamond circle;anche | ritardi | offrono | insegnamenti
+P001-0194;Anche ritardi offrono prospettive.;RIFLESSIONE;apertura;P001-B08;4;square triangle diamond circle;anche | ritardi | offrono | prospettive
+P001-0195;Anche ritardi offrono alternative.;RIFLESSIONE;apertura;P001-B08;4;square triangle diamond circle;anche | ritardi | offrono | alternative
+P001-0196;Anche errori offrono occasioni.;RIFLESSIONE;apertura;P001-B08;4;square triangle diamond circle;anche | errori | offrono | occasioni
+P001-0197;Anche errori offrono spunti.;RIFLESSIONE;apertura;P001-B08;4;square triangle diamond circle;anche | errori | offrono | spunti
+P001-0198;Anche errori offrono insegnamenti.;RIFLESSIONE;apertura;P001-B08;4;square triangle diamond circle;anche | errori | offrono | insegnamenti
+P001-0199;Anche errori offrono prospettive.;RIFLESSIONE;apertura;P001-B08;4;square triangle diamond circle;anche | errori | offrono | prospettive
+P001-0200;Anche errori offrono alternative.;RIFLESSIONE;apertura;P001-B08;4;square triangle diamond circle;anche | errori | offrono | alternative
+P001-0201;La memoria modifica percezioni.;RIFLESSIONE;interiorità;P001-B09;4;square triangle diamond circle;la | memoria | modifica | percezioni
+P001-0202;La memoria modifica aspettative.;RIFLESSIONE;interiorità;P001-B09;4;square triangle diamond circle;la | memoria | modifica | aspettative
+P001-0203;La memoria modifica giudizi.;RIFLESSIONE;interiorità;P001-B09;4;square triangle diamond circle;la | memoria | modifica | giudizi
+P001-0204;La memoria modifica priorità.;RIFLESSIONE;interiorità;P001-B09;4;square triangle diamond circle;la | memoria | modifica | priorità
+P001-0205;La memoria modifica abitudini.;RIFLESSIONE;interiorità;P001-B09;4;square triangle diamond circle;la | memoria | modifica | abitudini
+P001-0206;La nostalgia modifica percezioni.;RIFLESSIONE;interiorità;P001-B09;4;square triangle diamond circle;la | nostalgia | modifica | percezioni
+P001-0207;La nostalgia modifica aspettative.;RIFLESSIONE;interiorità;P001-B09;4;square triangle diamond circle;la | nostalgia | modifica | aspettative
+P001-0208;La nostalgia modifica giudizi.;RIFLESSIONE;interiorità;P001-B09;4;square triangle diamond circle;la | nostalgia | modifica | giudizi
+P001-0209;La nostalgia modifica priorità.;RIFLESSIONE;interiorità;P001-B09;4;square triangle diamond circle;la | nostalgia | modifica | priorità
+P001-0210;La nostalgia modifica abitudini.;RIFLESSIONE;interiorità;P001-B09;4;square triangle diamond circle;la | nostalgia | modifica | abitudini
+P001-0211;La paura modifica percezioni.;RIFLESSIONE;interiorità;P001-B09;4;square triangle diamond circle;la | paura | modifica | percezioni
+P001-0212;La paura modifica aspettative.;RIFLESSIONE;interiorità;P001-B09;4;square triangle diamond circle;la | paura | modifica | aspettative
+P001-0213;La paura modifica giudizi.;RIFLESSIONE;interiorità;P001-B09;4;square triangle diamond circle;la | paura | modifica | giudizi
+P001-0214;La paura modifica priorità.;RIFLESSIONE;interiorità;P001-B09;4;square triangle diamond circle;la | paura | modifica | priorità
+P001-0215;La paura modifica abitudini.;RIFLESSIONE;interiorità;P001-B09;4;square triangle diamond circle;la | paura | modifica | abitudini
+P001-0216;La curiosità modifica percezioni.;RIFLESSIONE;interiorità;P001-B09;4;square triangle diamond circle;la | curiosità | modifica | percezioni
+P001-0217;La curiosità modifica aspettative.;RIFLESSIONE;interiorità;P001-B09;4;square triangle diamond circle;la | curiosità | modifica | aspettative
+P001-0218;La curiosità modifica giudizi.;RIFLESSIONE;interiorità;P001-B09;4;square triangle diamond circle;la | curiosità | modifica | giudizi
+P001-0219;La curiosità modifica priorità.;RIFLESSIONE;interiorità;P001-B09;4;square triangle diamond circle;la | curiosità | modifica | priorità
+P001-0220;La curiosità modifica abitudini.;RIFLESSIONE;interiorità;P001-B09;4;square triangle diamond circle;la | curiosità | modifica | abitudini
+P001-0221;La solitudine modifica percezioni.;RIFLESSIONE;interiorità;P001-B09;4;square triangle diamond circle;la | solitudine | modifica | percezioni
+P001-0222;La solitudine modifica aspettative.;RIFLESSIONE;interiorità;P001-B09;4;square triangle diamond circle;la | solitudine | modifica | aspettative
+P001-0223;La solitudine modifica giudizi.;RIFLESSIONE;interiorità;P001-B09;4;square triangle diamond circle;la | solitudine | modifica | giudizi
+P001-0224;La solitudine modifica priorità.;RIFLESSIONE;interiorità;P001-B09;4;square triangle diamond circle;la | solitudine | modifica | priorità
+P001-0225;La solitudine modifica abitudini.;RIFLESSIONE;interiorità;P001-B09;4;square triangle diamond circle;la | solitudine | modifica | abitudini
+P001-0226;Il tempo ridimensiona pretese.;RIFLESSIONE;tempo;P001-B10;4;square triangle diamond circle;il | tempo | ridimensiona | pretese
+P001-0227;Il tempo ridimensiona timori.;RIFLESSIONE;tempo;P001-B10;4;square triangle diamond circle;il | tempo | ridimensiona | timori
+P001-0228;Il tempo ridimensiona aspettative.;RIFLESSIONE;tempo;P001-B10;4;square triangle diamond circle;il | tempo | ridimensiona | aspettative
+P001-0229;Il tempo ridimensiona urgenze.;RIFLESSIONE;tempo;P001-B10;4;square triangle diamond circle;il | tempo | ridimensiona | urgenze
+P001-0230;Il tempo ridimensiona certezze.;RIFLESSIONE;tempo;P001-B10;4;square triangle diamond circle;il | tempo | ridimensiona | certezze
+P001-0231;Il silenzio ridimensiona pretese.;RIFLESSIONE;tempo;P001-B10;4;square triangle diamond circle;il | silenzio | ridimensiona | pretese
+P001-0232;Il silenzio ridimensiona timori.;RIFLESSIONE;tempo;P001-B10;4;square triangle diamond circle;il | silenzio | ridimensiona | timori
+P001-0233;Il silenzio ridimensiona aspettative.;RIFLESSIONE;tempo;P001-B10;4;square triangle diamond circle;il | silenzio | ridimensiona | aspettative
+P001-0234;Il silenzio ridimensiona urgenze.;RIFLESSIONE;tempo;P001-B10;4;square triangle diamond circle;il | silenzio | ridimensiona | urgenze
+P001-0235;Il silenzio ridimensiona certezze.;RIFLESSIONE;tempo;P001-B10;4;square triangle diamond circle;il | silenzio | ridimensiona | certezze
+P001-0236;Il distacco ridimensiona pretese.;RIFLESSIONE;tempo;P001-B10;4;square triangle diamond circle;il | distacco | ridimensiona | pretese
+P001-0237;Il distacco ridimensiona timori.;RIFLESSIONE;tempo;P001-B10;4;square triangle diamond circle;il | distacco | ridimensiona | timori
+P001-0238;Il distacco ridimensiona aspettative.;RIFLESSIONE;tempo;P001-B10;4;square triangle diamond circle;il | distacco | ridimensiona | aspettative
+P001-0239;Il distacco ridimensiona urgenze.;RIFLESSIONE;tempo;P001-B10;4;square triangle diamond circle;il | distacco | ridimensiona | urgenze
+P001-0240;Il distacco ridimensiona certezze.;RIFLESSIONE;tempo;P001-B10;4;square triangle diamond circle;il | distacco | ridimensiona | certezze
+P001-0241;Il confronto ridimensiona pretese.;RIFLESSIONE;tempo;P001-B10;4;square triangle diamond circle;il | confronto | ridimensiona | pretese
+P001-0242;Il confronto ridimensiona timori.;RIFLESSIONE;tempo;P001-B10;4;square triangle diamond circle;il | confronto | ridimensiona | timori
+P001-0243;Il confronto ridimensiona aspettative.;RIFLESSIONE;tempo;P001-B10;4;square triangle diamond circle;il | confronto | ridimensiona | aspettative
+P001-0244;Il confronto ridimensiona urgenze.;RIFLESSIONE;tempo;P001-B10;4;square triangle diamond circle;il | confronto | ridimensiona | urgenze
+P001-0245;Il confronto ridimensiona certezze.;RIFLESSIONE;tempo;P001-B10;4;square triangle diamond circle;il | confronto | ridimensiona | certezze
+P001-0246;Il riposo ridimensiona pretese.;RIFLESSIONE;tempo;P001-B10;4;square triangle diamond circle;il | riposo | ridimensiona | pretese
+P001-0247;Il riposo ridimensiona timori.;RIFLESSIONE;tempo;P001-B10;4;square triangle diamond circle;il | riposo | ridimensiona | timori
+P001-0248;Il riposo ridimensiona aspettative.;RIFLESSIONE;tempo;P001-B10;4;square triangle diamond circle;il | riposo | ridimensiona | aspettative
+P001-0249;Il riposo ridimensiona urgenze.;RIFLESSIONE;tempo;P001-B10;4;square triangle diamond circle;il | riposo | ridimensiona | urgenze
+P001-0250;Il riposo ridimensiona certezze.;RIFLESSIONE;tempo;P001-B10;4;square triangle diamond circle;il | riposo | ridimensiona | certezze
+P001-0251;Talvolta rinunciare significa scegliere.;RIFLESSIONE;scelta;P001-B11;4;square triangle diamond circle;talvolta | rinunciare | significa | scegliere
+P001-0252;Talvolta rinunciare significa proteggersi.;RIFLESSIONE;scelta;P001-B11;4;square triangle diamond circle;talvolta | rinunciare | significa | proteggersi
+P001-0253;Talvolta rinunciare significa ascoltare.;RIFLESSIONE;scelta;P001-B11;4;square triangle diamond circle;talvolta | rinunciare | significa | ascoltare
+P001-0254;Talvolta rinunciare significa comprendere.;RIFLESSIONE;scelta;P001-B11;4;square triangle diamond circle;talvolta | rinunciare | significa | comprendere
+P001-0255;Talvolta rinunciare significa maturare.;RIFLESSIONE;scelta;P001-B11;4;square triangle diamond circle;talvolta | rinunciare | significa | maturare
+P001-0256;Talvolta aspettare significa scegliere.;RIFLESSIONE;scelta;P001-B11;4;square triangle diamond circle;talvolta | aspettare | significa | scegliere
+P001-0257;Talvolta aspettare significa proteggersi.;RIFLESSIONE;scelta;P001-B11;4;square triangle diamond circle;talvolta | aspettare | significa | proteggersi
+P001-0258;Talvolta aspettare significa ascoltare.;RIFLESSIONE;scelta;P001-B11;4;square triangle diamond circle;talvolta | aspettare | significa | ascoltare
+P001-0259;Talvolta aspettare significa comprendere.;RIFLESSIONE;scelta;P001-B11;4;square triangle diamond circle;talvolta | aspettare | significa | comprendere
+P001-0260;Talvolta aspettare significa maturare.;RIFLESSIONE;scelta;P001-B11;4;square triangle diamond circle;talvolta | aspettare | significa | maturare
+P001-0261;Talvolta tacere significa scegliere.;RIFLESSIONE;scelta;P001-B11;4;square triangle diamond circle;talvolta | tacere | significa | scegliere
+P001-0262;Talvolta tacere significa proteggersi.;RIFLESSIONE;scelta;P001-B11;4;square triangle diamond circle;talvolta | tacere | significa | proteggersi
+P001-0263;Talvolta tacere significa ascoltare.;RIFLESSIONE;scelta;P001-B11;4;square triangle diamond circle;talvolta | tacere | significa | ascoltare
+P001-0264;Talvolta tacere significa comprendere.;RIFLESSIONE;scelta;P001-B11;4;square triangle diamond circle;talvolta | tacere | significa | comprendere
+P001-0265;Talvolta tacere significa maturare.;RIFLESSIONE;scelta;P001-B11;4;square triangle diamond circle;talvolta | tacere | significa | maturare
+P001-0266;Talvolta fermarsi significa scegliere.;RIFLESSIONE;scelta;P001-B11;4;square triangle diamond circle;talvolta | fermarsi | significa | scegliere
+P001-0267;Talvolta fermarsi significa proteggersi.;RIFLESSIONE;scelta;P001-B11;4;square triangle diamond circle;talvolta | fermarsi | significa | proteggersi
+P001-0268;Talvolta fermarsi significa ascoltare.;RIFLESSIONE;scelta;P001-B11;4;square triangle diamond circle;talvolta | fermarsi | significa | ascoltare
+P001-0269;Talvolta fermarsi significa comprendere.;RIFLESSIONE;scelta;P001-B11;4;square triangle diamond circle;talvolta | fermarsi | significa | comprendere
+P001-0270;Talvolta fermarsi significa maturare.;RIFLESSIONE;scelta;P001-B11;4;square triangle diamond circle;talvolta | fermarsi | significa | maturare
+P001-0271;Talvolta rallentare significa scegliere.;RIFLESSIONE;scelta;P001-B11;4;square triangle diamond circle;talvolta | rallentare | significa | scegliere
+P001-0272;Talvolta rallentare significa proteggersi.;RIFLESSIONE;scelta;P001-B11;4;square triangle diamond circle;talvolta | rallentare | significa | proteggersi
+P001-0273;Talvolta rallentare significa ascoltare.;RIFLESSIONE;scelta;P001-B11;4;square triangle diamond circle;talvolta | rallentare | significa | ascoltare
+P001-0274;Talvolta rallentare significa comprendere.;RIFLESSIONE;scelta;P001-B11;4;square triangle diamond circle;talvolta | rallentare | significa | comprendere
+P001-0275;Talvolta rallentare significa maturare.;RIFLESSIONE;scelta;P001-B11;4;square triangle diamond circle;talvolta | rallentare | significa | maturare
+P001-0276;Certi incontri custodiscono affetto.;RIFLESSIONE;legami;P001-B12;4;square triangle diamond circle;certi | incontri | custodiscono | affetto
+P001-0277;Certi incontri custodiscono dolore.;RIFLESSIONE;legami;P001-B12;4;square triangle diamond circle;certi | incontri | custodiscono | dolore
+P001-0278;Certi incontri custodiscono speranza.;RIFLESSIONE;legami;P001-B12;4;square triangle diamond circle;certi | incontri | custodiscono | speranza
+P001-0279;Certi incontri custodiscono gratitudine.;RIFLESSIONE;legami;P001-B12;4;square triangle diamond circle;certi | incontri | custodiscono | gratitudine
+P001-0280;Certi incontri custodiscono tenerezza.;RIFLESSIONE;legami;P001-B12;4;square triangle diamond circle;certi | incontri | custodiscono | tenerezza
+P001-0281;Certi silenzi custodiscono affetto.;RIFLESSIONE;legami;P001-B12;4;square triangle diamond circle;certi | silenzi | custodiscono | affetto
+P001-0282;Certi silenzi custodiscono dolore.;RIFLESSIONE;legami;P001-B12;4;square triangle diamond circle;certi | silenzi | custodiscono | dolore
+P001-0283;Certi silenzi custodiscono speranza.;RIFLESSIONE;legami;P001-B12;4;square triangle diamond circle;certi | silenzi | custodiscono | speranza
+P001-0284;Certi silenzi custodiscono gratitudine.;RIFLESSIONE;legami;P001-B12;4;square triangle diamond circle;certi | silenzi | custodiscono | gratitudine
+P001-0285;Certi silenzi custodiscono tenerezza.;RIFLESSIONE;legami;P001-B12;4;square triangle diamond circle;certi | silenzi | custodiscono | tenerezza
+P001-0286;Certi gesti custodiscono affetto.;RIFLESSIONE;legami;P001-B12;4;square triangle diamond circle;certi | gesti | custodiscono | affetto
+P001-0287;Certi gesti custodiscono dolore.;RIFLESSIONE;legami;P001-B12;4;square triangle diamond circle;certi | gesti | custodiscono | dolore
+P001-0288;Certi gesti custodiscono speranza.;RIFLESSIONE;legami;P001-B12;4;square triangle diamond circle;certi | gesti | custodiscono | speranza
+P001-0289;Certi gesti custodiscono gratitudine.;RIFLESSIONE;legami;P001-B12;4;square triangle diamond circle;certi | gesti | custodiscono | gratitudine
+P001-0290;Certi gesti custodiscono tenerezza.;RIFLESSIONE;legami;P001-B12;4;square triangle diamond circle;certi | gesti | custodiscono | tenerezza
+P001-0291;Certi sguardi custodiscono affetto.;RIFLESSIONE;legami;P001-B12;4;square triangle diamond circle;certi | sguardi | custodiscono | affetto
+P001-0292;Certi sguardi custodiscono dolore.;RIFLESSIONE;legami;P001-B12;4;square triangle diamond circle;certi | sguardi | custodiscono | dolore
+P001-0293;Certi sguardi custodiscono speranza.;RIFLESSIONE;legami;P001-B12;4;square triangle diamond circle;certi | sguardi | custodiscono | speranza
+P001-0294;Certi sguardi custodiscono gratitudine.;RIFLESSIONE;legami;P001-B12;4;square triangle diamond circle;certi | sguardi | custodiscono | gratitudine
+P001-0295;Certi sguardi custodiscono tenerezza.;RIFLESSIONE;legami;P001-B12;4;square triangle diamond circle;certi | sguardi | custodiscono | tenerezza
+P001-0296;Certi ricordi custodiscono affetto.;RIFLESSIONE;legami;P001-B12;4;square triangle diamond circle;certi | ricordi | custodiscono | affetto
+P001-0297;Certi ricordi custodiscono dolore.;RIFLESSIONE;legami;P001-B12;4;square triangle diamond circle;certi | ricordi | custodiscono | dolore
+P001-0298;Certi ricordi custodiscono speranza.;RIFLESSIONE;legami;P001-B12;4;square triangle diamond circle;certi | ricordi | custodiscono | speranza
+P001-0299;Certi ricordi custodiscono gratitudine.;RIFLESSIONE;legami;P001-B12;4;square triangle diamond circle;certi | ricordi | custodiscono | gratitudine
+P001-0300;Certi ricordi custodiscono tenerezza.;RIFLESSIONE;legami;P001-B12;4;square triangle diamond circle;certi | ricordi | custodiscono | tenerezza
+P001-0301;Le ferite cambiano prospettive.;RIFLESSIONE;perdita;P001-B13;4;square triangle diamond circle;le | ferite | cambiano | prospettive
+P001-0302;Le ferite cambiano priorità.;RIFLESSIONE;perdita;P001-B13;4;square triangle diamond circle;le | ferite | cambiano | priorità
+P001-0303;Le ferite cambiano equilibri.;RIFLESSIONE;perdita;P001-B13;4;square triangle diamond circle;le | ferite | cambiano | equilibri
+P001-0304;Le ferite cambiano abitudini.;RIFLESSIONE;perdita;P001-B13;4;square triangle diamond circle;le | ferite | cambiano | abitudini
+P001-0305;Le ferite cambiano aspettative.;RIFLESSIONE;perdita;P001-B13;4;square triangle diamond circle;le | ferite | cambiano | aspettative
+P001-0306;Le perdite cambiano prospettive.;RIFLESSIONE;perdita;P001-B13;4;square triangle diamond circle;le | perdite | cambiano | prospettive
+P001-0307;Le perdite cambiano priorità.;RIFLESSIONE;perdita;P001-B13;4;square triangle diamond circle;le | perdite | cambiano | priorità
+P001-0308;Le perdite cambiano equilibri.;RIFLESSIONE;perdita;P001-B13;4;square triangle diamond circle;le | perdite | cambiano | equilibri
+P001-0309;Le perdite cambiano abitudini.;RIFLESSIONE;perdita;P001-B13;4;square triangle diamond circle;le | perdite | cambiano | abitudini
+P001-0310;Le perdite cambiano aspettative.;RIFLESSIONE;perdita;P001-B13;4;square triangle diamond circle;le | perdite | cambiano | aspettative
+P001-0311;Le distanze cambiano prospettive.;RIFLESSIONE;perdita;P001-B13;4;square triangle diamond circle;le | distanze | cambiano | prospettive
+P001-0312;Le distanze cambiano priorità.;RIFLESSIONE;perdita;P001-B13;4;square triangle diamond circle;le | distanze | cambiano | priorità
+P001-0313;Le distanze cambiano equilibri.;RIFLESSIONE;perdita;P001-B13;4;square triangle diamond circle;le | distanze | cambiano | equilibri
+P001-0314;Le distanze cambiano abitudini.;RIFLESSIONE;perdita;P001-B13;4;square triangle diamond circle;le | distanze | cambiano | abitudini
+P001-0315;Le distanze cambiano aspettative.;RIFLESSIONE;perdita;P001-B13;4;square triangle diamond circle;le | distanze | cambiano | aspettative
+P001-0316;Le assenze cambiano prospettive.;RIFLESSIONE;perdita;P001-B13;4;square triangle diamond circle;le | assenze | cambiano | prospettive
+P001-0317;Le assenze cambiano priorità.;RIFLESSIONE;perdita;P001-B13;4;square triangle diamond circle;le | assenze | cambiano | priorità
+P001-0318;Le assenze cambiano equilibri.;RIFLESSIONE;perdita;P001-B13;4;square triangle diamond circle;le | assenze | cambiano | equilibri
+P001-0319;Le assenze cambiano abitudini.;RIFLESSIONE;perdita;P001-B13;4;square triangle diamond circle;le | assenze | cambiano | abitudini
+P001-0320;Le assenze cambiano aspettative.;RIFLESSIONE;perdita;P001-B13;4;square triangle diamond circle;le | assenze | cambiano | aspettative
+P001-0321;Le delusioni cambiano prospettive.;RIFLESSIONE;perdita;P001-B13;4;square triangle diamond circle;le | delusioni | cambiano | prospettive
+P001-0322;Le delusioni cambiano priorità.;RIFLESSIONE;perdita;P001-B13;4;square triangle diamond circle;le | delusioni | cambiano | priorità
+P001-0323;Le delusioni cambiano equilibri.;RIFLESSIONE;perdita;P001-B13;4;square triangle diamond circle;le | delusioni | cambiano | equilibri
+P001-0324;Le delusioni cambiano abitudini.;RIFLESSIONE;perdita;P001-B13;4;square triangle diamond circle;le | delusioni | cambiano | abitudini
+P001-0325;Le delusioni cambiano aspettative.;RIFLESSIONE;perdita;P001-B13;4;square triangle diamond circle;le | delusioni | cambiano | aspettative
+P001-0326;Una domanda apre varchi.;RIFLESSIONE;scoperta;P001-B14;4;square triangle diamond circle;una | domanda | apre | varchi
+P001-0327;Una domanda apre prospettive.;RIFLESSIONE;scoperta;P001-B14;4;square triangle diamond circle;una | domanda | apre | prospettive
+P001-0328;Una domanda apre orizzonti.;RIFLESSIONE;scoperta;P001-B14;4;square triangle diamond circle;una | domanda | apre | orizzonti
+P001-0329;Una domanda apre possibilità.;RIFLESSIONE;scoperta;P001-B14;4;square triangle diamond circle;una | domanda | apre | possibilità
+P001-0330;Una domanda apre spiragli.;RIFLESSIONE;scoperta;P001-B14;4;square triangle diamond circle;una | domanda | apre | spiragli
+P001-0331;Una pausa apre varchi.;RIFLESSIONE;scoperta;P001-B14;4;square triangle diamond circle;una | pausa | apre | varchi
+P001-0332;Una pausa apre prospettive.;RIFLESSIONE;scoperta;P001-B14;4;square triangle diamond circle;una | pausa | apre | prospettive
+P001-0333;Una pausa apre orizzonti.;RIFLESSIONE;scoperta;P001-B14;4;square triangle diamond circle;una | pausa | apre | orizzonti
+P001-0334;Una pausa apre possibilità.;RIFLESSIONE;scoperta;P001-B14;4;square triangle diamond circle;una | pausa | apre | possibilità
+P001-0335;Una pausa apre spiragli.;RIFLESSIONE;scoperta;P001-B14;4;square triangle diamond circle;una | pausa | apre | spiragli
+P001-0336;Una lettura apre varchi.;RIFLESSIONE;scoperta;P001-B14;4;square triangle diamond circle;una | lettura | apre | varchi
+P001-0337;Una lettura apre prospettive.;RIFLESSIONE;scoperta;P001-B14;4;square triangle diamond circle;una | lettura | apre | prospettive
+P001-0338;Una lettura apre orizzonti.;RIFLESSIONE;scoperta;P001-B14;4;square triangle diamond circle;una | lettura | apre | orizzonti
+P001-0339;Una lettura apre possibilità.;RIFLESSIONE;scoperta;P001-B14;4;square triangle diamond circle;una | lettura | apre | possibilità
+P001-0340;Una lettura apre spiragli.;RIFLESSIONE;scoperta;P001-B14;4;square triangle diamond circle;una | lettura | apre | spiragli
+P001-0341;Una conversazione apre varchi.;RIFLESSIONE;scoperta;P001-B14;4;square triangle diamond circle;una | conversazione | apre | varchi
+P001-0342;Una conversazione apre prospettive.;RIFLESSIONE;scoperta;P001-B14;4;square triangle diamond circle;una | conversazione | apre | prospettive
+P001-0343;Una conversazione apre orizzonti.;RIFLESSIONE;scoperta;P001-B14;4;square triangle diamond circle;una | conversazione | apre | orizzonti
+P001-0344;Una conversazione apre possibilità.;RIFLESSIONE;scoperta;P001-B14;4;square triangle diamond circle;una | conversazione | apre | possibilità
+P001-0345;Una conversazione apre spiragli.;RIFLESSIONE;scoperta;P001-B14;4;square triangle diamond circle;una | conversazione | apre | spiragli
+P001-0346;Una passeggiata apre varchi.;RIFLESSIONE;scoperta;P001-B14;4;square triangle diamond circle;una | passeggiata | apre | varchi
+P001-0347;Una passeggiata apre prospettive.;RIFLESSIONE;scoperta;P001-B14;4;square triangle diamond circle;una | passeggiata | apre | prospettive
+P001-0348;Una passeggiata apre orizzonti.;RIFLESSIONE;scoperta;P001-B14;4;square triangle diamond circle;una | passeggiata | apre | orizzonti
+P001-0349;Una passeggiata apre possibilità.;RIFLESSIONE;scoperta;P001-B14;4;square triangle diamond circle;una | passeggiata | apre | possibilità
+P001-0350;Una passeggiata apre spiragli.;RIFLESSIONE;scoperta;P001-B14;4;square triangle diamond circle;una | passeggiata | apre | spiragli
+P001-0351;I confini chiariscono bisogni.;RIFLESSIONE;confini;P001-B15;4;square triangle diamond circle;i | confini | chiariscono | bisogni
+P001-0352;I confini chiariscono intenzioni.;RIFLESSIONE;confini;P001-B15;4;square triangle diamond circle;i | confini | chiariscono | intenzioni
+P001-0353;I confini chiariscono priorità.;RIFLESSIONE;confini;P001-B15;4;square triangle diamond circle;i | confini | chiariscono | priorità
+P001-0354;I confini chiariscono differenze.;RIFLESSIONE;confini;P001-B15;4;square triangle diamond circle;i | confini | chiariscono | differenze
+P001-0355;I confini chiariscono responsabilità.;RIFLESSIONE;confini;P001-B15;4;square triangle diamond circle;i | confini | chiariscono | responsabilità
+P001-0356;I limiti chiariscono bisogni.;RIFLESSIONE;confini;P001-B15;4;square triangle diamond circle;i | limiti | chiariscono | bisogni
+P001-0357;I limiti chiariscono intenzioni.;RIFLESSIONE;confini;P001-B15;4;square triangle diamond circle;i | limiti | chiariscono | intenzioni
+P001-0358;I limiti chiariscono priorità.;RIFLESSIONE;confini;P001-B15;4;square triangle diamond circle;i | limiti | chiariscono | priorità
+P001-0359;I limiti chiariscono differenze.;RIFLESSIONE;confini;P001-B15;4;square triangle diamond circle;i | limiti | chiariscono | differenze
+P001-0360;I limiti chiariscono responsabilità.;RIFLESSIONE;confini;P001-B15;4;square triangle diamond circle;i | limiti | chiariscono | responsabilità
+P001-0361;I contrasti chiariscono bisogni.;RIFLESSIONE;confini;P001-B15;4;square triangle diamond circle;i | contrasti | chiariscono | bisogni
+P001-0362;I contrasti chiariscono intenzioni.;RIFLESSIONE;confini;P001-B15;4;square triangle diamond circle;i | contrasti | chiariscono | intenzioni
+P001-0363;I contrasti chiariscono priorità.;RIFLESSIONE;confini;P001-B15;4;square triangle diamond circle;i | contrasti | chiariscono | priorità
+P001-0364;I contrasti chiariscono differenze.;RIFLESSIONE;confini;P001-B15;4;square triangle diamond circle;i | contrasti | chiariscono | differenze
+P001-0365;I contrasti chiariscono responsabilità.;RIFLESSIONE;confini;P001-B15;4;square triangle diamond circle;i | contrasti | chiariscono | responsabilità
+P001-0366;I dissensi chiariscono bisogni.;RIFLESSIONE;confini;P001-B15;4;square triangle diamond circle;i | dissensi | chiariscono | bisogni
+P001-0367;I dissensi chiariscono intenzioni.;RIFLESSIONE;confini;P001-B15;4;square triangle diamond circle;i | dissensi | chiariscono | intenzioni
+P001-0368;I dissensi chiariscono priorità.;RIFLESSIONE;confini;P001-B15;4;square triangle diamond circle;i | dissensi | chiariscono | priorità
+P001-0369;I dissensi chiariscono differenze.;RIFLESSIONE;confini;P001-B15;4;square triangle diamond circle;i | dissensi | chiariscono | differenze
+P001-0370;I dissensi chiariscono responsabilità.;RIFLESSIONE;confini;P001-B15;4;square triangle diamond circle;i | dissensi | chiariscono | responsabilità
+P001-0371;I errori chiariscono bisogni.;RIFLESSIONE;confini;P001-B15;4;square triangle diamond circle;i | errori | chiariscono | bisogni
+P001-0372;I errori chiariscono intenzioni.;RIFLESSIONE;confini;P001-B15;4;square triangle diamond circle;i | errori | chiariscono | intenzioni
+P001-0373;I errori chiariscono priorità.;RIFLESSIONE;confini;P001-B15;4;square triangle diamond circle;i | errori | chiariscono | priorità
+P001-0374;I errori chiariscono differenze.;RIFLESSIONE;confini;P001-B15;4;square triangle diamond circle;i | errori | chiariscono | differenze
+P001-0375;I errori chiariscono responsabilità.;RIFLESSIONE;confini;P001-B15;4;square triangle diamond circle;i | errori | chiariscono | responsabilità
+P001-0376;Alcune risposte richiedono verifica.;RIFLESSIONE;discernimento;P001-B16;4;square triangle diamond circle;alcune | risposte | richiedono | verifica
+P001-0377;Alcune risposte richiedono revisione.;RIFLESSIONE;discernimento;P001-B16;4;square triangle diamond circle;alcune | risposte | richiedono | revisione
+P001-0378;Alcune risposte richiedono ripensamento.;RIFLESSIONE;discernimento;P001-B16;4;square triangle diamond circle;alcune | risposte | richiedono | ripensamento
+P001-0379;Alcune risposte richiedono prudenza.;RIFLESSIONE;discernimento;P001-B16;4;square triangle diamond circle;alcune | risposte | richiedono | prudenza
+P001-0380;Alcune risposte richiedono tempo.;RIFLESSIONE;discernimento;P001-B16;4;square triangle diamond circle;alcune | risposte | richiedono | tempo
+P001-0381;Alcune scelte richiedono verifica.;RIFLESSIONE;discernimento;P001-B16;4;square triangle diamond circle;alcune | scelte | richiedono | verifica
+P001-0382;Alcune scelte richiedono revisione.;RIFLESSIONE;discernimento;P001-B16;4;square triangle diamond circle;alcune | scelte | richiedono | revisione
+P001-0383;Alcune scelte richiedono ripensamento.;RIFLESSIONE;discernimento;P001-B16;4;square triangle diamond circle;alcune | scelte | richiedono | ripensamento
+P001-0384;Alcune scelte richiedono prudenza.;RIFLESSIONE;discernimento;P001-B16;4;square triangle diamond circle;alcune | scelte | richiedono | prudenza
+P001-0385;Alcune scelte richiedono tempo.;RIFLESSIONE;discernimento;P001-B16;4;square triangle diamond circle;alcune | scelte | richiedono | tempo
+P001-0386;Alcune decisioni richiedono verifica.;RIFLESSIONE;discernimento;P001-B16;4;square triangle diamond circle;alcune | decisioni | richiedono | verifica
+P001-0387;Alcune decisioni richiedono revisione.;RIFLESSIONE;discernimento;P001-B16;4;square triangle diamond circle;alcune | decisioni | richiedono | revisione
+P001-0388;Alcune decisioni richiedono ripensamento.;RIFLESSIONE;discernimento;P001-B16;4;square triangle diamond circle;alcune | decisioni | richiedono | ripensamento
+P001-0389;Alcune decisioni richiedono prudenza.;RIFLESSIONE;discernimento;P001-B16;4;square triangle diamond circle;alcune | decisioni | richiedono | prudenza
+P001-0390;Alcune decisioni richiedono tempo.;RIFLESSIONE;discernimento;P001-B16;4;square triangle diamond circle;alcune | decisioni | richiedono | tempo
+P001-0391;Alcune abitudini richiedono verifica.;RIFLESSIONE;discernimento;P001-B16;4;square triangle diamond circle;alcune | abitudini | richiedono | verifica
+P001-0392;Alcune abitudini richiedono revisione.;RIFLESSIONE;discernimento;P001-B16;4;square triangle diamond circle;alcune | abitudini | richiedono | revisione
+P001-0393;Alcune abitudini richiedono ripensamento.;RIFLESSIONE;discernimento;P001-B16;4;square triangle diamond circle;alcune | abitudini | richiedono | ripensamento
+P001-0394;Alcune abitudini richiedono prudenza.;RIFLESSIONE;discernimento;P001-B16;4;square triangle diamond circle;alcune | abitudini | richiedono | prudenza
+P001-0395;Alcune abitudini richiedono tempo.;RIFLESSIONE;discernimento;P001-B16;4;square triangle diamond circle;alcune | abitudini | richiedono | tempo
+P001-0396;Alcune convinzioni richiedono verifica.;RIFLESSIONE;discernimento;P001-B16;4;square triangle diamond circle;alcune | convinzioni | richiedono | verifica
+P001-0397;Alcune convinzioni richiedono revisione.;RIFLESSIONE;discernimento;P001-B16;4;square triangle diamond circle;alcune | convinzioni | richiedono | revisione
+P001-0398;Alcune convinzioni richiedono ripensamento.;RIFLESSIONE;discernimento;P001-B16;4;square triangle diamond circle;alcune | convinzioni | richiedono | ripensamento
+P001-0399;Alcune convinzioni richiedono prudenza.;RIFLESSIONE;discernimento;P001-B16;4;square triangle diamond circle;alcune | convinzioni | richiedono | prudenza
+P001-0400;Alcune convinzioni richiedono tempo.;RIFLESSIONE;discernimento;P001-B16;4;square triangle diamond circle;alcune | convinzioni | richiedono | tempo
+P001-0401;Anche incertezze meritano ascolto.;RIFLESSIONE;fragilità;P001-B17;4;square triangle diamond circle;anche | incertezze | meritano | ascolto
+P001-0402;Anche incertezze meritano rispetto.;RIFLESSIONE;fragilità;P001-B17;4;square triangle diamond circle;anche | incertezze | meritano | rispetto
+P001-0403;Anche incertezze meritano comprensione.;RIFLESSIONE;fragilità;P001-B17;4;square triangle diamond circle;anche | incertezze | meritano | comprensione
+P001-0404;Anche incertezze meritano attenzione.;RIFLESSIONE;fragilità;P001-B17;4;square triangle diamond circle;anche | incertezze | meritano | attenzione
+P001-0405;Anche incertezze meritano accoglienza.;RIFLESSIONE;fragilità;P001-B17;4;square triangle diamond circle;anche | incertezze | meritano | accoglienza
+P001-0406;Anche fragilità meritano ascolto.;RIFLESSIONE;fragilità;P001-B17;4;square triangle diamond circle;anche | fragilità | meritano | ascolto
+P001-0407;Anche fragilità meritano rispetto.;RIFLESSIONE;fragilità;P001-B17;4;square triangle diamond circle;anche | fragilità | meritano | rispetto
+P001-0408;Anche fragilità meritano comprensione.;RIFLESSIONE;fragilità;P001-B17;4;square triangle diamond circle;anche | fragilità | meritano | comprensione
+P001-0409;Anche fragilità meritano attenzione.;RIFLESSIONE;fragilità;P001-B17;4;square triangle diamond circle;anche | fragilità | meritano | attenzione
+P001-0410;Anche fragilità meritano accoglienza.;RIFLESSIONE;fragilità;P001-B17;4;square triangle diamond circle;anche | fragilità | meritano | accoglienza
+P001-0411;Anche esitazioni meritano ascolto.;RIFLESSIONE;fragilità;P001-B17;4;square triangle diamond circle;anche | esitazioni | meritano | ascolto
+P001-0412;Anche esitazioni meritano rispetto.;RIFLESSIONE;fragilità;P001-B17;4;square triangle diamond circle;anche | esitazioni | meritano | rispetto
+P001-0413;Anche esitazioni meritano comprensione.;RIFLESSIONE;fragilità;P001-B17;4;square triangle diamond circle;anche | esitazioni | meritano | comprensione
+P001-0414;Anche esitazioni meritano attenzione.;RIFLESSIONE;fragilità;P001-B17;4;square triangle diamond circle;anche | esitazioni | meritano | attenzione
+P001-0415;Anche esitazioni meritano accoglienza.;RIFLESSIONE;fragilità;P001-B17;4;square triangle diamond circle;anche | esitazioni | meritano | accoglienza
+P001-0416;Anche paure meritano ascolto.;RIFLESSIONE;fragilità;P001-B17;4;square triangle diamond circle;anche | paure | meritano | ascolto
+P001-0417;Anche paure meritano rispetto.;RIFLESSIONE;fragilità;P001-B17;4;square triangle diamond circle;anche | paure | meritano | rispetto
+P001-0418;Anche paure meritano comprensione.;RIFLESSIONE;fragilità;P001-B17;4;square triangle diamond circle;anche | paure | meritano | comprensione
+P001-0419;Anche paure meritano attenzione.;RIFLESSIONE;fragilità;P001-B17;4;square triangle diamond circle;anche | paure | meritano | attenzione
+P001-0420;Anche paure meritano accoglienza.;RIFLESSIONE;fragilità;P001-B17;4;square triangle diamond circle;anche | paure | meritano | accoglienza
+P001-0421;Anche contraddizioni meritano ascolto.;RIFLESSIONE;fragilità;P001-B17;4;square triangle diamond circle;anche | contraddizioni | meritano | ascolto
+P001-0422;Anche contraddizioni meritano rispetto.;RIFLESSIONE;fragilità;P001-B17;4;square triangle diamond circle;anche | contraddizioni | meritano | rispetto
+P001-0423;Anche contraddizioni meritano comprensione.;RIFLESSIONE;fragilità;P001-B17;4;square triangle diamond circle;anche | contraddizioni | meritano | comprensione
+P001-0424;Anche contraddizioni meritano attenzione.;RIFLESSIONE;fragilità;P001-B17;4;square triangle diamond circle;anche | contraddizioni | meritano | attenzione
+P001-0425;Anche contraddizioni meritano accoglienza.;RIFLESSIONE;fragilità;P001-B17;4;square triangle diamond circle;anche | contraddizioni | meritano | accoglienza
+P001-0426;La calma restituisce respiro.;RIFLESSIONE;presenza;P001-B18;4;square triangle diamond circle;la | calma | restituisce | respiro
+P001-0427;La calma restituisce prospettiva.;RIFLESSIONE;presenza;P001-B18;4;square triangle diamond circle;la | calma | restituisce | prospettiva
+P001-0428;La calma restituisce spazio.;RIFLESSIONE;presenza;P001-B18;4;square triangle diamond circle;la | calma | restituisce | spazio
+P001-0429;La calma restituisce misura.;RIFLESSIONE;presenza;P001-B18;4;square triangle diamond circle;la | calma | restituisce | misura
+P001-0430;La calma restituisce lucidità.;RIFLESSIONE;presenza;P001-B18;4;square triangle diamond circle;la | calma | restituisce | lucidità
+P001-0431;La quiete restituisce respiro.;RIFLESSIONE;presenza;P001-B18;4;square triangle diamond circle;la | quiete | restituisce | respiro
+P001-0432;La quiete restituisce prospettiva.;RIFLESSIONE;presenza;P001-B18;4;square triangle diamond circle;la | quiete | restituisce | prospettiva
+P001-0433;La quiete restituisce spazio.;RIFLESSIONE;presenza;P001-B18;4;square triangle diamond circle;la | quiete | restituisce | spazio
+P001-0434;La quiete restituisce misura.;RIFLESSIONE;presenza;P001-B18;4;square triangle diamond circle;la | quiete | restituisce | misura
+P001-0435;La quiete restituisce lucidità.;RIFLESSIONE;presenza;P001-B18;4;square triangle diamond circle;la | quiete | restituisce | lucidità
+P001-0436;La lentezza restituisce respiro.;RIFLESSIONE;presenza;P001-B18;4;square triangle diamond circle;la | lentezza | restituisce | respiro
+P001-0437;La lentezza restituisce prospettiva.;RIFLESSIONE;presenza;P001-B18;4;square triangle diamond circle;la | lentezza | restituisce | prospettiva
+P001-0438;La lentezza restituisce spazio.;RIFLESSIONE;presenza;P001-B18;4;square triangle diamond circle;la | lentezza | restituisce | spazio
+P001-0439;La lentezza restituisce misura.;RIFLESSIONE;presenza;P001-B18;4;square triangle diamond circle;la | lentezza | restituisce | misura
+P001-0440;La lentezza restituisce lucidità.;RIFLESSIONE;presenza;P001-B18;4;square triangle diamond circle;la | lentezza | restituisce | lucidità
+P001-0441;La solitudine restituisce respiro.;RIFLESSIONE;presenza;P001-B18;4;square triangle diamond circle;la | solitudine | restituisce | respiro
+P001-0442;La solitudine restituisce prospettiva.;RIFLESSIONE;presenza;P001-B18;4;square triangle diamond circle;la | solitudine | restituisce | prospettiva
+P001-0443;La solitudine restituisce spazio.;RIFLESSIONE;presenza;P001-B18;4;square triangle diamond circle;la | solitudine | restituisce | spazio
+P001-0444;La solitudine restituisce misura.;RIFLESSIONE;presenza;P001-B18;4;square triangle diamond circle;la | solitudine | restituisce | misura
+P001-0445;La solitudine restituisce lucidità.;RIFLESSIONE;presenza;P001-B18;4;square triangle diamond circle;la | solitudine | restituisce | lucidità
+P001-0446;La contemplazione restituisce respiro.;RIFLESSIONE;presenza;P001-B18;4;square triangle diamond circle;la | contemplazione | restituisce | respiro
+P001-0447;La contemplazione restituisce prospettiva.;RIFLESSIONE;presenza;P001-B18;4;square triangle diamond circle;la | contemplazione | restituisce | prospettiva
+P001-0448;La contemplazione restituisce spazio.;RIFLESSIONE;presenza;P001-B18;4;square triangle diamond circle;la | contemplazione | restituisce | spazio
+P001-0449;La contemplazione restituisce misura.;RIFLESSIONE;presenza;P001-B18;4;square triangle diamond circle;la | contemplazione | restituisce | misura
+P001-0450;La contemplazione restituisce lucidità.;RIFLESSIONE;presenza;P001-B18;4;square triangle diamond circle;la | contemplazione | restituisce | lucidità
+P001-0451;Ogni libertà comporta responsabilità.;RIFLESSIONE;libertà;P001-B19;4;square triangle diamond circle;ogni | libertà | comporta | responsabilità
+P001-0452;Ogni libertà comporta incertezza.;RIFLESSIONE;libertà;P001-B19;4;square triangle diamond circle;ogni | libertà | comporta | incertezza
+P001-0453;Ogni libertà comporta conseguenze.;RIFLESSIONE;libertà;P001-B19;4;square triangle diamond circle;ogni | libertà | comporta | conseguenze
+P001-0454;Ogni libertà comporta possibilità.;RIFLESSIONE;libertà;P001-B19;4;square triangle diamond circle;ogni | libertà | comporta | possibilità
+P001-0455;Ogni libertà comporta limiti.;RIFLESSIONE;libertà;P001-B19;4;square triangle diamond circle;ogni | libertà | comporta | limiti
+P001-0456;Ogni scelta comporta responsabilità.;RIFLESSIONE;libertà;P001-B19;4;square triangle diamond circle;ogni | scelta | comporta | responsabilità
+P001-0457;Ogni scelta comporta incertezza.;RIFLESSIONE;libertà;P001-B19;4;square triangle diamond circle;ogni | scelta | comporta | incertezza
+P001-0458;Ogni scelta comporta conseguenze.;RIFLESSIONE;libertà;P001-B19;4;square triangle diamond circle;ogni | scelta | comporta | conseguenze
+P001-0459;Ogni scelta comporta possibilità.;RIFLESSIONE;libertà;P001-B19;4;square triangle diamond circle;ogni | scelta | comporta | possibilità
+P001-0460;Ogni scelta comporta limiti.;RIFLESSIONE;libertà;P001-B19;4;square triangle diamond circle;ogni | scelta | comporta | limiti
+P001-0461;Ogni promessa comporta responsabilità.;RIFLESSIONE;libertà;P001-B19;4;square triangle diamond circle;ogni | promessa | comporta | responsabilità
+P001-0462;Ogni promessa comporta incertezza.;RIFLESSIONE;libertà;P001-B19;4;square triangle diamond circle;ogni | promessa | comporta | incertezza
+P001-0463;Ogni promessa comporta conseguenze.;RIFLESSIONE;libertà;P001-B19;4;square triangle diamond circle;ogni | promessa | comporta | conseguenze
+P001-0464;Ogni promessa comporta possibilità.;RIFLESSIONE;libertà;P001-B19;4;square triangle diamond circle;ogni | promessa | comporta | possibilità
+P001-0465;Ogni promessa comporta limiti.;RIFLESSIONE;libertà;P001-B19;4;square triangle diamond circle;ogni | promessa | comporta | limiti
+P001-0466;Ogni partenza comporta responsabilità.;RIFLESSIONE;libertà;P001-B19;4;square triangle diamond circle;ogni | partenza | comporta | responsabilità
+P001-0467;Ogni partenza comporta incertezza.;RIFLESSIONE;libertà;P001-B19;4;square triangle diamond circle;ogni | partenza | comporta | incertezza
+P001-0468;Ogni partenza comporta conseguenze.;RIFLESSIONE;libertà;P001-B19;4;square triangle diamond circle;ogni | partenza | comporta | conseguenze
+P001-0469;Ogni partenza comporta possibilità.;RIFLESSIONE;libertà;P001-B19;4;square triangle diamond circle;ogni | partenza | comporta | possibilità
+P001-0470;Ogni partenza comporta limiti.;RIFLESSIONE;libertà;P001-B19;4;square triangle diamond circle;ogni | partenza | comporta | limiti
+P001-0471;Ogni decisione comporta responsabilità.;RIFLESSIONE;libertà;P001-B19;4;square triangle diamond circle;ogni | decisione | comporta | responsabilità
+P001-0472;Ogni decisione comporta incertezza.;RIFLESSIONE;libertà;P001-B19;4;square triangle diamond circle;ogni | decisione | comporta | incertezza
+P001-0473;Ogni decisione comporta conseguenze.;RIFLESSIONE;libertà;P001-B19;4;square triangle diamond circle;ogni | decisione | comporta | conseguenze
+P001-0474;Ogni decisione comporta possibilità.;RIFLESSIONE;libertà;P001-B19;4;square triangle diamond circle;ogni | decisione | comporta | possibilità
+P001-0475;Ogni decisione comporta limiti.;RIFLESSIONE;libertà;P001-B19;4;square triangle diamond circle;ogni | decisione | comporta | limiti
+P001-0476;Il dialogo richiede libertà.;RIFLESSIONE;relazioni;P001-B20;4;square triangle diamond circle;il | dialogo | richiede | libertà
+P001-0477;Il dialogo richiede tempo.;RIFLESSIONE;relazioni;P001-B20;4;square triangle diamond circle;il | dialogo | richiede | tempo
+P001-0478;Il dialogo richiede ascolto.;RIFLESSIONE;relazioni;P001-B20;4;square triangle diamond circle;il | dialogo | richiede | ascolto
+P001-0479;Il dialogo richiede misura.;RIFLESSIONE;relazioni;P001-B20;4;square triangle diamond circle;il | dialogo | richiede | misura
+P001-0480;Il dialogo richiede consapevolezza.;RIFLESSIONE;relazioni;P001-B20;4;square triangle diamond circle;il | dialogo | richiede | consapevolezza
+P001-0481;Il rispetto richiede libertà.;RIFLESSIONE;relazioni;P001-B20;4;square triangle diamond circle;il | rispetto | richiede | libertà
+P001-0482;Il rispetto richiede tempo.;RIFLESSIONE;relazioni;P001-B20;4;square triangle diamond circle;il | rispetto | richiede | tempo
+P001-0483;Il rispetto richiede ascolto.;RIFLESSIONE;relazioni;P001-B20;4;square triangle diamond circle;il | rispetto | richiede | ascolto
+P001-0484;Il rispetto richiede misura.;RIFLESSIONE;relazioni;P001-B20;4;square triangle diamond circle;il | rispetto | richiede | misura
+P001-0485;Il rispetto richiede consapevolezza.;RIFLESSIONE;relazioni;P001-B20;4;square triangle diamond circle;il | rispetto | richiede | consapevolezza
+P001-0486;Il perdono richiede libertà.;RIFLESSIONE;relazioni;P001-B20;4;square triangle diamond circle;il | perdono | richiede | libertà
+P001-0487;Il perdono richiede tempo.;RIFLESSIONE;relazioni;P001-B20;4;square triangle diamond circle;il | perdono | richiede | tempo
+P001-0488;Il perdono richiede ascolto.;RIFLESSIONE;relazioni;P001-B20;4;square triangle diamond circle;il | perdono | richiede | ascolto
+P001-0489;Il perdono richiede misura.;RIFLESSIONE;relazioni;P001-B20;4;square triangle diamond circle;il | perdono | richiede | misura
+P001-0490;Il perdono richiede consapevolezza.;RIFLESSIONE;relazioni;P001-B20;4;square triangle diamond circle;il | perdono | richiede | consapevolezza
+P001-0491;Il dissenso richiede libertà.;RIFLESSIONE;relazioni;P001-B20;4;square triangle diamond circle;il | dissenso | richiede | libertà
+P001-0492;Il dissenso richiede tempo.;RIFLESSIONE;relazioni;P001-B20;4;square triangle diamond circle;il | dissenso | richiede | tempo
+P001-0493;Il dissenso richiede ascolto.;RIFLESSIONE;relazioni;P001-B20;4;square triangle diamond circle;il | dissenso | richiede | ascolto
+P001-0494;Il dissenso richiede misura.;RIFLESSIONE;relazioni;P001-B20;4;square triangle diamond circle;il | dissenso | richiede | misura
+P001-0495;Il dissenso richiede consapevolezza.;RIFLESSIONE;relazioni;P001-B20;4;square triangle diamond circle;il | dissenso | richiede | consapevolezza
+P001-0496;Il confronto richiede libertà.;RIFLESSIONE;relazioni;P001-B20;4;square triangle diamond circle;il | confronto | richiede | libertà
+P001-0497;Il confronto richiede tempo.;RIFLESSIONE;relazioni;P001-B20;4;square triangle diamond circle;il | confronto | richiede | tempo
+P001-0498;Il confronto richiede ascolto.;RIFLESSIONE;relazioni;P001-B20;4;square triangle diamond circle;il | confronto | richiede | ascolto
+P001-0499;Il confronto richiede misura.;RIFLESSIONE;relazioni;P001-B20;4;square triangle diamond circle;il | confronto | richiede | misura
+P001-0500;Il confronto richiede consapevolezza.;RIFLESSIONE;relazioni;P001-B20;4;square triangle diamond circle;il | confronto | richiede | consapevolezza
+P001-0501;Gli errori insegnano prudenza.;RIFLESSIONE;apprendimento;P001-B21;4;square triangle diamond circle;gli | errori | insegnano | prudenza
+P001-0502;Gli errori insegnano umiltà.;RIFLESSIONE;apprendimento;P001-B21;4;square triangle diamond circle;gli | errori | insegnano | umiltà
+P001-0503;Gli errori insegnano pazienza.;RIFLESSIONE;apprendimento;P001-B21;4;square triangle diamond circle;gli | errori | insegnano | pazienza
+P001-0504;Gli errori insegnano flessibilità.;RIFLESSIONE;apprendimento;P001-B21;4;square triangle diamond circle;gli | errori | insegnano | flessibilità
+P001-0505;Gli errori insegnano discernimento.;RIFLESSIONE;apprendimento;P001-B21;4;square triangle diamond circle;gli | errori | insegnano | discernimento
+P001-0506;Gli imprevisti insegnano prudenza.;RIFLESSIONE;apprendimento;P001-B21;4;square triangle diamond circle;gli | imprevisti | insegnano | prudenza
+P001-0507;Gli imprevisti insegnano umiltà.;RIFLESSIONE;apprendimento;P001-B21;4;square triangle diamond circle;gli | imprevisti | insegnano | umiltà
+P001-0508;Gli imprevisti insegnano pazienza.;RIFLESSIONE;apprendimento;P001-B21;4;square triangle diamond circle;gli | imprevisti | insegnano | pazienza
+P001-0509;Gli imprevisti insegnano flessibilità.;RIFLESSIONE;apprendimento;P001-B21;4;square triangle diamond circle;gli | imprevisti | insegnano | flessibilità
+P001-0510;Gli imprevisti insegnano discernimento.;RIFLESSIONE;apprendimento;P001-B21;4;square triangle diamond circle;gli | imprevisti | insegnano | discernimento
+P001-0511;Gli ostacoli insegnano prudenza.;RIFLESSIONE;apprendimento;P001-B21;4;square triangle diamond circle;gli | ostacoli | insegnano | prudenza
+P001-0512;Gli ostacoli insegnano umiltà.;RIFLESSIONE;apprendimento;P001-B21;4;square triangle diamond circle;gli | ostacoli | insegnano | umiltà
+P001-0513;Gli ostacoli insegnano pazienza.;RIFLESSIONE;apprendimento;P001-B21;4;square triangle diamond circle;gli | ostacoli | insegnano | pazienza
+P001-0514;Gli ostacoli insegnano flessibilità.;RIFLESSIONE;apprendimento;P001-B21;4;square triangle diamond circle;gli | ostacoli | insegnano | flessibilità
+P001-0515;Gli ostacoli insegnano discernimento.;RIFLESSIONE;apprendimento;P001-B21;4;square triangle diamond circle;gli | ostacoli | insegnano | discernimento
+P001-0516;Gli incontri insegnano prudenza.;RIFLESSIONE;apprendimento;P001-B21;4;square triangle diamond circle;gli | incontri | insegnano | prudenza
+P001-0517;Gli incontri insegnano umiltà.;RIFLESSIONE;apprendimento;P001-B21;4;square triangle diamond circle;gli | incontri | insegnano | umiltà
+P001-0518;Gli incontri insegnano pazienza.;RIFLESSIONE;apprendimento;P001-B21;4;square triangle diamond circle;gli | incontri | insegnano | pazienza
+P001-0519;Gli incontri insegnano flessibilità.;RIFLESSIONE;apprendimento;P001-B21;4;square triangle diamond circle;gli | incontri | insegnano | flessibilità
+P001-0520;Gli incontri insegnano discernimento.;RIFLESSIONE;apprendimento;P001-B21;4;square triangle diamond circle;gli | incontri | insegnano | discernimento
+P001-0521;Gli insuccessi insegnano prudenza.;RIFLESSIONE;apprendimento;P001-B21;4;square triangle diamond circle;gli | insuccessi | insegnano | prudenza
+P001-0522;Gli insuccessi insegnano umiltà.;RIFLESSIONE;apprendimento;P001-B21;4;square triangle diamond circle;gli | insuccessi | insegnano | umiltà
+P001-0523;Gli insuccessi insegnano pazienza.;RIFLESSIONE;apprendimento;P001-B21;4;square triangle diamond circle;gli | insuccessi | insegnano | pazienza
+P001-0524;Gli insuccessi insegnano flessibilità.;RIFLESSIONE;apprendimento;P001-B21;4;square triangle diamond circle;gli | insuccessi | insegnano | flessibilità
+P001-0525;Gli insuccessi insegnano discernimento.;RIFLESSIONE;apprendimento;P001-B21;4;square triangle diamond circle;gli | insuccessi | insegnano | discernimento
+P001-0526;Ogni stagione conosce mutamenti.;RIFLESSIONE;natura;P001-B22;4;square triangle diamond circle;ogni | stagione | conosce | mutamenti
+P001-0527;Ogni stagione conosce limiti.;RIFLESSIONE;natura;P001-B22;4;square triangle diamond circle;ogni | stagione | conosce | limiti
+P001-0528;Ogni stagione conosce passaggi.;RIFLESSIONE;natura;P001-B22;4;square triangle diamond circle;ogni | stagione | conosce | passaggi
+P001-0529;Ogni stagione conosce confini.;RIFLESSIONE;natura;P001-B22;4;square triangle diamond circle;ogni | stagione | conosce | confini
+P001-0530;Ogni stagione conosce trasformazioni.;RIFLESSIONE;natura;P001-B22;4;square triangle diamond circle;ogni | stagione | conosce | trasformazioni
+P001-0531;Ogni radice conosce mutamenti.;RIFLESSIONE;natura;P001-B22;4;square triangle diamond circle;ogni | radice | conosce | mutamenti
+P001-0532;Ogni radice conosce limiti.;RIFLESSIONE;natura;P001-B22;4;square triangle diamond circle;ogni | radice | conosce | limiti
+P001-0533;Ogni radice conosce passaggi.;RIFLESSIONE;natura;P001-B22;4;square triangle diamond circle;ogni | radice | conosce | passaggi
+P001-0534;Ogni radice conosce confini.;RIFLESSIONE;natura;P001-B22;4;square triangle diamond circle;ogni | radice | conosce | confini
+P001-0535;Ogni radice conosce trasformazioni.;RIFLESSIONE;natura;P001-B22;4;square triangle diamond circle;ogni | radice | conosce | trasformazioni
+P001-0536;Ogni riva conosce mutamenti.;RIFLESSIONE;natura;P001-B22;4;square triangle diamond circle;ogni | riva | conosce | mutamenti
+P001-0537;Ogni riva conosce limiti.;RIFLESSIONE;natura;P001-B22;4;square triangle diamond circle;ogni | riva | conosce | limiti
+P001-0538;Ogni riva conosce passaggi.;RIFLESSIONE;natura;P001-B22;4;square triangle diamond circle;ogni | riva | conosce | passaggi
+P001-0539;Ogni riva conosce confini.;RIFLESSIONE;natura;P001-B22;4;square triangle diamond circle;ogni | riva | conosce | confini
+P001-0540;Ogni riva conosce trasformazioni.;RIFLESSIONE;natura;P001-B22;4;square triangle diamond circle;ogni | riva | conosce | trasformazioni
+P001-0541;Ogni onda conosce mutamenti.;RIFLESSIONE;natura;P001-B22;4;square triangle diamond circle;ogni | onda | conosce | mutamenti
+P001-0542;Ogni onda conosce limiti.;RIFLESSIONE;natura;P001-B22;4;square triangle diamond circle;ogni | onda | conosce | limiti
+P001-0543;Ogni onda conosce passaggi.;RIFLESSIONE;natura;P001-B22;4;square triangle diamond circle;ogni | onda | conosce | passaggi
+P001-0544;Ogni onda conosce confini.;RIFLESSIONE;natura;P001-B22;4;square triangle diamond circle;ogni | onda | conosce | confini
+P001-0545;Ogni onda conosce trasformazioni.;RIFLESSIONE;natura;P001-B22;4;square triangle diamond circle;ogni | onda | conosce | trasformazioni
+P001-0546;Ogni ombra conosce mutamenti.;RIFLESSIONE;natura;P001-B22;4;square triangle diamond circle;ogni | ombra | conosce | mutamenti
+P001-0547;Ogni ombra conosce limiti.;RIFLESSIONE;natura;P001-B22;4;square triangle diamond circle;ogni | ombra | conosce | limiti
+P001-0548;Ogni ombra conosce passaggi.;RIFLESSIONE;natura;P001-B22;4;square triangle diamond circle;ogni | ombra | conosce | passaggi
+P001-0549;Ogni ombra conosce confini.;RIFLESSIONE;natura;P001-B22;4;square triangle diamond circle;ogni | ombra | conosce | confini
+P001-0550;Ogni ombra conosce trasformazioni.;RIFLESSIONE;natura;P001-B22;4;square triangle diamond circle;ogni | ombra | conosce | trasformazioni
+P001-0551;Certi desideri nascondono bisogni.;RIFLESSIONE;desiderio;P001-B23;4;square triangle diamond circle;certi | desideri | nascondono | bisogni
+P001-0552;Certi desideri nascondono domande.;RIFLESSIONE;desiderio;P001-B23;4;square triangle diamond circle;certi | desideri | nascondono | domande
+P001-0553;Certi desideri nascondono aspettative.;RIFLESSIONE;desiderio;P001-B23;4;square triangle diamond circle;certi | desideri | nascondono | aspettative
+P001-0554;Certi desideri nascondono contraddizioni.;RIFLESSIONE;desiderio;P001-B23;4;square triangle diamond circle;certi | desideri | nascondono | contraddizioni
+P001-0555;Certi desideri nascondono fragilità.;RIFLESSIONE;desiderio;P001-B23;4;square triangle diamond circle;certi | desideri | nascondono | fragilità
+P001-0556;Certi progetti nascondono bisogni.;RIFLESSIONE;desiderio;P001-B23;4;square triangle diamond circle;certi | progetti | nascondono | bisogni
+P001-0557;Certi progetti nascondono domande.;RIFLESSIONE;desiderio;P001-B23;4;square triangle diamond circle;certi | progetti | nascondono | domande
+P001-0558;Certi progetti nascondono aspettative.;RIFLESSIONE;desiderio;P001-B23;4;square triangle diamond circle;certi | progetti | nascondono | aspettative
+P001-0559;Certi progetti nascondono contraddizioni.;RIFLESSIONE;desiderio;P001-B23;4;square triangle diamond circle;certi | progetti | nascondono | contraddizioni
+P001-0560;Certi progetti nascondono fragilità.;RIFLESSIONE;desiderio;P001-B23;4;square triangle diamond circle;certi | progetti | nascondono | fragilità
+P001-0561;Certi sogni nascondono bisogni.;RIFLESSIONE;desiderio;P001-B23;4;square triangle diamond circle;certi | sogni | nascondono | bisogni
+P001-0562;Certi sogni nascondono domande.;RIFLESSIONE;desiderio;P001-B23;4;square triangle diamond circle;certi | sogni | nascondono | domande
+P001-0563;Certi sogni nascondono aspettative.;RIFLESSIONE;desiderio;P001-B23;4;square triangle diamond circle;certi | sogni | nascondono | aspettative
+P001-0564;Certi sogni nascondono contraddizioni.;RIFLESSIONE;desiderio;P001-B23;4;square triangle diamond circle;certi | sogni | nascondono | contraddizioni
+P001-0565;Certi sogni nascondono fragilità.;RIFLESSIONE;desiderio;P001-B23;4;square triangle diamond circle;certi | sogni | nascondono | fragilità
+P001-0566;Certi timori nascondono bisogni.;RIFLESSIONE;desiderio;P001-B23;4;square triangle diamond circle;certi | timori | nascondono | bisogni
+P001-0567;Certi timori nascondono domande.;RIFLESSIONE;desiderio;P001-B23;4;square triangle diamond circle;certi | timori | nascondono | domande
+P001-0568;Certi timori nascondono aspettative.;RIFLESSIONE;desiderio;P001-B23;4;square triangle diamond circle;certi | timori | nascondono | aspettative
+P001-0569;Certi timori nascondono contraddizioni.;RIFLESSIONE;desiderio;P001-B23;4;square triangle diamond circle;certi | timori | nascondono | contraddizioni
+P001-0570;Certi timori nascondono fragilità.;RIFLESSIONE;desiderio;P001-B23;4;square triangle diamond circle;certi | timori | nascondono | fragilità
+P001-0571;Certi rimpianti nascondono bisogni.;RIFLESSIONE;desiderio;P001-B23;4;square triangle diamond circle;certi | rimpianti | nascondono | bisogni
+P001-0572;Certi rimpianti nascondono domande.;RIFLESSIONE;desiderio;P001-B23;4;square triangle diamond circle;certi | rimpianti | nascondono | domande
+P001-0573;Certi rimpianti nascondono aspettative.;RIFLESSIONE;desiderio;P001-B23;4;square triangle diamond circle;certi | rimpianti | nascondono | aspettative
+P001-0574;Certi rimpianti nascondono contraddizioni.;RIFLESSIONE;desiderio;P001-B23;4;square triangle diamond circle;certi | rimpianti | nascondono | contraddizioni
+P001-0575;Certi rimpianti nascondono fragilità.;RIFLESSIONE;desiderio;P001-B23;4;square triangle diamond circle;certi | rimpianti | nascondono | fragilità
+P001-0576;Le scelte raccontano valori.;RIFLESSIONE;identità;P001-B24;4;square triangle diamond circle;le | scelte | raccontano | valori
+P001-0577;Le scelte raccontano timori.;RIFLESSIONE;identità;P001-B24;4;square triangle diamond circle;le | scelte | raccontano | timori
+P001-0578;Le scelte raccontano desideri.;RIFLESSIONE;identità;P001-B24;4;square triangle diamond circle;le | scelte | raccontano | desideri
+P001-0579;Le scelte raccontano bisogni.;RIFLESSIONE;identità;P001-B24;4;square triangle diamond circle;le | scelte | raccontano | bisogni
+P001-0580;Le scelte raccontano aspirazioni.;RIFLESSIONE;identità;P001-B24;4;square triangle diamond circle;le | scelte | raccontano | aspirazioni
+P001-0581;Le abitudini raccontano valori.;RIFLESSIONE;identità;P001-B24;4;square triangle diamond circle;le | abitudini | raccontano | valori
+P001-0582;Le abitudini raccontano timori.;RIFLESSIONE;identità;P001-B24;4;square triangle diamond circle;le | abitudini | raccontano | timori
+P001-0583;Le abitudini raccontano desideri.;RIFLESSIONE;identità;P001-B24;4;square triangle diamond circle;le | abitudini | raccontano | desideri
+P001-0584;Le abitudini raccontano bisogni.;RIFLESSIONE;identità;P001-B24;4;square triangle diamond circle;le | abitudini | raccontano | bisogni
+P001-0585;Le abitudini raccontano aspirazioni.;RIFLESSIONE;identità;P001-B24;4;square triangle diamond circle;le | abitudini | raccontano | aspirazioni
+P001-0586;Le esitazioni raccontano valori.;RIFLESSIONE;identità;P001-B24;4;square triangle diamond circle;le | esitazioni | raccontano | valori
+P001-0587;Le esitazioni raccontano timori.;RIFLESSIONE;identità;P001-B24;4;square triangle diamond circle;le | esitazioni | raccontano | timori
+P001-0588;Le esitazioni raccontano desideri.;RIFLESSIONE;identità;P001-B24;4;square triangle diamond circle;le | esitazioni | raccontano | desideri
+P001-0589;Le esitazioni raccontano bisogni.;RIFLESSIONE;identità;P001-B24;4;square triangle diamond circle;le | esitazioni | raccontano | bisogni
+P001-0590;Le esitazioni raccontano aspirazioni.;RIFLESSIONE;identità;P001-B24;4;square triangle diamond circle;le | esitazioni | raccontano | aspirazioni
+P001-0591;Le rinunce raccontano valori.;RIFLESSIONE;identità;P001-B24;4;square triangle diamond circle;le | rinunce | raccontano | valori
+P001-0592;Le rinunce raccontano timori.;RIFLESSIONE;identità;P001-B24;4;square triangle diamond circle;le | rinunce | raccontano | timori
+P001-0593;Le rinunce raccontano desideri.;RIFLESSIONE;identità;P001-B24;4;square triangle diamond circle;le | rinunce | raccontano | desideri
+P001-0594;Le rinunce raccontano bisogni.;RIFLESSIONE;identità;P001-B24;4;square triangle diamond circle;le | rinunce | raccontano | bisogni
+P001-0595;Le rinunce raccontano aspirazioni.;RIFLESSIONE;identità;P001-B24;4;square triangle diamond circle;le | rinunce | raccontano | aspirazioni
+P001-0596;Le preferenze raccontano valori.;RIFLESSIONE;identità;P001-B24;4;square triangle diamond circle;le | preferenze | raccontano | valori
+P001-0597;Le preferenze raccontano timori.;RIFLESSIONE;identità;P001-B24;4;square triangle diamond circle;le | preferenze | raccontano | timori
+P001-0598;Le preferenze raccontano desideri.;RIFLESSIONE;identità;P001-B24;4;square triangle diamond circle;le | preferenze | raccontano | desideri
+P001-0599;Le preferenze raccontano bisogni.;RIFLESSIONE;identità;P001-B24;4;square triangle diamond circle;le | preferenze | raccontano | bisogni
+P001-0600;Le preferenze raccontano aspirazioni.;RIFLESSIONE;identità;P001-B24;4;square triangle diamond circle;le | preferenze | raccontano | aspirazioni
+P001-0601;Nessuna promessa garantisce armonia.;RIFLESSIONE;fiducia;P001-B25;4;square triangle diamond circle;nessuna | promessa | garantisce | armonia
+P001-0602;Nessuna promessa garantisce serenità.;RIFLESSIONE;fiducia;P001-B25;4;square triangle diamond circle;nessuna | promessa | garantisce | serenità
+P001-0603;Nessuna promessa garantisce reciprocità.;RIFLESSIONE;fiducia;P001-B25;4;square triangle diamond circle;nessuna | promessa | garantisce | reciprocità
+P001-0604;Nessuna promessa garantisce stabilità.;RIFLESSIONE;fiducia;P001-B25;4;square triangle diamond circle;nessuna | promessa | garantisce | stabilità
+P001-0605;Nessuna promessa garantisce comprensione.;RIFLESSIONE;fiducia;P001-B25;4;square triangle diamond circle;nessuna | promessa | garantisce | comprensione
+P001-0606;Nessuna certezza garantisce armonia.;RIFLESSIONE;fiducia;P001-B25;4;square triangle diamond circle;nessuna | certezza | garantisce | armonia
+P001-0607;Nessuna certezza garantisce serenità.;RIFLESSIONE;fiducia;P001-B25;4;square triangle diamond circle;nessuna | certezza | garantisce | serenità
+P001-0608;Nessuna certezza garantisce reciprocità.;RIFLESSIONE;fiducia;P001-B25;4;square triangle diamond circle;nessuna | certezza | garantisce | reciprocità
+P001-0609;Nessuna certezza garantisce stabilità.;RIFLESSIONE;fiducia;P001-B25;4;square triangle diamond circle;nessuna | certezza | garantisce | stabilità
+P001-0610;Nessuna certezza garantisce comprensione.;RIFLESSIONE;fiducia;P001-B25;4;square triangle diamond circle;nessuna | certezza | garantisce | comprensione
+P001-0611;Nessuna convinzione garantisce armonia.;RIFLESSIONE;fiducia;P001-B25;4;square triangle diamond circle;nessuna | convinzione | garantisce | armonia
+P001-0612;Nessuna convinzione garantisce serenità.;RIFLESSIONE;fiducia;P001-B25;4;square triangle diamond circle;nessuna | convinzione | garantisce | serenità
+P001-0613;Nessuna convinzione garantisce reciprocità.;RIFLESSIONE;fiducia;P001-B25;4;square triangle diamond circle;nessuna | convinzione | garantisce | reciprocità
+P001-0614;Nessuna convinzione garantisce stabilità.;RIFLESSIONE;fiducia;P001-B25;4;square triangle diamond circle;nessuna | convinzione | garantisce | stabilità
+P001-0615;Nessuna convinzione garantisce comprensione.;RIFLESSIONE;fiducia;P001-B25;4;square triangle diamond circle;nessuna | convinzione | garantisce | comprensione
+P001-0616;Nessuna previsione garantisce armonia.;RIFLESSIONE;fiducia;P001-B25;4;square triangle diamond circle;nessuna | previsione | garantisce | armonia
+P001-0617;Nessuna previsione garantisce serenità.;RIFLESSIONE;fiducia;P001-B25;4;square triangle diamond circle;nessuna | previsione | garantisce | serenità
+P001-0618;Nessuna previsione garantisce reciprocità.;RIFLESSIONE;fiducia;P001-B25;4;square triangle diamond circle;nessuna | previsione | garantisce | reciprocità
+P001-0619;Nessuna previsione garantisce stabilità.;RIFLESSIONE;fiducia;P001-B25;4;square triangle diamond circle;nessuna | previsione | garantisce | stabilità
+P001-0620;Nessuna previsione garantisce comprensione.;RIFLESSIONE;fiducia;P001-B25;4;square triangle diamond circle;nessuna | previsione | garantisce | comprensione
+P001-0621;Nessuna intenzione garantisce armonia.;RIFLESSIONE;fiducia;P001-B25;4;square triangle diamond circle;nessuna | intenzione | garantisce | armonia
+P001-0622;Nessuna intenzione garantisce serenità.;RIFLESSIONE;fiducia;P001-B25;4;square triangle diamond circle;nessuna | intenzione | garantisce | serenità
+P001-0623;Nessuna intenzione garantisce reciprocità.;RIFLESSIONE;fiducia;P001-B25;4;square triangle diamond circle;nessuna | intenzione | garantisce | reciprocità
+P001-0624;Nessuna intenzione garantisce stabilità.;RIFLESSIONE;fiducia;P001-B25;4;square triangle diamond circle;nessuna | intenzione | garantisce | stabilità
+P001-0625;Nessuna intenzione garantisce comprensione.;RIFLESSIONE;fiducia;P001-B25;4;square triangle diamond circle;nessuna | intenzione | garantisce | comprensione
+P001-0626;Il mondo conserva segreti.;RIFLESSIONE;mistero;P001-B26;4;square triangle diamond circle;il | mondo | conserva | segreti
+P001-0627;Il mondo conserva sorprese.;RIFLESSIONE;mistero;P001-B26;4;square triangle diamond circle;il | mondo | conserva | sorprese
+P001-0628;Il mondo conserva enigmi.;RIFLESSIONE;mistero;P001-B26;4;square triangle diamond circle;il | mondo | conserva | enigmi
+P001-0629;Il mondo conserva tracce.;RIFLESSIONE;mistero;P001-B26;4;square triangle diamond circle;il | mondo | conserva | tracce
+P001-0630;Il mondo conserva misteri.;RIFLESSIONE;mistero;P001-B26;4;square triangle diamond circle;il | mondo | conserva | misteri
+P001-0631;Il passato conserva segreti.;RIFLESSIONE;mistero;P001-B26;4;square triangle diamond circle;il | passato | conserva | segreti
+P001-0632;Il passato conserva sorprese.;RIFLESSIONE;mistero;P001-B26;4;square triangle diamond circle;il | passato | conserva | sorprese
+P001-0633;Il passato conserva enigmi.;RIFLESSIONE;mistero;P001-B26;4;square triangle diamond circle;il | passato | conserva | enigmi
+P001-0634;Il passato conserva tracce.;RIFLESSIONE;mistero;P001-B26;4;square triangle diamond circle;il | passato | conserva | tracce
+P001-0635;Il passato conserva misteri.;RIFLESSIONE;mistero;P001-B26;4;square triangle diamond circle;il | passato | conserva | misteri
+P001-0636;Il silenzio conserva segreti.;RIFLESSIONE;mistero;P001-B26;4;square triangle diamond circle;il | silenzio | conserva | segreti
+P001-0637;Il silenzio conserva sorprese.;RIFLESSIONE;mistero;P001-B26;4;square triangle diamond circle;il | silenzio | conserva | sorprese
+P001-0638;Il silenzio conserva enigmi.;RIFLESSIONE;mistero;P001-B26;4;square triangle diamond circle;il | silenzio | conserva | enigmi
+P001-0639;Il silenzio conserva tracce.;RIFLESSIONE;mistero;P001-B26;4;square triangle diamond circle;il | silenzio | conserva | tracce
+P001-0640;Il silenzio conserva misteri.;RIFLESSIONE;mistero;P001-B26;4;square triangle diamond circle;il | silenzio | conserva | misteri
+P001-0641;Il mare conserva segreti.;RIFLESSIONE;mistero;P001-B26;4;square triangle diamond circle;il | mare | conserva | segreti
+P001-0642;Il mare conserva sorprese.;RIFLESSIONE;mistero;P001-B26;4;square triangle diamond circle;il | mare | conserva | sorprese
+P001-0643;Il mare conserva enigmi.;RIFLESSIONE;mistero;P001-B26;4;square triangle diamond circle;il | mare | conserva | enigmi
+P001-0644;Il mare conserva tracce.;RIFLESSIONE;mistero;P001-B26;4;square triangle diamond circle;il | mare | conserva | tracce
+P001-0645;Il mare conserva misteri.;RIFLESSIONE;mistero;P001-B26;4;square triangle diamond circle;il | mare | conserva | misteri
+P001-0646;Il bosco conserva segreti.;RIFLESSIONE;mistero;P001-B26;4;square triangle diamond circle;il | bosco | conserva | segreti
+P001-0647;Il bosco conserva sorprese.;RIFLESSIONE;mistero;P001-B26;4;square triangle diamond circle;il | bosco | conserva | sorprese
+P001-0648;Il bosco conserva enigmi.;RIFLESSIONE;mistero;P001-B26;4;square triangle diamond circle;il | bosco | conserva | enigmi
+P001-0649;Il bosco conserva tracce.;RIFLESSIONE;mistero;P001-B26;4;square triangle diamond circle;il | bosco | conserva | tracce
+P001-0650;Il bosco conserva misteri.;RIFLESSIONE;mistero;P001-B26;4;square triangle diamond circle;il | bosco | conserva | misteri
+P001-0651;La fretta può offuscare giudizi.;RIFLESSIONE;emozioni;P001-B27;5;square triangle rectangle diamond circle;la | fretta | può | offuscare | giudizi
+P001-0652;La fretta può offuscare percezioni.;RIFLESSIONE;emozioni;P001-B27;5;square triangle rectangle diamond circle;la | fretta | può | offuscare | percezioni
+P001-0653;La fretta può offuscare ricordi.;RIFLESSIONE;emozioni;P001-B27;5;square triangle rectangle diamond circle;la | fretta | può | offuscare | ricordi
+P001-0654;La fretta può offuscare priorità.;RIFLESSIONE;emozioni;P001-B27;5;square triangle rectangle diamond circle;la | fretta | può | offuscare | priorità
+P001-0655;La fretta può offuscare intenzioni.;RIFLESSIONE;emozioni;P001-B27;5;square triangle rectangle diamond circle;la | fretta | può | offuscare | intenzioni
+P001-0656;La paura può offuscare giudizi.;RIFLESSIONE;emozioni;P001-B27;5;square triangle rectangle diamond circle;la | paura | può | offuscare | giudizi
+P001-0657;La paura può offuscare percezioni.;RIFLESSIONE;emozioni;P001-B27;5;square triangle rectangle diamond circle;la | paura | può | offuscare | percezioni
+P001-0658;La paura può offuscare ricordi.;RIFLESSIONE;emozioni;P001-B27;5;square triangle rectangle diamond circle;la | paura | può | offuscare | ricordi
+P001-0659;La paura può offuscare priorità.;RIFLESSIONE;emozioni;P001-B27;5;square triangle rectangle diamond circle;la | paura | può | offuscare | priorità
+P001-0660;La paura può offuscare intenzioni.;RIFLESSIONE;emozioni;P001-B27;5;square triangle rectangle diamond circle;la | paura | può | offuscare | intenzioni
+P001-0661;La rabbia può offuscare giudizi.;RIFLESSIONE;emozioni;P001-B27;5;square triangle rectangle diamond circle;la | rabbia | può | offuscare | giudizi
+P001-0662;La rabbia può offuscare percezioni.;RIFLESSIONE;emozioni;P001-B27;5;square triangle rectangle diamond circle;la | rabbia | può | offuscare | percezioni
+P001-0663;La rabbia può offuscare ricordi.;RIFLESSIONE;emozioni;P001-B27;5;square triangle rectangle diamond circle;la | rabbia | può | offuscare | ricordi
+P001-0664;La rabbia può offuscare priorità.;RIFLESSIONE;emozioni;P001-B27;5;square triangle rectangle diamond circle;la | rabbia | può | offuscare | priorità
+P001-0665;La rabbia può offuscare intenzioni.;RIFLESSIONE;emozioni;P001-B27;5;square triangle rectangle diamond circle;la | rabbia | può | offuscare | intenzioni
+P001-0666;La nostalgia può offuscare giudizi.;RIFLESSIONE;emozioni;P001-B27;5;square triangle rectangle diamond circle;la | nostalgia | può | offuscare | giudizi
+P001-0667;La nostalgia può offuscare percezioni.;RIFLESSIONE;emozioni;P001-B27;5;square triangle rectangle diamond circle;la | nostalgia | può | offuscare | percezioni
+P001-0668;La nostalgia può offuscare ricordi.;RIFLESSIONE;emozioni;P001-B27;5;square triangle rectangle diamond circle;la | nostalgia | può | offuscare | ricordi
+P001-0669;La nostalgia può offuscare priorità.;RIFLESSIONE;emozioni;P001-B27;5;square triangle rectangle diamond circle;la | nostalgia | può | offuscare | priorità
+P001-0670;La nostalgia può offuscare intenzioni.;RIFLESSIONE;emozioni;P001-B27;5;square triangle rectangle diamond circle;la | nostalgia | può | offuscare | intenzioni
+P001-0671;La stanchezza può offuscare giudizi.;RIFLESSIONE;emozioni;P001-B27;5;square triangle rectangle diamond circle;la | stanchezza | può | offuscare | giudizi
+P001-0672;La stanchezza può offuscare percezioni.;RIFLESSIONE;emozioni;P001-B27;5;square triangle rectangle diamond circle;la | stanchezza | può | offuscare | percezioni
+P001-0673;La stanchezza può offuscare ricordi.;RIFLESSIONE;emozioni;P001-B27;5;square triangle rectangle diamond circle;la | stanchezza | può | offuscare | ricordi
+P001-0674;La stanchezza può offuscare priorità.;RIFLESSIONE;emozioni;P001-B27;5;square triangle rectangle diamond circle;la | stanchezza | può | offuscare | priorità
+P001-0675;La stanchezza può offuscare intenzioni.;RIFLESSIONE;emozioni;P001-B27;5;square triangle rectangle diamond circle;la | stanchezza | può | offuscare | intenzioni
+P001-0676;Il dolore non decide tutto.;RIFLESSIONE;prospettiva;P001-B28;5;square triangle rectangle diamond circle;il | dolore | non | decide | tutto
+P001-0677;Il dolore non spiega tutto.;RIFLESSIONE;prospettiva;P001-B28;5;square triangle rectangle diamond circle;il | dolore | non | spiega | tutto
+P001-0678;Il dolore non definisce tutto.;RIFLESSIONE;prospettiva;P001-B28;5;square triangle rectangle diamond circle;il | dolore | non | definisce | tutto
+P001-0679;Il dolore non determina tutto.;RIFLESSIONE;prospettiva;P001-B28;5;square triangle rectangle diamond circle;il | dolore | non | determina | tutto
+P001-0680;Il dolore non racconta tutto.;RIFLESSIONE;prospettiva;P001-B28;5;square triangle rectangle diamond circle;il | dolore | non | racconta | tutto
+P001-0681;Il rimpianto non decide tutto.;RIFLESSIONE;prospettiva;P001-B28;5;square triangle rectangle diamond circle;il | rimpianto | non | decide | tutto
+P001-0682;Il rimpianto non spiega tutto.;RIFLESSIONE;prospettiva;P001-B28;5;square triangle rectangle diamond circle;il | rimpianto | non | spiega | tutto
+P001-0683;Il rimpianto non definisce tutto.;RIFLESSIONE;prospettiva;P001-B28;5;square triangle rectangle diamond circle;il | rimpianto | non | definisce | tutto
+P001-0684;Il rimpianto non determina tutto.;RIFLESSIONE;prospettiva;P001-B28;5;square triangle rectangle diamond circle;il | rimpianto | non | determina | tutto
+P001-0685;Il rimpianto non racconta tutto.;RIFLESSIONE;prospettiva;P001-B28;5;square triangle rectangle diamond circle;il | rimpianto | non | racconta | tutto
+P001-0686;Il dubbio non decide tutto.;RIFLESSIONE;prospettiva;P001-B28;5;square triangle rectangle diamond circle;il | dubbio | non | decide | tutto
+P001-0687;Il dubbio non spiega tutto.;RIFLESSIONE;prospettiva;P001-B28;5;square triangle rectangle diamond circle;il | dubbio | non | spiega | tutto
+P001-0688;Il dubbio non definisce tutto.;RIFLESSIONE;prospettiva;P001-B28;5;square triangle rectangle diamond circle;il | dubbio | non | definisce | tutto
+P001-0689;Il dubbio non determina tutto.;RIFLESSIONE;prospettiva;P001-B28;5;square triangle rectangle diamond circle;il | dubbio | non | determina | tutto
+P001-0690;Il dubbio non racconta tutto.;RIFLESSIONE;prospettiva;P001-B28;5;square triangle rectangle diamond circle;il | dubbio | non | racconta | tutto
+P001-0691;Il timore non decide tutto.;RIFLESSIONE;prospettiva;P001-B28;5;square triangle rectangle diamond circle;il | timore | non | decide | tutto
+P001-0692;Il timore non spiega tutto.;RIFLESSIONE;prospettiva;P001-B28;5;square triangle rectangle diamond circle;il | timore | non | spiega | tutto
+P001-0693;Il timore non definisce tutto.;RIFLESSIONE;prospettiva;P001-B28;5;square triangle rectangle diamond circle;il | timore | non | definisce | tutto
+P001-0694;Il timore non determina tutto.;RIFLESSIONE;prospettiva;P001-B28;5;square triangle rectangle diamond circle;il | timore | non | determina | tutto
+P001-0695;Il timore non racconta tutto.;RIFLESSIONE;prospettiva;P001-B28;5;square triangle rectangle diamond circle;il | timore | non | racconta | tutto
+P001-0696;Il fallimento non decide tutto.;RIFLESSIONE;prospettiva;P001-B28;5;square triangle rectangle diamond circle;il | fallimento | non | decide | tutto
+P001-0697;Il fallimento non spiega tutto.;RIFLESSIONE;prospettiva;P001-B28;5;square triangle rectangle diamond circle;il | fallimento | non | spiega | tutto
+P001-0698;Il fallimento non definisce tutto.;RIFLESSIONE;prospettiva;P001-B28;5;square triangle rectangle diamond circle;il | fallimento | non | definisce | tutto
+P001-0699;Il fallimento non determina tutto.;RIFLESSIONE;prospettiva;P001-B28;5;square triangle rectangle diamond circle;il | fallimento | non | determina | tutto
+P001-0700;Il fallimento non racconta tutto.;RIFLESSIONE;prospettiva;P001-B28;5;square triangle rectangle diamond circle;il | fallimento | non | racconta | tutto
+P001-0701;Anche incertezze possono diventare occasioni.;RIFLESSIONE;mutamento;P001-B29;5;square triangle rectangle diamond circle;anche | incertezze | possono | diventare | occasioni
+P001-0702;Anche incertezze possono diventare svolte.;RIFLESSIONE;mutamento;P001-B29;5;square triangle rectangle diamond circle;anche | incertezze | possono | diventare | svolte
+P001-0703;Anche incertezze possono diventare aperture.;RIFLESSIONE;mutamento;P001-B29;5;square triangle rectangle diamond circle;anche | incertezze | possono | diventare | aperture
+P001-0704;Anche incertezze possono diventare inizi.;RIFLESSIONE;mutamento;P001-B29;5;square triangle rectangle diamond circle;anche | incertezze | possono | diventare | inizi
+P001-0705;Anche incertezze possono diventare passaggi.;RIFLESSIONE;mutamento;P001-B29;5;square triangle rectangle diamond circle;anche | incertezze | possono | diventare | passaggi
+P001-0706;Anche rinunce possono diventare occasioni.;RIFLESSIONE;mutamento;P001-B29;5;square triangle rectangle diamond circle;anche | rinunce | possono | diventare | occasioni
+P001-0707;Anche rinunce possono diventare svolte.;RIFLESSIONE;mutamento;P001-B29;5;square triangle rectangle diamond circle;anche | rinunce | possono | diventare | svolte
+P001-0708;Anche rinunce possono diventare aperture.;RIFLESSIONE;mutamento;P001-B29;5;square triangle rectangle diamond circle;anche | rinunce | possono | diventare | aperture
+P001-0709;Anche rinunce possono diventare inizi.;RIFLESSIONE;mutamento;P001-B29;5;square triangle rectangle diamond circle;anche | rinunce | possono | diventare | inizi
+P001-0710;Anche rinunce possono diventare passaggi.;RIFLESSIONE;mutamento;P001-B29;5;square triangle rectangle diamond circle;anche | rinunce | possono | diventare | passaggi
+P001-0711;Anche difficoltà possono diventare occasioni.;RIFLESSIONE;mutamento;P001-B29;5;square triangle rectangle diamond circle;anche | difficoltà | possono | diventare | occasioni
+P001-0712;Anche difficoltà possono diventare svolte.;RIFLESSIONE;mutamento;P001-B29;5;square triangle rectangle diamond circle;anche | difficoltà | possono | diventare | svolte
+P001-0713;Anche difficoltà possono diventare aperture.;RIFLESSIONE;mutamento;P001-B29;5;square triangle rectangle diamond circle;anche | difficoltà | possono | diventare | aperture
+P001-0714;Anche difficoltà possono diventare inizi.;RIFLESSIONE;mutamento;P001-B29;5;square triangle rectangle diamond circle;anche | difficoltà | possono | diventare | inizi
+P001-0715;Anche difficoltà possono diventare passaggi.;RIFLESSIONE;mutamento;P001-B29;5;square triangle rectangle diamond circle;anche | difficoltà | possono | diventare | passaggi
+P001-0716;Anche soste possono diventare occasioni.;RIFLESSIONE;mutamento;P001-B29;5;square triangle rectangle diamond circle;anche | soste | possono | diventare | occasioni
+P001-0717;Anche soste possono diventare svolte.;RIFLESSIONE;mutamento;P001-B29;5;square triangle rectangle diamond circle;anche | soste | possono | diventare | svolte
+P001-0718;Anche soste possono diventare aperture.;RIFLESSIONE;mutamento;P001-B29;5;square triangle rectangle diamond circle;anche | soste | possono | diventare | aperture
+P001-0719;Anche soste possono diventare inizi.;RIFLESSIONE;mutamento;P001-B29;5;square triangle rectangle diamond circle;anche | soste | possono | diventare | inizi
+P001-0720;Anche soste possono diventare passaggi.;RIFLESSIONE;mutamento;P001-B29;5;square triangle rectangle diamond circle;anche | soste | possono | diventare | passaggi
+P001-0721;Anche interruzioni possono diventare occasioni.;RIFLESSIONE;mutamento;P001-B29;5;square triangle rectangle diamond circle;anche | interruzioni | possono | diventare | occasioni
+P001-0722;Anche interruzioni possono diventare svolte.;RIFLESSIONE;mutamento;P001-B29;5;square triangle rectangle diamond circle;anche | interruzioni | possono | diventare | svolte
+P001-0723;Anche interruzioni possono diventare aperture.;RIFLESSIONE;mutamento;P001-B29;5;square triangle rectangle diamond circle;anche | interruzioni | possono | diventare | aperture
+P001-0724;Anche interruzioni possono diventare inizi.;RIFLESSIONE;mutamento;P001-B29;5;square triangle rectangle diamond circle;anche | interruzioni | possono | diventare | inizi
+P001-0725;Anche interruzioni possono diventare passaggi.;RIFLESSIONE;mutamento;P001-B29;5;square triangle rectangle diamond circle;anche | interruzioni | possono | diventare | passaggi
+P001-0726;La vicinanza non annulla differenze.;RIFLESSIONE;relazioni;P001-B30;5;square triangle rectangle diamond circle;la | vicinanza | non | annulla | differenze
+P001-0727;La vicinanza non annulla confini.;RIFLESSIONE;relazioni;P001-B30;5;square triangle rectangle diamond circle;la | vicinanza | non | annulla | confini
+P001-0728;La vicinanza non annulla distanze.;RIFLESSIONE;relazioni;P001-B30;5;square triangle rectangle diamond circle;la | vicinanza | non | annulla | distanze
+P001-0729;La vicinanza non annulla contrasti.;RIFLESSIONE;relazioni;P001-B30;5;square triangle rectangle diamond circle;la | vicinanza | non | annulla | contrasti
+P001-0730;La vicinanza non annulla incertezze.;RIFLESSIONE;relazioni;P001-B30;5;square triangle rectangle diamond circle;la | vicinanza | non | annulla | incertezze
+P001-0731;La fiducia non annulla differenze.;RIFLESSIONE;relazioni;P001-B30;5;square triangle rectangle diamond circle;la | fiducia | non | annulla | differenze
+P001-0732;La fiducia non annulla confini.;RIFLESSIONE;relazioni;P001-B30;5;square triangle rectangle diamond circle;la | fiducia | non | annulla | confini
+P001-0733;La fiducia non annulla distanze.;RIFLESSIONE;relazioni;P001-B30;5;square triangle rectangle diamond circle;la | fiducia | non | annulla | distanze
+P001-0734;La fiducia non annulla contrasti.;RIFLESSIONE;relazioni;P001-B30;5;square triangle rectangle diamond circle;la | fiducia | non | annulla | contrasti
+P001-0735;La fiducia non annulla incertezze.;RIFLESSIONE;relazioni;P001-B30;5;square triangle rectangle diamond circle;la | fiducia | non | annulla | incertezze
+P001-0736;La tenerezza non annulla differenze.;RIFLESSIONE;relazioni;P001-B30;5;square triangle rectangle diamond circle;la | tenerezza | non | annulla | differenze
+P001-0737;La tenerezza non annulla confini.;RIFLESSIONE;relazioni;P001-B30;5;square triangle rectangle diamond circle;la | tenerezza | non | annulla | confini
+P001-0738;La tenerezza non annulla distanze.;RIFLESSIONE;relazioni;P001-B30;5;square triangle rectangle diamond circle;la | tenerezza | non | annulla | distanze
+P001-0739;La tenerezza non annulla contrasti.;RIFLESSIONE;relazioni;P001-B30;5;square triangle rectangle diamond circle;la | tenerezza | non | annulla | contrasti
+P001-0740;La tenerezza non annulla incertezze.;RIFLESSIONE;relazioni;P001-B30;5;square triangle rectangle diamond circle;la | tenerezza | non | annulla | incertezze
+P001-0741;La comprensione non annulla differenze.;RIFLESSIONE;relazioni;P001-B30;5;square triangle rectangle diamond circle;la | comprensione | non | annulla | differenze
+P001-0742;La comprensione non annulla confini.;RIFLESSIONE;relazioni;P001-B30;5;square triangle rectangle diamond circle;la | comprensione | non | annulla | confini
+P001-0743;La comprensione non annulla distanze.;RIFLESSIONE;relazioni;P001-B30;5;square triangle rectangle diamond circle;la | comprensione | non | annulla | distanze
+P001-0744;La comprensione non annulla contrasti.;RIFLESSIONE;relazioni;P001-B30;5;square triangle rectangle diamond circle;la | comprensione | non | annulla | contrasti
+P001-0745;La comprensione non annulla incertezze.;RIFLESSIONE;relazioni;P001-B30;5;square triangle rectangle diamond circle;la | comprensione | non | annulla | incertezze
+P001-0746;La convivenza non annulla differenze.;RIFLESSIONE;relazioni;P001-B30;5;square triangle rectangle diamond circle;la | convivenza | non | annulla | differenze
+P001-0747;La convivenza non annulla confini.;RIFLESSIONE;relazioni;P001-B30;5;square triangle rectangle diamond circle;la | convivenza | non | annulla | confini
+P001-0748;La convivenza non annulla distanze.;RIFLESSIONE;relazioni;P001-B30;5;square triangle rectangle diamond circle;la | convivenza | non | annulla | distanze
+P001-0749;La convivenza non annulla contrasti.;RIFLESSIONE;relazioni;P001-B30;5;square triangle rectangle diamond circle;la | convivenza | non | annulla | contrasti
+P001-0750;La convivenza non annulla incertezze.;RIFLESSIONE;relazioni;P001-B30;5;square triangle rectangle diamond circle;la | convivenza | non | annulla | incertezze
+P001-0751;Il riposo può restituire lucidità.;RIFLESSIONE;tempo;P001-B31;5;square triangle rectangle diamond circle;il | riposo | può | restituire | lucidità
+P001-0752;Il riposo può restituire fiducia.;RIFLESSIONE;tempo;P001-B31;5;square triangle rectangle diamond circle;il | riposo | può | restituire | fiducia
+P001-0753;Il riposo può restituire prospettiva.;RIFLESSIONE;tempo;P001-B31;5;square triangle rectangle diamond circle;il | riposo | può | restituire | prospettiva
+P001-0754;Il riposo può restituire energia.;RIFLESSIONE;tempo;P001-B31;5;square triangle rectangle diamond circle;il | riposo | può | restituire | energia
+P001-0755;Il riposo può restituire equilibrio.;RIFLESSIONE;tempo;P001-B31;5;square triangle rectangle diamond circle;il | riposo | può | restituire | equilibrio
+P001-0756;Il silenzio può restituire lucidità.;RIFLESSIONE;tempo;P001-B31;5;square triangle rectangle diamond circle;il | silenzio | può | restituire | lucidità
+P001-0757;Il silenzio può restituire fiducia.;RIFLESSIONE;tempo;P001-B31;5;square triangle rectangle diamond circle;il | silenzio | può | restituire | fiducia
+P001-0758;Il silenzio può restituire prospettiva.;RIFLESSIONE;tempo;P001-B31;5;square triangle rectangle diamond circle;il | silenzio | può | restituire | prospettiva
+P001-0759;Il silenzio può restituire energia.;RIFLESSIONE;tempo;P001-B31;5;square triangle rectangle diamond circle;il | silenzio | può | restituire | energia
+P001-0760;Il silenzio può restituire equilibrio.;RIFLESSIONE;tempo;P001-B31;5;square triangle rectangle diamond circle;il | silenzio | può | restituire | equilibrio
+P001-0761;Il distacco può restituire lucidità.;RIFLESSIONE;tempo;P001-B31;5;square triangle rectangle diamond circle;il | distacco | può | restituire | lucidità
+P001-0762;Il distacco può restituire fiducia.;RIFLESSIONE;tempo;P001-B31;5;square triangle rectangle diamond circle;il | distacco | può | restituire | fiducia
+P001-0763;Il distacco può restituire prospettiva.;RIFLESSIONE;tempo;P001-B31;5;square triangle rectangle diamond circle;il | distacco | può | restituire | prospettiva
+P001-0764;Il distacco può restituire energia.;RIFLESSIONE;tempo;P001-B31;5;square triangle rectangle diamond circle;il | distacco | può | restituire | energia
+P001-0765;Il distacco può restituire equilibrio.;RIFLESSIONE;tempo;P001-B31;5;square triangle rectangle diamond circle;il | distacco | può | restituire | equilibrio
+P001-0766;Il viaggio può restituire lucidità.;RIFLESSIONE;tempo;P001-B31;5;square triangle rectangle diamond circle;il | viaggio | può | restituire | lucidità
+P001-0767;Il viaggio può restituire fiducia.;RIFLESSIONE;tempo;P001-B31;5;square triangle rectangle diamond circle;il | viaggio | può | restituire | fiducia
+P001-0768;Il viaggio può restituire prospettiva.;RIFLESSIONE;tempo;P001-B31;5;square triangle rectangle diamond circle;il | viaggio | può | restituire | prospettiva
+P001-0769;Il viaggio può restituire energia.;RIFLESSIONE;tempo;P001-B31;5;square triangle rectangle diamond circle;il | viaggio | può | restituire | energia
+P001-0770;Il viaggio può restituire equilibrio.;RIFLESSIONE;tempo;P001-B31;5;square triangle rectangle diamond circle;il | viaggio | può | restituire | equilibrio
+P001-0771;Il confronto può restituire lucidità.;RIFLESSIONE;tempo;P001-B31;5;square triangle rectangle diamond circle;il | confronto | può | restituire | lucidità
+P001-0772;Il confronto può restituire fiducia.;RIFLESSIONE;tempo;P001-B31;5;square triangle rectangle diamond circle;il | confronto | può | restituire | fiducia
+P001-0773;Il confronto può restituire prospettiva.;RIFLESSIONE;tempo;P001-B31;5;square triangle rectangle diamond circle;il | confronto | può | restituire | prospettiva
+P001-0774;Il confronto può restituire energia.;RIFLESSIONE;tempo;P001-B31;5;square triangle rectangle diamond circle;il | confronto | può | restituire | energia
+P001-0775;Il confronto può restituire equilibrio.;RIFLESSIONE;tempo;P001-B31;5;square triangle rectangle diamond circle;il | confronto | può | restituire | equilibrio
+P001-0776;Molte certezze cambiano col tempo.;RIFLESSIONE;conoscenza;P001-B32;5;square triangle rectangle diamond circle;molte | certezze | cambiano | col | tempo
+P001-0777;Molte certezze cambiano col confronto.;RIFLESSIONE;conoscenza;P001-B32;5;square triangle rectangle diamond circle;molte | certezze | cambiano | col | confronto
+P001-0778;Molte certezze cambiano col dialogo.;RIFLESSIONE;conoscenza;P001-B32;5;square triangle rectangle diamond circle;molte | certezze | cambiano | col | dialogo
+P001-0779;Molte certezze cambiano col viaggio.;RIFLESSIONE;conoscenza;P001-B32;5;square triangle rectangle diamond circle;molte | certezze | cambiano | col | viaggio
+P001-0780;Molte certezze cambiano col distacco.;RIFLESSIONE;conoscenza;P001-B32;5;square triangle rectangle diamond circle;molte | certezze | cambiano | col | distacco
+P001-0781;Molte convinzioni cambiano col tempo.;RIFLESSIONE;conoscenza;P001-B32;5;square triangle rectangle diamond circle;molte | convinzioni | cambiano | col | tempo
+P001-0782;Molte convinzioni cambiano col confronto.;RIFLESSIONE;conoscenza;P001-B32;5;square triangle rectangle diamond circle;molte | convinzioni | cambiano | col | confronto
+P001-0783;Molte convinzioni cambiano col dialogo.;RIFLESSIONE;conoscenza;P001-B32;5;square triangle rectangle diamond circle;molte | convinzioni | cambiano | col | dialogo
+P001-0784;Molte convinzioni cambiano col viaggio.;RIFLESSIONE;conoscenza;P001-B32;5;square triangle rectangle diamond circle;molte | convinzioni | cambiano | col | viaggio
+P001-0785;Molte convinzioni cambiano col distacco.;RIFLESSIONE;conoscenza;P001-B32;5;square triangle rectangle diamond circle;molte | convinzioni | cambiano | col | distacco
+P001-0786;Molte aspettative cambiano col tempo.;RIFLESSIONE;conoscenza;P001-B32;5;square triangle rectangle diamond circle;molte | aspettative | cambiano | col | tempo
+P001-0787;Molte aspettative cambiano col confronto.;RIFLESSIONE;conoscenza;P001-B32;5;square triangle rectangle diamond circle;molte | aspettative | cambiano | col | confronto
+P001-0788;Molte aspettative cambiano col dialogo.;RIFLESSIONE;conoscenza;P001-B32;5;square triangle rectangle diamond circle;molte | aspettative | cambiano | col | dialogo
+P001-0789;Molte aspettative cambiano col viaggio.;RIFLESSIONE;conoscenza;P001-B32;5;square triangle rectangle diamond circle;molte | aspettative | cambiano | col | viaggio
+P001-0790;Molte aspettative cambiano col distacco.;RIFLESSIONE;conoscenza;P001-B32;5;square triangle rectangle diamond circle;molte | aspettative | cambiano | col | distacco
+P001-0791;Molte preferenze cambiano col tempo.;RIFLESSIONE;conoscenza;P001-B32;5;square triangle rectangle diamond circle;molte | preferenze | cambiano | col | tempo
+P001-0792;Molte preferenze cambiano col confronto.;RIFLESSIONE;conoscenza;P001-B32;5;square triangle rectangle diamond circle;molte | preferenze | cambiano | col | confronto
+P001-0793;Molte preferenze cambiano col dialogo.;RIFLESSIONE;conoscenza;P001-B32;5;square triangle rectangle diamond circle;molte | preferenze | cambiano | col | dialogo
+P001-0794;Molte preferenze cambiano col viaggio.;RIFLESSIONE;conoscenza;P001-B32;5;square triangle rectangle diamond circle;molte | preferenze | cambiano | col | viaggio
+P001-0795;Molte preferenze cambiano col distacco.;RIFLESSIONE;conoscenza;P001-B32;5;square triangle rectangle diamond circle;molte | preferenze | cambiano | col | distacco
+P001-0796;Molte interpretazioni cambiano col tempo.;RIFLESSIONE;conoscenza;P001-B32;5;square triangle rectangle diamond circle;molte | interpretazioni | cambiano | col | tempo
+P001-0797;Molte interpretazioni cambiano col confronto.;RIFLESSIONE;conoscenza;P001-B32;5;square triangle rectangle diamond circle;molte | interpretazioni | cambiano | col | confronto
+P001-0798;Molte interpretazioni cambiano col dialogo.;RIFLESSIONE;conoscenza;P001-B32;5;square triangle rectangle diamond circle;molte | interpretazioni | cambiano | col | dialogo
+P001-0799;Molte interpretazioni cambiano col viaggio.;RIFLESSIONE;conoscenza;P001-B32;5;square triangle rectangle diamond circle;molte | interpretazioni | cambiano | col | viaggio
+P001-0800;Molte interpretazioni cambiano col distacco.;RIFLESSIONE;conoscenza;P001-B32;5;square triangle rectangle diamond circle;molte | interpretazioni | cambiano | col | distacco
+P001-0801;Riconosci i limiti.;CONSIGLIO_DIRETTO;confini;P001-B33;3;square triangle circle;riconosci | i | limiti
+P001-0802;Riconosci i dubbi.;CONSIGLIO_DIRETTO;confini;P001-B33;3;square triangle circle;riconosci | i | dubbi
+P001-0803;Riconosci i bisogni.;CONSIGLIO_DIRETTO;confini;P001-B33;3;square triangle circle;riconosci | i | bisogni
+P001-0804;Riconosci i sentimenti.;CONSIGLIO_DIRETTO;confini;P001-B33;3;square triangle circle;riconosci | i | sentimenti
+P001-0805;Riconosci i timori.;CONSIGLIO_DIRETTO;confini;P001-B33;3;square triangle circle;riconosci | i | timori
+P001-0806;Rispetta i limiti.;CONSIGLIO_DIRETTO;confini;P001-B33;3;square triangle circle;rispetta | i | limiti
+P001-0807;Rispetta i dubbi.;CONSIGLIO_DIRETTO;confini;P001-B33;3;square triangle circle;rispetta | i | dubbi
+P001-0808;Rispetta i bisogni.;CONSIGLIO_DIRETTO;confini;P001-B33;3;square triangle circle;rispetta | i | bisogni
+P001-0809;Rispetta i sentimenti.;CONSIGLIO_DIRETTO;confini;P001-B33;3;square triangle circle;rispetta | i | sentimenti
+P001-0810;Rispetta i timori.;CONSIGLIO_DIRETTO;confini;P001-B33;3;square triangle circle;rispetta | i | timori
+P001-0811;Accogli i limiti.;CONSIGLIO_DIRETTO;confini;P001-B33;3;square triangle circle;accogli | i | limiti
+P001-0812;Accogli i dubbi.;CONSIGLIO_DIRETTO;confini;P001-B33;3;square triangle circle;accogli | i | dubbi
+P001-0813;Accogli i bisogni.;CONSIGLIO_DIRETTO;confini;P001-B33;3;square triangle circle;accogli | i | bisogni
+P001-0814;Accogli i sentimenti.;CONSIGLIO_DIRETTO;confini;P001-B33;3;square triangle circle;accogli | i | sentimenti
+P001-0815;Accogli i timori.;CONSIGLIO_DIRETTO;confini;P001-B33;3;square triangle circle;accogli | i | timori
+P001-0816;Esplora i limiti.;CONSIGLIO_DIRETTO;confini;P001-B33;3;square triangle circle;esplora | i | limiti
+P001-0817;Esplora i dubbi.;CONSIGLIO_DIRETTO;confini;P001-B33;3;square triangle circle;esplora | i | dubbi
+P001-0818;Esplora i bisogni.;CONSIGLIO_DIRETTO;confini;P001-B33;3;square triangle circle;esplora | i | bisogni
+P001-0819;Esplora i sentimenti.;CONSIGLIO_DIRETTO;confini;P001-B33;3;square triangle circle;esplora | i | sentimenti
+P001-0820;Esplora i timori.;CONSIGLIO_DIRETTO;confini;P001-B33;3;square triangle circle;esplora | i | timori
+P001-0821;Considera i limiti.;CONSIGLIO_DIRETTO;confini;P001-B33;3;square triangle circle;considera | i | limiti
+P001-0822;Considera i dubbi.;CONSIGLIO_DIRETTO;confini;P001-B33;3;square triangle circle;considera | i | dubbi
+P001-0823;Considera i bisogni.;CONSIGLIO_DIRETTO;confini;P001-B33;3;square triangle circle;considera | i | bisogni
+P001-0824;Considera i sentimenti.;CONSIGLIO_DIRETTO;confini;P001-B33;3;square triangle circle;considera | i | sentimenti
+P001-0825;Considera i timori.;CONSIGLIO_DIRETTO;confini;P001-B33;3;square triangle circle;considera | i | timori
+P001-0826;Coltiva la curiosità.;CONSIGLIO_DIRETTO;cura;P001-B34;3;square triangle circle;coltiva | la | curiosità
+P001-0827;Coltiva la fiducia.;CONSIGLIO_DIRETTO;cura;P001-B34;3;square triangle circle;coltiva | la | fiducia
+P001-0828;Coltiva la gentilezza.;CONSIGLIO_DIRETTO;cura;P001-B34;3;square triangle circle;coltiva | la | gentilezza
+P001-0829;Coltiva la calma.;CONSIGLIO_DIRETTO;cura;P001-B34;3;square triangle circle;coltiva | la | calma
+P001-0830;Coltiva la creatività.;CONSIGLIO_DIRETTO;cura;P001-B34;3;square triangle circle;coltiva | la | creatività
+P001-0831;Nutri la curiosità.;CONSIGLIO_DIRETTO;cura;P001-B34;3;square triangle circle;nutri | la | curiosità
+P001-0832;Nutri la fiducia.;CONSIGLIO_DIRETTO;cura;P001-B34;3;square triangle circle;nutri | la | fiducia
+P001-0833;Nutri la gentilezza.;CONSIGLIO_DIRETTO;cura;P001-B34;3;square triangle circle;nutri | la | gentilezza
+P001-0834;Nutri la calma.;CONSIGLIO_DIRETTO;cura;P001-B34;3;square triangle circle;nutri | la | calma
+P001-0835;Nutri la creatività.;CONSIGLIO_DIRETTO;cura;P001-B34;3;square triangle circle;nutri | la | creatività
+P001-0836;Proteggi la curiosità.;CONSIGLIO_DIRETTO;cura;P001-B34;3;square triangle circle;proteggi | la | curiosità
+P001-0837;Proteggi la fiducia.;CONSIGLIO_DIRETTO;cura;P001-B34;3;square triangle circle;proteggi | la | fiducia
+P001-0838;Proteggi la gentilezza.;CONSIGLIO_DIRETTO;cura;P001-B34;3;square triangle circle;proteggi | la | gentilezza
+P001-0839;Proteggi la calma.;CONSIGLIO_DIRETTO;cura;P001-B34;3;square triangle circle;proteggi | la | calma
+P001-0840;Proteggi la creatività.;CONSIGLIO_DIRETTO;cura;P001-B34;3;square triangle circle;proteggi | la | creatività
+P001-0841;Custodisci la curiosità.;CONSIGLIO_DIRETTO;cura;P001-B34;3;square triangle circle;custodisci | la | curiosità
+P001-0842;Custodisci la fiducia.;CONSIGLIO_DIRETTO;cura;P001-B34;3;square triangle circle;custodisci | la | fiducia
+P001-0843;Custodisci la gentilezza.;CONSIGLIO_DIRETTO;cura;P001-B34;3;square triangle circle;custodisci | la | gentilezza
+P001-0844;Custodisci la calma.;CONSIGLIO_DIRETTO;cura;P001-B34;3;square triangle circle;custodisci | la | calma
+P001-0845;Custodisci la creatività.;CONSIGLIO_DIRETTO;cura;P001-B34;3;square triangle circle;custodisci | la | creatività
+P001-0846;Riscopri la curiosità.;CONSIGLIO_DIRETTO;cura;P001-B34;3;square triangle circle;riscopri | la | curiosità
+P001-0847;Riscopri la fiducia.;CONSIGLIO_DIRETTO;cura;P001-B34;3;square triangle circle;riscopri | la | fiducia
+P001-0848;Riscopri la gentilezza.;CONSIGLIO_DIRETTO;cura;P001-B34;3;square triangle circle;riscopri | la | gentilezza
+P001-0849;Riscopri la calma.;CONSIGLIO_DIRETTO;cura;P001-B34;3;square triangle circle;riscopri | la | calma
+P001-0850;Riscopri la creatività.;CONSIGLIO_DIRETTO;cura;P001-B34;3;square triangle circle;riscopri | la | creatività
+P001-0851;Esplora con curiosità dubbi.;CONSIGLIO_DIRETTO;ascolto;P001-B35;4;square triangle diamond circle;esplora | con | curiosità | dubbi
+P001-0852;Esplora con curiosità confini.;CONSIGLIO_DIRETTO;ascolto;P001-B35;4;square triangle diamond circle;esplora | con | curiosità | confini
+P001-0853;Esplora con curiosità bisogni.;CONSIGLIO_DIRETTO;ascolto;P001-B35;4;square triangle diamond circle;esplora | con | curiosità | bisogni
+P001-0854;Esplora con curiosità sentimenti.;CONSIGLIO_DIRETTO;ascolto;P001-B35;4;square triangle diamond circle;esplora | con | curiosità | sentimenti
+P001-0855;Esplora con curiosità possibilità.;CONSIGLIO_DIRETTO;ascolto;P001-B35;4;square triangle diamond circle;esplora | con | curiosità | possibilità
+P001-0856;Esplora con calma dubbi.;CONSIGLIO_DIRETTO;ascolto;P001-B35;4;square triangle diamond circle;esplora | con | calma | dubbi
+P001-0857;Esplora con calma confini.;CONSIGLIO_DIRETTO;ascolto;P001-B35;4;square triangle diamond circle;esplora | con | calma | confini
+P001-0858;Esplora con calma bisogni.;CONSIGLIO_DIRETTO;ascolto;P001-B35;4;square triangle diamond circle;esplora | con | calma | bisogni
+P001-0859;Esplora con calma sentimenti.;CONSIGLIO_DIRETTO;ascolto;P001-B35;4;square triangle diamond circle;esplora | con | calma | sentimenti
+P001-0860;Esplora con calma possibilità.;CONSIGLIO_DIRETTO;ascolto;P001-B35;4;square triangle diamond circle;esplora | con | calma | possibilità
+P001-0861;Esplora con attenzione dubbi.;CONSIGLIO_DIRETTO;ascolto;P001-B35;4;square triangle diamond circle;esplora | con | attenzione | dubbi
+P001-0862;Esplora con attenzione confini.;CONSIGLIO_DIRETTO;ascolto;P001-B35;4;square triangle diamond circle;esplora | con | attenzione | confini
+P001-0863;Esplora con attenzione bisogni.;CONSIGLIO_DIRETTO;ascolto;P001-B35;4;square triangle diamond circle;esplora | con | attenzione | bisogni
+P001-0864;Esplora con attenzione sentimenti.;CONSIGLIO_DIRETTO;ascolto;P001-B35;4;square triangle diamond circle;esplora | con | attenzione | sentimenti
+P001-0865;Esplora con attenzione possibilità.;CONSIGLIO_DIRETTO;ascolto;P001-B35;4;square triangle diamond circle;esplora | con | attenzione | possibilità
+P001-0866;Esplora con rispetto dubbi.;CONSIGLIO_DIRETTO;ascolto;P001-B35;4;square triangle diamond circle;esplora | con | rispetto | dubbi
+P001-0867;Esplora con rispetto confini.;CONSIGLIO_DIRETTO;ascolto;P001-B35;4;square triangle diamond circle;esplora | con | rispetto | confini
+P001-0868;Esplora con rispetto bisogni.;CONSIGLIO_DIRETTO;ascolto;P001-B35;4;square triangle diamond circle;esplora | con | rispetto | bisogni
+P001-0869;Esplora con rispetto sentimenti.;CONSIGLIO_DIRETTO;ascolto;P001-B35;4;square triangle diamond circle;esplora | con | rispetto | sentimenti
+P001-0870;Esplora con rispetto possibilità.;CONSIGLIO_DIRETTO;ascolto;P001-B35;4;square triangle diamond circle;esplora | con | rispetto | possibilità
+P001-0871;Esplora con pazienza dubbi.;CONSIGLIO_DIRETTO;ascolto;P001-B35;4;square triangle diamond circle;esplora | con | pazienza | dubbi
+P001-0872;Esplora con pazienza confini.;CONSIGLIO_DIRETTO;ascolto;P001-B35;4;square triangle diamond circle;esplora | con | pazienza | confini
+P001-0873;Esplora con pazienza bisogni.;CONSIGLIO_DIRETTO;ascolto;P001-B35;4;square triangle diamond circle;esplora | con | pazienza | bisogni
+P001-0874;Esplora con pazienza sentimenti.;CONSIGLIO_DIRETTO;ascolto;P001-B35;4;square triangle diamond circle;esplora | con | pazienza | sentimenti
+P001-0875;Esplora con pazienza possibilità.;CONSIGLIO_DIRETTO;ascolto;P001-B35;4;square triangle diamond circle;esplora | con | pazienza | possibilità
+P001-0876;Esamina le tue convinzioni.;CONSIGLIO_DIRETTO;discernimento;P001-B36;4;square triangle diamond circle;esamina | le | tue | convinzioni
+P001-0877;Esamina le tue aspettative.;CONSIGLIO_DIRETTO;discernimento;P001-B36;4;square triangle diamond circle;esamina | le | tue | aspettative
+P001-0878;Esamina le tue priorità.;CONSIGLIO_DIRETTO;discernimento;P001-B36;4;square triangle diamond circle;esamina | le | tue | priorità
+P001-0879;Esamina le tue abitudini.;CONSIGLIO_DIRETTO;discernimento;P001-B36;4;square triangle diamond circle;esamina | le | tue | abitudini
+P001-0880;Esamina le tue reazioni.;CONSIGLIO_DIRETTO;discernimento;P001-B36;4;square triangle diamond circle;esamina | le | tue | reazioni
+P001-0881;Riconsidera le tue convinzioni.;CONSIGLIO_DIRETTO;discernimento;P001-B36;4;square triangle diamond circle;riconsidera | le | tue | convinzioni
+P001-0882;Riconsidera le tue aspettative.;CONSIGLIO_DIRETTO;discernimento;P001-B36;4;square triangle diamond circle;riconsidera | le | tue | aspettative
+P001-0883;Riconsidera le tue priorità.;CONSIGLIO_DIRETTO;discernimento;P001-B36;4;square triangle diamond circle;riconsidera | le | tue | priorità
+P001-0884;Riconsidera le tue abitudini.;CONSIGLIO_DIRETTO;discernimento;P001-B36;4;square triangle diamond circle;riconsidera | le | tue | abitudini
+P001-0885;Riconsidera le tue reazioni.;CONSIGLIO_DIRETTO;discernimento;P001-B36;4;square triangle diamond circle;riconsidera | le | tue | reazioni
+P001-0886;Interroga le tue convinzioni.;CONSIGLIO_DIRETTO;discernimento;P001-B36;4;square triangle diamond circle;interroga | le | tue | convinzioni
+P001-0887;Interroga le tue aspettative.;CONSIGLIO_DIRETTO;discernimento;P001-B36;4;square triangle diamond circle;interroga | le | tue | aspettative
+P001-0888;Interroga le tue priorità.;CONSIGLIO_DIRETTO;discernimento;P001-B36;4;square triangle diamond circle;interroga | le | tue | priorità
+P001-0889;Interroga le tue abitudini.;CONSIGLIO_DIRETTO;discernimento;P001-B36;4;square triangle diamond circle;interroga | le | tue | abitudini
+P001-0890;Interroga le tue reazioni.;CONSIGLIO_DIRETTO;discernimento;P001-B36;4;square triangle diamond circle;interroga | le | tue | reazioni
+P001-0891;Osserva le tue convinzioni.;CONSIGLIO_DIRETTO;discernimento;P001-B36;4;square triangle diamond circle;osserva | le | tue | convinzioni
+P001-0892;Osserva le tue aspettative.;CONSIGLIO_DIRETTO;discernimento;P001-B36;4;square triangle diamond circle;osserva | le | tue | aspettative
+P001-0893;Osserva le tue priorità.;CONSIGLIO_DIRETTO;discernimento;P001-B36;4;square triangle diamond circle;osserva | le | tue | priorità
+P001-0894;Osserva le tue abitudini.;CONSIGLIO_DIRETTO;discernimento;P001-B36;4;square triangle diamond circle;osserva | le | tue | abitudini
+P001-0895;Osserva le tue reazioni.;CONSIGLIO_DIRETTO;discernimento;P001-B36;4;square triangle diamond circle;osserva | le | tue | reazioni
+P001-0896;Rivedi le tue convinzioni.;CONSIGLIO_DIRETTO;discernimento;P001-B36;4;square triangle diamond circle;rivedi | le | tue | convinzioni
+P001-0897;Rivedi le tue aspettative.;CONSIGLIO_DIRETTO;discernimento;P001-B36;4;square triangle diamond circle;rivedi | le | tue | aspettative
+P001-0898;Rivedi le tue priorità.;CONSIGLIO_DIRETTO;discernimento;P001-B36;4;square triangle diamond circle;rivedi | le | tue | priorità
+P001-0899;Rivedi le tue abitudini.;CONSIGLIO_DIRETTO;discernimento;P001-B36;4;square triangle diamond circle;rivedi | le | tue | abitudini
+P001-0900;Rivedi le tue reazioni.;CONSIGLIO_DIRETTO;discernimento;P001-B36;4;square triangle diamond circle;rivedi | le | tue | reazioni
+P001-0901;Rifletti sui tuoi desideri.;CONSIGLIO_DIRETTO;consapevolezza;P001-B37;4;square triangle diamond circle;rifletti | sui | tuoi | desideri
+P001-0902;Rifletti sui tuoi bisogni.;CONSIGLIO_DIRETTO;consapevolezza;P001-B37;4;square triangle diamond circle;rifletti | sui | tuoi | bisogni
+P001-0903;Rifletti sui tuoi valori.;CONSIGLIO_DIRETTO;consapevolezza;P001-B37;4;square triangle diamond circle;rifletti | sui | tuoi | valori
+P001-0904;Rifletti sui tuoi progetti.;CONSIGLIO_DIRETTO;consapevolezza;P001-B37;4;square triangle diamond circle;rifletti | sui | tuoi | progetti
+P001-0905;Rifletti sui tuoi dubbi.;CONSIGLIO_DIRETTO;consapevolezza;P001-B37;4;square triangle diamond circle;rifletti | sui | tuoi | dubbi
+P001-0906;Soffermati sui tuoi desideri.;CONSIGLIO_DIRETTO;consapevolezza;P001-B37;4;square triangle diamond circle;soffermati | sui | tuoi | desideri
+P001-0907;Soffermati sui tuoi bisogni.;CONSIGLIO_DIRETTO;consapevolezza;P001-B37;4;square triangle diamond circle;soffermati | sui | tuoi | bisogni
+P001-0908;Soffermati sui tuoi valori.;CONSIGLIO_DIRETTO;consapevolezza;P001-B37;4;square triangle diamond circle;soffermati | sui | tuoi | valori
+P001-0909;Soffermati sui tuoi progetti.;CONSIGLIO_DIRETTO;consapevolezza;P001-B37;4;square triangle diamond circle;soffermati | sui | tuoi | progetti
+P001-0910;Soffermati sui tuoi dubbi.;CONSIGLIO_DIRETTO;consapevolezza;P001-B37;4;square triangle diamond circle;soffermati | sui | tuoi | dubbi
+P001-0911;Interrogati sui tuoi desideri.;CONSIGLIO_DIRETTO;consapevolezza;P001-B37;4;square triangle diamond circle;interrogati | sui | tuoi | desideri
+P001-0912;Interrogati sui tuoi bisogni.;CONSIGLIO_DIRETTO;consapevolezza;P001-B37;4;square triangle diamond circle;interrogati | sui | tuoi | bisogni
+P001-0913;Interrogati sui tuoi valori.;CONSIGLIO_DIRETTO;consapevolezza;P001-B37;4;square triangle diamond circle;interrogati | sui | tuoi | valori
+P001-0914;Interrogati sui tuoi progetti.;CONSIGLIO_DIRETTO;consapevolezza;P001-B37;4;square triangle diamond circle;interrogati | sui | tuoi | progetti
+P001-0915;Interrogati sui tuoi dubbi.;CONSIGLIO_DIRETTO;consapevolezza;P001-B37;4;square triangle diamond circle;interrogati | sui | tuoi | dubbi
+P001-0916;Concentrati sui tuoi desideri.;CONSIGLIO_DIRETTO;consapevolezza;P001-B37;4;square triangle diamond circle;concentrati | sui | tuoi | desideri
+P001-0917;Concentrati sui tuoi bisogni.;CONSIGLIO_DIRETTO;consapevolezza;P001-B37;4;square triangle diamond circle;concentrati | sui | tuoi | bisogni
+P001-0918;Concentrati sui tuoi valori.;CONSIGLIO_DIRETTO;consapevolezza;P001-B37;4;square triangle diamond circle;concentrati | sui | tuoi | valori
+P001-0919;Concentrati sui tuoi progetti.;CONSIGLIO_DIRETTO;consapevolezza;P001-B37;4;square triangle diamond circle;concentrati | sui | tuoi | progetti
+P001-0920;Concentrati sui tuoi dubbi.;CONSIGLIO_DIRETTO;consapevolezza;P001-B37;4;square triangle diamond circle;concentrati | sui | tuoi | dubbi
+P001-0921;Torna sui tuoi desideri.;CONSIGLIO_DIRETTO;consapevolezza;P001-B37;4;square triangle diamond circle;torna | sui | tuoi | desideri
+P001-0922;Torna sui tuoi bisogni.;CONSIGLIO_DIRETTO;consapevolezza;P001-B37;4;square triangle diamond circle;torna | sui | tuoi | bisogni
+P001-0923;Torna sui tuoi valori.;CONSIGLIO_DIRETTO;consapevolezza;P001-B37;4;square triangle diamond circle;torna | sui | tuoi | valori
+P001-0924;Torna sui tuoi progetti.;CONSIGLIO_DIRETTO;consapevolezza;P001-B37;4;square triangle diamond circle;torna | sui | tuoi | progetti
+P001-0925;Torna sui tuoi dubbi.;CONSIGLIO_DIRETTO;consapevolezza;P001-B37;4;square triangle diamond circle;torna | sui | tuoi | dubbi
+P001-0926;Scegli con cura parole.;CONSIGLIO_DIRETTO;scelte;P001-B38;4;square triangle diamond circle;scegli | con | cura | parole
+P001-0927;Scegli con cura gesti.;CONSIGLIO_DIRETTO;scelte;P001-B38;4;square triangle diamond circle;scegli | con | cura | gesti
+P001-0928;Scegli con cura impegni.;CONSIGLIO_DIRETTO;scelte;P001-B38;4;square triangle diamond circle;scegli | con | cura | impegni
+P001-0929;Scegli con cura priorità.;CONSIGLIO_DIRETTO;scelte;P001-B38;4;square triangle diamond circle;scegli | con | cura | priorità
+P001-0930;Scegli con cura percorsi.;CONSIGLIO_DIRETTO;scelte;P001-B38;4;square triangle diamond circle;scegli | con | cura | percorsi
+P001-0931;Scegli con calma parole.;CONSIGLIO_DIRETTO;scelte;P001-B38;4;square triangle diamond circle;scegli | con | calma | parole
+P001-0932;Scegli con calma gesti.;CONSIGLIO_DIRETTO;scelte;P001-B38;4;square triangle diamond circle;scegli | con | calma | gesti
+P001-0933;Scegli con calma impegni.;CONSIGLIO_DIRETTO;scelte;P001-B38;4;square triangle diamond circle;scegli | con | calma | impegni
+P001-0934;Scegli con calma priorità.;CONSIGLIO_DIRETTO;scelte;P001-B38;4;square triangle diamond circle;scegli | con | calma | priorità
+P001-0935;Scegli con calma percorsi.;CONSIGLIO_DIRETTO;scelte;P001-B38;4;square triangle diamond circle;scegli | con | calma | percorsi
+P001-0936;Scegli con attenzione parole.;CONSIGLIO_DIRETTO;scelte;P001-B38;4;square triangle diamond circle;scegli | con | attenzione | parole
+P001-0937;Scegli con attenzione gesti.;CONSIGLIO_DIRETTO;scelte;P001-B38;4;square triangle diamond circle;scegli | con | attenzione | gesti
+P001-0938;Scegli con attenzione impegni.;CONSIGLIO_DIRETTO;scelte;P001-B38;4;square triangle diamond circle;scegli | con | attenzione | impegni
+P001-0939;Scegli con attenzione priorità.;CONSIGLIO_DIRETTO;scelte;P001-B38;4;square triangle diamond circle;scegli | con | attenzione | priorità
+P001-0940;Scegli con attenzione percorsi.;CONSIGLIO_DIRETTO;scelte;P001-B38;4;square triangle diamond circle;scegli | con | attenzione | percorsi
+P001-0941;Scegli con libertà parole.;CONSIGLIO_DIRETTO;scelte;P001-B38;4;square triangle diamond circle;scegli | con | libertà | parole
+P001-0942;Scegli con libertà gesti.;CONSIGLIO_DIRETTO;scelte;P001-B38;4;square triangle diamond circle;scegli | con | libertà | gesti
+P001-0943;Scegli con libertà impegni.;CONSIGLIO_DIRETTO;scelte;P001-B38;4;square triangle diamond circle;scegli | con | libertà | impegni
+P001-0944;Scegli con libertà priorità.;CONSIGLIO_DIRETTO;scelte;P001-B38;4;square triangle diamond circle;scegli | con | libertà | priorità
+P001-0945;Scegli con libertà percorsi.;CONSIGLIO_DIRETTO;scelte;P001-B38;4;square triangle diamond circle;scegli | con | libertà | percorsi
+P001-0946;Scegli con consapevolezza parole.;CONSIGLIO_DIRETTO;scelte;P001-B38;4;square triangle diamond circle;scegli | con | consapevolezza | parole
+P001-0947;Scegli con consapevolezza gesti.;CONSIGLIO_DIRETTO;scelte;P001-B38;4;square triangle diamond circle;scegli | con | consapevolezza | gesti
+P001-0948;Scegli con consapevolezza impegni.;CONSIGLIO_DIRETTO;scelte;P001-B38;4;square triangle diamond circle;scegli | con | consapevolezza | impegni
+P001-0949;Scegli con consapevolezza priorità.;CONSIGLIO_DIRETTO;scelte;P001-B38;4;square triangle diamond circle;scegli | con | consapevolezza | priorità
+P001-0950;Scegli con consapevolezza percorsi.;CONSIGLIO_DIRETTO;scelte;P001-B38;4;square triangle diamond circle;scegli | con | consapevolezza | percorsi
+P001-0951;Prova a riconoscere i bisogni.;CONSIGLIO_DIRETTO;ascolto;P001-B39;5;square triangle rectangle diamond circle;prova | a | riconoscere | i | bisogni
+P001-0952;Prova a riconoscere i dubbi.;CONSIGLIO_DIRETTO;ascolto;P001-B39;5;square triangle rectangle diamond circle;prova | a | riconoscere | i | dubbi
+P001-0953;Prova a riconoscere i limiti.;CONSIGLIO_DIRETTO;ascolto;P001-B39;5;square triangle rectangle diamond circle;prova | a | riconoscere | i | limiti
+P001-0954;Prova a riconoscere i timori.;CONSIGLIO_DIRETTO;ascolto;P001-B39;5;square triangle rectangle diamond circle;prova | a | riconoscere | i | timori
+P001-0955;Prova a riconoscere i desideri.;CONSIGLIO_DIRETTO;ascolto;P001-B39;5;square triangle rectangle diamond circle;prova | a | riconoscere | i | desideri
+P001-0956;Prova a ascoltare i bisogni.;CONSIGLIO_DIRETTO;ascolto;P001-B39;5;square triangle rectangle diamond circle;prova | a | ascoltare | i | bisogni
+P001-0957;Prova a ascoltare i dubbi.;CONSIGLIO_DIRETTO;ascolto;P001-B39;5;square triangle rectangle diamond circle;prova | a | ascoltare | i | dubbi
+P001-0958;Prova a ascoltare i limiti.;CONSIGLIO_DIRETTO;ascolto;P001-B39;5;square triangle rectangle diamond circle;prova | a | ascoltare | i | limiti
+P001-0959;Prova a ascoltare i timori.;CONSIGLIO_DIRETTO;ascolto;P001-B39;5;square triangle rectangle diamond circle;prova | a | ascoltare | i | timori
+P001-0960;Prova a ascoltare i desideri.;CONSIGLIO_DIRETTO;ascolto;P001-B39;5;square triangle rectangle diamond circle;prova | a | ascoltare | i | desideri
+P001-0961;Prova a accogliere i bisogni.;CONSIGLIO_DIRETTO;ascolto;P001-B39;5;square triangle rectangle diamond circle;prova | a | accogliere | i | bisogni
+P001-0962;Prova a accogliere i dubbi.;CONSIGLIO_DIRETTO;ascolto;P001-B39;5;square triangle rectangle diamond circle;prova | a | accogliere | i | dubbi
+P001-0963;Prova a accogliere i limiti.;CONSIGLIO_DIRETTO;ascolto;P001-B39;5;square triangle rectangle diamond circle;prova | a | accogliere | i | limiti
+P001-0964;Prova a accogliere i timori.;CONSIGLIO_DIRETTO;ascolto;P001-B39;5;square triangle rectangle diamond circle;prova | a | accogliere | i | timori
+P001-0965;Prova a accogliere i desideri.;CONSIGLIO_DIRETTO;ascolto;P001-B39;5;square triangle rectangle diamond circle;prova | a | accogliere | i | desideri
+P001-0966;Prova a comprendere i bisogni.;CONSIGLIO_DIRETTO;ascolto;P001-B39;5;square triangle rectangle diamond circle;prova | a | comprendere | i | bisogni
+P001-0967;Prova a comprendere i dubbi.;CONSIGLIO_DIRETTO;ascolto;P001-B39;5;square triangle rectangle diamond circle;prova | a | comprendere | i | dubbi
+P001-0968;Prova a comprendere i limiti.;CONSIGLIO_DIRETTO;ascolto;P001-B39;5;square triangle rectangle diamond circle;prova | a | comprendere | i | limiti
+P001-0969;Prova a comprendere i timori.;CONSIGLIO_DIRETTO;ascolto;P001-B39;5;square triangle rectangle diamond circle;prova | a | comprendere | i | timori
+P001-0970;Prova a comprendere i desideri.;CONSIGLIO_DIRETTO;ascolto;P001-B39;5;square triangle rectangle diamond circle;prova | a | comprendere | i | desideri
+P001-0971;Prova a esplorare i bisogni.;CONSIGLIO_DIRETTO;ascolto;P001-B39;5;square triangle rectangle diamond circle;prova | a | esplorare | i | bisogni
+P001-0972;Prova a esplorare i dubbi.;CONSIGLIO_DIRETTO;ascolto;P001-B39;5;square triangle rectangle diamond circle;prova | a | esplorare | i | dubbi
+P001-0973;Prova a esplorare i limiti.;CONSIGLIO_DIRETTO;ascolto;P001-B39;5;square triangle rectangle diamond circle;prova | a | esplorare | i | limiti
+P001-0974;Prova a esplorare i timori.;CONSIGLIO_DIRETTO;ascolto;P001-B39;5;square triangle rectangle diamond circle;prova | a | esplorare | i | timori
+P001-0975;Prova a esplorare i desideri.;CONSIGLIO_DIRETTO;ascolto;P001-B39;5;square triangle rectangle diamond circle;prova | a | esplorare | i | desideri
+P001-0976;Concediti una pausa per riflettere.;CONSIGLIO_DIRETTO;quiete;P001-B40;5;square triangle rectangle diamond circle;concediti | una | pausa | per | riflettere
+P001-0977;Concediti una pausa per riposare.;CONSIGLIO_DIRETTO;quiete;P001-B40;5;square triangle rectangle diamond circle;concediti | una | pausa | per | riposare
+P001-0978;Concediti una pausa per ascoltarti.;CONSIGLIO_DIRETTO;quiete;P001-B40;5;square triangle rectangle diamond circle;concediti | una | pausa | per | ascoltarti
+P001-0979;Concediti una pausa per respirare.;CONSIGLIO_DIRETTO;quiete;P001-B40;5;square triangle rectangle diamond circle;concediti | una | pausa | per | respirare
+P001-0980;Concediti una pausa per rallentare.;CONSIGLIO_DIRETTO;quiete;P001-B40;5;square triangle rectangle diamond circle;concediti | una | pausa | per | rallentare
+P001-0981;Concediti una sosta per riflettere.;CONSIGLIO_DIRETTO;quiete;P001-B40;5;square triangle rectangle diamond circle;concediti | una | sosta | per | riflettere
+P001-0982;Concediti una sosta per riposare.;CONSIGLIO_DIRETTO;quiete;P001-B40;5;square triangle rectangle diamond circle;concediti | una | sosta | per | riposare
+P001-0983;Concediti una sosta per ascoltarti.;CONSIGLIO_DIRETTO;quiete;P001-B40;5;square triangle rectangle diamond circle;concediti | una | sosta | per | ascoltarti
+P001-0984;Concediti una sosta per respirare.;CONSIGLIO_DIRETTO;quiete;P001-B40;5;square triangle rectangle diamond circle;concediti | una | sosta | per | respirare
+P001-0985;Concediti una sosta per rallentare.;CONSIGLIO_DIRETTO;quiete;P001-B40;5;square triangle rectangle diamond circle;concediti | una | sosta | per | rallentare
+P001-0986;Concediti una tregua per riflettere.;CONSIGLIO_DIRETTO;quiete;P001-B40;5;square triangle rectangle diamond circle;concediti | una | tregua | per | riflettere
+P001-0987;Concediti una tregua per riposare.;CONSIGLIO_DIRETTO;quiete;P001-B40;5;square triangle rectangle diamond circle;concediti | una | tregua | per | riposare
+P001-0988;Concediti una tregua per ascoltarti.;CONSIGLIO_DIRETTO;quiete;P001-B40;5;square triangle rectangle diamond circle;concediti | una | tregua | per | ascoltarti
+P001-0989;Concediti una tregua per respirare.;CONSIGLIO_DIRETTO;quiete;P001-B40;5;square triangle rectangle diamond circle;concediti | una | tregua | per | respirare
+P001-0990;Concediti una tregua per rallentare.;CONSIGLIO_DIRETTO;quiete;P001-B40;5;square triangle rectangle diamond circle;concediti | una | tregua | per | rallentare
+P001-0991;Concediti una parentesi per riflettere.;CONSIGLIO_DIRETTO;quiete;P001-B40;5;square triangle rectangle diamond circle;concediti | una | parentesi | per | riflettere
+P001-0992;Concediti una parentesi per riposare.;CONSIGLIO_DIRETTO;quiete;P001-B40;5;square triangle rectangle diamond circle;concediti | una | parentesi | per | riposare
+P001-0993;Concediti una parentesi per ascoltarti.;CONSIGLIO_DIRETTO;quiete;P001-B40;5;square triangle rectangle diamond circle;concediti | una | parentesi | per | ascoltarti
+P001-0994;Concediti una parentesi per respirare.;CONSIGLIO_DIRETTO;quiete;P001-B40;5;square triangle rectangle diamond circle;concediti | una | parentesi | per | respirare
+P001-0995;Concediti una parentesi per rallentare.;CONSIGLIO_DIRETTO;quiete;P001-B40;5;square triangle rectangle diamond circle;concediti | una | parentesi | per | rallentare
+P001-0996;Concediti una mattina per riflettere.;CONSIGLIO_DIRETTO;quiete;P001-B40;5;square triangle rectangle diamond circle;concediti | una | mattina | per | riflettere
+P001-0997;Concediti una mattina per riposare.;CONSIGLIO_DIRETTO;quiete;P001-B40;5;square triangle rectangle diamond circle;concediti | una | mattina | per | riposare
+P001-0998;Concediti una mattina per ascoltarti.;CONSIGLIO_DIRETTO;quiete;P001-B40;5;square triangle rectangle diamond circle;concediti | una | mattina | per | ascoltarti
+P001-0999;Concediti una mattina per respirare.;CONSIGLIO_DIRETTO;quiete;P001-B40;5;square triangle rectangle diamond circle;concediti | una | mattina | per | respirare
+P001-1000;Concediti una mattina per rallentare.;CONSIGLIO_DIRETTO;quiete;P001-B40;5;square triangle rectangle diamond circle;concediti | una | mattina | per | rallentare

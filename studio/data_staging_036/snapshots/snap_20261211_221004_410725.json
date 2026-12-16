@@ -1,0 +1,314 @@
+{
+  "snapshot_id": "snap_20261211_221004_410725",
+  "created": 1797023404.3833594,
+  "experimental": true,
+  "kind": "editorial_mix",
+  "seed": 36,
+  "mix": {
+    "n_pages": 8,
+    "density": 4,
+    "verb_bias": 33,
+    "adv_bias": 17,
+    "adj_bias": 17,
+    "noun_bias": 33,
+    "family_balance": 100,
+    "locks": {},
+    "words_per_page": 4,
+    "max_occ": 5,
+    "kdp_preset": "kdp_a5"
+  },
+  "lexica": {
+    "A": {
+      "square": [
+        "apri",
+        "custodisci",
+        "mandi",
+        "puoi",
+        "segui",
+        "sei",
+        "trovi"
+      ],
+      "triangle": [
+        "allora",
+        "anche",
+        "ci",
+        "così",
+        "dentro",
+        "dunque",
+        "ecco",
+        "esternamente"
+      ],
+      "rhombus": [
+        "alte",
+        "altre",
+        "antiche",
+        "certe",
+        "chiare",
+        "crudeli",
+        "diverse",
+        "fisiche"
+      ],
+      "circle": [
+        "analisi",
+        "attività",
+        "avidità",
+        "capanne",
+        "catene",
+        "cavalle",
+        "comunità",
+        "conchiglie"
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_id": "pg_A_square_0_0",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "apri",
+        "custodisci",
+        "mandi",
+        "puoi"
+      ],
+      "set_index": 0,
+      "occurrence_id": "occ_A_square_0",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_0_1",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "allora",
+        "anche",
+        "ci",
+        "così"
+      ],
+      "set_index": 0,
+      "occurrence_id": "occ_A_triangle_0",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_0_2",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "alte",
+        "altre",
+        "antiche",
+        "certe"
+      ],
+      "set_index": 0,
+      "occurrence_id": "occ_A_rhombus_0",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_0_3",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "analisi",
+        "attività",
+        "avidità",
+        "capanne"
+      ],
+      "set_index": 0,
+      "occurrence_id": "occ_A_circle_0",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_square_1_4",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "square",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "segui",
+        "sei",
+        "trovi",
+        "apri"
+      ],
+      "set_index": 1,
+      "occurrence_id": "occ_A_square_1",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_triangle_1_5",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "triangle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "dentro",
+        "dunque",
+        "ecco",
+        "esternamente"
+      ],
+      "set_index": 1,
+      "occurrence_id": "occ_A_triangle_1",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_rhombus_1_6",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "rhombus",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "chiare",
+        "crudeli",
+        "diverse",
+        "fisiche"
+      ],
+      "set_index": 1,
+      "occurrence_id": "occ_A_rhombus_1",
+      "experimental": true
+    },
+    {
+      "page_id": "pg_A_circle_1_7",
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "symbol": "circle",
+      "path": [
+        "square",
+        "triangle",
+        "rhombus",
+        "circle"
+      ],
+      "forms": [
+        "catene",
+        "cavalle",
+        "comunità",
+        "conchiglie"
+      ],
+      "set_index": 1,
+      "occurrence_id": "occ_A_circle_1",
+      "experimental": true
+    }
+  ],
+  "pages_n": 8,
+  "checks": [
+    {
+      "family_id": "S0_SUPERVISOR_V2S_ADJFP",
+      "theoretical": 3584,
+      "checked": 81,
+      "coverage": "sampled",
+      "pass_machine": 70,
+      "fail": 11,
+      "other": 0,
+      "fail_samples": [
+        {
+          "surface": "sei allora chiare catene",
+          "valence": "FAIL"
+        },
+        {
+          "surface": "sei anche antiche analisi",
+          "valence": "FAIL"
+        },
+        {
+          "surface": "sei anche fisiche catene",
+          "valence": "FAIL"
+        },
+        {
+          "surface": "sei ci crudeli analisi",
+          "valence": "FAIL"
+        },
+        {
+          "surface": "sei così antiche catene",
+          "valence": "FAIL"
+        },
+        {
+          "surface": "sei dentro alte analisi",
+          "valence": "FAIL"
+        },
+        {
+          "surface": "sei dentro crudeli catene",
+          "valence": "FAIL"
+        },
+        {
+          "surface": "sei dunque certe analisi",
+          "valence": "FAIL"
+        }
+      ],
+      "status": "PARTIAL",
+      "integral": false,
+      "note": "campione: non equivale a PASS integrale"
+    }
+  ],
+  "book_valid": false,
+  "status": "PARTIAL",
+  "feasibility": {
+    "ok": true,
+    "possible": true,
+    "plan": {
+      "possible": true,
+      "family_pages": {
+        "A": 8,
+        "B": 0
+      },
+      "sets_a": 2,
+      "sets_b": 0,
+      "balance": 100
+    },
+    "note": "POS=preferenza editoriale; simboli da famiglia; no ripetizioni",
+    "pools": {
+      "VERB": 184,
+      "ADV": 24,
+      "ADJ": 67,
+      "NOUN": 145
+    },
+    "n_pages": 8,
+    "density_requested": 4,
+    "family_balance": 100,
+    "density": 4,
+    "density_effective_target": 4,
+    "max_occ": 5,
+    "typographic_capacity_est": 1139,
+    "density_soft_warn": false
+  },
+  "blacklist_conflict": {
+    "ok": true,
+    "conflict": false,
+    "hits": [],
+    "n_hits": 0,
+    "message": "Nessun conflitto blacklist."
+  },
+  "touches_current": false,
+  "CERTIFIED": false
+}

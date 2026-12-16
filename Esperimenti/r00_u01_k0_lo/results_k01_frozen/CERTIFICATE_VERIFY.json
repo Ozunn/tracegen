@@ -1,0 +1,32 @@
+{
+  "hash_checks": [
+    {
+      "key": "language",
+      "match": true,
+      "got": "68754b1a34bf9da8274a7e3009e6b8b08cb59885a29645fb5fa6ab7c291deb3d"
+    },
+    {
+      "key": "config",
+      "match": true,
+      "got": "e598eca6f6e1e5676edcd39ba0e0ba5b8a0f889b010d13817f2f3ccd357ee1de"
+    },
+    {
+      "key": "readings",
+      "match": true,
+      "got": "ac07014e2c92b7c3f867c9984bdf6f8db4cae79077d911b1df063684388f2c9a"
+    },
+    {
+      "key": "concept",
+      "match": true,
+      "got": "14edce5bb1a10745a308fe989b5a1d51b539b3191ebe7705479e0d1947cbf0b8"
+    }
+  ],
+  "live_M4_verifier": true,
+  "live_M4_enum": true,
+  "live_B": 3.0,
+  "agree": true,
+  "claim_M4": true,
+  "claim_matches_live": true,
+  "tamper_test_detected": true,
+  "verdict": "OK"
+}

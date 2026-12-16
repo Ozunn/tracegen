@@ -1,0 +1,26 @@
+{
+  "pdf_pages": 100,
+  "choice_pages": 14,
+  "dictionary_pages": 82,
+  "intro_pages": 4,
+  "printed_ids_exact": 4200,
+  "choice_ids_exact": 4200,
+  "unreachable_entries": 0,
+  "text_mismatches": 0,
+  "significant_box_overlaps": 0,
+  "bounds_errors": 0,
+  "distinct_combinations_proven": 2700000000,
+  "intent_counts": {
+    "RIFLESSIONE": 2160000000,
+    "CONSIGLIO": 540000000
+  },
+  "words_min": 316,
+  "words_max": 325,
+  "words_mean": 319.7560975609756,
+  "distinct_tokens_min": 94,
+  "distinct_tokens_max": 132,
+  "distinct_tokens_mean": 110.8780487804878,
+  "font_pt": 10.5,
+  "semantic_approval": "NOT_TESTED",
+  "paper_user_test": "NOT_TESTED"
+}

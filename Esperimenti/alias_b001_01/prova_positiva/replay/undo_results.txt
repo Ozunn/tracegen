@@ -1,0 +1,13 @@
+test_approved (__main__.Undo.test_approved) ... ok
+test_attached_alias (__main__.Undo.test_attached_alias) ... ok
+test_changed_cut (__main__.Undo.test_changed_cut) ... ok
+test_duplicate_journal (__main__.Undo.test_duplicate_journal) ... ok
+test_edited_candidate (__main__.Undo.test_edited_candidate) ... ok
+test_locked_candidate (__main__.Undo.test_locked_candidate) ... ok
+test_never_restore (__main__.Undo.test_never_restore) ... ok
+test_real_candidates_lock_veto (__main__.Undo.test_real_candidates_lock_veto) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.775s
+
+OK

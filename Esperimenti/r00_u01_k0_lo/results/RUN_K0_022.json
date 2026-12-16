@@ -1,0 +1,119 @@
+{
+  "version": "book-studio-022",
+  "all_rc0": true,
+  "steps": [
+    {
+      "mod": "architecture/page_diversity_limits.py",
+      "rc": 0
+    },
+    {
+      "mod": "architecture/synthesize_diverse_pages.py",
+      "rc": 0
+    },
+    {
+      "mod": "lexobj/integrate_imp_adv_022.py",
+      "rc": 0
+    },
+    {
+      "mod": "catalog/build_thought_catalog.py",
+      "rc": 0
+    },
+    {
+      "mod": "catalog/attach_evidence_paths_022.py",
+      "rc": 0
+    },
+    {
+      "mod": "book_studio/compile_studio_bundle.py",
+      "rc": 0
+    },
+    {
+      "mod": "book_studio/build_standalone_html.py",
+      "rc": 0
+    },
+    {
+      "mod": "book_studio/test_studio_parity.py",
+      "rc": 0
+    },
+    {
+      "mod": "certificate/certifier_v6.py",
+      "rc": 0
+    }
+  ],
+  "monofamily_max_26": true,
+  "p1_trap": true,
+  "diverse_configs": [
+    "diverse_mono_4",
+    "diverse_mono_8",
+    "diverse_mono_16",
+    "diverse_mono_26",
+    "diverse_mixed_4_d3",
+    "diverse_mixed_8_d2",
+    "diverse_mixed_16_d1"
+  ],
+  "studio_configs": [
+    "k0_s08",
+    "architecture/diverse_books/diverse_mono_4",
+    "architecture/diverse_books/diverse_mono_8",
+    "architecture/diverse_books/diverse_mono_16",
+    "architecture/diverse_books/diverse_mono_26",
+    "architecture/diverse_books/diverse_mixed_4_d3",
+    "architecture/diverse_books/diverse_mixed_8_d2",
+    "architecture/book_p1_100",
+    "architecture/book_p1_200"
+  ],
+  "studio_tests": {
+    "passed": 7,
+    "n": 7,
+    "rows": [
+      {
+        "id": "index_nonempty",
+        "ok": true
+      },
+      {
+        "id": "mono8_loaded",
+        "ok": true
+      },
+      {
+        "id": "no_duplicate_pages",
+        "ok": true
+      },
+      {
+        "id": "no_within_dup",
+        "ok": true
+      },
+      {
+        "id": "evidence_paths",
+        "ok": true,
+        "n": 552
+      },
+      {
+        "id": "historical_tagged",
+        "ok": true
+      },
+      {
+        "id": "html_hooks",
+        "ok": true
+      }
+    ],
+    "browser_automation": false
+  },
+  "lexdb_imp_adv": {
+    "added": {
+      "lexemes": 0,
+      "forms": 0,
+      "readings": 0,
+      "rules": 0,
+      "senses": 0,
+      "frames": 0,
+      "evidence": 0
+    },
+    "loader_ok": true,
+    "n_forms": 45,
+    "n_readings": 47
+  },
+  "browser_automation": false,
+  "LOCK": false,
+  "K1_official": false,
+  "CLAIM": "ARCHITECTURE_RESEARCH_PARTIAL",
+  "BOOK_STUDIO": "RESEARCH_VIEWER_READY"
+}

@@ -1,0 +1,47 @@
+{
+  "path": "CATALOG->PROFILES->POLICY->ACTIVE_LANGUAGE",
+  "catalog_forms_n": 352,
+  "policy_rejected_n": 1,
+  "policy_rejected_sample": [
+    {
+      "form": "paura",
+      "policy": {
+        "allow": false,
+        "status": "REJECT_CONTEXT",
+        "entry": "bl_paura_context"
+      }
+    }
+  ],
+  "active_language_n": 351,
+  "blacklist_n": 5,
+  "semantic_restrictions_n": 3,
+  "definitive": false,
+  "composition_review": "UNKNOWN senza verificatore semantico",
+  "tests": [
+    {
+      "name": "catalog_form_allow",
+      "form": "a",
+      "verdict": "PASS"
+    },
+    {
+      "name": "blacklist_reject",
+      "verdict": "PASS",
+      "got": "REJECT_HARD_EXCLUDE"
+    },
+    {
+      "name": "composition_review_unknown",
+      "verdict": "PASS",
+      "got": "UNKNOWN"
+    },
+    {
+      "name": "policy_gates_before_solver",
+      "verdict": "PASS",
+      "note": "forme REJECT non entrano in ACTIVE_BOOK_CATALOG",
+      "rejected_from_catalog_n": 1
+    }
+  ],
+  "PASS": 4,
+  "FAIL": 0,
+  "no_universal_safety_promise": true,
+  "EDITORIALLY_APPROVED": false
+}

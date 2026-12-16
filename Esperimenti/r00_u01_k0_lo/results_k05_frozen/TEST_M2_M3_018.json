@@ -1,0 +1,116 @@
+{
+  "passed": 11,
+  "n": 11,
+  "rows": [
+    {
+      "id": "M2_ZZZ_unreachable",
+      "ok": true
+    },
+    {
+      "id": "M2_two_copies",
+      "ok": true
+    },
+    {
+      "id": "M2_longer",
+      "ok": true
+    },
+    {
+      "id": "M2_reachable",
+      "ok": true
+    },
+    {
+      "id": "M2_empty",
+      "ok": true
+    },
+    {
+      "id": "M2_invalid_closure",
+      "ok": true
+    },
+    {
+      "id": "M3_ABC_only",
+      "ok": true,
+      "detail": {
+        "M3": false,
+        "M3_status": "M3_FALSE",
+        "dead_prefixes": [
+          [
+            "B"
+          ],
+          [
+            "C"
+          ],
+          [
+            "A",
+            "C"
+          ],
+          [
+            "B",
+            "A"
+          ],
+          [
+            "B",
+            "C"
+          ],
+          [
+            "C",
+            "A"
+          ],
+          [
+            "C",
+            "B"
+          ],
+          [
+            "A",
+            "C",
+            "B"
+          ],
+          [
+            "B",
+            "A",
+            "C"
+          ],
+          [
+            "B",
+            "C",
+            "A"
+          ],
+          [
+            "C",
+            "A",
+            "B"
+          ],
+          [
+            "C",
+            "B",
+            "A"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "M3_all_close",
+      "ok": true
+    },
+    {
+      "id": "EXISTS_UNKNOWN",
+      "ok": true
+    },
+    {
+      "id": "B_kind_upper",
+      "ok": true,
+      "enum": {
+        "M4": "M4_TRUE",
+        "B": 4,
+        "B_kind": "CERTIFIED_UPPER_BOUND"
+      },
+      "ver": {
+        "M4": "M4_TRUE",
+        "B": 4.0
+      }
+    },
+    {
+      "id": "min_len_gate",
+      "ok": true
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "zip": "D:\\Work PERSONAL\\PROGETTI\\Alter-Eco\\LAVORI\\2026\\COLLANA - LIBRI DA SCRIVERE\\La traccia\\Tracegen\\Must review\\MustReview_R00_20261211_1331_K0_034_S02.zip",
+  "sha256": "2E66FCE28F39D201B747C7399D0DF936C8E1D025C43203EBF10CC4C7B0CF0395",
+  "n_files": 52,
+  "stage_ok": true,
+  "tests": {
+    "total": 22,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "pass": 22,
+    "ok": true
+  },
+  "gates": {
+    "G0_s01_consolidation": "PASS",
+    "G1_ranking": "PASS_LAB",
+    "G2_family_contract": "PASS",
+    "G3_families": "PASS",
+    "G4_coexistence": "PASS",
+    "G5_gui": "PASS",
+    "G6_adversarial": "PASS",
+    "G7_must_review": "PASS"
+  },
+  "only_zip": true,
+  "LOCK": false,
+  "S03": false,
+  "R00": "PARTIAL"
+}

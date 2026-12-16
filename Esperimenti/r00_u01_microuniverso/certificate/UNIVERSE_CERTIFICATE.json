@@ -1,0 +1,32 @@
+{
+  "universe": "U01",
+  "version": "u01.1",
+  "status": "PARTIAL",
+  "hashes": {
+    "sources": "9c951ec05ffef912e6bea49656cc283148a2c2fc0479f00e267ace90ef397a91",
+    "concepts": "8b44c6bb4af44f450b6a90f2c8e885a4d2c9239d1e729e938a3753f74e816303",
+    "vocabulary": "b371c05bee7558f2968ed4b3edb35777e7272c64e529dc05f32121dcd6054b48",
+    "reformulations": "1aa838c9c7ef881a4ee7f40c535b99022ac88cdec4ec2b8f14b4c823463f01c8",
+    "g1": "e77c71fd36828adfdf4eb7b52568d54c213d8852578feb70c7ab7e887d388721",
+    "config": "27135f5cc925f839b137821f98d3feaea661b797acb4455d7486499327406246"
+  },
+  "navigation_profiles_tested": [
+    "P0",
+    "P1",
+    "P2",
+    "P3"
+  ],
+  "properties": {
+    "M0": true,
+    "M1_representable_count": 10,
+    "M1_total": 10,
+    "M2_best_P0": true,
+    "M2_best_P3": true,
+    "M4_best_P0": true,
+    "M4_best_P1": false,
+    "M4_best_P3": false
+  },
+  "lock_eligible": false,
+  "reason": "P3 M4 non dimostrata sul candidato; LOCK richiede supervisione GPT + autore",
+  "domain": "finite L enumerated from g1_u01 rules; micro-book config_candidate"
+}

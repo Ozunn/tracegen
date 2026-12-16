@@ -1,0 +1,7 @@
+{"a": "C1_NEG", "b": "A_V1", "text": "Non tutto cambia.", "expected": "SUPPORTED", "got_status": "VERIFIED_IN_DOMAIN", "compatibility": "SUPPORTED"}
+{"a": "C2_COP", "b": "A_AP", "text": "Il dubbio è fragile.", "expected": "SUPPORTED", "got_status": "VERIFIED_IN_DOMAIN", "compatibility": "SUPPORTED"}
+{"a": "C3_PP", "b": "A_V1", "text": "La quiete nasce nel silenzio.", "expected": "SUPPORTED", "got_status": "VERIFIED_IN_DOMAIN", "compatibility": "SUPPORTED"}
+{"a": "C4_MOD", "b": "INF", "text": "Possiamo ascoltare.", "expected": "SUPPORTED", "got_status": "VERIFIED_IN_DOMAIN", "compatibility": "SUPPORTED"}
+{"a": "C1_NEG", "b": "C2_COP", "text": "Non il dubbio è fragile.", "expected": "PARTIAL", "got_status": "REJECTED_IN_DOMAIN", "compatibility": "PARTIAL"}
+{"a": "A_V2", "b": "C1_NEG", "text": "Non ogni silenzio nasconde una paura.", "expected": "SUPPORTED", "got_status": "VERIFIED_IN_DOMAIN", "compatibility": "SUPPORTED"}
+{"a": "A_V2", "b": "C5_CONJ", "text": "La memoria custodisce ricordi ma il tempo trasforma le persone.", "expected": "SUPPORTED", "got_status": "VERIFIED_IN_DOMAIN", "compatibility": "SUPPORTED"}

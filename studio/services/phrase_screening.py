@@ -6,9 +6,14 @@ import unicodedata
 from collections import Counter
 from typing import Any
 
+from studio.services.corpus_ocr import still_broken
 from studio.services.identity_pool import annotate_aliases_identity
 from studio.services.project_store import load_project, save_project
 from studio.services.rights_screening import evaluate_phrase_rights, summarize_rights
+
+_INCOMPLETE_LEAD = re.compile(
+    r"(?i)^(E|Ed|Ma|Per[oò]|Poi|Cos[iì])\b"
+)
 
 _NUM_ONLY = re.compile(r"^[\d\W_]+$", re.UNICODE)
 _HEADER = re.compile(
@@ -162,6 +167,11 @@ def screen_text(text: str) -> dict[str, Any]:
         reasons.append("np_fragment")
     if _BILARA_MARK.search(raw) and len(raw.split()) <= 14:
         reasons.append("bilara_fragment_suspect")
+    if still_broken(raw):
+        reasons.append("ocr_artifact")
+    # pezzo dipendente tipico di unita' spezzata (senza chiusura a monte)
+    if _INCOMPLETE_LEAD.match(raw) and len(raw.split()) <= 8:
+        reasons.append("incomplete_continuation")
     words = _words(raw)
     if _repetition_stutter(words):
         reasons.append("repetition_stutter")

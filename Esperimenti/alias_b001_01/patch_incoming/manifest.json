@@ -1,0 +1,81 @@
+{
+  "baseline": "5e1cbca1e0a12ebc6cdee88d2ecbda5a308d3843734f6b8f7785f2daad098e85",
+  "tests": "15 passed: 13 staging guard, 2 metro safety; synthetic fixtures/in-memory store",
+  "files": [
+    {
+      "path": "Esperimenti/alias_b001_01/incoming/alias_output.jsonl",
+      "sha256": "0f7eabf754690409fc8e84d5138b39da30e30cd84e776c605279faf9f48b4b29",
+      "bytes": 153242
+    },
+    {
+      "path": "Esperimenti/alias_b001_01/incoming/source_decisions.jsonl",
+      "sha256": "78820d004bf82653fdbe38bc95a39a5dfafe3d2f43a699ac7a91f7c1e9eb0806",
+      "bytes": 108565
+    },
+    {
+      "path": "Esperimenti/alias_b001_01/incoming/source_index.json",
+      "sha256": "1bc5e11063a8ea9de2d03533cab03bf089f3f8f07e48e5a09a9249a5c62019eb",
+      "bytes": 524866
+    },
+    {
+      "path": "MANDATO_CURSOR.md",
+      "sha256": "7c9421588b6de0ab465897d3496a3a456510daf7a5da86d605c94c0cd2a61693",
+      "bytes": 5004
+    },
+    {
+      "path": "README.md",
+      "sha256": "6527151a93beecf9c00ba25ff1f28c3ab82ff54ac47ea26735fcbeded9b962a4",
+      "bytes": 2305
+    },
+    {
+      "path": "replay/TEST_RESULTS.txt",
+      "sha256": "7a60196e482af6e965e9cbb1492eee3e7e022e84acb4e01f4f84975226c67435",
+      "bytes": 1344
+    },
+    {
+      "path": "replay/baseline/studio/services/metro_clause.py",
+      "sha256": "be0dbe8570c4e8409b0a5fa1930d908def35d1f3c9491e515a4b957e1107d25e",
+      "bytes": 13231
+    },
+    {
+      "path": "replay/baseline/studio/services/oracle_porte_context.py",
+      "sha256": "21d226be0e2b8a43ccaa7cb6d6f32cc9e7095ff3268fdb8ab6231e5a46fa324a",
+      "bytes": 13596
+    },
+    {
+      "path": "replay/baseline/studio/services/oracle_porte_verify.py",
+      "sha256": "de700f1b382dd63cdba06d5152374256f07e9023cc1adb2549b4c18e19605ee3",
+      "bytes": 13999
+    },
+    {
+      "path": "replay/test_metro_safety.py",
+      "sha256": "023be351f477b8d510c3b5651f7235aec2ad73093f50793c008d52a7d1d664d7",
+      "bytes": 2330
+    },
+    {
+      "path": "replay/test_patch.py",
+      "sha256": "38d2c036f00ce6a9a9af04b757b8e556849499b854cfe6c25bfcd7398c467e78",
+      "bytes": 5014
+    },
+    {
+      "path": "staging.patch",
+      "sha256": "21a8a4475a4cb0fe9dd251fb57aafce6add9aaf1a90af01e9018228c564e44f8",
+      "bytes": 2764
+    },
+    {
+      "path": "studio/services/alias_b001_staging.py",
+      "sha256": "1a53d9e951ff036efcd30e97f76db4fabe9787a6b24982145826cd5e393c89e9",
+      "bytes": 13146
+    },
+    {
+      "path": "studio/services/alias_staging_guard.py",
+      "sha256": "a7093dca9638064bcd62006fcf5ff4021f6f533cd3fb62ad1007c746b02f0c8a",
+      "bytes": 4764
+    },
+    {
+      "path": "studio/services/metro_safety.py",
+      "sha256": "54ab5273b7ec334a1e7607a80548bf399c1958fc2bf5809778420cabfd6936ad",
+      "bytes": 2493
+    }
+  ]
+}

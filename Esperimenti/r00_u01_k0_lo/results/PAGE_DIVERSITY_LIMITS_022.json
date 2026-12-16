@@ -1,0 +1,70 @@
+{
+  "monofamily_max": {
+    "claim": "max DUPLICATE-free monofamily nonempty pages = 26",
+    "per_family_nonempty": {
+      "IMP": 15,
+      "LOC": 3,
+      "TEMP": 7,
+      "MANNER": 1
+    },
+    "total": 26,
+    "expected_26": 26,
+    "verified": true,
+    "note": "permutazioni grafiche non creano nuovi contenuti"
+  },
+  "mixed_p1_trap": {
+    "pigeonhole": {
+      "pages": 3,
+      "min_cats_per_page": 2,
+      "slots": 6,
+      "families": 4,
+      "must_share_category": true
+    },
+    "example_pages": [
+      {
+        "forms": [
+          "respira",
+          "qui"
+        ],
+        "cats": [
+          "IMP",
+          "LOC"
+        ]
+      },
+      {
+        "forms": [
+          "dentro",
+          "ora"
+        ],
+        "cats": [
+          "LOC",
+          "TEMP"
+        ]
+      },
+      {
+        "forms": [
+          "ascolta",
+          "piano"
+        ],
+        "cats": [
+          "IMP",
+          "MANNER"
+        ]
+      }
+    ],
+    "adversarial_path": [
+      "qui",
+      "dentro",
+      "ora",
+      "piano"
+    ],
+    "closures_within_H4": [],
+    "unrecoverable_within_H4": true,
+    "domain": "019 disjoint families, distinct-cat closures, Hmax=4, no multifunction",
+    "not_generalized_to": [
+      "multifunction",
+      "longer closures"
+    ]
+  },
+  "ok": true
+}
