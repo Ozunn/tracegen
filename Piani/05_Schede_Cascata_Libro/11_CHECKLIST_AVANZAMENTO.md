@@ -404,6 +404,7 @@ Flex It + morph-it-ud + **UD aux** + **UD noun modifiers** + allomorfi Morph. Pr
 107. [ ] TG-SCALE-09 / pack 008. Proposta di tre verbi non promossa. 900 tipate su 1000; il buco è «intravisto», assente dal dizionario. La porta E non è stata sostituita. Anteprima invariata. Non è il libro. D04 non aperto.
 108. [x] TG-SCALE-10 / correzione di un soggetto. «intraveduto» chiude il cubo: 1000 tipate su 1000. Porta E sostituita. PDF 5 porte, 278 parole, 3,86 per pagina, media forme 2,88, ammesse 0. La lacuna «intravisto» resta nel dizionario. Non è il libro. D04 non aperto.
 109. [x] TG-SCALE-11 / porta E allargata. 4000 tipate su 4000, rettangolo 20×10×20. PDF 5 porte, 355 parole, 4,93 per pagina, media forme 3,25, 107 frammenti, ammesse 0. Venti frammenti in più, non quattromila frasi stampate. Non è il libro. D04 non aperto.
+110. [x] TG-SCALE-12 / porta F, imparare da una circostanza. 3200 tipate su 3200. PDF 6 porte, 522 parole, 7,25 per pagina, media forme 4,85, 155 frammenti, ammesse 0. Le porte A–E restano. Non è il libro. D04 non aperto.
 
 ## In parole semplici
 

@@ -120,6 +120,29 @@ def _numbers_agree(subject, predicate, morph) -> bool:
     return bool(left and right and left == right)
 
 
+def _verb_person(tokens, morph) -> str:
+    svc = _services()
+    for token in tokens:
+        if not svc["finite"](token, morph):
+            continue
+        for row in morph(token):
+            if row.get("upos") == "VERB" and "VerbForm=Fin" in (row.get("feats") or ""):
+                return _feat(row.get("feats") or "", "Person")
+    return ""
+
+
+def _clashes(subject, predicate, morph) -> bool:
+    """Numero o persona noti e diversi. Un tratto mancante non e' un contrasto."""
+    from studio.services.porte_constituent import subject_person
+    left_n = _head_number(subject, morph)
+    right_n = _verb_number(predicate, morph)
+    if left_n and right_n and left_n != right_n:
+        return True
+    left_p = subject_person(subject, morph, _services()["flex"])
+    right_p = _verb_person(predicate, morph)
+    return bool(left_p and right_p and left_p != right_p)
+
+
 def _circumstance(tokens, morph) -> bool:
     svc = _services()
     if not tokens:
@@ -166,6 +189,32 @@ def _verbal(tokens, morph, lemmas, imperative: bool = False) -> bool:
     if imperative:
         return _listed(_imperative(tokens[cursor:cursor + 1], morph), lemmas)
     return _listed(lexical_lemma(tokens, morph), lemmas)
+
+
+def _match_infinitive(sense: dict, square: str, triangle: str, circle: str) -> str:
+    svc = _services()
+    tokens, morph, flex = svc["tokens"], svc["morph"], svc["flex"]
+    from studio.services.porte_constituent import closed_infinitive, closed_predicate, infinitive_heads
+    subject, middle, end = tokens(square), tokens(triangle), tokens(circle)
+    if not _starts_nominal(subject) or not svc["closed_subject"](subject, morph, flex):
+        return "MISS"
+    if svc["agreement"](subject, morph) != "PASS" or _clashes(subject, middle, morph):
+        return "MISS"
+    if not middle or middle[-1] != "a" or not closed_predicate(middle[:-1], morph):
+        return "MISS"
+    if not _verbal(middle, morph, sense.get("predicate")) or not closed_infinitive(end, morph, flex):
+        return "MISS"
+    if not _listed(head_lemma(subject, morph), sense.get("subject")):
+        return "MISS"
+    if not end or not _listed(svc["lemma"](end[0], morph), sense.get("object")):
+        return "MISS"
+    wanted = sense.get("complement")
+    if not wanted:
+        return "MATCH"
+    heads = infinitive_heads(end, morph, flex)
+    if heads and all(_listed(item, wanted) for item in heads):
+        return "MATCH"
+    return "INCOMPATIBLE" if heads else "MISS"
 
 
 def apply_sense(structure: str, sense: dict, square: str, triangle: str, circle: str) -> str:
@@ -224,16 +273,7 @@ def apply_sense(structure: str, sense: dict, square: str, triangle: str, circle:
             return "MATCH"
         return "INCOMPATIBLE" if obj_l else "MISS"
     if structure == "NP_V_A_INF":
-        subject, middle, end = tokens(square), tokens(triangle), tokens(circle)
-        if not _starts_nominal(subject) or not svc["closed_subject"](subject, morph, flex) or not middle or middle[-1] != "a":
-            return "MISS"
-        if not _verbal(middle, morph, sense.get("predicate")):
-            return "MISS"
-        if not end or not svc["has"](end[0], morph, "VERB", "VerbForm=Inf") or any(svc["finite"](token, morph) for token in end[1:]):
-            return "MISS"
-        if not _listed(head_lemma(subject, morph), sense.get("subject")):
-            return "MISS"
-        return "MATCH" if _listed(svc["lemma"](end[0], morph), sense.get("object")) else "MISS"
+        return _match_infinitive(sense, square, triangle, circle)
     return "MISS"
 
 
@@ -313,7 +353,7 @@ def finish_contract(result: dict, structure: str, square: str, triangle: str, ci
     done = dict(result)
     done["analysis"] = "CLOSED" if done.get("formal") == "FORMAL_PASS" else ""
     subject = _tokens(square if structure not in {"T", "L"} else triangle)
-    done["agreement"] = agreement_state(subject, _morph) if structure in {"N", "P", "I", "T", "L"} else ""
+    done["agreement"] = agreement_state(subject, _morph) if structure in {"N", "P", "I", "T", "L", "NP_V_A_INF"} else ""
     hit = match_contract(structure, square, triangle, circle)
     done["contract_id"] = hit.get("contract_id", "")
     done["sense_id"] = hit.get("sense_id", "")

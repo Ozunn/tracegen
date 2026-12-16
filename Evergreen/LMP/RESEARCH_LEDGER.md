@@ -1009,5 +1009,14 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Test: `studio/tests/test_tg_scale_11.py` insieme ai test di scala 02, 05, 06, 07, 08, 09 e 10, 27 prove. Comando `Esperimenti/tg_scale_11/run_scale11.py`, circa 10 secondi, picco di memoria 65 MB. Stazione Libro fotografata.
 - Risultato: 4000 tipate su 4000. Libro: 5 porte, 355 parole, 4,93 per pagina di testo, media forme 3,25, 107 frammenti, ammesse 0. Venti frammenti in piu' rispetto a SCALE-10. Non e' il libro: diciannove porte sono vuote e la pagina e' lontana da 300 parole.
 
+## 2026-12-16 — TG-SCALE-12 / una circostanza puo' insegnare
+
+- Problema: aprire una situazione diversa dalla memoria. Il giudice dell'infinito non controllava la concordanza, e un nome che e' anche un verbo poteva bloccare la chiusura.
+- Data: 2026-12-16
+- Fonti: Treccani, insegnare (https://www.treccani.it/vocabolario/insegnare/), spingere (https://www.treccani.it/vocabolario/spingere/), indurre (https://www.treccani.it/vocabolario/indurre/), verbi servili (https://www.treccani.it/enciclopedia/verbi-servili_(La-grammatica-italiana)/). Reggono «a» e l'infinito. «Può» dice che la cosa è possibile, non che il bene è certo. Le fonti non certificano le 3200 frasi.
+- Decisione: contratto nuovo `tg-scale-12-1`, accanto ai precedenti. La testa del complemento deve essere un oggetto di revisione. Chilometro e muro restano fuori. Se la parola ha una lettura di nome che chiude il gruppo, quella lettura vale anche se esiste una lettura di verbo. «un'» si stacca come l'articolo, sullo stesso criterio di «d'».
+- Test: `studio/tests/test_tg_scale_12.py` insieme ai test di scala 02 e 05–11, 29 prove. Comando `Esperimenti/tg_scale_12/run_scale12.py`, 14,5 secondi, picco 65 MB. Stazione Libro fotografata.
+- Risultato: 3200 tipate su 3200. Porte A–E: 5078 tipate e 3 giri a vuoto già noti sulla testa ricordo. Libro: 6 porte, 522 parole, 7,25 per pagina, media forme 4,85, 155 frammenti, ammesse 0. Non e' il libro.
+
 
 

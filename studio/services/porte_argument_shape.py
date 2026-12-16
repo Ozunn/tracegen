@@ -192,15 +192,21 @@ def _choose_sense(result, hits, tokens):
 
 
 def elided(token: str) -> list[str]:
-    """l' si stacca sempre. d' si stacca solo se la forma intera non esiste e il resto e' nominale."""
+    """l' si stacca sempre. un' e d' si staccano se la forma intera non esiste e il resto e' nominale."""
     if token.startswith("l'") and len(token) > 2:
         return ["l", token[2:]]
-    if not (token.startswith("d'") and len(token) > 2):
-        return []
+    if token.startswith("un'") and len(token) > 3:
+        return _split_if_nominal(token, "un")
+    if token.startswith("d'") and len(token) > 2:
+        return _split_if_nominal(token, "di")
+    return []
+
+
+def _split_if_nominal(token: str, left: str) -> list[str]:
     from studio.services.oracle_porte_verify import _morph
     if _morph(token):
         return []
-    rest = token[2:]
+    rest = token.split("'", 1)[1]
     if any(row.get("upos") in {"NOUN", "PROPN", "ADJ"} for row in _morph(rest)):
-        return ["di", rest]
+        return [left, rest]
     return []

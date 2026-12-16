@@ -1,9 +1,9 @@
 # Must review
 
-Pacchetto corrente: MustReview_TG_SCALE_11_20261216_205000.zip
-SHA256: c41b0726648f7238daa7f20074d6ce6e61c0c9628b949aa51a064def6458413b
+Pacchetto corrente: MustReview_TG_SCALE_12_20261216_214500.zip
+SHA256: a0559b95a71e503d2a92809908a8e364c35ba8d4b1490c9bdd285f1ce59a8e4c
 
-TG-SCALE-11. La quinta porta è 20×10×20: 4000 combinazioni tipate su 4000. L'anteprima ha 5 porte, 355 parole, 4,93 per pagina di testo. Ammesse 0. Non è la versione ufficiale. D04 non è aperto.
+TG-SCALE-12. La sesta porta è una situazione nuova: 3200 combinazioni tipate su 3200. L'anteprima ha 6 porte, 522 parole, 7,25 per pagina di testo. Ammesse 0. Non è la versione ufficiale. D04 non è aperto.
 
 10 file regolari. Aprire prima `00_LEGGIMI.md`.
 

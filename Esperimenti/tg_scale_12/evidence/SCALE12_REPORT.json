@@ -1,0 +1,152 @@
+{
+  "schema": "tracegen_tg_scale_12_report_v1",
+  "status": "PASS",
+  "gate": true,
+  "layout_ok": true,
+  "old_domain": 5078,
+  "old_bad": [
+    {
+      "door": "D",
+      "formal": "FORMAL_PASS",
+      "semantic": "SEMANTIC_FAIL",
+      "text": "I ricordi contraddittori restituiscono i ricordi di un conflitto."
+    },
+    {
+      "door": "D",
+      "formal": "FORMAL_UNKNOWN",
+      "semantic": "SEMANTIC_FAIL",
+      "text": "I ricordi contraddittori possono custodire i ricordi di un conflitto."
+    },
+    {
+      "door": "D",
+      "formal": "FORMAL_UNKNOWN",
+      "semantic": "SEMANTIC_FAIL",
+      "text": "I ricordi contraddittori custodiscono i ricordi di un conflitto."
+    }
+  ],
+  "new_ok": 3200,
+  "bad_n": 0,
+  "bad": [],
+  "distinct_sentences": 3200,
+  "distinct_fragments": 48,
+  "whole_thought_collisions": [],
+  "door_collisions": [],
+  "historical_part_reuse": [
+    "Un cambiamento improvviso",
+    "Un errore di valutazione",
+    "Un progetto incompiuto",
+    "Una decisione affrettata",
+    "Una promessa mancata",
+    "Una responsabilità nuova",
+    "Una rinuncia necessaria",
+    "può insegnare a"
+  ],
+  "witnesses_missed": [],
+  "negative_typed": [
+    "SEMANTIC_FAIL",
+    "SEMANTIC_FAIL",
+    "SEMANTIC_UNKNOWN",
+    "SEMANTIC_UNKNOWN",
+    "SEMANTIC_UNKNOWN",
+    "SEMANTIC_UNKNOWN",
+    "SEMANTIC_UNKNOWN",
+    "SEMANTIC_UNKNOWN",
+    "SEMANTIC_TYPED_PASS",
+    "SEMANTIC_TYPED_PASS"
+  ],
+  "layout": {
+    "subject": {
+      "ok": true,
+      "fragments": 20,
+      "lines": 7,
+      "font_pt": 10.5,
+      "leading": 13.125,
+      "width": 359.53,
+      "floor": 52.0
+    },
+    "predicate": {
+      "ok": true,
+      "fragments": 8,
+      "lines": 2,
+      "font_pt": 10.5,
+      "leading": 13.125,
+      "width": 359.53,
+      "floor": 52.0
+    },
+    "object": {
+      "ok": true,
+      "fragments": 20,
+      "lines": 9,
+      "font_pt": 10.5,
+      "leading": 13.125,
+      "width": 359.53,
+      "floor": 52.0
+    },
+    "choice": {
+      "ok": true,
+      "count": 20,
+      "rows": 2,
+      "last_baseline_offset": 33.8,
+      "rule_offset": 137.0
+    }
+  },
+  "origin": "TRACEGEN_PACK_010",
+  "mixed": false,
+  "limit": "Il nome dentro una preposizione non e' un controllo separato. Peso, punto, margine e strada restano dubbi editoriali.",
+  "seconds": 14.5,
+  "ram_peak_mb": 65.1,
+  "admitted": 0,
+  "published": true,
+  "live_unchanged": true,
+  "previous_pdf_unchanged": true,
+  "pdf_sha256": "6d9aa0f1011c9bb775b16964e3256dffea658ee4f39c560273739c1d18c977d1",
+  "counts": {
+    "text_pages": 72,
+    "forms_min": 0,
+    "forms_mean": 4.85,
+    "forms_median": 0.0,
+    "forms_max": 62,
+    "forms_global_over_pages": 3.75,
+    "words_per_position": [
+      202,
+      83,
+      237
+    ],
+    "fragments_per_position": [
+      59,
+      37,
+      59
+    ],
+    "distinct_fragments": 155,
+    "words_printed": 522,
+    "words_content": 328,
+    "words_function": 194,
+    "words_per_text_page": 7.25,
+    "distinct_forms": 270,
+    "forms_per_text_page": 4.85,
+    "duplicate_fragments": [],
+    "near_duplicates": [],
+    "service_pages_excluded": 28
+  },
+  "populated_pages": [
+    31,
+    17,
+    27,
+    9,
+    8,
+    10,
+    5,
+    5,
+    10,
+    9,
+    4,
+    12,
+    41,
+    11,
+    35,
+    43,
+    10,
+    62
+  ],
+  "previous_pdf": "Esperimenti/tg_scale_11/job/Oracolo_TG_SCALE_11.pdf"
+}

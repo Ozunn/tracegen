@@ -1,6 +1,6 @@
 {
-  "version": "tg-scale-10-1",
-  "note": "Dopo il cubo misurato, tre verbi transitivi entrano nella stessa situazione. Non sono tre idee nuove. intravisto resta una lacuna del dizionario.",
+  "version": "tg-scale-12-1",
+  "note": "La sesta porta misura un apprendimento possibile. I verbi non sono otto idee. Il senso non certifica il valore letterario.",
   "contracts": [
     {
       "id": "innaffiare_giardino",
@@ -10,9 +10,15 @@
       "senses": [
         {
           "id": "innaffiare_pianta",
-          "subject": ["giardiniere"],
-          "predicate": ["innaffiare"],
-          "object": ["pianta"]
+          "subject": [
+            "giardiniere"
+          ],
+          "predicate": [
+            "innaffiare"
+          ],
+          "object": [
+            "pianta"
+          ]
         }
       ]
     },
@@ -24,17 +30,39 @@
       "senses": [
         {
           "id": "accogliere_persona",
-          "subject": ["dubbio", "mente"],
-          "predicate": ["accogliere"],
-          "object": ["ospite"],
-          "forbid_object": ["domanda", "idea", "chilometro"]
+          "subject": [
+            "dubbio",
+            "mente"
+          ],
+          "predicate": [
+            "accogliere"
+          ],
+          "object": [
+            "ospite"
+          ],
+          "forbid_object": [
+            "domanda",
+            "idea",
+            "chilometro"
+          ]
         },
         {
           "id": "accogliere_domanda",
-          "subject": ["dubbio", "mente"],
-          "predicate": ["accogliere"],
-          "object": ["domanda", "idea"],
-          "forbid_object": ["chilometro", "ospite"]
+          "subject": [
+            "dubbio",
+            "mente"
+          ],
+          "predicate": [
+            "accogliere"
+          ],
+          "object": [
+            "domanda",
+            "idea"
+          ],
+          "forbid_object": [
+            "chilometro",
+            "ospite"
+          ]
         }
       ]
     },
@@ -46,9 +74,48 @@
       "senses": [
         {
           "id": "custodire_ricordo",
-          "subject": ["memoria", "ricordo", "silenzio", "voce", "lettera", "fotografia", "traccia", "immagine", "profumo", "canzone", "oggetto", "volto", "casa", "gesto", "diario", "ritratto", "biglietto"],
-          "predicate": ["custodire", "conservare", "trattenere", "restituire", "risvegliare", "evocare", "riportare", "racchiudere", "richiamare", "rivelare"],
-          "object": ["ricordo", "traccia", "voce", "nome", "istante", "scena", "silenzio", "domanda", "immagine"]
+          "subject": [
+            "memoria",
+            "ricordo",
+            "silenzio",
+            "voce",
+            "lettera",
+            "fotografia",
+            "traccia",
+            "immagine",
+            "profumo",
+            "canzone",
+            "oggetto",
+            "volto",
+            "casa",
+            "gesto",
+            "diario",
+            "ritratto",
+            "biglietto"
+          ],
+          "predicate": [
+            "custodire",
+            "conservare",
+            "trattenere",
+            "restituire",
+            "risvegliare",
+            "evocare",
+            "riportare",
+            "racchiudere",
+            "richiamare",
+            "rivelare"
+          ],
+          "object": [
+            "ricordo",
+            "traccia",
+            "voce",
+            "nome",
+            "istante",
+            "scena",
+            "silenzio",
+            "domanda",
+            "immagine"
+          ]
         }
       ]
     },
@@ -60,8 +127,26 @@
       "senses": [
         {
           "id": "rievocare",
-          "subject": ["ricordo", "traccia", "scena", "immagine", "voce", "particolare", "fotografia", "domanda", "scelta"],
-          "predicate": ["sorprendere", "riemergere", "acquistare", "rivelare", "riportare", "apparire", "cambiare"]
+          "subject": [
+            "ricordo",
+            "traccia",
+            "scena",
+            "immagine",
+            "voce",
+            "particolare",
+            "fotografia",
+            "domanda",
+            "scelta"
+          ],
+          "predicate": [
+            "sorprendere",
+            "riemergere",
+            "acquistare",
+            "rivelare",
+            "riportare",
+            "apparire",
+            "cambiare"
+          ]
         }
       ]
     },
@@ -73,8 +158,25 @@
       "senses": [
         {
           "id": "rispettare_distanza",
-          "predicate": ["ascoltare", "rispettare", "proteggere", "custodire", "chiedere", "considerare"],
-          "object": ["domanda", "silenzio", "distanza", "spazio", "tempo", "bisogno", "ragione", "richiesta", "libertà"]
+          "predicate": [
+            "ascoltare",
+            "rispettare",
+            "proteggere",
+            "custodire",
+            "chiedere",
+            "considerare"
+          ],
+          "object": [
+            "domanda",
+            "silenzio",
+            "distanza",
+            "spazio",
+            "tempo",
+            "bisogno",
+            "ragione",
+            "richiesta",
+            "libertà"
+          ]
         }
       ]
     },
@@ -86,9 +188,121 @@
       "senses": [
         {
           "id": "invitare_a_riconoscere",
-          "subject": ["dialogo", "curiosità", "dubbio", "domanda", "disponibilità", "libertà", "lavoro"],
-          "predicate": ["aiutare", "invitare", "spingere", "incoraggiare", "abituare", "contribuire", "indurre"],
-          "object": ["riconoscere", "considerare", "ascoltare", "rivedere", "distinguere", "comprendere"]
+          "subject": [
+            "dialogo",
+            "curiosità",
+            "dubbio",
+            "domanda",
+            "disponibilità",
+            "libertà",
+            "lavoro"
+          ],
+          "predicate": [
+            "aiutare",
+            "invitare",
+            "spingere",
+            "incoraggiare",
+            "abituare",
+            "contribuire",
+            "indurre"
+          ],
+          "object": [
+            "riconoscere",
+            "considerare",
+            "ascoltare",
+            "rivedere",
+            "distinguere",
+            "comprendere"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esperienza_apprendimento",
+      "family": "infinito",
+      "structure": "NP_V_A_INF",
+      "provenance": "Proposta: una circostanza vissuta puo offrire un apprendimento. Il modale e possibilita, non un beneficio certo. La testa del complemento e un oggetto di revisione, non un oggetto qualunque.",
+      "senses": [
+        {
+          "id": "apprendere_dall_esperienza",
+          "subject": [
+            "difficoltà",
+            "errore",
+            "sconfitta",
+            "rifiuto",
+            "rinuncia",
+            "delusione",
+            "ostacolo",
+            "perdita",
+            "promessa",
+            "decisione",
+            "ritardo",
+            "discussione",
+            "fatica",
+            "progetto",
+            "responsabilità",
+            "cambiamento",
+            "viaggio",
+            "prova",
+            "impegno",
+            "critica"
+          ],
+          "predicate": [
+            "insegnare",
+            "aiutare",
+            "invitare",
+            "spingere",
+            "costringere",
+            "indurre",
+            "preparare",
+            "stimolare"
+          ],
+          "object": [
+            "riconoscere",
+            "rivedere",
+            "distinguere",
+            "accettare",
+            "valutare",
+            "cercare",
+            "chiedere",
+            "ridimensionare",
+            "tollerare",
+            "rispettare",
+            "ascoltare",
+            "rinunciare",
+            "affrontare",
+            "misurare",
+            "ricostruire",
+            "difendere",
+            "comprendere",
+            "ammettere",
+            "separare",
+            "osservare"
+          ],
+          "complement": [
+            "limite",
+            "priorità",
+            "desiderio",
+            "margine",
+            "costo",
+            "strada",
+            "aiuto",
+            "peso",
+            "incertezza",
+            "ritmo",
+            "punto",
+            "certezza",
+            "responsabilità",
+            "forza",
+            "fiducia",
+            "tempo",
+            "paura",
+            "fragilità",
+            "colpa",
+            "conseguenza",
+            "debolezza",
+            "convinzione"
+          ]
         }
       ]
     }

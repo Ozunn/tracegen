@@ -29,6 +29,19 @@ Non greenfield: ricollegare setaccio, schede LMP, cascata, Qualità su Tracegen 
 SHA256 `A05CBDDE0CE1ADA40FD5E26B3E065B5AAC394EC2343529BCD4A0530565FF81AB`  
 Storico. Il pacchetto ufficiale corrente è quello del 16/12/2026, sotto.
 
+## 16/12/2026 — TG-SCALE-12 / sesta porta, imparare da una circostanza
+Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. D04 non è aperto. Nessun LOCK e nessuna promozione a CURRENT.
+È una situazione nuova, non un altro allargamento della memoria. Il contratto è `tg-scale-12-1`. I contratti precedenti restano. Le porte A–E restano. Il PDF di SCALE-11 resta sul disco.
+Prima della misura, il plurale e l'aggettivo sbagliato passavano. Ora no. «un'abitudine» si legge come articolo più nome. Una parola che è insieme nome e verbo, come «aiuto», in quel posto si legge come nome.
+La porta F è 20×8×20: 3200 combinazioni tipate su 3200. Un solo lotto, il 010. Non è un miscuglio di origini. «Un chilometro» e «un muro» non passano. «Riconoscere» da solo non basta.
+Tre frasi vecchie della porta D erano già un giro a vuoto sulla parola «ricordo». Restano rifiutate. Non sono una regressione: le altre 5078 combinazioni delle porte A–E restano tipate.
+Anteprima: 6 porte, 522 parole, 7,25 per pagina di testo, media forme 4,85, 155 frammenti. Rispetto a SCALE-11: 48 frammenti in più e 167 parole in più. Le 3200 combinazioni non sono 3200 frasi stampate. Ammesse 0. Diciotto porte restano vuote.
+Restano dubbi, e non sono approvati: il peso, il punto, il margine e la strada. Il nome che sta dentro una preposizione non è ancora un controllo a parte. Vivo invariato.
+PDF: `Esperimenti/tg_scale_12/job/Oracolo_TG_SCALE_12.pdf`
+SHA256: `6d9aa0f1011c9bb775b16964e3256dffea658ee4f39c560273739c1d18c977d1`
+ZIP: `Must review/MustReview_TG_SCALE_12_20261216_214500.zip`
+SHA256 ZIP: `a0559b95a71e503d2a92809908a8e364c35ba8d4b1490c9bdd285f1ce59a8e4c`
+
 ## 16/12/2026 — TG-SCALE-11 / porta E allargata, 20×10×20
 Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. D04 non è aperto. Nessun LOCK e nessuna promozione a CURRENT.
 Il contratto resta `tg-scale-10-1`. Non sono stati aggiunti lemmi. Due buchi di grammatica, misurati prima della correzione, sono stati chiusi perché il dizionario li conosceva già: «abbandonata» ha una lettura di aggettivo, «senza» è una preposizione.

@@ -81,12 +81,14 @@ def agreement_state(tokens, morph) -> str:
         adj_g = _genders(token, morph, {"ADJ"})
         if adj_n and head_n and adj_n.isdisjoint(head_n):
             return "FAIL"
+        if adj_n and article_n and adj_n.isdisjoint(article_n):
+            return "FAIL"
         if adj_g and head_g and adj_g.isdisjoint(head_g):
             return "FAIL"
         if adj_g and article_g and adj_g.isdisjoint(article_g):
             return "FAIL"
     if article_n and not head_n:
-        return ""
+        return "PASS"
     if head_n and not head_g and (not article_n or article_n.intersection(head_n)):
         return "PASS"
     if head_n and head_g and (not article_n or article_n) and (not article_g or head_g):
@@ -246,13 +248,20 @@ def judge_special(structure, square, triangle, circle, tokens_of, morph, flex):
         if not end or end[0] not in _PREPS and end[0] not in _FUSED:
             reasons.append("reggenza")
     elif name == "NP_V_A_INF":
+        from studio.services.porte_constituent import closed_infinitive, closed_predicate
+        from studio.services.porte_contract import _clashes
         finite = _finite_token(middle, morph)
         lemma = _lemma(finite, morph) if finite else ""
         if not closed_subject(subject, morph, flex):
             reasons.append("costituente")
-        if not finite or middle[-1] != "a":
+        elif agreement_state(subject, morph) == "FAIL":
+            reasons.append("accordo")
+        body = middle[:-1] if middle and middle[-1] == "a" else []
+        if not body or not closed_predicate(body, morph):
             reasons.append("predicato")
-        if not end or not _has(end[0], morph, "VERB", "VerbForm=Inf"):
+        elif _clashes(subject, middle, morph):
+            reasons.append("accordo")
+        if not closed_infinitive(end, morph, flex):
             reasons.append("infinito")
     else:
         finite = _finite_token(subject, morph)

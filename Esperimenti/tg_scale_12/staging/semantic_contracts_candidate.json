@@ -1,0 +1,310 @@
+{
+  "version": "tg-scale-12-candidate",
+  "note": "Proposta: una circostanza puo insegnare. Non e ancora il contratto ufficiale.",
+  "contracts": [
+    {
+      "id": "innaffiare_giardino",
+      "family": "nominale",
+      "structure": "N",
+      "provenance": "microdominio originale, spostato dal codice al contratto",
+      "senses": [
+        {
+          "id": "innaffiare_pianta",
+          "subject": [
+            "giardiniere"
+          ],
+          "predicate": [
+            "innaffiare"
+          ],
+          "object": [
+            "pianta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accogliere_mente",
+      "family": "nominale",
+      "structure": "N",
+      "provenance": "contratto originale: la mente accoglie una domanda, non una misura",
+      "senses": [
+        {
+          "id": "accogliere_persona",
+          "subject": [
+            "dubbio",
+            "mente"
+          ],
+          "predicate": [
+            "accogliere"
+          ],
+          "object": [
+            "ospite"
+          ],
+          "forbid_object": [
+            "domanda",
+            "idea",
+            "chilometro"
+          ]
+        },
+        {
+          "id": "accogliere_domanda",
+          "subject": [
+            "dubbio",
+            "mente"
+          ],
+          "predicate": [
+            "accogliere"
+          ],
+          "object": [
+            "domanda",
+            "idea"
+          ],
+          "forbid_object": [
+            "chilometro",
+            "ospite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "custodire_traccia",
+      "family": "nominale",
+      "structure": "N",
+      "provenance": "classe portatore di traccia. Racchiudere contiene in se, richiamare ha un oggetto diretto, rivelare rende manifesto: vicini a custodire, evocare e restituire. La stessa testa nei due posti e' un giro a vuoto.",
+      "senses": [
+        {
+          "id": "custodire_ricordo",
+          "subject": [
+            "memoria",
+            "ricordo",
+            "silenzio",
+            "voce",
+            "lettera",
+            "fotografia",
+            "traccia",
+            "immagine",
+            "profumo",
+            "canzone",
+            "oggetto",
+            "volto",
+            "casa",
+            "gesto",
+            "diario",
+            "ritratto",
+            "biglietto"
+          ],
+          "predicate": [
+            "custodire",
+            "conservare",
+            "trattenere",
+            "restituire",
+            "risvegliare",
+            "evocare",
+            "riportare",
+            "racchiudere",
+            "richiamare",
+            "rivelare"
+          ],
+          "object": [
+            "ricordo",
+            "traccia",
+            "voce",
+            "nome",
+            "istante",
+            "scena",
+            "silenzio",
+            "domanda",
+            "immagine"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "circostanza_rievocazione",
+      "family": "circostanza",
+      "structure": "T",
+      "provenance": "contratto originale: una circostanza fa riaffiorare un soggetto singolare",
+      "senses": [
+        {
+          "id": "rievocare",
+          "subject": [
+            "ricordo",
+            "traccia",
+            "scena",
+            "immagine",
+            "voce",
+            "particolare",
+            "fotografia",
+            "domanda",
+            "scelta"
+          ],
+          "predicate": [
+            "sorprendere",
+            "riemergere",
+            "acquistare",
+            "rivelare",
+            "riportare",
+            "apparire",
+            "cambiare"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "consiglio_imperativo",
+      "family": "consiglio",
+      "structure": "D",
+      "provenance": "contratto originale: un consiglio imperativo riguarda distanza, tempo o domanda",
+      "senses": [
+        {
+          "id": "rispettare_distanza",
+          "predicate": [
+            "ascoltare",
+            "rispettare",
+            "proteggere",
+            "custodire",
+            "chiedere",
+            "considerare"
+          ],
+          "object": [
+            "domanda",
+            "silenzio",
+            "distanza",
+            "spazio",
+            "tempo",
+            "bisogno",
+            "ragione",
+            "richiesta",
+            "libertà"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "infinito_riconoscere",
+      "family": "infinito",
+      "structure": "NP_V_A_INF",
+      "provenance": "struttura all'infinito prevista, non dichiarata valida prima della prova",
+      "senses": [
+        {
+          "id": "invitare_a_riconoscere",
+          "subject": [
+            "dialogo",
+            "curiosità",
+            "dubbio",
+            "domanda",
+            "disponibilità",
+            "libertà",
+            "lavoro"
+          ],
+          "predicate": [
+            "aiutare",
+            "invitare",
+            "spingere",
+            "incoraggiare",
+            "abituare",
+            "contribuire",
+            "indurre"
+          ],
+          "object": [
+            "riconoscere",
+            "considerare",
+            "ascoltare",
+            "rivedere",
+            "distinguere",
+            "comprendere"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esperienza_apprendimento",
+      "family": "infinito",
+      "structure": "NP_V_A_INF",
+      "provenance": "Proposta: una circostanza vissuta puo offrire un apprendimento. Il modale e possibilita, non un beneficio certo. La testa del complemento e un oggetto di revisione, non un oggetto qualunque.",
+      "senses": [
+        {
+          "id": "apprendere_dall_esperienza",
+          "subject": [
+            "difficoltà",
+            "errore",
+            "sconfitta",
+            "rifiuto",
+            "rinuncia",
+            "delusione",
+            "ostacolo",
+            "perdita",
+            "promessa",
+            "decisione",
+            "ritardo",
+            "discussione",
+            "fatica",
+            "progetto",
+            "responsabilità",
+            "cambiamento",
+            "viaggio",
+            "prova",
+            "impegno",
+            "critica"
+          ],
+          "predicate": [
+            "insegnare",
+            "aiutare",
+            "invitare",
+            "spingere",
+            "costringere",
+            "indurre",
+            "preparare",
+            "stimolare"
+          ],
+          "object": [
+            "riconoscere",
+            "rivedere",
+            "distinguere",
+            "accettare",
+            "valutare",
+            "cercare",
+            "chiedere",
+            "ridimensionare",
+            "tollerare",
+            "rispettare",
+            "ascoltare",
+            "rinunciare",
+            "affrontare",
+            "misurare",
+            "ricostruire",
+            "difendere",
+            "comprendere",
+            "ammettere",
+            "separare",
+            "osservare"
+          ],
+          "complement": [
+            "limite",
+            "priorità",
+            "desiderio",
+            "margine",
+            "costo",
+            "strada",
+            "aiuto",
+            "peso",
+            "incertezza",
+            "ritmo",
+            "punto",
+            "certezza",
+            "responsabilità",
+            "forza",
+            "fiducia",
+            "tempo",
+            "paura",
+            "fragilità",
+            "colpa",
+            "conseguenza",
+            "debolezza",
+            "convinzione"
+          ]
+        }
+      ]
+    }
+  ]
+}

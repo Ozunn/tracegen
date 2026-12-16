@@ -148,6 +148,43 @@ def closed_subject(tokens, morph, flex):
     return bool(tokens) and np_end(tokens, 0, morph, flex) == len(tokens)
 
 
+def closed_infinitive(tokens, morph, flex):
+    """Un infinito e' chiuso se il resto e' vuoto o e' fatto di gruppi interi."""
+    if not tokens or not _has(tokens[0], morph, "VERB", "VerbForm=Inf"):
+        return False
+    i = 1
+    while i < len(tokens):
+        if tokens[i] in _PREPS or tokens[i] in _FUSED:
+            j = pp_end(tokens, i, morph, flex)
+        else:
+            j = np_end(tokens, i, morph, flex)
+        if j is None or j <= i:
+            return False
+        i = j
+    return True
+
+
+def infinitive_heads(tokens, morph, flex) -> list[str]:
+    """Testa di ogni gruppo retto dall'infinito. Il nome dentro una preposizione resta nella sua testa."""
+    heads = []
+    i = 1
+    while i < len(tokens):
+        if tokens[i] in _PREPS or tokens[i] in _FUSED:
+            j = pp_end(tokens, i, morph, flex)
+            piece = tokens[i + 1:j] if j else []
+        else:
+            j = np_end(tokens, i, morph, flex)
+            piece = tokens[i:j] if j else []
+        if j is None or j <= i:
+            break
+        from studio.services.porte_contract import head_lemma
+        found = head_lemma(piece, morph)
+        if found:
+            heads.append(found)
+        i = j
+    return heads
+
+
 def closed_complement(tokens, morph, flex):
     if not tokens:
         return False
