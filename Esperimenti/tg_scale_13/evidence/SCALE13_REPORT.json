@@ -1,0 +1,355 @@
+{
+  "schema": "tracegen_tg_scale_13_report_v1",
+  "status": "HOLE",
+  "baseline_ok": true,
+  "cube_ok": false,
+  "before_typed": 8278,
+  "before_bad": [
+    {
+      "door": "D",
+      "formal": "FORMAL_PASS",
+      "semantic": "SEMANTIC_FAIL",
+      "sense": "",
+      "text": "I ricordi contraddittori restituiscono i ricordi di un conflitto."
+    },
+    {
+      "door": "D",
+      "formal": "FORMAL_UNKNOWN",
+      "semantic": "SEMANTIC_FAIL",
+      "sense": "",
+      "text": "I ricordi contraddittori possono custodire i ricordi di un conflitto."
+    },
+    {
+      "door": "D",
+      "formal": "FORMAL_UNKNOWN",
+      "semantic": "SEMANTIC_FAIL",
+      "sense": "",
+      "text": "I ricordi contraddittori custodiscono i ricordi di un conflitto."
+    }
+  ],
+  "after_typed": 8272,
+  "after_bad": [],
+  "removed_object": "i ricordi di un conflitto.",
+  "rejected_cells": [
+    {
+      "formal": "FORMAL_PASS",
+      "semantic": "SEMANTIC_FAIL",
+      "text": "I ricordi contraddittori restituiscono i ricordi di un conflitto."
+    },
+    {
+      "formal": "FORMAL_UNKNOWN",
+      "semantic": "SEMANTIC_FAIL",
+      "text": "I ricordi contraddittori possono custodire i ricordi di un conflitto."
+    },
+    {
+      "formal": "FORMAL_UNKNOWN",
+      "semantic": "SEMANTIC_FAIL",
+      "text": "I ricordi contraddittori custodiscono i ricordi di un conflitto."
+    }
+  ],
+  "lost_positive_cells": [
+    {
+      "formal": "FORMAL_PASS",
+      "semantic": "SEMANTIC_TYPED_PASS",
+      "text": "Le fotografie di strada restituiscono i ricordi di un conflitto."
+    },
+    {
+      "formal": "FORMAL_PASS",
+      "semantic": "SEMANTIC_TYPED_PASS",
+      "text": "Le fotografie di strada possono custodire i ricordi di un conflitto."
+    },
+    {
+      "formal": "FORMAL_PASS",
+      "semantic": "SEMANTIC_TYPED_PASS",
+      "text": "Le fotografie di strada custodiscono i ricordi di un conflitto."
+    },
+    {
+      "formal": "FORMAL_PASS",
+      "semantic": "SEMANTIC_TYPED_PASS",
+      "text": "I silenzi volontari restituiscono i ricordi di un conflitto."
+    },
+    {
+      "formal": "FORMAL_PASS",
+      "semantic": "SEMANTIC_TYPED_PASS",
+      "text": "I silenzi volontari possono custodire i ricordi di un conflitto."
+    },
+    {
+      "formal": "FORMAL_PASS",
+      "semantic": "SEMANTIC_TYPED_PASS",
+      "text": "I silenzi volontari custodiscono i ricordi di un conflitto."
+    }
+  ],
+  "new_ok": 3480,
+  "holes": [
+    "P011-O25"
+  ],
+  "bad_n": 120,
+  "bad_sample": [
+    {
+      "s": "P011-S01",
+      "v": "P011-V01",
+      "o": "P011-O25",
+      "formal": "FORMAL_FAIL",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "agreement": "PASS",
+      "sense": "",
+      "reasons": [
+        "costituente"
+      ],
+      "printable": false,
+      "object": "una maggiore empatia."
+    },
+    {
+      "s": "P011-S01",
+      "v": "P011-V02",
+      "o": "P011-O25",
+      "formal": "FORMAL_FAIL",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "agreement": "PASS",
+      "sense": "",
+      "reasons": [
+        "costituente"
+      ],
+      "printable": false,
+      "object": "una maggiore empatia."
+    },
+    {
+      "s": "P011-S01",
+      "v": "P011-V03",
+      "o": "P011-O25",
+      "formal": "FORMAL_FAIL",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "agreement": "PASS",
+      "sense": "",
+      "reasons": [
+        "costituente"
+      ],
+      "printable": false,
+      "object": "una maggiore empatia."
+    },
+    {
+      "s": "P011-S01",
+      "v": "P011-V04",
+      "o": "P011-O25",
+      "formal": "FORMAL_FAIL",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "agreement": "PASS",
+      "sense": "",
+      "reasons": [
+        "costituente"
+      ],
+      "printable": false,
+      "object": "una maggiore empatia."
+    },
+    {
+      "s": "P011-S02",
+      "v": "P011-V01",
+      "o": "P011-O25",
+      "formal": "FORMAL_FAIL",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "agreement": "PASS",
+      "sense": "",
+      "reasons": [
+        "costituente"
+      ],
+      "printable": false,
+      "object": "una maggiore empatia."
+    },
+    {
+      "s": "P011-S02",
+      "v": "P011-V02",
+      "o": "P011-O25",
+      "formal": "FORMAL_FAIL",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "agreement": "PASS",
+      "sense": "",
+      "reasons": [
+        "costituente"
+      ],
+      "printable": false,
+      "object": "una maggiore empatia."
+    },
+    {
+      "s": "P011-S02",
+      "v": "P011-V03",
+      "o": "P011-O25",
+      "formal": "FORMAL_FAIL",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "agreement": "PASS",
+      "sense": "",
+      "reasons": [
+        "costituente"
+      ],
+      "printable": false,
+      "object": "una maggiore empatia."
+    },
+    {
+      "s": "P011-S02",
+      "v": "P011-V04",
+      "o": "P011-O25",
+      "formal": "FORMAL_FAIL",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "agreement": "PASS",
+      "sense": "",
+      "reasons": [
+        "costituente"
+      ],
+      "printable": false,
+      "object": "una maggiore empatia."
+    }
+  ],
+  "distinct_sentences": 3600,
+  "distinct_fragments": 64,
+  "fragment_collisions": [],
+  "sentence_collisions": [],
+  "whole_thought_collisions": [],
+  "historical_part_reuse": [
+    "Il rispetto reciproco",
+    "Un ascolto paziente",
+    "Un chiarimento tempestivo",
+    "Una parola gentile",
+    "Una promessa mantenuta",
+    "Una risposta sincera",
+    "Una scelta condivisa",
+    "la comprensione reciproca.",
+    "la fiducia reciproca.",
+    "la libertà personale.",
+    "la stima reciproca.",
+    "può favorire",
+    "può rafforzare",
+    "può sostenere",
+    "un dialogo aperto.",
+    "una responsabilità comune."
+  ],
+  "witnesses_missed": [],
+  "samples": {
+    "gentile": "SEMANTIC_TYPED_PASS",
+    "chiara": "SEMANTIC_TYPED_PASS",
+    "ostile": "SEMANTIC_TYPED_PASS",
+    "insulto": "SEMANTIC_UNKNOWN",
+    "visita": "SEMANTIC_TYPED_PASS",
+    "correzione": "SEMANTIC_TYPED_PASS",
+    "saluto_riconciliazione": "SEMANTIC_TYPED_PASS"
+  },
+  "hostile_limit": true,
+  "layout": {
+    "subject": {
+      "ok": true,
+      "fragments": 30,
+      "lines": 11,
+      "font_pt": 10.5,
+      "leading": 13.125,
+      "width": 359.53,
+      "floor": 52.0
+    },
+    "predicate": {
+      "ok": true,
+      "fragments": 4,
+      "lines": 1,
+      "font_pt": 10.5,
+      "leading": 13.125,
+      "width": 359.53,
+      "floor": 52.0
+    },
+    "object": {
+      "ok": true,
+      "fragments": 30,
+      "lines": 10,
+      "font_pt": 10.5,
+      "leading": 13.125,
+      "width": 359.53,
+      "floor": 52.0
+    },
+    "choice": {
+      "ok": true,
+      "count": 30,
+      "rows": 3,
+      "last_baseline_offset": 45.6,
+      "rule_offset": 137.0
+    }
+  },
+  "origin": "TRACEGEN_PACK_011",
+  "json_sha256": "3160450002920a1e582c5d1b515e18c9c18df22495888f8912eb7d09d3a20d23",
+  "seconds": 34.13,
+  "ram_peak_mb": 65.0,
+  "admitted": 0,
+  "published": true,
+  "live_unchanged": true,
+  "previous_pdf_unchanged": true,
+  "limit": "Empatia non e' nel dizionario locale: la testa resta maggiore e il sintagma non si chiude. Un aggettivo ostile, se concorda, non e' distinto dal motore.",
+  "pdf_sha256": "0681793128147ab75d115869b2df5ba050c4d4036e0fc2bed3baf22708410b9f",
+  "counts": {
+    "text_pages": 72,
+    "forms_min": 0,
+    "forms_mean": 4.78,
+    "forms_median": 0.0,
+    "forms_max": 62,
+    "forms_global_over_pages": 3.74,
+    "words_per_position": [
+      202,
+      83,
+      232
+    ],
+    "fragments_per_position": [
+      59,
+      37,
+      58
+    ],
+    "distinct_fragments": 154,
+    "words_printed": 517,
+    "words_content": 326,
+    "words_function": 191,
+    "words_per_text_page": 7.18,
+    "distinct_forms": 269,
+    "forms_per_text_page": 4.78,
+    "duplicate_fragments": [],
+    "near_duplicates": [],
+    "service_pages_excluded": 28
+  },
+  "populated_pages": [
+    31,
+    17,
+    27,
+    9,
+    8,
+    10,
+    5,
+    5,
+    10,
+    9,
+    4,
+    7,
+    41,
+    11,
+    35,
+    43,
+    10,
+    62
+  ],
+  "words_per_door": {
+    "A": 112,
+    "B": 32,
+    "C": 27,
+    "D": 21,
+    "E": 158,
+    "F": 167,
+    "G": 0,
+    "H": 0,
+    "J": 0,
+    "K": 0,
+    "L": 0,
+    "M": 0,
+    "N": 0,
+    "P": 0,
+    "Q": 0,
+    "R": 0,
+    "S": 0,
+    "T": 0,
+    "U": 0,
+    "V": 0,
+    "W": 0,
+    "X": 0,
+    "Y": 0,
+    "Z": 0
+  }
+}

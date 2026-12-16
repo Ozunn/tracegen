@@ -1018,5 +1018,14 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Test: `studio/tests/test_tg_scale_12.py` insieme ai test di scala 02 e 05–11, 29 prove. Comando `Esperimenti/tg_scale_12/run_scale12.py`, 14,5 secondi, picco 65 MB. Stazione Libro fotografata.
 - Risultato: 3200 tipate su 3200. Porte A–E: 5078 tipate e 3 giri a vuoto già noti sulla testa ricordo. Libro: 6 porte, 522 parole, 7,25 per pagina, media forme 4,85, 155 frammenti, ammesse 0. Non e' il libro.
 
+## 2026-12-16 — TG-SCALE-13 / un comportamento puo' favorire un legame
+
+- Problema: una porta nuova sui legami, e una porta gia' stampata che lasciava raggiungibili tre incroci rifiutati.
+- Data: 2026-12-16
+- Fonti: Treccani, favorire (https://www.treccani.it/vocabolario/favorire/), promuovere (https://www.treccani.it/vocabolario/promuovere/), rafforzare (https://www.treccani.it/vocabolario/rafforzare/), sostenere (https://www.treccani.it/vocabolario/sostenere/). Sono transitivi diretti. «Può» dice che la cosa è possibile, non che il bene è certo. Le fonti non certificano le 3600 frasi. «Empatia» esiste in italiano (https://www.treccani.it/vocabolario/empatia/) ma non nel dizionario locale: non è stata aggiunta.
+- Decisione: non promuovere il contratto. La forma semplice, senza preposizione e senza relativa, vale solo per il senso nuovo. «un'» diventa «una» se il nome è femminile, «un» se è solo maschile. La testa del gruppo è il nome che segue un aggettivo prenominale, non l'aggettivo che è anche un nome.
+- Test: `studio/tests/test_tg_scale_13.py` insieme alle prove `test_tg_scale*.py`, 46 prove. Comando `Esperimenti/tg_scale_13/run_scale13.py`, 34 secondi, picco 65 MB. Stazione Libro fotografata.
+- Risultato: porta D corretta, 8272 tipate su 8272. Porta G, 3480 tipate su 3600. Buco unico: «una maggiore empatia.». Libro stampato: 6 porte, 517 parole, 7,18 per pagina, media forme 4,78, 154 frammenti, ammesse 0. Non e' il libro.
+
 
 

@@ -55,15 +55,15 @@ def _services():
 
 def head_lemma(tokens, morph) -> str:
     svc = _services()
-    rest = list(tokens)
-    if rest and rest[0] in svc["articles"]:
-        rest = rest[1:]
-    for token in rest:
-        if token in svc["preps"] or token in svc["fused"]:
-            break
-        for row in morph(token):
-            if row.get("upos") in {"NOUN", "PROPN"}:
-                return str(row.get("lemma") or token).casefold()
+    from studio.services.porte_constituent import _can_prenominal
+    i = 1 if tokens and tokens[0] in svc["articles"] else 0
+    while i < len(tokens) and _can_prenominal(tokens, i, morph):
+        i += 1
+    if i >= len(tokens) or tokens[i] in svc["preps"] or tokens[i] in svc["fused"]:
+        return ""
+    for row in morph(tokens[i]):
+        if row.get("upos") in {"NOUN", "PROPN"}:
+            return str(row.get("lemma") or tokens[i]).casefold()
     return ""
 
 
@@ -168,6 +168,11 @@ def _unbound_clitic(tokens, morph) -> bool:
     return False
 
 
+def _plain(tokens) -> bool:
+    svc = _services()
+    return not any(token in svc["preps"] or token in svc["fused"] or token == "che" for token in tokens)
+
+
 def _starts_nominal(tokens) -> bool:
     svc = _services()
     return bool(tokens) and tokens[0] in svc["articles"]
@@ -231,7 +236,10 @@ def apply_sense(structure: str, sense: dict, square: str, triangle: str, circle:
             return "MISS"
         if svc["agreement"](subject, morph) != "PASS" or svc["agreement"](obj, morph) != "PASS":
             return "MISS"
-        if not _verbal(predicate, morph, sense.get("predicate")):
+        if sense.get("form") == "np_semplice" and (not _plain(subject) or not _plain(obj)):
+            return "MISS"
+        from studio.services.porte_constituent import closed_predicate
+        if not closed_predicate(predicate, morph) or not _verbal(predicate, morph, sense.get("predicate")):
             return "MISS"
         sub_l, obj_l = head_lemma(subject, morph), head_lemma(obj, morph)
         if not _listed(sub_l, sense.get("subject")):

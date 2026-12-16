@@ -1,0 +1,19 @@
+{
+  "schema": "tracegen_tg_scale_13_snapshot_v1",
+  "snapshot_id": "41467841c1e7efa77211acd7d6405c88",
+  "mode": "TG_SCALE_13_BASELINE_CORRETTA",
+  "footer": "Prova TG-SCALE-13. Nessuna approvazione umana. Non e' la versione ufficiale.",
+  "diagnostic": true,
+  "production_allowed": false,
+  "certified": false,
+  "current": false,
+  "author": "ASSENTE",
+  "gpt": "ASSENTE",
+  "admitted": 0,
+  "rules_version": "tg-scale-12-1",
+  "input_sha256": "7ad262fc3d4d0419fc726dd3a9afb2ce586be1200896b7b7d883e6c6f3da4981",
+  "pdf_sha256": "0681793128147ab75d115869b2df5ba050c4d4036e0fc2bed3baf22708410b9f",
+  "source_state": "RAW_READ",
+  "removed_object": "i ricordi di un conflitto.",
+  "added_door": ""
+}

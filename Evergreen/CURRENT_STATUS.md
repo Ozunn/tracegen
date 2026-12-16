@@ -29,6 +29,22 @@ Non greenfield: ricollegare setaccio, schede LMP, cascata, Qualità su Tracegen 
 SHA256 `A05CBDDE0CE1ADA40FD5E26B3E065B5AAC394EC2343529BCD4A0530565FF81AB`  
 Storico. Il pacchetto ufficiale corrente è quello del 16/12/2026, sotto.
 
+## 16/12/2026 — TG-SCALE-13 / porta dei legami, non stampata
+Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. D04 non è aperto. Nessun LOCK e nessuna promozione a CURRENT.
+Il contratto resta `tg-scale-12-1`. La proposta del lotto 011 non è entrata: una chiusura su trenta non si chiude.
+Prima, la porta D stampata non era un rettangolo pieno. Tre frasi giravano a vuoto perché «ricordi» stava all'inizio e alla fine. Toglierle dalla stampa, da sole, avrebbe lasciato due buchi. Ho tolto solo la chiusura «i ricordi di un conflitto.». Le altre due chiusure restano, nello stesso ordine. Le porte A, B, C, E e F non sono cambiate. Il PDF di SCALE-12 resta sul disco.
+Rimisura: 8278 combinazioni tipate prima, di cui quelle tre già rifiutate. Dopo la correzione: 8272 tipate su 8272. Le sei combinazioni buone che usavano quella chiusura non ci sono più. Non le ho recuperate allargando la regola.
+La porta G, 30×4×30, fa 3480 tipate su 3600. Le 120 che mancano usano tutte «una maggiore empatia.». «Empatia» non è nel dizionario locale. Il programma legge «maggiore» come nome e la frase resta aperta. Non ho aggiunto la parola per far tornare il conto. I quattro verbi non sono quattro idee. Il modale dice che è possibile, non che il bene è sicuro.
+Due frasi diverse, con le stesse classi, passano: un saluto gentile può favorire la fiducia comune; una risposta chiara può sostenere un dialogo sereno. «Possono», «sincero» con «una risposta», un centro con parole di troppo, «un chilometro», «evaporare» e «un insulto» non passano. «Una risposta ostile» passa lo stesso: il motore non distingue un aggettivo che contraddice il senso. Non è un'approvazione.
+Dubbi, e non sono approvati: un saluto che favorirebbe una riconciliazione, una visita che rafforzerebbe l'autonomia, una correzione che favorirebbe la serenità.
+Anteprima corretta, senza la porta nuova: 6 porte, 517 parole, 7,18 per pagina di testo, media forme 4,78, 154 frammenti. Minimo 0, mediana 0, massimo 62. Ammesse 0. Diciotto porte restano vuote. I 64 pezzi non stampati contano 188 parole: non sono nel PDF. Anche sommati, si resterebbe intorno a dieci parole a pagina, non a trecento. I quattro centri sono pochi. Le 3600 combinazioni non sono parole stampate.
+Sulla porta del consiglio restano 1000 combinazioni. Sulle altre cinque, 7272. Non è la proporzione ottanta e venti.
+Vivo invariato. «un'» davanti a un nome femminile ora si legge «una». Un aggettivo messo prima del nome, come «maggiore», non ruba più la testa se il nome dopo c'è nel dizionario.
+PDF: `Esperimenti/tg_scale_13/job/Oracolo_TG_SCALE_13.pdf`
+SHA256: `0681793128147ab75d115869b2df5ba050c4d4036e0fc2bed3baf22708410b9f`
+ZIP: `Must review/MustReview_TG_SCALE_13_20261216_222536.zip`
+SHA256 ZIP: `9d8bef0aea06ef21cc2c8fd6f93c7ff6a7e04466615c8aea661a3acf0e58703b`
+
 ## 16/12/2026 — TG-SCALE-12 / sesta porta, imparare da una circostanza
 Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. D04 non è aperto. Nessun LOCK e nessuna promozione a CURRENT.
 È una situazione nuova, non un altro allargamento della memoria. Il contratto è `tg-scale-12-1`. I contratti precedenti restano. Le porte A–E restano. Il PDF di SCALE-11 resta sul disco.

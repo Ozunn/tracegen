@@ -86,6 +86,19 @@
       ]
     },
     {
+      "id": "tg_scale_13",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-16",
+      "note": "Porta D senza la chiusura che ripeteva ricordi: 8272 tipate su 8272. Porta G non stampata, 3480 su 3600, buco empatia assente dal dizionario. 6 porte, 517 parole, 7,18 per pagina, media forme 4,78, 154 frammenti. PDF 06817931. Contratto tg-scale-12-1 invariato. Vivo invariato. No CURRENT.",
+      "paths": [
+        "studio/services/porte_contract.py",
+        "studio/services/porte_argument_shape.py",
+        "studio/tests/test_tg_scale_13.py",
+        "Esperimenti/tg_scale_13/run_scale13.py",
+        "Esperimenti/tg_scale_13/job/snapshot.json"
+      ]
+    },
+    {
       "id": "tg_scale_12",
       "status": "TESTED_IN_DOMAIN",
       "date": "2026-12-16",

@@ -196,9 +196,29 @@ def elided(token: str) -> list[str]:
     if token.startswith("l'") and len(token) > 2:
         return ["l", token[2:]]
     if token.startswith("un'") and len(token) > 3:
-        return _split_if_nominal(token, "un")
+        return _split_un(token)
     if token.startswith("d'") and len(token) > 2:
         return _split_if_nominal(token, "di")
+    return []
+
+
+def _split_un(token: str) -> list[str]:
+    """un' e' una se il nome e' femminile, un se il nome e' solo maschile."""
+    from studio.services.oracle_porte_verify import _feat, _morph
+    if _morph(token):
+        return []
+    rest = token.split("'", 1)[1]
+    genders = set()
+    for row in _morph(rest):
+        if row.get("upos") not in {"NOUN", "PROPN"}:
+            continue
+        gender = _feat(row.get("feats") or "", "Gender")
+        if gender in {"Masc", "Fem"}:
+            genders.add(gender)
+    if genders == {"Masc"}:
+        return ["un", rest]
+    if "Fem" in genders:
+        return ["una", rest]
     return []
 
 

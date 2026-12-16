@@ -50,6 +50,8 @@ Misure TG-SCALE-11, 16/12/2026. La porta E passa da 10×10×10 a 20×10×20 senz
 
 Misure TG-SCALE-12, 16/12/2026. Porta nuova F, situazione diversa dalla memoria. Contratto `tg-scale-12-1`. 3200 tipate su 3200. Le porte A–E restano: 5078 tipate, e 3 giri a vuoto sulla testa «ricordo» che c'erano già. Anteprima: 6 porte, 522 parole, 7,25 per pagina, media forme 4,85, 155 frammenti, ammesse 0. Quarantotto frammenti in più. Diciotto porte restano vuote. D04 non è aperto.
 
+Misure TG-SCALE-13, 16/12/2026. La porta D stampata perde solo «i ricordi di un conflitto.». Prima: 8278 tipate e 3 rifiuti. Dopo: 8272 tipate su 8272. Sei combinazioni buone escono insieme ai tre rifiuti. La porta G non entra: 3480 tipate su 3600, buco unico «una maggiore empatia.», parola assente dal dizionario. Contratto non promosso, resta `tg-scale-12-1`. Anteprima: 6 porte, 517 parole, 7,18 per pagina, media forme 4,78, 154 frammenti, ammesse 0. Diciotto porte vuote. Quattro centri sono pochi. D04 non è aperto.
+
 ### D04 — Allocazione globale e crescita reale [TODO]
 - [ ] Ottimizzare 24 porte, non campioni fissi; usare l'intero pool eleggibile, non soltanto l'ultimo pack.
 - [ ] Scelta congiunta di tagli, frammenti, porte; non scartare tutto un pensiero non protetto se un suo pezzo è già usato. Conservare T esattamente.
