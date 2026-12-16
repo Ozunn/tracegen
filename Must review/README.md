@@ -1,14 +1,13 @@
-# Must review — pacchetto corrente
+# Must review — TG-SCALE-05
 
-Tappa: TG-SCALE-04 / D02. Il libro non è finito. Nessuna frase è ammessa.
+Un solo pacchetto. Non è il libro.
 
-- ZIP: `MustReview_TG_SCALE_04_20261216_134007.zip`
-- SHA256: `d1c70d99db0227a025d5f78b0bc0f1feb1ba817402fe2cc9ebf4bb23e362af75`
-- File nello ZIP: 19
-- Commit: `7c6cb214c5985c6f03b9543b4abe9cb641ca369e`
-- PDF: 100 pagine, impronta `9f0a505f00f065bacc7c5c3ea0674a716f4ea0d826d1f1edde667893f675a41a`
-- 15 porte, 2147 parole, 29,82 parole per pagina di testo, media forme 21,25.
-- Il benchmark sperimentale resta circa 300 parole per pagina.
-- Progetto vivo invariato.
+`MustReview_TG_SCALE_05_20261216_152528.zip`
+SHA256 `717ebfa306e89cf3f9f9ae9b4b8463f9a6a8b9fdc8c1083bbc7a28555ba46c8f`
 
-I pacchetti precedenti e i pack ricevuti sono in `Evergreen/archive_must_review/`.
+Commit del codice: `91c648e4bcd8369ff28b720d5adc84274c2ce390`
+Baseline: `f0e6d59d39bb4e6f2e435f41701d07f491b23fbb`
+
+PDF `c3613763c029d45e6c897cb4798998ce655c70f6d43b7eeb60b62ce13fb90558`
+9 porte, 1307 parole, 18,15 per pagina di testo, ammesse 0.
+D03 è in corso, non un PASS. D04 non è aperto.

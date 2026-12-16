@@ -1,7 +1,7 @@
 # Consegna TG-SCALE-05 / D03
 
 Baseline: f0e6d59d39bb4e6f2e435f41701d07f491b23fbb
-Il commit del codice è scritto nel README esterno di Must review.
+Commit del codice: 91c648e4bcd8369ff28b720d5adc84274c2ce390
 
 D03 non è un PASS. D01 non è stato riaperto. D04 non è aperto.
 PACK 004 è archiviato e non importato. Il file dei testimoni nominato nel mandato non era nel pacchetto ricevuto.

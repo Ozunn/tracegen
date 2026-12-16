@@ -35,8 +35,9 @@ Un pezzo entra solo se è un costituente chiuso. L'accordo controlla anche la pe
 PDF diagnostico, 100 pagine, 9 porte, 1307 parole, 18,15 parole per pagina di testo, media forme 12,39. Percorsi giudicati 43100, tutti con forma PASS. Ammesse 0. Non è il libro.
 Il diagnostico precedente (15 porte, 2147 parole) resta sul disco come prova di quantità. L'anteprima Libro ora mostra questo file.
 PACK 004 archiviato e non importato. Vivo invariato. Nessun LOCK.
-Commit: da scrivere dopo il push.
-ZIP: da scrivere dopo il pacchetto.
+Commit del codice: `91c648e4bcd8369ff28b720d5adc84274c2ce390`
+ZIP: `Must review/MustReview_TG_SCALE_05_20261216_152528.zip`
+SHA256: `717ebfa306e89cf3f9f9ae9b4b8463f9a6a8b9fdc8c1083bbc7a28555ba46c8f`
 
 ## 16/12/2026 — TG-SCALE-04 / D02
 Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. D01 non è stato riaperto. D03 non è aperto.
