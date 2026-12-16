@@ -397,6 +397,7 @@ Flex It + morph-it-ud + **UD aux** + **UD noun modifiers** + allomorfi Morph. Pr
 100. [x] TG-SCALE-02. Mille pensieri solo in copia. Sei porte stampate, 905 parole, 12,57 parole per pagina di testo, media forme per pagina 9,24. Ammesse 0. Dominio 50×50×44 verificato e non stampato. Vivo invariato. ZIP archiviato dopo TG-SCALE-03. Non è il libro.
 101. [x] TG-SCALE-03 / D01, capienza della pagina. Fixture 20/50/80/100 e dominio reale 50 stampati senza cambiare gabbia. PDF 4 porte, 1370 parole, 19,03 parole per pagina, media forme 11,89, ammesse 0. La voce «300 parole o 300 forme» resta aperta. Non è il libro.
 102. [x] TG-SCALE-04 / D02, patrimonio e tagli. Tre pack su una copia, 116.098 tagli esatti, PDF 15 porte, 2147 parole, 29,82 per pagina, media forme 21,25, ammesse 0. La blacklist del vocabolario non è stata ridisegnata. D03 non aperto. Non è il libro.
+103. [ ] TG-SCALE-05 / D03, pezzi chiusi. Le tre frasi citate sono rifiutate. PDF 9 porte, 1307 parole, 18,15 per pagina, media forme 12,39, 43100 percorsi con forma PASS, ammesse 0. Il senso UNKNOWN può ancora essere stampato. Non è il libro. D04 non aperto.
 
 ## In parole semplici
 

@@ -120,7 +120,7 @@ def _phrase_number(text: str) -> str:
             head = _noun_number(token)
             if head:
                 return head if head == article else ""
-        return article
+        return ""
     for token in tokens:
         head = _noun_number(token)
         if head:
@@ -290,6 +290,20 @@ def judge(square: str, triangle: str, circle: str, structure: str) -> dict[str, 
     elif verb is not None and structure in ("N", "P", "I", "T", "L", "D", "Q"):
         cards["lemma"] = verb["lemma"]
         cards["morph"] = True
+        if structure in ("N", "P", "I"):
+            from studio.services.porte_constituent import (
+                closed_complement, closed_predicate, closed_subject, subject_person,
+            )
+            sub_tok, pred_tok, comp_tok = _tokens(square), _tokens(triangle), _tokens(circle)
+            if not closed_subject(sub_tok, _morph, _flex):
+                reasons.append("costituente")
+            if not closed_predicate(pred_tok, _morph):
+                reasons.append("predicato")
+            if not closed_complement(comp_tok, _morph, _flex):
+                reasons.append("costituente")
+            person = subject_person(sub_tok, _morph, _flex)
+            if verb.get("person") and person and verb["person"] != person:
+                reasons.append("accordo")
         if structure in ("N", "P", "I", "T", "L") and verb["number"] and subject_n and verb["number"] != subject_n:
             reasons.append("accordo")
         elif structure in ("N", "P", "I", "T", "L") and verb["number"] and not subject_n:

@@ -1,0 +1,180 @@
+{
+  "closed_cuts": 902,
+  "doors": 9,
+  "counts": {
+    "text_pages": 72,
+    "forms_per_page": [
+      40,
+      20,
+      51,
+      41,
+      20,
+      42,
+      43,
+      21,
+      54,
+      42,
+      21,
+      48,
+      47,
+      21,
+      28,
+      39,
+      4,
+      59,
+      29,
+      4,
+      29,
+      45,
+      21,
+      32,
+      45,
+      20,
+      26,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "forms_min": 0,
+    "forms_mean": 12.39,
+    "forms_median": 0.0,
+    "forms_max": 59,
+    "forms_global_over_pages": 9.03,
+    "words_per_position": [
+      578,
+      160,
+      569
+    ],
+    "fragments_per_position": [
+      170,
+      147,
+      133
+    ],
+    "distinct_fragments": 450,
+    "words_printed": 1307,
+    "words_content": 837,
+    "words_function": 470,
+    "words_per_text_page": 18.15,
+    "distinct_forms": 650,
+    "forms_per_text_page": 12.39,
+    "duplicate_fragments": [],
+    "near_duplicates": [
+      [
+        "interrogano",
+        "interroga"
+      ],
+      [
+        "rispecchiano",
+        "rispecchia"
+      ],
+      [
+        "raccoglie",
+        "accoglie"
+      ],
+      [
+        "trasforma",
+        "trasformano"
+      ],
+      [
+        "valorizzano",
+        "valorizza"
+      ]
+    ],
+    "service_pages_excluded": 28
+  },
+  "audit": {
+    "judged": 43100,
+    "bad": [],
+    "ok": true
+  },
+  "witnesses": [
+    {
+      "parts": [
+        "Le storie di famiglia",
+        "abbiamo",
+        "attenzione alle voci più deboli."
+      ],
+      "formal": "FORMAL_FAIL",
+      "reasons": [
+        "accordo"
+      ]
+    },
+    {
+      "parts": [
+        "I cambiamenti di vita ridipingono le",
+        "abbandonano",
+        "contributi meritevoli."
+      ],
+      "formal": "FORMAL_FAIL",
+      "reasons": [
+        "costituente"
+      ]
+    },
+    {
+      "parts": [
+        "La curiosità verso se stessi rivela",
+        "vale",
+        "il tempo delle interpretazioni altrui."
+      ],
+      "formal": "FORMAL_FAIL",
+      "reasons": [
+        "costituente"
+      ]
+    }
+  ],
+  "live_unchanged": true,
+  "admitted": 0,
+  "pack_sha256": [
+    "3fe1098830ae30cd21d907f567c298d62e544cc30a55691f9e30865fec72cc0b",
+    "6829fdee5c43615d0ccc0e073471640bf20b9ef43f93af8e7c8d4a52f0cc5a88",
+    "156fd9241aeb73fea7c6174f3dbda562617917b4799aa36aa2541e1dde2d4166",
+    "51fec8be1355a5e8135181a37ebb1d33b3d3a7779a7b8c0eaccf9335a22b6ea6"
+  ],
+  "seconds": 12.5,
+  "pdf": {
+    "sha256": "c3613763c029d45e6c897cb4798998ce655c70f6d43b7eeb60b62ce13fb90558",
+    "snapshot_id": "fef21ffc9d55964535648f9cfc0a951f"
+  }
+}

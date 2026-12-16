@@ -1,0 +1,90 @@
+{
+  "schema": "tracegen_tg_scale_05_snapshot_v1",
+  "snapshot_id": "fef21ffc9d55964535648f9cfc0a951f",
+  "mode": "TG_SCALE_05_DIAGNOSTICO",
+  "footer": "Prova diagnostica TG-SCALE-05, non versione ufficiale.",
+  "diagnostic": true,
+  "production_allowed": false,
+  "certified": false,
+  "current": false,
+  "author": "ASSENTE",
+  "gpt": "ASSENTE",
+  "admitted": 0,
+  "rules_version": "tg-scale-05-costituenti",
+  "input_sha256": "51fec8be1355a5e8135181a37ebb1d33b3d3a7779a7b8c0eaccf9335a22b6ea6",
+  "pdf_sha256": "c3613763c029d45e6c897cb4798998ce655c70f6d43b7eeb60b62ce13fb90558",
+  "domains": [
+    {
+      "letter": "A",
+      "sizes": [
+        20,
+        20,
+        18
+      ]
+    },
+    {
+      "letter": "B",
+      "sizes": [
+        20,
+        20,
+        18
+      ]
+    },
+    {
+      "letter": "C",
+      "sizes": [
+        20,
+        20,
+        16
+      ]
+    },
+    {
+      "letter": "D",
+      "sizes": [
+        20,
+        20,
+        15
+      ]
+    },
+    {
+      "letter": "E",
+      "sizes": [
+        20,
+        20,
+        12
+      ]
+    },
+    {
+      "letter": "F",
+      "sizes": [
+        20,
+        4,
+        20
+      ]
+    },
+    {
+      "letter": "G",
+      "sizes": [
+        10,
+        3,
+        10
+      ]
+    },
+    {
+      "letter": "H",
+      "sizes": [
+        20,
+        20,
+        12
+      ]
+    },
+    {
+      "letter": "J",
+      "sizes": [
+        20,
+        20,
+        12
+      ]
+    }
+  ]
+}

@@ -6,6 +6,8 @@ non si prova con un solo pezzo: resta non deciso, non diventa un rifiuto.
 """
 from __future__ import annotations
 
+import re
+
 ARTICLES = {'il','lo','la','l','un','una','uno','i','gli','le','ogni'}
 _PREPS = {'a','da','di','in','con','su','per','tra','fra'}
 _FUSED = {
@@ -26,31 +28,19 @@ _FUSED = {
 def shape(tokens, morph, flex):
     if not tokens:
         return 'EMPTY'
-    if len(tokens) >= 3 and tuple(tokens[:2]) in {('ciò','che'),('quello','che'),('quella','che'),('quelli','che'),('quelle','che')}:
-        return 'NP'
-    if tokens[0] == 'che' and len(tokens) > 1:
+    from studio.services.porte_constituent import np_end, relative_closed
+    if tokens[0] in {'ciò','quello','quella','quelli','quelle'} and len(tokens) > 2 and tokens[1] == 'che':
+        if relative_closed(tokens, 1, morph):
+            return 'NP'
+    if tokens[0] == 'che' and len(tokens) > 1 and relative_closed(tokens, 0, morph):
         return 'CHE_CLAUSE'
-    if tokens[0] in ARTICLES:
-        if len(tokens) < 2:
-            return 'UNKNOWN'
-        for token in tokens[1:]:
-            readings = morph(token)
-            tags = {r.get('upos') for r in readings}
-            if tags & {'NOUN','PROPN'} or any('NOUN' in r.get('pos','').upper() for r in flex(token)):
-                if 'VERB' in tags:
-                    return 'UNKNOWN'
-                return 'NP'
-            if tags == {'ADJ'}:
-                continue
-            return 'UNKNOWN'
-        return 'UNKNOWN'
+    if np_end(tokens, 0, morph, flex) == len(tokens):
+        return 'NP'
     readings = morph(tokens[0])
     tags = {r.get('upos') for r in readings}
     inf = any(r.get('upos') == 'VERB' and 'VerbForm=Inf' in r.get('feats','').split('|') for r in readings)
     if inf and not tags & {'NOUN','PROPN','PRON','ADJ'}:
         return 'INF_CLAUSE'
-    if tags and tags <= {'NOUN','PROPN','PRON'}:
-        return 'NP'
     return 'UNKNOWN'
 
 
@@ -107,6 +97,20 @@ def _contradicts(slot, tokens, morph, flex):
     return False
 
 
+def _anchors(text, lemma):
+    """Parole fisse dello schema, per esempio 'dentro' in 'andare dentro'."""
+    bare = re.sub(r"\[[^\]]*\]", " ", text or "")
+    bare = re.sub(r"\{([^}]*)\}", lambda item: " " + item.group(1) + " ", bare)
+    bare = bare.replace("|", " ").replace("(", " ").replace(")", " ")
+    found = []
+    for raw in bare.split():
+        word = raw.strip(".,;:").casefold()
+        if not word or word == lemma or word in _PREPS or word in ARTICLES:
+            continue
+        found.append(word)
+    return found
+
+
 def government(card, tokens, surface, lemma, morph, flex, reflexive):
     patterns = card.get('patterns', [])
     result = {'state': 'UNKNOWN', 'patterns': len(patterns), 'types': [], 'property': 'reggenza'}
@@ -120,7 +124,11 @@ def government(card, tokens, surface, lemma, morph, flex, reflexive):
     checkable = 0
     contradicted = 0
     opaque = 0
+    present = set(tokens)
+    present.add(surface)
     for pat in usable:
+        if any(word not in present for word in _anchors(pat.get('text') or '', lemma)):
+            continue
         slots = pat.get('slots', [])
         required = [s for s in slots if not s.get('optional')]
         if len(required) > 1:

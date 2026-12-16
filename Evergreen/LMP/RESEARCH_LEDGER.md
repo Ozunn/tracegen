@@ -946,5 +946,14 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Test: `studio/tests/test_tg_scale_04.py`. Comando `Esperimenti/tg_scale_04/run_d02.py`, 85 secondi. PACK 003: 50.508 tagli, uguale all'oracolo. PDF visto dalla stazione Libro.
 - Risultato: 3.100 pensieri dei pack, 116.098 tagli. Libro: 15 porte, 2.147 parole, 29,82 per pagina di testo, media forme 21,25, ammesse 0. Il patrimonio storico e' censito e non alza ancora la pagina. Non e' il libro.
 
+## 2026-12-16 — TG-SCALE-05 / D03, pezzi chiusi
+
+- Problema: una frase passava se nel pezzo centrale c'era un verbo finito, anche con soggetto incompleto, persona sbagliata o complemento riconosciuto da un prefisso.
+- Data: 2026-12-16
+- Fonti: costituenti e tratti in UD italiano (https://universaldependencies.org/it/ e https://universaldependencies.org/it/dep/cop.html). Schede di valenza T-PAS gia' locali (https://tpas.unipv.it/user-guide/). Grammatical Framework (https://www.grammaticalframework.org/ e https://www.grammaticalframework.org/lib/doc/rgl-tutorial/) non e' stato installato: la morfologia e le schede gia' presenti bastano per il controllo deterministico. Una grammatica completa resta fuori da questo passo.
+- Decisione: soggetto, predicato e complemento devono consumare tutti i token del pezzo. L'accordo comprende la persona. Una parola fissa dello schema, come «dentro» in «andare dentro», deve esserci nella frase. Un articolo non conta come testa nominale.
+- Test: `studio/tests/test_tg_scale_05.py` insieme ai test di scala 01 e 02. Comando `Esperimenti/tg_scale_05/run_d03.py`, 12,5 secondi. 43100 percorsi del libro riletti, nessuno con forma diversa da PASS. Stazione Libro fotografata.
+- Risultato: 902 tagli chiusi. Libro: 9 porte, 1.307 parole, 18,15 per pagina di testo, media forme 12,39, ammesse 0. Meno parole del diagnostico precedente perche' le combinazioni rotte non entrano. Il senso non deciso puo' ancora essere stampato. Non e' il libro.
+
 
 

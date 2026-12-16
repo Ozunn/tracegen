@@ -5,6 +5,7 @@ import itertools
 from typing import Any
 
 from studio.services.oracle_porte_verify import _flex, _government, _morph, _tokens, _verb, judge
+from studio.services.porte_constituent import closed_complement, closed_predicate, closed_subject
 from studio.services.porte_argument_shape import _PREPS, shape, unwrap
 from studio.services.porte_verb_reading import subject_number
 from studio.services.scale_domain import judge_triple
@@ -41,6 +42,12 @@ def grow_verified(thoughts: list[dict[str, Any]], width: int, repairs: int = 6, 
         if parts is None:
             continue
         start, middle, end = parts
+        if not closed_subject(_tokens(start), _morph, _flex):
+            continue
+        if not closed_predicate(_tokens(middle), _morph):
+            continue
+        if not closed_complement(_tokens(end), _morph, _flex):
+            continue
         if start not in starts:
             starts[start] = subject_number(start, _tokens, _morph, _feat, _phrase_number, _ART_SG, _ART_PL, _SKIP)
         verb = _verb(middle, "Fin")
@@ -96,7 +103,13 @@ def grow_verified(thoughts: list[dict[str, Any]], width: int, repairs: int = 6, 
 
 
 def _verify(starts: list[str], middles: list[str], ends: list[str], repairs: int) -> dict[str, Any]:
-    banks = [list(starts), list(middles), list(ends)]
+    banks = [
+        [part for part in starts if closed_subject(_tokens(part), _morph, _flex)],
+        [part for part in middles if closed_predicate(_tokens(part), _morph)],
+        [part for part in ends if closed_complement(_tokens(part), _morph, _flex)],
+    ]
+    if any(not bank for bank in banks):
+        return {"banks": banks, "formal": {"FORMAL_PASS": 0, "FORMAL_FAIL": 0, "FORMAL_UNKNOWN": 0}, "paths": 0, "admitted": 0, "verified": False, "judged": 0}
     cache: dict[tuple[str, str, str], tuple[str, str]] = {}
 
     def verdict_of(triple: tuple[str, str, str]) -> tuple[str, str]:
