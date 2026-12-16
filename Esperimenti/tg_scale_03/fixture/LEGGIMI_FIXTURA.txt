@@ -1,0 +1,6 @@
+Questi PDF sono una prova di sola geometria.
+
+Le parole (fxalfa, fxbeta, fxgamma, fxdelta, fxeps, fxzeta) sono finte.
+Non sono frasi del libro e non vanno contate come patrimonio.
+Il renderer ufficiale scrive sul frontespizio la sua frase fissa.
+Il nome della cartella dice che il file e' una fixture.

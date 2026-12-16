@@ -1,0 +1,199 @@
+{
+  "pack_002": {
+    "zip_sha256": "72bf0611cd7c6c372cac624734c2ef958cbafae0c4b01fcddcf8b78303cda097",
+    "json_sha256": "6829fdee5c43615d0ccc0e073471640bf20b9ef43f93af8e7c8d4a52f0cc5a88",
+    "json_name": "TRACEGEN_PACK_002_1100.json",
+    "schema": "tracegen_pack_contract_v1",
+    "rows": 1100,
+    "imported": false,
+    "reader_hardcoded_pack_001": true
+  },
+  "fixture": {
+    "20": {
+      "ok": true,
+      "fragments": 20,
+      "lines": 8,
+      "font_pt": 10.5,
+      "leading": 13.125,
+      "width": 359.53,
+      "floor": 52.0,
+      "renderer": true,
+      "detail": "Counter({10.5: 72}) 8",
+      "audit": {
+        "ok": true,
+        "problems": [],
+        "links": 72,
+        "pages": 100
+      }
+    },
+    "50": {
+      "ok": true,
+      "fragments": 50,
+      "lines": 20,
+      "font_pt": 10.5,
+      "leading": 13.125,
+      "width": 359.53,
+      "floor": 52.0,
+      "renderer": true,
+      "detail": "Counter({10.5: 72}) 20",
+      "audit": {
+        "ok": true,
+        "problems": [],
+        "links": 72,
+        "pages": 100
+      }
+    },
+    "80": {
+      "ok": true,
+      "fragments": 80,
+      "lines": 33,
+      "font_pt": 10.5,
+      "leading": 13.125,
+      "width": 359.53,
+      "floor": 52.0,
+      "renderer": true,
+      "detail": "Counter({10.5: 72}) 33",
+      "audit": {
+        "ok": true,
+        "problems": [],
+        "links": 72,
+        "pages": 100
+      }
+    },
+    "100": {
+      "ok": true,
+      "fragments": 100,
+      "lines": 37,
+      "font_pt": 9.5,
+      "leading": 11.875,
+      "width": 359.53,
+      "floor": 52.0,
+      "renderer": true,
+      "detail": "Counter({9.5: 72}) 37",
+      "audit": {
+        "ok": true,
+        "problems": [],
+        "links": 72,
+        "pages": 100
+      }
+    }
+  },
+  "choice": {
+    "20": {
+      "ok": true,
+      "count": 20,
+      "rows": 2,
+      "last_baseline_offset": 33.8,
+      "rule_offset": 137.0
+    },
+    "50": {
+      "ok": true,
+      "count": 50,
+      "rows": 5,
+      "last_baseline_offset": 69.2,
+      "rule_offset": 137.0
+    },
+    "80": {
+      "ok": true,
+      "count": 80,
+      "rows": 8,
+      "last_baseline_offset": 104.6,
+      "rule_offset": 137.0
+    },
+    "100": {
+      "ok": true,
+      "count": 100,
+      "rows": 10,
+      "last_baseline_offset": 128.2,
+      "rule_offset": 137.0
+    }
+  },
+  "too_wide": {
+    "ok": false,
+    "reason": "frammento_piu_largo_della_riga",
+    "width": 359.53
+  },
+  "domain_50": {
+    "verified": true,
+    "paths": 110000,
+    "sizes": [
+      50,
+      50,
+      44
+    ],
+    "fit": [
+      {
+        "ok": true,
+        "fragments": 50,
+        "lines": 16,
+        "font_pt": 10.5,
+        "leading": 13.125,
+        "width": 359.53,
+        "floor": 52.0
+      },
+      {
+        "ok": true,
+        "fragments": 50,
+        "lines": 8,
+        "font_pt": 10.5,
+        "leading": 13.125,
+        "width": 359.53,
+        "floor": 52.0
+      },
+      {
+        "ok": true,
+        "fragments": 44,
+        "lines": 22,
+        "font_pt": 10.5,
+        "leading": 13.125,
+        "width": 359.53,
+        "floor": 52.0
+      }
+    ],
+    "official_renderer": true,
+    "official_detail": "Counter({10.5: 72}) 22"
+  },
+  "layouts": {
+    "porte_grandi": {
+      "doors": 4,
+      "words": 1370
+    },
+    "porte_sparse": {
+      "doors": 6,
+      "words": 905
+    }
+  },
+  "book": {
+    "layout": "porte_grandi",
+    "doors": 4,
+    "words_printed": 1370,
+    "words_per_text_page": 19.03,
+    "forms_mean": 11.89,
+    "distinct_fragments": 430,
+    "fragments_per_position": [
+      170,
+      113,
+      147
+    ],
+    "previous_words": 905,
+    "keeps_previous_best": true,
+    "page_ceiling_measured": 100,
+    "pdf_sha256": "40337592c1db580532971abd0371c6dac78c4d41d631af8c0fc3c1e97000763d",
+    "snapshot_id": "68c6acacf2b2be5f37f026b7f6844a1a",
+    "audit_text_pages": {
+      "ok": true,
+      "problems": [],
+      "text_page_links": 72,
+      "pages": 100
+    },
+    "export_matches_pdf": true,
+    "paths": [
+      110000,
+      95000,
+      7500,
+      3000
+    ]
+  },
+  "seconds": 23.6,
+  "fixture_100_pdf_links": 7368
+}

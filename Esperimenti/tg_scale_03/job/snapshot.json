@@ -1,0 +1,50 @@
+{
+  "schema": "tracegen_tg_scale_03_snapshot_v1",
+  "snapshot_id": "68c6acacf2b2be5f37f026b7f6844a1a",
+  "mode": "TG_SCALE_03_DIAGNOSTICO",
+  "footer": "Prova diagnostica TG-SCALE-03, non versione ufficiale.",
+  "diagnostic": true,
+  "production_allowed": false,
+  "certified": false,
+  "current": false,
+  "author": "ASSENTE",
+  "gpt": "ASSENTE",
+  "admitted": 0,
+  "rules_version": "tg-scale-02-reggenza-articolata",
+  "input_sha256": "d3b48a311f8d9c264f80a5a80de55fddd2c0ad579a365a766520d3493c6e89c9",
+  "pdf_sha256": "40337592c1db580532971abd0371c6dac78c4d41d631af8c0fc3c1e97000763d",
+  "domains": [
+    {
+      "letter": "A",
+      "sizes": [
+        50,
+        50,
+        44
+      ]
+    },
+    {
+      "letter": "B",
+      "sizes": [
+        50,
+        50,
+        38
+      ]
+    },
+    {
+      "letter": "C",
+      "sizes": [
+        50,
+        3,
+        50
+      ]
+    },
+    {
+      "letter": "D",
+      "sizes": [
+        20,
+        10,
+        15
+      ]
+    }
+  ]
+}

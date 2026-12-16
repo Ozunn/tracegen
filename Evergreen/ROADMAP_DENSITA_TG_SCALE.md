@@ -1,0 +1,76 @@
+# TRACEGEN — Roadmap operativa verso il libro (TG-SCALE)
+Versione 1.0 · 16 dicembre 2026 · proposta del supervisore con direttive autoriali del turno corrente.
+Percorso canonico proposto: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`.
+È il sottopiano operativo della fase aperta, non una seconda roadmap R00–R10. Collegarlo alla checklist canonica `Piani/05_Schede_Cascata_Libro/11_CHECKLIST_AVANZAMENTO.md` e a `CURRENT_STATUS.md`; non duplicare le checkbox. Cursor aggiorna questo file a ogni consegna; non aprire un nuovo problema senza chiudere o motivare il blocco corrente.
+
+## Traguardo e invarianti
+- Libro fisico A5 di 100 pagine: 4 servizio, 24 indici, 72 pagine di frammenti. Tre scelte indipendenti nella stessa porta, tre segmenti contigui concatenati esattamente; nessun filtro invisibile.
+- **Originalità e diversificazione rispetto al riferimento:** studiarne struttura, difetti e layout; non importarlo in massa o riscriverlo meccanicamente. Nessuna copia di patrimonio senza provenienza e diritti verificati. Misurare sovrapposizioni esatte e quasi-duplicati; le parole comuni non sono plagio. Non introdurre percentuali arbitrarie di originalità.
+- Taglio libero: segmenti di una o più parole, confini diversi tra pensieri e tagli alternativi per lo stesso pensiero. Il ruolo è posizionale, non POS. Nessun obbligo universale di soggetto-verbo-oggetto. Il dominio deve conservare il significato delle ancore selezionate e tutti gli incroci fisicamente raggiungibili devono rispettare il contratto.
+- Benchmark visivo ~300 parole stampate/pagina testuale, ~21.646 parole e ~6.700 frammenti del riferimento. Misurare anche ~71,61 forme lessicali distinte/pagina (riferimento) e separatamente il requisito storico ~300 forme distinte fino alla decisione formale dell'autore. Non ridurre font/margini per simulare successo. Nessun padding.
+- 80/20 sui testi distinti raggiungibili, zero duplicati esatti globali di frammenti e testi finali, recupero 100% di T non vuoto se confermato dall'autore, mix reale multi-origine, qualità artistica. Nessun LLM runtime, nessun bypass di blacklist o UNKNOWN, nessuna promozione CURRENT/LOCK.
+
+## Fotografia baseline TG-SCALE-02 (16/12/2026)
+ZIP: `MustReview_TG_SCALE_02_20261216_122908.zip`; SHA256 `877e805180f5605b6ad29cf27adde37a3a456acbff356f01134b9b32b976a14e`.
+PDF: 100 pagine; 6/24 porte, 18/72 pagine di testo popolate, 320/6700 frammenti, 905/21646 parole (4,18%), 12,57 parole/pagina, 9,24 forme distinte/pagina, 0 frasi ammesse. Prova separata 50×50×44 = 110.000 percorsi, non stampata; semantica non certificata. GitHub verificato al commit 07f133918cb7cedd8bae189ceaf01d95d6dce44a, precedente a SCALE-02. Non confondere progresso tecnico, densità e approvazione.
+
+## Checklist a problemi (ordine operativo)
+**Un problema attivo per volta; eventuali prerequisiti strettamente necessari nello stesso mandato.** Stato: TODO / IN_CORSO / PARTIAL / BLOCKED / PASS / NOT_TESTED. Spuntare solo se soddisfatto il gate, non se scritto il codice.
+
+### D01 — Baseline, riferimento e capienza tipografica [PASS sulla capienza]
+- [x] Confronto quantitativo indipendente dei PDF e verifica dello ZIP TG-SCALE-02.
+- [x] Studio del riferimento: 24 porte, 6700 posizioni, 5242 testi di frammenti distinti, centri prevalentemente multiparola; strutture diverse documentate.
+- [x] Riprodurre il layout del riferimento con fixture di sola geometria; non usare il suo corpus come libro candidato. Prova: `Esperimenti/tg_scale_03/fixture/`, parole finte `fxalfa`…, non è patrimonio.
+- [x] Misurare capienza effettiva per pagina e ruolo a 20/50/80/100 frammenti, mantenendo gabbia, font, margini, numeri e link; verificare bounding box e PDF. Nessuna limitazione arbitraria a 20 o 8 porte. Esito: 20, 50 e 80 entrano a 10,5 punti (8, 20 e 33 righe). 100 entra a 9,5 punti, già nella scala del renderer (37 righe). Audit senza collisioni. Il dominio reale 50×50×44 entra a 10,5 punti (16, 8 e 22 righe) nel renderer ufficiale.
+- [x] Dimostrare via GUI/export che un dominio reale più grande viene stampato correttamente, con manifest identico; se non entra, spiegare il vincolo geometrico reale. PDF `40337592…`, 4 porte, 1370 parole. Export uguale al PDF. Stazione Libro fotografata.
+- [ ] Risolvere formalmente la distinzione tra densità visiva e requisito storico con l'autore (non impedisce benchmark diagnostici). Resta aperta: si misurano sia le parole stampate sia le forme distinte.
+Gate: capienza misurata e riproducibile. Il tetto di 8 porte e di 20 frammenti era della prova precedente, non della pagina. D02 non è aperto: attende la revisione. La voce autoriale sopra resta da decidere e non blocca il benchmark.
+
+### D02 — Patrimonio e tagli flessibili [TODO]
+- [ ] Import multilotto isolato generalizzato, P001/P002 e 72/122/1951/42 secondo eleggibilità, dedup, preservazione metadati e rollback. Difetto già visto, non corretto in D01: `pack_intake.load_pack` e il lotto sono fissi su PACK 001. PACK 002 è verificato e non importato.
+- [ ] Enumerare due confini di parola per testo: con n parole, al massimo C(n−1,2) tagli, filtrare per struttura e coerenza senza forzare lunghezza 1; profili di confine, multiword e tagli alternativi con ID. Nessuna moltiplicazione del conteggio dei pensieri.
+- [ ] Correggere separazione blacklist lessicale/lettura/scope, policy/diritti, veto umano; nessuna modifica silenziosa della blacklist.
+- [ ] Confronto resa con un taglio fisso vs più tagli; mappa disponibilità per posizione/struttura, deficit e richiesta GPT mirata.
+Gate: pool reale tracciabile, esattezza concatenazione e report prima/dopo; PDF da miglior snapshot. Non imporre una grammatica universale.
+
+### D03 — Compatibilità linguistica fattorizzabile [TODO]
+- [ ] Baseline delle strutture utili osservate nel riferimento e nei nuovi pack; selezionare per resa, originalità, qualità e prove.
+- [ ] Verificare accordo, valenza, preposizioni, scope negazione, soggetti impliciti, coreferenza, senso contestuale; separare PASS/FAIL/UNKNOWN e i livelli di giudizio.
+- [ ] Controesempi indipendenti, inclusi vincoli ternari e incroci formalmente corretti ma semanticamente deboli; nessun giudizio per sola origine.
+Gate: famiglie almeno 3×3×3 poi crescenti, nuove frasi multi-origine realmente componibili; prove esaustive o fattorizzate delle proprietà formalizzate. PDF.
+
+### D04 — Allocazione globale e crescita reale [TODO]
+- [ ] Ottimizzare 24 porte, non campioni fissi; usare l'intero pool eleggibile, non soltanto l'ultimo pack.
+- [ ] Scelta congiunta di tagli, frammenti, porte; non scartare tutto un pensiero non protetto se un suo pezzo è già usato. Conservare T esattamente.
+- [ ] Confrontare greedy con riparazione e CP-SAT con verifica indipendente; usare capacità reali di stampa, nessun cap artificiale; cache/streaming, limite risorse.
+- [ ] Misurare scale 25/50/80–100 frammenti e 24 porte, min/mediana/media/max densità, deficit per ruolo, nuove/perse combinazioni e G di mixing. Ogni PASS ha perimetro e prove.
+Gate: miglior libro diagnostico reale, tendenza non regressiva rispetto alla baseline su medesimi vincoli, o blocker dimostrato con limiti e richieste precise. PDF.
+
+### D05 — Densità target e originalità [TODO]
+- [ ] Tutte le 24 porte popolate, ~300 parole per pagina testuale; controllo per pagina non solo media. Quantificare scostamenti dal master e motivarli.
+- [ ] Duplicati globali esatti zero, collisioni full-text controllate, diversità lessicale e concettuale, overlap col riferimento e col patrimonio; no varianti di riempimento.
+- [ ] Inviare pack GPT mirati a deficit misurati; ogni pack è candidato, conteggio effettivo distinto dal teorico.
+Gate: PDF denso leggibile e originale, percorsi effettivi e misure indipendenti; nessuna certificazione automatica. PDF.
+
+### D06 — Qualità, filosofia e rapporto 80/20 [TODO]
+- [ ] Classificare esattamente intenti dei domini/tuple; verificare proporzione sui testi distinti e recupero T; bilanciare senza sacrificare senso.
+- [ ] Audit stratificato e held-out, revisione degli incroci peggiori, niente prescrizioni dannose o retorica ripetitiva. Campione non prova universale.
+- [ ] Definire con l'autore la revisione scalabile di domini e ancore; non trasformare audit GPT in decisione umana, mantenere UNKNOWN fuori dal rilascio.
+Gate: nessun errore noto, tutte le proprietà obbligatorie comprovate nel perimetro, decisione autoriale ove necessaria. PDF.
+
+### D07 — Consegna libro e chiusura [TODO]
+- [ ] Stessa pipeline e snapshot per GUI e export; integrità, regressioni, prova Windows e PDF su carta.
+- [ ] Revisione autoriale di qualità, design, leggibilità e diritti; autorizzazione esplicita per eventuale CURRENT/LOCK.
+Gate: libro finale approvato; non prima.
+
+## Protocollo per ogni tappa
+1. Leggere AGENTS.md e protocollo Must Review. Baseline immutabile e metrica di successo. Studiare fonti primarie e codice esistente, confrontare alternative; registrare Research Ledger e limiti. Solo poi implementare, testare, contestare, correggere e rivalutare. File proprietari <400 righe, offline, limiti risorse.
+2. Aggiornare checkbox e CURRENT_STATUS con data, stato, misura precedente/attuale, comando/test, evidenza, blocco e prossimo passo. Se nessun progresso, cambiare approccio o isolare blocker dopo due tentativi, non ripetere loop. Nessuna nuova fase senza revisione.
+3. Git: commit e push autorizzati dall'autore per ogni tappa, senza force push; fornire SHA pieno baseline e finale, link permanenti e diff. Verificare che siano davvero accessibili e che nessun dato privato/chiave/dizionario non redistribuibile sia pubblicato. Non pubblicare ZIP privati o PDF del manoscritto per default. Se il push non riesce, allegare i sorgenti critici e dirlo.
+4. Must Review leggero: un solo ZIP e README. Allegare sempre PDF nuovo 100 pagine, snapshot, manifest pagine/domini, conteggi, prove non presenti in Git, fixture/replay minimi con dipendenze/istruzioni, campioni peggiori/migliori, domande GPT e richiesta pack. I quattro documenti di ingresso, checks.json e manifest.json restano obbligatori. Per codice, diff, test, checklist ed Evergreen pubblici e verificati basta mappa con percorsi e SHA immutabili; non duplicarli nello ZIP salvo necessità di replay offline o sorgente non pubblicato. Non allegare screenshot ridondanti; una prova GUI reale per le stazioni toccate. Il supervisore può chiedere estratti specifici.
+5. Report in chat: densità attuale vs target, porte, frammenti, parole, percorsi, ammessi, causa residua, durata, prossimo ID e blocchi. Terminare con In parole semplici.
+
+## Registro aggiornamenti
+| Data | ID | Stato | PDF/parole | Evidenza | Prossimo |
+|---|---|---|---|---|---|
+| 16/12/2026 | D01 | PASS capienza | 4 porte, 1370 parole, 19,03/pagina | fixture 20/50/80/100 e dominio 50 stampato | D02 non aperto, attende revisione |

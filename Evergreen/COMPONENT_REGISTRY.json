@@ -86,6 +86,17 @@
       ]
     },
     {
+      "id": "tg_scale_03",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-16",
+      "note": "Capienza della pagina misurata sul renderer esistente. 4 porte, 1370 parole, 19,03 per pagina di testo, media forme 11,89, ammesse 0. PDF 40337592. Vivo invariato. No CURRENT.",
+      "paths": [
+        "studio/services/page_fit.py",
+        "Esperimenti/tg_scale_03/run_d01.py",
+        "Esperimenti/tg_scale_03/job/snapshot.json"
+      ]
+    },
+    {
       "id": "tg_scale_02",
       "status": "TESTED_IN_DOMAIN",
       "date": "2026-12-16",

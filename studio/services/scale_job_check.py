@@ -13,7 +13,10 @@ def check_link(snapshot: dict[str, Any], pdf_sha256: str, pointer: dict[str, Any
     expected = str(snapshot.get("pdf_sha256") or "")
     if not expected or expected != pdf_sha256:
         reasons.append("pdf_alterato")
-    if snapshot.get("schema") == "tracegen_tg_scale_02_snapshot_v1":
+    if snapshot.get("schema") in {
+        "tracegen_tg_scale_02_snapshot_v1",
+        "tracegen_tg_scale_03_snapshot_v1",
+    }:
         if snapshot.get("rules_version") != pointer.get("rules_version"):
             reasons.append("regole_diverse")
         if snapshot.get("input_sha256") != pointer.get("input_sha256"):

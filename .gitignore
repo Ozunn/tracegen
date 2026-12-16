@@ -48,5 +48,7 @@ Esperimenti/r00_u01_k0_lo/p3c/data/morphit_048.sqlite
 studio/out/
 Esperimenti/tg_scale_01/job/sheets/
 Esperimenti/tg_scale_02/job/sheets/
+Esperimenti/tg_scale_03/job/sheets/
+Evergreen/archive_must_review/ingresso_smistato/
 *.sqlite-wal
 *.sqlite-shm

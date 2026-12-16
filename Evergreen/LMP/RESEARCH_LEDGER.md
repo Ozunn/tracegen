@@ -928,5 +928,14 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Test: 9 prove nuove, piu' le prove precedenti della stessa zona. PDF da 100 pagine visto nella stazione Libro.
 - Risultato: 6 porte, 905 parole, 12,57 parole per pagina di testo, media forme 9,24, ammesse 0. Un dominio 50×50×44 e' verificato e non stampato. Non e' il libro.
 
+## 2026-12-16 — TG-SCALE-03 / D01, capienza della pagina
+
+- Problema: il tetto di 8 porte e di 20 frammenti era della prova, non della pagina. Bisogna misurare quante tracce entrano davvero, senza rimpicciolire il carattere a mano.
+- Data: 2026-12-16
+- Fonti: il renderer gia' usato (`Storico_fuori_repo/mandato_definitivo_24_porte/tools/render_book.py`) misura ogni riga con `stringWidth` di ReportLab (https://docs.reportlab.com/reportlab/userguide/ch2_graphics/). Il controllo dei riquadri usa PyMuPDF (https://pymupdf.readthedocs.io/en/latest/recipes-text.html). La pagina di OR-Tools sul packing (https://developers.google.com/optimization/pack) descrive zaini e contenitori: non e' stata usata, perche' la riga e' gia' composta dal renderer e un secondo impaginatore avrebbe cambiato il libro.
+- Decisione: stessa gabbia, stesso carattere, stessi margini. Una fixture di parole finte misura 20, 50, 80 e 100 tracce. Il dominio reale 50×50×44 si stampa col renderer ufficiale. Il libro tiene la disposizione che stampa piu' parole, senza scendere sotto le 905 della prova precedente.
+- Test: `studio/tests/test_page_fit.py`. Comando `Esperimenti/tg_scale_03/run_d01.py`, 23,6 secondi. Audit del PDF senza collisioni. Export uguale al file. Stazione Libro fotografata.
+- Risultato: 20, 50 e 80 tracce corte stanno a 10,5 punti. 100 stanno a 9,5 punti, gia' previsti dal renderer, su 37 righe. Il dominio reale sta a 10,5 punti. Libro: 4 porte, 1370 parole, 19,03 per pagina di testo, media forme 11,89, ammesse 0. Non e' il libro.
+
 
 
