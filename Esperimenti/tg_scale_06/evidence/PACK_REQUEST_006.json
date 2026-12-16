@@ -1,0 +1,8 @@
+{
+  "schema": "tracegen_pack_request_006_v1",
+  "need": "Frasi gia' chiuse, di almeno due lotti diversi, che condividano lo stesso schema di senso.",
+  "minimum": "3 soggetti, 3 predicati, 3 complementi, e tutti i 27 incroci con senso tipato, non solo forma.",
+  "why": "Sui tagli primari dei cinque pack ci sono 2 frasi insieme formali e tipate, con verbi diversi. Non formano un cubo.",
+  "also": "I cubi 3x3x3 di circostanza, imperativo e infinito esistono, ma ciascuno dentro un solo lotto.",
+  "do_not": "Non serve un pack generico di altre mille frasi sciolte."
+}

@@ -106,6 +106,7 @@ def publish(folder: Path, snapshot: dict[str, Any], pdf_name: str = "Oracolo_TG_
         "tracegen_tg_scale_03_snapshot_v1",
         "tracegen_tg_scale_04_snapshot_v1",
         "tracegen_tg_scale_05_snapshot_v1",
+        "tracegen_tg_scale_06_snapshot_v1",
     }
     target = GENERAL if snapshot.get("schema") in schemas else JOB / "active_job.json"
     target.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

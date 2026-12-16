@@ -46,8 +46,12 @@ def _patterns(row: dict[str, Any]) -> list[dict[str, Any]]:
     for label in row.get("labels") or []:
         data = label.get("data") or {}
         slots = []
+        subject_types = []
         for slot in data.get("slots") or []:
             kind = str(slot.get("slot") or "")
+            if kind == "subject":
+                subject_types.extend(_base(item).strip() for item in (slot.get("semtype") or []) if _base(item).strip())
+                continue
             if kind not in _COMPLEMENTS:
                 continue
             preps = []
@@ -62,7 +66,11 @@ def _patterns(row: dict[str, Any]) -> list[dict[str, Any]]:
                 "types": types,
                 "optional": bool(slot.get("optional")),
             })
-        found.append({"slots": slots, "text": str(data.get("pattern_string") or "")})
+        found.append({
+            "slots": slots,
+            "text": str(data.get("pattern_string") or ""),
+            "subject_types": subject_types,
+        })
     return found
 
 

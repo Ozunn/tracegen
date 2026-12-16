@@ -1,0 +1,31 @@
+{
+  "schema": "tracegen_pack_index_v1",
+  "packs": [
+    {
+      "file": "TRACEGEN_PACK_001_1000.zip",
+      "sha256_zip": "d3b48a311f8d9c264f80a5a80de55fddd2c0ad579a365a766520d3493c6e89c9",
+      "bytes": 47252
+    },
+    {
+      "file": "TRACEGEN_PACK_002_1100.zip",
+      "sha256_zip": "72bf0611cd7c6c372cac624734c2ef958cbafae0c4b01fcddcf8b78303cda097",
+      "bytes": 53787
+    },
+    {
+      "file": "TRACEGEN_PACK_003_1000.zip",
+      "sha256_zip": "53f7f77294ab330645a5987c6fad5f26797d341613dc5dc9a75eccb8a50bd244",
+      "bytes": 91493
+    },
+    {
+      "file": "TRACEGEN_PACK_004_1000_RISCarica.zip",
+      "sha256_zip": "6d18dc1d064d1e9bfb39339deb0766c994fe93dfaec6f6c4aae5c3bcb3f5ca23",
+      "bytes": 74304
+    },
+    {
+      "file": "TRACEGEN_PACK_005_1000.zip",
+      "sha256_zip": "e56e2faf78681e9445381203c3778f9d0095696def33e19876d7053254578442",
+      "bytes": 50446
+    }
+  ],
+  "note": "I JSON restano nell archivio locale e non vanno su Git."
+}

@@ -1,0 +1,107 @@
+{
+  "schema": "tracegen_tg_scale_06_snapshot_v1",
+  "snapshot_id": "e309a6531d883515e97496293904dc04",
+  "mode": "TG_SCALE_06_FORMAL_ONLY",
+  "footer": "Prova formale TG-SCALE-06, non versione ufficiale. Il senso tipato non e' dimostrato.",
+  "diagnostic": true,
+  "production_allowed": false,
+  "certified": false,
+  "current": false,
+  "author": "ASSENTE",
+  "gpt": "ASSENTE",
+  "admitted": 0,
+  "rules_version": "tg-scale-06-formale",
+  "input_sha256": "3c553530c76d0357a86c7fcb91a951ab3f4b59105295342fda547de01fb5c167",
+  "pdf_sha256": "a7a90f569adee5ba63899d2497088f2ecc73ef50f94afbd1560e33905c4ad13f",
+  "source_state": "RAW_READ",
+  "domains": [
+    {
+      "letter": "A",
+      "sizes": [
+        20,
+        20,
+        18
+      ]
+    },
+    {
+      "letter": "B",
+      "sizes": [
+        20,
+        20,
+        18
+      ]
+    },
+    {
+      "letter": "C",
+      "sizes": [
+        20,
+        20,
+        14
+      ]
+    },
+    {
+      "letter": "D",
+      "sizes": [
+        20,
+        20,
+        14
+      ]
+    },
+    {
+      "letter": "E",
+      "sizes": [
+        20,
+        20,
+        12
+      ]
+    },
+    {
+      "letter": "F",
+      "sizes": [
+        12,
+        3,
+        20
+      ]
+    },
+    {
+      "letter": "G",
+      "sizes": [
+        20,
+        20,
+        16
+      ]
+    },
+    {
+      "letter": "H",
+      "sizes": [
+        20,
+        20,
+        14
+      ]
+    },
+    {
+      "letter": "J",
+      "sizes": [
+        20,
+        20,
+        13
+      ]
+    },
+    {
+      "letter": "K",
+      "sizes": [
+        20,
+        20,
+        12
+      ]
+    },
+    {
+      "letter": "L",
+      "sizes": [
+        20,
+        3,
+        19
+      ]
+    }
+  ]
+}

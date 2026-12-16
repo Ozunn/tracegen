@@ -955,5 +955,14 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Test: `studio/tests/test_tg_scale_05.py` insieme ai test di scala 01 e 02. Comando `Esperimenti/tg_scale_05/run_d03.py`, 12,5 secondi. 43100 percorsi del libro riletti, nessuno con forma diversa da PASS. Stazione Libro fotografata.
 - Risultato: 902 tagli chiusi. Libro: 9 porte, 1.307 parole, 18,15 per pagina di testo, media forme 12,39, ammesse 0. Meno parole del diagnostico precedente perche' le combinazioni rotte non entrano. Il senso non deciso puo' ancora essere stampato. Non e' il libro.
 
+## 2026-12-16 — TG-SCALE-06 / D03, proprieta' e senso
+
+- Problema: un pezzo chiuso poteva ancora essere stampato come se il senso fosse provato. Un nome che e' anche aggettivo veniva promosso. I testimoni chiedono proprieta' distinte, non un giudizio unico.
+- Data: 2026-12-16
+- Fonti: unificazione di tratti (https://www.nltk.org/book/ch09.html), schemi T-PAS gia' locali e guida (https://tpas.unipv.it/user-guide/), UD italiano (https://universaldependencies.org/it/), risorsa T-PAS descritta in https://aclanthology.org/L14-1393/. Grammatical Framework (https://www.grammaticalframework.org/lib/doc/synopsis/) non e' stato installato. La licenza locale T-PAS e' CC BY-NC 4.0: resta ricerca, non entra in una distribuzione commerciale.
+- Decisione: la proprieta' si misura da sola. Il senso tipato richiede lo stesso schema per soggetto e complemento, e Anything non conta. Se il cubo tipato non c'e', l'anteprima si dichiara formale e non viene venduta come qualita'.
+- Test: `studio/tests/test_tg_scale_06.py` sui 38 testimoni. Comando `Esperimenti/tg_scale_06/run_scale06.py`, 10,9 secondi. Le 11 porte stanno a 10,5 punti. Stazione Libro fotografata.
+- Risultato: 5.100 candidati, 0 doppioni normalizzati. Forma primaria: 757 pass, 617 non decisi, 3719 rifiuti. Senso tipato e forma insieme: 2 frasi. Libro formale: 11 porte, 1.589 parole, 22,07 per pagina di testo, media forme 15,38, ammesse 0. Non e' il libro.
+
 
 

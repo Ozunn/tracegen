@@ -44,6 +44,19 @@ def _adj(token, morph):
     return "ADJ" in tags and "VERB" not in tags
 
 
+def _can_prenominal(tokens, index, morph):
+    """Aggettivo prima del nome. Se la parola e' anche un nome, lo e' solo se segue un nome."""
+    tags = {row.get("upos") for row in morph(tokens[index])}
+    if "ADJ" not in tags:
+        return False
+    if "NOUN" not in tags and "VERB" not in tags:
+        return True
+    if index + 1 >= len(tokens):
+        return False
+    nxt = {row.get("upos") for row in morph(tokens[index + 1])}
+    return "NOUN" in nxt or "PROPN" in nxt
+
+
 def _adv(token, morph):
     return any(row.get("upos") == "ADV" for row in morph(token))
 
@@ -72,7 +85,7 @@ def np_end(tokens, start, morph, flex):
         i += 1
         if i >= n:
             return None
-    while i < n and _adj(tokens[i], morph):
+    while i < n and _can_prenominal(tokens, i, morph):
         i += 1
     if i >= n or not _nominal(tokens[i], morph, flex):
         return None
@@ -132,26 +145,29 @@ def closed_complement(tokens, morph, flex):
 
 
 def closed_predicate(tokens, morph):
-    core = []
+    """La negazione vale solo prima del verbo. Dopo, resta sospesa."""
+    index = 0
     clitics = []
-    for tok in tokens:
-        if tok in _SKIP:
-            continue
-        if tok in _CLITIC and not core:
-            clitics.append(tok)
-            continue
-        core.append(tok)
+    while index < len(tokens) and tokens[index] in _SKIP:
+        index += 1
+    while index < len(tokens) and tokens[index] in _CLITIC:
+        clitics.append(tokens[index])
+        index += 1
+    if index >= len(tokens) or not _finite(tokens[index], morph):
+        return False
     if any(tok in _ARTICLE_CLITIC for tok in clitics):
-        head = core[0] if core else ""
-        if head and any(row.get("upos") == "NOUN" for row in morph(head)):
+        if any(row.get("upos") == "NOUN" for row in morph(tokens[index])):
             return False
-    if len(core) == 1 and _finite(core[0], morph):
+    rest = tokens[index + 1:]
+    if any(tok in _SKIP for tok in rest):
+        return False
+    if not rest:
         return True
-    if len(core) == 2 and _finite(core[0], morph):
-        lemma = _lemma(core[0], morph)
-        if _has(core[1], morph, "VERB", "VerbForm=Inf"):
+    if len(rest) == 1:
+        lemma = _lemma(tokens[index], morph)
+        if _has(rest[0], morph, "VERB", "VerbForm=Inf"):
             return lemma in _MODAL or lemma in _AUX
-        if _has(core[1], morph, "VERB", "VerbForm=Part"):
+        if _has(rest[0], morph, "VERB", "VerbForm=Part"):
             return lemma in _AUX
     return False
 

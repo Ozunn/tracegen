@@ -142,7 +142,7 @@ def government(card, tokens, surface, lemma, morph, flex, reflexive):
             return {**result, 'state': 'PASS'}
         hit = next((s for s in targets if slot_fits(s, tokens, morph, flex)), None)
         if hit is not None:
-            return {**result, 'state': 'PASS', 'types': list(hit.get('types', []))}
+            return {**result, 'state': 'PASS', 'types': list(hit.get('types', [])), 'subject_types': list(pat.get('subject_types') or [])}
         checkable += 1
         if all(_contradicts(s, tokens, morph, flex) for s in targets):
             contradicted += 1

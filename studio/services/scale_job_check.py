@@ -18,6 +18,7 @@ def check_link(snapshot: dict[str, Any], pdf_sha256: str, pointer: dict[str, Any
         "tracegen_tg_scale_03_snapshot_v1",
         "tracegen_tg_scale_04_snapshot_v1",
         "tracegen_tg_scale_05_snapshot_v1",
+        "tracegen_tg_scale_06_snapshot_v1",
     }:
         if snapshot.get("rules_version") != pointer.get("rules_version"):
             reasons.append("regole_diverse")

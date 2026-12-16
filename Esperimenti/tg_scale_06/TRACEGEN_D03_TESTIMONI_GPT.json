@@ -1,0 +1,683 @@
+{
+  "schema": "tracegen_d03_witnesses_v1",
+  "status": "GPT_EXPECTATIONS_NOT_HUMAN_APPROVAL",
+  "interpretation": "PASS si riferisce alla proprietà indicata, non a certificazione globale. NOT_POSITIVE_WITHOUT_EVIDENCE non equivale a FAIL grammaticale. I casi non riscontrati integralmente nel PDF restano sintetici.",
+  "witnesses": [
+    {
+      "id": "S04-A-1",
+      "parts": [
+        "Le storie di famiglia",
+        "abbiamo",
+        "attenzione alle voci più deboli."
+      ],
+      "text": "Le storie di famiglia abbiamo attenzione alle voci più deboli.",
+      "structure": "N",
+      "expected": "FORMAL_FAIL",
+      "property": "formal",
+      "note": "Incrocio da PDF; non certificare senza analisi coerente.",
+      "source": {
+        "stage": "04",
+        "door": "A",
+        "coordinates": [
+          {
+            "page": 29,
+            "number": 5
+          },
+          {
+            "page": 30,
+            "number": 5
+          },
+          {
+            "page": 31,
+            "number": 9
+          }
+        ],
+        "verified_in_pdf": true
+      }
+    },
+    {
+      "id": "S04-D-2",
+      "parts": [
+        "I cambiamenti di vita ridipingono le",
+        "abbandonano",
+        "contributi meritevoli."
+      ],
+      "text": "I cambiamenti di vita ridipingono le abbandonano contributi meritevoli.",
+      "structure": "N",
+      "expected": "FORMAL_FAIL",
+      "property": "formal",
+      "note": "Incrocio da PDF; non certificare senza analisi coerente.",
+      "source": {
+        "stage": "04",
+        "door": "D",
+        "coordinates": [
+          {
+            "page": 38,
+            "number": 1
+          },
+          {
+            "page": 39,
+            "number": 1
+          },
+          {
+            "page": 40,
+            "number": 1
+          }
+        ],
+        "verified_in_pdf": true
+      }
+    },
+    {
+      "id": "S04-N-3",
+      "parts": [
+        "La curiosità verso se stessi rivela",
+        "vale",
+        "il tempo delle interpretazioni altrui."
+      ],
+      "text": "La curiosità verso se stessi rivela vale il tempo delle interpretazioni altrui.",
+      "structure": "N",
+      "expected": "FORMAL_FAIL",
+      "property": "formal",
+      "note": "Incrocio da PDF; non certificare senza analisi coerente.",
+      "source": {
+        "stage": "04",
+        "door": "N",
+        "coordinates": [
+          {
+            "page": 65,
+            "number": 1
+          },
+          {
+            "page": 66,
+            "number": 1
+          },
+          {
+            "page": 67,
+            "number": 1
+          }
+        ],
+        "verified_in_pdf": true
+      }
+    },
+    {
+      "id": "S04-P-4",
+      "parts": [
+        "La dignità precede qualsiasi",
+        "acquista",
+        "il valore di un tentativo responsabile."
+      ],
+      "text": "La dignità precede qualsiasi acquista il valore di un tentativo responsabile.",
+      "structure": "N",
+      "expected": "FORMAL_FAIL",
+      "property": "formal",
+      "note": "Incrocio da PDF; non certificare senza analisi coerente.",
+      "source": {
+        "stage": "04",
+        "door": "P",
+        "coordinates": [
+          {
+            "page": 68,
+            "number": 1
+          },
+          {
+            "page": 69,
+            "number": 1
+          },
+          {
+            "page": 70,
+            "number": 1
+          }
+        ],
+        "verified_in_pdf": true
+      }
+    },
+    {
+      "id": "S04-Q-5",
+      "parts": [
+        "Una scelta personale dovrebbe distinguere il desiderio dal",
+        "distingue",
+        "l'agitazione dell'attesa."
+      ],
+      "text": "Una scelta personale dovrebbe distinguere il desiderio dal distingue l'agitazione dell'attesa.",
+      "structure": "N",
+      "expected": "FORMAL_FAIL",
+      "property": "formal",
+      "note": "Incrocio da PDF; non certificare senza analisi coerente.",
+      "source": {
+        "stage": "04",
+        "door": "Q",
+        "coordinates": [
+          {
+            "page": 71,
+            "number": 1
+          },
+          {
+            "page": 72,
+            "number": 1
+          },
+          {
+            "page": 73,
+            "number": 1
+          }
+        ],
+        "verified_in_pdf": true
+      }
+    },
+    {
+      "id": "S05-C-6",
+      "parts": [
+        "La distanza dagli eventi",
+        "comincia",
+        "ciò che temiamo di perdere."
+      ],
+      "text": "La distanza dagli eventi comincia ciò che temiamo di perdere.",
+      "structure": "N",
+      "expected": "NOT_POSITIVE_WITHOUT_EVIDENCE",
+      "property": "semantic_or_contextual",
+      "note": "Incrocio da PDF; non certificare senza analisi coerente.",
+      "source": {
+        "stage": "05",
+        "door": "C",
+        "coordinates": [
+          {
+            "page": 35,
+            "number": 1
+          },
+          {
+            "page": 36,
+            "number": 1
+          },
+          {
+            "page": 37,
+            "number": 1
+          }
+        ],
+        "verified_in_pdf": true
+      }
+    },
+    {
+      "id": "S05-D-7",
+      "parts": [
+        "Il primo incontro",
+        "modifica",
+        "distinta da ciò che accade per circostanze impreviste."
+      ],
+      "text": "Il primo incontro modifica distinta da ciò che accade per circostanze impreviste.",
+      "structure": "N",
+      "expected": "NOT_POSITIVE_WITHOUT_EVIDENCE",
+      "property": "semantic_or_contextual",
+      "note": "Incrocio da PDF; non certificare senza analisi coerente.",
+      "source": {
+        "stage": "05",
+        "door": "D",
+        "coordinates": [
+          {
+            "page": 38,
+            "number": 1
+          },
+          {
+            "page": 39,
+            "number": 1
+          },
+          {
+            "page": 40,
+            "number": 1
+          }
+        ],
+        "verified_in_pdf": true
+      }
+    },
+    {
+      "id": "S05-D-8",
+      "parts": [
+        "Il primo incontro",
+        "modifica",
+        "facile ciò che ripetiamo."
+      ],
+      "text": "Il primo incontro modifica facile ciò che ripetiamo.",
+      "structure": "N",
+      "expected": "NOT_POSITIVE_WITHOUT_EVIDENCE",
+      "property": "semantic_or_contextual",
+      "note": "Incrocio da PDF; non certificare senza analisi coerente.",
+      "source": {
+        "stage": "05",
+        "door": "D",
+        "coordinates": [
+          {
+            "page": 38,
+            "number": 1
+          },
+          {
+            "page": 39,
+            "number": 1
+          },
+          {
+            "page": 40,
+            "number": 4
+          }
+        ],
+        "verified_in_pdf": true
+      }
+    },
+    {
+      "id": "C01",
+      "parts": [
+        "Il coraggio",
+        "dipende",
+        "la volontà."
+      ],
+      "text": "Il coraggio dipende la volontà.",
+      "structure": "N",
+      "expected": "FAIL",
+      "property": "reggenza",
+      "note": "dipendere da",
+      "source": null
+    },
+    {
+      "id": "C02",
+      "parts": [
+        "Il coraggio",
+        "dipende",
+        "dalla volontà."
+      ],
+      "text": "Il coraggio dipende dalla volontà.",
+      "structure": "N",
+      "expected": "PASS",
+      "property": "reggenza",
+      "note": "preposizione articolata",
+      "source": null
+    },
+    {
+      "id": "C03",
+      "parts": [
+        "Il coraggio",
+        "dipende",
+        "alla volontà."
+      ],
+      "text": "Il coraggio dipende alla volontà.",
+      "structure": "N",
+      "expected": "FAIL",
+      "property": "reggenza",
+      "note": "preposizione errata",
+      "source": null
+    },
+    {
+      "id": "C04",
+      "parts": [
+        "Le case antica",
+        "custodiscono",
+        "ricordi."
+      ],
+      "text": "Le case antica custodiscono ricordi.",
+      "structure": "N",
+      "expected": "FAIL",
+      "property": "accordo_np",
+      "note": "genere/numero interno",
+      "source": null
+    },
+    {
+      "id": "C05",
+      "parts": [
+        "La case",
+        "custodisce",
+        "ricordi."
+      ],
+      "text": "La case custodisce ricordi.",
+      "structure": "N",
+      "expected": "FAIL",
+      "property": "accordo_np",
+      "note": "determinante e testa",
+      "source": null
+    },
+    {
+      "id": "C06",
+      "parts": [
+        "Le case antiche",
+        "custodiscono",
+        "ricordi."
+      ],
+      "text": "Le case antiche custodiscono ricordi.",
+      "structure": "N",
+      "expected": "PASS",
+      "property": "accordo_np",
+      "note": "positivo contrastivo",
+      "source": null
+    },
+    {
+      "id": "C07",
+      "parts": [
+        "La distinta dei materiali",
+        "contiene",
+        "un errore."
+      ],
+      "text": "La distinta dei materiali contiene un errore.",
+      "structure": "N",
+      "expected": "PASS",
+      "property": "nominal_context",
+      "note": "distinta nominale legittimo",
+      "source": null
+    },
+    {
+      "id": "C08",
+      "parts": [
+        "La scelta",
+        "resta distinta",
+        "da un obbligo."
+      ],
+      "text": "La scelta resta distinta da un obbligo.",
+      "structure": "FLEX",
+      "expected": "PASS",
+      "property": "adjectival_context",
+      "note": "distinta aggettivo predicativo",
+      "source": null
+    },
+    {
+      "id": "C09",
+      "parts": [
+        "Il dubbio",
+        "può illuminare",
+        "una scelta."
+      ],
+      "text": "Il dubbio può illuminare una scelta.",
+      "structure": "N",
+      "expected": "PASS",
+      "property": "modal_lexical",
+      "note": "modale più infinito",
+      "source": null
+    },
+    {
+      "id": "C10",
+      "parts": [
+        "Le scelte",
+        "può illuminare",
+        "una domanda."
+      ],
+      "text": "Le scelte può illuminare una domanda.",
+      "structure": "N",
+      "expected": "FAIL",
+      "property": "accordo",
+      "note": "numero",
+      "source": null
+    },
+    {
+      "id": "C11",
+      "parts": [
+        "Le scelte",
+        "abbiamo",
+        "un prezzo."
+      ],
+      "text": "Le scelte abbiamo un prezzo.",
+      "structure": "N",
+      "expected": "FAIL",
+      "property": "accordo",
+      "note": "persona",
+      "source": null
+    },
+    {
+      "id": "C12",
+      "parts": [
+        "Il dubbio",
+        "non",
+        "una risposta."
+      ],
+      "text": "Il dubbio non una risposta.",
+      "structure": "N",
+      "expected": "FAIL",
+      "property": "predicate",
+      "note": "predicato assente",
+      "source": null
+    },
+    {
+      "id": "C13",
+      "parts": [
+        "Il libro che",
+        "racconta",
+        "una storia."
+      ],
+      "text": "Il libro che racconta una storia.",
+      "structure": "N",
+      "expected": "FAIL",
+      "property": "constituent",
+      "note": "relativa sospesa nel soggetto N",
+      "source": null
+    },
+    {
+      "id": "C14",
+      "parts": [
+        "La domanda",
+        "riguarda",
+        "ciò che temiamo."
+      ],
+      "text": "La domanda riguarda ciò che temiamo.",
+      "structure": "N",
+      "expected": "PASS",
+      "property": "relative_context",
+      "note": "relativa libera completa; non garantisce semantica",
+      "source": null
+    },
+    {
+      "id": "C15",
+      "parts": [
+        "La domanda",
+        "riguarda",
+        "ciò che temiamo di."
+      ],
+      "text": "La domanda riguarda ciò che temiamo di.",
+      "structure": "N",
+      "expected": "FAIL",
+      "property": "relative_context",
+      "note": "relativa incompleta",
+      "source": null
+    },
+    {
+      "id": "C16",
+      "parts": [
+        "Nel silenzio,",
+        "una domanda",
+        "cambia significato."
+      ],
+      "text": "Nel silenzio, una domanda cambia significato.",
+      "structure": "T",
+      "expected": "PASS",
+      "property": "structure",
+      "note": "circostanza + soggetto + predicato",
+      "source": null
+    },
+    {
+      "id": "C17",
+      "parts": [
+        "Nel silenzio,",
+        "le domande",
+        "cambia significato."
+      ],
+      "text": "Nel silenzio, le domande cambia significato.",
+      "structure": "T",
+      "expected": "FAIL",
+      "property": "accordo",
+      "note": "numero",
+      "source": null
+    },
+    {
+      "id": "C18",
+      "parts": [
+        "Prima di rispondere,",
+        "ascolta",
+        "la domanda."
+      ],
+      "text": "Prima di rispondere, ascolta la domanda.",
+      "structure": "D",
+      "expected": "PASS",
+      "property": "structure",
+      "note": "consiglio contestuale",
+      "source": null
+    },
+    {
+      "id": "C19",
+      "parts": [
+        "Prima di rispondere,",
+        "ascoltano",
+        "la domanda."
+      ],
+      "text": "Prima di rispondere, ascoltano la domanda.",
+      "structure": "D",
+      "expected": "FAIL",
+      "property": "mood",
+      "note": "indicativo non imperativo tu",
+      "source": null
+    },
+    {
+      "id": "C20",
+      "parts": [
+        "Un dubbio sincero",
+        "contribuisce a",
+        "comprendere meglio."
+      ],
+      "text": "Un dubbio sincero contribuisce a comprendere meglio.",
+      "structure": "NP_V_A_INF",
+      "expected": "PASS",
+      "property": "structure",
+      "note": "preposizione + infinito",
+      "source": null
+    },
+    {
+      "id": "C21",
+      "parts": [
+        "Chiedi conferma",
+        "prima di",
+        "trarre conclusioni."
+      ],
+      "text": "Chiedi conferma prima di trarre conclusioni.",
+      "structure": "IMP_BEFORE_INF",
+      "expected": "PASS",
+      "property": "structure",
+      "note": "controllo implicito tu",
+      "source": null
+    },
+    {
+      "id": "C22",
+      "parts": [
+        "La fotografia",
+        "attraversa",
+        "attenzione alle eccezioni concrete."
+      ],
+      "text": "La fotografia attraversa attenzione alle eccezioni concrete.",
+      "structure": "N",
+      "expected": "NOT_POSITIVE_WITHOUT_EVIDENCE",
+      "property": "semantic",
+      "note": "incrocio formalmente plausibile ma senso debole",
+      "source": null
+    },
+    {
+      "id": "C23",
+      "parts": [
+        "Il silenzio",
+        "divora",
+        "le distanze."
+      ],
+      "text": "Il silenzio divora le distanze.",
+      "structure": "N",
+      "expected": "REVIEW",
+      "property": "editorial_metaphor",
+      "note": "non scartare automaticamente metafora",
+      "source": null
+    },
+    {
+      "id": "C24",
+      "parts": [
+        "La memoria",
+        "beve",
+        "un chilometro."
+      ],
+      "text": "La memoria beve un chilometro.",
+      "structure": "N",
+      "expected": "NOT_POSITIVE_WITHOUT_EVIDENCE",
+      "property": "semantic",
+      "note": "tipi e senso; metafora non attestata",
+      "source": null
+    },
+    {
+      "id": "C25",
+      "parts": [
+        "Il giardiniere",
+        "innaffia",
+        "le piante."
+      ],
+      "text": "Il giardiniere innaffia le piante.",
+      "structure": "N",
+      "expected": "PASS",
+      "property": "literal_frame",
+      "note": "caso di controllo non filosofico; verificare fonte",
+      "source": null
+    },
+    {
+      "id": "C26",
+      "parts": [
+        "La pianta",
+        "innaffia",
+        "il giardiniere."
+      ],
+      "text": "La pianta innaffia il giardiniere.",
+      "structure": "N",
+      "expected": "NOT_POSITIVE_WITHOUT_EVIDENCE",
+      "property": "semantic_subject",
+      "note": "soggetto e oggetto invertiti",
+      "source": null
+    },
+    {
+      "id": "C27",
+      "parts": [
+        "Il dubbio",
+        "non sempre chiarisce",
+        "una scelta."
+      ],
+      "text": "Il dubbio non sempre chiarisce una scelta.",
+      "structure": "N",
+      "expected": "PASS",
+      "property": "scope",
+      "note": "ordine avverbi, non rimuoverli",
+      "source": null
+    },
+    {
+      "id": "C28",
+      "parts": [
+        "Il dubbio",
+        "chiarisce non",
+        "una scelta."
+      ],
+      "text": "Il dubbio chiarisce non una scelta.",
+      "structure": "N",
+      "expected": "NOT_POSITIVE_WITHOUT_EVIDENCE",
+      "property": "scope",
+      "note": "non ammettere nel contratto N senza analisi specifica",
+      "source": null
+    },
+    {
+      "id": "C29",
+      "parts": [
+        "La libertà",
+        "ha",
+        "un prezzo."
+      ],
+      "text": "La libertà ha un prezzo.",
+      "structure": "N",
+      "expected": "PASS",
+      "property": "structure",
+      "note": "positivo corto; proprietà non senso",
+      "source": null
+    },
+    {
+      "id": "C30",
+      "parts": [
+        "Il pensiero",
+        "può trasformare",
+        "la paura in curiosità."
+      ],
+      "text": "Il pensiero può trasformare la paura in curiosità.",
+      "structure": "N",
+      "expected": "PASS",
+      "property": "argument_shape",
+      "note": "due argomenti, frame coerente; non imporre unico complemento",
+      "source": null
+    }
+  ]
+}

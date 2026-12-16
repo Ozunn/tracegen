@@ -1,0 +1,18 @@
+{
+  "schema": "tracegen_pool_d04_inventory_v1",
+  "state": "RAW_READ",
+  "admitted": 0,
+  "profiled": "conteggi del taglio primario, non un profilo completo di ogni taglio flessibile",
+  "packs": 5,
+  "rows": 5100,
+  "exact_normalized_duplicates": 0,
+  "primary_formal": {"FORMAL_FAIL": 3719, "FORMAL_UNKNOWN": 617, "FORMAL_PASS": 757},
+  "typed_and_formal": 2,
+  "typed_lemmas": ["sbloccare", "esigere"],
+  "structures_primary_formal_pass": {"N": 757, "T": 34, "D": 50, "NP_V_A_INF": 6, "IMP_BEFORE_INF": 14, "FLEX": 0},
+  "single_origin_3x3x3": ["D", "T", "NP_V_A_INF"],
+  "two_origin_3x3x3": 0,
+  "printed_formal_only": {"doors": 11, "fragments": 568, "words": 1589},
+  "page_fit": "11 porte, banche ok a 10,5 punti",
+  "live_import": false
+}

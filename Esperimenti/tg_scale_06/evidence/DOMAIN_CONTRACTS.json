@@ -1,0 +1,54 @@
+{
+  "schema": "tracegen_domain_contracts_v1",
+  "status": "FORMAL_MICRODOMAINS_SINGLE_ORIGIN",
+  "frames": [
+    {
+      "id": "innaffiare_giardino_v1",
+      "lemma": "innaffiare",
+      "subject": ["giardiniere"],
+      "object": ["pianta", "piante"],
+      "note": "Microdominio letterale. Non e' una scheda T-PAS e non e' un'approvazione."
+    }
+  ],
+  "families": [
+    {
+      "id": "D_imperativo",
+      "structure": "D",
+      "origin": "TRACEGEN_PACK_002",
+      "origins": 1,
+      "size": [3, 3, 3],
+      "crosses_formal_pass": 27,
+      "banks": [
+        ["Quando una conversazione si interrompe,", "Prima di una promessa difficile,", "Quando un confronto diventa aggressivo,"],
+        ["rispetta senza inseguire", "valuta concretamente", "proteggi per quanto possibile"],
+        ["il bisogno altrui di distanza.", "il tempo necessario per mantenerla.", "il tuo spazio personale."]
+      ]
+    },
+    {
+      "id": "T_circostanza",
+      "structure": "T",
+      "origin": "TRACEGEN_PACK_002",
+      "origins": 1,
+      "size": [3, 3, 3],
+      "crosses_formal_pass": 27,
+      "banks": [
+        ["Dopo un lungo distacco,", "Nel disordine di un trasloco,", "A distanza di molti anni,"],
+        ["la familiarità di una voce", "una piccola fotografia", "il motivo di una scelta"],
+        ["può sorprendere ancora.", "può trattenere una storia intera.", "può apparire diverso."]
+      ]
+    },
+    {
+      "id": "A_infinito",
+      "structure": "NP_V_A_INF",
+      "origin": "PACK_003",
+      "origins": 1,
+      "size": [3, 3, 3],
+      "crosses_formal_pass": 27,
+      "banks": [
+        ["La libertà interiore", "La preferenza per una certezza", "Il lavoro della luce"],
+        ["cresce quando impariamo a", "può indurci a", "non si limita a"],
+        ["riconoscere i condizionamenti invisibili.", "sottovalutare alternative ancora aperte.", "rendere visibili le cose."]
+      ]
+    }
+  ]
+}

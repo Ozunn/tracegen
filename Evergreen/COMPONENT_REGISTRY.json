@@ -86,6 +86,18 @@
       ]
     },
     {
+      "id": "tg_scale_06",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-16",
+      "note": "D03 parziale. Prova formale 11 porte, 1589 parole, 22,07 per pagina, media forme 15,38. Due frasi tipate, nessun cubo di senso. PDF a7a90f56. PACK 005 non importato. Vivo invariato. No CURRENT.",
+      "paths": [
+        "studio/services/porte_traits.py",
+        "studio/tests/test_tg_scale_06.py",
+        "Esperimenti/tg_scale_06/run_scale06.py",
+        "Esperimenti/tg_scale_06/job/snapshot.json"
+      ]
+    },
+    {
       "id": "tg_scale_05",
       "status": "TESTED_IN_DOMAIN",
       "date": "2026-12-16",

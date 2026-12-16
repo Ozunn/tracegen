@@ -1,0 +1,171 @@
+{
+  "mode": "FORMAL_ONLY",
+  "typed_primary_and_formal": [
+    {
+      "id": "TG-P002-0398",
+      "lot": "TRACEGEN_PACK_002",
+      "lemma": "sbloccare"
+    },
+    {
+      "id": "TG-P002-0876",
+      "lot": "TRACEGEN_PACK_002",
+      "lemma": "esigere"
+    }
+  ],
+  "typed_count": 2,
+  "formal_primary": {
+    "FORMAL_FAIL": 3719,
+    "FORMAL_UNKNOWN": 617,
+    "FORMAL_PASS": 757
+  },
+  "exact_normalized_duplicates": 0,
+  "thoughts_formal_pass": 757,
+  "doors": 11,
+  "counts": {
+    "text_pages": 72,
+    "forms_per_page": [
+      41,
+      20,
+      49,
+      39,
+      20,
+      49,
+      45,
+      21,
+      40,
+      44,
+      21,
+      40,
+      46,
+      21,
+      31,
+      27,
+      3,
+      56,
+      47,
+      21,
+      43,
+      43,
+      21,
+      35,
+      51,
+      21,
+      30,
+      45,
+      20,
+      37,
+      37,
+      4,
+      39,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "forms_min": 0,
+    "forms_mean": 15.38,
+    "forms_median": 0.0,
+    "forms_max": 56,
+    "forms_global_over_pages": 10.89,
+    "words_per_position": [
+      715,
+      214,
+      660
+    ],
+    "fragments_per_position": [
+      212,
+      186,
+      170
+    ],
+    "distinct_fragments": 568,
+    "words_printed": 1589,
+    "words_content": 1012,
+    "words_function": 577,
+    "words_per_text_page": 22.07,
+    "distinct_forms": 784,
+    "forms_per_text_page": 15.38,
+    "duplicate_fragments": [],
+    "near_duplicates": [
+      [
+        "interrogano",
+        "interroga"
+      ],
+      [
+        "rispecchiano",
+        "rispecchia"
+      ],
+      [
+        "raccoglie",
+        "accoglie"
+      ],
+      [
+        "trasforma",
+        "trasformano"
+      ],
+      [
+        "non sostituisce",
+        "non costituisce"
+      ]
+    ],
+    "service_pages_excluded": 28
+  },
+  "page_fit": "11 porte, ogni banca ok a 10,5 punti",
+  "witnesses_missed": [],
+  "live_unchanged": true,
+  "admitted": 0,
+  "input_sha256": "3c553530c76d0357a86c7fcb91a951ab3f4b59105295342fda547de01fb5c167",
+  "seconds": 10.9,
+  "blocker": "Manca un cubo 3x3x3 con senso tipato: i passaggi tipati primari sono meno di nove e non condividono un frame.",
+  "pdf": {
+    "sha256": "a7a90f569adee5ba63899d2497088f2ecc73ef50f94afbd1560e33905c4ad13f",
+    "snapshot_id": "e309a6531d883515e97496293904dc04"
+  },
+  "structures_primary_formal_pass": {
+    "T": 34,
+    "D": 50,
+    "NP_V_A_INF": 6,
+    "IMP_BEFORE_INF": 14,
+    "FLEX": 0
+  },
+  "single_origin_cubes": {
+    "D": "TRACEGEN_PACK_002",
+    "T": "TRACEGEN_PACK_002",
+    "NP_V_A_INF": "PACK_003"
+  },
+  "two_origin_cubes": 0
+}

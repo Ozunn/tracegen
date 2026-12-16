@@ -29,6 +29,15 @@ Non greenfield: ricollegare setaccio, schede LMP, cascata, Qualità su Tracegen 
 SHA256 `A05CBDDE0CE1ADA40FD5E26B3E065B5AAC394EC2343529BCD4A0530565FF81AB`  
 Storico. Il pacchetto ufficiale corrente è quello del 16/12/2026, sotto.
 
+## 16/12/2026 — TG-SCALE-06 / D03 PARZIALE
+Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. D01 e D02 non sono stati riaperti. D04 non è aperto. D03 non è un PASS.
+I 38 testimoni rispettano la proprietà richiesta. Due frasi primarie sono insieme formali e tipate: non formano un cubo di senso.
+L'anteprima è una prova formale, 100 pagine, 11 porte, 1589 parole, 22,07 per pagina di testo, media forme 15,38. Ammesse 0. Non è un progresso di senso e non è il libro.
+I cubi 3×3×3 di circostanza, imperativo e infinito esistono dentro un solo lotto.
+PACK 005 archiviato e non importato. Vivo invariato. Nessun LOCK.
+Commit del codice: da registrare.
+ZIP: da registrare.
+
 ## 16/12/2026 — TG-SCALE-05 / D03
 Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. D01 non è stato riaperto. D04 non è aperto. D03 non è un PASS.
 Un pezzo entra solo se è un costituente chiuso. L'accordo controlla anche la persona. Uno schema verbale con una parola fissa assente, per esempio «andare dentro», non vale come oggetto libero.

@@ -103,6 +103,9 @@ def _noun_number(token: str) -> str:
                 return "sg"
             if number == "Plur":
                 return "pl"
+    if any(row["upos"] == "NOUN" and not _feat(row["feats"], "Number") for row in _morph(token)):
+        if not any(row["upos"] == "NOUN" and _feat(row["feats"], "Number") == "Plur" for row in _morph(token)):
+            return "sg"
     return ""
 
 
@@ -245,6 +248,10 @@ def judge(square: str, triangle: str, circle: str, structure: str) -> dict[str, 
     unknown: list[str] = []
     cards = {"patterns": 0, "lemma": "", "morph": False}
     structure = str(structure or "")
+    from studio.services.porte_traits import judge_special
+    special = judge_special(structure, square, triangle, circle, _tokens, _morph, _flex)
+    if special is not None:
+        return special
     if structure in ("N", "P", "I"):
         subject_n = subject_number(
             square, _tokens, _morph, _feat, _phrase_number, _ART_SG, _ART_PL, _SKIP,
@@ -285,25 +292,20 @@ def judge(square: str, triangle: str, circle: str, structure: str) -> dict[str, 
     elif verb is None and structure in ("N", "P", "I", "T", "L"):
         if _imperative_only(triangle if structure in ("N", "P", "I") else circle):
             reasons.append("indicativo")
+        elif structure in ("N", "P", "I"):
+            from studio.services.porte_traits import function_only
+            if function_only(_tokens(triangle)):
+                reasons.append("predicato")
+            else:
+                unknown.append("verbo")
         else:
             unknown.append("verbo")
     elif verb is not None and structure in ("N", "P", "I", "T", "L", "D", "Q"):
         cards["lemma"] = verb["lemma"]
         cards["morph"] = True
         if structure in ("N", "P", "I"):
-            from studio.services.porte_constituent import (
-                closed_complement, closed_predicate, closed_subject, subject_person,
-            )
-            sub_tok, pred_tok, comp_tok = _tokens(square), _tokens(triangle), _tokens(circle)
-            if not closed_subject(sub_tok, _morph, _flex):
-                reasons.append("costituente")
-            if not closed_predicate(pred_tok, _morph):
-                reasons.append("predicato")
-            if not closed_complement(comp_tok, _morph, _flex):
-                reasons.append("costituente")
-            person = subject_person(sub_tok, _morph, _flex)
-            if verb.get("person") and person and verb["person"] != person:
-                reasons.append("accordo")
+            from studio.services.porte_traits import note_nominal
+            note_nominal(reasons, unknown, square, triangle, circle, verb, _tokens, _morph, _flex)
         if structure in ("N", "P", "I", "T", "L") and verb["number"] and subject_n and verb["number"] != subject_n:
             reasons.append("accordo")
         elif structure in ("N", "P", "I", "T", "L") and verb["number"] and not subject_n:
@@ -325,6 +327,8 @@ def judge(square: str, triangle: str, circle: str, structure: str) -> dict[str, 
         elif governed["state"] == "NONE":
             reasons.append("reggenza")
         semantic = _semantic(circle, list(governed["types"]))
+        from studio.services.porte_traits import adjust_semantic
+        semantic = adjust_semantic(semantic, verb["lemma"], square, circle, list(governed.get("subject_types") or []), _tokens)
     else:
         semantic = "SEMANTIC_UNKNOWN"
     if "semantic" not in locals():
@@ -346,7 +350,9 @@ def judge(square: str, triangle: str, circle: str, structure: str) -> dict[str, 
         "formal": formal,
         "formal_reasons": reasons,
         "unknown_reasons": unknown,
-        "semantic": semantic,
+        "semantic": "SEMANTIC_TYPED_PASS" if semantic == "SEMANTIC_PASS" else semantic,
+        "semantic_reason": "" if semantic == "SEMANTIC_PASS" else ("HEAD_UNTYPED" if semantic == "SEMANTIC_UNKNOWN" else "FRAME_MISMATCH"),
+        "typed": semantic == "SEMANTIC_PASS",
         "editorial": editorial,
         "mood": "" if verb is None else verb["mood"],
         "tpas_patterns": cards["patterns"],
