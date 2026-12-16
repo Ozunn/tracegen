@@ -86,6 +86,19 @@
       ]
     },
     {
+      "id": "tg_scale_11",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-16",
+      "note": "Porta E 20x10x20, 4000 tipate. 5 porte, 355 parole, 4,93 per pagina, media forme 3,25, 107 frammenti. PDF ccdbc6ab. Contratto invariato. Vivo invariato. No CURRENT.",
+      "paths": [
+        "studio/services/porte_constituent.py",
+        "studio/services/porte_argument_shape.py",
+        "studio/tests/test_tg_scale_11.py",
+        "Esperimenti/tg_scale_11/run_scale11.py",
+        "Esperimenti/tg_scale_11/job/snapshot.json"
+      ]
+    },
+    {
       "id": "tg_scale_10",
       "status": "TESTED_IN_DOMAIN",
       "date": "2026-12-16",

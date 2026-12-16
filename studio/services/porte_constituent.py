@@ -49,10 +49,10 @@ def _post_adj(token, morph):
     if _adj(token, morph):
         return True
     tags = {row.get("upos") for row in morph(token)}
-    if "NOUN" in tags or "PROPN" in tags:
-        return False
     if "ADJ" in tags:
         return True
+    if "NOUN" in tags or "PROPN" in tags:
+        return False
     return any(row.get("upos") == "VERB" and "VerbForm=Part" in (row.get("feats") or "") for row in morph(token))
 
 

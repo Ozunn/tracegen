@@ -1,9 +1,9 @@
 {
-  "pdf": "Esperimenti/tg_scale_10/job/Oracolo_TG_SCALE_10.pdf",
-  "snapshot": "Esperimenti/tg_scale_10/job/snapshot.json",
-  "folder": "Esperimenti/tg_scale_10/job",
-  "snapshot_id": "59c1500ddb5be96c4731d7f45ab8ac01",
+  "pdf": "Esperimenti/tg_scale_11/job/Oracolo_TG_SCALE_11.pdf",
+  "snapshot": "Esperimenti/tg_scale_11/job/snapshot.json",
+  "folder": "Esperimenti/tg_scale_11/job",
+  "snapshot_id": "673cac54baf7ff7df3fad36ac80a4e12",
   "rules_version": "tg-scale-10-1",
-  "input_sha256": "c295369c0cb3923dfa4ca6efabfd37f12c183baca9b78e68b07cfb5fc1c2481c",
-  "pdf_sha256": "b3c5024b653243b9c9aec5a16237bd9900aba238467fa3342d95a4f9da113125"
+  "input_sha256": "a44905cc4a4a0f3117e46c382f898a0d60d492719b843cd833734860557eca18",
+  "pdf_sha256": "ccdbc6ab078133e5c851c7457f5e8b9331082e59003e3fef34a64b85fd39fee2"
 }

@@ -1000,5 +1000,14 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Test: `studio/tests/test_tg_scale_10.py` insieme ai test di scala 02, 05, 06, 07, 08 e 09, 25 prove. Comandi `Esperimenti/tg_scale_10/run_scale10.py` e `publish_door.py`. Stazione Libro fotografata, fascia TG-SCALE-10, copertina «CASELLARIO · 5 porte».
 - Risultato: 700 su 700 prima del consolidamento, 1000 su 1000 dopo. Porte A–D invariate. Libro: 5 porte, 278 parole, 3,86 per pagina di testo, media forme 2,88, ammesse 0. Non e' il libro.
 
+## 2026-12-16 — TG-SCALE-11 / la stessa porta, piu' immagini
+
+- Problema: allargare la porta E senza inventare verbi. Due pezzi non si chiudevano: «casa abbandonata» e «domanda senza risposta».
+- Data: 2026-12-16
+- Fonti: Treccani, «senza» e' preposizione e regge direttamente il nome (https://www.treccani.it/vocabolario/senza/ e https://www.treccani.it/enciclopedia/preposizioni_(Enciclopedia-dell'Italiano)/). Il dizionario locale segna gia' «senza» come preposizione e «abbandonata» anche come aggettivo. Non e' stata aggiunta una parola.
+- Decisione: se una parola dopo il nome ha una lettura di aggettivo, quella lettura conta anche quando ne esiste una di nome. «senza» entra nell'elenco delle preposizioni gia' usato dal gruppo nominale. Il contratto non cambia. I dieci verbi restano dieci lemmi, non dieci idee.
+- Test: `studio/tests/test_tg_scale_11.py` insieme ai test di scala 02, 05, 06, 07, 08, 09 e 10, 27 prove. Comando `Esperimenti/tg_scale_11/run_scale11.py`, circa 10 secondi, picco di memoria 65 MB. Stazione Libro fotografata.
+- Risultato: 4000 tipate su 4000. Libro: 5 porte, 355 parole, 4,93 per pagina di testo, media forme 3,25, 107 frammenti, ammesse 0. Venti frammenti in piu' rispetto a SCALE-10. Non e' il libro: diciannove porte sono vuote e la pagina e' lontana da 300 parole.
+
 
 

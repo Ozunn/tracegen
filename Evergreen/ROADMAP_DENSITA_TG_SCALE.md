@@ -46,6 +46,8 @@ Misure TG-SCALE-09, 16/12/2026. Il pack 008 non sostituisce la porta E. Sul cont
 
 Misure TG-SCALE-10, 16/12/2026. In copia, «Un volto intravisto» diventa «Un volto intraveduto». Il pack originale non è modificato. 700 su 700 col contratto di prima, poi 1000 su 1000 con la proposta. I tre verbi entrano nel contratto `tg-scale-10-1`. La porta E è sostituita: 5 porte, 278 parole, 3,86 per pagina di testo, media forme 2,88, ammesse 0. «intravisto» resta una lacuna del dizionario locale. D04 non è aperto.
 
+Misure TG-SCALE-11, 16/12/2026. La porta E passa da 10×10×10 a 20×10×20 senza nuovi verbi. Contratto invariato. 4000 combinazioni tipate su 4000, in quattro blocchi da 1000. Anteprima: 5 porte, 355 parole, 4,93 per pagina di testo, media forme 3,25, 107 frammenti, ammesse 0. Sulle stesse 72 pagine sono venti frammenti e settantasette parole in più. Le quattromila combinazioni non sono parole stampate. Diciannove porte restano vuote. D04 non è aperto.
+
 ### D04 — Allocazione globale e crescita reale [TODO]
 - [ ] Ottimizzare 24 porte, non campioni fissi; usare l'intero pool eleggibile, non soltanto l'ultimo pack.
 - [ ] Scelta congiunta di tagli, frammenti, porte; non scartare tutto un pensiero non protetto se un suo pezzo è già usato. Conservare T esattamente.

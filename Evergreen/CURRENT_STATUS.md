@@ -29,6 +29,18 @@ Non greenfield: ricollegare setaccio, schede LMP, cascata, Qualità su Tracegen 
 SHA256 `A05CBDDE0CE1ADA40FD5E26B3E065B5AAC394EC2343529BCD4A0530565FF81AB`  
 Storico. Il pacchetto ufficiale corrente è quello del 16/12/2026, sotto.
 
+## 16/12/2026 — TG-SCALE-11 / porta E allargata, 20×10×20
+Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. D04 non è aperto. Nessun LOCK e nessuna promozione a CURRENT.
+Il contratto resta `tg-scale-10-1`. Non sono stati aggiunti lemmi. Due buchi di grammatica, misurati prima della correzione, sono stati chiusi perché il dizionario li conosceva già: «abbandonata» ha una lettura di aggettivo, «senza» è una preposizione.
+Quattromila combinazioni, tutte tipate, in quattro blocchi da mille. Le porte A–D non sono cambiate. La porta E è stata sostituita. Il PDF di SCALE-10 resta sul disco.
+I pezzi vecchi non sono del lotto 009: una parte viene dal 007, una parte dal 008. I venti pezzi nuovi sono del 009. Le tremila combinazioni nuove mescolano i lotti. «Un gesto di cura» era già un pezzo storico, non una frase intera ricopiata.
+Anteprima: 5 porte, 355 parole, 4,93 per pagina di testo, media forme 3,25, 107 frammenti. Rispetto alle stesse 72 pagine: +20 frammenti e +77 parole. Le 4000 combinazioni non sono 4000 frasi stampate. Ammesse 0. Non è il libro: la pagina è ancora lontana da 300 parole. Diciannove porte restano vuote.
+Due accostamenti restano dubbi e non sono approvati: il profumo del caffè con un nome di battesimo, e una canzone di protesta con una scena di festa. Vivo invariato.
+PDF: `Esperimenti/tg_scale_11/job/Oracolo_TG_SCALE_11.pdf`
+SHA256: `ccdbc6ab078133e5c851c7457f5e8b9331082e59003e3fef34a64b85fd39fee2`
+ZIP: `Must review/MustReview_TG_SCALE_11_20261216_205000.zip`
+SHA256 ZIP: `c41b0726648f7238daa7f20074d6ce6e61c0c9628b949aa51a064def6458413b`
+
 ## 16/12/2026 — TG-SCALE-10 / porta E piena nel suo perimetro
 Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. D04 non è aperto. Nessun LOCK e nessuna promozione a CURRENT.
 In una copia, non nel pack originale, «Un volto intravisto» è diventato «Un volto intraveduto». Le altre 29 frasi sono uguali. Il contratto è `tg-scale-10-1`: i tre verbi misurati prima ci sono entrati solo dopo il cubo pieno.

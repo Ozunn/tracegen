@@ -9,7 +9,7 @@ from __future__ import annotations
 import re
 
 ARTICLES = {'il','lo','la','l','un','una','uno','i','gli','le','ogni'}
-_PREPS = {'a','da','di','in','con','su','per','tra','fra'}
+_PREPS = {'a','da','di','in','con','su','per','tra','fra','senza'}
 _FUSED = {
     'dal': ('da', 'il'), 'dallo': ('da', 'lo'), 'dalla': ('da', 'la'), 'dall': ('da', 'l'),
     'dai': ('da', 'i'), 'dagli': ('da', 'gli'), 'dalle': ('da', 'le'),

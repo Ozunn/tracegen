@@ -1,0 +1,232 @@
+{
+  "schema": "tracegen_tg_scale_11_report_v1",
+  "status": "PASS",
+  "gate": true,
+  "layout_ok": true,
+  "hashes_ok": true,
+  "base_matches_expected": true,
+  "base_matches_printed_door": true,
+  "blocks": {
+    "vecchio": {
+      "ok": 1000,
+      "n": 1000
+    },
+    "soggetto_nuovo": {
+      "ok": 1000,
+      "n": 1000
+    },
+    "oggetto_nuovo": {
+      "ok": 1000,
+      "n": 1000
+    },
+    "entrambi_nuovi": {
+      "ok": 1000,
+      "n": 1000
+    }
+  },
+  "bad_n": 0,
+  "bad": [],
+  "distinct_sentences": 4000,
+  "distinct_fragments": 50,
+  "shared_heads": [],
+  "verb_lemmas": [
+    "conservare",
+    "custodire",
+    "evocare",
+    "racchiudere",
+    "restituire",
+    "richiamare",
+    "riportare",
+    "risvegliare",
+    "rivelare",
+    "trattenere"
+  ],
+  "whole_thought_collisions": [],
+  "door_collisions": [],
+  "historical_part_reuse": [
+    "Un gesto di cura"
+  ],
+  "old_verb_part_hits": [
+    "conserva",
+    "custodisce",
+    "evoca",
+    "può risvegliare",
+    "racchiude",
+    "restituisce",
+    "riporta",
+    "rivela",
+    "trattiene"
+  ],
+  "provenance_counts": {
+    "TRACEGEN_PACK_007": 49,
+    "TRACEGEN_PACK_007 + TRACEGEN_PACK_008": 870,
+    "TRACEGEN_PACK_007 + TRACEGEN_PACK_008 + TRACEGEN_PACK_009": 1080,
+    "TRACEGEN_PACK_007 + TRACEGEN_PACK_009": 1260,
+    "TRACEGEN_PACK_008": 81,
+    "TRACEGEN_PACK_008 + TRACEGEN_PACK_009": 660
+  },
+  "witnesses_missed": [],
+  "negative_typed": [
+    "SEMANTIC_FAIL",
+    "SEMANTIC_FAIL",
+    "SEMANTIC_UNKNOWN",
+    "SEMANTIC_UNKNOWN",
+    "SEMANTIC_UNKNOWN"
+  ],
+  "layout": {
+    "subject": {
+      "ok": true,
+      "fragments": 20,
+      "lines": 7,
+      "font_pt": 10.5,
+      "leading": 13.125,
+      "width": 359.53,
+      "floor": 52.0
+    },
+    "predicate": {
+      "ok": true,
+      "fragments": 10,
+      "lines": 2,
+      "font_pt": 10.5,
+      "leading": 13.125,
+      "width": 359.53,
+      "floor": 52.0
+    },
+    "object": {
+      "ok": true,
+      "fragments": 20,
+      "lines": 7,
+      "font_pt": 10.5,
+      "leading": 13.125,
+      "width": 359.53,
+      "floor": 52.0
+    },
+    "choice": {
+      "ok": true,
+      "count": 20,
+      "rows": 2,
+      "last_baseline_offset": 33.8,
+      "rule_offset": 137.0
+    }
+  },
+  "mixed_combinations": 3000,
+  "old_only": 1000,
+  "doubtful_not_approved": [
+    "Il profumo del caffe' / un nome di battesimo: immagine debole, resta in revisione.",
+    "Una canzone di protesta / una scena di festa: accostamento non certificato come senso letterario."
+  ],
+  "images_not_synonyms": [
+    "La casa natale",
+    "Una casa abbandonata"
+  ],
+  "seconds": 10.27,
+  "ram_peak_mb": 65.2,
+  "admitted": 0,
+  "published": true,
+  "live_unchanged": true,
+  "previous_pdf_unchanged": true,
+  "pdf_sha256": "ccdbc6ab078133e5c851c7457f5e8b9331082e59003e3fef34a64b85fd39fee2",
+  "counts": {
+    "text_pages": 72,
+    "forms_per_page": [
+      31,
+      17,
+      27,
+      9,
+      8,
+      10,
+      5,
+      5,
+      10,
+      9,
+      4,
+      12,
+      41,
+      11,
+      35,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "forms_min": 0,
+    "forms_mean": 3.25,
+    "forms_median": 0.0,
+    "forms_max": 41,
+    "forms_global_over_pages": 2.53,
+    "words_per_position": [
+      141,
+      59,
+      155
+    ],
+    "fragments_per_position": [
+      39,
+      29,
+      39
+    ],
+    "distinct_fragments": 107,
+    "words_printed": 355,
+    "words_content": 219,
+    "words_function": 136,
+    "words_per_text_page": 4.93,
+    "distinct_forms": 182,
+    "forms_per_text_page": 3.25,
+    "duplicate_fragments": [],
+    "near_duplicates": [],
+    "service_pages_excluded": 28
+  },
+  "previous_pdf": "Esperimenti/tg_scale_10/job/Oracolo_TG_SCALE_10.pdf"
+}
