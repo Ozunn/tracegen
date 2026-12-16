@@ -32,6 +32,9 @@ Storico. Il pacchetto ufficiale corrente è quello del 16/12/2026, sotto.
 ## 16/12/2026 — TG-SCALE-03 / D01
 Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. Non è una roadmap R00–R10 nuova.
 La pagina tiene 100 frammenti corti e il dominio reale 50×50×44. PDF diagnostico, 100 pagine, 4 porte, 1370 parole, 19,03 parole per pagina di testo, media forme 11,89. Ammesse 0. Non è il libro.
+ZIP: `Must review/MustReview_TG_SCALE_03_20261216_130812.zip`
+SHA256: `feac0c8a641c2c4ad6359a3cf2183b284067402c5ac2bf82090009cbab4881c4`
+Commit: `d19076b33cd909719ae7e67deab071dc11cbeb3f`
 Il risultato precedente (6 porte, 905 parole) resta conservato. Questo ne stampa di più, su meno porte, perché ogni porta è più piena.
 PACK 002 verificato e non importato. Vivo invariato. Nessun LOCK.
 

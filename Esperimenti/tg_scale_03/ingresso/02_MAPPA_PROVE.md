@@ -1,7 +1,7 @@
 # Mappa delle prove
 
 Baseline: `84d27335f63e605d12f5f387d2e44d08990425ac`.
-Il commit di questa consegna è quello che contiene questi file. Lo SHA completo è nel README del Must Review.
+Commit di questa consegna: `d19076b33cd909719ae7e67deab071dc11cbeb3f`.
 
 | Prova | Percorso | Funzione | Comando |
 |---|---|---|---|
