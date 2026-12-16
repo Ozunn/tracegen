@@ -346,7 +346,7 @@ def judge(square: str, triangle: str, circle: str, structure: str) -> dict[str, 
         editorial.append("unita_di_misura")
         if semantic == "SEMANTIC_PASS":
             semantic = "SEMANTIC_UNKNOWN"
-    return {
+    result = {
         "formal": formal,
         "formal_reasons": reasons,
         "unknown_reasons": unknown,
@@ -358,9 +358,12 @@ def judge(square: str, triangle: str, circle: str, structure: str) -> dict[str, 
         "tpas_patterns": cards["patterns"],
         "lemma": cards["lemma"],
         "morph_used": cards["morph"],
-        "printable": formal == "FORMAL_PASS" and semantic == "SEMANTIC_PASS" and editorial == ["EDITORIAL_CLEAR"],
+        "printable": False,
         "semantic_scope": "testa_del_complemento",
+        "government": (locals().get("governed") or {}).get("state", ""),
     }
+    from studio.services.porte_contract import finish_contract
+    return finish_contract(result, structure, square, triangle, circle)
 
 
 def audit_rows(rows: list[dict[str, Any]]) -> dict[str, Any]:

@@ -86,6 +86,19 @@
       ]
     },
     {
+      "id": "tg_scale_07",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-16",
+      "note": "D03 nel perimetro dei contratti. Quattro cubi 3x3x3 e un consiglio 10x10x10. Libro 4 porte, 197 parole, 2,74 per pagina, media forme 2,04. PDF 01200e91. PACK 006 non importato. Vivo invariato. No CURRENT.",
+      "paths": [
+        "studio/services/porte_contract.py",
+        "studio/services/semantic_contracts.json",
+        "studio/tests/test_tg_scale_07.py",
+        "Esperimenti/tg_scale_07/run_scale07.py",
+        "Esperimenti/tg_scale_07/job/snapshot.json"
+      ]
+    },
+    {
       "id": "tg_scale_06",
       "status": "TESTED_IN_DOMAIN",
       "date": "2026-12-16",

@@ -1,0 +1,55 @@
+{
+  "schema": "tracegen_tg_scale_07_snapshot_v1",
+  "snapshot_id": "298df7393a887628827c9ee00b8b8040",
+  "mode": "TG_SCALE_07_TYPED",
+  "footer": "Prova TG-SCALE-07. Nessuna approvazione umana. Non e' la versione ufficiale.",
+  "diagnostic": true,
+  "production_allowed": false,
+  "certified": false,
+  "current": false,
+  "author": "ASSENTE",
+  "gpt": "ASSENTE",
+  "admitted": 0,
+  "rules_version": "tg-scale-07-contratti",
+  "input_sha256": "1223f706c95380d07d4c54ca183ed10305472c681df591f215e3b7f5eaeed450",
+  "pdf_sha256": "01200e91d006f9f307f02bdc75805499889f03831856560562f266a81fcdcc3c",
+  "source_state": "RAW_READ",
+  "domains": [
+    {
+      "letter": "A",
+      "contract": "consiglio_imperativo",
+      "sizes": [
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "letter": "B",
+      "contract": "circostanza_rievocazione",
+      "sizes": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "letter": "C",
+      "contract": "infinito_riconoscere",
+      "sizes": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "letter": "D",
+      "contract": "custodire_traccia",
+      "sizes": [
+        3,
+        3,
+        3
+      ]
+    }
+  ]
+}

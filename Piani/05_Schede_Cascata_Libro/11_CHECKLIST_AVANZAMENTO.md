@@ -399,6 +399,7 @@ Flex It + morph-it-ud + **UD aux** + **UD noun modifiers** + allomorfi Morph. Pr
 102. [x] TG-SCALE-04 / D02, patrimonio e tagli. Tre pack su una copia, 116.098 tagli esatti, PDF 15 porte, 2147 parole, 29,82 per pagina, media forme 21,25, ammesse 0. La blacklist del vocabolario non è stata ridisegnata. D03 non aperto. Non è il libro.
 103. [ ] TG-SCALE-05 / D03, pezzi chiusi. Le tre frasi citate sono rifiutate. PDF 9 porte, 1307 parole, 18,15 per pagina, media forme 12,39, 43100 percorsi con forma PASS, ammesse 0. Il senso UNKNOWN può ancora essere stampato. Non è il libro. D04 non aperto.
 104. [ ] TG-SCALE-06 / D03, proprietà e senso. I 38 testimoni rispettano la proprietà chiesta. PDF formale 11 porte, 1589 parole, 22,07 per pagina, media forme 15,38, ammesse 0. Il senso tipato non forma un cubo. Non è il libro. D04 non aperto.
+105. [x] TG-SCALE-07 / D03, contratti. Quattro famiglie 3×3×3 e un consiglio 10×10×10. PDF tipato 4 porte, 197 parole, 2,74 per pagina, media forme 2,04, ammesse 0. La pagina non è ancora piena. Non è il libro. D04 non aperto.
 
 ## In parole semplici
 

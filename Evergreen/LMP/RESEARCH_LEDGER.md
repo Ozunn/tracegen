@@ -964,5 +964,14 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Test: `studio/tests/test_tg_scale_06.py` sui 38 testimoni. Comando `Esperimenti/tg_scale_06/run_scale06.py`, 10,9 secondi. Le 11 porte stanno a 10,5 punti. Stazione Libro fotografata.
 - Risultato: 5.100 candidati, 0 doppioni normalizzati. Forma primaria: 757 pass, 617 non decisi, 3719 rifiuti. Senso tipato e forma insieme: 2 frasi. Libro formale: 11 porte, 1.589 parole, 22,07 per pagina di testo, media forme 15,38, ammesse 0. Non e' il libro.
 
+## 2026-12-16 — TG-SCALE-07 / D03, contratti dichiarativi
+
+- Problema: il senso non era fattorizzabile. Il primo schema sintattico chiudeva il verbo, un microdominio era scritto nel codice, e l'assenza di un errore veniva contata come prova.
+- Data: 2026-12-16
+- Fonti: guida T-PAS (https://tpas.unipv.it/user-guide/) per gli schemi a piu' accezioni; articolo L14-1393 (https://aclanthology.org/L14-1393/) per il modello a pattern tipizzati e la licenza di ricerca; UD italiano (https://universaldependencies.org/it/) per genere e numero; Grammatical Framework (https://www.grammaticalframework.org/) come modello di funzione astratta e linearizzazione, non installato. I dati T-PAS CC BY-NC non sono stati copiati nei contratti.
+- Decisione: un contratto originale, versionato, descrive ruoli, lemmi, divieti e accordo. Si provano tutte le accezioni. Il senso tipato esiste solo se una sola accezione regge insieme tutti i ruoli. Manca un dato: non e' un si'. Un divieto dimostrato e' un no. GF e un parser neurale non servono a questo passo.
+- Test: `studio/tests/test_tg_scale_07.py` piu' i test di scala 02, 05 e 06. Comando `Esperimenti/tg_scale_07/run_scale07.py`, 4,0 secondi. 1.108 prove di combinazione, nessuna fallita dentro i domini dichiarati.
+- Risultato: quattro famiglie 3×3×3 con lotti diversi e un consiglio 10×10×10 da 1.000 combinazioni. Libro tipato: 4 porte, 197 parole, 2,74 per pagina di testo, media forme 2,04, ammesse 0. Il gate del senso e' soddisfatto. La pagina resta lontana da 300 parole. Non e' il libro.
+
 
 

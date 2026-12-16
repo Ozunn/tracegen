@@ -1,0 +1,76 @@
+{
+  "schema": "tracegen_pack_request_v1",
+  "pack_id": "PACK_007",
+  "purpose": "deficit misurati dopo TG-SCALE-07, da deduplicare sul corpus cumulativo",
+  "not_a_certificate": true,
+  "deficits": [
+    {
+      "contract_id": "innaffiare_giardino",
+      "sense_id": "innaffiare_pianta",
+      "declared": false,
+      "blocked_on": [
+        "sg",
+        "pl"
+      ],
+      "available": {
+        "subject": 0,
+        "predicate": 0,
+        "object": 0
+      }
+    },
+    {
+      "contract_id": "custodire_traccia",
+      "sense_id": "custodire_ricordo",
+      "declared": false,
+      "blocked_on": [
+        "prova",
+        "pl"
+      ],
+      "available": {
+        "subject": 51,
+        "predicate": 64,
+        "object": 25
+      }
+    },
+    {
+      "contract_id": "circostanza_rievocazione",
+      "sense_id": "rievocare",
+      "declared": false,
+      "blocked_on": [
+        "sg",
+        "pl"
+      ],
+      "available": {
+        "circumstance": 288,
+        "subject": 14,
+        "predicate": 19
+      }
+    },
+    {
+      "contract_id": "consiglio_imperativo",
+      "sense_id": "rispettare_distanza",
+      "declared": true,
+      "blocked_on": [],
+      "available": {
+        "circumstance": 288,
+        "predicate": 26,
+        "object": 92
+      }
+    },
+    {
+      "contract_id": "infinito_riconoscere",
+      "sense_id": "invitare_a_riconoscere",
+      "declared": false,
+      "blocked_on": [
+        "sg",
+        "pl"
+      ],
+      "available": {
+        "subject": 25,
+        "predicate": 11,
+        "object": 10
+      }
+    }
+  ],
+  "note": "sg/pl significa che non c erano dieci pezzi dello stesso numero. prova significa che le prime dieci combinazioni non erano tutte tipate. origine significa un solo lotto."
+}

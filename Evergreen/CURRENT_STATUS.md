@@ -29,6 +29,16 @@ Non greenfield: ricollegare setaccio, schede LMP, cascata, Qualità su Tracegen 
 SHA256 `A05CBDDE0CE1ADA40FD5E26B3E065B5AAC394EC2343529BCD4A0530565FF81AB`  
 Storico. Il pacchetto ufficiale corrente è quello del 16/12/2026, sotto.
 
+## 16/12/2026 — TG-SCALE-07 / D03 PASS del perimetro
+Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. D01 e D02 non sono stati riaperti. D04 non è aperto. Nessun LOCK e nessuna promozione a CURRENT.
+Il senso tipato arriva solo da un contratto dichiarativo. Quattro famiglie hanno un cubo 3×3×3 verificato per intero, con pezzi di lotti diversi. Il consiglio ha anche un cubo 10×10×10, 1000 combinazioni, tutte passate.
+L'anteprima stampa solo questi domini: 4 porte, 197 parole, 2,74 per pagina di testo, media forme 2,04. Ammesse 0. Non è il libro: la pagina è ancora quasi vuota rispetto alle 300 parole.
+PACK 006 archiviato e non importato. Il corpus cumulativo dei sei pack resta fuori da Git. Vivo invariato.
+PDF: `Esperimenti/tg_scale_07/job/Oracolo_TG_SCALE_07.pdf`
+SHA256: `01200e91d006f9f307f02bdc75805499889f03831856560562f266a81fcdcc3c`
+ZIP: `Must review/MustReview_TG_SCALE_07_20261216_184500.zip`
+SHA256 ZIP: `b537c8a34dee7971f11f150069e645d56135a974ae5974c4b16f9492ef87a8b8`
+
 ## 16/12/2026 — TG-SCALE-06 / D03 PARZIALE
 Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. D01 e D02 non sono stati riaperti. D04 non è aperto. D03 non è un PASS.
 I 38 testimoni rispettano la proprietà richiesta. Due frasi primarie sono insieme formali e tipate: non formano un cubo di senso.

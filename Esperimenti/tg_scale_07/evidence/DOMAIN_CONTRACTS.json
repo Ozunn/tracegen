@@ -1,0 +1,899 @@
+{
+  "schema": "tracegen_domain_contracts_v1",
+  "version": "tg-scale-07-1",
+  "contracts": [
+    {
+      "id": "innaffiare_giardino",
+      "family": "nominale",
+      "structure": "N",
+      "provenance": "microdominio originale, spostato dal codice al contratto",
+      "senses": [
+        {
+          "id": "innaffiare_pianta",
+          "subject": [
+            "giardiniere"
+          ],
+          "predicate": [
+            "innaffiare"
+          ],
+          "object": [
+            "pianta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accogliere_mente",
+      "family": "nominale",
+      "structure": "N",
+      "provenance": "contratto originale: la mente accoglie una domanda, non una misura",
+      "senses": [
+        {
+          "id": "accogliere_persona",
+          "subject": [
+            "dubbio",
+            "mente"
+          ],
+          "predicate": [
+            "accogliere"
+          ],
+          "object": [
+            "ospite"
+          ],
+          "forbid_object": [
+            "domanda",
+            "idea",
+            "chilometro"
+          ]
+        },
+        {
+          "id": "accogliere_domanda",
+          "subject": [
+            "dubbio",
+            "mente"
+          ],
+          "predicate": [
+            "accogliere"
+          ],
+          "object": [
+            "domanda",
+            "idea"
+          ],
+          "forbid_object": [
+            "chilometro",
+            "ospite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "custodire_traccia",
+      "family": "nominale",
+      "structure": "N",
+      "provenance": "contratto originale: una traccia custodisce o risveglia un ricordo",
+      "senses": [
+        {
+          "id": "custodire_ricordo",
+          "subject": [
+            "memoria",
+            "ricordo",
+            "silenzio",
+            "voce",
+            "lettera",
+            "fotografia",
+            "traccia",
+            "immagine"
+          ],
+          "predicate": [
+            "custodire",
+            "conservare",
+            "trattenere",
+            "restituire",
+            "risvegliare",
+            "evocare",
+            "riportare"
+          ],
+          "object": [
+            "ricordo",
+            "traccia",
+            "voce",
+            "nome",
+            "istante",
+            "scena",
+            "silenzio",
+            "domanda",
+            "immagine"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "circostanza_rievocazione",
+      "family": "circostanza",
+      "structure": "T",
+      "provenance": "contratto originale: una circostanza fa riaffiorare un soggetto singolare",
+      "senses": [
+        {
+          "id": "rievocare",
+          "subject": [
+            "ricordo",
+            "traccia",
+            "scena",
+            "immagine",
+            "voce",
+            "particolare",
+            "fotografia",
+            "domanda",
+            "scelta"
+          ],
+          "predicate": [
+            "sorprendere",
+            "riemergere",
+            "acquistare",
+            "rivelare",
+            "riportare",
+            "apparire",
+            "cambiare"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "consiglio_imperativo",
+      "family": "consiglio",
+      "structure": "D",
+      "provenance": "contratto originale: un consiglio imperativo riguarda distanza, tempo o domanda",
+      "senses": [
+        {
+          "id": "rispettare_distanza",
+          "predicate": [
+            "ascoltare",
+            "rispettare",
+            "proteggere",
+            "custodire",
+            "chiedere",
+            "considerare"
+          ],
+          "object": [
+            "domanda",
+            "silenzio",
+            "distanza",
+            "spazio",
+            "tempo",
+            "bisogno",
+            "ragione",
+            "richiesta",
+            "libertà"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "infinito_riconoscere",
+      "family": "infinito",
+      "structure": "NP_V_A_INF",
+      "provenance": "struttura all'infinito prevista, non dichiarata valida prima della prova",
+      "senses": [
+        {
+          "id": "invitare_a_riconoscere",
+          "subject": [
+            "dialogo",
+            "curiosità",
+            "dubbio",
+            "domanda",
+            "disponibilità",
+            "libertà",
+            "lavoro"
+          ],
+          "predicate": [
+            "aiutare",
+            "invitare",
+            "spingere",
+            "incoraggiare",
+            "abituare",
+            "contribuire",
+            "indurre"
+          ],
+          "object": [
+            "riconoscere",
+            "considerare",
+            "ascoltare",
+            "rivedere",
+            "distinguere",
+            "comprendere"
+          ]
+        }
+      ]
+    }
+  ],
+  "domains_3": [
+    {
+      "contract_id": "custodire_traccia",
+      "sense_id": "custodire_ricordo",
+      "family": "nominale",
+      "structure": "N",
+      "size": 3,
+      "lots": [
+        "PACK_003",
+        "PACK_005",
+        "TRACEGEN_PACK_001",
+        "TRACEGEN_PACK_002"
+      ],
+      "provenance": "contratto originale: una traccia custodisce o risveglia un ricordo",
+      "banks": [
+        [
+          "I ricordi contraddittori",
+          "Le fotografie di strada",
+          "I silenzi volontari"
+        ],
+        [
+          "restituiscono",
+          "possono custodire",
+          "custodiscono"
+        ],
+        [
+          "le tracce della giornata.",
+          "i ricordi di un conflitto.",
+          "una domanda complessa."
+        ]
+      ],
+      "bank_meta": [
+        [
+          {
+            "text": "I ricordi contraddittori",
+            "lot": "TRACEGEN_PACK_002",
+            "origin": "primario",
+            "source_id": "TG-P002-0056",
+            "number": "pl"
+          },
+          {
+            "text": "Le fotografie di strada",
+            "lot": "TRACEGEN_PACK_002",
+            "origin": "primario",
+            "source_id": "TG-P002-0099",
+            "number": "pl"
+          },
+          {
+            "text": "I silenzi volontari",
+            "lot": "TRACEGEN_PACK_002",
+            "origin": "primario",
+            "source_id": "TG-P002-0172",
+            "number": "pl"
+          }
+        ],
+        [
+          {
+            "text": "restituiscono",
+            "lot": "TRACEGEN_PACK_002",
+            "origin": "primario",
+            "source_id": "TG-P002-0099",
+            "number": "pl"
+          },
+          {
+            "text": "possono custodire",
+            "lot": "PACK_005",
+            "origin": "primario",
+            "source_id": "TG-P005-0683",
+            "number": "pl"
+          },
+          {
+            "text": "custodiscono",
+            "lot": "TRACEGEN_PACK_002",
+            "origin": "primario",
+            "source_id": "TG-P002-0775",
+            "number": "pl"
+          }
+        ],
+        [
+          {
+            "text": "le tracce della giornata.",
+            "lot": "TRACEGEN_PACK_001",
+            "origin": "primario",
+            "source_id": "TG-P001-0017",
+            "number": ""
+          },
+          {
+            "text": "i ricordi di un conflitto.",
+            "lot": "TRACEGEN_PACK_002",
+            "origin": "primario",
+            "source_id": "TG-P002-0019",
+            "number": ""
+          },
+          {
+            "text": "una domanda complessa.",
+            "lot": "PACK_003",
+            "origin": "primario",
+            "source_id": "TG-P003-0674",
+            "number": ""
+          }
+        ]
+      ],
+      "verified": 27
+    },
+    {
+      "contract_id": "circostanza_rievocazione",
+      "sense_id": "rievocare",
+      "family": "circostanza",
+      "structure": "T",
+      "size": 3,
+      "lots": [
+        "PACK_003",
+        "PACK_004",
+        "TRACEGEN_PACK_002",
+        "TRACEGEN_PACK_006"
+      ],
+      "provenance": "contratto originale: una circostanza fa riaffiorare un soggetto singolare",
+      "banks": [
+        [
+          "Dopo un lungo distacco,",
+          "Nel ritorno a casa,",
+          "Nel dubbio,"
+        ],
+        [
+          "una piccola fotografia",
+          "una domanda",
+          "il ricordo di una voce"
+        ],
+        [
+          "può sorprendere ancora.",
+          "può acquistare un nuovo valore.",
+          "può riemergere con nitidezza."
+        ]
+      ],
+      "bank_meta": [
+        [
+          {
+            "text": "Dopo un lungo distacco,",
+            "lot": "TRACEGEN_PACK_002",
+            "origin": "primario",
+            "source_id": "TG-P002-1001",
+            "number": ""
+          },
+          {
+            "text": "Nel ritorno a casa,",
+            "lot": "PACK_003",
+            "origin": "primario",
+            "source_id": "TG-P003-0003",
+            "number": ""
+          },
+          {
+            "text": "Nel dubbio,",
+            "lot": "PACK_004",
+            "origin": "primario",
+            "source_id": "TG-P004-0782",
+            "number": ""
+          }
+        ],
+        [
+          {
+            "text": "una piccola fotografia",
+            "lot": "TRACEGEN_PACK_002",
+            "origin": "primario",
+            "source_id": "TG-P002-1003",
+            "number": "sg"
+          },
+          {
+            "text": "una domanda",
+            "lot": "PACK_004",
+            "origin": "primario",
+            "source_id": "TG-P004-0157",
+            "number": "sg"
+          },
+          {
+            "text": "il ricordo di una voce",
+            "lot": "TRACEGEN_PACK_006",
+            "origin": "primario",
+            "source_id": "P006-0452",
+            "number": "sg"
+          }
+        ],
+        [
+          {
+            "text": "può sorprendere ancora.",
+            "lot": "TRACEGEN_PACK_002",
+            "origin": "primario",
+            "source_id": "TG-P002-1001",
+            "number": "sg"
+          },
+          {
+            "text": "può acquistare un nuovo valore.",
+            "lot": "PACK_003",
+            "origin": "primario",
+            "source_id": "TG-P003-0021",
+            "number": "sg"
+          },
+          {
+            "text": "può riemergere con nitidezza.",
+            "lot": "TRACEGEN_PACK_006",
+            "origin": "primario",
+            "source_id": "P006-0451",
+            "number": "sg"
+          }
+        ]
+      ],
+      "verified": 27
+    },
+    {
+      "contract_id": "consiglio_imperativo",
+      "sense_id": "rispettare_distanza",
+      "family": "consiglio",
+      "structure": "D",
+      "size": 3,
+      "lots": [
+        "PACK_003",
+        "PACK_005",
+        "TRACEGEN_PACK_001",
+        "TRACEGEN_PACK_002"
+      ],
+      "provenance": "contratto originale: un consiglio imperativo riguarda distanza, tempo o domanda",
+      "banks": [
+        [
+          "Quando una stagione finisce,",
+          "Prima di diventare ricordo,",
+          "Prima di rimandare,"
+        ],
+        [
+          "rispetta",
+          "ascolta",
+          "considera anche"
+        ],
+        [
+          "il tempo delle incomprensioni.",
+          "le domande di un viaggio.",
+          "una distanza affettiva."
+        ]
+      ],
+      "bank_meta": [
+        [
+          {
+            "text": "Quando una stagione finisce,",
+            "lot": "TRACEGEN_PACK_002",
+            "origin": "primario",
+            "source_id": "TG-P002-1002",
+            "number": ""
+          },
+          {
+            "text": "Prima di diventare ricordo,",
+            "lot": "PACK_003",
+            "origin": "primario",
+            "source_id": "TG-P003-0008",
+            "number": ""
+          },
+          {
+            "text": "Prima di rimandare,",
+            "lot": "PACK_005",
+            "origin": "primario",
+            "source_id": "TG-P005-0033",
+            "number": ""
+          }
+        ],
+        [
+          {
+            "text": "rispetta",
+            "lot": "TRACEGEN_PACK_001",
+            "origin": "primario",
+            "source_id": "TG-P001-0271",
+            "number": "sg"
+          },
+          {
+            "text": "ascolta",
+            "lot": "TRACEGEN_PACK_002",
+            "origin": "primario",
+            "source_id": "TG-P002-0233",
+            "number": "sg"
+          },
+          {
+            "text": "considera anche",
+            "lot": "PACK_003",
+            "origin": "primario",
+            "source_id": "TG-P003-0084",
+            "number": "sg"
+          }
+        ],
+        [
+          {
+            "text": "il tempo delle incomprensioni.",
+            "lot": "TRACEGEN_PACK_001",
+            "origin": "primario",
+            "source_id": "TG-P001-0058",
+            "number": ""
+          },
+          {
+            "text": "le domande di un viaggio.",
+            "lot": "TRACEGEN_PACK_002",
+            "origin": "primario",
+            "source_id": "TG-P002-0033",
+            "number": ""
+          },
+          {
+            "text": "una distanza affettiva.",
+            "lot": "PACK_003",
+            "origin": "primario",
+            "source_id": "TG-P003-0147",
+            "number": ""
+          }
+        ]
+      ],
+      "verified": 27
+    },
+    {
+      "contract_id": "infinito_riconoscere",
+      "sense_id": "invitare_a_riconoscere",
+      "family": "infinito",
+      "structure": "NP_V_A_INF",
+      "size": 3,
+      "lots": [
+        "PACK_003",
+        "PACK_004",
+        "TRACEGEN_PACK_001",
+        "TRACEGEN_PACK_002",
+        "TRACEGEN_PACK_006"
+      ],
+      "provenance": "struttura all'infinito prevista, non dichiarata valida prima della prova",
+      "banks": [
+        [
+          "Una domanda onesta",
+          "Una domanda inattesa",
+          "Una domanda indiretta"
+        ],
+        [
+          "può indurci a",
+          "può aiutarci a",
+          "contribuisce a"
+        ],
+        [
+          "rivedere un'abitudine mentale.",
+          "riconoscere un luogo sicuro.",
+          "considerare spiegazioni diverse."
+        ]
+      ],
+      "bank_meta": [
+        [
+          {
+            "text": "Una domanda onesta",
+            "lot": "TRACEGEN_PACK_001",
+            "origin": "primario",
+            "source_id": "TG-P001-0150",
+            "number": "sg"
+          },
+          {
+            "text": "Una domanda inattesa",
+            "lot": "TRACEGEN_PACK_002",
+            "origin": "primario",
+            "source_id": "TG-P002-0105",
+            "number": "sg"
+          },
+          {
+            "text": "Una domanda indiretta",
+            "lot": "PACK_003",
+            "origin": "primario",
+            "source_id": "TG-P003-0251",
+            "number": "sg"
+          }
+        ],
+        [
+          {
+            "text": "può indurci a",
+            "lot": "PACK_003",
+            "origin": "primario",
+            "source_id": "TG-P003-0338",
+            "number": "sg"
+          },
+          {
+            "text": "può aiutarci a",
+            "lot": "TRACEGEN_PACK_006",
+            "origin": "primario",
+            "source_id": "P006-0676",
+            "number": "sg"
+          },
+          {
+            "text": "contribuisce a",
+            "lot": "PACK_003",
+            "origin": "primario",
+            "source_id": "TG-P003-0766",
+            "number": "sg"
+          }
+        ],
+        [
+          {
+            "text": "rivedere un'abitudine mentale.",
+            "lot": "PACK_003",
+            "origin": "primario",
+            "source_id": "TG-P003-0116",
+            "number": ""
+          },
+          {
+            "text": "riconoscere un luogo sicuro.",
+            "lot": "PACK_004",
+            "origin": "primario",
+            "source_id": "TG-P004-0839",
+            "number": ""
+          },
+          {
+            "text": "considerare spiegazioni diverse.",
+            "lot": "TRACEGEN_PACK_006",
+            "origin": "primario",
+            "source_id": "P006-0677",
+            "number": ""
+          }
+        ]
+      ],
+      "verified": 27
+    }
+  ],
+  "domains_10": [
+    {
+      "contract_id": "consiglio_imperativo",
+      "sense_id": "rispettare_distanza",
+      "family": "consiglio",
+      "structure": "D",
+      "size": 10,
+      "lots": [
+        "PACK_003",
+        "PACK_004",
+        "PACK_005",
+        "TRACEGEN_PACK_001",
+        "TRACEGEN_PACK_002",
+        "TRACEGEN_PACK_006"
+      ],
+      "provenance": "contratto originale: un consiglio imperativo riguarda distanza, tempo o domanda",
+      "banks": [
+        [
+          "Nel disordine di un trasloco,",
+          "In una vecchia lettera,",
+          "Quando puoi,",
+          "Al ritorno in un luogo noto,",
+          "A distanza di molti anni,",
+          "Quando un ricordo ritorna,",
+          "Prima di giudicare,",
+          "Sfogliando un vecchio album,",
+          "Durante una notte insonne,",
+          "Prima di giudicare il passato,"
+        ],
+        [
+          "considera",
+          "rispetta senza inseguire",
+          "considera la possibilità di",
+          "chiedi",
+          "considera con attenzione",
+          "chiedi di precisare",
+          "proteggi anche",
+          "ascolta senza svalutare",
+          "considera con serenità",
+          "considera con realismo"
+        ],
+        [
+          "un bisogno di riconoscimento.",
+          "le ragioni di una scelta.",
+          "il bisogno di uno spazio personale.",
+          "il bisogno di giustizia.",
+          "il tempo della lavorazione.",
+          "il bisogno di autonomia.",
+          "la distanza delle formalità.",
+          "il proprio spazio di parola.",
+          "le ragioni del disaccordo.",
+          "la distanza fra esperienze."
+        ]
+      ],
+      "bank_meta": [
+        [
+          {
+            "text": "Nel disordine di un trasloco,",
+            "lot": "TRACEGEN_PACK_002",
+            "origin": "primario",
+            "source_id": "TG-P002-1003",
+            "number": ""
+          },
+          {
+            "text": "In una vecchia lettera,",
+            "lot": "PACK_003",
+            "origin": "primario",
+            "source_id": "TG-P003-0021",
+            "number": ""
+          },
+          {
+            "text": "Quando puoi,",
+            "lot": "PACK_005",
+            "origin": "primario",
+            "source_id": "TG-P005-0039",
+            "number": ""
+          },
+          {
+            "text": "Al ritorno in un luogo noto,",
+            "lot": "TRACEGEN_PACK_006",
+            "origin": "primario",
+            "source_id": "P006-0451",
+            "number": ""
+          },
+          {
+            "text": "A distanza di molti anni,",
+            "lot": "TRACEGEN_PACK_002",
+            "origin": "primario",
+            "source_id": "TG-P002-1004",
+            "number": ""
+          },
+          {
+            "text": "Quando un ricordo ritorna,",
+            "lot": "PACK_003",
+            "origin": "primario",
+            "source_id": "TG-P003-0081",
+            "number": ""
+          },
+          {
+            "text": "Prima di giudicare,",
+            "lot": "PACK_005",
+            "origin": "primario",
+            "source_id": "TG-P005-0073",
+            "number": ""
+          },
+          {
+            "text": "Sfogliando un vecchio album,",
+            "lot": "TRACEGEN_PACK_006",
+            "origin": "primario",
+            "source_id": "P006-0456",
+            "number": ""
+          },
+          {
+            "text": "Durante una notte insonne,",
+            "lot": "TRACEGEN_PACK_002",
+            "origin": "primario",
+            "source_id": "TG-P002-1005",
+            "number": ""
+          },
+          {
+            "text": "Prima di giudicare il passato,",
+            "lot": "PACK_003",
+            "origin": "primario",
+            "source_id": "TG-P003-0084",
+            "number": ""
+          }
+        ],
+        [
+          {
+            "text": "considera",
+            "lot": "TRACEGEN_PACK_001",
+            "origin": "primario",
+            "source_id": "TG-P001-0325",
+            "number": "sg"
+          },
+          {
+            "text": "rispetta senza inseguire",
+            "lot": "TRACEGEN_PACK_002",
+            "origin": "primario",
+            "source_id": "TG-P002-1081",
+            "number": "sg"
+          },
+          {
+            "text": "considera la possibilità di",
+            "lot": "PACK_003",
+            "origin": "primario",
+            "source_id": "TG-P003-0098",
+            "number": "sg"
+          },
+          {
+            "text": "chiedi",
+            "lot": "PACK_005",
+            "origin": "primario",
+            "source_id": "TG-P005-0153",
+            "number": "sg"
+          },
+          {
+            "text": "considera con attenzione",
+            "lot": "TRACEGEN_PACK_006",
+            "origin": "primario",
+            "source_id": "P006-0801",
+            "number": "sg"
+          },
+          {
+            "text": "chiedi di precisare",
+            "lot": "TRACEGEN_PACK_002",
+            "origin": "primario",
+            "source_id": "TG-P002-1082",
+            "number": "sg"
+          },
+          {
+            "text": "proteggi anche",
+            "lot": "PACK_003",
+            "origin": "primario",
+            "source_id": "TG-P003-0285",
+            "number": "sg"
+          },
+          {
+            "text": "ascolta senza svalutare",
+            "lot": "TRACEGEN_PACK_006",
+            "origin": "primario",
+            "source_id": "P006-0802",
+            "number": "sg"
+          },
+          {
+            "text": "considera con serenità",
+            "lot": "TRACEGEN_PACK_002",
+            "origin": "primario",
+            "source_id": "TG-P002-1085",
+            "number": "sg"
+          },
+          {
+            "text": "considera con realismo",
+            "lot": "PACK_003",
+            "origin": "primario",
+            "source_id": "TG-P003-0290",
+            "number": "sg"
+          }
+        ],
+        [
+          {
+            "text": "un bisogno di riconoscimento.",
+            "lot": "TRACEGEN_PACK_001",
+            "origin": "primario",
+            "source_id": "TG-P001-0103",
+            "number": ""
+          },
+          {
+            "text": "le ragioni di una scelta.",
+            "lot": "TRACEGEN_PACK_002",
+            "origin": "primario",
+            "source_id": "TG-P002-0116",
+            "number": ""
+          },
+          {
+            "text": "il bisogno di uno spazio personale.",
+            "lot": "PACK_003",
+            "origin": "primario",
+            "source_id": "TG-P003-0207",
+            "number": ""
+          },
+          {
+            "text": "il bisogno di giustizia.",
+            "lot": "PACK_004",
+            "origin": "primario",
+            "source_id": "TG-P004-0087",
+            "number": ""
+          },
+          {
+            "text": "il tempo della lavorazione.",
+            "lot": "PACK_005",
+            "origin": "primario",
+            "source_id": "TG-P005-0165",
+            "number": ""
+          },
+          {
+            "text": "il bisogno di autonomia.",
+            "lot": "TRACEGEN_PACK_006",
+            "origin": "primario",
+            "source_id": "P006-0226",
+            "number": ""
+          },
+          {
+            "text": "la distanza delle formalità.",
+            "lot": "TRACEGEN_PACK_001",
+            "origin": "primario",
+            "source_id": "TG-P001-0231",
+            "number": ""
+          },
+          {
+            "text": "il proprio spazio di parola.",
+            "lot": "TRACEGEN_PACK_002",
+            "origin": "primario",
+            "source_id": "TG-P002-0126",
+            "number": ""
+          },
+          {
+            "text": "le ragioni del disaccordo.",
+            "lot": "PACK_003",
+            "origin": "primario",
+            "source_id": "TG-P003-0225",
+            "number": ""
+          },
+          {
+            "text": "la distanza fra esperienze.",
+            "lot": "PACK_004",
+            "origin": "primario",
+            "source_id": "TG-P004-0121",
+            "number": ""
+          }
+        ]
+      ],
+      "verified": 1000
+    }
+  ]
+}

@@ -1,13 +1,8 @@
-# Must review — TG-SCALE-06
+# Must review
 
-Un solo pacchetto. Non è il libro. La prova è formale: il senso tipato non è dimostrato.
+Pacchetto corrente: MustReview_TG_SCALE_07_20261216_184500.zip
+SHA256: b537c8a34dee7971f11f150069e645d56135a974ae5974c4b16f9492ef87a8b8
 
-`MustReview_TG_SCALE_06_20261216_164010.zip`
-SHA256 `ed9f56f66beb27c8b9b2519631c723e9f2ceff317f5a2bc8c1c3d3b71d96d997`
+TG-SCALE-07. Senso tipato su quattro famiglie e su un consiglio 10 per 10 per 10. Il libro in anteprima ha 4 porte, 197 parole, 2,74 per pagina di testo. Ammesse 0. Non e' la versione ufficiale. D04 non e' aperto.
 
-Commit del codice: `2e5f4b9120ff9afc9fcf97b1ce9abb4ccdfa46c2`
-Baseline: `b9824c58485eefe5753b5f679aaed528c5833d92`
-
-PDF `a7a90f569adee5ba63899d2497088f2ecc73ef50f94afbd1560e33905c4ad13f`
-11 porte, 1589 parole, 22,07 per pagina di testo, ammesse 0.
-D03 è parziale. D04 non è aperto.
+Il corpus dei sei pack non e' in questo ZIP e non e' su Git.

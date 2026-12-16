@@ -76,13 +76,10 @@ def main() -> int:
     loaded = [load_pack(path) for path in PACKS]
     witnesses = json.loads((OUT / "TRACEGEN_D03_TESTIMONI_GPT.json").read_text(encoding="utf-8"))
     results = []
-    blocked_text = set()
     for row in witnesses["witnesses"]:
         judged = judge(row["parts"][0], row["parts"][1], row["parts"][2], row["structure"])
         got = property_result(judged, row)
         results.append({"id": row["id"], "expected": row["expected"], "got": got, "formal": judged["formal"], "semantic": judged["semantic"]})
-        if row["expected"] in {"FORMAL_FAIL", "FAIL", "NOT_POSITIVE_WITHOUT_EVIDENCE"}:
-            blocked_text.add(_canon(row["text"]))
     (OUT / "evidence" / "D03_WITNESSES_RESULTS.jsonl").write_text(
         "".join(json.dumps(row, ensure_ascii=False) + "\n" for row in results), encoding="utf-8",
     )
@@ -94,7 +91,7 @@ def main() -> int:
         for row in pack["rows"]:
             texts.append(_canon(row.get("text")))
             thought = _thought(row, pack["lot_id"])
-            if thought is None or _canon(thought["text"]) in blocked_text:
+            if thought is None:
                 continue
             judged = judge(*thought["fragments"], "N")
             formal[judged["formal"]] += 1

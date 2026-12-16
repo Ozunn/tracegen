@@ -33,8 +33,8 @@ Gate: capienza misurata e riproducibile. Il tetto di 8 porte e di 20 frammenti e
 - [x] Confronto resa con un taglio fisso vs più tagli; mappa disponibilità per posizione/struttura, deficit e richiesta GPT mirata. A 1.174 parole, B 2.109, C 2.147 su 15 porte, D 1.330. Il libro stampato è C.
 Gate: pool tracciabile, ricomposizione esatta, PDF da 100 pagine. D03 non è aperto.
 
-### D03 — Compatibilità linguistica fattorizzabile [PARZIALE]
-Misure del 16/12/2026, non un PASS di gate. I 38 testimoni rispettano la proprietà chiesta. Il senso tipato, formale e insieme positivo, è su 2 frasi primarie e non forma un cubo. L'anteprima è una prova formale: 11 porte, 1589 parole, 22,07 per pagina di testo, media forme 15,38, ammesse 0. Non è un progresso di senso. I cubi 3×3×3 di circostanza, imperativo e infinito esistono dentro un solo lotto. D04 non è aperto.
+### D03 — Compatibilità linguistica fattorizzabile [PASS del perimetro TG-SCALE-07]
+Misure del 16/12/2026. Il gate di questo perimetro è soddisfatto: quattro famiglie 3×3×3, lotti diversi, 27 prove ciascuna, e un consiglio 10×10×10 da 1000 prove. L'anteprima stampa solo quei domini: 4 porte, 197 parole, 2,74 per pagina di testo, media forme 2,04, ammesse 0. La prova formale precedente (11 porte, 1589 parole) resta sul disco e non è senso. La pagina è lontana da 300 parole. D04 non è aperto.
 - [ ] Baseline delle strutture utili osservate nel riferimento e nei nuovi pack; selezionare per resa, originalità, qualità e prove.
 - [ ] Verificare accordo, valenza, preposizioni, scope negazione, soggetti impliciti, coreferenza, senso contestuale; separare PASS/FAIL/UNKNOWN e i livelli di giudizio.
 - [ ] Controesempi indipendenti, inclusi vincoli ternari e incroci formalmente corretti ma semanticamente deboli; nessun giudizio per sola origine.
@@ -77,3 +77,4 @@ Gate: libro finale approvato; non prima.
 | 16/12/2026 | D02 | PASS gate | 15 porte, 2147 parole, 29,82/pagina | tre pack e 116098 tagli | D03 non aperto |
 | 16/12/2026 | D03 | in corso | 9 porte, 1307 parole, 18,15/pagina | 902 tagli chiusi, 43100 percorsi con forma PASS | senso residuo, D04 non aperto |
 | 16/12/2026 | D03 | PARZIALE | 11 porte formali, 1589 parole, 22,07/pagina | 38 testimoni sulla proprietà; 2 frasi tipate | cubo tipato assente, D04 non aperto |
+| 16/12/2026 | D03 | PASS perimetro | 4 porte tipate, 197 parole, 2,74/pagina | quattro cubi 3×3×3 e un 10×10×10 | densità ancora lontana, D04 non aperto |

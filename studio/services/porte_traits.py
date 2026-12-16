@@ -31,18 +31,30 @@ def _numbers(token, morph, kinds):
     return found
 
 
+def _genders(token, morph, kinds):
+    found = set()
+    for row in morph(token):
+        if row.get("upos") in kinds:
+            gender = _feat(row.get("feats") or "", "Gender")
+            if gender in {"Masc", "Fem"}:
+                found.add(gender)
+    return found
+
+
 def _tags(token, morph):
     return {row.get("upos") for row in morph(token)}
 
 
-def np_conflict(tokens, morph) -> bool:
-    """Articolo, nome e aggettivo dello stesso gruppo non possono discordare."""
+def agreement_state(tokens, morph) -> str:
+    """PASS solo se numero e genere sono noti e concordano. FAIL se discordano."""
     if not tokens:
-        return False
+        return ""
     rest = list(tokens)
-    article = set()
+    article_n = set()
+    article_g = set()
     if rest[0] in ARTICLES:
-        article = _numbers(rest[0], morph, {"DET"})
+        article_n = _numbers(rest[0], morph, {"DET"})
+        article_g = _genders(rest[0], morph, {"DET"})
         rest = rest[1:]
     body = []
     for token in rest:
@@ -55,17 +67,36 @@ def np_conflict(tokens, morph) -> bool:
             head = token
             break
     if not head:
-        return False
+        return ""
     head_n = _numbers(head, morph, {"NOUN", "PROPN"})
-    if article and head_n and article.isdisjoint(head_n):
-        return True
+    head_g = _genders(head, morph, {"NOUN", "PROPN"})
+    if article_n and head_n and article_n.isdisjoint(head_n):
+        return "FAIL"
+    if article_g and head_g and article_g.isdisjoint(head_g):
+        return "FAIL"
     for token in body:
         if token == head:
             continue
-        adj = _numbers(token, morph, {"ADJ"})
-        if adj and head_n and adj.isdisjoint(head_n):
-            return True
-    return False
+        adj_n = _numbers(token, morph, {"ADJ"})
+        adj_g = _genders(token, morph, {"ADJ"})
+        if adj_n and head_n and adj_n.isdisjoint(head_n):
+            return "FAIL"
+        if adj_g and head_g and adj_g.isdisjoint(head_g):
+            return "FAIL"
+        if ("ADJ" in _tags(token, morph)) and (not adj_n or not adj_g):
+            return ""
+    if article_n and not head_n:
+        return ""
+    if head_n and head_g and (not article_n or article_n) and (not article_g or head_g):
+        if not article_n or article_n.intersection(head_n):
+            if not article_g or article_g.intersection(head_g):
+                return "PASS"
+    return ""
+
+
+def np_conflict(tokens, morph) -> bool:
+    """Articolo, nome e aggettivo dello stesso gruppo non possono discordare."""
+    return agreement_state(tokens, morph) == "FAIL"
 
 
 def object_status(tokens, morph, flex) -> str:
@@ -95,14 +126,7 @@ def _head(text: str, tokens_of) -> str:
 
 
 def adjust_semantic(semantic: str, lemma: str, subject: str, complement: str, subject_types: list, tokens_of) -> str:
-    """Un oggetto tipato non prova il frame se il soggetto non e' nello stesso schema."""
-    frames = {"innaffiare": ({"giardiniere"}, {"pianta", "piante"})}
-    pair = frames.get(str(lemma or ""))
-    if pair is not None:
-        subjects, objects = pair
-        if _head(subject, tokens_of) in subjects and _head(complement, tokens_of) in objects:
-            return "SEMANTIC_PASS"
-        return "SEMANTIC_UNKNOWN"
+    """Un tipo generico o un dato mancante non e' evidenza positiva."""
     if semantic != "SEMANTIC_PASS":
         return semantic
     specific = [item for item in subject_types if item and item != "Anything"]
@@ -120,21 +144,8 @@ def adjust_semantic(semantic: str, lemma: str, subject: str, complement: str, su
 
 
 def literal_frame(lemma: str, subject: str, complement: str, tokens_of) -> str:
-    """PASS se testa soggetto e oggetto sono nel microdominio. MISS se il verbo c'e' ma le teste no."""
-    frames = {
-        "innaffiare": ({"giardiniere"}, {"pianta", "piante"}),
-    }
-    pair = frames.get(str(lemma or ""))
-    if pair is None:
-        return ""
-    subjects, objects = pair
-    heads = tokens_of(subject)
-    object_heads = tokens_of(complement)
-    subject_head = next((token for token in heads if token not in ARTICLES), "")
-    object_head = next((token for token in reversed(object_heads) if token not in ARTICLES and token not in _PREPS), "")
-    if subject_head in subjects and object_head in objects:
-        return "PASS"
-    return "MISS"
+    """Il microdominio sta nel contratto dichiarativo, non nel codice."""
+    return ""
 
 
 def property_result(row: dict, witness: dict) -> str:
@@ -145,17 +156,27 @@ def property_result(row: dict, witness: dict) -> str:
     if prop == "formal":
         return str(row.get("formal") or "")
     if prop == "reggenza":
-        return "FAIL" if "reggenza" in reasons else "PASS"
+        if "reggenza" in reasons:
+            return "FAIL"
+        return "PASS" if row.get("government") == "PASS" else "NOT_POSITIVE_WITHOUT_EVIDENCE"
     if prop in {"accordo_np", "accordo"}:
-        return "FAIL" if "accordo" in reasons else "PASS"
+        if "accordo" in reasons or row.get("agreement") == "FAIL":
+            return "FAIL"
+        return "PASS" if row.get("agreement") == "PASS" else "NOT_POSITIVE_WITHOUT_EVIDENCE"
     if prop == "modal_lexical":
         return "PASS" if row.get("lemma") not in {"", "potere", "dovere", "volere", "sapere"} else "FAIL"
     if prop == "predicate":
-        return "FAIL" if "predicato" in reasons else "PASS"
+        if "predicato" in reasons:
+            return "FAIL"
+        return "PASS" if row.get("predicate_evidence") == "PASS" else "NOT_POSITIVE_WITHOUT_EVIDENCE"
     if prop == "constituent":
-        return "FAIL" if "costituente" in reasons else "PASS"
+        if "costituente" in reasons:
+            return "FAIL"
+        return "PASS" if row.get("constituent_evidence") == "PASS" else "NOT_POSITIVE_WITHOUT_EVIDENCE"
     if prop == "mood":
-        return "FAIL" if "imperativo" in reasons else "PASS"
+        if "imperativo" in reasons:
+            return "FAIL"
+        return "PASS" if row.get("mood_evidence") == "PASS" else "NOT_POSITIVE_WITHOUT_EVIDENCE"
     if prop == "literal_frame":
         return "PASS" if row.get("semantic") == "SEMANTIC_TYPED_PASS" else "FAIL"
     if prop == "editorial_metaphor":
@@ -164,7 +185,7 @@ def property_result(row: dict, witness: dict) -> str:
     if expected == "NOT_POSITIVE_WITHOUT_EVIDENCE":
         return "NOT_POSITIVE_WITHOUT_EVIDENCE" if row.get("semantic") != "SEMANTIC_TYPED_PASS" else "PASS"
     if prop in {"nominal_context", "adjectival_context", "relative_context", "structure", "argument_shape", "scope"}:
-        return "PASS" if row.get("formal") == "FORMAL_PASS" else "FAIL"
+        return "PASS" if row.get("formal") == "FORMAL_PASS" and row.get("analysis") == "CLOSED" else "FAIL"
     return "FAIL"
 
 
@@ -245,7 +266,8 @@ def judge_special(structure, square, triangle, circle, tokens_of, morph, flex):
         if not end or not _has(end[0], morph, "VERB", "VerbForm=Inf"):
             reasons.append("infinito")
     formal = "FORMAL_FAIL" if reasons else ("FORMAL_UNKNOWN" if unknown else "FORMAL_PASS")
-    return {
+    from studio.services.porte_contract import finish_contract
+    return finish_contract({
         "formal": formal,
         "formal_reasons": reasons,
         "unknown_reasons": unknown,
@@ -259,4 +281,5 @@ def judge_special(structure, square, triangle, circle, tokens_of, morph, flex):
         "morph_used": bool(lemma),
         "printable": False,
         "semantic_scope": "testa_del_complemento",
-    }
+        "government": "PASS" if name == "FLEX" and formal == "FORMAL_PASS" else "",
+    }, name, square, triangle, circle)

@@ -124,6 +124,7 @@ def government(card, tokens, surface, lemma, morph, flex, reflexive):
     checkable = 0
     contradicted = 0
     opaque = 0
+    hits = []
     present = set(tokens)
     present.add(surface)
     for pat in usable:
@@ -142,12 +143,49 @@ def government(card, tokens, surface, lemma, morph, flex, reflexive):
             return {**result, 'state': 'PASS'}
         hit = next((s for s in targets if slot_fits(s, tokens, morph, flex)), None)
         if hit is not None:
-            return {**result, 'state': 'PASS', 'types': list(hit.get('types', [])), 'subject_types': list(pat.get('subject_types') or [])}
+            hits.append((pat, hit))
+            continue
         checkable += 1
         if all(_contradicts(s, tokens, morph, flex) for s in targets):
             contradicted += 1
         else:
             opaque += 1
+    if hits:
+        return _choose_sense(result, hits, tokens)
     if checkable and contradicted == checkable and opaque == 0:
         return {**result, 'state': 'FAIL'}
     return result
+
+
+def _choose_sense(result, hits, tokens):
+    """Tra le accezioni sintatticamente possibili sceglie quella compatibile coi tipi noti."""
+    from studio.services.oracle_porte_tpas import word_types
+    known = set()
+    for token in reversed(tokens):
+        if token in ARTICLES or token in _PREPS or token in _FUSED:
+            continue
+        found = {item for item in (word_types(token) or []) if item and item != 'Anything'}
+        if found:
+            known = found
+            break
+    ranked = []
+    for pat, hit in hits:
+        types = [item for item in hit.get('types', []) if item and item != 'Anything']
+        if not known or not types:
+            score = 0
+        elif known.intersection(types):
+            score = 2
+        elif known.isdisjoint(types):
+            score = -1
+        else:
+            score = 0
+        ranked.append((score, pat, hit))
+    ranked.sort(key=lambda item: item[0], reverse=True)
+    _score, pat, hit = ranked[0]
+    return {
+        **result,
+        'state': 'PASS',
+        'types': list(hit.get('types', [])),
+        'subject_types': list(pat.get('subject_types') or []),
+        'senses_seen': len(hits),
+    }
