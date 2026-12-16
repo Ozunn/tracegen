@@ -51,9 +51,9 @@ def _post_adj(token, morph):
     tags = {row.get("upos") for row in morph(token)}
     if "ADJ" in tags:
         return True
-    if "NOUN" in tags or "PROPN" in tags:
-        return False
-    return any(row.get("upos") == "VERB" and "VerbForm=Part" in (row.get("feats") or "") for row in morph(token))
+    if any(row.get("upos") == "VERB" and "VerbForm=Part" in (row.get("feats") or "") for row in morph(token)):
+        return True
+    return False
 
 
 def _can_prenominal(tokens, index, morph):
@@ -71,6 +71,14 @@ def _can_prenominal(tokens, index, morph):
 
 def _adv(token, morph):
     return any(row.get("upos") == "ADV" for row in morph(token))
+
+
+def _cardinal(token, morph) -> bool:
+    return any(row.get("upos") == "NUM" and "NumType=Card" in (row.get("feats") or "") for row in morph(token))
+
+
+def _prep(token, morph) -> bool:
+    return token in _PREPS or token in _FUSED or any(row.get("upos") == "ADP" for row in morph(token))
 
 
 def _finite(token, morph):
@@ -93,7 +101,7 @@ def np_end(tokens, start, morph, flex):
     n = len(tokens)
     if i >= n:
         return None
-    if tokens[i] in ARTICLES:
+    if tokens[i] in ARTICLES or _cardinal(tokens[i], morph):
         i += 1
         if i >= n:
             return None
@@ -103,13 +111,13 @@ def np_end(tokens, start, morph, flex):
         return None
     i += 1
     while i < n:
-        if _post_adj(tokens[i], morph):
-            i += 1
-            continue
         if _adv(tokens[i], morph) and i + 1 < n and _post_adj(tokens[i + 1], morph):
             i += 2
             continue
-        if tokens[i] in _PREPS or tokens[i] in _FUSED:
+        if _post_adj(tokens[i], morph):
+            i += 1
+            continue
+        if _prep(tokens[i], morph):
             j = pp_end(tokens, i, morph, flex)
             if j is None:
                 return None
@@ -123,14 +131,11 @@ def np_end(tokens, start, morph, flex):
 
 def pp_end(tokens, start, morph, flex):
     i = start
-    if i >= len(tokens):
+    if i >= len(tokens) or not _prep(tokens[i], morph):
         return None
-    if tokens[i] in _FUSED or tokens[i] in _PREPS:
-        i += 1
-    else:
-        return None
+    i += 1
     if i < len(tokens) and _has(tokens[i], morph, "VERB", "VerbForm=Inf"):
-        return i + 1
+        return _infinitive_end(tokens, i, morph, flex)
     return np_end(tokens, i, morph, flex)
 
 
@@ -150,18 +155,34 @@ def closed_subject(tokens, morph, flex):
 
 def closed_infinitive(tokens, morph, flex):
     """Un infinito e' chiuso se il resto e' vuoto o e' fatto di gruppi interi."""
-    if not tokens or not _has(tokens[0], morph, "VERB", "VerbForm=Inf"):
-        return False
-    i = 1
+    return _infinitive_end(tokens, 0, morph, flex) == len(tokens)
+
+
+def _infinitive_end(tokens, start, morph, flex):
+    if start >= len(tokens) or not _has(tokens[start], morph, "VERB", "VerbForm=Inf"):
+        return None
+    i = start + 1
     while i < len(tokens):
-        if tokens[i] in _PREPS or tokens[i] in _FUSED:
-            j = pp_end(tokens, i, morph, flex)
-        else:
-            j = np_end(tokens, i, morph, flex)
-        if j is None or j <= i:
-            return False
-        i = j
-    return True
+        nxt = _consume(tokens, i, morph, flex)
+        if nxt is None or nxt <= i:
+            break
+        i = nxt
+    return i
+
+
+def _consume(tokens, index, morph, flex):
+    if index >= len(tokens):
+        return None
+    if _prep(tokens[index], morph):
+        return pp_end(tokens, index, morph, flex)
+    if _has(tokens[index], morph, "VERB", "VerbForm=Inf"):
+        return _infinitive_end(tokens, index, morph, flex)
+    if _adv(tokens[index], morph):
+        return index + 1
+    end = np_end(tokens, index, morph, flex)
+    if end is not None and end > index:
+        return end
+    return None
 
 
 def infinitive_heads(tokens, morph, flex) -> list[str]:
@@ -169,7 +190,7 @@ def infinitive_heads(tokens, morph, flex) -> list[str]:
     heads = []
     i = 1
     while i < len(tokens):
-        if tokens[i] in _PREPS or tokens[i] in _FUSED:
+        if _prep(tokens[i], morph):
             j = pp_end(tokens, i, morph, flex)
             piece = tokens[i + 1:j] if j else []
         else:
@@ -188,7 +209,7 @@ def infinitive_heads(tokens, morph, flex) -> list[str]:
 def closed_complement(tokens, morph, flex):
     if not tokens:
         return False
-    if tokens[0] in _PREPS or tokens[0] in _FUSED:
+    if _prep(tokens[0], morph):
         return pp_end(tokens, 0, morph, flex) == len(tokens)
     return np_end(tokens, 0, morph, flex) == len(tokens)
 
@@ -225,3 +246,82 @@ def subject_person(tokens, morph, flex):
     if not closed_subject(tokens, morph, flex):
         return ""
     return _PERSON.get(tokens[0], "3")
+
+
+_CLAUSE = {"quando", "se"}
+_AFTER = {"dopo", "prima"}
+_PREP_OPEN = {
+    "nel", "nello", "nella", "nei", "nelle", "al", "allo", "alla", "ai", "alle",
+    "a", "in", "da", "con", "su", "per", "tra", "fra", "durante",
+}
+
+
+def closed_circumstance(tokens, morph, flex=None) -> bool:
+    """La circostanza non basta all'apertura: il resto deve chiudersi."""
+    from studio.services.oracle_porte_verify import _flex
+    flex = _flex if flex is None else flex
+    if not tokens:
+        return False
+    if _has(tokens[0], morph, "VERB", "VerbForm=Ger"):
+        return _tail(tokens, 1, morph, flex)
+    if tokens[:3] == ["di", "fronte", "a"] or tokens[:2] == ["davanti", "a"]:
+        start = 3 if tokens[0] == "di" else 2
+        return np_end(tokens, start, morph, flex) == len(tokens)
+    if tokens[:4] in (["al", "di", "là", "di"], ["al", "di", "la", "di"]):
+        return np_end(tokens, 4, morph, flex) == len(tokens)
+    first = tokens[0]
+    if first in _CLAUSE:
+        return _clause(tokens[1:], morph, flex)
+    if first in _AFTER:
+        rest = tokens[1:]
+        if rest[:1] == ["che"]:
+            return _clause(rest[1:], morph, flex)
+        if rest[:1] == ["di"]:
+            return _infinitive_end(rest, 1, morph, flex) == len(rest)
+        return np_end(rest, 0, morph, flex) == len(rest) or _clause(rest, morph, flex)
+    if first in _PREP_OPEN or first in _FUSED:
+        if len(tokens) > 1 and _has(tokens[1], morph, "VERB", "VerbForm=Inf"):
+            return _infinitive_end(tokens, 1, morph, flex) == len(tokens)
+        return np_end(tokens, 1, morph, flex) == len(tokens)
+    return False
+
+
+def _clause(tokens, morph, flex) -> bool:
+    if not tokens:
+        return False
+    end = np_end(tokens, 0, morph, flex)
+    start = end if end is not None and end < len(tokens) and _finite(tokens[end], morph) else 0
+    if start >= len(tokens) or not _finite(tokens[start], morph):
+        return False
+    return _tail(tokens, start + 1, morph, flex)
+
+
+def _tail(tokens, index, morph, flex) -> bool:
+    while index < len(tokens):
+        nxt = _consume(tokens, index, morph, flex)
+        if nxt is None or nxt <= index:
+            return False
+        index = nxt
+    return True
+
+
+def closed_predication(tokens, morph, flex=None, articulated: bool = False) -> bool:
+    """Un predicato articolato: verbo, eventuali clitici, poi solo gruppi chiusi."""
+    from studio.services.oracle_porte_verify import _flex
+    flex = _flex if flex is None else flex
+    index = 0
+    while index < len(tokens) and tokens[index] in _SKIP:
+        index += 1
+    while index < len(tokens) and tokens[index] in _CLITIC:
+        index += 1
+    if index >= len(tokens) or not _finite(tokens[index], morph):
+        return False
+    lemma = _lemma(tokens[index], morph)
+    index += 1
+    if lemma in _MODAL or lemma in _AUX:
+        if index >= len(tokens) or not _has(tokens[index], morph, "VERB", "VerbForm=Inf"):
+            return False
+        index += 1
+    if articulated and index >= len(tokens):
+        return False
+    return _tail(tokens, index, morph, flex)

@@ -1,0 +1,604 @@
+{
+  "probes": [
+    {
+      "door": "H",
+      "kind": "positivo",
+      "formal": "FORMAL_PASS",
+      "semantic": "SEMANTIC_TYPED_PASS",
+      "sense": "ponderare_scelta",
+      "reasons": [],
+      "typed": true,
+      "semantic_reason": "",
+      "unknown": []
+    },
+    {
+      "door": "H",
+      "kind": "circostanza_tronca",
+      "formal": "FORMAL_FAIL",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "sense": "",
+      "reasons": [
+        "circostanza"
+      ],
+      "typed": false,
+      "semantic_reason": "HEAD_UNTYPED",
+      "unknown": []
+    },
+    {
+      "door": "H",
+      "kind": "modo_valenza",
+      "formal": "FORMAL_FAIL",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "sense": "",
+      "reasons": [
+        "imperativo"
+      ],
+      "typed": false,
+      "semantic_reason": "HEAD_UNTYPED",
+      "unknown": []
+    },
+    {
+      "door": "H",
+      "kind": "complemento",
+      "formal": "FORMAL_FAIL",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "sense": "",
+      "reasons": [
+        "reggenza"
+      ],
+      "typed": false,
+      "semantic_reason": "HEAD_UNTYPED",
+      "unknown": []
+    },
+    {
+      "door": "J",
+      "kind": "positivo",
+      "formal": "FORMAL_PASS",
+      "semantic": "SEMANTIC_TYPED_PASS",
+      "sense": "notare_presente",
+      "reasons": [],
+      "typed": true,
+      "semantic_reason": "",
+      "unknown": []
+    },
+    {
+      "door": "J",
+      "kind": "accordo",
+      "formal": "FORMAL_FAIL",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "sense": "",
+      "reasons": [
+        "accordo"
+      ],
+      "typed": false,
+      "semantic_reason": "HEAD_UNTYPED",
+      "unknown": []
+    },
+    {
+      "door": "J",
+      "kind": "argomento",
+      "formal": "FORMAL_PASS",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "sense": "",
+      "reasons": [],
+      "typed": false,
+      "semantic_reason": "HEAD_UNTYPED",
+      "unknown": []
+    },
+    {
+      "door": "J",
+      "kind": "circostanza_tronca",
+      "formal": "FORMAL_FAIL",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "sense": "",
+      "reasons": [
+        "circostanza"
+      ],
+      "typed": false,
+      "semantic_reason": "HEAD_UNTYPED",
+      "unknown": []
+    },
+    {
+      "door": "J",
+      "kind": "complemento",
+      "formal": "FORMAL_PASS",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "sense": "",
+      "reasons": [],
+      "typed": false,
+      "semantic_reason": "HEAD_UNTYPED",
+      "unknown": []
+    },
+    {
+      "door": "K",
+      "kind": "positivo",
+      "formal": "FORMAL_PASS",
+      "semantic": "SEMANTIC_TYPED_PASS",
+      "sense": "dare_forma_idea",
+      "reasons": [],
+      "typed": true,
+      "semantic_reason": "",
+      "unknown": []
+    },
+    {
+      "door": "K",
+      "kind": "accordo",
+      "formal": "FORMAL_FAIL",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "sense": "",
+      "reasons": [
+        "accordo"
+      ],
+      "typed": false,
+      "semantic_reason": "HEAD_UNTYPED",
+      "unknown": []
+    },
+    {
+      "door": "K",
+      "kind": "complemento",
+      "formal": "FORMAL_FAIL",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "sense": "",
+      "reasons": [
+        "reggenza"
+      ],
+      "typed": false,
+      "semantic_reason": "HEAD_UNTYPED",
+      "unknown": []
+    },
+    {
+      "door": "K",
+      "kind": "stessa_testa",
+      "formal": "FORMAL_PASS",
+      "semantic": "SEMANTIC_FAIL",
+      "sense": "",
+      "reasons": [],
+      "typed": false,
+      "semantic_reason": "FRAME_MISMATCH",
+      "unknown": []
+    },
+    {
+      "door": "K",
+      "kind": "stimolo_non_creativo",
+      "formal": "FORMAL_PASS",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "sense": "",
+      "reasons": [],
+      "typed": false,
+      "semantic_reason": "HEAD_UNTYPED",
+      "unknown": []
+    },
+    {
+      "door": "L",
+      "kind": "positivo",
+      "formal": "FORMAL_PASS",
+      "semantic": "SEMANTIC_TYPED_PASS",
+      "sense": "mutare_nel_tempo",
+      "reasons": [],
+      "typed": true,
+      "semantic_reason": "",
+      "unknown": []
+    },
+    {
+      "door": "L",
+      "kind": "accordo",
+      "formal": "FORMAL_FAIL",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "sense": "",
+      "reasons": [
+        "accordo"
+      ],
+      "typed": false,
+      "semantic_reason": "HEAD_UNTYPED",
+      "unknown": []
+    },
+    {
+      "door": "L",
+      "kind": "stato_non_affettivo",
+      "formal": "FORMAL_PASS",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "sense": "",
+      "reasons": [],
+      "typed": false,
+      "semantic_reason": "HEAD_UNTYPED",
+      "unknown": []
+    },
+    {
+      "door": "L",
+      "kind": "predicato_materiale",
+      "formal": "FORMAL_PASS",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "sense": "",
+      "reasons": [],
+      "typed": false,
+      "semantic_reason": "HEAD_UNTYPED",
+      "unknown": []
+    },
+    {
+      "door": "M",
+      "kind": "positivo",
+      "formal": "FORMAL_PASS",
+      "semantic": "SEMANTIC_FAIL",
+      "sense": "",
+      "reasons": [],
+      "typed": false,
+      "semantic_reason": "FRAME_MISMATCH",
+      "unknown": []
+    },
+    {
+      "door": "M",
+      "kind": "polarita",
+      "formal": "FORMAL_FAIL",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "sense": "",
+      "reasons": [
+        "negazione"
+      ],
+      "typed": false,
+      "semantic_reason": "HEAD_UNTYPED",
+      "unknown": []
+    },
+    {
+      "door": "M",
+      "kind": "accordo",
+      "formal": "FORMAL_FAIL",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "sense": "",
+      "reasons": [
+        "accordo"
+      ],
+      "typed": false,
+      "semantic_reason": "HEAD_UNTYPED",
+      "unknown": []
+    },
+    {
+      "door": "M",
+      "kind": "complemento",
+      "formal": "FORMAL_PASS",
+      "semantic": "SEMANTIC_FAIL",
+      "sense": "",
+      "reasons": [],
+      "typed": false,
+      "semantic_reason": "FRAME_MISMATCH",
+      "unknown": []
+    },
+    {
+      "door": "N",
+      "kind": "positivo",
+      "formal": "FORMAL_PASS",
+      "semantic": "SEMANTIC_TYPED_PASS",
+      "sense": "costo_possibile",
+      "reasons": [],
+      "typed": true,
+      "semantic_reason": "",
+      "unknown": []
+    },
+    {
+      "door": "N",
+      "kind": "circostanza_tronca",
+      "formal": "FORMAL_FAIL",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "sense": "",
+      "reasons": [
+        "circostanza"
+      ],
+      "typed": false,
+      "semantic_reason": "HEAD_UNTYPED",
+      "unknown": []
+    },
+    {
+      "door": "N",
+      "kind": "accordo",
+      "formal": "FORMAL_FAIL",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "sense": "",
+      "reasons": [
+        "accordo"
+      ],
+      "typed": false,
+      "semantic_reason": "HEAD_UNTYPED",
+      "unknown": []
+    },
+    {
+      "door": "N",
+      "kind": "non_pertinente",
+      "formal": "FORMAL_PASS",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "sense": "",
+      "reasons": [],
+      "typed": false,
+      "semantic_reason": "HEAD_UNTYPED",
+      "unknown": []
+    },
+    {
+      "door": "P",
+      "kind": "positivo",
+      "formal": "FORMAL_PASS",
+      "semantic": "SEMANTIC_TYPED_PASS",
+      "sense": "custodire_confini",
+      "reasons": [],
+      "typed": true,
+      "semantic_reason": "",
+      "unknown": []
+    },
+    {
+      "door": "P",
+      "kind": "circostanza_tronca",
+      "formal": "FORMAL_FAIL",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "sense": "",
+      "reasons": [
+        "circostanza"
+      ],
+      "typed": false,
+      "semantic_reason": "HEAD_UNTYPED",
+      "unknown": []
+    },
+    {
+      "door": "P",
+      "kind": "complemento",
+      "formal": "FORMAL_FAIL",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "sense": "",
+      "reasons": [
+        "reggenza"
+      ],
+      "typed": false,
+      "semantic_reason": "HEAD_UNTYPED",
+      "unknown": []
+    },
+    {
+      "door": "P",
+      "kind": "accordo",
+      "formal": "FORMAL_FAIL",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "sense": "",
+      "reasons": [
+        "imperativo"
+      ],
+      "typed": false,
+      "semantic_reason": "HEAD_UNTYPED",
+      "unknown": []
+    },
+    {
+      "door": "P",
+      "kind": "limite_editoriale",
+      "formal": "FORMAL_UNKNOWN",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "sense": "",
+      "reasons": [],
+      "typed": false,
+      "semantic_reason": "HEAD_UNTYPED",
+      "unknown": [
+        "scheda_o_reggenza"
+      ]
+    },
+    {
+      "door": "Q",
+      "kind": "positivo",
+      "formal": "FORMAL_PASS",
+      "semantic": "SEMANTIC_TYPED_PASS",
+      "sense": "ritrovare_ascolto",
+      "reasons": [],
+      "typed": true,
+      "semantic_reason": "",
+      "unknown": []
+    },
+    {
+      "door": "Q",
+      "kind": "accordo",
+      "formal": "FORMAL_FAIL",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "sense": "",
+      "reasons": [
+        "accordo"
+      ],
+      "typed": false,
+      "semantic_reason": "FRAME_MISSING",
+      "unknown": []
+    },
+    {
+      "door": "Q",
+      "kind": "interfaccia",
+      "formal": "FORMAL_FAIL",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "sense": "",
+      "reasons": [
+        "predicato"
+      ],
+      "typed": false,
+      "semantic_reason": "FRAME_MISSING",
+      "unknown": []
+    },
+    {
+      "door": "Q",
+      "kind": "complemento",
+      "formal": "FORMAL_PASS",
+      "semantic": "SEMANTIC_FAIL",
+      "sense": "",
+      "reasons": [],
+      "typed": false,
+      "semantic_reason": "FRAME_MISMATCH",
+      "unknown": []
+    },
+    {
+      "door": "Q",
+      "kind": "argomento",
+      "formal": "FORMAL_PASS",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "sense": "",
+      "reasons": [],
+      "typed": false,
+      "semantic_reason": "FRAME_MISSING",
+      "unknown": []
+    },
+    {
+      "door": "Q",
+      "kind": "reggenza",
+      "formal": "FORMAL_FAIL",
+      "semantic": "SEMANTIC_UNKNOWN",
+      "sense": "",
+      "reasons": [
+        "predicato"
+      ],
+      "typed": false,
+      "semantic_reason": "FRAME_MISSING",
+      "unknown": []
+    }
+  ],
+  "hostile_typed": true,
+  "hostile_sense": "favorire_legame",
+  "bank_proof": [
+    {
+      "door": "H",
+      "first": "ponderare_scelta",
+      "last": "ponderare_scelta",
+      "center_words": 1.0,
+      "sizes": [
+        32,
+        3,
+        29
+      ]
+    },
+    {
+      "door": "J",
+      "first": "notare_presente",
+      "last": "notare_presente",
+      "center_words": 4.08,
+      "sizes": [
+        33,
+        37,
+        21
+      ]
+    },
+    {
+      "door": "K",
+      "first": "dare_forma_idea",
+      "last": "dare_forma_idea",
+      "center_words": 1.67,
+      "sizes": [
+        37,
+        3,
+        27
+      ]
+    },
+    {
+      "door": "L",
+      "first": "mutare_nel_tempo",
+      "last": "mutare_nel_tempo",
+      "center_words": 4.18,
+      "sizes": [
+        29,
+        33,
+        20
+      ]
+    },
+    {
+      "door": "M",
+      "first": "oltre_il_giudizio",
+      "last": "oltre_il_giudizio",
+      "center_words": 2.0,
+      "sizes": [
+        30,
+        3,
+        21
+      ]
+    },
+    {
+      "door": "N",
+      "first": "costo_possibile",
+      "last": "costo_possibile",
+      "center_words": 3.77,
+      "sizes": [
+        21,
+        26,
+        26
+      ]
+    },
+    {
+      "door": "P",
+      "first": "custodire_confini",
+      "last": "custodire_confini",
+      "center_words": 1.0,
+      "sizes": [
+        23,
+        3,
+        19
+      ]
+    },
+    {
+      "door": "Q",
+      "first": "ritrovare_ascolto",
+      "last": "ritrovare_ascolto",
+      "center_words": 2.0,
+      "sizes": [
+        26,
+        3,
+        24
+      ]
+    }
+  ],
+  "center_mean_words": 2.46,
+  "paths": 81703,
+  "advice_paths": 5095,
+  "fragment_in_corpus_full": [],
+  "fragment_in_corpus_parts_new": [
+    "dopo un cambiamento importante",
+    "esamina",
+    "il bisogno di conferme",
+    "il bisogno di riposo",
+    "il canto di un uccello",
+    "il piacere della scoperta",
+    "il rispetto per una scelta altrui",
+    "il senso di appartenenza",
+    "l'attesa di un cambiamento",
+    "la cura di una pianta",
+    "la fiducia in una scelta",
+    "la libertà di cambiare idea",
+    "la nostalgia di casa",
+    "la paura del futuro",
+    "la possibilità di chiedere aiuto",
+    "la storia di una persona",
+    "le alternative disponibili",
+    "le aspettative reciproche",
+    "le informazioni mancanti",
+    "le priorità del momento",
+    "non definisce",
+    "non esaurisce",
+    "non riassume",
+    "può generare",
+    "può ispirare",
+    "quando ti senti sotto pressione",
+    "salvaguarda",
+    "suggerisce",
+    "tutela",
+    "un giudizio frettoloso",
+    "un impegno a lungo termine",
+    "un nuovo inizio",
+    "un paesaggio sconosciuto",
+    "un progetto condiviso",
+    "un rifiuto ricevuto",
+    "un'etichetta sociale",
+    "una contraddizione apparente",
+    "una crepa nel muro",
+    "una foglia caduta",
+    "una pietra levigata",
+    "una preferenza personale",
+    "una reazione impulsiva",
+    "una sconfitta pubblica",
+    "una svolta professionale",
+    "valuta",
+    "verifica"
+  ],
+  "fragment_in_corpus_parts_old": 93,
+  "sentence_in_corpus_full": 0,
+  "removed_ids": [
+    "P012R-H-O019",
+    "P012R-L-V007",
+    "P012R-N-S013",
+    "P012R-P-O002",
+    "P012R-P-O019",
+    "P012R-Q-S017",
+    "P012R-Q-S009"
+  ]
+}

@@ -1,0 +1,742 @@
+{
+  "holes": [
+    {
+      "door": "H",
+      "id": "P012R-H-C001",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "H",
+      "id": "P012R-H-C012",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "H",
+      "id": "P012R-H-C015",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "H",
+      "id": "P012R-H-C019",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "H",
+      "id": "P012R-H-C028",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "H",
+      "id": "P012R-H-C033",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "H",
+      "id": "P012R-H-C037",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "H",
+      "id": "P012R-H-C039",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "J",
+      "id": "P012R-J-C005",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "J",
+      "id": "P012R-J-C012",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "J",
+      "id": "P012R-J-C014",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "J",
+      "id": "P012R-J-C015",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "J",
+      "id": "P012R-J-C023",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "J",
+      "id": "P012R-J-C031",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "J",
+      "id": "P012R-J-C033",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "J",
+      "id": "P012R-J-S006",
+      "role": "subject",
+      "cause": "preflight"
+    },
+    {
+      "door": "J",
+      "id": "P012R-J-S015",
+      "role": "subject",
+      "cause": "preflight"
+    },
+    {
+      "door": "J",
+      "id": "P012R-J-S037",
+      "role": "subject",
+      "cause": "preflight"
+    },
+    {
+      "door": "J",
+      "id": "P012R-J-V003",
+      "role": "predicate",
+      "cause": "preflight"
+    },
+    {
+      "door": "J",
+      "id": "P012R-J-V017",
+      "role": "predicate",
+      "cause": "preflight"
+    },
+    {
+      "door": "J",
+      "id": "P012R-J-V023",
+      "role": "predicate",
+      "cause": "preflight"
+    },
+    {
+      "door": "K",
+      "id": "P012R-K-S023",
+      "role": "subject",
+      "cause": "preflight"
+    },
+    {
+      "door": "K",
+      "id": "P012R-K-S026",
+      "role": "subject",
+      "cause": "preflight"
+    },
+    {
+      "door": "K",
+      "id": "P012R-K-S038",
+      "role": "subject",
+      "cause": "preflight"
+    },
+    {
+      "door": "K",
+      "id": "P012R-K-O014",
+      "role": "object",
+      "cause": "preflight"
+    },
+    {
+      "door": "K",
+      "id": "P012R-K-O016",
+      "role": "object",
+      "cause": "preflight"
+    },
+    {
+      "door": "K",
+      "id": "P012R-K-O030",
+      "role": "object",
+      "cause": "preflight"
+    },
+    {
+      "door": "L",
+      "id": "P012R-L-C001",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "L",
+      "id": "P012R-L-C008",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "L",
+      "id": "P012R-L-C018",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "L",
+      "id": "P012R-L-C022",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "L",
+      "id": "P012R-L-C024",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "L",
+      "id": "P012R-L-C028",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "L",
+      "id": "P012R-L-C032",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "L",
+      "id": "P012R-L-S030",
+      "role": "subject",
+      "cause": "preflight"
+    },
+    {
+      "door": "L",
+      "id": "P012R-L-V001",
+      "role": "predicate",
+      "cause": "preflight"
+    },
+    {
+      "door": "L",
+      "id": "P012R-L-V011",
+      "role": "predicate",
+      "cause": "preflight"
+    },
+    {
+      "door": "L",
+      "id": "P012R-L-V013",
+      "role": "predicate",
+      "cause": "preflight"
+    },
+    {
+      "door": "L",
+      "id": "P012R-L-V014",
+      "role": "predicate",
+      "cause": "preflight"
+    },
+    {
+      "door": "L",
+      "id": "P012R-L-V015",
+      "role": "predicate",
+      "cause": "preflight"
+    },
+    {
+      "door": "M",
+      "id": "P012R-M-S004",
+      "role": "subject",
+      "cause": "preflight"
+    },
+    {
+      "door": "M",
+      "id": "P012R-M-S010",
+      "role": "subject",
+      "cause": "preflight"
+    },
+    {
+      "door": "M",
+      "id": "P012R-M-S018",
+      "role": "subject",
+      "cause": "preflight"
+    },
+    {
+      "door": "M",
+      "id": "P012R-M-S025",
+      "role": "subject",
+      "cause": "preflight"
+    },
+    {
+      "door": "M",
+      "id": "P012R-M-O004",
+      "role": "object",
+      "cause": "preflight"
+    },
+    {
+      "door": "M",
+      "id": "P012R-M-O007",
+      "role": "object",
+      "cause": "preflight"
+    },
+    {
+      "door": "M",
+      "id": "P012R-M-O008",
+      "role": "object",
+      "cause": "preflight"
+    },
+    {
+      "door": "M",
+      "id": "P012R-M-O017",
+      "role": "object",
+      "cause": "preflight"
+    },
+    {
+      "door": "M",
+      "id": "P012R-M-O020",
+      "role": "object",
+      "cause": "preflight"
+    },
+    {
+      "door": "M",
+      "id": "P012R-M-O021",
+      "role": "object",
+      "cause": "preflight"
+    },
+    {
+      "door": "M",
+      "id": "P012R-M-O027",
+      "role": "object",
+      "cause": "preflight"
+    },
+    {
+      "door": "N",
+      "id": "P012R-N-C001",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "N",
+      "id": "P012R-N-C004",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "N",
+      "id": "P012R-N-C005",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "N",
+      "id": "P012R-N-C008",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "N",
+      "id": "P012R-N-C009",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "N",
+      "id": "P012R-N-C010",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "N",
+      "id": "P012R-N-C013",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "N",
+      "id": "P012R-N-C014",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "N",
+      "id": "P012R-N-C028",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "N",
+      "id": "P012R-N-S007",
+      "role": "subject",
+      "cause": "preflight"
+    },
+    {
+      "door": "N",
+      "id": "P012R-N-S023",
+      "role": "subject",
+      "cause": "preflight"
+    },
+    {
+      "door": "N",
+      "id": "P012R-N-V005",
+      "role": "predicate",
+      "cause": "preflight"
+    },
+    {
+      "door": "N",
+      "id": "P012R-N-V018",
+      "role": "predicate",
+      "cause": "preflight"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-C002",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-C005",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-C009",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-C012",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-C015",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-C018",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-C023",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-C024",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-C027",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-C028",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-C029",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-C035",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-C036",
+      "role": "circumstance",
+      "cause": "preflight"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-O008",
+      "role": "object",
+      "cause": "preflight"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-O009",
+      "role": "object",
+      "cause": "preflight"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-O022",
+      "role": "object",
+      "cause": "preflight"
+    },
+    {
+      "door": "Q",
+      "id": "P012R-Q-S002",
+      "role": "subject",
+      "cause": "preflight"
+    },
+    {
+      "door": "Q",
+      "id": "P012R-Q-S003",
+      "role": "subject",
+      "cause": "preflight"
+    },
+    {
+      "door": "Q",
+      "id": "P012R-Q-S013",
+      "role": "subject",
+      "cause": "preflight"
+    },
+    {
+      "door": "Q",
+      "id": "P012R-Q-S021",
+      "role": "subject",
+      "cause": "preflight"
+    },
+    {
+      "door": "H",
+      "id": "P012R-H-O019",
+      "role": "object",
+      "cause": "rettangolo"
+    },
+    {
+      "door": "L",
+      "id": "P012R-L-V007",
+      "role": "predicate",
+      "cause": "rettangolo"
+    },
+    {
+      "door": "N",
+      "id": "P012R-N-S013",
+      "role": "subject",
+      "cause": "rettangolo"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-O002",
+      "role": "object",
+      "cause": "rettangolo"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-O019",
+      "role": "object",
+      "cause": "rettangolo"
+    },
+    {
+      "door": "Q",
+      "id": "P012R-Q-S017",
+      "role": "subject",
+      "cause": "rettangolo"
+    },
+    {
+      "door": "Q",
+      "id": "P012R-Q-S009",
+      "role": "subject",
+      "cause": "rettangolo"
+    }
+  ],
+  "doors": [
+    {
+      "door": "H",
+      "status": "RECTANGLE_PARTIAL",
+      "ok": 2784,
+      "total": 2784,
+      "sizes": [
+        32,
+        3,
+        29
+      ],
+      "removed": [
+        "P012R-H-O019"
+      ],
+      "bad": []
+    },
+    {
+      "door": "J",
+      "status": "FULL_BANKS",
+      "ok": 25641,
+      "total": 25641,
+      "sizes": [
+        33,
+        37,
+        21
+      ],
+      "removed": [],
+      "bad": []
+    },
+    {
+      "door": "K",
+      "status": "FULL_BANKS",
+      "ok": 2997,
+      "total": 2997,
+      "sizes": [
+        37,
+        3,
+        27
+      ],
+      "removed": [],
+      "bad": []
+    },
+    {
+      "door": "L",
+      "status": "RECTANGLE_PARTIAL",
+      "ok": 19140,
+      "total": 19140,
+      "sizes": [
+        29,
+        33,
+        20
+      ],
+      "removed": [
+        "P012R-L-V007"
+      ],
+      "bad": []
+    },
+    {
+      "door": "M",
+      "status": "FULL_BANKS",
+      "ok": 1890,
+      "total": 1890,
+      "sizes": [
+        30,
+        3,
+        21
+      ],
+      "removed": [],
+      "bad": []
+    },
+    {
+      "door": "N",
+      "status": "RECTANGLE_PARTIAL",
+      "ok": 14196,
+      "total": 14196,
+      "sizes": [
+        21,
+        26,
+        26
+      ],
+      "removed": [
+        "P012R-N-S013"
+      ],
+      "bad": []
+    },
+    {
+      "door": "P",
+      "status": "RECTANGLE_PARTIAL",
+      "ok": 1311,
+      "total": 1311,
+      "sizes": [
+        23,
+        3,
+        19
+      ],
+      "removed": [
+        "P012R-P-O002",
+        "P012R-P-O019"
+      ],
+      "bad": []
+    },
+    {
+      "door": "Q",
+      "status": "RECTANGLE_PARTIAL",
+      "ok": 1872,
+      "total": 1872,
+      "sizes": [
+        26,
+        3,
+        24
+      ],
+      "removed": [
+        "P012R-Q-S017",
+        "P012R-Q-S009"
+      ],
+      "bad": []
+    }
+  ],
+  "domanda": {
+    "densita_misurata": {
+      "parole": 3082,
+      "per_pagina": 42.81,
+      "obiettivo": 300,
+      "colonna_centrale_media_parole": 2.46,
+      "nota": "La colonna di mezzo resta di due o tre parole. Allungare quella colonna con un gruppo vero, non con sinonimi. Non unire strutture che reggono in modo diverso."
+    },
+    "pezzi_fuori_dal_rettangolo": [
+      {
+        "id": "P012R-H-O019",
+        "role": "object",
+        "cause": "relativa non chiusa",
+        "atteso": "oggetto nominale chiuso, testa vincolo"
+      },
+      {
+        "id": "P012R-L-V007",
+        "role": "predicate",
+        "cause": "predicazione non chiusa",
+        "atteso": "predicazione di mutamento, non di richiesta"
+      },
+      {
+        "id": "P012R-N-S013",
+        "role": "subject",
+        "cause": "coincide con il senso dei ricordi",
+        "atteso": "soggetto di costo, testa diversa da scelta se il verbo e' gia' dei ricordi"
+      },
+      {
+        "id": "P012R-P-O002",
+        "role": "object",
+        "cause": "relativa con ti",
+        "atteso": "oggetto chiuso senza clitico sciolto"
+      },
+      {
+        "id": "P012R-P-O019",
+        "role": "object",
+        "cause": "relativa con ti",
+        "atteso": "oggetto chiuso senza clitico sciolto"
+      },
+      {
+        "id": "P012R-Q-S009",
+        "role": "subject",
+        "cause": "soggetto non chiuso nel cubo",
+        "atteso": "soggetto nominale chiuso"
+      },
+      {
+        "id": "P012R-Q-S017",
+        "role": "subject",
+        "cause": "soggetto non chiuso nel cubo",
+        "atteso": "soggetto nominale chiuso"
+      }
+    ],
+    "buchi_di_grammatica": [
+      "coordinazione con e dentro la predicazione",
+      "relativa libera, per esempio a chi corre",
+      "subordinate prima che e senza che",
+      "fuori dalla come nesso unico"
+    ],
+    "limiti_non_approvati": [
+      "Una risposta ostile continua a passare: non e' un'approvazione e non va chiusa con una lista di aggettivi.",
+      "Il diritto di umiliare gli altri non e' tipato, ma il giudice si ferma su una forma sconosciuta: non ha dimostrato il cambio di senso."
+    ],
+    "prossime_nove_situazioni": [
+      "Un dialogo che fa cambiare idea, con la colonna centrale lunga.",
+      "Un luogo che tiene un ricordo, diverso dalla porta dei ricordi gia' stampata.",
+      "Il ritmo di un lavoro fatto con le mani, colonna centrale lunga.",
+      "Una promessa nel tempo, diversa dal mutare degli stati d'animo.",
+      "Il corpo stanco e il riposo, diversa dall'etichetta sulla persona.",
+      "Il denaro che basta o non basta, diversa dal costo di una scelta.",
+      "Una lettera non spedita.",
+      "Il tempo atmosferico che sposta un piano.",
+      "Un mestiere imparato con le mani, diverso dall'imparare da un evento."
+    ]
+  }
+}

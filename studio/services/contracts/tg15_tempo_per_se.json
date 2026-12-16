@@ -1,0 +1,99 @@
+{
+  "contracts": [
+    {
+      "id": "tempo_per_se",
+      "family": "infinito",
+      "structure": "NP_V_A_INF",
+      "provenance": "misura TG-SCALE-15-R2, non approvazione",
+      "senses": [
+        {
+          "id": "ritrovare_ascolto",
+          "predicate": [
+            "aiutare",
+            "incoraggiare",
+            "invitare"
+          ],
+          "subject": [
+            "abitudine",
+            "attesa",
+            "cammino",
+            "colazione",
+            "conversazione",
+            "cura",
+            "esercizio",
+            "gesto",
+            "giornata",
+            "incontro",
+            "intervallo",
+            "lavoro",
+            "lettura",
+            "momento",
+            "musica",
+            "notte",
+            "ora",
+            "passeggiata",
+            "pausa",
+            "pomeriggio",
+            "respiro",
+            "rituale",
+            "scelta",
+            "scrittura",
+            "sera",
+            "silenzio",
+            "soggiorno",
+            "viaggio"
+          ],
+          "object": [
+            "accettare",
+            "accogliere",
+            "ascoltare",
+            "coltivare",
+            "comprendere",
+            "distinguere",
+            "lasciare",
+            "notare",
+            "rallentare",
+            "recuperare",
+            "riconoscere",
+            "riconsiderare",
+            "ricordare",
+            "ricostruire",
+            "ridurre",
+            "rileggere",
+            "riordinare",
+            "rispettare",
+            "ritrovare",
+            "scegliere",
+            "scoprire",
+            "valutare"
+          ],
+          "complement": [
+            "bisogno",
+            "calma",
+            "cosa",
+            "desiderio",
+            "emozione",
+            "equilibrio",
+            "giornata",
+            "gusto",
+            "idea",
+            "impegno",
+            "necessità",
+            "paura",
+            "pazienza",
+            "pensiero",
+            "preferenza",
+            "priorità",
+            "ritmo",
+            "routine",
+            "rumore",
+            "segnale",
+            "spazio",
+            "stanchezza",
+            "tensione"
+          ]
+        }
+      ]
+    }
+  ]
+}

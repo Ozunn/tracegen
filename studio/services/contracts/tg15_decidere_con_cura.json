@@ -1,0 +1,52 @@
+{
+  "contracts": [
+    {
+      "id": "decidere_con_cura",
+      "family": "consiglio",
+      "structure": "D",
+      "provenance": "misura TG-SCALE-15-R2, non approvazione",
+      "senses": [
+        {
+          "id": "ponderare_scelta",
+          "predicate": [
+            "esaminare",
+            "valutare",
+            "verificare"
+          ],
+          "object": [
+            "alternativa",
+            "aspettativa",
+            "beneficio",
+            "bisogno",
+            "condizione",
+            "conflitto",
+            "conseguenza",
+            "costo",
+            "criterio",
+            "difficoltà",
+            "fatto",
+            "impegno",
+            "incertezza",
+            "informazione",
+            "limite",
+            "mezzo",
+            "motivo",
+            "obbligo",
+            "opinione",
+            "possibilità",
+            "priorità",
+            "proposta",
+            "ragione",
+            "requisito",
+            "responsabilità",
+            "rischio",
+            "risorsa",
+            "scadenza",
+            "sostegno",
+            "vincolo"
+          ]
+        }
+      ]
+    }
+  ]
+}

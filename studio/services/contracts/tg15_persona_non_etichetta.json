@@ -1,0 +1,75 @@
+{
+  "contracts": [
+    {
+      "id": "persona_non_etichetta",
+      "family": "negazione",
+      "structure": "P",
+      "provenance": "misura TG-SCALE-15-R2, non approvazione",
+      "senses": [
+        {
+          "id": "oltre_il_giudizio",
+          "predicate": [
+            "definire",
+            "esaurire",
+            "riassumere"
+          ],
+          "subject": [
+            "accusa",
+            "apparenza",
+            "assenza",
+            "classifica",
+            "commento",
+            "comportamento",
+            "confronto",
+            "esame",
+            "etichetta",
+            "giudizio",
+            "impressione",
+            "insuccesso",
+            "misura",
+            "momento",
+            "notizia",
+            "numero",
+            "opinione",
+            "pagella",
+            "racconto",
+            "reazione",
+            "recensione",
+            "rifiuto",
+            "risposta",
+            "risultato",
+            "ritardo",
+            "sconfitta",
+            "silenzio",
+            "stereotipo",
+            "valutazione",
+            "voto"
+          ],
+          "object": [
+            "aspirazione",
+            "capacità",
+            "complessità",
+            "coraggio",
+            "desiderio",
+            "fatica",
+            "fragilità",
+            "generosità",
+            "immaginazione",
+            "insieme",
+            "intelligenza",
+            "libertà",
+            "maturazione",
+            "mistero",
+            "orizzonte",
+            "patrimonio",
+            "profondità",
+            "ricchezza",
+            "storia",
+            "valore",
+            "varietà"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -29,6 +29,18 @@ Non greenfield: ricollegare setaccio, schede LMP, cascata, Qualità su Tracegen 
 SHA256 `A05CBDDE0CE1ADA40FD5E26B3E065B5AAC394EC2343529BCD4A0530565FF81AB`  
 Storico. Il pacchetto ufficiale corrente è quello del 16/12/2026, sotto.
 
+## 17/12/2026 — TG-SCALE-15-R2 / otto situazioni, anteprima parziale
+Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. D04 non è aperto. Nessun LOCK e nessuna promozione a CURRENT.
+Il lotto 012-R2 è archiviato e non è stato riscritto. Il contratto ufficiale diventa `tg-scale-15-1`. I sensi nuovi stanno in file separati, uno per porta stampata. Le porte A–G restano 11872 combinazioni tipate su 11872. Nessuna di quelle frasi ha cambiato senso.
+Sono entrate otto porte: H consiglio sulle decisioni, J attenzione alle cose vicine, K immaginazione, L ciò che cambia col tempo, M una persona non è un'etichetta, N il peso di una scelta, P i confini personali, Q il tempo restituito a sé. J, K e M usano tutti i pezzi che chiudevano. H, L, N, P e Q sono rettangoli: sette pezzi incompatibili sono rimasti fuori e il resto è tipato per intero. In tutto 81703 combinazioni. Non sono 81703 frasi stampate.
+Anteprima: 15 porte, 3082 parole, 42,81 per pagina di testo, media forme 26,89, mediana 6, minimo 0, massimo 100, 747 frammenti. Ammesse 0. Nove porte restano vuote. La colonna centrale delle porte nuove ha in media 2,46 parole: non dimostra le 300 parole a pagina. Il consiglio è 5095 combinazioni su 81703, cioè il 6,24 per cento.
+«Una risposta ostile» passa ancora. Non è un'approvazione. Una predicazione fatta dal solo verbo, senza complemento, non entra nel senso nuovo. Una circostanza tronca non entra. Nessun pensiero intero dei 6100 è stato ricopiato. Quarantasei pezzi delle porte nuove ripetono un frammento già presente nella raccolta storica: non sono frasi intere copiate.
+Vivo invariato. Il PDF di SCALE-14 resta sul disco.
+PDF: `Esperimenti/tg_scale_15/job/Oracolo_TG_SCALE_15.pdf`
+SHA256: `69d1f688ba365e8027864705535abea6c567babdeba357d477a9a74d64a94aec`
+ZIP: `Must review/MustReview_TG_SCALE_15_R2_20261217_003526.zip`
+SHA256 ZIP: `f4c13c98a58c3c272ee53256636d6f9ca304b470c7afa24e9b07d1aa39d3f0cd`
+
 ## 16/12/2026 — TG-SCALE-14 / la porta dei legami entra
 Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. D04 non è aperto. Nessun LOCK e nessuna promozione a CURRENT.
 Il contratto diventa `tg-scale-14-1`. I contratti precedenti restano. È stata cambiata una sola chiusura del lotto 011: «una maggiore empatia.» diventa «una maggiore sensibilità.». «Sensibilità» era già nel dizionario, come nome femminile. «Empatia» non c'è ancora e non è stata aggiunta.

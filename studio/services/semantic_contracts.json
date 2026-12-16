@@ -1,6 +1,6 @@
 {
-  "version": "tg-scale-14-1",
-  "note": "La settima porta misura un legame possibile. I quattro verbi non sono quattro idee. Il senso non certifica il valore letterario.",
+  "version": "tg-scale-15-1",
+  "note": "Porte nuove solo se il rettangolo misurato e' pieno. Il senso non certifica il valore letterario.",
   "contracts": [
     {
       "id": "innaffiare_giardino",

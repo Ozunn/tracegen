@@ -1,0 +1,43 @@
+{
+  "contracts": [
+    {
+      "id": "confini_personali",
+      "family": "consiglio",
+      "structure": "D",
+      "provenance": "misura TG-SCALE-15-R2, non approvazione",
+      "senses": [
+        {
+          "id": "custodire_confini",
+          "predicate": [
+            "difendere",
+            "salvaguardare",
+            "tutelare"
+          ],
+          "object": [
+            "accordo",
+            "bisogno",
+            "dignità",
+            "diritto",
+            "esigenza",
+            "impegno",
+            "indipendenza",
+            "libertà",
+            "limite",
+            "opinione",
+            "possibilità",
+            "quiete",
+            "relazione",
+            "riservatezza",
+            "ritmo",
+            "salute",
+            "silenzio",
+            "spazio",
+            "tempo",
+            "tranquillità",
+            "volontà"
+          ]
+        }
+      ]
+    }
+  ]
+}

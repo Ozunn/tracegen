@@ -1,0 +1,202 @@
+{
+  "schema": "tracegen_tg_scale_15_report_v1",
+  "status": "PARTIAL",
+  "published": true,
+  "baseline_typed": 11872,
+  "shifted": 0,
+  "doors": [
+    {
+      "door": "H",
+      "status": "RECTANGLE_PARTIAL",
+      "ok": 2784,
+      "total": 2784,
+      "sizes": [
+        32,
+        3,
+        29
+      ],
+      "removed": [
+        "P012R-H-O019"
+      ],
+      "bad": []
+    },
+    {
+      "door": "J",
+      "status": "FULL_BANKS",
+      "ok": 25641,
+      "total": 25641,
+      "sizes": [
+        33,
+        37,
+        21
+      ],
+      "removed": [],
+      "bad": []
+    },
+    {
+      "door": "K",
+      "status": "FULL_BANKS",
+      "ok": 2997,
+      "total": 2997,
+      "sizes": [
+        37,
+        3,
+        27
+      ],
+      "removed": [],
+      "bad": []
+    },
+    {
+      "door": "L",
+      "status": "RECTANGLE_PARTIAL",
+      "ok": 19140,
+      "total": 19140,
+      "sizes": [
+        29,
+        33,
+        20
+      ],
+      "removed": [
+        "P012R-L-V007"
+      ],
+      "bad": []
+    },
+    {
+      "door": "M",
+      "status": "FULL_BANKS",
+      "ok": 1890,
+      "total": 1890,
+      "sizes": [
+        30,
+        3,
+        21
+      ],
+      "removed": [],
+      "bad": []
+    },
+    {
+      "door": "N",
+      "status": "RECTANGLE_PARTIAL",
+      "ok": 14196,
+      "total": 14196,
+      "sizes": [
+        21,
+        26,
+        26
+      ],
+      "removed": [
+        "P012R-N-S013"
+      ],
+      "bad": []
+    },
+    {
+      "door": "P",
+      "status": "RECTANGLE_PARTIAL",
+      "ok": 1311,
+      "total": 1311,
+      "sizes": [
+        23,
+        3,
+        19
+      ],
+      "removed": [
+        "P012R-P-O002",
+        "P012R-P-O019"
+      ],
+      "bad": []
+    },
+    {
+      "door": "Q",
+      "status": "RECTANGLE_PARTIAL",
+      "ok": 1872,
+      "total": 1872,
+      "sizes": [
+        26,
+        3,
+        24
+      ],
+      "removed": [
+        "P012R-Q-S017",
+        "P012R-Q-S009"
+      ],
+      "bad": []
+    }
+  ],
+  "published_doors": [
+    "H",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "P",
+    "Q"
+  ],
+  "request_n": 91,
+  "witnesses_missed": [],
+  "admitted": 0,
+  "live_unchanged": true,
+  "previous_pdf_unchanged": true,
+  "pdf_sha256": "69d1f688ba365e8027864705535abea6c567babdeba357d477a9a74d64a94aec",
+  "counts": {
+    "text_pages": 72,
+    "forms_min": 0,
+    "forms_mean": 26.89,
+    "forms_median": 6.0,
+    "forms_max": 100,
+    "forms_global_over_pages": 15.24,
+    "words_per_position": [
+      1391,
+      501,
+      1190
+    ],
+    "fragments_per_position": [
+      320,
+      152,
+      275
+    ],
+    "distinct_fragments": 747,
+    "words_printed": 3082,
+    "words_content": 1932,
+    "words_function": 1150,
+    "words_per_text_page": 42.81,
+    "distinct_forms": 1097,
+    "forms_per_text_page": 26.89,
+    "duplicate_fragments": [],
+    "near_duplicates": [
+      [
+        "Nel corso di una lenta trasformazione,",
+        "Nel corso di una trasformazione,"
+      ]
+    ],
+    "service_pages_excluded": 28
+  },
+  "words_per_door": {
+    "A": 112,
+    "B": 32,
+    "C": 27,
+    "D": 21,
+    "E": 154,
+    "F": 166,
+    "G": 180,
+    "H": 282,
+    "J": 433,
+    "K": 239,
+    "L": 395,
+    "M": 198,
+    "N": 366,
+    "P": 249,
+    "Q": 215,
+    "R": 0,
+    "S": 0,
+    "T": 0,
+    "U": 0,
+    "V": 0,
+    "W": 0,
+    "X": 0,
+    "Y": 0,
+    "Z": 0
+  },
+  "seconds": 265.3,
+  "ram_peak_mb": 75.1
+}

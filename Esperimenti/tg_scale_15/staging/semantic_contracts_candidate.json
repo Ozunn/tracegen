@@ -1,0 +1,939 @@
+{
+  "version": "tg-scale-15-candidate",
+  "note": "Porte nuove solo se il rettangolo misurato e' pieno. Il senso non certifica il valore letterario.",
+  "contracts": [
+    {
+      "id": "innaffiare_giardino",
+      "family": "nominale",
+      "structure": "N",
+      "provenance": "microdominio originale, spostato dal codice al contratto",
+      "senses": [
+        {
+          "id": "innaffiare_pianta",
+          "subject": [
+            "giardiniere"
+          ],
+          "predicate": [
+            "innaffiare"
+          ],
+          "object": [
+            "pianta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accogliere_mente",
+      "family": "nominale",
+      "structure": "N",
+      "provenance": "contratto originale: la mente accoglie una domanda, non una misura",
+      "senses": [
+        {
+          "id": "accogliere_persona",
+          "subject": [
+            "dubbio",
+            "mente"
+          ],
+          "predicate": [
+            "accogliere"
+          ],
+          "object": [
+            "ospite"
+          ],
+          "forbid_object": [
+            "domanda",
+            "idea",
+            "chilometro"
+          ]
+        },
+        {
+          "id": "accogliere_domanda",
+          "subject": [
+            "dubbio",
+            "mente"
+          ],
+          "predicate": [
+            "accogliere"
+          ],
+          "object": [
+            "domanda",
+            "idea"
+          ],
+          "forbid_object": [
+            "chilometro",
+            "ospite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "custodire_traccia",
+      "family": "nominale",
+      "structure": "N",
+      "provenance": "classe portatore di traccia. Racchiudere contiene in se, richiamare ha un oggetto diretto, rivelare rende manifesto: vicini a custodire, evocare e restituire. La stessa testa nei due posti e' un giro a vuoto.",
+      "senses": [
+        {
+          "id": "custodire_ricordo",
+          "subject": [
+            "memoria",
+            "ricordo",
+            "silenzio",
+            "voce",
+            "lettera",
+            "fotografia",
+            "traccia",
+            "immagine",
+            "profumo",
+            "canzone",
+            "oggetto",
+            "volto",
+            "casa",
+            "gesto",
+            "diario",
+            "ritratto",
+            "biglietto"
+          ],
+          "predicate": [
+            "custodire",
+            "conservare",
+            "trattenere",
+            "restituire",
+            "risvegliare",
+            "evocare",
+            "riportare",
+            "racchiudere",
+            "richiamare",
+            "rivelare"
+          ],
+          "object": [
+            "ricordo",
+            "traccia",
+            "voce",
+            "nome",
+            "istante",
+            "scena",
+            "silenzio",
+            "domanda",
+            "immagine"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "circostanza_rievocazione",
+      "family": "circostanza",
+      "structure": "T",
+      "provenance": "contratto originale: una circostanza fa riaffiorare un soggetto singolare",
+      "senses": [
+        {
+          "id": "rievocare",
+          "subject": [
+            "ricordo",
+            "traccia",
+            "scena",
+            "immagine",
+            "voce",
+            "particolare",
+            "fotografia",
+            "domanda",
+            "scelta"
+          ],
+          "predicate": [
+            "sorprendere",
+            "riemergere",
+            "acquistare",
+            "rivelare",
+            "riportare",
+            "apparire",
+            "cambiare"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "consiglio_imperativo",
+      "family": "consiglio",
+      "structure": "D",
+      "provenance": "contratto originale: un consiglio imperativo riguarda distanza, tempo o domanda",
+      "senses": [
+        {
+          "id": "rispettare_distanza",
+          "predicate": [
+            "ascoltare",
+            "rispettare",
+            "proteggere",
+            "custodire",
+            "chiedere",
+            "considerare"
+          ],
+          "object": [
+            "domanda",
+            "silenzio",
+            "distanza",
+            "spazio",
+            "tempo",
+            "bisogno",
+            "ragione",
+            "richiesta",
+            "libertà"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "infinito_riconoscere",
+      "family": "infinito",
+      "structure": "NP_V_A_INF",
+      "provenance": "struttura all'infinito prevista, non dichiarata valida prima della prova",
+      "senses": [
+        {
+          "id": "invitare_a_riconoscere",
+          "subject": [
+            "dialogo",
+            "curiosità",
+            "dubbio",
+            "domanda",
+            "disponibilità",
+            "libertà",
+            "lavoro"
+          ],
+          "predicate": [
+            "aiutare",
+            "invitare",
+            "spingere",
+            "incoraggiare",
+            "abituare",
+            "contribuire",
+            "indurre"
+          ],
+          "object": [
+            "riconoscere",
+            "considerare",
+            "ascoltare",
+            "rivedere",
+            "distinguere",
+            "comprendere"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esperienza_apprendimento",
+      "family": "infinito",
+      "structure": "NP_V_A_INF",
+      "provenance": "Proposta: una circostanza vissuta puo offrire un apprendimento. Il modale e possibilita, non un beneficio certo. La testa del complemento e un oggetto di revisione, non un oggetto qualunque.",
+      "senses": [
+        {
+          "id": "apprendere_dall_esperienza",
+          "subject": [
+            "difficoltà",
+            "errore",
+            "sconfitta",
+            "rifiuto",
+            "rinuncia",
+            "delusione",
+            "ostacolo",
+            "perdita",
+            "promessa",
+            "decisione",
+            "ritardo",
+            "discussione",
+            "fatica",
+            "progetto",
+            "responsabilità",
+            "cambiamento",
+            "viaggio",
+            "prova",
+            "impegno",
+            "critica"
+          ],
+          "predicate": [
+            "insegnare",
+            "aiutare",
+            "invitare",
+            "spingere",
+            "costringere",
+            "indurre",
+            "preparare",
+            "stimolare"
+          ],
+          "object": [
+            "riconoscere",
+            "rivedere",
+            "distinguere",
+            "accettare",
+            "valutare",
+            "cercare",
+            "chiedere",
+            "ridimensionare",
+            "tollerare",
+            "rispettare",
+            "ascoltare",
+            "rinunciare",
+            "affrontare",
+            "misurare",
+            "ricostruire",
+            "difendere",
+            "comprendere",
+            "ammettere",
+            "separare",
+            "osservare"
+          ],
+          "complement": [
+            "limite",
+            "priorità",
+            "desiderio",
+            "margine",
+            "costo",
+            "strada",
+            "aiuto",
+            "peso",
+            "incertezza",
+            "ritmo",
+            "punto",
+            "certezza",
+            "responsabilità",
+            "forza",
+            "fiducia",
+            "tempo",
+            "paura",
+            "fragilità",
+            "colpa",
+            "conseguenza",
+            "debolezza",
+            "convinzione"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "relazione_cooperazione",
+      "family": "nominale",
+      "structure": "N",
+      "provenance": "proposta: un comportamento rispettoso puo' sostenere un legame",
+      "senses": [
+        {
+          "id": "favorire_legame",
+          "form": "np_semplice",
+          "subject": [
+            "saluto",
+            "risposta",
+            "ascolto",
+            "spiegazione",
+            "scusa",
+            "chiarimento",
+            "domanda",
+            "invito",
+            "promessa",
+            "critica",
+            "disaccordo",
+            "rispetto",
+            "silenzio",
+            "ringraziamento",
+            "aiuto",
+            "confidenza",
+            "accordo",
+            "richiesta",
+            "pausa",
+            "parola",
+            "visita",
+            "offerta",
+            "concessione",
+            "condivisione",
+            "testimonianza",
+            "riconoscimento",
+            "correzione",
+            "scelta",
+            "disponibilità",
+            "mediazione"
+          ],
+          "predicate": [
+            "favorire",
+            "rafforzare",
+            "sostenere",
+            "promuovere"
+          ],
+          "object": [
+            "fiducia",
+            "dialogo",
+            "comprensione",
+            "collaborazione",
+            "solidarietà",
+            "serenità",
+            "convivenza",
+            "coesione",
+            "intesa",
+            "partecipazione",
+            "lealtà",
+            "trasparenza",
+            "pazienza",
+            "libertà",
+            "responsabilità",
+            "amicizia",
+            "vicinanza",
+            "stima",
+            "reciprocità",
+            "equilibrio",
+            "apertura",
+            "sicurezza",
+            "clima",
+            "tolleranza",
+            "sensibilità",
+            "attenzione",
+            "inclusione",
+            "riconciliazione",
+            "autonomia",
+            "continuità"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "decidere_con_cura",
+      "family": "consiglio",
+      "structure": "D",
+      "provenance": "misura TG-SCALE-15-R2, non approvazione",
+      "senses": [
+        {
+          "id": "ponderare_scelta",
+          "predicate": [
+            "esaminare",
+            "valutare",
+            "verificare"
+          ],
+          "object": [
+            "alternativa",
+            "aspettativa",
+            "beneficio",
+            "bisogno",
+            "condizione",
+            "conflitto",
+            "conseguenza",
+            "costo",
+            "criterio",
+            "difficoltà",
+            "fatto",
+            "impegno",
+            "incertezza",
+            "informazione",
+            "limite",
+            "mezzo",
+            "motivo",
+            "obbligo",
+            "opinione",
+            "possibilità",
+            "priorità",
+            "proposta",
+            "ragione",
+            "requisito",
+            "responsabilità",
+            "rischio",
+            "risorsa",
+            "scadenza",
+            "sostegno",
+            "vincolo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "attenzione_quotidiana",
+      "family": "circostanza",
+      "structure": "T",
+      "provenance": "misura TG-SCALE-15-R2, non approvazione",
+      "senses": [
+        {
+          "id": "notare_presente",
+          "predicate": [
+            "acquistare",
+            "aprire",
+            "assumere",
+            "attirare",
+            "conservare",
+            "diventare",
+            "interrompere",
+            "invitare",
+            "meritare",
+            "mutare",
+            "offrire",
+            "passare",
+            "restituire",
+            "ricordare",
+            "risvegliare",
+            "rivelare",
+            "servire",
+            "sfuggire",
+            "sorprendere",
+            "suggerire",
+            "trattenere"
+          ],
+          "subject": [
+            "brezza",
+            "buccia",
+            "canto",
+            "colore",
+            "contorno",
+            "crepa",
+            "filo",
+            "fiore",
+            "foglia",
+            "forma",
+            "fruscio",
+            "goccia",
+            "impronta",
+            "macchia",
+            "movimento",
+            "odore",
+            "ombra",
+            "onda",
+            "pietra",
+            "piuma",
+            "profilo",
+            "raggio",
+            "ragnatela",
+            "ramo",
+            "riflesso",
+            "ritmo",
+            "rumore",
+            "sagoma",
+            "sasso",
+            "scintilla",
+            "scricchiolio",
+            "seme",
+            "suono",
+            "trama",
+            "vapore",
+            "venatura"
+          ],
+          "form": "predicazione"
+        }
+      ]
+    },
+    {
+      "id": "immaginazione_creativa",
+      "family": "nominale",
+      "structure": "N",
+      "provenance": "misura TG-SCALE-15-R2, non approvazione",
+      "senses": [
+        {
+          "id": "dare_forma_idea",
+          "predicate": [
+            "generare",
+            "ispirare",
+            "suggerire"
+          ],
+          "subject": [
+            "abbozzo",
+            "appunto",
+            "avanzo",
+            "bozza",
+            "carattere",
+            "colore",
+            "contraddizione",
+            "contrasto",
+            "dettaglio",
+            "disegno",
+            "domanda",
+            "errore",
+            "esperimento",
+            "formula",
+            "frammento",
+            "frase",
+            "intuizione",
+            "linea",
+            "macchia",
+            "materiale",
+            "melodia",
+            "motivo",
+            "oggetto",
+            "ombra",
+            "paesaggio",
+            "parola",
+            "pezzo",
+            "racconto",
+            "ricamo",
+            "riflesso",
+            "ritaglio",
+            "ritmo",
+            "sagoma",
+            "schizzo",
+            "segno",
+            "sogno",
+            "suono"
+          ],
+          "object": [
+            "combinazione",
+            "composizione",
+            "esperienza",
+            "idea",
+            "indagine",
+            "interpretazione",
+            "lettura",
+            "linguaggio",
+            "metodo",
+            "progetto",
+            "proposta",
+            "prospettiva",
+            "rappresentazione",
+            "ricerca",
+            "riflessione",
+            "rilettura",
+            "scelta",
+            "scena",
+            "scoperta",
+            "sequenza",
+            "soluzione",
+            "sperimentazione",
+            "storia",
+            "struttura",
+            "trasformazione",
+            "variazione",
+            "versione"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tempo_trasformazione",
+      "family": "circostanza",
+      "structure": "T",
+      "provenance": "misura TG-SCALE-15-R2, non approvazione",
+      "senses": [
+        {
+          "id": "mutare_nel_tempo",
+          "predicate": [
+            "accompagnare",
+            "acquistare",
+            "assumere",
+            "condizionare",
+            "conservare",
+            "convivere",
+            "incidere",
+            "lasciare",
+            "mutare",
+            "obbedire",
+            "orientare",
+            "perdere",
+            "precedere",
+            "resistere",
+            "restare",
+            "richiedere",
+            "riemergere",
+            "ritardare",
+            "scomparire",
+            "sopravvivere",
+            "tornare"
+          ],
+          "subject": [
+            "affetto",
+            "ambizione",
+            "aspettativa",
+            "attesa",
+            "bisogno",
+            "convinzione",
+            "curiosità",
+            "desiderio",
+            "dolore",
+            "dubbio",
+            "entusiasmo",
+            "fiducia",
+            "imbarazzo",
+            "inquietudine",
+            "interesse",
+            "legame",
+            "nostalgia",
+            "orgoglio",
+            "paura",
+            "piacere",
+            "preferenza",
+            "preoccupazione",
+            "rimpianto",
+            "risentimento",
+            "rispetto",
+            "senso",
+            "sicurezza",
+            "speranza",
+            "tenerezza",
+            "vergogna",
+            "volontà"
+          ],
+          "form": "predicazione"
+        }
+      ]
+    },
+    {
+      "id": "persona_non_etichetta",
+      "family": "negazione",
+      "structure": "P",
+      "provenance": "misura TG-SCALE-15-R2, non approvazione",
+      "senses": [
+        {
+          "id": "oltre_il_giudizio",
+          "predicate": [
+            "definire",
+            "esaurire",
+            "riassumere"
+          ],
+          "subject": [
+            "accusa",
+            "apparenza",
+            "assenza",
+            "classifica",
+            "commento",
+            "comportamento",
+            "confronto",
+            "esame",
+            "etichetta",
+            "giudizio",
+            "impressione",
+            "insuccesso",
+            "misura",
+            "momento",
+            "notizia",
+            "numero",
+            "opinione",
+            "pagella",
+            "racconto",
+            "reazione",
+            "recensione",
+            "rifiuto",
+            "risposta",
+            "risultato",
+            "ritardo",
+            "sconfitta",
+            "silenzio",
+            "stereotipo",
+            "valutazione",
+            "voto"
+          ],
+          "object": [
+            "aspirazione",
+            "capacità",
+            "complessità",
+            "coraggio",
+            "desiderio",
+            "fatica",
+            "fragilità",
+            "generosità",
+            "immaginazione",
+            "insieme",
+            "intelligenza",
+            "libertà",
+            "maturazione",
+            "mistero",
+            "orizzonte",
+            "patrimonio",
+            "profondità",
+            "ricchezza",
+            "storia",
+            "valore",
+            "varietà"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scelta_responsabilita",
+      "family": "circostanza",
+      "structure": "T",
+      "provenance": "misura TG-SCALE-15-R2, non approvazione",
+      "senses": [
+        {
+          "id": "costo_possibile",
+          "predicate": [
+            "accrescere",
+            "comportare",
+            "condurre",
+            "costare",
+            "esigere",
+            "generare",
+            "implicare",
+            "imporre",
+            "incidere",
+            "incontrare",
+            "influenzare",
+            "lasciare",
+            "mettere",
+            "modificare",
+            "nascere",
+            "obbligare",
+            "portare",
+            "produrre",
+            "richiamare",
+            "richiedere",
+            "ridurre",
+            "riservare",
+            "rivelare",
+            "rompere",
+            "spostare",
+            "trasformare"
+          ],
+          "subject": [
+            "abbandono",
+            "accettazione",
+            "accordo",
+            "adozione",
+            "apertura",
+            "cambiamento",
+            "candidatura",
+            "conclusione",
+            "decisione",
+            "distacco",
+            "esperimento",
+            "formazione",
+            "impegno",
+            "impresa",
+            "iniziativa",
+            "inizio",
+            "investimento",
+            "partenza",
+            "passaggio",
+            "progetto",
+            "rifiuto",
+            "scelta",
+            "separazione",
+            "svolta",
+            "trasferimento",
+            "trasformazione",
+            "viaggio"
+          ],
+          "form": "predicazione"
+        }
+      ]
+    },
+    {
+      "id": "confini_personali",
+      "family": "consiglio",
+      "structure": "D",
+      "provenance": "misura TG-SCALE-15-R2, non approvazione",
+      "senses": [
+        {
+          "id": "custodire_confini",
+          "predicate": [
+            "difendere",
+            "salvaguardare",
+            "tutelare"
+          ],
+          "object": [
+            "accordo",
+            "bisogno",
+            "dignità",
+            "diritto",
+            "esigenza",
+            "impegno",
+            "indipendenza",
+            "libertà",
+            "limite",
+            "opinione",
+            "possibilità",
+            "quiete",
+            "relazione",
+            "riservatezza",
+            "ritmo",
+            "salute",
+            "silenzio",
+            "spazio",
+            "tempo",
+            "tranquillità",
+            "volontà"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tempo_per_se",
+      "family": "infinito",
+      "structure": "NP_V_A_INF",
+      "provenance": "misura TG-SCALE-15-R2, non approvazione",
+      "senses": [
+        {
+          "id": "ritrovare_ascolto",
+          "predicate": [
+            "aiutare",
+            "incoraggiare",
+            "invitare"
+          ],
+          "subject": [
+            "abitudine",
+            "attesa",
+            "cammino",
+            "colazione",
+            "conversazione",
+            "cura",
+            "esercizio",
+            "gesto",
+            "giornata",
+            "incontro",
+            "intervallo",
+            "lavoro",
+            "lettura",
+            "momento",
+            "musica",
+            "notte",
+            "ora",
+            "passeggiata",
+            "pausa",
+            "pomeriggio",
+            "respiro",
+            "rituale",
+            "scelta",
+            "scrittura",
+            "sera",
+            "silenzio",
+            "soggiorno",
+            "viaggio"
+          ],
+          "object": [
+            "accettare",
+            "accogliere",
+            "ascoltare",
+            "coltivare",
+            "comprendere",
+            "distinguere",
+            "lasciare",
+            "notare",
+            "rallentare",
+            "recuperare",
+            "riconoscere",
+            "riconsiderare",
+            "ricordare",
+            "ricostruire",
+            "ridurre",
+            "rileggere",
+            "riordinare",
+            "rispettare",
+            "ritrovare",
+            "scegliere",
+            "scoprire",
+            "valutare"
+          ],
+          "complement": [
+            "bisogno",
+            "calma",
+            "cosa",
+            "desiderio",
+            "emozione",
+            "equilibrio",
+            "giornata",
+            "gusto",
+            "idea",
+            "impegno",
+            "necessità",
+            "paura",
+            "pazienza",
+            "pensiero",
+            "preferenza",
+            "priorità",
+            "ritmo",
+            "routine",
+            "rumore",
+            "segnale",
+            "spazio",
+            "stanchezza",
+            "tensione"
+          ]
+        }
+      ]
+    }
+  ]
+}

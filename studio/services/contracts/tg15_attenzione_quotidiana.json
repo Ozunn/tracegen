@@ -1,0 +1,77 @@
+{
+  "contracts": [
+    {
+      "id": "attenzione_quotidiana",
+      "family": "circostanza",
+      "structure": "T",
+      "provenance": "misura TG-SCALE-15-R2, non approvazione",
+      "senses": [
+        {
+          "id": "notare_presente",
+          "predicate": [
+            "acquistare",
+            "aprire",
+            "assumere",
+            "attirare",
+            "conservare",
+            "diventare",
+            "interrompere",
+            "invitare",
+            "meritare",
+            "mutare",
+            "offrire",
+            "passare",
+            "restituire",
+            "ricordare",
+            "risvegliare",
+            "rivelare",
+            "servire",
+            "sfuggire",
+            "sorprendere",
+            "suggerire",
+            "trattenere"
+          ],
+          "subject": [
+            "brezza",
+            "buccia",
+            "canto",
+            "colore",
+            "contorno",
+            "crepa",
+            "filo",
+            "fiore",
+            "foglia",
+            "forma",
+            "fruscio",
+            "goccia",
+            "impronta",
+            "macchia",
+            "movimento",
+            "odore",
+            "ombra",
+            "onda",
+            "pietra",
+            "piuma",
+            "profilo",
+            "raggio",
+            "ragnatela",
+            "ramo",
+            "riflesso",
+            "ritmo",
+            "rumore",
+            "sagoma",
+            "sasso",
+            "scintilla",
+            "scricchiolio",
+            "seme",
+            "suono",
+            "trama",
+            "vapore",
+            "venatura"
+          ],
+          "form": "predicazione"
+        }
+      ]
+    }
+  ]
+}

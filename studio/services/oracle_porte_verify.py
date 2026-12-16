@@ -14,6 +14,7 @@ from typing import Any
 
 from studio.services import oracle_porte_tpas as Cards
 from studio.services.porte_argument_shape import elided
+from studio.services.porte_constituent import closed_circumstance
 from studio.services.porte_verb_reading import lexical_verb, subject_number
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -258,12 +259,12 @@ def judge(square: str, triangle: str, circle: str, structure: str) -> dict[str, 
     elif structure in ("T", "L"):
         verb = _verb(circle, "Fin")
         subject_n = _phrase_number(triangle)
-        if not str(square).rstrip().endswith(","):
+        if not str(square).rstrip().endswith(",") or not closed_circumstance(_tokens(square), _morph):
             reasons.append("circostanza")
     elif structure == "D":
         verb = _verb(triangle, "Imp")
         subject_n = ""
-        if not str(square).rstrip().endswith(","):
+        if not str(square).rstrip().endswith(",") or not closed_circumstance(_tokens(square), _morph):
             reasons.append("circostanza")
         if verb is None or verb["mood"] != "Imp":
             reasons.append("imperativo")

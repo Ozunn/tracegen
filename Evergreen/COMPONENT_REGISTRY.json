@@ -86,6 +86,19 @@
       ]
     },
     {
+      "id": "tg_scale_15",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-17",
+      "note": "Otto porte H J K L M N P Q. A-G restano 11872. Totale 81703. 15 porte, 3082 parole, 42,81 per pagina, media forme 26,89, 747 frammenti. Cinque rettangoli. PDF 69d1f688. Vivo invariato. No CURRENT.",
+      "paths": [
+        "studio/services/semantic_contracts.json",
+        "studio/services/contracts",
+        "studio/tests/test_tg_scale_15.py",
+        "Esperimenti/tg_scale_15/run_scale15.py",
+        "Esperimenti/tg_scale_15/job/snapshot.json"
+      ]
+    },
+    {
       "id": "tg_scale_14",
       "status": "TESTED_IN_DOMAIN",
       "date": "2026-12-16",

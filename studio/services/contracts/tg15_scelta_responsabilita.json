@@ -1,0 +1,73 @@
+{
+  "contracts": [
+    {
+      "id": "scelta_responsabilita",
+      "family": "circostanza",
+      "structure": "T",
+      "provenance": "misura TG-SCALE-15-R2, non approvazione",
+      "senses": [
+        {
+          "id": "costo_possibile",
+          "predicate": [
+            "accrescere",
+            "comportare",
+            "condurre",
+            "costare",
+            "esigere",
+            "generare",
+            "implicare",
+            "imporre",
+            "incidere",
+            "incontrare",
+            "influenzare",
+            "lasciare",
+            "mettere",
+            "modificare",
+            "nascere",
+            "obbligare",
+            "portare",
+            "produrre",
+            "richiamare",
+            "richiedere",
+            "ridurre",
+            "riservare",
+            "rivelare",
+            "rompere",
+            "spostare",
+            "trasformare"
+          ],
+          "subject": [
+            "abbandono",
+            "accettazione",
+            "accordo",
+            "adozione",
+            "apertura",
+            "cambiamento",
+            "candidatura",
+            "conclusione",
+            "decisione",
+            "distacco",
+            "esperimento",
+            "formazione",
+            "impegno",
+            "impresa",
+            "iniziativa",
+            "inizio",
+            "investimento",
+            "partenza",
+            "passaggio",
+            "progetto",
+            "rifiuto",
+            "scelta",
+            "separazione",
+            "svolta",
+            "trasferimento",
+            "trasformazione",
+            "viaggio"
+          ],
+          "form": "predicazione"
+        }
+      ]
+    }
+  ]
+}

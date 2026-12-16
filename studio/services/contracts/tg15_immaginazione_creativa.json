@@ -1,0 +1,88 @@
+{
+  "contracts": [
+    {
+      "id": "immaginazione_creativa",
+      "family": "nominale",
+      "structure": "N",
+      "provenance": "misura TG-SCALE-15-R2, non approvazione",
+      "senses": [
+        {
+          "id": "dare_forma_idea",
+          "predicate": [
+            "generare",
+            "ispirare",
+            "suggerire"
+          ],
+          "subject": [
+            "abbozzo",
+            "appunto",
+            "avanzo",
+            "bozza",
+            "carattere",
+            "colore",
+            "contraddizione",
+            "contrasto",
+            "dettaglio",
+            "disegno",
+            "domanda",
+            "errore",
+            "esperimento",
+            "formula",
+            "frammento",
+            "frase",
+            "intuizione",
+            "linea",
+            "macchia",
+            "materiale",
+            "melodia",
+            "motivo",
+            "oggetto",
+            "ombra",
+            "paesaggio",
+            "parola",
+            "pezzo",
+            "racconto",
+            "ricamo",
+            "riflesso",
+            "ritaglio",
+            "ritmo",
+            "sagoma",
+            "schizzo",
+            "segno",
+            "sogno",
+            "suono"
+          ],
+          "object": [
+            "combinazione",
+            "composizione",
+            "esperienza",
+            "idea",
+            "indagine",
+            "interpretazione",
+            "lettura",
+            "linguaggio",
+            "metodo",
+            "progetto",
+            "proposta",
+            "prospettiva",
+            "rappresentazione",
+            "ricerca",
+            "riflessione",
+            "rilettura",
+            "scelta",
+            "scena",
+            "scoperta",
+            "sequenza",
+            "soluzione",
+            "sperimentazione",
+            "storia",
+            "struttura",
+            "trasformazione",
+            "variazione",
+            "versione"
+          ]
+        }
+      ]
+    }
+  ]
+}

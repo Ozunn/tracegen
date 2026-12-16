@@ -1,9 +1,7 @@
 """Contratti semantici. Una combinazione e' tipata solo se un solo senso regge tutti i ruoli."""
 from __future__ import annotations
 
-import json
 from functools import lru_cache
-from pathlib import Path
 
 _OPENERS = {
     "quando", "prima", "dopo", "durante", "nel", "nello", "nella", "nei", "nelle",
@@ -25,8 +23,8 @@ def contract_source(path: str = "") -> str:
 
 @lru_cache(maxsize=4)
 def _load_contracts(path: str) -> dict:
-    target = Path(path) if path else Path(__file__).with_name("semantic_contracts.json")
-    return json.loads(target.read_text(encoding="utf-8"))
+    from studio.services.contract_files import read_contracts
+    return read_contracts(path)
 
 
 def load_contracts() -> dict:
@@ -80,15 +78,26 @@ def lexical_lemma(tokens, morph) -> str:
     return lemma
 
 
-def _verb_number(tokens, morph) -> str:
+def _preferred_finite(tokens, morph):
     svc = _services()
+    rank = {"Ind": 0, "Cnd": 1, "Sub": 2, "Imp": 3}
     for token in tokens:
         if not svc["finite"](token, morph):
             continue
-        for row in morph(token):
-            if row.get("upos") == "VERB" and "VerbForm=Fin" in (row.get("feats") or ""):
-                return {"Sing": "sg", "Plur": "pl"}.get(_feat(row.get("feats") or "", "Number"), "")
-    return ""
+        rows = [
+            row for row in morph(token)
+            if row.get("upos") == "VERB" and "VerbForm=Fin" in (row.get("feats") or "")
+        ]
+        if rows:
+            return min(rows, key=lambda row: rank.get(_feat(row.get("feats") or "", "Mood"), 4))
+    return None
+
+
+def _verb_number(tokens, morph) -> str:
+    row = _preferred_finite(tokens, morph)
+    if not row:
+        return ""
+    return {"Sing": "sg", "Plur": "pl"}.get(_feat(row.get("feats") or "", "Number"), "")
 
 
 def _head_number(tokens, morph) -> str:
@@ -121,14 +130,10 @@ def _numbers_agree(subject, predicate, morph) -> bool:
 
 
 def _verb_person(tokens, morph) -> str:
-    svc = _services()
-    for token in tokens:
-        if not svc["finite"](token, morph):
-            continue
-        for row in morph(token):
-            if row.get("upos") == "VERB" and "VerbForm=Fin" in (row.get("feats") or ""):
-                return _feat(row.get("feats") or "", "Person")
-    return ""
+    row = _preferred_finite(tokens, morph)
+    if not row:
+        return ""
+    return _feat(row.get("feats") or "", "Person")
 
 
 def _clashes(subject, predicate, morph) -> bool:
@@ -144,12 +149,8 @@ def _clashes(subject, predicate, morph) -> bool:
 
 
 def _circumstance(tokens, morph) -> bool:
-    svc = _services()
-    if not tokens:
-        return False
-    if tokens[0].casefold() in _OPENERS:
-        return True
-    return svc["has"](tokens[0], morph, "VERB", "VerbForm=Ger")
+    from studio.services.porte_constituent import closed_circumstance
+    return closed_circumstance(tokens, morph)
 
 
 def _listed(lemma: str, words) -> bool:
@@ -228,6 +229,10 @@ def apply_sense(structure: str, sense: dict, square: str, triangle: str, circle:
     tokens = svc["tokens"]
     morph = svc["morph"]
     flex = svc["flex"]
+    if structure == "P":
+        if "non" not in tokens(triangle):
+            return "MISS"
+        return apply_sense("N", sense, square, triangle, circle)
     if structure == "N":
         subject, predicate, obj = tokens(square), tokens(triangle), tokens(circle)
         if not _starts_nominal(subject) or not _starts_nominal(obj):
@@ -266,6 +271,9 @@ def apply_sense(structure: str, sense: dict, square: str, triangle: str, circle:
         if not _listed(head_lemma(subject, morph), sense.get("subject")):
             return "MISS"
         if not _verbal(tokens(circle), morph, sense.get("predicate")):
+            return "MISS"
+        from studio.services.porte_constituent import closed_predication
+        if sense.get("form") == "predicazione" and not closed_predication(tokens(circle), morph, articulated=True):
             return "MISS"
         return "MATCH" if _numbers_agree(subject, tokens(circle), morph) else "MISS"
     if structure == "D":

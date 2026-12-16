@@ -54,6 +54,8 @@ Misure TG-SCALE-13, 16/12/2026. La porta D stampata perde solo «i ricordi di un
 
 Misure TG-SCALE-14, 16/12/2026. Una sola chiusura sostituita: «empatia» diventa «sensibilità», già nel dizionario. Contratto `tg-scale-14-1`. Porte A–F invariate, 8272 su 8272. Porta G 3600 su 3600. Totale 11872 tipate. Anteprima: 7 porte, 705 parole, 9,79 per pagina, media forme 6,42, 218 frammenti, ammesse 0. Diciassette porte vuote. Consiglio 1000 su 11872, cioè 8,42 per cento. D04 non è aperto.
 
+Misure TG-SCALE-15-R2, 17/12/2026. Otto porte nuove misurate insieme. Contratto `tg-scale-15-1`. Porte A–G invariate, 11872 su 11872. Le otto entrano nell'anteprima: tre con tutte le tessere valide, cinque dopo aver tolto un pezzo incompatibile. Totale 81703 combinazioni tipate. Anteprima: 15 porte, 3082 parole, 42,81 per pagina, media forme 26,89, 747 frammenti, ammesse 0. Nove porte vuote. La colonna centrale resta di circa due parole e mezzo. Non è la densità di 300. D04 non è aperto.
+
 ### D04 — Allocazione globale e crescita reale [TODO]
 - [ ] Ottimizzare 24 porte, non campioni fissi; usare l'intero pool eleggibile, non soltanto l'ultimo pack.
 - [ ] Scelta congiunta di tagli, frammenti, porte; non scartare tutto un pensiero non protetto se un suo pezzo è già usato. Conservare T esattamente.

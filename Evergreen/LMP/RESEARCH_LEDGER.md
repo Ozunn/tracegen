@@ -1036,5 +1036,15 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Test: `studio/tests/test_tg_scale_14.py` insieme alle prove `test_tg_scale*.py`, 47 prove. Comando `Esperimenti/tg_scale_14/run_scale14.py`, 59 secondi, picco 99 MB. Stazione Libro fotografata.
 - Risultato: 3600 tipate su 3600. Le porte A–F restano 8272 su 8272. Totale 11872. Libro: 7 porte, 705 parole, 9,79 per pagina, media forme 6,42, 218 frammenti, ammesse 0. Non e' il libro.
 
+## 2026-12-17 — TG-SCALE-15-R2 / otto situazioni in un solo lotto
+
+- Problema: alzare la densita' senza perdere la varieta'. Otto porte insieme, non otto richieste da una parola.
+- Data: 2026-12-17
+- Fonti: Treccani, grammatica valenziale (https://www.treccani.it/magazine/atlante/lingua-italiana/scritto-e-parlato/valenziale.html) e la voce sugli argomenti (https://www.treccani.it/enciclopedia/argomenti_(Enciclopedia-dell%27Italiano)/). La BnF descrive il procedimento combinatorio di Queneau (https://nouveautes-editeurs.bnf.fr/accueil?id_declaration=10000001399669&titre_livre=Cent_%28mille_milliards_de%29_po%C3%A8mes). Nessun testo di terzi e' stato copiato nel lotto. Le fonti non certificano le combinazioni.
+- Decisione: una circostanza vale solo se il resto si chiude, non se la prima parola e' quella giusta. Una preposizione del dizionario conta come preposizione. Un participio puo' chiudere il nome. La struttura con la negazione riusa il nome-verbo-oggetto e richiede «non». Se un verbo ha insieme l'imperativo e l'indicativo, per l'accordo vale l'indicativo. Una predicazione del senso nuovo deve avere un complemento dopo il verbo. Il lemma di un infinito e' l'infinito, non un verbo finito. Un pezzo che non entra non si riscrive: si toglie dal rettangolo se il resto resta largo e tutto tipato. I sensi nuovi stanno in file separati. D04 non si apre.
+- Test: `studio/tests/test_tg_scale_15.py` insieme alle prove `test_tg_scale*.py`, 50 prove. Comando `Esperimenti/tg_scale_15/run_scale15.py`, 265 secondi, picco 75 MB. Le porte A–G restano 11872. Stazione Libro fotografata: fascia «Prova TG-SCALE-15-R2», copertina «CASELLARIO · 15 porte», bifoglio 1/50.
+- Risultato: otto porte nell'anteprima. J 25641, K 2997 e M 1890 con tutte le tessere valide. H 2784, L 19140, N 14196, P 1311 e Q 1872 dopo sette esclusioni. Totale 81703. Libro: 15 porte, 3082 parole, 42,81 per pagina, media forme 26,89, 747 frammenti, ammesse 0. Nessun pensiero intero dei 6100 e' stato ricopiato. La colonna centrale media 2,46 parole. Non e' il libro.
+
+
 
 
