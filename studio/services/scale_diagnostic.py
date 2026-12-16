@@ -12,7 +12,7 @@ from studio.services.oracle_24_render import GARAMOND, NOTO
 
 ROOT = Path(__file__).resolve().parents[2]
 JOB = ROOT / "Esperimenti" / "tg_scale_01"
-POINTER = JOB / "active_job.json"
+GENERAL = ROOT / "Esperimenti" / "active_diagnostic.json"
 RENDER = (
     ROOT / "Esperimenti" / "alias_b001_01" / "prova_positiva" / "replay" / "render_diagnostic.py"
 )
@@ -26,10 +26,17 @@ def _stored(value: str) -> Path:
     return ROOT / path
 
 
+def _pointer() -> Path:
+    if GENERAL.is_file():
+        return GENERAL
+    return JOB / "active_job.json"
+
+
 def has_active() -> bool:
-    if not POINTER.is_file():
+    path = _pointer()
+    if not path.is_file():
         return False
-    data = json.loads(POINTER.read_text(encoding="utf-8"))
+    data = json.loads(path.read_text(encoding="utf-8"))
     return _stored(str(data.get("pdf") or "")).is_file()
 
 
@@ -37,11 +44,15 @@ def _sha(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def render(folder: Path, families: list[dict[str, Any]], cover: str, gesture: str) -> dict[str, Any]:
+def render(
+    folder: Path, families: list[dict[str, Any]], cover: str, gesture: str,
+    pdf_name: str = "Oracolo_TG_SCALE_01_DIAGNOSTICO.pdf",
+    title: str = "L’Oracolo delle tracce — TG-SCALE-01 · DIAGNOSTICO",
+) -> dict[str, Any]:
     folder.mkdir(parents=True, exist_ok=True)
     families_path = folder / "families.json"
     families_path.write_text(json.dumps(families, ensure_ascii=False), encoding="utf-8")
-    out = folder / "Oracolo_TG_SCALE_01_DIAGNOSTICO.pdf"
+    out = folder / pdf_name
     cmd = [
         sys.executable, "-X", "utf8", str(RENDER),
         "--families", str(families_path),
@@ -49,7 +60,7 @@ def render(folder: Path, families: list[dict[str, Any]], cover: str, gesture: st
         "--garamond", str(GARAMOND),
         "--noto", str(NOTO),
         "--seed", "16012026",
-        "--title", "L’Oracolo delle tracce — TG-SCALE-01 · DIAGNOSTICO",
+        "--title", title,
         "--cover", cover,
         "--gesture", gesture,
     ]
@@ -79,22 +90,43 @@ def _sheets(pdf: Path, folder: Path) -> dict[str, Any]:
     return {"ok": True, "paths": paths, "sha256": digest}
 
 
-def publish(folder: Path, snapshot: dict[str, Any]) -> None:
-    pdf = folder / "Oracolo_TG_SCALE_01_DIAGNOSTICO.pdf"
-    POINTER.write_text(json.dumps({
+def publish(folder: Path, snapshot: dict[str, Any], pdf_name: str = "Oracolo_TG_SCALE_01_DIAGNOSTICO.pdf") -> None:
+    pdf = folder / pdf_name
+    payload = {
         "pdf": pdf.relative_to(ROOT).as_posix(),
         "snapshot": (folder / "snapshot.json").relative_to(ROOT).as_posix(),
         "folder": folder.relative_to(ROOT).as_posix(),
         "snapshot_id": snapshot["snapshot_id"],
-    }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    }
+    for key in ("rules_version", "input_sha256", "pdf_sha256"):
+        if snapshot.get(key):
+            payload[key] = snapshot[key]
+    target = GENERAL if snapshot.get("schema") == "tracegen_tg_scale_02_snapshot_v1" else JOB / "active_job.json"
+    target.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
 def active_payload() -> dict[str, Any] | None:
     if not has_active():
         return None
-    data = json.loads(POINTER.read_text(encoding="utf-8"))
+    data = json.loads(_pointer().read_text(encoding="utf-8"))
     pdf = _stored(str(data["pdf"]))
     folder = _stored(str(data["folder"]))
+    snapshot = {}
+    snapshot_path = _stored(str(data.get("snapshot") or ""))
+    if snapshot_path.is_file():
+        snapshot = json.loads(snapshot_path.read_text(encoding="utf-8"))
+    from studio.services.scale_job_check import check_link
+    verdict = check_link(snapshot, _sha(pdf), data)
+    if not verdict["ok"]:
+        return {
+            "ok": False,
+            "present": True,
+            "diagnostic": True,
+            "production_allowed": False,
+            "current": False,
+            "reason": verdict["reasons"][0],
+            "reasons": verdict["reasons"],
+        }
     sheets = _sheets(pdf, folder)
     if not sheets.get("ok"):
         return {**sheets, "diagnostic": True, "production_allowed": False, "current": False}
@@ -102,7 +134,7 @@ def active_payload() -> dict[str, Any] | None:
     return {
         "ok": True,
         "present": True,
-        "mode": "TG_SCALE_01_DIAGNOSTICO",
+        "mode": snapshot.get("mode") or "TG_SCALE_01_DIAGNOSTICO",
         "diagnostic": True,
         "approved": False,
         "certified": False,
@@ -110,8 +142,8 @@ def active_payload() -> dict[str, Any] | None:
         "touches_current": False,
         "production_allowed": False,
         "label": "PROVA_DIAGNOSTICA",
-        "footer": FOOTER,
-        "reason": FOOTER,
+        "footer": snapshot.get("footer") or FOOTER,
+        "reason": snapshot.get("footer") or FOOTER,
         "pages": pages,
         "pages_n": len(pages),
         "snapshot_id": data.get("snapshot_id"),

@@ -2,13 +2,10 @@
 from __future__ import annotations
 
 import itertools
-import re
 from typing import Any
 
 from studio.services.oracle_24_mixcheck import check_opened, pair_gap
 from studio.services.oracle_porte_verify import judge
-
-_WORD = re.compile(r"[0-9A-Za-zÀ-ÖØ-öø-ÿ']+")
 LETTERS = "ABCDEFGHJKLMNPQRSTUVWXYZ"
 
 
@@ -133,20 +130,10 @@ def sample_banks(thoughts: list[dict[str, Any]], width: int) -> list[list[str]] 
     return None
 
 
-def printed_counts(banks: list[list[str]]) -> dict[str, Any]:
-    fragments = [part for bank in banks for part in bank]
-    words = [token for part in fragments for token in _WORD.findall(part)]
-    distinct = {token.casefold() for token in words}
-    text_pages = 72
-    return {
-        "fragments_printed": len(fragments),
-        "words_printed": len(words),
-        "distinct_forms": len(distinct),
-        "text_pages": text_pages,
-        "words_per_text_page": round(len(words) / text_pages, 2),
-        "forms_per_text_page": round(len(distinct) / text_pages, 2),
-        "service_pages_excluded": 4 + 24,
-    }
+def printed_counts(banks: list) -> dict[str, Any]:
+    """Media delle forme dentro ogni pagina, poi sulle 72 pagine di testo."""
+    from studio.services.scale_measures import density
+    return density(banks)
 
 
 def empty_families() -> list[dict[str, Any]]:

@@ -13,6 +13,7 @@ from pathlib import Path
 from typing import Any
 
 from studio.services import oracle_porte_tpas as Cards
+from studio.services.porte_verb_reading import lexical_verb, subject_number
 
 ROOT = Path(__file__).resolve().parents[2]
 DB = ROOT / "Evergreen" / "LMP" / "acquired" / "lmp_sources.sqlite"
@@ -135,7 +136,7 @@ def _infinitive(text: str) -> bool:
     return False
 
 
-def _verb(text: str, mood: str) -> dict[str, str] | None:
+def _verb(text: str, mood: str, number_hint: str = "") -> dict[str, str] | None:
     for token in _tokens(text):
         if token in _SKIP:
             continue
@@ -157,6 +158,19 @@ def _verb(text: str, mood: str) -> dict[str, str] | None:
                 if _feat(row["feats"], "Mood") == "Ind" and _feat(row["feats"], "VerbForm") == "Fin"
             ]
         if readings:
+            if number_hint:
+                matched = [
+                    row for row in readings
+                    if {"Sing": "sg", "Plur": "pl"}.get(_feat(row["feats"], "Number"), "") == number_hint
+                ]
+                if matched:
+                    readings = matched
+            lemmas = {row["lemma"] for row in readings}
+            if len(lemmas) > 1:
+                return {
+                    "token": surface, "lemma": "", "number": "", "person": "",
+                    "mood": "", "form": "", "ambiguous": "1",
+                }
             row = readings[0]
             number = _feat(row["feats"], "Number")
             return {
@@ -232,8 +246,10 @@ def judge(square: str, triangle: str, circle: str, structure: str) -> dict[str, 
     cards = {"patterns": 0, "lemma": "", "morph": False}
     structure = str(structure or "")
     if structure in ("N", "P", "I"):
-        verb = _verb(triangle, "Fin")
-        subject_n = "sg" if _infinitive(square) else _phrase_number(square)
+        subject_n = subject_number(
+            square, _tokens, _morph, _feat, _phrase_number, _ART_SG, _ART_PL, _SKIP,
+        )
+        verb = lexical_verb(triangle, _verb(triangle, "Fin", subject_n), _tokens, _morph, _feat)
     elif structure in ("T", "L"):
         verb = _verb(circle, "Fin")
         subject_n = _phrase_number(triangle)
@@ -263,7 +279,10 @@ def judge(square: str, triangle: str, circle: str, structure: str) -> dict[str, 
         reasons.append("negazione")
     if _BREAK.search(square) or _BREAK.search(triangle) or _BREAK.search(circle):
         reasons.append("frase")
-    if verb is None and structure in ("N", "P", "I", "T", "L"):
+    if verb is not None and not verb.get("lemma"):
+        unknown.append("accezione")
+        verb = None
+    elif verb is None and structure in ("N", "P", "I", "T", "L"):
         if _imperative_only(triangle if structure in ("N", "P", "I") else circle):
             reasons.append("indicativo")
         else:
@@ -285,7 +304,7 @@ def judge(square: str, triangle: str, circle: str, structure: str) -> dict[str, 
             unknown.append("scheda_o_reggenza")
         elif not _tokens(complement) and governed["state"] != "PASS":
             reasons.append("incompleto" if governed["state"] == "CLAUSE" else "oggetto")
-        elif governed["state"] == "PREP":
+        elif governed["state"] in {"PREP", "FAIL"}:
             reasons.append("reggenza")
         elif governed["state"] == "CLAUSE":
             reasons.append("incompleto")
@@ -320,6 +339,7 @@ def judge(square: str, triangle: str, circle: str, structure: str) -> dict[str, 
         "lemma": cards["lemma"],
         "morph_used": cards["morph"],
         "printable": formal == "FORMAL_PASS" and semantic == "SEMANTIC_PASS" and editorial == ["EDITORIAL_CLEAR"],
+        "semantic_scope": "testa_del_complemento",
     }
 
 

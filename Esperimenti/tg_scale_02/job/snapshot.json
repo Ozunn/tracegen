@@ -1,0 +1,68 @@
+{
+  "schema": "tracegen_tg_scale_02_snapshot_v1",
+  "snapshot_id": "9dfe6a3c6f556054f1bcd81f2d46683f",
+  "mode": "TG_SCALE_02_DIAGNOSTICO",
+  "footer": "Prova diagnostica TG-SCALE-02, non versione ufficiale.",
+  "diagnostic": true,
+  "production_allowed": false,
+  "certified": false,
+  "current": false,
+  "author": "ASSENTE",
+  "gpt": "ASSENTE",
+  "admitted": 0,
+  "rules_version": "tg-scale-02-reggenza-articolata",
+  "input_sha256": "3fe1098830ae30cd21d907f567c298d62e544cc30a55691f9e30865fec72cc0b",
+  "pdf_sha256": "dbc4912e0db4b9e6b82b51d6edfb1c0f9c6243dca2b9912945fff45bb4b449f3",
+  "domains": [
+    {
+      "letter": "A",
+      "sizes": [
+        20,
+        20,
+        19
+      ]
+    },
+    {
+      "letter": "B",
+      "sizes": [
+        20,
+        20,
+        17
+      ]
+    },
+    {
+      "letter": "C",
+      "sizes": [
+        20,
+        20,
+        15
+      ]
+    },
+    {
+      "letter": "D",
+      "sizes": [
+        20,
+        20,
+        13
+      ]
+    },
+    {
+      "letter": "E",
+      "sizes": [
+        20,
+        20,
+        12
+      ]
+    },
+    {
+      "letter": "F",
+      "sizes": [
+        20,
+        14,
+        10
+      ]
+    }
+  ],
+  "formal_note": "Solo incroci verificati senza FAIL e senza UNKNOWN sono nel PDF.",
+  "manifest_pages": 96
+}

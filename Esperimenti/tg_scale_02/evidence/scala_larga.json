@@ -1,0 +1,6 @@
+{
+  "width_25": {"verified": true, "paths": 13750, "sizes": [25, 25, 22], "printed": false, "reason": "una sola porta da 25 stampa meno frammenti di sei porte da 20"},
+  "width_50": {"verified": true, "paths": 110000, "sizes": [50, 50, 44], "printed": false, "reason": "il prodotto e' verificato, ma la pagina del libro gia usata tiene circa 20 frammenti per ruolo; non e' stato ristretto il carattere per farceli stare"},
+  "optimum": false,
+  "admitted": 0
+}

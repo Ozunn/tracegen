@@ -1,0 +1,12 @@
+{
+  "schema": "tracegen_pack_contract_v1",
+  "request_id": "PACK_REQUEST_002",
+  "auto_approve": false,
+  "production_allowed": false,
+  "human_approved": false,
+  "need": "distinct finite verb centers",
+  "minimum_distinct_middles": 400,
+  "middle_shape": "one finite indicative verb, third person",
+  "contract_id": "NP_V_OBJ",
+  "not_requested": ["generic 1000 sentences", "artificial variants", "pre-marked admitted", "IMP_BEFORE_INF disguised as NP_V_OBJ"]
+}

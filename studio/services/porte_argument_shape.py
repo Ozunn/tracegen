@@ -1,26 +1,42 @@
-"""Conservative argument-shape recognition; no claim of full syntax/semantics."""
+"""Forma dell'argomento e reggenza. Non e' un'analisi completa della frase.
+
+La preposizione articolata si scompone solo per il confronto (dalla = da + la).
+Il testo stampato non cambia. Uno schema con piu' complementi obbligatori
+non si prova con un solo pezzo: resta non deciso, non diventa un rifiuto.
+"""
 from __future__ import annotations
 
 ARTICLES = {'il','lo','la','l','un','una','uno','i','gli','le','ogni'}
+_PREPS = {'a','da','di','in','con','su','per','tra','fra'}
+_FUSED = {
+    'dal': ('da', 'il'), 'dallo': ('da', 'lo'), 'dalla': ('da', 'la'), 'dall': ('da', 'l'),
+    'dai': ('da', 'i'), 'dagli': ('da', 'gli'), 'dalle': ('da', 'le'),
+    'del': ('di', 'il'), 'dello': ('di', 'lo'), 'della': ('di', 'la'), 'dell': ('di', 'l'),
+    'dei': ('di', 'i'), 'degli': ('di', 'gli'), 'delle': ('di', 'le'),
+    'al': ('a', 'il'), 'allo': ('a', 'lo'), 'alla': ('a', 'la'), 'all': ('a', 'l'),
+    'ai': ('a', 'i'), 'agli': ('a', 'gli'), 'alle': ('a', 'le'),
+    'nel': ('in', 'il'), 'nello': ('in', 'lo'), 'nella': ('in', 'la'), 'nell': ('in', 'l'),
+    'nei': ('in', 'i'), 'negli': ('in', 'gli'), 'nelle': ('in', 'le'),
+    'sul': ('su', 'il'), 'sullo': ('su', 'lo'), 'sulla': ('su', 'la'), 'sull': ('su', 'l'),
+    'sui': ('su', 'i'), 'sugli': ('su', 'gli'), 'sulle': ('su', 'le'),
+    'col': ('con', 'il'), 'coi': ('con', 'i'),
+}
 
 
 def shape(tokens, morph, flex):
     if not tokens:
         return 'EMPTY'
-    # Free relatives function as a nominal argument, not as a bare infinitive.
     if len(tokens) >= 3 and tuple(tokens[:2]) in {('ciò','che'),('quello','che'),('quella','che'),('quelli','che'),('quelle','che')}:
         return 'NP'
     if tokens[0] == 'che' and len(tokens) > 1:
         return 'CHE_CLAUSE'
     if tokens[0] in ARTICLES:
-        # Do not let an infinitive nested in a nominal complement change its type.
         if len(tokens) < 2:
             return 'UNKNOWN'
         for token in tokens[1:]:
             readings = morph(token)
             tags = {r.get('upos') for r in readings}
             if tags & {'NOUN','PROPN'} or any('NOUN' in r.get('pos','').upper() for r in flex(token)):
-                # Ambiguous finite verb/noun still needs contextual analysis.
                 if 'VERB' in tags:
                     return 'UNKNOWN'
                 return 'NP'
@@ -38,6 +54,21 @@ def shape(tokens, morph, flex):
     return 'UNKNOWN'
 
 
+def unwrap(tokens):
+    """Scompone la prima parola articolata. Non riscrive la frase."""
+    if tokens and tokens[0] in _FUSED:
+        prep, art = _FUSED[tokens[0]]
+        return [prep, art, *tokens[1:]]
+    return list(tokens)
+
+
+def _prep_of(tokens):
+    seen = unwrap(tokens)
+    if len(seen) > 1 and seen[0] in _PREPS:
+        return seen[0], seen[1:]
+    return '', list(tokens)
+
+
 def slot_fits(slot, tokens, morph, flex):
     kind = shape(tokens, morph, flex)
     typ = slot.get('slot')
@@ -46,29 +77,69 @@ def slot_fits(slot, tokens, morph, flex):
     if typ == 'clausals':
         return kind in {'INF_CLAUSE','CHE_CLAUSE'}
     if typ == 'prep_compl':
-        return len(tokens) > 1 and tokens[0] in set(slot.get('preps',[])) and shape(tokens[1:],morph,flex) not in {'EMPTY','UNKNOWN'}
-    # Predicative complements and multi-slot patterns need a parse, not a guess.
+        seen = unwrap(tokens)
+        return len(seen) > 1 and seen[0] in set(slot.get('preps', [])) and shape(seen[1:], morph, flex) not in {'EMPTY','UNKNOWN'}
+    return False
+
+
+def _contradicts(slot, tokens, morph, flex):
+    """Il pezzo e' incompatibile con questo schema, non soltanto sconosciuto."""
+    if slot_fits(slot, tokens, morph, flex):
+        return False
+    prep, rest = _prep_of(tokens)
+    observed = shape(rest if prep else tokens, morph, flex)
+    kind = slot.get('slot')
+    if kind == 'prep_compl':
+        allowed = set(slot.get('preps') or [])
+        if not tokens:
+            return True
+        if prep and prep not in allowed:
+            return True
+        if not prep and observed == 'NP':
+            return True
+        return False
+    if kind == 'object':
+        if prep:
+            return True
+        return observed in {'INF_CLAUSE', 'CHE_CLAUSE'}
+    if kind == 'clausals':
+        return observed == 'NP' or bool(prep)
     return False
 
 
 def government(card, tokens, surface, lemma, morph, flex, reflexive):
-    patterns = card.get('patterns',[])
-    result = {'state':'UNKNOWN','patterns':len(patterns),'types':[]}
+    patterns = card.get('patterns', [])
+    result = {'state': 'UNKNOWN', 'patterns': len(patterns), 'types': [], 'property': 'reggenza'}
     if not card.get('found'):
         return result
-    usable = [p for p in patterns if not reflexive(p.get('text',''),lemma) or surface.endswith('si')]
+    usable = [p for p in patterns if not reflexive(p.get('text', ''), lemma) or surface.endswith('si')]
+    if not usable:
+        return result
+    if not tokens and all(any(not s.get('optional') for s in p.get('slots', [])) for p in usable):
+        return {**result, 'state': 'NONE'}
+    checkable = 0
+    contradicted = 0
+    opaque = 0
     for pat in usable:
-        slots = pat.get('slots',[])
+        slots = pat.get('slots', [])
         required = [s for s in slots if not s.get('optional')]
         if len(required) > 1:
-            continue  # no one-complement proof of a multi-argument pattern
+            opaque += 1
+            continue
+        targets = required or [s for s in slots if s.get('slot') in {'object', 'prep_compl', 'clausals'}]
+        if not targets:
+            opaque += 1
+            continue
         if not tokens and not required:
-            return {**result,'state':'PASS'}
-        candidates = required or slots
-        for s in candidates:
-            if slot_fits(s,tokens,morph,flex):
-                return {**result,'state':'PASS','types':list(s.get('types',[]))}
-    if not tokens and usable and all(any(not s.get('optional') for s in p.get('slots',[])) for p in usable):
-        return {**result,'state':'NONE'}
-    # Lack of a matching entry is not a proof of ungrammaticality.
+            return {**result, 'state': 'PASS'}
+        hit = next((s for s in targets if slot_fits(s, tokens, morph, flex)), None)
+        if hit is not None:
+            return {**result, 'state': 'PASS', 'types': list(hit.get('types', []))}
+        checkable += 1
+        if all(_contradicts(s, tokens, morph, flex) for s in targets):
+            contradicted += 1
+        else:
+            opaque += 1
+    if checkable and contradicted == checkable and opaque == 0:
+        return {**result, 'state': 'FAIL'}
     return result

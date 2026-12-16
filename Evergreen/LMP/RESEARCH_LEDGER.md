@@ -919,5 +919,14 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Decisione: un job esplicito sui 72 semi, non il pilota. Stampare solo domini senza rifiuti formali. La griglia 10×10×10 si misura e non si stampa, perché contiene 160 rifiuti. Il non deciso non diventa rifiuto né passaggio.
 - Risultato: 3 porte, 81 percorsi, 24 accettate, 0 rifiuti, 57 non decise, ammesse 0. Circa 1,15 parole per pagina di testo. Il riferimento ricalcolato: 19.000.000 percorsi, media 71,61 forme distinte per pagina di testo. Non è il libro.
 
+## 2026-12-16 — TG-SCALE-02, reggenza e domini
+
+- Problema: una preposizione sbagliata restava non decisa, e la media delle forme divideva il totale unico per 72.
+- Data: 2026-12-16
+- Fonti: Treccani, reggenza (https://www.treccani.it/enciclopedia/reggenza_(Enciclopedia-dell%27Italiano)/); Treccani, dipendere (https://www.treccani.it/vocabolario/dipendere/); guida T-PAS (https://tpas.unipv.it/user-guide/); OR-Tools CP-SAT (https://developers.google.com/optimization/cp/). Schede gia' nel progetto, licenza CC BY-NC, solo ricerca.
+- Decisione: se ogni schema controllabile pretende una preposizione e il complemento e' un nome senza quella preposizione, il giudice rifiuta la reggenza. La preposizione articolata si scompone solo per il confronto. Il senso sconosciuto non diventa ammissione. Il pack sta in una copia.
+- Test: 9 prove nuove, piu' le prove precedenti della stessa zona. PDF da 100 pagine visto nella stazione Libro.
+- Risultato: 6 porte, 905 parole, 12,57 parole per pagina di testo, media forme 9,24, ammesse 0. Un dominio 50×50×44 e' verificato e non stampato. Non e' il libro.
+
 
 

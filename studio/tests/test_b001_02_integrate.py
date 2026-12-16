@@ -50,9 +50,9 @@ def test_contest_real_cards() -> None:
     false_object = slot_fits({"slot": "object"}, _tokens("giudicare"), _morph, _flex)
     assert false_object is False
     depends = judge("Il coraggio", "dipende", "la volontà.", "N")
-    # Il vecchio rifiuto per reggenza qui e' diventato indeciso: non e' un successo.
-    assert depends["formal"] == "FORMAL_UNKNOWN"
-    assert "reggenza" not in depends["formal_reasons"]
+    # Reggenza incompatibile e dimostrata. Non e' l'ammissione della frase.
+    assert depends["formal"] == "FORMAL_FAIL"
+    assert "reggenza" in depends["formal_reasons"]
     assert depends["printable"] is False
     missing = verb_card("contribuire")
     assert missing["found"] is False

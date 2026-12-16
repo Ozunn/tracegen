@@ -29,6 +29,12 @@ Non greenfield: ricollegare setaccio, schede LMP, cascata, Qualità su Tracegen 
 SHA256 `A05CBDDE0CE1ADA40FD5E26B3E065B5AAC394EC2343529BCD4A0530565FF81AB`  
 Storico. Il pacchetto ufficiale corrente è quello del 16/12/2026, sotto.
 
+## 16/12/2026 — TG-SCALE-02
+Pack 001 letto e tenuto in una copia. Nessun LOCK, CURRENT non promosso.
+PDF diagnostico, 100 pagine, 6 porte, 905 parole, 12,57 parole per pagina di testo. Media delle forme dentro ogni pagina: 9,24. Ammesse 0. Non è il libro.
+ZIP: `Must review/MustReview_TG_SCALE_02_20261216_122908.zip`
+SHA256: `877e805180f5605b6ad29cf27adde37a3a456acbff356f01134b9b32b976a14e`
+
 ## 16/12/2026 — TG-SCALE-01
 Riallineamento operativo, non una fase R00–R10 nuova. Nessun LOCK, CURRENT non promosso.
 PDF diagnostico nuovo, 100 pagine, 3 porte di lavoro, ammesse 0. Circa 1,15 parole per pagina di testo. Il riferimento ricalcolato ha media 71,61 forme distinte per pagina di testo e 19.000.000 percorsi. Non è il libro.

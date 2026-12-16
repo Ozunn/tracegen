@@ -86,6 +86,18 @@
       ]
     },
     {
+      "id": "tg_scale_02",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-16",
+      "note": "Pack 001 in copia isolata. 6 porte, 905 parole, 12,57 parole per pagina di testo, media forme 9,24, ammesse 0. PDF dbc4912e. Vivo invariato. No CURRENT.",
+      "paths": [
+        "studio/services/scale_search.py",
+        "studio/services/pack_intake.py",
+        "studio/services/porte_argument_shape.py",
+        "Esperimenti/tg_scale_02/job/snapshot.json"
+      ]
+    },
+    {
       "id": "tg_scale_01",
       "status": "TESTED_IN_DOMAIN",
       "date": "2026-12-16",
