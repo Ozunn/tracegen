@@ -1,13 +1,13 @@
-# Must review — TG-SCALE-05
+# Must review — TG-SCALE-06
 
-Un solo pacchetto. Non è il libro.
+Un solo pacchetto. Non è il libro. La prova è formale: il senso tipato non è dimostrato.
 
-`MustReview_TG_SCALE_05_20261216_152528.zip`
-SHA256 `717ebfa306e89cf3f9f9ae9b4b8463f9a6a8b9fdc8c1083bbc7a28555ba46c8f`
+`MustReview_TG_SCALE_06_20261216_164010.zip`
+SHA256 `ed9f56f66beb27c8b9b2519631c723e9f2ceff317f5a2bc8c1c3d3b71d96d997`
 
-Commit del codice: `91c648e4bcd8369ff28b720d5adc84274c2ce390`
-Baseline: `f0e6d59d39bb4e6f2e435f41701d07f491b23fbb`
+Commit del codice: `2e5f4b9120ff9afc9fcf97b1ce9abb4ccdfa46c2`
+Baseline: `b9824c58485eefe5753b5f679aaed528c5833d92`
 
-PDF `c3613763c029d45e6c897cb4798998ce655c70f6d43b7eeb60b62ce13fb90558`
-9 porte, 1307 parole, 18,15 per pagina di testo, ammesse 0.
-D03 è in corso, non un PASS. D04 non è aperto.
+PDF `a7a90f569adee5ba63899d2497088f2ecc73ef50f94afbd1560e33905c4ad13f`
+11 porte, 1589 parole, 22,07 per pagina di testo, ammesse 0.
+D03 è parziale. D04 non è aperto.

@@ -35,8 +35,9 @@ I 38 testimoni rispettano la proprietà richiesta. Due frasi primarie sono insie
 L'anteprima è una prova formale, 100 pagine, 11 porte, 1589 parole, 22,07 per pagina di testo, media forme 15,38. Ammesse 0. Non è un progresso di senso e non è il libro.
 I cubi 3×3×3 di circostanza, imperativo e infinito esistono dentro un solo lotto.
 PACK 005 archiviato e non importato. Vivo invariato. Nessun LOCK.
-Commit del codice: da registrare.
-ZIP: da registrare.
+Commit del codice: `2e5f4b9120ff9afc9fcf97b1ce9abb4ccdfa46c2`
+ZIP: `Must review/MustReview_TG_SCALE_06_20261216_164010.zip`
+SHA256: `ed9f56f66beb27c8b9b2519631c723e9f2ceff317f5a2bc8c1c3d3b71d96d997`
 
 ## 16/12/2026 — TG-SCALE-05 / D03
 Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. D01 non è stato riaperto. D04 non è aperto. D03 non è un PASS.
