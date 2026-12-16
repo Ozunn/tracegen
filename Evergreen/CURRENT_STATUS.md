@@ -29,6 +29,18 @@ Non greenfield: ricollegare setaccio, schede LMP, cascata, Qualità su Tracegen 
 SHA256 `A05CBDDE0CE1ADA40FD5E26B3E065B5AAC394EC2343529BCD4A0530565FF81AB`  
 Storico. Il pacchetto ufficiale corrente è quello del 16/12/2026, sotto.
 
+## 16/12/2026 — TG-SCALE-14 / la porta dei legami entra
+Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. D04 non è aperto. Nessun LOCK e nessuna promozione a CURRENT.
+Il contratto diventa `tg-scale-14-1`. I contratti precedenti restano. È stata cambiata una sola chiusura del lotto 011: «una maggiore empatia.» diventa «una maggiore sensibilità.». «Sensibilità» era già nel dizionario, come nome femminile. «Empatia» non c'è ancora e non è stata aggiunta.
+Le porte A–F restano quelle della prova precedente: 8272 combinazioni tipate su 8272. La porta G è 30×4×30: 3600 su 3600. Le 3480 di prima restano buone e le 120 della chiusura nuova diventano buone. In tutto 11872 combinazioni, tutte tipate.
+I quattro verbi non sono quattro idee. «Può» dice che è possibile, non che il bene è sicuro. «Una risposta ostile» passa ancora: il programma non vede l'aggettivo che contraddice il senso. Non è un'approvazione. Restano in revisione, e non sono approvati, il saluto con la riconciliazione, la visita con l'autonomia e la correzione con la serenità.
+Anteprima: 7 porte, 705 parole, 9,79 per pagina di testo, media forme 6,42, 218 frammenti. Minimo 0, mediana 0, massimo 62. Ammesse 0. Diciassette porte restano vuote. Sulla porta del consiglio restano 1000 combinazioni, sulle altre 10872: è l'8,42 per cento, non il venti. I quattro centri restano pochi rispetto a trecento parole a pagina. Le 3600 combinazioni non sono 3600 frasi stampate.
+Vivo invariato. Il PDF di SCALE-13 resta sul disco.
+PDF: `Esperimenti/tg_scale_14/job/Oracolo_TG_SCALE_14.pdf`
+SHA256: `3c8f98ca7ed14554c501ed89eb99f42f4c420daf6c8cac33574477dd9eefc028`
+ZIP: `Must review/MustReview_TG_SCALE_14_20261216_232423.zip`
+SHA256 ZIP: `e875a79c5ef147a811d0db0a0dd11d33cdf93a2eb739bd4797d3c2b6b8f0da46`
+
 ## 16/12/2026 — TG-SCALE-13 / porta dei legami, non stampata
 Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. D04 non è aperto. Nessun LOCK e nessuna promozione a CURRENT.
 Il contratto resta `tg-scale-12-1`. La proposta del lotto 011 non è entrata: una chiusura su trenta non si chiude.

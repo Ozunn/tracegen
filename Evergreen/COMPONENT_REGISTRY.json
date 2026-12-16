@@ -86,6 +86,18 @@
       ]
     },
     {
+      "id": "tg_scale_14",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-16",
+      "note": "Porta G 30x4x30, 3600 tipate. Totale 11872. 7 porte, 705 parole, 9,79 per pagina, media forme 6,42, 218 frammenti. PDF 3c8f98ca. A-F invariate. Vivo invariato. No CURRENT.",
+      "paths": [
+        "studio/services/semantic_contracts.json",
+        "studio/tests/test_tg_scale_14.py",
+        "Esperimenti/tg_scale_14/run_scale14.py",
+        "Esperimenti/tg_scale_14/job/snapshot.json"
+      ]
+    },
+    {
       "id": "tg_scale_13",
       "status": "TESTED_IN_DOMAIN",
       "date": "2026-12-16",

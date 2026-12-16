@@ -9,7 +9,7 @@ from studio.services.porte_contract import load_contracts
 
 class PatchTests(unittest.TestCase):
     def test_known_participle_types_and_the_gap_remains(self):
-        self.assertEqual(load_contracts()["version"], "tg-scale-12-1")
+        self.assertEqual(load_contracts()["version"], "tg-scale-14-1")
         good = judge("Un volto intraveduto", "racchiude", "un ricordo remoto.", "N")
         gap = judge("Un volto intravisto", "custodisce", "un nome caro.", "N")
         self.assertEqual(good["semantic"], "SEMANTIC_TYPED_PASS")

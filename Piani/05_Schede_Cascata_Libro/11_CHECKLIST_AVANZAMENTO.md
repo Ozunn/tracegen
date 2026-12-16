@@ -406,6 +406,7 @@ Flex It + morph-it-ud + **UD aux** + **UD noun modifiers** + allomorfi Morph. Pr
 109. [x] TG-SCALE-11 / porta E allargata. 4000 tipate su 4000, rettangolo 20×10×20. PDF 5 porte, 355 parole, 4,93 per pagina, media forme 3,25, 107 frammenti, ammesse 0. Venti frammenti in più, non quattromila frasi stampate. Non è il libro. D04 non aperto.
 110. [x] TG-SCALE-12 / porta F, imparare da una circostanza. 3200 tipate su 3200. PDF 6 porte, 522 parole, 7,25 per pagina, media forme 4,85, 155 frammenti, ammesse 0. Le porte A–E restano. Non è il libro. D04 non aperto.
 111. [x] TG-SCALE-13 / porta D corretta, porta G non stampata. 8272 tipate su 8272 dopo la rimozione di una sola chiusura. La porta nuova fa 3480 su 3600: manca «empatia» nel dizionario. PDF 6 porte, 517 parole, 7,18 per pagina, media forme 4,78, 154 frammenti, ammesse 0. Contratto non promosso. D04 non aperto.
+112. [x] TG-SCALE-14 / porta G completata con una sola sostituzione. «Sensibilità» era già nel dizionario. 3600 su 3600, totale 11872. PDF 7 porte, 705 parole, 9,79 per pagina, media forme 6,42, 218 frammenti, ammesse 0. Non è il libro. D04 non aperto.
 
 ## In parole semplici
 

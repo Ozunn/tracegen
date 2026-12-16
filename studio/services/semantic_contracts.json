@@ -1,6 +1,6 @@
 {
-  "version": "tg-scale-12-1",
-  "note": "La sesta porta misura un apprendimento possibile. I verbi non sono otto idee. Il senso non certifica il valore letterario.",
+  "version": "tg-scale-14-1",
+  "note": "La settima porta misura un legame possibile. I quattro verbi non sono quattro idee. Il senso non certifica il valore letterario.",
   "contracts": [
     {
       "id": "innaffiare_giardino",
@@ -302,6 +302,88 @@
             "conseguenza",
             "debolezza",
             "convinzione"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "relazione_cooperazione",
+      "family": "nominale",
+      "structure": "N",
+      "provenance": "proposta: un comportamento rispettoso puo' sostenere un legame",
+      "senses": [
+        {
+          "id": "favorire_legame",
+          "form": "np_semplice",
+          "subject": [
+            "saluto",
+            "risposta",
+            "ascolto",
+            "spiegazione",
+            "scusa",
+            "chiarimento",
+            "domanda",
+            "invito",
+            "promessa",
+            "critica",
+            "disaccordo",
+            "rispetto",
+            "silenzio",
+            "ringraziamento",
+            "aiuto",
+            "confidenza",
+            "accordo",
+            "richiesta",
+            "pausa",
+            "parola",
+            "visita",
+            "offerta",
+            "concessione",
+            "condivisione",
+            "testimonianza",
+            "riconoscimento",
+            "correzione",
+            "scelta",
+            "disponibilità",
+            "mediazione"
+          ],
+          "predicate": [
+            "favorire",
+            "rafforzare",
+            "sostenere",
+            "promuovere"
+          ],
+          "object": [
+            "fiducia",
+            "dialogo",
+            "comprensione",
+            "collaborazione",
+            "solidarietà",
+            "serenità",
+            "convivenza",
+            "coesione",
+            "intesa",
+            "partecipazione",
+            "lealtà",
+            "trasparenza",
+            "pazienza",
+            "libertà",
+            "responsabilità",
+            "amicizia",
+            "vicinanza",
+            "stima",
+            "reciprocità",
+            "equilibrio",
+            "apertura",
+            "sicurezza",
+            "clima",
+            "tolleranza",
+            "sensibilità",
+            "attenzione",
+            "inclusione",
+            "riconciliazione",
+            "autonomia",
+            "continuità"
           ]
         }
       ]

@@ -1027,5 +1027,14 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Test: `studio/tests/test_tg_scale_13.py` insieme alle prove `test_tg_scale*.py`, 46 prove. Comando `Esperimenti/tg_scale_13/run_scale13.py`, 34 secondi, picco 65 MB. Stazione Libro fotografata.
 - Risultato: porta D corretta, 8272 tipate su 8272. Porta G, 3480 tipate su 3600. Buco unico: «una maggiore empatia.». Libro stampato: 6 porte, 517 parole, 7,18 per pagina, media forme 4,78, 154 frammenti, ammesse 0. Non e' il libro.
 
+## 2026-12-16 — TG-SCALE-14 / una chiusura gia' nel dizionario
+
+- Problema: completare la porta dei legami senza inventare la parola che mancava.
+- Data: 2026-12-16
+- Fonti: Treccani, sensibilità (https://www.treccani.it/vocabolario/sensibilita/). Descrive l'attenzione alle disposizioni affettive. Non prova da sola che la parola sia nel dizionario locale. Il dizionario locale ha gia' «sensibilità» come nome femminile, senza un numero scritto. «Empatia» non c'e' e non e' stata aggiunta.
+- Decisione: sostituire solo quel lemma nella proposta, poi promuoverla come `tg-scale-14-1` dopo 3600 celle tipate. I quattro verbi restano quattro modi di una sola idea. L'aggettivo ostile resta un limite del giudice, non una correzione di questo turno.
+- Test: `studio/tests/test_tg_scale_14.py` insieme alle prove `test_tg_scale*.py`, 47 prove. Comando `Esperimenti/tg_scale_14/run_scale14.py`, 59 secondi, picco 99 MB. Stazione Libro fotografata.
+- Risultato: 3600 tipate su 3600. Le porte A–F restano 8272 su 8272. Totale 11872. Libro: 7 porte, 705 parole, 9,79 per pagina, media forme 6,42, 218 frammenti, ammesse 0. Non e' il libro.
+
 
 
