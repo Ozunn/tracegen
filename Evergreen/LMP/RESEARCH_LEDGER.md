@@ -1063,6 +1063,15 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Test: impronta delle 24 porte `11cbca43ba9e26f872edaaea441ed7ee0694efc8d9af50a714d471ba7b7fca6d`, 161677 su 161677. Poi il rettangolo allargato, 255050 su 255050, impronta `cc0676991729d98d4ab0edba84a5f904f72d052d8229dfdaaccff25bff2d3b4e`. 54 prove `test_tg_scale*.py`. Stazione Libro fotografata.
 - Risultato: i tre metodi tengono gli stessi 355 pezzi, 2141 parole. 0 coppie in conflitto. Libro: 8758 parole, 121,64 per pagina, minimo 3, mediana 77, media 68,72, massimo 126 forme, 1670 frammenti. Nessuna pagina diminuisce. Verso 21600 ne mancano 12842. Non e' il libro.
 
+## 2026-12-17 — TG-SCALE-18 / centro verbale aperto, oggetto ancora fuori
+
+- Problema: i centri da tre verbi non crescevano, perche' un predicato con un'espansione interna veniva rifiutato come non chiuso.
+- Data: 2026-12-17
+- Fonti: Accademia della Crusca, «Che complemento è?» (https://accademiadellacrusca.it/it/contenuti/titolo/87); Treccani, sintagma verbale (https://www.treccani.it/enciclopedia/sintagma-verbale_%28Enciclopedia-dell%27Italiano%29/); Treccani, grammatica valenziale (https://www.treccani.it/magazine/atlante/lingua-italiana/scritto-e-parlato/valenziale.html). Distinguono l'argomento obbligatorio dall'espansione. Non certificano le frasi del lotto.
+- Decisione: il nome oggetto resta nella terza tessera. Dentro il centro sono ammesse solo espansioni chiuse. Un nome nudo lo satura e il pezzo esce. La preposizione a/di/per verso l'infinito vale solo se la testa che la precede ha una reggenza gia' provata, con il caso contrario che fallisce. I 255050 percorsi vecchi sono stati rimisurati prima di aggiungere qualcosa: impronta invariata. La stringa di contratto resta tg-scale-16-1 perche' entra in quell'impronta. I lemmi nuovi stanno nei sensi gia' pubblicati, non in un senso messo davanti.
+- Test: 58 prove `test_tg_scale*.py`. Impronta storica `cc0676991729d98d4ab0edba84a5f904f72d052d8229dfdaaccff25bff2d3b4e`, 255050 su 255050. Poi il libro allargato, 366856 su 366856. Stazione Libro fotografata.
+- Risultato: 123 centri entrano, 765 parole. Libro: 9523 parole, 132,26 per pagina, minimo 37, mediana 129, massimo 270. Soglia 9500 superata. Verso 21600 ne mancano 12077. La porta P resta a 37 parole nel centro. Non e' il libro.
+
 
 
 

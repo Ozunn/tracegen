@@ -212,8 +212,11 @@ def note_nominal(reasons, unknown, square, triangle, circle, verb, tokens_of, mo
         reasons.append("costituente")
     elif np_conflict(subject, morph):
         reasons.append("accordo")
-    if not closed_predicate(predicate, morph):
-        if function_only(predicate) or (verb is not None):
+    from studio.services.porte_open_center import keeps_nominal_slot
+    if not keeps_nominal_slot(predicate, morph, flex):
+        if any(not morph(token) for token in predicate):
+            unknown.append("verbo")
+        elif function_only(predicate) or (verb is not None):
             reasons.append("predicato")
     if not closed_complement(complement, morph, flex):
         reasons.append("costituente")
@@ -257,16 +260,16 @@ def judge_special(structure, square, triangle, circle, tokens_of, morph, flex):
         from studio.services.porte_scale16 import judge_frame
         return judge_frame(name, square, triangle, circle)
     elif name == "NP_V_A_INF":
-        from studio.services.porte_constituent import closed_infinitive, closed_predicate
+        from studio.services.porte_constituent import closed_infinitive
         from studio.services.porte_contract import _clashes
+        from studio.services.porte_open_center import bridge_formal
         finite = _finite_token(middle, morph)
         lemma = _lemma(finite, morph) if finite else ""
         if not closed_subject(subject, morph, flex):
             reasons.append("costituente")
         elif agreement_state(subject, morph) == "FAIL":
             reasons.append("accordo")
-        body = middle[:-1] if middle and middle[-1] == "a" else []
-        if not body or not closed_predicate(body, morph):
+        if not bridge_formal(middle, morph, flex):
             reasons.append("predicato")
         elif _clashes(subject, middle, morph):
             reasons.append("accordo")

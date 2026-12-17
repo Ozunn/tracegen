@@ -1,10 +1,10 @@
 # Must review
 
-Pacchetto corrente: MustReview_TG_SCALE_17_20261217_021957.zip
-SHA256: 56546c458ef17f93df5f6fd75b7f2a16fb3f654f92c3fb7ce507b97aa3e9ee0a
+Pacchetto corrente: MustReview_TG_SCALE_18_20261217_030451.zip
+SHA256: 92acd2d1ff14379684463b8a85ca5e43122d2c00ae492cbff443ffc3277706ee
 
-TG-SCALE-17. D04 è aperto e resta incompleto. L'anteprima ha 8758 parole, 121,64 per pagina di testo, 255050 combinazioni. Ammesse 0. Non è la versione ufficiale.
+TG-SCALE-18. D04 è aperto e resta incompleto. L'anteprima ha 9523 parole, 132,26 per pagina di testo, minimo 37, 366856 combinazioni. Ammesse 0. Non è la versione ufficiale.
 
-15 file regolari. Aprire prima `00_LEGGIMI.md`.
+10 file regolari. Aprire prima `00_LEGGIMI.md`.
 
 In questa cartella restano solo questo ZIP, questo foglio e `da smistare`, vuota.

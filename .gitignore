@@ -71,6 +71,11 @@ Esperimenti/tg_scale_17/_incoming/
 Esperimenti/tg_scale_17/evidence/BASELINE_24_LINES.txt
 Esperimenti/tg_scale_17/evidence/P014_ELIGIBLE.json
 Esperimenti/tg_scale_17/evidence/SELECTED.json
+Esperimenti/tg_scale_18/job/sheets/
+Esperimenti/tg_scale_18/staging/
+Esperimenti/tg_scale_18/_incoming/
+Esperimenti/tg_scale_18/evidence/P015_ELIGIBLE.json
+Esperimenti/tg_scale_18/evidence/P015_EXCLUSIONS.json
 Evergreen/archive_must_review/ingresso_smistato/
 *.sqlite-wal
 *.sqlite-shm

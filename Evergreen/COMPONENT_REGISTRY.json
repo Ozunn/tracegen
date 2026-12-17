@@ -86,6 +86,17 @@
       ]
     },
     {
+      "id": "tg_scale_18",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-17",
+      "note": "D04 IN_PROGRESS. 123 centri aperti aggiunti. 9523 parole, 132,26 per pagina, minimo 37, 366856 combinazioni. PDF 591ab45e. Vivo invariato. No CURRENT.",
+      "paths": [
+        "studio/services/porte_open_center.py",
+        "Esperimenti/tg_scale_18/job/snapshot.json",
+        "studio/services/scale_diagnostic.py"
+      ]
+    },
+    {
       "id": "tg_scale_17",
       "status": "TESTED_IN_DOMAIN",
       "date": "2026-12-17",

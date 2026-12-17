@@ -103,7 +103,17 @@
             "riportare",
             "racchiudere",
             "richiamare",
-            "rivelare"
+            "rivelare",
+            "affiorare",
+            "emergere",
+            "mantenere",
+            "portare",
+            "preservare",
+            "riaccendere",
+            "riemergere",
+            "tornare",
+            "tramandare",
+            "trasmettere"
           ],
           "object": [
             "ricordo",
@@ -164,7 +174,8 @@
             "proteggere",
             "custodire",
             "chiedere",
-            "considerare"
+            "considerare",
+            "riconoscere"
           ],
           "object": [
             "domanda",
@@ -204,7 +215,20 @@
             "incoraggiare",
             "abituare",
             "contribuire",
-            "indurre"
+            "indurre",
+            "alimentare",
+            "aprire",
+            "costituire",
+            "dare",
+            "fornire",
+            "lasciare",
+            "mettere",
+            "offrire",
+            "rappresentare",
+            "rendere",
+            "restituire",
+            "stimolare",
+            "suggerire"
           ],
           "object": [
             "riconoscere",
@@ -255,7 +279,19 @@
             "costringere",
             "indurre",
             "preparare",
-            "stimolare"
+            "stimolare",
+            "alimentare",
+            "aprire",
+            "costituire",
+            "creare",
+            "dare",
+            "indicare",
+            "mettere",
+            "offrire",
+            "rendere",
+            "risvegliare",
+            "sollecitare",
+            "suggerire"
           ],
           "object": [
             "riconoscere",
@@ -351,7 +387,17 @@
             "favorire",
             "rafforzare",
             "sostenere",
-            "promuovere"
+            "promuovere",
+            "consolidare",
+            "accrescere",
+            "alimentare",
+            "costruire",
+            "crescere",
+            "incoraggiare",
+            "preservare",
+            "rinnovare",
+            "stimolare",
+            "sviluppare"
           ],
           "object": [
             "fiducia",

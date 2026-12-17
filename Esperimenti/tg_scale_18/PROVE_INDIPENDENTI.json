@@ -1,0 +1,410 @@
+{
+  "schema": "tracegen_independent_probes_proposed_v1",
+  "status": "NOT_RUN",
+  "note": "Esiti attesi per la proprietà indicata; forme non riconosciute restano UNKNOWN e vanno documentate, non contate come prova positiva o come dimostrazione di un negativo semantico. FORMAL_PASS non garantisce compatibilità tipata; test semantici con frame proposto vanno eseguiti separatamente.",
+  "probes": [
+    {
+      "id": "C01",
+      "structure": "NP_V_A_INF",
+      "door_context": "C",
+      "parts": [
+        "Una domanda onesta",
+        "ci offre un motivo per",
+        "rivedere un’abitudine mentale."
+      ],
+      "expected": "FORMAL_PASS",
+      "property": "ponte per con nome motivo e infinito; verifica separata senso",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "C02",
+      "structure": "NP_V_A_INF",
+      "door_context": "C",
+      "parts": [
+        "Una domanda onesta",
+        "ci offre un motivo a",
+        "rivedere un’abitudine mentale."
+      ],
+      "expected": "NOT_FORMAL_PASS",
+      "property": "reggenza del ponte",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "C03",
+      "structure": "NP_V_A_INF",
+      "door_context": "C",
+      "parts": [
+        "Una domanda onesta",
+        "ci offrono un motivo per",
+        "rivedere un’abitudine mentale."
+      ],
+      "expected": "NOT_FORMAL_PASS",
+      "property": "numero del verbo finito",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "C04",
+      "structure": "NP_V_A_INF",
+      "door_context": "C",
+      "parts": [
+        "Una domanda onesta",
+        "ci offre un motivo per",
+        "rivedere una."
+      ],
+      "expected": "NOT_FORMAL_PASS",
+      "property": "infinito con oggetto tronco",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "C05",
+      "structure": "NP_V_A_INF",
+      "door_context": "C",
+      "parts": [
+        "Una domanda onesta",
+        "ci offre un motivo per",
+        "un giorno sereno."
+      ],
+      "expected": "NOT_FORMAL_PASS",
+      "property": "infinito richiesto",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "C06",
+      "structure": "NP_V_A_INF",
+      "door_context": "C",
+      "parts": [
+        "Una domanda onesta",
+        "ci offre un motivo per",
+        "dipingere un muro."
+      ],
+      "expected": "NOT_TYPED_FOR_EXPECTED_SENSE",
+      "property": "senso distinto anche se grammaticalmente corretto",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "F01",
+      "structure": "NP_V_A_INF",
+      "door_context": "F",
+      "parts": [
+        "Una rinuncia necessaria",
+        "può offrirci un’occasione per",
+        "riconoscere un limite."
+      ],
+      "expected": "FORMAL_PASS",
+      "property": "ponte modale con preposizione",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "F02",
+      "structure": "NP_V_A_INF",
+      "door_context": "F",
+      "parts": [
+        "Una rinuncia necessaria",
+        "può offrirci un’occasione di per",
+        "riconoscere un limite."
+      ],
+      "expected": "NOT_FORMAL_PASS",
+      "property": "doppio nesso non chiuso",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "Q01",
+      "structure": "NP_V_A_INF",
+      "door_context": "Q",
+      "parts": [
+        "Una passeggiata in solitudine",
+        "ci concede un intervallo per",
+        "riordinare le idee."
+      ],
+      "expected": "FORMAL_PASS",
+      "property": "ponte con argomento interno",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "Q02",
+      "structure": "NP_V_A_INF",
+      "door_context": "Q",
+      "parts": [
+        "Una passeggiata in solitudine",
+        "ci concede un intervallo per e",
+        "riordinare le idee."
+      ],
+      "expected": "NOT_FORMAL_PASS",
+      "property": "coordinazione tronca",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "D01",
+      "structure": "N",
+      "door_context": "D",
+      "parts": [
+        "Le fotografie di strada",
+        "riportano alla memoria dopo molti anni",
+        "un istante di meraviglia."
+      ],
+      "expected": "FORMAL_PASS",
+      "property": "predicato aperto plurale con espansione",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "D02",
+      "structure": "N",
+      "door_context": "D",
+      "parts": [
+        "Le fotografie di strada",
+        "riporta alla memoria dopo molti anni",
+        "un istante di meraviglia."
+      ],
+      "expected": "NOT_FORMAL_PASS",
+      "property": "accordo plurale",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "D03",
+      "structure": "N",
+      "door_context": "D",
+      "parts": [
+        "Le fotografie di strada",
+        "riportano un messaggio",
+        "un istante di meraviglia."
+      ],
+      "expected": "NOT_FORMAL_PASS",
+      "property": "doppio oggetto diretto non coordinato",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "E01",
+      "structure": "N",
+      "door_context": "E",
+      "parts": [
+        "Un diario segreto",
+        "può far riaffiorare nella memoria",
+        "un istante di paura."
+      ],
+      "expected": "FORMAL_PASS",
+      "property": "causativo con posto per il soggetto logico dell’infinito",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "E02",
+      "structure": "N",
+      "door_context": "E",
+      "parts": [
+        "Un diario segreto",
+        "può far riaffiorare durante",
+        "un istante di paura."
+      ],
+      "expected": "NOT_TYPED_FOR_EXPECTED_SENSE",
+      "property": "preposizione aperta alla fine del centro cambia il ruolo del terzo pezzo; distinguere grammatica e frame",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "E03",
+      "structure": "N",
+      "door_context": "E",
+      "parts": [
+        "Un diario segreto",
+        "può conservare nella memoria",
+        "un chilometro."
+      ],
+      "expected": "NOT_TYPED_FOR_EXPECTED_SENSE",
+      "property": "oggetto fuori classe",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "G01",
+      "structure": "N",
+      "door_context": "G",
+      "parts": [
+        "Una risposta sincera",
+        "può consolidare durante un dissenso",
+        "la fiducia reciproca."
+      ],
+      "expected": "FORMAL_PASS",
+      "property": "espansione del transitivo",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "G02",
+      "structure": "N",
+      "door_context": "G",
+      "parts": [
+        "Una risposta sincera",
+        "può consolidare un contratto",
+        "la fiducia reciproca."
+      ],
+      "expected": "NOT_FORMAL_PASS",
+      "property": "oggetto già saturo",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "G03",
+      "structure": "N",
+      "door_context": "G",
+      "parts": [
+        "Una risposta ostile",
+        "può rafforzare",
+        "la fiducia reciproca."
+      ],
+      "expected": "KNOWN_EDITORIAL_LIMIT",
+      "property": "modificatore contrario al senso, non approvazione e non blacklist",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "K01",
+      "structure": "N",
+      "door_context": "K",
+      "parts": [
+        "Un abbozzo a matita",
+        "può ispirare nel corso di un tentativo",
+        "una composizione nuova."
+      ],
+      "expected": "FORMAL_PASS",
+      "property": "espansione in una situazione creativa",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "K02",
+      "structure": "N",
+      "door_context": "K",
+      "parts": [
+        "Un abbozzo a matita",
+        "può ispirare scrive",
+        "una composizione nuova."
+      ],
+      "expected": "NOT_FORMAL_PASS",
+      "property": "secondo finito non legato",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "M01",
+      "structure": "P",
+      "door_context": "M",
+      "parts": [
+        "Un voto scolastico",
+        "non può contenere in poche righe",
+        "la storia di una persona."
+      ],
+      "expected": "FORMAL_PASS",
+      "property": "negazione del nucleo verbale",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "M02",
+      "structure": "P",
+      "door_context": "M",
+      "parts": [
+        "Un voto scolastico",
+        "può contenere in poche righe",
+        "la storia di una persona."
+      ],
+      "expected": "NOT_FORMAL_PASS",
+      "property": "negazione assente nella struttura P",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "M03",
+      "structure": "P",
+      "door_context": "M",
+      "parts": [
+        "Un voto scolastico",
+        "può raccontare a chi non ascolta",
+        "la storia di una persona."
+      ],
+      "expected": "NOT_TYPED_FOR_EXPECTED_SENSE",
+      "property": "non nella subordinata non nega il predicato principale",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "H01",
+      "structure": "D",
+      "door_context": "H",
+      "parts": [
+        "Di fronte a una scelta difficile,",
+        "valuta prima di impegnarti",
+        "le alternative disponibili."
+      ],
+      "expected": "FORMAL_PASS",
+      "property": "imperativo aperto con subordinata chiusa",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "H02",
+      "structure": "D",
+      "door_context": "H",
+      "parts": [
+        "Di fronte a una scelta difficile,",
+        "valutano prima di impegnarsi",
+        "le alternative disponibili."
+      ],
+      "expected": "NOT_FORMAL_PASS",
+      "property": "imperativo e persona",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "H03",
+      "structure": "D",
+      "door_context": "H",
+      "parts": [
+        "Di fronte a una scelta difficile,",
+        "valuta le spese",
+        "le alternative disponibili."
+      ],
+      "expected": "NOT_FORMAL_PASS",
+      "property": "doppio oggetto diretto",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "H04",
+      "structure": "D",
+      "door_context": "H",
+      "parts": [
+        "Di fronte a una scelta difficile,",
+        "valuta con",
+        "le alternative disponibili."
+      ],
+      "expected": "NOT_TYPED_FOR_EXPECTED_SENSE",
+      "property": "nessun posto per oggetto diretto; non autorizzare espansione tronca",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "A01",
+      "structure": "D",
+      "door_context": "A",
+      "parts": [
+        "Prima di giudicare,",
+        "rispetta senza pretendere spiegazioni",
+        "la libertà di una decisione privata."
+      ],
+      "expected": "FORMAL_PASS",
+      "property": "oggetto della subordinata diverso da quello del nucleo",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "P01",
+      "structure": "D",
+      "door_context": "P",
+      "parts": [
+        "Quando ti senti sotto pressione,",
+        "tutela senza alzare la voce",
+        "il diritto di dire di no."
+      ],
+      "expected": "FORMAL_PASS",
+      "property": "subordinata accessoria con argomento proprio",
+      "scope": "independent_probe_not_printable"
+    },
+    {
+      "id": "P02",
+      "structure": "D",
+      "door_context": "P",
+      "parts": [
+        "Quando ti senti sotto pressione,",
+        "tutela senza alzare la",
+        "il diritto di dire di no."
+      ],
+      "expected": "NOT_FORMAL_PASS",
+      "property": "subordinata tronca",
+      "scope": "independent_probe_not_printable"
+    }
+  ]
+}

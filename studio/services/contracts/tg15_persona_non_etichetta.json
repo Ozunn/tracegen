@@ -11,7 +11,11 @@
           "predicate": [
             "definire",
             "esaurire",
-            "riassumere"
+            "riassumere",
+            "cancellare",
+            "racchiudere",
+            "rappresentare",
+            "restituire"
           ],
           "subject": [
             "accusa",

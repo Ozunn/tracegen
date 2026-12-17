@@ -1,0 +1,13 @@
+{
+  "baseline_fingerprint": "cc0676991729d98d4ab0edba84a5f904f72d052d8229dfdaaccff25bff2d3b4e",
+  "typed": 255050,
+  "eligible": 123,
+  "excluded": 71,
+  "causes": {
+    "entra": 123,
+    "predicato": 57,
+    "non_tipata": 4,
+    "altro_senso": 10
+  },
+  "words": 765
+}

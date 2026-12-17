@@ -198,15 +198,14 @@ def _verbal(tokens, morph, lemmas, imperative: bool = False) -> bool:
 def _match_infinitive(sense: dict, square: str, triangle: str, circle: str) -> str:
     svc = _services()
     tokens, morph, flex = svc["tokens"], svc["morph"], svc["flex"]
-    from studio.services.porte_constituent import closed_infinitive, closed_predicate, infinitive_heads
+    from studio.services.porte_constituent import closed_infinitive, infinitive_heads
+    from studio.services.porte_open_center import infinitive_bridge
     subject, middle, end = tokens(square), tokens(triangle), tokens(circle)
     if not _starts_nominal(subject) or not svc["closed_subject"](subject, morph, flex):
         return "MISS"
     if svc["agreement"](subject, morph) != "PASS" or _clashes(subject, middle, morph):
         return "MISS"
-    if not middle or middle[-1] != "a" or not closed_predicate(middle[:-1], morph):
-        return "MISS"
-    if not _verbal(middle, morph, sense.get("predicate")) or not closed_infinitive(end, morph, flex):
+    if not infinitive_bridge(middle, morph, flex, sense.get("predicate")) or not closed_infinitive(end, morph, flex):
         return "MISS"
     if not _listed(head_lemma(subject, morph), sense.get("subject")):
         return "MISS"
@@ -228,7 +227,8 @@ def apply_sense(structure: str, sense: dict, square: str, triangle: str, circle:
     morph = svc["morph"]
     flex = svc["flex"]
     if structure == "P":
-        if "non" not in tokens(triangle):
+        from studio.services.porte_open_center import main_negation
+        if not main_negation(tokens(triangle), morph):
             return "MISS"
         return apply_sense("N", sense, square, triangle, circle)
     if structure == "N":
@@ -241,8 +241,8 @@ def apply_sense(structure: str, sense: dict, square: str, triangle: str, circle:
             return "MISS"
         if sense.get("form") == "np_semplice" and (not _plain(subject) or not _plain(obj)):
             return "MISS"
-        from studio.services.porte_constituent import closed_predicate
-        if not closed_predicate(predicate, morph) or not _verbal(predicate, morph, sense.get("predicate")):
+        from studio.services.porte_open_center import nominal_center
+        if not nominal_center(predicate, morph, flex, sense.get("predicate")):
             return "MISS"
         sub_l, obj_l = head_lemma(subject, morph), head_lemma(obj, morph)
         if not _listed(sub_l, sense.get("subject")):
@@ -277,7 +277,8 @@ def apply_sense(structure: str, sense: dict, square: str, triangle: str, circle:
     if structure == "D":
         if not str(square).rstrip().endswith(",") or not _circumstance(tokens(square), morph):
             return "MISS"
-        if not _verbal(tokens(triangle), morph, sense.get("predicate"), imperative=True):
+        from studio.services.porte_open_center import imperative_center
+        if not imperative_center(tokens(triangle), morph, flex, sense.get("predicate")):
             return "MISS"
         obj = tokens(circle)
         if not _starts_nominal(obj) or _unbound_clitic(obj, morph) or not svc["closed_complement"](obj, morph, flex) or svc["agreement"](obj, morph) != "PASS":

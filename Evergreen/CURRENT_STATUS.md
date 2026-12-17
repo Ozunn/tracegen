@@ -27,7 +27,19 @@ Non greenfield: ricollegare setaccio, schede LMP, cascata, Qualità su Tracegen 
 ## Must Review (ultimo ZIP 036)
 `Must review/MustReview_036_REVA_Pipeline_20261211_211320_PARTIAL.zip`  
 SHA256 `A05CBDDE0CE1ADA40FD5E26B3E065B5AAC394EC2343529BCD4A0530565FF81AB`  
-Storico. Il pacchetto ufficiale corrente è quello di TG-SCALE-17, sotto.
+Storico. Il pacchetto ufficiale corrente è quello di TG-SCALE-18, sotto.
+
+## 17/12/2026 — TG-SCALE-18 / i centri poveri crescono, D04 resta aperto
+D04 è **IN_PROGRESS**, non PASS. D05 non è aperta. Nessun LOCK e nessuna promozione a CURRENT.
+Il lotto 015 porta solo centri nuovi per porte già aperte. Le 255050 combinazioni di prima restano, con lo stesso senso. Se ne aggiungono altre, tutte tipate. In tutto 366856.
+Sono entrati 123 centri, 765 parole. 71 restano fuori: 57 non si chiudono, 10 cadono in un senso già pubblicato, 4 non hanno una lettura sicura. Il libro di prova passa da 8758 a 9523 parole, da 121,64 a 132,26 per pagina. Minimo 37, mediana 129, media 132,26, massimo 270 parole. Forme: minimo 30, mediana 77, media 75,44, massimo 126. Nessuna delle 72 pagine di testo è diminuita.
+La soglia di sfida di 9500 è superata. Le 21600, circa 300 a pagina, no: ne mancano 12077. Il centro più corto ora è la porta P, a 37 parole. Non ho cambiato la sua struttura, perché farlo toglierebbe percorsi già stampati.
+Il consiglio è il 24,21 per cento dei pezzi e il 29,55 per cento delle combinazioni. Non è venti. L’approvazione definitiva resta a zero.
+Vivo invariato. I PDF delle prove 14, 15, 16 e 17 restano sul disco.
+PDF: `Esperimenti/tg_scale_18/job/Oracolo_TG_SCALE_18.pdf`
+SHA256: `591ab45e21c75c1dddf3303d1aba65e9d75c099fae73679f8fcca73b9996d1bc`
+ZIP: `Must review/MustReview_TG_SCALE_18_20261217_030451.zip`
+SHA256 ZIP: `92acd2d1ff14379684463b8a85ca5e43122d2c00ae492cbff443ffc3277706ee`
 
 ## 17/12/2026 — TG-SCALE-17 / D04 aperto, anteprima più piena
 D04 è **IN_PROGRESS**, non PASS. D05–D07 non sono aperte. Nessun LOCK e nessuna promozione a CURRENT.

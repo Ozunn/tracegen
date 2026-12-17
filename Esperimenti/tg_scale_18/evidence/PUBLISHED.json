@@ -1,0 +1,16 @@
+{
+  "fingerprint_sha256": "dc6600eb99058aef07127e016bf4529ae69ee0545b2ef5740656afae71d4af33",
+  "paths": 366856,
+  "words_printed": 9523,
+  "words_per_text_page": 132.26,
+  "forms_mean": 75.44,
+  "forms_median": 77.0,
+  "forms_min": 30,
+  "forms_max": 126,
+  "fragments": 1793,
+  "advice_paths": 108424,
+  "advice_path_pct": 29.55,
+  "advice_fragment_pct": 24.21,
+  "pdf_sha256": "591ab45e21c75c1dddf3303d1aba65e9d75c099fae73679f8fcca73b9996d1bc",
+  "measures": "Percorsi tipati 366856 · Frammenti in anteprima 1793 · Porte popolate 24/24 · Parole per pagina di testo 132.26 · Approvazione definitiva: non avviata (0)"
+}

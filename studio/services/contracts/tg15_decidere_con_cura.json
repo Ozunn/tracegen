@@ -11,7 +11,10 @@
           "predicate": [
             "esaminare",
             "valutare",
-            "verificare"
+            "verificare",
+            "chiarire",
+            "considerare",
+            "riesaminare"
           ],
           "object": [
             "alternativa",
