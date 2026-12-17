@@ -1,0 +1,516 @@
+{
+  "method": "cp-sat",
+  "selected": 277,
+  "words": 1395,
+  "doors": [
+    {
+      "door": "B",
+      "eligible": 28,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 4616,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        28,
+        28,
+        28
+      ],
+      "caps": {
+        "circumstance": 14,
+        "subject": 8,
+        "predicate": 6
+      },
+      "gaps": {
+        "circumstance": 200,
+        "subject": 198,
+        "predicate": 216
+      }
+    },
+    {
+      "door": "C",
+      "eligible": 18,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 1520,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        18,
+        18,
+        18
+      ],
+      "caps": {
+        "subject": 8,
+        "predicate": 0,
+        "object": 10
+      },
+      "gaps": {
+        "subject": 229,
+        "predicate": 209,
+        "object": 204
+      }
+    },
+    {
+      "door": "D",
+      "eligible": 27,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 4920,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        27,
+        27,
+        27
+      ],
+      "caps": {
+        "subject": 10,
+        "predicate": 7,
+        "object": 10
+      },
+      "gaps": {
+        "subject": 189,
+        "predicate": 217,
+        "object": 211
+      }
+    },
+    {
+      "door": "E",
+      "eligible": 3,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 0,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        3,
+        3,
+        3
+      ],
+      "caps": {
+        "subject": 0,
+        "predicate": 3,
+        "object": 0
+      },
+      "gaps": {
+        "subject": 131,
+        "predicate": 181,
+        "object": 146
+      }
+    },
+    {
+      "door": "F",
+      "eligible": 9,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 160,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        9,
+        9,
+        9
+      ],
+      "caps": {
+        "subject": 8,
+        "predicate": 0,
+        "object": 1
+      },
+      "gaps": {
+        "subject": 186,
+        "predicate": 208,
+        "object": 155
+      }
+    },
+    {
+      "door": "G",
+      "eligible": 8,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 538,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        8,
+        8,
+        8
+      ],
+      "caps": {
+        "subject": 1,
+        "predicate": 3,
+        "object": 4
+      },
+      "gaps": {
+        "subject": 210,
+        "predicate": 198,
+        "object": 210
+      }
+    },
+    {
+      "door": "H",
+      "eligible": 8,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 0,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        8,
+        8,
+        8
+      ],
+      "caps": {
+        "circumstance": 0,
+        "predicate": 8,
+        "object": 0
+      },
+      "gaps": {
+        "circumstance": 30,
+        "predicate": 244,
+        "object": 150
+      }
+    },
+    {
+      "door": "J",
+      "eligible": 11,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 924,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        11,
+        11,
+        11
+      ],
+      "caps": {
+        "circumstance": 0,
+        "subject": 7,
+        "predicate": 4
+      },
+      "gaps": {
+        "circumstance": 135,
+        "subject": 149,
+        "predicate": 183
+      }
+    },
+    {
+      "door": "K",
+      "eligible": 15,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 1584,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        15,
+        15,
+        15
+      ],
+      "caps": {
+        "subject": 0,
+        "predicate": 3,
+        "object": 12
+      },
+      "gaps": {
+        "subject": 116,
+        "predicate": 211,
+        "object": 155
+      }
+    },
+    {
+      "door": "L",
+      "eligible": 10,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 464,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        10,
+        10,
+        10
+      ],
+      "caps": {
+        "circumstance": 0,
+        "subject": 8,
+        "predicate": 2
+      },
+      "gaps": {
+        "circumstance": 152,
+        "subject": 162,
+        "predicate": 191
+      }
+    },
+    {
+      "door": "M",
+      "eligible": 6,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 324,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        6,
+        6,
+        6
+      ],
+      "caps": {
+        "subject": 0,
+        "predicate": 3,
+        "object": 3
+      },
+      "gaps": {
+        "subject": 173,
+        "predicate": 247,
+        "object": 172
+      }
+    },
+    {
+      "door": "N",
+      "eligible": 15,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 1776,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        15,
+        15,
+        15
+      ],
+      "caps": {
+        "circumstance": 3,
+        "subject": 7,
+        "predicate": 5
+      },
+      "gaps": {
+        "circumstance": 181,
+        "subject": 202,
+        "predicate": 151
+      }
+    },
+    {
+      "door": "P",
+      "eligible": 8,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 0,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        8,
+        8,
+        8
+      ],
+      "caps": {
+        "circumstance": 0,
+        "predicate": 8,
+        "object": 0
+      },
+      "gaps": {
+        "circumstance": 78,
+        "predicate": 263,
+        "object": 136
+      }
+    },
+    {
+      "door": "Q",
+      "eligible": 11,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 364,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        11,
+        11,
+        11
+      ],
+      "caps": {
+        "subject": 7,
+        "predicate": 0,
+        "object": 4
+      },
+      "gaps": {
+        "subject": 154,
+        "predicate": 238,
+        "object": 171
+      }
+    },
+    {
+      "door": "R",
+      "eligible": 15,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 1746,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        15,
+        15,
+        15
+      ],
+      "caps": {
+        "circumstance": 6,
+        "subject": 6,
+        "predicate": 3
+      },
+      "gaps": {
+        "circumstance": 161,
+        "subject": 154,
+        "predicate": 183
+      }
+    },
+    {
+      "door": "S",
+      "eligible": 19,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 2616,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        19,
+        19,
+        19
+      ],
+      "caps": {
+        "subject": 9,
+        "predication": 4,
+        "adjunct": 6
+      },
+      "gaps": {
+        "subject": 168,
+        "predication": 129,
+        "adjunct": 203
+      }
+    },
+    {
+      "door": "T",
+      "eligible": 10,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 416,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        10,
+        10,
+        10
+      ],
+      "caps": {
+        "circumstance": 0,
+        "subject": 8,
+        "predicate": 2
+      },
+      "gaps": {
+        "circumstance": 148,
+        "subject": 170,
+        "predicate": 101
+      }
+    },
+    {
+      "door": "U",
+      "eligible": 14,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 1200,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        14,
+        14,
+        14
+      ],
+      "caps": {
+        "subject": 6,
+        "predication": 0,
+        "adjunct": 8
+      },
+      "gaps": {
+        "subject": 161,
+        "predication": 116,
+        "adjunct": 202
+      }
+    },
+    {
+      "door": "X",
+      "eligible": 14,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 672,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        14,
+        14,
+        14
+      ],
+      "caps": {
+        "circumstance": 8,
+        "subject": 6,
+        "predicate": 0
+      },
+      "gaps": {
+        "circumstance": 149,
+        "subject": 148,
+        "predicate": 192
+      }
+    },
+    {
+      "door": "Y",
+      "eligible": 17,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 1944,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        17,
+        17,
+        17
+      ],
+      "caps": {
+        "subject": 9,
+        "predication": 0,
+        "adjunct": 8
+      },
+      "gaps": {
+        "subject": 207,
+        "predication": 114,
+        "adjunct": 209
+      }
+    },
+    {
+      "door": "Z",
+      "eligible": 11,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 280,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        11,
+        11,
+        11
+      ],
+      "caps": {
+        "circumstance": 0,
+        "subject": 10,
+        "predicate": 1
+      },
+      "gaps": {
+        "circumstance": 123,
+        "subject": 204,
+        "predicate": 171
+      }
+    }
+  ],
+  "near_kept": [
+    "P016R2-P-V001",
+    "P016R2-P-V007"
+  ],
+  "near_reason": "stessa apertura, chiusure diverse: senza aggressivita e senza umiliare"
+}

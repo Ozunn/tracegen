@@ -76,6 +76,13 @@ Esperimenti/tg_scale_18/staging/
 Esperimenti/tg_scale_18/_incoming/
 Esperimenti/tg_scale_18/evidence/P015_ELIGIBLE.json
 Esperimenti/tg_scale_18/evidence/P015_EXCLUSIONS.json
+Esperimenti/tg_scale_19/job/sheets/
+Esperimenti/tg_scale_19/staging/
+Esperimenti/tg_scale_19/_incoming/
+Esperimenti/tg_scale_19/evidence/P016_ELIGIBLE.json
+Esperimenti/tg_scale_19/evidence/P016_EXCLUSIONS.json
+Esperimenti/tg_scale_19/evidence/NEAR.json
+Esperimenti/tg_scale_19/evidence/SELECTED.json
 Evergreen/archive_must_review/ingresso_smistato/
 *.sqlite-wal
 *.sqlite-shm

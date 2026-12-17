@@ -1072,6 +1072,15 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Test: 58 prove `test_tg_scale*.py`. Impronta storica `cc0676991729d98d4ab0edba84a5f904f72d052d8229dfdaaccff25bff2d3b4e`, 255050 su 255050. Poi il libro allargato, 366856 su 366856. Stazione Libro fotografata.
 - Risultato: 123 centri entrano, 765 parole. Libro: 9523 parole, 132,26 per pagina, minimo 37, mediana 129, massimo 270. Soglia 9500 superata. Verso 21600 ne mancano 12077. La porta P resta a 37 parole nel centro. Non e' il libro.
 
+## 2026-12-17 — TG-SCALE-19 / stesso giudice, lotto rivisto
+
+- Problema: far crescere le pagine gia' aperte con un lotto piu' breve, senza riaprire il primo lotto 016 e senza allentare il senso.
+- Data: 2026-12-17
+- Fonti: nessuna grammatica nuova. Il giudice resta quello misurato in TG-SCALE-18. Il risolutore resta OR-Tools CP-SAT 9.14.6206, gia' presente. Sei rifiuti campionati sono stati riletti uno per uno: non erano falsi rifiuti del giudice.
+- Decisione: non si aggiungono lemmi e non si cambia il dizionario. Una tessera entra solo se ogni incrocio con le banche gia' stampate ha il senso di quella porta. I tre metodi ricevono lo stesso elenco. Il primo lotto 016 non e' in archivio e non e' stato importato. D04 resta IN_PROGRESS.
+- Test: impronta del libro precedente `dc6600eb99058aef07127e016bf4529ae69ee0545b2ef5740656afae71d4af33`, 366856 su 366856, prima di aggiungere. Poi 546223 su 546223. 58 prove `test_tg_scale*.py`. Zero frasi nuove uguali ai 6100 pensieri. Stazione Libro fotografata.
+- Risultato: i tre metodi tengono le stesse 277 tessere, 1395 parole. 0 coppie in conflitto. Libro: 10918 parole, 151,64 per pagina, minimo 62, mediana 150, massimo 270, 2070 frammenti. La porta P sale a 67 parole nel centro. La porta Q resta a 62. Verso 21600 ne mancano 10682. Non e' il libro.
+
 
 
 

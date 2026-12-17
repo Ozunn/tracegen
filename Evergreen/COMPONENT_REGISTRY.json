@@ -86,6 +86,17 @@
       ]
     },
     {
+      "id": "tg_scale_19",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-17",
+      "note": "D04 IN_PROGRESS. 277 tessere del lotto 016 R2 aggiunte. 10918 parole, 151,64 per pagina, minimo 62, 546223 combinazioni. PDF af2a2b10. Vivo invariato. No CURRENT.",
+      "paths": [
+        "Esperimenti/tg_scale_19/scale19_publish.py",
+        "Esperimenti/tg_scale_19/job/snapshot.json",
+        "studio/services/scale_diagnostic.py"
+      ]
+    },
+    {
       "id": "tg_scale_18",
       "status": "TESTED_IN_DOMAIN",
       "date": "2026-12-17",

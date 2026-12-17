@@ -1,0 +1,18 @@
+{
+  "schema": "tracegen_tg_scale_19_snapshot_v1",
+  "snapshot_id": "97affc19539d8eeea79cd903240b4fc6",
+  "mode": "TG_SCALE_19",
+  "diagnostic": true,
+  "production_allowed": false,
+  "certified": false,
+  "current": false,
+  "author": "ASSENTE",
+  "gpt": "ASSENTE",
+  "admitted": 0,
+  "rules_version": "tg-scale-16-1",
+  "input_sha256": "0af2cebbc55556b05e9f0e6b667d9126cfc40a971d3384e1f835139f364b307f",
+  "pdf_sha256": "af2a2b1023b25628bf5ce9c0ddc94b610915a69c8828d1cc8ac1623efe93d603",
+  "footer": "Prova TG-SCALE-19. Nessuna approvazione umana. Non e' la versione ufficiale.",
+  "measures": "Percorsi tipati 546223 · Frammenti in anteprima 2070 · Porte popolate 24/24 · Parole per pagina di testo 151.64 · Approvazione definitiva: non avviata (0)",
+  "added_pieces": 277
+}

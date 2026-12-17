@@ -27,7 +27,20 @@ Non greenfield: ricollegare setaccio, schede LMP, cascata, Qualità su Tracegen 
 ## Must Review (ultimo ZIP 036)
 `Must review/MustReview_036_REVA_Pipeline_20261211_211320_PARTIAL.zip`  
 SHA256 `A05CBDDE0CE1ADA40FD5E26B3E065B5AAC394EC2343529BCD4A0530565FF81AB`  
-Storico. Il pacchetto ufficiale corrente è quello di TG-SCALE-18, sotto.
+Storico. Il pacchetto ufficiale corrente è quello di TG-SCALE-19, sotto.
+
+## 17/12/2026 — TG-SCALE-19 / il lotto rivisto entra, D04 resta aperto
+D04 è **IN_PROGRESS**, non PASS. D05 non è aperta. Nessun LOCK e nessuna promozione a CURRENT.
+Il primo lotto 016 non è mai stato importato: non è in archivio e non è nel libro. Vale solo la revisione R2. Le 366856 combinazioni di prima restano, con lo stesso senso. Se ne aggiungono 179367, tutte tipate. In tutto 546223.
+Sono entrate 277 tessere su 391, 1395 parole. 114 restano fuori: 53 non si agganciano al senso della porta, 22 non chiudono come pezzo, 13 hanno il predicato aperto, 7 un'espansione sospesa, 6 una lettura incerta, 5 un infinito non chiuso, 4 cadono in un senso già pubblicato, 3 una circostanza non chiusa, 1 un accordo sbagliato. Nessuna frase nuova coincide con i 6100 pensieri storici né con una frase già stampata.
+Il libro di prova passa da 9523 a 10918 parole, da 132,26 a 151,64 per pagina. Minimo 62, mediana 150, media 151,64, massimo 270 parole. Forme: minimo 38, mediana 81,5, media 82,56, massimo 126. Nessuna delle 72 pagine di testo è diminuita. Il centro della porta P passa da 37 a 67 parole. Quello della porta H da 56 a 85. Il centro della porta Q resta a 62 ed è ora la pagina più corta.
+Le 21600 parole, circa 300 a pagina, no: ne mancano 10682. Il consiglio è il 21,74 per cento dei pezzi e il 23,95 per cento delle combinazioni. Non è venti. L’approvazione definitiva resta a zero.
+Tre modi di scegliere hanno tenuto le stesse 277 tessere. Il risolutore ha detto OPTIMAL. Non è l’ottimo letterario: è l’insieme intero dei pezzi che rispettano i vincoli, perché nessuno di quei pezzi andava oltre il buco verso le 300 parole.
+Vivo invariato. I PDF delle prove 14, 15, 16, 17 e 18 restano sul disco.
+PDF: `Esperimenti/tg_scale_19/job/Oracolo_TG_SCALE_19.pdf`
+SHA256: `af2a2b1023b25628bf5ce9c0ddc94b610915a69c8828d1cc8ac1623efe93d603`
+ZIP: `Must review/MustReview_TG_SCALE_19_20261217_040625.zip`
+SHA256 ZIP: `826b778ad924c83376ac62bfaf8427292b6f0e3a5f63cbd7d567f121ac73f00d`
 
 ## 17/12/2026 — TG-SCALE-18 / i centri poveri crescono, D04 resta aperto
 D04 è **IN_PROGRESS**, non PASS. D05 non è aperta. Nessun LOCK e nessuna promozione a CURRENT.
@@ -38,7 +51,7 @@ Il consiglio è il 24,21 per cento dei pezzi e il 29,55 per cento delle combinaz
 Vivo invariato. I PDF delle prove 14, 15, 16 e 17 restano sul disco.
 PDF: `Esperimenti/tg_scale_18/job/Oracolo_TG_SCALE_18.pdf`
 SHA256: `591ab45e21c75c1dddf3303d1aba65e9d75c099fae73679f8fcca73b9996d1bc`
-ZIP: `Must review/MustReview_TG_SCALE_18_20261217_030451.zip`
+ZIP: `Evergreen/archive_must_review/MustReview_TG_SCALE_18_20261217_030451.zip`
 SHA256 ZIP: `92acd2d1ff14379684463b8a85ca5e43122d2c00ae492cbff443ffc3277706ee`
 
 ## 17/12/2026 — TG-SCALE-17 / D04 aperto, anteprima più piena
