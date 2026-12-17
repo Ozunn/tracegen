@@ -1,0 +1,329 @@
+{
+  "method": "cp-sat",
+  "selected": 125,
+  "words": 679,
+  "frozen": [
+    "T",
+    "Z"
+  ],
+  "q_center": "P018-Q-V001 non entra: tregua non e' una reggenza dimostrata. Nessuna modifica grammaticale.",
+  "history_screen": {
+    "screened": 1000,
+    "not_screened": 5100,
+    "one_door": 152,
+    "many_doors": 562,
+    "none": 286,
+    "piece_already_printed": 105
+  },
+  "history_note": "6100 inventariati. 1000 con struttura dichiarata provati su un solo incrocio. 5100 senza struttura non assegnati: sarebbe forzare la testa lessicale. Nessun taglio storico entra in questa anteprima.",
+  "doors": [
+    {
+      "door": "A",
+      "eligible": 4,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 0,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "door": "B",
+      "eligible": 9,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 640,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "door": "C",
+      "eligible": 9,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 342,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "door": "D",
+      "eligible": 3,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 0,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "door": "E",
+      "eligible": 6,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 0,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "door": "F",
+      "eligible": 11,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 600,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        11,
+        11,
+        11
+      ]
+    },
+    {
+      "door": "G",
+      "eligible": 1,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 0,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "door": "H",
+      "eligible": 9,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 920,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "door": "J",
+      "eligible": 8,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 528,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "door": "K",
+      "eligible": 6,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 352,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "door": "L",
+      "eligible": 8,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 615,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "door": "M",
+      "eligible": 5,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 164,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "door": "N",
+      "eligible": 6,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 333,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "door": "P",
+      "eligible": 7,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 420,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "door": "Q",
+      "eligible": 7,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 0,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "door": "R",
+      "eligible": 2,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 0,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "door": "S",
+      "eligible": 4,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 0,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "door": "U",
+      "eligible": 5,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 0,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "door": "V",
+      "eligible": 5,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 0,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "door": "W",
+      "eligible": 3,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 0,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "door": "X",
+      "eligible": 5,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 192,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "door": "Y",
+      "eligible": 2,
+      "pairs": 0,
+      "triples": 0,
+      "judged": 0,
+      "status": "OPTIMAL",
+      "same_set": true,
+      "sizes": [
+        2,
+        2,
+        2
+      ]
+    }
+  ]
+}

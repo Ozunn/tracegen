@@ -1090,6 +1090,15 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Test: 60 prove `test_tg_scale*.py`. Impronta prima dell'aggiunta `abe45fd90e2bbb3d349360dbe3514f9fa948ea3a2501e4981ff6fa933687a020`, 546223 su 546223. Poi 684495 su 684495. Dodici prove Q, fra cui i casi che devono fallire. Stazione Libro fotografata.
 - Risultato: 155 tessere, 826 parole. Libro: 11744 parole, 163,11 per pagina, minimo 70, mediana 168, massimo 270, 2225 frammenti. La porta Q sale a 70 e resta la piu' corta. Verso 21600 ne mancano 9856. Non e' il libro.
 
+## 2026-12-17 — TG-SCALE-21 / inventario dei 6100, senza allargare la grammatica
+
+- Problema: il libro cresce poco perche' le tessere nuove sono poche, e i 6100 pensieri gia' scritti non erano stati misurati come possibile recupero.
+- Data: 2026-12-17
+- Fonti: il taglio esplicito gia' usato in D02 (`Esperimenti/tg_scale_04/run_d02.py`): tre pezzi che, uniti, ridanno la frase. Nessuna grammatica nuova. «tregua per» non e' stato aggiunto alla reggenza.
+- Decisione: le porte T e Z non ricevono pezzi. Un pezzo storico entra solo se la sua struttura e' dichiarata e il senso e' quello della porta; provarlo su un solo incrocio non basta per stamparlo. I 5100 senza struttura restano non assegnati. D04 resta IN_PROGRESS.
+- Test: 60 prove `test_tg_scale*.py`. Impronta prima dell'aggiunta `48cbf802c68acd1f6204e4f129757608098bbc12e34594cfacc05fe6aadade79`, 684495 su 684495. Poi 809909 su 809909. T 24960 e Z 19600 invariati. Stazione Libro fotografata.
+- Risultato: 125 tessere del lotto 018, 679 parole. Libro: 12423 parole, 172,54 per pagina, minimo 70. Schermo storico: 1000 provati, 152 su una porta, 562 su piu' porte, 286 su nessuna, 5100 non assegnati. Nessun pezzo storico stampato. Verso 21600 ne mancano 9177. Non e' il libro.
+
 
 
 

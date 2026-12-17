@@ -413,6 +413,7 @@ Flex It + morph-it-ud + **UD aux** + **UD noun modifiers** + allomorfi Morph. Pr
 116. [ ] D04 centri. IN_PROGRESS, non PASS. TG-SCALE-18 aggiunge 123 centri. 9523 parole, 132,26 per pagina, minimo 37, 366856 combinazioni. Soglia 9500 superata. 300 a pagina no. Porta P a 37 parole. D05 non aperto.
 117. [ ] D04 lotto rivisto. IN_PROGRESS, non PASS. TG-SCALE-19 aggiunge 277 tessere. 10918 parole, 151,64 per pagina, minimo 62, 546223 combinazioni. Porta P a 67 parole. Porta Q ferma a 62. 300 a pagina no. D05 non aperto.
 118. [ ] D04 consentire di. IN_PROGRESS, non PASS. TG-SCALE-20 aggiunge 155 tessere. 11744 parole, 163,11 per pagina, minimo 70, 684495 combinazioni. Porta Q a 70 parole, ancora la più corta. 300 a pagina no. Archivio storico non rimescolato. D05 non aperto.
+119. [ ] D04 lotto 018 e inventario dei 6100. IN_PROGRESS, non PASS. TG-SCALE-21 aggiunge 125 tessere. 12423 parole, 172,54 per pagina, minimo 70, 809909 combinazioni. Porte T e Z ferme. Centro Q fermo a 70. I 6100 sono contati, non importati. 300 a pagina no. D05 non aperto.
 
 ## In parole semplici
 

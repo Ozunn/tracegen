@@ -1,0 +1,14 @@
+# Nota editoriale vincolante — 17 dicembre 2026
+
+Fonte: indicazione diretta dell'autore durante la revisione SCALE-20/21: alcuni temi rasentano l'artigianato e non sono coerenti con il libro; dopo il riempimento, verificare se rifare da zero porte come T e Z.
+
+## Decisione dell'autore e traduzione operativa del supervisore
+- Il registro prioritario è filosofico, psicologico, esistenziale, stimolante, riflessivo; consigli diretti e incisivi, varietà di lunghezze e idee; niente manuale di mestiere o di comportamento. Una metafora materiale è lecita se serve un pensiero umano, non se insegna una lavorazione.
+- T (ritmo del lavoro manuale) e Z (mestiere imparato facendo): CANDIDATE_REBUILD_EDITORIAL. In SCALE-21 non aggiungere tessere e non recuperare materiale per queste due porte. Conservare integralmente la prova attuale e tutti i suoi percorsi. Questo congelamento temporaneo è una scelta operativa GPT, non una cancellazione decisa dall'autore.
+- Nessuna delle altre 22 porte è editorialmente approvata. Non dedurre che il numero di parole o la validazione grammaticale provino l'appropriatezza del tema.
+- Dopo il riempimento diagnostico delle altre porte, prima di ogni approvazione, eseguire un audit comparativo delle 24 situazioni con estratti reali (campioni stratificati, incroci deboli, varietà delle idee e delle lunghezze, esempi in PDF). Classificare MANTENERE / RIORIENTARE / CANDIDATA_SOSTITUZIONE, con motivazioni, proposte e decisione autoriale separata. Prestare attenzione anche a eventuali derive tecniche, economiche, operative e a sovrapposizioni tematiche.
+- Non attendere un'impossibile saturazione delle pagine congelate per presentare l'audit: quando le altre 22 porte sono sufficientemente mature, misurare il divario residuo e presentare le sostituzioni. T+Z oggi 1048 parole su sei pagine; con le altre 66 a 300 parole si arriverebbe a 20848, non 21600. Non gonfiare le altre pagine per compensare.
+- I temi sostitutivi non sono ancora decisi. Possibili direzioni da discutere con l'autore (non mandato di implementazione): rapporto con l'incertezza, perdono, identità oltre le aspettative, desiderio e libertà. Verificare che non duplicino le porte esistenti. Se si decide di rifare una porta, nuova versione diagnostica con confronto esplicito tra percorsi mantenuti/persi/nuovi e riequilibrio 80/20; la baseline SCALE-20 e le prove anteriori rimangono recuperabili. Solo dopo autorizzazione esplicita si può sostituire la banca della porta nella nuova anteprima.
+
+## Persistenza
+Copiare questa nota in Evergreen/NOTA_EDITORIALE_PORTE_T_Z.md, collegarla a ROADMAP_DENSITA_TG_SCALE.md (D04, D05 e D06), CURRENT_STATUS.md e prossimo report. Non modificare la decisione senza revisione autoriale. Il vincolo di conservazione della categoria T protetta eventualmente prevista dalla roadmap è distinto dalla lettera T della porta e resta invariato.

@@ -1,0 +1,8 @@
+{
+  "screened": 1000,
+  "not_screened": 5100,
+  "one_door": 152,
+  "many_doors": 562,
+  "none": 286,
+  "piece_already_printed": 105
+}

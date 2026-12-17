@@ -59,6 +59,8 @@ Misure TG-SCALE-15-R2, 17/12/2026. Otto porte nuove misurate insieme. Contratto 
 Misure TG-SCALE-16, 17/12/2026. Nove porte nuove, due strutture con il nucleo già completo. Contratto `tg-scale-16-1`. Le 81703 combinazioni precedenti restano. Le nove entrano come rettangoli, non come banche intere. Anteprima: 24 porte, 6617 parole, 91,9 per pagina, media forme 57,12, 1315 frammenti, ammesse 0. Combinazioni tipate 161677. Consiglio 13,5 per cento. La colonna centrale delle porte nuove sta fra circa sei e otto parole. Non è la densità di 300. D04 non è aperto.
 
 ### D04 — Allocazione globale e crescita reale [IN_PROGRESS]
+Nota editoriale 17/12/2026: le porte T e Z sono ferme in attesa di un audit dell'autore. Non sono cancellate. Vedi `Evergreen/NOTA_EDITORIALE_PORTE_T_Z.md`. La struttura grammaticale T non c'entra con la lettera della porta.
+Misure TG-SCALE-21, 17/12/2026. D04 resta aperto. 125 tessere nuove, 12423 parole, 172,54 per pagina, minimo ancora 70, 809909 combinazioni, ammesse 0. T e Z invariate. I 6100 sono stati contati; solo 1000 con struttura dichiarata sono stati schermati su un incrocio, e nessuno è entrato. 300 a pagina no. D05 non è aperto.
 Misure TG-SCALE-20, 17/12/2026. D04 resta aperto. consentire regge di e non a da solo; l'impronta delle 546223 combinazioni non cambia. Il lotto 017 aggiunge 155 tessere. Libro: 11744 parole, 163,11 per pagina, minimo 70, 684495 combinazioni, ammesse 0. La porta Q sale da 62 a 70 e resta la più corta. 300 a pagina no. L'archivio storico intero non è stato rimescolato. D05 non è aperto.
 Misure TG-SCALE-19, 17/12/2026. D04 resta aperto. Il lotto rivisto aggiunge 277 tessere su 21 porte, senza togliere i 366856 percorsi vecchi. Libro: 10918 parole, 151,64 per pagina, minimo 62, 546223 combinazioni, ammesse 0. La porta P sale da 37 a 67 parole nel centro. La porta Q resta a 62 ed è la pagina più corta. 300 a pagina no. D05 non è aperto.
 Misure TG-SCALE-18, 17/12/2026. D04 resta aperto. I centri di undici porte sono cresciuti senza togliere i percorsi vecchi: 123 centri, 9523 parole, 132,26 per pagina, minimo 37. Soglia 9500 superata. 300 a pagina no. La porta P resta a 37 parole nel centro. D05 non è aperto.
@@ -70,12 +72,14 @@ Misure TG-SCALE-17, 17/12/2026. D04 è aperto e resta parziale. Stessi vincoli p
 Gate: miglior libro diagnostico reale, tendenza non regressiva rispetto alla baseline su medesimi vincoli, o blocker dimostrato con limiti e richieste precise. PDF.
 
 ### D05 — Densità target e originalità [TODO]
+Le porte T e Z restano da audit prima di qualunque sostituzione: `Evergreen/NOTA_EDITORIALE_PORTE_T_Z.md`. D05 non è aperta.
 - [ ] Tutte le 24 porte popolate, ~300 parole per pagina testuale; controllo per pagina non solo media. Quantificare scostamenti dal master e motivarli.
 - [ ] Duplicati globali esatti zero, collisioni full-text controllate, diversità lessicale e concettuale, overlap col riferimento e col patrimonio; no varianti di riempimento.
 - [ ] Inviare pack GPT mirati a deficit misurati; ogni pack è candidato, conteggio effettivo distinto dal teorico.
 Gate: PDF denso leggibile e originale, percorsi effettivi e misure indipendenti; nessuna certificazione automatica. PDF.
 
 ### D06 — Qualità, filosofia e rapporto 80/20 [TODO]
+L'audit delle 24 situazioni, comprese T e Z, sta qui e non è iniziato: `Evergreen/NOTA_EDITORIALE_PORTE_T_Z.md`. D06 non è aperta.
 - [ ] Classificare esattamente intenti dei domini/tuple; verificare proporzione sui testi distinti e recupero T; bilanciare senza sacrificare senso.
 - [ ] Audit stratificato e held-out, revisione degli incroci peggiori, niente prescrizioni dannose o retorica ripetitiva. Campione non prova universale.
 - [ ] Definire con l'autore la revisione scalabile di domini e ancore; non trasformare audit GPT in decisione umana, mantenere UNKNOWN fuori dal rilascio.
