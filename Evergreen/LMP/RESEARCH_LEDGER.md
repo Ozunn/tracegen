@@ -1108,6 +1108,15 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Test: 65 prove `test_tg_scale*.py`. Impronta prima dell'aggiunta `e808ef18ec21269b9ede74b6767223682dd7cc393f9f8bead6be120c32cba8d1`, 809909 su 809909. Poi 3190407 su 3190407. T 24960 e Z 19600 invariati. Stazione Libro fotografata.
 - Risultato: 1302 tessere, 6168 parole. Libro: 18591 parole, 258,21 per pagina, minimo 75, mediana 300, forme medie 125,04. Il centro P resta a 87. Il centro Q sale a 75. Il risolutore e' FEASIBLE, non OPTIMAL. Verso 21600 ne mancano 3009. Verso 300 forme no. Non e' il libro.
 
+## 2026-12-17 — TG-SCALE-23 / i difetti documentati escono solo da una copia
+
+- Problema: le code aggiunte nel libro 22 chiudono per il giudice anche quando non continuano il pensiero, e i centri corti restano corti.
+- Data: 2026-12-17
+- Fonti: Accademia della Crusca, argomento e espansione congruente (nota citata dal mandato). Nel codice, `closed_adjunct` accetta un complemento o una frase con «quando/se» senza chiedere se continua il nucleo precedente. OR-Tools CP-SAT 9.14.6206, gia' presente.
+- Decisione: non cambiare il giudice vivo. Sulla copia, togliere solo le superfici documentate. Tenere le 25 riletture incerte come riletture, non come testo chiaro. Provare i 44 centri su tutte le combinazioni delle altre due colonne. Non allargare le reggenze. Non toccare T e Z. D04 resta IN_PROGRESS.
+- Test: 68 prove `test_tg_scale*.py`. Impronta del libro attivo rimisurata `4a76a0a83be9784cdb07f6d22ab48dc0144abb256f693f9b434ed9c3f24ea5a9`, 3190407 su 3190407, in 944 secondi. Gli 11 esempi negativi restano PASS tecnico. I 10 positivi restano PASS.
+- Risultato: copia non attiva. 34 centri entrano, 10 no (causa: predicato). 69 superfici escono solo dalla copia. 18373 parole, 255,18 per pagina, minimo 99, forme medie 122,97. Percorsi persi 157757, percorsi nuovi 106850. Il libro attivo non cambia. TARGET_FORMS_TO_CONFIRM_AUTHOR. Non e' il libro.
+
 
 
 

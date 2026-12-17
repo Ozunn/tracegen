@@ -1,0 +1,492 @@
+{
+  "review_sentences": [
+    {
+      "id": "A23-ADJ-012",
+      "door": "S",
+      "sentence": [
+        "Un cortile fra case antiche",
+        "può raccontare una storia attraverso le sue forme",
+        "nel riconoscimento di un limite concreto."
+      ]
+    },
+    {
+      "id": "A23-ADJ-014",
+      "door": "S",
+      "sentence": [
+        "Un cortile fra case antiche",
+        "può raccontare una storia attraverso le sue forme",
+        "se corrisponde davvero alle tue priorità."
+      ]
+    },
+    {
+      "id": "A23-ADJ-022",
+      "door": "U",
+      "sentence": [
+        "Una promessa fatta a un amico",
+        "può richiedere una scelta concreta",
+        "anche dopo la fine di un rapporto."
+      ]
+    },
+    {
+      "id": "A23-ADJ-027",
+      "door": "U",
+      "sentence": [
+        "Una promessa fatta a un amico",
+        "può richiedere una scelta concreta",
+        "quando diventa un pretesto per ferire."
+      ]
+    },
+    {
+      "id": "A23-ADJ-029",
+      "door": "U",
+      "sentence": [
+        "Una promessa fatta a un amico",
+        "può richiedere una scelta concreta",
+        "quando un imprevisto ne interrompe il ritmo."
+      ]
+    },
+    {
+      "id": "A23-ADJ-030",
+      "door": "U",
+      "sentence": [
+        "Una promessa fatta a un amico",
+        "può richiedere una scelta concreta",
+        "quando una relazione permette di ridurre il controllo reciproco."
+      ]
+    },
+    {
+      "id": "A23-ADJ-032",
+      "door": "U",
+      "sentence": [
+        "Una promessa fatta a un amico",
+        "può richiedere una scelta concreta",
+        "se il traguardo più grande rimane lontano."
+      ]
+    },
+    {
+      "id": "A23-ADJ-033",
+      "door": "U",
+      "sentence": [
+        "Una promessa fatta a un amico",
+        "può richiedere una scelta concreta",
+        "se rende espliciti i propri limiti."
+      ]
+    },
+    {
+      "id": "A23-ADJ-037",
+      "door": "V",
+      "sentence": [
+        "Dopo una giornata trascorsa in piedi,",
+        "concediti un intervallo di quiete",
+        "alla luce delle priorità che tutela."
+      ]
+    },
+    {
+      "id": "A23-ADJ-041",
+      "door": "V",
+      "sentence": [
+        "Dopo una giornata trascorsa in piedi,",
+        "concediti un intervallo di quiete",
+        "anche attraverso ciò che viene omesso."
+      ]
+    },
+    {
+      "id": "A23-ADJ-043",
+      "door": "V",
+      "sentence": [
+        "Dopo una giornata trascorsa in piedi,",
+        "concediti un intervallo di quiete",
+        "con la soddisfazione per il presente."
+      ]
+    },
+    {
+      "id": "A23-ADJ-045",
+      "door": "V",
+      "sentence": [
+        "Dopo una giornata trascorsa in piedi,",
+        "concediti un intervallo di quiete",
+        "nella disponibilità a correggere i propri errori."
+      ]
+    },
+    {
+      "id": "A23-ADJ-046",
+      "door": "V",
+      "sentence": [
+        "Dopo una giornata trascorsa in piedi,",
+        "concediti un intervallo di quiete",
+        "per qualcosa che non abbia una funzione produttiva."
+      ]
+    },
+    {
+      "id": "A23-ADJ-048",
+      "door": "V",
+      "sentence": [
+        "Dopo una giornata trascorsa in piedi,",
+        "concediti un intervallo di quiete",
+        "quando consente di riconoscere un problema ignorato."
+      ]
+    },
+    {
+      "id": "A23-ADJ-049",
+      "door": "V",
+      "sentence": [
+        "Dopo una giornata trascorsa in piedi,",
+        "concediti un intervallo di quiete",
+        "se hai il consenso della persona interessata."
+      ]
+    },
+    {
+      "id": "A23-ADJ-059",
+      "door": "W",
+      "sentence": [
+        "Quando le entrate sono irregolari,",
+        "controlla le scadenze dei pagamenti previsti",
+        "dopo la fine di un rapporto."
+      ]
+    },
+    {
+      "id": "A23-ADJ-060",
+      "door": "W",
+      "sentence": [
+        "Quando le entrate sono irregolari,",
+        "controlla le scadenze dei pagamenti previsti",
+        "quando i costi ricadono sempre sulle stesse persone."
+      ]
+    },
+    {
+      "id": "A23-ADJ-061",
+      "door": "W",
+      "sentence": [
+        "Quando le entrate sono irregolari,",
+        "controlla le scadenze dei pagamenti previsti",
+        "quando le parole disponibili non bastano."
+      ]
+    },
+    {
+      "id": "A23-ADJ-064",
+      "door": "W",
+      "sentence": [
+        "Quando le entrate sono irregolari,",
+        "controlla le scadenze dei pagamenti previsti",
+        "quando smettiamo di immaginare alternative perfette."
+      ]
+    },
+    {
+      "id": "A23-ADJ-065",
+      "door": "W",
+      "sentence": [
+        "Quando le entrate sono irregolari,",
+        "controlla le scadenze dei pagamenti previsti",
+        "quando una relazione attraversa un conflitto."
+      ]
+    },
+    {
+      "id": "A23-ADJ-068",
+      "door": "Y",
+      "sentence": [
+        "Una pioggia durata più del previsto",
+        "può modificare il programma di una giornata",
+        "con la gratitudine per ciò che termina."
+      ]
+    },
+    {
+      "id": "A23-ADJ-080",
+      "door": "Y",
+      "sentence": [
+        "Una pioggia durata più del previsto",
+        "può modificare il programma di una giornata",
+        "dopo che ne abbiamo compreso le ragioni."
+      ]
+    },
+    {
+      "id": "A23-ADJ-084",
+      "door": "Y",
+      "sentence": [
+        "Una pioggia durata più del previsto",
+        "può modificare il programma di una giornata",
+        "quando lascia spazio alla vita ordinaria."
+      ]
+    },
+    {
+      "id": "A23-ADJ-085",
+      "door": "Y",
+      "sentence": [
+        "Una pioggia durata più del previsto",
+        "può modificare il programma di una giornata",
+        "quando non soddisfa ogni preferenza individuale."
+      ]
+    },
+    {
+      "id": "A23-ADJ-087",
+      "door": "Y",
+      "sentence": [
+        "Una pioggia durata più del previsto",
+        "può modificare il programma di una giornata",
+        "se la direzione è ancora quella desiderata."
+      ]
+    }
+  ],
+  "one_recovered_fragment_per_open_door": [
+    {
+      "door": "A",
+      "role": "circumstance",
+      "sentence": [
+        "Dopo aver ascoltato altre versioni,",
+        "considera",
+        "un bisogno di riconoscimento."
+      ],
+      "text": "Dopo aver ascoltato altre versioni,"
+    },
+    {
+      "door": "B",
+      "role": "circumstance",
+      "sentence": [
+        "Di fronte a un rifiuto,",
+        "una piccola fotografia",
+        "può sorprendere ancora."
+      ],
+      "text": "Di fronte a un rifiuto,"
+    },
+    {
+      "door": "C",
+      "role": "subject",
+      "sentence": [
+        "il dialogo con le influenze.",
+        "può indurci a",
+        "rivedere un'abitudine mentale."
+      ],
+      "text": "il dialogo con le influenze."
+    },
+    {
+      "door": "D",
+      "role": "subject",
+      "sentence": [
+        "I diari di lavoro",
+        "restituiscono",
+        "le tracce della giornata."
+      ],
+      "text": "I diari di lavoro"
+    },
+    {
+      "door": "E",
+      "role": "subject",
+      "sentence": [
+        "il gesto che ha apprezzato.",
+        "custodisce",
+        "un istante felice."
+      ],
+      "text": "il gesto che ha apprezzato."
+    },
+    {
+      "door": "F",
+      "role": "subject",
+      "sentence": [
+        "La delusione per un risultato",
+        "può insegnare a",
+        "riconoscere un limite."
+      ],
+      "text": "La delusione per un risultato"
+    },
+    {
+      "door": "G",
+      "role": "subject",
+      "sentence": [
+        "Il silenzio condiviso",
+        "può favorire",
+        "la fiducia reciproca."
+      ],
+      "text": "Il silenzio condiviso"
+    },
+    {
+      "door": "H",
+      "role": "predicate",
+      "sentence": [
+        "Di fronte a una scelta difficile,",
+        "chiarisci",
+        "le alternative disponibili."
+      ],
+      "text": "chiarisci"
+    },
+    {
+      "door": "J",
+      "role": "circumstance",
+      "sentence": [
+        "Davanti a un bivio,",
+        "l'ombra di una foglia",
+        "può sorprendere in un momento qualunque."
+      ],
+      "text": "Davanti a un bivio,"
+    },
+    {
+      "door": "K",
+      "role": "subject",
+      "sentence": [
+        "il carattere contingente del presente.",
+        "suggerisce",
+        "una composizione nuova."
+      ],
+      "text": "il carattere contingente del presente."
+    },
+    {
+      "door": "L",
+      "role": "circumstance",
+      "sentence": [
+        "Alla luce di nuove informazioni,",
+        "il desiderio di partire",
+        "muta con le circostanze."
+      ],
+      "text": "Alla luce di nuove informazioni,"
+    },
+    {
+      "door": "M",
+      "role": "subject",
+      "sentence": [
+        "Il confronto con un risultato modesto",
+        "non esaurisce",
+        "la storia di una persona."
+      ],
+      "text": "Il confronto con un risultato modesto"
+    },
+    {
+      "door": "N",
+      "role": "circumstance",
+      "sentence": [
+        "Alla fine di una visita,",
+        "una partenza definitiva",
+        "può richiedere un sacrificio personale."
+      ],
+      "text": "Alla fine di una visita,"
+    },
+    {
+      "door": "P",
+      "role": "circumstance",
+      "sentence": [
+        "Alla fine di un lungo periodo,",
+        "difendi",
+        "il diritto di dire di no."
+      ],
+      "text": "Alla fine di un lungo periodo,"
+    },
+    {
+      "door": "Q",
+      "role": "subject",
+      "sentence": [
+        "Il gesto di aprire una porta",
+        "aiuta a",
+        "ascoltare i propri desideri."
+      ],
+      "text": "Il gesto di aprire una porta"
+    },
+    {
+      "door": "R",
+      "role": "circumstance",
+      "sentence": [
+        "Davanti a una scelta reversibile,",
+        "il racconto di una vita diversa",
+        "può mettere in discussione una certezza."
+      ],
+      "text": "Davanti a una scelta reversibile,"
+    },
+    {
+      "door": "S",
+      "role": "subject",
+      "sentence": [
+        "campo dei prossimi tentativi.",
+        "può raccontare una storia attraverso le sue forme",
+        "anche a distanza di decenni."
+      ],
+      "text": "campo dei prossimi tentativi."
+    },
+    {
+      "door": "U",
+      "role": "subject",
+      "sentence": [
+        "Il tuo impegno personale",
+        "può richiedere una scelta concreta",
+        "anche dopo molti mesi."
+      ],
+      "text": "Il tuo impegno personale"
+    },
+    {
+      "door": "V",
+      "role": "command",
+      "sentence": [
+        "Dopo una giornata trascorsa in piedi,",
+        "libera un intervallo di cui",
+        "senza trasformare la fatica in una colpa."
+      ],
+      "text": "libera un intervallo di cui"
+    },
+    {
+      "door": "W",
+      "role": "circumstance",
+      "sentence": [
+        "Durante il lavoro manuale,",
+        "controlla le scadenze dei pagamenti previsti",
+        "senza attribuire un valore morale al reddito."
+      ],
+      "text": "Durante il lavoro manuale,"
+    },
+    {
+      "door": "X",
+      "role": "circumstance",
+      "sentence": [
+        "Davanti a un accordo poco chiaro,",
+        "una confessione rimasta sulla carta",
+        "può avere un significato anche senza essere letto."
+      ],
+      "text": "Davanti a un accordo poco chiaro,"
+    },
+    {
+      "door": "Y",
+      "role": "subject",
+      "sentence": [
+        "Il vento",
+        "può modificare il programma di una giornata",
+        "anche nel giro di poche ore."
+      ],
+      "text": "Il vento"
+    }
+  ],
+  "one_real_example_per_hint_class": {
+    "clitico_o_referente": {
+      "door": "A",
+      "role": "circumstance",
+      "text": "Nel disordine delle bozze,",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    "predicato_finito_nominale": {
+      "door": "A",
+      "role": "object",
+      "text": "i bisogni effettivi del destinatario.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    "chiusura_tronco": {
+      "door": "A",
+      "role": "object",
+      "text": "Il bisogno di apparire sicuri",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    "registro_tecnico": {
+      "door": "F",
+      "role": "subject",
+      "text": "una prova con utenti reali.",
+      "hints": [
+        "registro_tecnico",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    }
+  },
+  "note": "I campioni sono frasi intere di tessere diverse. Non sono i primi scarti della stessa superficie."
+}

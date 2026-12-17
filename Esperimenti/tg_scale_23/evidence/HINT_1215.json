@@ -1,0 +1,5258 @@
+{
+  "schema": "tracegen_hint_1215_v1",
+  "hint_rows": 573,
+  "classes": [
+    "chiusura_tronco",
+    "clitico_o_referente",
+    "predicato_finito_nominale",
+    "registro_tecnico"
+  ],
+  "rows": [
+    {
+      "door": "A",
+      "role": "circumstance",
+      "text": "Nel disordine delle bozze,",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "circumstance",
+      "text": "Quando una soluzione sembra definitiva,",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "circumstance",
+      "text": "Se una decisione ti confonde,",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "predicate",
+      "text": "Riconosci",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "predicate",
+      "text": "riconosci con precisione",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "predicate",
+      "text": "riconosci esplicitamente",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "predicate",
+      "text": "riconosci senza esagerare",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "predicate",
+      "text": "riconosci senza vergogna",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "predicate",
+      "text": "considera senza affidarti soltanto alla prima impressione",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "predicate",
+      "text": "proteggi senza trasformare la distanza in una punizione",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "predicate",
+      "text": "custodisci senza sentirti in debito per questo",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "predicate",
+      "text": "riconosci senza aspettare di essere in difficoltà",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "predicate",
+      "text": "riconosci senza sentirti in debito",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "object",
+      "text": "i bisogni effettivi del destinatario.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "object",
+      "text": "il bisogno altrui di distanza.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "object",
+      "text": "il bisogno che vuoi soddisfare.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "object",
+      "text": "Il bisogno di apparire sicuri",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "object",
+      "text": "Il bisogno di avere ragione",
+      "hints": [
+        "clitico_o_referente",
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "object",
+      "text": "il bisogno di favori personali.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "object",
+      "text": "Il bisogno di proteggere qualcuno",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "object",
+      "text": "Il bisogno di una spiegazione",
+      "hints": [
+        "clitico_o_referente",
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "object",
+      "text": "Il tempo dedicato a qualcuno",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "object",
+      "text": "il tempo dedicato alle relazioni.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "object",
+      "text": "Il tempo trascorso a imparare",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "object",
+      "text": "La distanza da un evento",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "object",
+      "text": "La distanza di un anno",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "object",
+      "text": "La libertà di modificare un piano non",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "object",
+      "text": "la ragione iniziale di un progetto",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "object",
+      "text": "le ragioni presenti con quelle passate.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "object",
+      "text": "le richieste di persone differenti.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "object",
+      "text": "un piccolo spazio di attenzione.",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "object",
+      "text": "una distanza che non lo disturbi.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "object",
+      "text": "una distanza dalle convinzioni passate.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "A",
+      "role": "object",
+      "text": "una richiesta di aiuto specifica.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "B",
+      "role": "circumstance",
+      "text": "Durante una spiegazione complessa,",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "B",
+      "role": "circumstance",
+      "text": "Fra persone che si conoscono bene,",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "B",
+      "role": "circumstance",
+      "text": "Quando una decisione ti mette in difficoltà,",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "B",
+      "role": "subject",
+      "text": "Il ricordo di un errore",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "B",
+      "role": "subject",
+      "text": "Il ricordo di un profumo",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "B",
+      "role": "subject",
+      "text": "la scelta degli esperimenti successivi.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "B",
+      "role": "subject",
+      "text": "la voce degli ambienti familiari.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "B",
+      "role": "subject",
+      "text": "la voce del mondo esterno.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "B",
+      "role": "subject",
+      "text": "Una scelta compresa in ritardo",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "B",
+      "role": "subject",
+      "text": "una domanda sul senso delle parole",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "B",
+      "role": "predicate",
+      "text": "può cambiare la direzione di una domanda.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "C",
+      "role": "subject",
+      "text": "il dialogo con le influenze.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "C",
+      "role": "subject",
+      "text": "il dubbio su un ricordo.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "C",
+      "role": "subject",
+      "text": "il lavoro apparentemente più libero.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "C",
+      "role": "subject",
+      "text": "Il lavoro di un giardino",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "C",
+      "role": "subject",
+      "text": "il lavoro nascosto negli oggetti.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "C",
+      "role": "subject",
+      "text": "il lavoro silenzioso della pazienza.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "C",
+      "role": "subject",
+      "text": "La disponibilità a cambiare idea",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "C",
+      "role": "subject",
+      "text": "La disponibilità a chiedere aiuto",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "C",
+      "role": "subject",
+      "text": "la disponibilità a riconoscere una fatica.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "C",
+      "role": "subject",
+      "text": "la disponibilità a tentare ancora.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "C",
+      "role": "subject",
+      "text": "La disponibilità di una seconda strada",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "C",
+      "role": "subject",
+      "text": "la libertà di cambiare domanda.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "C",
+      "role": "subject",
+      "text": "La libertà di cominciare vale",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "C",
+      "role": "subject",
+      "text": "La libertà di modificare un piano",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "C",
+      "role": "subject",
+      "text": "La libertà di un individuo",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "C",
+      "role": "subject",
+      "text": "Un lavoro fatto con le mani",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "C",
+      "role": "predicate",
+      "text": "Lascia un margine di tempo per",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "C",
+      "role": "object",
+      "text": "Ascoltare una testimonianza distante dalle proprie esperienze",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "C",
+      "role": "object",
+      "text": "comprendere le ragioni altrui.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "C",
+      "role": "object",
+      "text": "riconoscere ciò che abbiamo già.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "C",
+      "role": "object",
+      "text": "riconoscere gli interessi comuni.",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "C",
+      "role": "object",
+      "text": "riconoscere i progressi intermedi.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "C",
+      "role": "object",
+      "text": "riconoscere un disagio non espresso.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "C",
+      "role": "object",
+      "text": "distinguere la fretta dal bisogno.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "C",
+      "role": "object",
+      "text": "ascoltare ciò che mettiamo a tacere.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "subject",
+      "text": "I diari di lavoro",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "subject",
+      "text": "I gesti condivisi",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "subject",
+      "text": "I gesti consapevoli",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "subject",
+      "text": "I gesti di cura",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "subject",
+      "text": "I gesti di riconciliazione",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "subject",
+      "text": "I gesti prevedibili",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "subject",
+      "text": "I gesti reciproci",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "subject",
+      "text": "I gesti responsabili",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "subject",
+      "text": "I piccoli gesti",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "subject",
+      "text": "i ricordi dal paesaggio.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "subject",
+      "text": "i ricordi di un conflitto.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "subject",
+      "text": "Le fotografie senza data",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "subject",
+      "text": "le immagini alle emozioni.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "subject",
+      "text": "le immagini della notte.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "subject",
+      "text": "le immagini familiari di sé.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "subject",
+      "text": "le immagini troppo semplici di sé.",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "subject",
+      "text": "Le lettere mai spedite",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "subject",
+      "text": "Le lettere private",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "subject",
+      "text": "le prime immagini della fiducia.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "subject",
+      "text": "le voci meno ascoltate.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "subject",
+      "text": "le voci ricordate.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "object",
+      "text": "il nome delle persone ritratte.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "object",
+      "text": "la domanda sulla responsabilità.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "object",
+      "text": "la scena che ricordi.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "object",
+      "text": "la scena di un incontro.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "object",
+      "text": "La tua prossima domanda",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "object",
+      "text": "Le domande dei bambini",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "object",
+      "text": "le domande di un viaggio.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "object",
+      "text": "le domande senza testimoni.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "object",
+      "text": "le tracce delle persone passate.",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "object",
+      "text": "Una domanda ancora aperta",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "object",
+      "text": "Una domanda ben formulata",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "object",
+      "text": "una domanda ben posta",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "object",
+      "text": "Una domanda del pubblico",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "object",
+      "text": "una domanda più precisa.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "object",
+      "text": "una domanda sulle prove disponibili.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "object",
+      "text": "Una domanda troppo ampia",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "D",
+      "role": "object",
+      "text": "una scena da un dettaglio.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "subject",
+      "text": "il gesto che ha apprezzato.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "subject",
+      "text": "Il profumo di un pane",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "subject",
+      "text": "il ritratto di una stagione.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "subject",
+      "text": "Il tuo percorso verso casa",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "subject",
+      "text": "la memoria che lo sostiene.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "subject",
+      "text": "la memoria di un affetto.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "subject",
+      "text": "la memoria di un beneficio ricevuto.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "subject",
+      "text": "La memoria di un gioco",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "subject",
+      "text": "un gesto che la rinnova.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "subject",
+      "text": "un gesto concreto di riparazione.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "subject",
+      "text": "Un gesto di aiuto reciproco",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "subject",
+      "text": "un gesto di attenzione condivisa.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "subject",
+      "text": "Un gesto di giustizia tardivo",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "subject",
+      "text": "Un gesto inatteso di aiuto",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "subject",
+      "text": "Un gesto ripetuto senza attenzione",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "predicate",
+      "text": "conserva attraverso le superfici",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "predicate",
+      "text": "conserva per la revisione",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "predicate",
+      "text": "mantiene",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "predicate",
+      "text": "mantiene comunque",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "predicate",
+      "text": "mantiene ugualmente",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "predicate",
+      "text": "può evocare attraverso un'associazione imprevedibile",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "object",
+      "text": "Il ricordo di un consiglio",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "object",
+      "text": "Il ricordo di un favore",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "object",
+      "text": "Il ricordo di un gesto semplice",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "object",
+      "text": "Il ricordo di un luogo",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "object",
+      "text": "Il ricordo di una paura",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "object",
+      "text": "Il ricordo di una risata",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "object",
+      "text": "Il ricordo di una scelta",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "object",
+      "text": "Il silenzio di una biblioteca",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "object",
+      "text": "Il silenzio di una fonte",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "object",
+      "text": "Il silenzio fra due epoche",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "object",
+      "text": "La voce di una strada affollata",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "object",
+      "text": "le tracce di un lungo movimento.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "E",
+      "role": "object",
+      "text": "una voce alle persone meno ascoltate.",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "F",
+      "role": "subject",
+      "text": "La delusione per un risultato",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "F",
+      "role": "subject",
+      "text": "la fatica di dover sembrare invulnerabili.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "F",
+      "role": "subject",
+      "text": "La perdita di un'abitudine",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "F",
+      "role": "subject",
+      "text": "la prova concreta di un cambiamento possibile.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "F",
+      "role": "subject",
+      "text": "la rinuncia a ogni principio.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "F",
+      "role": "subject",
+      "text": "la rinuncia a prestigio.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "F",
+      "role": "subject",
+      "text": "La rinuncia a un vantaggio",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "F",
+      "role": "subject",
+      "text": "la rinuncia a un vantaggio personale.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "F",
+      "role": "subject",
+      "text": "la rinuncia a una parte del controllo.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "F",
+      "role": "subject",
+      "text": "la rinuncia alla propria libertà.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "F",
+      "role": "subject",
+      "text": "un ostacolo al tuo impegno.",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "F",
+      "role": "subject",
+      "text": "una prova a basso costo.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "F",
+      "role": "subject",
+      "text": "una prova capace di smentirla.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "F",
+      "role": "subject",
+      "text": "una prova con utenti reali.",
+      "hints": [
+        "registro_tecnico",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "F",
+      "role": "subject",
+      "text": "una prova continua di fedeltà.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "F",
+      "role": "subject",
+      "text": "una prova della propria costanza.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "F",
+      "role": "subject",
+      "text": "una prova di comprensione autonoma.",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "F",
+      "role": "subject",
+      "text": "una prova di durata limitata.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "F",
+      "role": "object",
+      "text": "riconoscere i limiti delle nostre certezze.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "F",
+      "role": "object",
+      "text": "Riconoscere il costo di un impegno",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "F",
+      "role": "object",
+      "text": "Separare un desiderio da una necessità",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "subject",
+      "text": "Il silenzio condiviso",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "subject",
+      "text": "Il silenzio imposto",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "subject",
+      "text": "Il silenzio istituzionale",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "subject",
+      "text": "Il silenzio musicale",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "subject",
+      "text": "Il silenzio punitivo",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "subject",
+      "text": "Il silenzio volontario",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "subject",
+      "text": "La confidenza reciproca",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "subject",
+      "text": "La disponibilità continua",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "subject",
+      "text": "La prossima domanda",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "subject",
+      "text": "La prossima visita",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "subject",
+      "text": "la scelta apparentemente libera.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "subject",
+      "text": "La scelta reversibile",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "subject",
+      "text": "ogni confidenza pubblica.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "subject",
+      "text": "Un accordo solo apparente",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "subject",
+      "text": "un aiuto non desiderato.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "subject",
+      "text": "Un aiuto non richiesto",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "subject",
+      "text": "un ascolto meno condizionato.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "subject",
+      "text": "un disaccordo più preciso.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "subject",
+      "text": "un invito non indispensabile.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "subject",
+      "text": "una correzione più precisa.",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "subject",
+      "text": "una parola non detta",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "subject",
+      "text": "una risposta meno difensiva.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "subject",
+      "text": "una scelta espressiva precisa.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "subject",
+      "text": "Una scelta non convenzionale",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "subject",
+      "text": "Una scelta ormai irreversibile",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "subject",
+      "text": "una spiegazione apparentemente completa.",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "predicate",
+      "text": "sostiene",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "predicate",
+      "text": "sostiene spesso",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "predicate",
+      "text": "stimola",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "Il dialogo",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "Il dialogo autentico",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "La collaborazione",
+      "hints": [
+        "clitico_o_referente",
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "La collaborazione creativa",
+      "hints": [
+        "clitico_o_referente",
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "La convivenza",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "La fiducia ricostruita lentamente",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "La partecipazione",
+      "hints": [
+        "clitico_o_referente",
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "La partecipazione diseguale",
+      "hints": [
+        "clitico_o_referente",
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "La prima amicizia",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "La propria sensibilità",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "La prossima collaborazione",
+      "hints": [
+        "clitico_o_referente",
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "La reciprocità",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "La responsabilità",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "La responsabilità asimmetrica",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "La responsabilità collettiva",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "La responsabilità condivisa",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "La responsabilità pubblica",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "La riconciliazione",
+      "hints": [
+        "clitico_o_referente",
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "La serenità",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "La serenità momentanea",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "La trasparenza",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "La trasparenza tecnica",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "La tua attenzione",
+      "hints": [
+        "clitico_o_referente",
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "La tua partecipazione",
+      "hints": [
+        "clitico_o_referente",
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "La vicinanza autentica",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "La vicinanza geografica",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "La vicinanza scelta",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "Le amicizie mature",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "Le amicizie sincere",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "Le attenzioni rispettose",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "Le attenzioni spontanee",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "Le collaborazioni inattese",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "le stime improvvisate.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "Le stime prudenti",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "Un'attenzione concreta",
+      "hints": [
+        "clitico_o_referente",
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "Un'attenzione condivisa",
+      "hints": [
+        "clitico_o_referente",
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "un'attenzione non dichiarata.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "una comprensione corretta.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "Una pazienza artigiana",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "Una responsabilità assunta liberamente",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "Una responsabilità non riconosciuta",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "G",
+      "role": "object",
+      "text": "una stima più realistica.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "H",
+      "role": "predicate",
+      "text": "chiarisci",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "H",
+      "role": "predicate",
+      "text": "chiarisci con calma",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "H",
+      "role": "object",
+      "text": "i rischi di una scelta.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "H",
+      "role": "object",
+      "text": "il bisogno di riparare un errore.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "H",
+      "role": "object",
+      "text": "il costo delle correzioni necessarie.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "H",
+      "role": "object",
+      "text": "il costo di un disaccordo non affrontato.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "H",
+      "role": "object",
+      "text": "il costo di una promessa.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "H",
+      "role": "object",
+      "text": "il rischio di accordi soltanto apparenti.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "H",
+      "role": "object",
+      "text": "il rischio di conclusioni premature.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "H",
+      "role": "object",
+      "text": "il rischio di discutere problemi differenti.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "H",
+      "role": "object",
+      "text": "il rischio di essere smentita.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "H",
+      "role": "object",
+      "text": "il rischio di un primo tentativo.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "H",
+      "role": "object",
+      "text": "il rischio di una delusione reciproca.",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "H",
+      "role": "object",
+      "text": "il sostegno di una figura competente.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "H",
+      "role": "object",
+      "text": "Il tuo criterio di equità",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "H",
+      "role": "object",
+      "text": "Il tuo criterio di successo",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "H",
+      "role": "object",
+      "text": "le ragioni di una pausa precedente.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "H",
+      "role": "object",
+      "text": "le responsabilità che esso comporta.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "J",
+      "role": "circumstance",
+      "text": "Durante una decisione collettiva,",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "J",
+      "role": "subject",
+      "text": "il movimento di ciò che non vediamo.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "J",
+      "role": "subject",
+      "text": "il profilo delle giornate trascorse.",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "J",
+      "role": "subject",
+      "text": "il profilo di un progetto.",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "J",
+      "role": "subject",
+      "text": "la forma della prossima primavera.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "J",
+      "role": "subject",
+      "text": "la forma di un gesto.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "J",
+      "role": "subject",
+      "text": "la forma di un manufatto.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "J",
+      "role": "subject",
+      "text": "La forma di un oggetto",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "J",
+      "role": "subject",
+      "text": "un movimento tra le foglie",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "J",
+      "role": "subject",
+      "text": "un odore difficile da dimenticare.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "J",
+      "role": "subject",
+      "text": "un ramo mosso dal vento",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "J",
+      "role": "subject",
+      "text": "un suono rimasto in secondo piano.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "J",
+      "role": "subject",
+      "text": "una forma compatibile con le tue risorse.",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "J",
+      "role": "subject",
+      "text": "una forma di conoscenza del mondo.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "J",
+      "role": "subject",
+      "text": "una forma di memoria pratica.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "J",
+      "role": "predicate",
+      "text": "diventa visibile soprattutto quando",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "J",
+      "role": "predicate",
+      "text": "offre un primo margine",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "J",
+      "role": "predicate",
+      "text": "offre una direzione precisa",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "J",
+      "role": "predicate",
+      "text": "può suggerire a partire da una semplice intuizione",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "K",
+      "role": "subject",
+      "text": "il carattere contingente del presente.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "K",
+      "role": "subject",
+      "text": "il dettaglio di un lavoro.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "K",
+      "role": "subject",
+      "text": "il materiale di future memorie.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "K",
+      "role": "subject",
+      "text": "il racconto che facciamo di noi.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "K",
+      "role": "subject",
+      "text": "il segno di un passaggio.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "K",
+      "role": "subject",
+      "text": "il segno di una giornata precisa.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "K",
+      "role": "subject",
+      "text": "Il tuo racconto di un disagio",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "K",
+      "role": "subject",
+      "text": "Il tuo racconto di un fatto",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "K",
+      "role": "subject",
+      "text": "la promessa materiale di altre stagioni.",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "K",
+      "role": "subject",
+      "text": "un dettaglio che credevamo perduto.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "K",
+      "role": "subject",
+      "text": "un dettaglio da esaminare senza fretta.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "K",
+      "role": "subject",
+      "text": "un diverso ritmo al gesto.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "K",
+      "role": "subject",
+      "text": "un motivo per smettere di cercare.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "K",
+      "role": "subject",
+      "text": "un oggetto adatto a un bisogno.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "K",
+      "role": "subject",
+      "text": "Un oggetto lasciato fuori posto",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "K",
+      "role": "subject",
+      "text": "un ritmo compatibile con le condizioni attuali.",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "K",
+      "role": "predicate",
+      "text": "propone",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "K",
+      "role": "object",
+      "text": "La ricerca del bene comune",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "K",
+      "role": "object",
+      "text": "la ricerca di un accordo.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "K",
+      "role": "object",
+      "text": "la ricerca di un caso concreto.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "K",
+      "role": "object",
+      "text": "la ricerca di una risposta specifica.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "K",
+      "role": "object",
+      "text": "La ricerca di una soluzione migliore",
+      "hints": [
+        "clitico_o_referente",
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "K",
+      "role": "object",
+      "text": "la storia che permette di raccontare.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "K",
+      "role": "object",
+      "text": "un metodo compatibile con le tue risorse.",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "K",
+      "role": "object",
+      "text": "una lettura meno difensiva dei fatti.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "K",
+      "role": "object",
+      "text": "una sequenza di impegni inutili.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "L",
+      "role": "circumstance",
+      "text": "In una situazione poco familiare,",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "L",
+      "role": "circumstance",
+      "text": "Quando una soluzione sembra ovvia,",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "L",
+      "role": "circumstance",
+      "text": "Se una spiegazione sembra ovvia,",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "L",
+      "role": "subject",
+      "text": "Il bisogno di essere compresi non",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "L",
+      "role": "subject",
+      "text": "il desiderio dal bisogno di approvazione.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "L",
+      "role": "subject",
+      "text": "Il desiderio di lasciare una traccia",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "L",
+      "role": "subject",
+      "text": "Il rispetto per il lavoro altrui",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "L",
+      "role": "subject",
+      "text": "il senso di una vecchia rinuncia.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "L",
+      "role": "subject",
+      "text": "La paura di perdere il controllo",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "L",
+      "role": "subject",
+      "text": "La vergogna di una preferenza",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "L",
+      "role": "subject",
+      "text": "un desiderio altrui in un obbligo personale.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "L",
+      "role": "subject",
+      "text": "un interesse per gli ambienti familiari.",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "L",
+      "role": "subject",
+      "text": "un legame da un vincolo imposto.",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "L",
+      "role": "subject",
+      "text": "una vecchia paura nelle giuste proporzioni.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "L",
+      "role": "predicate",
+      "text": "Lascia un margine di tempo",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "L",
+      "role": "predicate",
+      "text": "richiede attenzione ai ritmi",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "L",
+      "role": "predicate",
+      "text": "richiede attenzione anche a chi",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "L",
+      "role": "predicate",
+      "text": "richiede discrezione anche dopo",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "subject",
+      "text": "Il confronto con un risultato modesto",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "subject",
+      "text": "Il confronto con una difficoltà reale",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "subject",
+      "text": "il giudizio sulle occasioni successive.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "subject",
+      "text": "il risultato di attese prolungate.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "subject",
+      "text": "il risultato di molte condizioni favorevoli.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "subject",
+      "text": "Il risultato di un esperimento",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "subject",
+      "text": "la misura delle ambizioni iniziali.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "subject",
+      "text": "la misura di una distanza.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "subject",
+      "text": "la misura di una vicinanza.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "subject",
+      "text": "la propria misura del successo.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "subject",
+      "text": "La tua reazione più intensa",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "subject",
+      "text": "la valutazione personale delle conseguenze.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "subject",
+      "text": "un confronto con i comportamenti quotidiani.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "subject",
+      "text": "un confronto con una persona competente.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "subject",
+      "text": "un confronto con una persona fidata.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "subject",
+      "text": "un esame delle procedure utilizzate.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "subject",
+      "text": "una misura di protezione proporzionata.",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "subject",
+      "text": "una risposta priva di pressioni.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "subject",
+      "text": "una valutazione delle proprie possibilità.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "subject",
+      "text": "Una valutazione di te stesso",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "predicate",
+      "text": "non cancella necessariamente",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "object",
+      "text": "Il coraggio di fare una domanda",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "object",
+      "text": "il valore di ciò che sappiamo già.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "object",
+      "text": "La capacità di abbandonare un piano",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "object",
+      "text": "La capacità di adattare un obiettivo",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "object",
+      "text": "La capacità di correggere un errore",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "object",
+      "text": "La capacità di decidere sotto pressione",
+      "hints": [
+        "clitico_o_referente",
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "object",
+      "text": "La capacità di distinguere i propri desideri",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "object",
+      "text": "La capacità di nominare un sentimento",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "object",
+      "text": "la capacità di riconoscere i propri confini.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "object",
+      "text": "La capacità di sostenere un impegno",
+      "hints": [
+        "chiusura_tronco",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "M",
+      "role": "object",
+      "text": "un valore senza bisogno di applausi.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "circumstance",
+      "text": "Quando una spiegazione sembra convincente,",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "circumstance",
+      "text": "Quando una stagione finisce,",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "circumstance",
+      "text": "Se una decisione può attendere,",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "subject",
+      "text": "Il cambiamento di un ritmo",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "subject",
+      "text": "Il cambiamento di una consuetudine",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "subject",
+      "text": "Il cambiamento di una relazione",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "subject",
+      "text": "il passaggio fra due ritmi.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "subject",
+      "text": "il rifiuto indiscriminato delle informazioni.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "subject",
+      "text": "l'accettazione di ogni richiesta.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "subject",
+      "text": "L'accettazione di un tratto personale",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "subject",
+      "text": "l'accordo su ogni altra questione.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "subject",
+      "text": "La conclusione di un'opera",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "subject",
+      "text": "la trasformazione delle categorie interpretative.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "subject",
+      "text": "la trasformazione di un paesaggio.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "subject",
+      "text": "La tua decisione di ripartire",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "subject",
+      "text": "La tua decisione più difficile",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "subject",
+      "text": "un cambiamento nelle condizioni del tentativo.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "subject",
+      "text": "Un impegno mantenuto senza testimoni",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "subject",
+      "text": "Un progetto per il futuro",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "subject",
+      "text": "un rifiuto espresso con calma.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "subject",
+      "text": "una conclusione già ragionevole.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "subject",
+      "text": "Una decisione con effetti collettivi",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "subject",
+      "text": "Una decisione fondata sui valori",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "subject",
+      "text": "una decisione implicita sui valori.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "subject",
+      "text": "Una decisione presa in comune",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "subject",
+      "text": "una decisione presa nella fretta.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "subject",
+      "text": "Una decisione presa per imitazione",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "subject",
+      "text": "Una decisione rimasta in sospeso",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "subject",
+      "text": "una svolta senza annuncio.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "predicate",
+      "text": "comporta conseguenze difficili da prevedere.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "predicate",
+      "text": "incontra una situazione concreta.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "predicate",
+      "text": "non obbliga gli altri",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "predicate",
+      "text": "richiede attenzione anche a ciò",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "predicate",
+      "text": "richiede attenzione anche quando",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "N",
+      "role": "predicate",
+      "text": "richiede piccoli gesti di manutenzione.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "P",
+      "role": "object",
+      "text": "il tempo che hai a disposizione.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "P",
+      "role": "object",
+      "text": "la possibilità di esprimere un rifiuto.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "P",
+      "role": "object",
+      "text": "la possibilità di sottrarsi a una falsa alternativa.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "P",
+      "role": "object",
+      "text": "la possibilità di un consenso libero.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "P",
+      "role": "object",
+      "text": "la possibilità di un dettaglio inesatto.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "P",
+      "role": "object",
+      "text": "la possibilità di un progresso concreto.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "P",
+      "role": "object",
+      "text": "la possibilità di una verifica successiva.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "P",
+      "role": "object",
+      "text": "lo spazio per una conversazione futura.",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "P",
+      "role": "object",
+      "text": "lo stesso spazio di una forte.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "P",
+      "role": "object",
+      "text": "un bisogno oltre il proprio interesse.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "P",
+      "role": "object",
+      "text": "un tempo per le attività trascurate.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "P",
+      "role": "object",
+      "text": "uno spazio libero dalle vecchie aspettative.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Q",
+      "role": "subject",
+      "text": "Il gesto di aprire una porta",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Q",
+      "role": "subject",
+      "text": "Il tuo prossimo gesto di cura",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Q",
+      "role": "subject",
+      "text": "l'incontro con la realtà del risultato.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Q",
+      "role": "subject",
+      "text": "La cura dei beni comuni",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Q",
+      "role": "subject",
+      "text": "la cura delle fasi meno visibili.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Q",
+      "role": "subject",
+      "text": "la cura delle persone meno ascoltate.",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Q",
+      "role": "subject",
+      "text": "La cura delle piccole cose",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Q",
+      "role": "subject",
+      "text": "La cura di un bene condiviso",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Q",
+      "role": "subject",
+      "text": "La cura di un impegno",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Q",
+      "role": "subject",
+      "text": "La musica di una stagione",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Q",
+      "role": "subject",
+      "text": "la scelta di un esempio concreto",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Q",
+      "role": "subject",
+      "text": "La tua giornata di riposo",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Q",
+      "role": "subject",
+      "text": "un incontro diverso con il paesaggio.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Q",
+      "role": "subject",
+      "text": "un incontro in una prestazione.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Q",
+      "role": "subject",
+      "text": "un intervallo prima della risposta.",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Q",
+      "role": "subject",
+      "text": "un momento di osservazione senza giudizio.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Q",
+      "role": "subject",
+      "text": "una pausa per ciò che ami.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Q",
+      "role": "object",
+      "text": "distinguere i desideri dalle abitudini.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Q",
+      "role": "object",
+      "text": "riconoscere i nostri bisogni.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Q",
+      "role": "object",
+      "text": "riconoscere le priorità dimenticate.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Q",
+      "role": "object",
+      "text": "rispettare i nostri ritmi.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "circumstance",
+      "text": "Quando un'opzione sembra inevitabile,",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "circumstance",
+      "text": "Quando una conversazione si interrompe,",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "circumstance",
+      "text": "Quando una decisione riguarda altri,",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "circumstance",
+      "text": "Quando una soluzione non funziona,",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "circumstance",
+      "text": "Se una soluzione si ripete,",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "subject",
+      "text": "Il confronto con i risultati",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "subject",
+      "text": "il confronto con una fonte indipendente.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "subject",
+      "text": "Il confronto con una sconfitta",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "subject",
+      "text": "il confronto fra opzioni diverse.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "subject",
+      "text": "il confronto ingiusto con il presente.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "subject",
+      "text": "il proprio punto di partenza.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "subject",
+      "text": "Il racconto di un amico",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "subject",
+      "text": "Il tuo racconto di oggi",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "subject",
+      "text": "la correzione della biografia paterna.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "subject",
+      "text": "la ricostruzione di un episodio.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "subject",
+      "text": "Un confronto con i fatti",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "subject",
+      "text": "un confronto con una prospettiva competente.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "subject",
+      "text": "un confronto realistico con le capacità.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "subject",
+      "text": "un punto di vista alternativo.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "subject",
+      "text": "un punto di vista assente.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "subject",
+      "text": "Un punto di vista diverso",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "subject",
+      "text": "Un punto di vista insolito",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "subject",
+      "text": "una breve riflessione sulle lezioni apprese.",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "subject",
+      "text": "una descrizione fedele ai fatti.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "subject",
+      "text": "una descrizione letterale della realtà.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "subject",
+      "text": "una descrizione nelle tue parole.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "subject",
+      "text": "una lettura parziale degli eventi.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "predicate",
+      "text": "chiarisci la situazione prima",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "predicate",
+      "text": "non rende inutile quella",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "predicate",
+      "text": "può dare origine a una scoperta.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "predicate",
+      "text": "può rendere invisibili costi",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "predicate",
+      "text": "può suggerire una direzione diversa.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "predicate",
+      "text": "rende più comprensibili alcune",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "predicate",
+      "text": "rende più distinguibili i concetti.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "predicate",
+      "text": "segnali privi di parole.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "R",
+      "role": "predicate",
+      "text": "può chiarire una ragione dimenticata.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "S",
+      "role": "subject",
+      "text": "campo dei prossimi tentativi.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "S",
+      "role": "subject",
+      "text": "campo delle interpretazioni disponibili.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "S",
+      "role": "subject",
+      "text": "campo delle scelte possibili.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "S",
+      "role": "subject",
+      "text": "il campo dei prossimi tentativi.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "S",
+      "role": "subject",
+      "text": "il campo della ricerca.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "S",
+      "role": "subject",
+      "text": "il campo delle confessioni.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "S",
+      "role": "subject",
+      "text": "il campo delle interpretazioni disponibili.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "S",
+      "role": "subject",
+      "text": "il campo delle scelte possibili.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "S",
+      "role": "subject",
+      "text": "il campo di una ricerca.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "S",
+      "role": "subject",
+      "text": "la scala delle urgenze.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "S",
+      "role": "subject",
+      "text": "La stanza di lavoro",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "S",
+      "role": "subject",
+      "text": "strada personale di conoscenza.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "S",
+      "role": "subject",
+      "text": "strada troppo difficile da soli.",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "S",
+      "role": "subject",
+      "text": "un campo lontano dalle abitudini.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "S",
+      "role": "subject",
+      "text": "Una piazza quasi deserta",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "S",
+      "role": "subject",
+      "text": "una strada meno prevedibile.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "S",
+      "role": "subject",
+      "text": "una strada personale di conoscenza.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "S",
+      "role": "subject",
+      "text": "una strada troppo difficile da soli.",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "S",
+      "role": "predication",
+      "text": "mostra una versione parziale di ciò",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "S",
+      "role": "predication",
+      "text": "racconta attraverso gli oggetti ciò",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "S",
+      "role": "predication",
+      "text": "non costituisce una ragione per negare",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "S",
+      "role": "adjunct",
+      "text": "di rendere invisibili i bisogni altrui.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "S",
+      "role": "adjunct",
+      "text": "in ragioni che gli altri ignorano.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "S",
+      "role": "adjunct",
+      "text": "Se un accordo è ingiusto, prova",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "S",
+      "role": "adjunct",
+      "text": "Se una decisione può attendere, usa",
+      "hints": [
+        "clitico_o_referente",
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "S",
+      "role": "adjunct",
+      "text": "Se una soluzione si ripete, prova",
+      "hints": [
+        "clitico_o_referente",
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "subject",
+      "text": "Il tuo impegno personale",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "subject",
+      "text": "Il tuo impegno professionale",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "subject",
+      "text": "l'impegno che intendi assumere.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "subject",
+      "text": "l'impegno necessario per utilizzarlo bene.",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "subject",
+      "text": "Un accordo raggiunto per stanchezza",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "subject",
+      "text": "Un impegno assunto liberamente",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "subject",
+      "text": "un impegno da una costrizione.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "subject",
+      "text": "un impegno diventato insostenibile.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "subject",
+      "text": "Un impegno non sostenibile",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "subject",
+      "text": "un impegno non urgente.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "subject",
+      "text": "un impegno ormai inutile.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "subject",
+      "text": "Un impegno per domani",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "subject",
+      "text": "Un impegno preso liberamente",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "subject",
+      "text": "un impegno rimasto invisibile.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "subject",
+      "text": "Un impegno senza confini",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "subject",
+      "text": "un impegno spesso invisibile.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "subject",
+      "text": "Un impegno troppo ampio",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "subject",
+      "text": "Un impegno troppo faticoso",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "subject",
+      "text": "Una parola di comprensione",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "subject",
+      "text": "Una parola scelta con attenzione",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "subject",
+      "text": "Una promessa a se stessi",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "subject",
+      "text": "Una promessa difficile da mantenere",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "subject",
+      "text": "una promessa ormai senza testimoni",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "predication",
+      "text": "conserva attraverso le superfici tracce",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "predication",
+      "text": "dovrà sostenerne le conseguenze.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "predication",
+      "text": "merita una valutazione distinta da chi",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "predication",
+      "text": "può diventare una piccola gioia.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "predication",
+      "text": "può rendere visibili dettagli trascurati.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "adjunct",
+      "text": "con la stessa attenzione delle notizie contrarie.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "adjunct",
+      "text": "quando ostacola l'esperienza di chi usa l'oggetto.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "adjunct",
+      "text": "quando un imprevisto ne interrompe il ritmo.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "adjunct",
+      "text": "quando una relazione permette di ridurre il controllo reciproco.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "U",
+      "role": "adjunct",
+      "text": "Quando una risposta rimane incerta, esplicita",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "V",
+      "role": "command",
+      "text": "libera un intervallo di cui",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "V",
+      "role": "command",
+      "text": "Riconosci il bisogno di riposo",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "V",
+      "role": "command",
+      "text": "Riconosci il bisogno di riposo prima",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "V",
+      "role": "command",
+      "text": "Riconosci il lavoro domestico anche",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "V",
+      "role": "command",
+      "text": "Riconosci il valore del tentativo",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "V",
+      "role": "command",
+      "text": "Riconosci il valore di oggi",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "V",
+      "role": "command",
+      "text": "Scegli una revisione circoscritta invece",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "V",
+      "role": "adjunct",
+      "text": "anche ai segnali privi di parole.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "V",
+      "role": "adjunct",
+      "text": "con la quantità dei consigli offerti.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "V",
+      "role": "adjunct",
+      "text": "con la soddisfazione per il presente.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "V",
+      "role": "adjunct",
+      "text": "di esprimere una difficoltà senza risolverla subito.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "V",
+      "role": "adjunct",
+      "text": "per qualcosa che non abbia una funzione produttiva.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "V",
+      "role": "adjunct",
+      "text": "su ciò che conviene alla maggioranza.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "W",
+      "role": "circumstance",
+      "text": "Quando una preoccupazione cresce,",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "W",
+      "role": "circumstance",
+      "text": "Se un'emozione ti sorprende,",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "W",
+      "role": "command",
+      "text": "Conserva una piccola testimonianza",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "W",
+      "role": "command",
+      "text": "Conserva una piccola traccia",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "W",
+      "role": "command",
+      "text": "Conserva uno spazio personale",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "W",
+      "role": "command",
+      "text": "considera la possibilità di viverlo",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "W",
+      "role": "command",
+      "text": "Rivedi una promessa personale",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "W",
+      "role": "command",
+      "text": "Rivedi una promessa personale se",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "W",
+      "role": "command",
+      "text": "separa gli elementi certi",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "W",
+      "role": "command",
+      "text": "Verifica un'idea con persone",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "W",
+      "role": "adjunct",
+      "text": "con il prezzo che gli viene attribuito.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "W",
+      "role": "adjunct",
+      "text": "di viverlo secondo il tuo ritmo.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "W",
+      "role": "adjunct",
+      "text": "quando le parole disponibili non bastano.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "W",
+      "role": "adjunct",
+      "text": "quando una relazione attraversa un conflitto.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "W",
+      "role": "adjunct",
+      "text": "Se un confronto si irrigidisce, prova",
+      "hints": [
+        "chiusura_tronco"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "X",
+      "role": "circumstance",
+      "text": "Durante una revisione creativa,",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "X",
+      "role": "circumstance",
+      "text": "Quando una spiegazione non convince,",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "X",
+      "role": "circumstance",
+      "text": "Se un'abitudine ti sostiene,",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "X",
+      "role": "subject",
+      "text": "il riconoscimento dei piccoli progressi.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "X",
+      "role": "subject",
+      "text": "il riconoscimento dei propri limiti.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "X",
+      "role": "subject",
+      "text": "il riconoscimento delle persone invisibili.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "X",
+      "role": "subject",
+      "text": "il riconoscimento di ciò che può attendere.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "X",
+      "role": "subject",
+      "text": "Il riconoscimento di un errore pubblico",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "X",
+      "role": "subject",
+      "text": "Il riconoscimento di un privilegio",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "X",
+      "role": "subject",
+      "text": "il riconoscimento di una soluzione migliore.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "X",
+      "role": "subject",
+      "text": "la richiesta di un momento di calma.",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "X",
+      "role": "subject",
+      "text": "un pensiero ancora difficile da dire.",
+      "hints": [
+        "clitico_o_referente",
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "X",
+      "role": "predicate",
+      "text": "diventa più sostenibile quando",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "X",
+      "role": "predicate",
+      "text": "merita la stessa attenzione",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "X",
+      "role": "predicate",
+      "text": "merita una comunicazione sincera",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "X",
+      "role": "predicate",
+      "text": "merita una comunicazione sincera prima",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "X",
+      "role": "predicate",
+      "text": "merita una valutazione distinta",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "X",
+      "role": "predicate",
+      "text": "può diventare più accessibile quando",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "X",
+      "role": "predicate",
+      "text": "può rimanere difficile anche",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "X",
+      "role": "predicate",
+      "text": "vale più della finzione di perfezione.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Y",
+      "role": "subject",
+      "text": "Il vento fra i rami",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Y",
+      "role": "subject",
+      "text": "La pioggia improvvisa",
+      "hints": [
+        "predicato_finito_nominale"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Y",
+      "role": "predication",
+      "text": "non rende accettabile qualunque",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Y",
+      "role": "predication",
+      "text": "ostacola l'esperienza di chi usa l'oggetto.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Y",
+      "role": "predication",
+      "text": "può mettere in discussione",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Y",
+      "role": "predication",
+      "text": "può modificarne la comprensione.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Y",
+      "role": "predication",
+      "text": "può rendere visibili risorse",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Y",
+      "role": "predication",
+      "text": "rende finalmente visibile un'idea",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Y",
+      "role": "predication",
+      "text": "rende più credibili le",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Y",
+      "role": "predication",
+      "text": "rende più visibili gli",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Y",
+      "role": "predication",
+      "text": "rende più visibili le",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Y",
+      "role": "adjunct",
+      "text": "con la gratitudine per ciò che termina.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Y",
+      "role": "adjunct",
+      "text": "dopo che ne abbiamo compreso le ragioni.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Y",
+      "role": "adjunct",
+      "text": "quando rende più distinguibili i concetti.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    },
+    {
+      "door": "Y",
+      "role": "adjunct",
+      "text": "se la direzione è ancora quella desiderata.",
+      "hints": [
+        "clitico_o_referente"
+      ],
+      "status": "INDIZIO_NON_ERRORE_PROVATO"
+    }
+  ]
+}

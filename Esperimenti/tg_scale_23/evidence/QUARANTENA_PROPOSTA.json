@@ -1,0 +1,558 @@
+{
+  "schema": "tracegen_quarantena_proposta_v1",
+  "baseline_untouched": true,
+  "items": [
+    {
+      "door": "S",
+      "role_index": 2,
+      "text": "a osservare ciò che hai prodotto.",
+      "reason": "Infinitiva senza reggente, cambio di interlocutore.",
+      "source_id": "A23-ADJ-001",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "S",
+      "role_index": 2,
+      "text": "a una forma inattesa di gratitudine.",
+      "reason": "Complemento a non richiesto dal nucleo narrativo.",
+      "source_id": "A23-ADJ-002",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "S",
+      "role_index": 2,
+      "text": "al cammino che ci ha trasformati.",
+      "reason": "Dativo/direzione non retto da molti predicati centrali.",
+      "source_id": "A23-ADJ-003",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "S",
+      "role_index": 2,
+      "text": "con quella di eseguire un compito.",
+      "reason": "Dimostrativo senza antecedente, registro operativo.",
+      "source_id": "A23-ADJ-004",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "S",
+      "role_index": 2,
+      "text": "da abitudini costruite in condizioni tranquille.",
+      "reason": "Provenienza non legata al predicato del campione.",
+      "source_id": "A23-ADJ-005",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "S",
+      "role_index": 2,
+      "text": "da risorse che non tutti possiedono.",
+      "reason": "Provenienza priva di relazione coerente con la narrazione.",
+      "source_id": "A23-ADJ-006",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "S",
+      "role_index": 2,
+      "text": "di ciò che avevi già imparato.",
+      "reason": "Genitivo/completiva senza reggente compatibile.",
+      "source_id": "A23-ADJ-007",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "S",
+      "role_index": 2,
+      "text": "di essere confrontata con i fatti.",
+      "reason": "Infinitiva sospesa e referente femminile non legato.",
+      "source_id": "A23-ADJ-008",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "S",
+      "role_index": 2,
+      "text": "di rendere invisibili i bisogni altrui.",
+      "reason": "Infinitiva senza reggente, senso estraneo.",
+      "source_id": "A23-ADJ-009",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "S",
+      "role_index": 2,
+      "text": "in ragioni che gli altri ignorano.",
+      "reason": "Espansione non congruente con la storia raccontata dal luogo.",
+      "source_id": "A23-ADJ-010",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "S",
+      "role_index": 2,
+      "text": "in un giudizio sul tuo valore.",
+      "reason": "Espansione che richiederebbe un predicato di trasformazione.",
+      "source_id": "A23-ADJ-011",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "S",
+      "role_index": 2,
+      "text": "quando impedisce di riconoscere una strada chiusa.",
+      "reason": "Soggetto implicito incoerente con il cortile che racconta.",
+      "source_id": "A23-ADJ-013",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "S",
+      "role_index": 2,
+      "text": "Se un accordo è ingiusto, prova",
+      "reason": "Imperativo incompleto dopo nucleo dichiarativo.",
+      "source_id": "A23-ADJ-NEG-01",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "S",
+      "role_index": 2,
+      "text": "Se una decisione può attendere, usa",
+      "reason": "Nuovo imperativo senza oggetto, non una chiusura.",
+      "source_id": "A23-ADJ-016",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "S",
+      "role_index": 2,
+      "text": "Se una soluzione si ripete, prova",
+      "reason": "Nuovo imperativo aperto, non una chiusura.",
+      "source_id": "A23-ADJ-017",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "S",
+      "role_index": 2,
+      "text": "senza promettere ciò che non possiedi.",
+      "reason": "Cambio di persona e agente: il luogo non è il destinatario del comando.",
+      "source_id": "A23-ADJ-018",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "U",
+      "role_index": 2,
+      "text": "a definire il passaggio tra due spazi.",
+      "reason": "Reggenza incompleta.",
+      "source_id": "A23-ADJ-NEG-02",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "U",
+      "role_index": 2,
+      "text": "a spiegare ogni dettaglio di noi stessi.",
+      "reason": "Infinitiva senza reggente; non chiude il nucleo scelto.",
+      "source_id": "A23-ADJ-020",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "U",
+      "role_index": 2,
+      "text": "a un giorno privo di eventi straordinari.",
+      "reason": "Complemento a non retto da richiedere una scelta concreta.",
+      "source_id": "A23-ADJ-021",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "U",
+      "role_index": 2,
+      "text": "con la stessa attenzione delle notizie contrarie.",
+      "reason": "Comparazione sospesa, manca un referente per stessa.",
+      "source_id": "A23-ADJ-023",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "U",
+      "role_index": 2,
+      "text": "da due diverse definizioni dello stesso termine.",
+      "reason": "Complemento di origine estraneo al nucleo della promessa.",
+      "source_id": "A23-ADJ-024",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "U",
+      "role_index": 2,
+      "text": "da un accostamento insolito di elementi comuni.",
+      "reason": "Registro compositivo e legame sintattico assente.",
+      "source_id": "A23-ADJ-025",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "U",
+      "role_index": 2,
+      "text": "in un motivo per smettere di cercare.",
+      "reason": "Richiede un verbo di trasformazione non presente nell'ancora.",
+      "source_id": "A23-ADJ-026",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "U",
+      "role_index": 2,
+      "text": "quando ostacola l'esperienza di chi usa l'oggetto.",
+      "reason": "Deriva da progettazione di oggetti e referente assente.",
+      "source_id": "A23-ADJ-028",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "U",
+      "role_index": 2,
+      "text": "Quando una risposta rimane incerta, esplicita",
+      "reason": "Imperativo senza complemento: frase sospesa.",
+      "source_id": "A23-ADJ-031",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "U",
+      "role_index": 2,
+      "text": "se sono stati ottenuti nelle stesse condizioni.",
+      "reason": "Soggetto plurale implicito e termine di paragone assenti.",
+      "source_id": "A23-ADJ-034",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "V",
+      "role_index": 2,
+      "text": "a definire il senso di un luogo.",
+      "reason": "Infinitiva non retta dal comando di quiete.",
+      "source_id": "A23-ADJ-035",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "V",
+      "role_index": 2,
+      "text": "al motivo che l'aveva resa necessaria.",
+      "reason": "Referente di l' assente, dativo non retto.",
+      "source_id": "A23-ADJ-036",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "V",
+      "role_index": 2,
+      "text": "alle differenze che non comprende completamente.",
+      "reason": "Dativo non retto, persona grammaticale estranea.",
+      "source_id": "A23-ADJ-038",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "V",
+      "role_index": 2,
+      "text": "anche ai segnali privi di parole.",
+      "reason": "Dativo non compatibile con concediti un intervallo.",
+      "source_id": "A23-ADJ-039",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "V",
+      "role_index": 2,
+      "text": "anche ai suoni che normalmente ignori.",
+      "reason": "Dativo non retto dal comando campione.",
+      "source_id": "A23-ADJ-040",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "V",
+      "role_index": 2,
+      "text": "con la quantità dei consigli offerti.",
+      "reason": "Comparazione/strumento estraneo al riposo.",
+      "source_id": "A23-ADJ-042",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "V",
+      "role_index": 2,
+      "text": "di esprimere una difficoltà senza risolverla subito.",
+      "reason": "Infinitiva non retta dal nucleo completo.",
+      "source_id": "A23-ADJ-044",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "V",
+      "role_index": 2,
+      "text": "quando cambiano le condizioni che le sostenevano.",
+      "reason": "Clitico plurale le senza antecedente stabile.",
+      "source_id": "A23-ADJ-047",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "V",
+      "role_index": 2,
+      "text": "su ciò che conviene alla maggioranza.",
+      "reason": "Preposizione non retta dal comando campione.",
+      "source_id": "A23-ADJ-050",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "W",
+      "role_index": 2,
+      "text": "con il prezzo che gli viene attribuito.",
+      "reason": "Clitico gli senza antecedente stabile, relazione di confronto incompleta.",
+      "source_id": "A23-ADJ-051",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "W",
+      "role_index": 2,
+      "text": "da ciò che lo spettatore sa già.",
+      "reason": "Registro narrativo tecnico e complemento non retto.",
+      "source_id": "A23-ADJ-052",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "W",
+      "role_index": 2,
+      "text": "da quella di lasciare che altri decidano.",
+      "reason": "Dimostrativo quella senza referente, comparazione sospesa.",
+      "source_id": "A23-ADJ-053",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "W",
+      "role_index": 2,
+      "text": "da un difetto molto circoscritto.",
+      "reason": "Provenienza non congruente con il controllo delle scadenze.",
+      "source_id": "A23-ADJ-054",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "W",
+      "role_index": 2,
+      "text": "della libertà che rende prezioso il gesto.",
+      "reason": "Genitivo privo di testa nominale compatibile.",
+      "source_id": "A23-ADJ-055",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "W",
+      "role_index": 2,
+      "text": "di riconoscere ciò che abbiamo già.",
+      "reason": "Completiva senza reggente.",
+      "source_id": "A23-ADJ-NEG-03",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "W",
+      "role_index": 2,
+      "text": "di una regola che riguarda tutti.",
+      "reason": "Genitivo senza aggancio al nucleo.",
+      "source_id": "A23-ADJ-057",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "W",
+      "role_index": 2,
+      "text": "di viverlo secondo il tuo ritmo.",
+      "reason": "Infinitiva sospesa e lo senza antecedente stabile.",
+      "source_id": "A23-ADJ-058",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "W",
+      "role_index": 2,
+      "text": "quando nessuno si sente obbligato a riempirlo.",
+      "reason": "Pronome lo senza referente stabile nel nucleo.",
+      "source_id": "A23-ADJ-062",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "W",
+      "role_index": 2,
+      "text": "quando rispetta ciò che resta privato.",
+      "reason": "Soggetto implicito di rispetta assente o variabile.",
+      "source_id": "A23-ADJ-063",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "W",
+      "role_index": 2,
+      "text": "Se un confronto si irrigidisce, prova",
+      "reason": "Imperativo incompleto, non espansione finale.",
+      "source_id": "A23-ADJ-066",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "Y",
+      "role_index": 2,
+      "text": "anche di distinguere esperienze apparentemente identiche.",
+      "reason": "Infinitiva coordinata senza primo elemento e reggente.",
+      "source_id": "A23-ADJ-067",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "Y",
+      "role_index": 2,
+      "text": "con la richiesta di una spiegazione.",
+      "reason": "Strumento non congruente con la pioggia che cambia un piano.",
+      "source_id": "A23-ADJ-069",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "Y",
+      "role_index": 2,
+      "text": "con la totalità di una persona.",
+      "reason": "Comparazione o unione non motivata dal nucleo.",
+      "source_id": "A23-ADJ-070",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "Y",
+      "role_index": 2,
+      "text": "da ciò che accade per circostanze impreviste.",
+      "reason": "Provenienza/comparazione sospesa; la pioggia è già la causa.",
+      "source_id": "A23-ADJ-071",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "Y",
+      "role_index": 2,
+      "text": "da ciò che riusciamo a produrre.",
+      "reason": "Complemento non retto e registro produttivo.",
+      "source_id": "A23-ADJ-072",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "Y",
+      "role_index": 2,
+      "text": "da ciò che siamo disposti a sostenere.",
+      "reason": "Provenienza non retta nel campione.",
+      "source_id": "A23-ADJ-073",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "Y",
+      "role_index": 2,
+      "text": "da ciò che viene dichiarato come ipotesi.",
+      "reason": "Complemento estraneo, registro metodologico.",
+      "source_id": "A23-ADJ-074",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "Y",
+      "role_index": 2,
+      "text": "da un semplice errore di misurazione.",
+      "reason": "Registro tecnico e nesso sintattico assente.",
+      "source_id": "A23-ADJ-075",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "Y",
+      "role_index": 2,
+      "text": "delle condizioni che lo rendono probabile.",
+      "reason": "Genitivo e pronome senza aggancio stabile.",
+      "source_id": "A23-ADJ-076",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "Y",
+      "role_index": 2,
+      "text": "di ciò che oggi consideri importante.",
+      "reason": "Genitivo aggiunto a un nucleo già completo.",
+      "source_id": "A23-ADJ-077",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "Y",
+      "role_index": 2,
+      "text": "di ignorare ciò che ci precede.",
+      "reason": "Infinitiva non retta dal predicato campione.",
+      "source_id": "A23-ADJ-078",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "Y",
+      "role_index": 2,
+      "text": "di misurare il lavoro già svolto.",
+      "reason": "Completiva senza reggente.",
+      "source_id": "A23-ADJ-NEG-04",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "Y",
+      "role_index": 2,
+      "text": "nel negare ciò che sappiamo fare.",
+      "reason": "Espansione che attribuisce alla pioggia un'azione mentale impropria.",
+      "source_id": "A23-ADJ-081",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "Y",
+      "role_index": 2,
+      "text": "per la storia che permette di raccontare.",
+      "reason": "Finalità forzata e antecedente di permette incerto.",
+      "source_id": "A23-ADJ-082",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "Y",
+      "role_index": 2,
+      "text": "per le condizioni che la precedono.",
+      "reason": "Referente di la non stabile tra i soggetti maschili e femminili.",
+      "source_id": "A23-ADJ-083",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "Y",
+      "role_index": 2,
+      "text": "quando rende più distinguibili i concetti.",
+      "reason": "Registro astratto metodologico estraneo agli imprevisti.",
+      "source_id": "A23-ADJ-086",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "C",
+      "role_index": 0,
+      "text": "La libertà di cominciare vale",
+      "reason": "Due predicati finiti incompatibili; il primo frammento non è un soggetto chiuso.",
+      "source_id": "A23-NEG-01",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "C",
+      "role_index": 0,
+      "text": "il dialogo con le influenze.",
+      "reason": "Punto interno e minuscola: non si può stampare così. Revisione/normalizzazione esplicita solo in staging.",
+      "source_id": "A23-NEG-02",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "P",
+      "role_index": 2,
+      "text": "lo stesso spazio di una forte.",
+      "reason": "Testa nominale mancante e senso incompleto.",
+      "source_id": "A23-NEG-03",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "P",
+      "role_index": 2,
+      "text": "le esigenze dei suoi abitanti.",
+      "reason": "Possessivo senza antecedente stabile.",
+      "source_id": "A23-NEG-04",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "F",
+      "role_index": 0,
+      "text": "una prova con utenti reali.",
+      "reason": "Registro da collaudo software, punto interno.",
+      "source_id": "A23-NEG-05",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "F",
+      "role_index": 0,
+      "text": "una prova capace di smentirla.",
+      "reason": "Clitico senza antecedente, punto interno.",
+      "source_id": "A23-NEG-06",
+      "class": "QUARANTINE_PROPOSED"
+    },
+    {
+      "door": "S",
+      "role_index": 0,
+      "text": "campo delle interpretazioni disponibili.",
+      "reason": "Campo astratto promosso a luogo fisico; punto interno, tema incoerente.",
+      "source_id": "A23-NEG-07",
+      "class": "QUARANTINE_PROPOSED"
+    }
+  ]
+}

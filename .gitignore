@@ -105,6 +105,10 @@ Esperimenti/tg_scale_22/evidence/SAMPLES.json
 Esperimenti/tg_scale_22/evidence/SELECTED.json
 Esperimenti/tg_scale_22/evidence/CHECKPOINT.jsonl
 Esperimenti/tg_scale_22/evidence/smoke/
+Esperimenti/tg_scale_23/_incoming/
+Esperimenti/tg_scale_23/staging/
+Esperimenti/tg_scale_23/job_review/sheets/
+Esperimenti/tg_scale_23/evidence/CENTRI_020_ESITI.json
 Evergreen/archive_must_review/ingresso_smistato/
 *.sqlite-wal
 *.sqlite-shm

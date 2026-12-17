@@ -27,7 +27,21 @@ Non greenfield: ricollegare setaccio, schede LMP, cascata, Qualità su Tracegen 
 ## Must Review (ultimo ZIP 036)
 `Must review/MustReview_036_REVA_Pipeline_20261211_211320_PARTIAL.zip`  
 SHA256 `A05CBDDE0CE1ADA40FD5E26B3E065B5AAC394EC2343529BCD4A0530565FF81AB`  
-Storico. Il pacchetto ufficiale corrente è quello di TG-SCALE-22, sotto.
+Storico. Il pacchetto ufficiale corrente è quello di TG-SCALE-23, sotto. È una copia di revisione, non il libro attivo.
+
+## 17/12/2026 — TG-SCALE-23 / copia di revisione, il libro attivo non si sposta
+D04 è **IN_PROGRESS**, non PASS. D05 non è aperta. Nessun LOCK e nessuna promozione a CURRENT.
+Il libro attivo resta TG-SCALE-22: 18591 parole, 258,21 per pagina, minimo 75, forme medie 125,04, 3190407 combinazioni. Impronta rimisurata `4a76a0a8…`, porte T e Z ancora 24960 e 19600. Nota invariata: `Evergreen/NOTA_EDITORIALE_PORTE_T_Z.md`. Il puntatore del programma non è stato spostato.
+La copia sta in `Esperimenti/tg_scale_23/job_review/`. In seconda pagina c'è scritto «TG-SCALE-23 — COPIA DI REVISIONE, NON ATTIVA». Non è una versione migliore del libro: è il libro 22 con i difetti documentati messi da parte e 34 centri nuovi provati su tutte le combinazioni.
+Sulla copia escono 69 superfici documentate, tra cui le 62 code proposte in quarantena. Le 25 riletture incerte restano, e non sono dichiarate chiare. Il giudice tecnico le fa passare tutte, anche gli 11 esempi negativi: controlla i pezzi uno per uno, non se l'aggiunta continua il pensiero. La grammatica viva non è stata cambiata.
+I centri corti, sulla copia, crescono: P da 87 a 133 parole, Q da 75 a 99, C da 97 a 140, F da 92 a 153, M da 95 a 131. Dieci centri del lotto 020 non entrano: il predicato della porta non li regge. Non sono stati riscritti.
+La copia ha 18373 parole, 255,18 per pagina, minimo 99, mediana 300, massimo 301. Forme: minimo 48, mediana 126, media 122,97, massimo 172. I percorsi diventano 3139500: ne escono 157757 e ne entrano 106850, senza sommare due volte la stessa perdita. Il consiglio scende al 15,54 per cento dei percorsi perché sono uscite code difettose, non perché sia stato inseguito l'80/20.
+TARGET_FORMS_TO_CONFIRM_AUTHOR: ~300 forme distinte a pagina e ~300 parole a pagina sono due misure diverse. Questa consegna non le unisce. Verso 21600 parole, sul libro attivo, ne mancano ancora 3009. Sulla copia ne mancano 3227. Ammesse 0.
+PDF della copia: `Esperimenti/tg_scale_23/job_review/Oracolo_TG_SCALE_23_REVISIONE.pdf`
+SHA256: `86ccd2f3ee59a8db33408f527c5401d3ea1c200199fd62d4265b80f8fc4cc1a7`
+ZIP: `Must review/MustReview_TG_SCALE_23_20261217_171517.zip`
+SHA256 ZIP: `a1149c62abac71b4eda5a3347041efab497591471082357b133b905b7b15e7e5`
+Il libro attivo resta: `Esperimenti/tg_scale_22/job/Oracolo_TG_SCALE_22.pdf`, SHA256 `3aa5f5618f96e68e69bb808ed26f34a4b0a1dd26164d4978ff40af6e7ec8bedb`.
 
 ## 17/12/2026 — TG-SCALE-22 / il patrimonio storico entra, le colonne corte quasi no
 D04 è **IN_PROGRESS**, non PASS. D05 non è aperta. Nessun LOCK e nessuna promozione a CURRENT.
@@ -39,7 +53,7 @@ Il consiglio scende al 16,21 per cento dei percorsi e resta al 19,63 per cento d
 Verso le 21600 parole ne mancano 3009. Verso 300 forme a pagina manca molto di più. Ammesse 0. Due colonne su 72 arrivano a 80 frammenti. Nessuna arriva a 100.
 PDF: `Esperimenti/tg_scale_22/job/Oracolo_TG_SCALE_22.pdf`
 SHA256: `3aa5f5618f96e68e69bb808ed26f34a4b0a1dd26164d4978ff40af6e7ec8bedb`
-ZIP: `Must review/MustReview_TG_SCALE_22_20261217_144017.zip`
+ZIP: `Evergreen/archive_must_review/MustReview_TG_SCALE_22_20261217_144017.zip`
 SHA256 ZIP: `cf8131cf74c2cb68504a04fe3e35a0d64b35df4cd4b24a524ad3c0ad4cc735c7`
 
 ## 17/12/2026 — TG-SCALE-21 / le porte T e Z restano ferme, D04 resta aperto

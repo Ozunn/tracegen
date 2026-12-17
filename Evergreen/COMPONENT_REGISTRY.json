@@ -86,6 +86,17 @@
       ]
     },
     {
+      "id": "tg_scale_23",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-17",
+      "note": "D04 IN_PROGRESS. Copia di revisione, puntatore non spostato. 34 centri del lotto 020 entrano, 10 no. 69 superfici documentate escono solo dalla copia. 18373 parole, 255,18 per pagina, minimo 99, forme medie 122,97. Baseline TG-SCALE-22 invariata. PDF 86ccd2f3. No CURRENT.",
+      "paths": [
+        "Esperimenti/tg_scale_23/scale23_publish.py",
+        "Esperimenti/tg_scale_23/job_review/Oracolo_TG_SCALE_23_REVISIONE.pdf",
+        "Evergreen/NOTA_EDITORIALE_PORTE_T_Z.md"
+      ]
+    },
+    {
       "id": "tg_scale_22",
       "status": "TESTED_IN_DOMAIN",
       "date": "2026-12-17",
