@@ -1,0 +1,49 @@
+{
+  "contracts": [
+    {
+      "id": "promessa_nel_tempo",
+      "family": "predicazione_espansione",
+      "structure": "NP_VP_ADJ",
+      "provenance": "misura TG-SCALE-16, non approvazione",
+      "senses": [
+        {
+          "id": "impegno_e_coerenza",
+          "predicate": [
+            "acquistare",
+            "assumere",
+            "attraversare",
+            "avere",
+            "avvicinare",
+            "comportare",
+            "conservare",
+            "costringere",
+            "diventare",
+            "esigere",
+            "implicare",
+            "incontrare",
+            "meritare",
+            "mettere",
+            "occupare",
+            "presupporre",
+            "rappresentare",
+            "rendere",
+            "richiamare",
+            "richiedere",
+            "ricordare",
+            "rimanere",
+            "segnalare",
+            "servire",
+            "sostenere"
+          ],
+          "subject": [
+            "accordo",
+            "impegno",
+            "parola",
+            "patto",
+            "promessa"
+          ]
+        }
+      ]
+    }
+  ]
+}

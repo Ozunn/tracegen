@@ -117,11 +117,14 @@ def np_end(tokens, start, morph, flex):
         if _post_adj(tokens[i], morph):
             i += 1
             continue
-        if _prep(tokens[i], morph):
-            j = pp_end(tokens, i, morph, flex)
+        if _prep(tokens[i], morph) or _locative(tokens, i, morph):
+            j = _phrase_end(tokens, i, morph, flex)
             if j is None:
                 return None
             i = j
+            continue
+        if _adv(tokens[i], morph) and tokens[i] not in _SKIP:
+            i += 1
             continue
         if tokens[i] == "che":
             return len(tokens) if relative_closed(tokens, i, morph) else None
@@ -162,6 +165,9 @@ def _infinitive_end(tokens, start, morph, flex):
     if start >= len(tokens) or not _has(tokens[start], morph, "VERB", "VerbForm=Inf"):
         return None
     i = start + 1
+    lemma = _lemma(tokens[start], morph)
+    if lemma in _AUX and i < len(tokens) and _has(tokens[i], morph, "VERB", "VerbForm=Part"):
+        i += 1
     while i < len(tokens):
         nxt = _consume(tokens, i, morph, flex)
         if nxt is None or nxt <= i:
@@ -170,14 +176,36 @@ def _infinitive_end(tokens, start, morph, flex):
     return i
 
 
+def _locative(tokens, index, morph) -> bool:
+    if tokens[index] not in _LOC or index + 1 >= len(tokens):
+        return False
+    nxt = tokens[index + 1]
+    return nxt in ARTICLES or nxt in _FUSED or _prep(nxt, morph)
+
+
+def _phrase_end(tokens, index, morph, flex):
+    if _locative(tokens, index, morph):
+        return _phrase_end(tokens, index + 1, morph, flex)
+    if _prep(tokens[index], morph):
+        return pp_end(tokens, index, morph, flex)
+    return np_end(tokens, index, morph, flex)
+
+
 def _consume(tokens, index, morph, flex):
     if index >= len(tokens):
         return None
-    if _prep(tokens[index], morph):
-        return pp_end(tokens, index, morph, flex)
+    if tokens[index] in _CLITIC:
+        return index + 1
+    if _prep(tokens[index], morph) or _locative(tokens, index, morph):
+        return _phrase_end(tokens, index, morph, flex)
+    if tokens[index] == "che":
+        return len(tokens) if _clause(tokens[index + 1:], morph, flex) else None
     if _has(tokens[index], morph, "VERB", "VerbForm=Inf"):
         return _infinitive_end(tokens, index, morph, flex)
     if _adv(tokens[index], morph):
+        return index + 1
+    tags = {row.get("upos") for row in morph(tokens[index])}
+    if "ADJ" in tags and "NOUN" not in tags and "PROPN" not in tags:
         return index + 1
     end = np_end(tokens, index, morph, flex)
     if end is not None and end > index:
@@ -254,6 +282,7 @@ _PREP_OPEN = {
     "nel", "nello", "nella", "nei", "nelle", "al", "allo", "alla", "ai", "alle",
     "a", "in", "da", "con", "su", "per", "tra", "fra", "durante",
 }
+_LOC = {"sopra", "sotto", "dentro", "fuori", "davanti", "dietro", "oltre", "vicino", "lungo", "presso", "intorno", "prima"}
 
 
 def closed_circumstance(tokens, morph, flex=None) -> bool:
@@ -277,9 +306,11 @@ def closed_circumstance(tokens, morph, flex=None) -> bool:
         if rest[:1] == ["che"]:
             return _clause(rest[1:], morph, flex)
         if rest[:1] == ["di"]:
-            return _infinitive_end(rest, 1, morph, flex) == len(rest)
+            return _infinitive_end(rest, 1, morph, flex) == len(rest) or np_end(rest, 1, morph, flex) == len(rest)
+        if rest and _has(rest[0], morph, "VERB", "VerbForm=Inf"):
+            return _infinitive_end(rest, 0, morph, flex) == len(rest)
         return np_end(rest, 0, morph, flex) == len(rest) or _clause(rest, morph, flex)
-    if first in _PREP_OPEN or first in _FUSED:
+    if first in _PREP_OPEN or first in _FUSED or _prep(first, morph):
         if len(tokens) > 1 and _has(tokens[1], morph, "VERB", "VerbForm=Inf"):
             return _infinitive_end(tokens, 1, morph, flex) == len(tokens)
         return np_end(tokens, 1, morph, flex) == len(tokens)
@@ -290,7 +321,9 @@ def _clause(tokens, morph, flex) -> bool:
     if not tokens:
         return False
     end = np_end(tokens, 0, morph, flex)
-    start = end if end is not None and end < len(tokens) and _finite(tokens[end], morph) else 0
+    start = end if end is not None and end < len(tokens) else 0
+    while start < len(tokens) and tokens[start] in _CLITIC | _SKIP:
+        start += 1
     if start >= len(tokens) or not _finite(tokens[start], morph):
         return False
     return _tail(tokens, start + 1, morph, flex)
@@ -318,9 +351,13 @@ def closed_predication(tokens, morph, flex=None, articulated: bool = False) -> b
         return False
     lemma = _lemma(tokens[index], morph)
     index += 1
-    if lemma in _MODAL or lemma in _AUX:
+    if lemma in _MODAL:
         if index >= len(tokens) or not _has(tokens[index], morph, "VERB", "VerbForm=Inf"):
             return False
+        index += 1
+    elif lemma in _AUX and index < len(tokens) and (
+        _has(tokens[index], morph, "VERB", "VerbForm=Inf") or _has(tokens[index], morph, "VERB", "VerbForm=Part")
+    ):
         index += 1
     if articulated and index >= len(tokens):
         return False

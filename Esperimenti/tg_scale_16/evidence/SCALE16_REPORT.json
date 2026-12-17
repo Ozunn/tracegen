@@ -1,0 +1,380 @@
+{
+  "schema": "tracegen_tg_scale_16_report_v1",
+  "status": "PARTIAL",
+  "published": true,
+  "baseline_sha": "46939f09d47fdb1f4391c30ccd8d6f1f052582a8c2069c4c4d4d39e23effb5e2",
+  "shifted": false,
+  "doors": [
+    {
+      "door": "R",
+      "title": "Il dialogo che cambia lo sguardo",
+      "intent": "RIFLESSIONE",
+      "structure": "T",
+      "status": "RECTANGLE_PARTIAL",
+      "sizes_before": [
+        28,
+        30,
+        20
+      ],
+      "sizes_after_preflight": [
+        26,
+        26,
+        20
+      ],
+      "sizes": [
+        26,
+        25,
+        20
+      ],
+      "removed": [
+        "P013-R-S014"
+      ],
+      "sample_3x3": {
+        "ok": 27,
+        "total": 27
+      },
+      "fail_n": 0,
+      "fail_sample": []
+    },
+    {
+      "door": "S",
+      "title": "I luoghi e le tracce delle vite",
+      "intent": "RIFLESSIONE",
+      "structure": "NP_VP_ADJ",
+      "status": "RECTANGLE_PARTIAL",
+      "sizes_before": [
+        28,
+        30,
+        20
+      ],
+      "sizes_after_preflight": [
+        25,
+        22,
+        17
+      ],
+      "sizes": [
+        25,
+        22,
+        17
+      ],
+      "removed": [],
+      "sample_3x3": {
+        "ok": 27,
+        "total": 27
+      },
+      "fail_n": 0,
+      "fail_sample": []
+    },
+    {
+      "door": "T",
+      "title": "Il ritmo del lavoro manuale",
+      "intent": "RIFLESSIONE",
+      "structure": "T",
+      "status": "RECTANGLE_PARTIAL",
+      "sizes_before": [
+        28,
+        30,
+        20
+      ],
+      "sizes_after_preflight": [
+        26,
+        29,
+        19
+      ],
+      "sizes": [
+        26,
+        16,
+        19
+      ],
+      "removed": [
+        "P013-T-S002",
+        "P013-T-S005",
+        "P013-T-S006",
+        "P013-T-S008",
+        "P013-T-S010",
+        "P013-T-S011",
+        "P013-T-S012",
+        "P013-T-S014",
+        "P013-T-S015",
+        "P013-T-S016",
+        "P013-T-S021",
+        "P013-T-S028",
+        "P013-T-S029"
+      ],
+      "sample_3x3": {
+        "ok": 27,
+        "total": 27
+      },
+      "fail_n": 0,
+      "fail_sample": [],
+      "repair": "Il taglio automatico toglieva i predicati e lasciava 104 incroci di un senso piu' vecchio. Il rettangolo piu' grande pieno toglie 13 soggetti gia' coperti da quel senso."
+    },
+    {
+      "door": "U",
+      "title": "La promessa alla prova del tempo",
+      "intent": "RIFLESSIONE",
+      "structure": "NP_VP_ADJ",
+      "status": "RECTANGLE_PARTIAL",
+      "sizes_before": [
+        28,
+        30,
+        20
+      ],
+      "sizes_after_preflight": [
+        23,
+        25,
+        19
+      ],
+      "sizes": [
+        23,
+        25,
+        19
+      ],
+      "removed": [],
+      "sample_3x3": {
+        "ok": 27,
+        "total": 27
+      },
+      "fail_n": 0,
+      "fail_sample": []
+    },
+    {
+      "door": "V",
+      "title": "Il corpo stanco e il riposo",
+      "intent": "CONSIGLIO",
+      "structure": "CIRC_IMP_ADJ",
+      "status": "RECTANGLE_PARTIAL",
+      "sizes_before": [
+        28,
+        30,
+        20
+      ],
+      "sizes_after_preflight": [
+        26,
+        24,
+        16
+      ],
+      "sizes": [
+        26,
+        24,
+        16
+      ],
+      "removed": [],
+      "sample_3x3": {
+        "ok": 27,
+        "total": 27
+      },
+      "fail_n": 0,
+      "fail_sample": []
+    },
+    {
+      "door": "W",
+      "title": "Il denaro e il necessario",
+      "intent": "CONSIGLIO",
+      "structure": "CIRC_IMP_ADJ",
+      "status": "RECTANGLE_PARTIAL",
+      "sizes_before": [
+        28,
+        30,
+        20
+      ],
+      "sizes_after_preflight": [
+        25,
+        24,
+        18
+      ],
+      "sizes": [
+        25,
+        15,
+        18
+      ],
+      "removed": [
+        "P013-W-I008",
+        "P013-W-I010",
+        "P013-W-I011",
+        "P013-W-I014",
+        "P013-W-I015",
+        "P013-W-I023",
+        "P013-W-I025",
+        "P013-W-I026",
+        "P013-W-I029"
+      ],
+      "sample_3x3": {
+        "ok": 27,
+        "total": 27
+      },
+      "fail_n": 0,
+      "fail_sample": []
+    },
+    {
+      "door": "X",
+      "title": "La lettera rimasta senza destinatario",
+      "intent": "RIFLESSIONE",
+      "structure": "T",
+      "status": "RECTANGLE_PARTIAL",
+      "sizes_before": [
+        28,
+        30,
+        20
+      ],
+      "sizes_after_preflight": [
+        24,
+        24,
+        17
+      ],
+      "sizes": [
+        24,
+        23,
+        14
+      ],
+      "removed": [
+        "P013-X-V011",
+        "P013-X-V015",
+        "P013-X-S017",
+        "P013-X-V005"
+      ],
+      "sample_3x3": {
+        "ok": 27,
+        "total": 27
+      },
+      "fail_n": 0,
+      "fail_sample": []
+    },
+    {
+      "door": "Y",
+      "title": "Il tempo atmosferico e gli imprevisti",
+      "intent": "RIFLESSIONE",
+      "structure": "NP_VP_ADJ",
+      "status": "RECTANGLE_PARTIAL",
+      "sizes_before": [
+        28,
+        30,
+        20
+      ],
+      "sizes_after_preflight": [
+        15,
+        27,
+        17
+      ],
+      "sizes": [
+        15,
+        27,
+        17
+      ],
+      "removed": [],
+      "sample_3x3": {
+        "ok": 27,
+        "total": 27
+      },
+      "fail_n": 0,
+      "fail_sample": []
+    },
+    {
+      "door": "Z",
+      "title": "Il mestiere che si impara facendo",
+      "intent": "RIFLESSIONE",
+      "structure": "T",
+      "status": "RECTANGLE_PARTIAL",
+      "sizes_before": [
+        28,
+        30,
+        20
+      ],
+      "sizes_after_preflight": [
+        28,
+        22,
+        19
+      ],
+      "sizes": [
+        28,
+        14,
+        19
+      ],
+      "removed": [
+        "P013-Z-S002",
+        "P013-Z-S030",
+        "P013-Z-S005",
+        "P013-Z-S006",
+        "P013-Z-S007",
+        "P013-Z-S011",
+        "P013-Z-S018",
+        "P013-Z-S025"
+      ],
+      "sample_3x3": {
+        "ok": 24,
+        "total": 27
+      },
+      "fail_n": 0,
+      "fail_sample": []
+    }
+  ],
+  "published_doors": [
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z"
+  ],
+  "holes_n": 130,
+  "probes": {
+    "NP_VP_ADJ": {
+      "formal_pass_negatives": []
+    },
+    "CIRC_IMP_ADJ": {
+      "formal_pass_negatives": []
+    }
+  },
+  "witnesses_missed": [],
+  "admitted": 0,
+  "live_unchanged": true,
+  "previous_pdf_unchanged": true,
+  "pdf_sha256": "54e0d9f91d783f44c42e428a69ccd9542be290026d70938b48e6afa19de14eb3",
+  "measures": "Percorsi tipati 161677 · Frammenti in anteprima 1315 · Porte popolate 24/24 · Parole per pagina di testo 91.9 · Approvazione definitiva: non avviata (0)",
+  "words_per_text_page": 91.9,
+  "advice_paths": 21829,
+  "advice_pct": 13.5,
+  "counts": {
+    "text_pages": 72,
+    "forms_min": 3,
+    "forms_mean": 57.12,
+    "forms_median": 65.5,
+    "forms_max": 119,
+    "forms_global_over_pages": 24.04,
+    "words_per_position": [
+      2680,
+      1784,
+      2153
+    ],
+    "fragments_per_position": [
+      538,
+      343,
+      434
+    ],
+    "distinct_fragments": 1315,
+    "words_printed": 6617,
+    "words_content": 4171,
+    "words_function": 2446,
+    "words_per_text_page": 91.9,
+    "distinct_forms": 1731,
+    "forms_per_text_page": 57.12,
+    "duplicate_fragments": [],
+    "near_duplicates": [
+      [
+        "Nel corso di una lenta trasformazione,",
+        "Nel corso di una trasformazione,"
+      ],
+      [
+        "un cambiamento di abitudini",
+        "dopo un cambiamento di abitudini."
+      ]
+    ],
+    "service_pages_excluded": 28
+  },
+  "holes_precedenti": 91,
+  "seconds": 817.62,
+  "ram_peak_mb": 105.0
+}

@@ -281,6 +281,15 @@ Item {
         }
 
         Text {
+            visible: !!book.diagnostic
+            text: book.measures ? book.measures : "Misure: non misurato"
+            color: Theme.textDim
+            font.pixelSize: 11
+            Layout.fillWidth: true
+            wrapMode: Text.WordWrap
+        }
+
+        Text {
             text: book.diagnostic
                   ? ("Impronta del diagnostico: " + String(book.pdf_sha256 || "").slice(0, 16)
                      + "… · istantanea " + (book.snapshot_id || "—")

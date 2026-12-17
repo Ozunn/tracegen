@@ -1,0 +1,2096 @@
+{
+  "holes_precedenti_intatti": [
+    {
+      "door": "H",
+      "id": "P012R-H-C001",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "H",
+      "id": "P012R-H-C012",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "H",
+      "id": "P012R-H-C015",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "H",
+      "id": "P012R-H-C019",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "H",
+      "id": "P012R-H-C028",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "H",
+      "id": "P012R-H-C033",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "H",
+      "id": "P012R-H-C037",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "H",
+      "id": "P012R-H-C039",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "J",
+      "id": "P012R-J-C005",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "J",
+      "id": "P012R-J-C012",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "J",
+      "id": "P012R-J-C014",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "J",
+      "id": "P012R-J-C015",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "J",
+      "id": "P012R-J-C023",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "J",
+      "id": "P012R-J-C031",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "J",
+      "id": "P012R-J-C033",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "J",
+      "id": "P012R-J-S006",
+      "role": "subject",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "J",
+      "id": "P012R-J-S015",
+      "role": "subject",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "J",
+      "id": "P012R-J-S037",
+      "role": "subject",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "J",
+      "id": "P012R-J-V003",
+      "role": "predicate",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "J",
+      "id": "P012R-J-V017",
+      "role": "predicate",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "J",
+      "id": "P012R-J-V023",
+      "role": "predicate",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "K",
+      "id": "P012R-K-S023",
+      "role": "subject",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "K",
+      "id": "P012R-K-S026",
+      "role": "subject",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "K",
+      "id": "P012R-K-S038",
+      "role": "subject",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "K",
+      "id": "P012R-K-O014",
+      "role": "object",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "K",
+      "id": "P012R-K-O016",
+      "role": "object",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "K",
+      "id": "P012R-K-O030",
+      "role": "object",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "L",
+      "id": "P012R-L-C001",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "L",
+      "id": "P012R-L-C008",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "L",
+      "id": "P012R-L-C018",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "L",
+      "id": "P012R-L-C022",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "L",
+      "id": "P012R-L-C024",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "L",
+      "id": "P012R-L-C028",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "L",
+      "id": "P012R-L-C032",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "L",
+      "id": "P012R-L-S030",
+      "role": "subject",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "L",
+      "id": "P012R-L-V001",
+      "role": "predicate",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "L",
+      "id": "P012R-L-V011",
+      "role": "predicate",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "L",
+      "id": "P012R-L-V013",
+      "role": "predicate",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "L",
+      "id": "P012R-L-V014",
+      "role": "predicate",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "L",
+      "id": "P012R-L-V015",
+      "role": "predicate",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "M",
+      "id": "P012R-M-S004",
+      "role": "subject",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "M",
+      "id": "P012R-M-S010",
+      "role": "subject",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "M",
+      "id": "P012R-M-S018",
+      "role": "subject",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "M",
+      "id": "P012R-M-S025",
+      "role": "subject",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "M",
+      "id": "P012R-M-O004",
+      "role": "object",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "M",
+      "id": "P012R-M-O007",
+      "role": "object",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "M",
+      "id": "P012R-M-O008",
+      "role": "object",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "M",
+      "id": "P012R-M-O017",
+      "role": "object",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "M",
+      "id": "P012R-M-O020",
+      "role": "object",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "M",
+      "id": "P012R-M-O021",
+      "role": "object",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "M",
+      "id": "P012R-M-O027",
+      "role": "object",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "N",
+      "id": "P012R-N-C001",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "N",
+      "id": "P012R-N-C004",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "N",
+      "id": "P012R-N-C005",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "N",
+      "id": "P012R-N-C008",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "N",
+      "id": "P012R-N-C009",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "N",
+      "id": "P012R-N-C010",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "N",
+      "id": "P012R-N-C013",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "N",
+      "id": "P012R-N-C014",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "N",
+      "id": "P012R-N-C028",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "N",
+      "id": "P012R-N-S007",
+      "role": "subject",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "N",
+      "id": "P012R-N-S023",
+      "role": "subject",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "N",
+      "id": "P012R-N-V005",
+      "role": "predicate",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "N",
+      "id": "P012R-N-V018",
+      "role": "predicate",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-C002",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-C005",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-C009",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-C012",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-C015",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-C018",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-C023",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-C024",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-C027",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-C028",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-C029",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-C035",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-C036",
+      "role": "circumstance",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-O008",
+      "role": "object",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-O009",
+      "role": "object",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-O022",
+      "role": "object",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "Q",
+      "id": "P012R-Q-S002",
+      "role": "subject",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "Q",
+      "id": "P012R-Q-S003",
+      "role": "subject",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "Q",
+      "id": "P012R-Q-S013",
+      "role": "subject",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "Q",
+      "id": "P012R-Q-S021",
+      "role": "subject",
+      "cause": "preflight",
+      "stato": "intatto"
+    },
+    {
+      "door": "H",
+      "id": "P012R-H-O019",
+      "role": "object",
+      "cause": "rettangolo",
+      "stato": "intatto"
+    },
+    {
+      "door": "L",
+      "id": "P012R-L-V007",
+      "role": "predicate",
+      "cause": "rettangolo",
+      "stato": "intatto"
+    },
+    {
+      "door": "N",
+      "id": "P012R-N-S013",
+      "role": "subject",
+      "cause": "rettangolo",
+      "stato": "intatto"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-O002",
+      "role": "object",
+      "cause": "rettangolo",
+      "stato": "intatto"
+    },
+    {
+      "door": "P",
+      "id": "P012R-P-O019",
+      "role": "object",
+      "cause": "rettangolo",
+      "stato": "intatto"
+    },
+    {
+      "door": "Q",
+      "id": "P012R-Q-S017",
+      "role": "subject",
+      "cause": "rettangolo",
+      "stato": "intatto"
+    },
+    {
+      "door": "Q",
+      "id": "P012R-Q-S009",
+      "role": "subject",
+      "cause": "rettangolo",
+      "stato": "intatto"
+    }
+  ],
+  "holes_nuovi": [
+    {
+      "door": "R",
+      "id": "P013-R-C009",
+      "role": "circumstance",
+      "cause": "struttura",
+      "lemma": ""
+    },
+    {
+      "door": "R",
+      "id": "P013-R-C027",
+      "role": "circumstance",
+      "cause": "struttura",
+      "lemma": ""
+    },
+    {
+      "door": "R",
+      "id": "P013-R-S001",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "osservazione"
+    },
+    {
+      "door": "R",
+      "id": "P013-R-S019",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "distinzione"
+    },
+    {
+      "door": "R",
+      "id": "P013-R-S020",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "risposta"
+    },
+    {
+      "door": "R",
+      "id": "P013-R-S023",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "considerazione"
+    },
+    {
+      "door": "S",
+      "id": "P013-S-S006",
+      "role": "subject",
+      "cause": "morfologia",
+      "lemma": "officina"
+    },
+    {
+      "door": "S",
+      "id": "P013-S-S011",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "terrazza"
+    },
+    {
+      "door": "S",
+      "id": "P013-S-S021",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "cappella"
+    },
+    {
+      "door": "S",
+      "id": "P013-S-V001",
+      "role": "predication",
+      "cause": "valenza",
+      "lemma": "conservare"
+    },
+    {
+      "door": "S",
+      "id": "P013-S-V009",
+      "role": "predication",
+      "cause": "senso",
+      "lemma": "porgere"
+    },
+    {
+      "door": "S",
+      "id": "P013-S-V010",
+      "role": "predication",
+      "cause": "valenza",
+      "lemma": "ricordare"
+    },
+    {
+      "door": "S",
+      "id": "P013-S-V013",
+      "role": "predication",
+      "cause": "valenza",
+      "lemma": "suscitare"
+    },
+    {
+      "door": "S",
+      "id": "P013-S-V014",
+      "role": "predication",
+      "cause": "valenza",
+      "lemma": "offrire"
+    },
+    {
+      "door": "S",
+      "id": "P013-S-V020",
+      "role": "predication",
+      "cause": "valenza",
+      "lemma": "avere"
+    },
+    {
+      "door": "S",
+      "id": "P013-S-V025",
+      "role": "predication",
+      "cause": "valenza",
+      "lemma": "indicare"
+    },
+    {
+      "door": "S",
+      "id": "P013-S-V028",
+      "role": "predication",
+      "cause": "valenza",
+      "lemma": "fare"
+    },
+    {
+      "door": "S",
+      "id": "P013-S-A009",
+      "role": "adjunct",
+      "cause": "struttura",
+      "lemma": ""
+    },
+    {
+      "door": "S",
+      "id": "P013-S-A017",
+      "role": "adjunct",
+      "cause": "struttura",
+      "lemma": ""
+    },
+    {
+      "door": "S",
+      "id": "P013-S-A020",
+      "role": "adjunct",
+      "cause": "struttura",
+      "lemma": ""
+    },
+    {
+      "door": "T",
+      "id": "P013-T-C010",
+      "role": "circumstance",
+      "cause": "struttura",
+      "lemma": ""
+    },
+    {
+      "door": "T",
+      "id": "P013-T-C024",
+      "role": "circumstance",
+      "cause": "struttura",
+      "lemma": ""
+    },
+    {
+      "door": "T",
+      "id": "P013-T-S019",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "sosta"
+    },
+    {
+      "door": "T",
+      "id": "P013-T-V015",
+      "role": "predicate",
+      "cause": "valenza",
+      "lemma": "ricordare"
+    },
+    {
+      "door": "U",
+      "id": "P013-U-S012",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "impegno"
+    },
+    {
+      "door": "U",
+      "id": "P013-U-S013",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "parola"
+    },
+    {
+      "door": "U",
+      "id": "P013-U-S014",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "patto"
+    },
+    {
+      "door": "U",
+      "id": "P013-U-S018",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "parola"
+    },
+    {
+      "door": "U",
+      "id": "P013-U-S021",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "promessa"
+    },
+    {
+      "door": "U",
+      "id": "P013-U-V002",
+      "role": "predication",
+      "cause": "valenza",
+      "lemma": "chiedere"
+    },
+    {
+      "door": "U",
+      "id": "P013-U-V007",
+      "role": "predication",
+      "cause": "valenza",
+      "lemma": "rivelare"
+    },
+    {
+      "door": "U",
+      "id": "P013-U-V009",
+      "role": "predication",
+      "cause": "valenza",
+      "lemma": "restare"
+    },
+    {
+      "door": "U",
+      "id": "P013-U-V012",
+      "role": "predication",
+      "cause": "valenza",
+      "lemma": "misurare"
+    },
+    {
+      "door": "U",
+      "id": "P013-U-V030",
+      "role": "predication",
+      "cause": "valenza",
+      "lemma": "ridurre"
+    },
+    {
+      "door": "U",
+      "id": "P013-U-A012",
+      "role": "adjunct",
+      "cause": "struttura",
+      "lemma": ""
+    },
+    {
+      "door": "V",
+      "id": "P013-V-C008",
+      "role": "circumstance",
+      "cause": "struttura",
+      "lemma": ""
+    },
+    {
+      "door": "V",
+      "id": "P013-V-C027",
+      "role": "circumstance",
+      "cause": "struttura",
+      "lemma": ""
+    },
+    {
+      "door": "V",
+      "id": "P013-V-I003",
+      "role": "command",
+      "cause": "valenza",
+      "lemma": "ridurre"
+    },
+    {
+      "door": "V",
+      "id": "P013-V-I011",
+      "role": "command",
+      "cause": "valenza",
+      "lemma": "interrompere"
+    },
+    {
+      "door": "V",
+      "id": "P013-V-I015",
+      "role": "command",
+      "cause": "valenza",
+      "lemma": "bere"
+    },
+    {
+      "door": "V",
+      "id": "P013-V-I019",
+      "role": "command",
+      "cause": "valenza",
+      "lemma": "distinguere"
+    },
+    {
+      "door": "V",
+      "id": "P013-V-I025",
+      "role": "command",
+      "cause": "valenza",
+      "lemma": "valutare"
+    },
+    {
+      "door": "V",
+      "id": "P013-V-I026",
+      "role": "command",
+      "cause": "valenza",
+      "lemma": "prendere"
+    },
+    {
+      "door": "V",
+      "id": "P013-V-A006",
+      "role": "adjunct",
+      "cause": "struttura",
+      "lemma": ""
+    },
+    {
+      "door": "V",
+      "id": "P013-V-A007",
+      "role": "adjunct",
+      "cause": "struttura",
+      "lemma": ""
+    },
+    {
+      "door": "V",
+      "id": "P013-V-A008",
+      "role": "adjunct",
+      "cause": "struttura",
+      "lemma": ""
+    },
+    {
+      "door": "V",
+      "id": "P013-V-A015",
+      "role": "adjunct",
+      "cause": "struttura",
+      "lemma": ""
+    },
+    {
+      "door": "W",
+      "id": "P013-W-C005",
+      "role": "circumstance",
+      "cause": "struttura",
+      "lemma": ""
+    },
+    {
+      "door": "W",
+      "id": "P013-W-C015",
+      "role": "circumstance",
+      "cause": "struttura",
+      "lemma": ""
+    },
+    {
+      "door": "W",
+      "id": "P013-W-C016",
+      "role": "circumstance",
+      "cause": "struttura",
+      "lemma": ""
+    },
+    {
+      "door": "W",
+      "id": "P013-W-I001",
+      "role": "command",
+      "cause": "valenza",
+      "lemma": "distinguere"
+    },
+    {
+      "door": "W",
+      "id": "P013-W-I017",
+      "role": "command",
+      "cause": "valenza",
+      "lemma": "discutere"
+    },
+    {
+      "door": "W",
+      "id": "P013-W-I020",
+      "role": "command",
+      "cause": "morfologia",
+      "lemma": ""
+    },
+    {
+      "door": "W",
+      "id": "P013-W-I021",
+      "role": "command",
+      "cause": "valenza",
+      "lemma": "esaminare"
+    },
+    {
+      "door": "W",
+      "id": "P013-W-I022",
+      "role": "command",
+      "cause": "valenza",
+      "lemma": "riconoscere"
+    },
+    {
+      "door": "W",
+      "id": "P013-W-I028",
+      "role": "command",
+      "cause": "valenza",
+      "lemma": "ricorrere"
+    },
+    {
+      "door": "W",
+      "id": "P013-W-A009",
+      "role": "adjunct",
+      "cause": "struttura",
+      "lemma": ""
+    },
+    {
+      "door": "W",
+      "id": "P013-W-A014",
+      "role": "adjunct",
+      "cause": "struttura",
+      "lemma": ""
+    },
+    {
+      "door": "X",
+      "id": "P013-X-C010",
+      "role": "circumstance",
+      "cause": "struttura",
+      "lemma": ""
+    },
+    {
+      "door": "X",
+      "id": "P013-X-C012",
+      "role": "circumstance",
+      "cause": "struttura",
+      "lemma": ""
+    },
+    {
+      "door": "X",
+      "id": "P013-X-C025",
+      "role": "circumstance",
+      "cause": "struttura",
+      "lemma": ""
+    },
+    {
+      "door": "X",
+      "id": "P013-X-C026",
+      "role": "circumstance",
+      "cause": "struttura",
+      "lemma": ""
+    },
+    {
+      "door": "X",
+      "id": "P013-X-S001",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "saluto"
+    },
+    {
+      "door": "X",
+      "id": "P013-X-S003",
+      "role": "subject",
+      "cause": "morfologia",
+      "lemma": "domanda"
+    },
+    {
+      "door": "X",
+      "id": "P013-X-S004",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "scusa"
+    },
+    {
+      "door": "X",
+      "id": "P013-X-S024",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "precisazione"
+    },
+    {
+      "door": "X",
+      "id": "P013-X-S027",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "verso"
+    },
+    {
+      "door": "X",
+      "id": "P013-X-S029",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "scritta"
+    },
+    {
+      "door": "X",
+      "id": "P013-X-V009",
+      "role": "predicate",
+      "cause": "valenza",
+      "lemma": "rivelare"
+    },
+    {
+      "door": "X",
+      "id": "P013-X-V013",
+      "role": "predicate",
+      "cause": "valenza",
+      "lemma": "lasciare"
+    },
+    {
+      "door": "X",
+      "id": "P013-X-V020",
+      "role": "predicate",
+      "cause": "valenza",
+      "lemma": "indicare"
+    },
+    {
+      "door": "Y",
+      "id": "P013-Y-S001",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "temporale"
+    },
+    {
+      "door": "Y",
+      "id": "P013-Y-S004",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "vento"
+    },
+    {
+      "door": "Y",
+      "id": "P013-Y-S005",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "nevicata"
+    },
+    {
+      "door": "Y",
+      "id": "P013-Y-S008",
+      "role": "subject",
+      "cause": "senso",
+      "lemma": "insolito"
+    },
+    {
+      "door": "Y",
+      "id": "P013-Y-S009",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "rovescio"
+    },
+    {
+      "door": "Y",
+      "id": "P013-Y-S011",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": ""
+    },
+    {
+      "door": "Y",
+      "id": "P013-Y-S012",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "gelata"
+    },
+    {
+      "door": "Y",
+      "id": "P013-Y-S016",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "temporale"
+    },
+    {
+      "door": "Y",
+      "id": "P013-Y-S017",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "nebbia"
+    },
+    {
+      "door": "Y",
+      "id": "P013-Y-S020",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "nevicata"
+    },
+    {
+      "door": "Y",
+      "id": "P013-Y-S024",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "grandine"
+    },
+    {
+      "door": "Y",
+      "id": "P013-Y-S026",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": ""
+    },
+    {
+      "door": "Y",
+      "id": "P013-Y-S027",
+      "role": "subject",
+      "cause": "senso",
+      "lemma": "giunta"
+    },
+    {
+      "door": "Y",
+      "id": "P013-Y-V003",
+      "role": "predication",
+      "cause": "valenza",
+      "lemma": "costringere"
+    },
+    {
+      "door": "Y",
+      "id": "P013-Y-V019",
+      "role": "predication",
+      "cause": "valenza",
+      "lemma": "ricordare"
+    },
+    {
+      "door": "Y",
+      "id": "P013-Y-V028",
+      "role": "predication",
+      "cause": "valenza",
+      "lemma": "accorciare"
+    },
+    {
+      "door": "Y",
+      "id": "P013-Y-A004",
+      "role": "adjunct",
+      "cause": "struttura",
+      "lemma": ""
+    },
+    {
+      "door": "Y",
+      "id": "P013-Y-A015",
+      "role": "adjunct",
+      "cause": "struttura",
+      "lemma": ""
+    },
+    {
+      "door": "Y",
+      "id": "P013-Y-A016",
+      "role": "adjunct",
+      "cause": "struttura",
+      "lemma": ""
+    },
+    {
+      "door": "Z",
+      "id": "P013-Z-S003",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "esercizio"
+    },
+    {
+      "door": "Z",
+      "id": "P013-Z-S009",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "indicazione"
+    },
+    {
+      "door": "Z",
+      "id": "P013-Z-S013",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "esempio"
+    },
+    {
+      "door": "Z",
+      "id": "P013-Z-S014",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "errore"
+    },
+    {
+      "door": "Z",
+      "id": "P013-Z-S015",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "consiglio"
+    },
+    {
+      "door": "Z",
+      "id": "P013-Z-S017",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "esperimento"
+    },
+    {
+      "door": "Z",
+      "id": "P013-Z-S023",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "riparazione"
+    },
+    {
+      "door": "Z",
+      "id": "P013-Z-S028",
+      "role": "subject",
+      "cause": "struttura",
+      "lemma": "attività"
+    },
+    {
+      "door": "Z",
+      "id": "P013-Z-V020",
+      "role": "predicate",
+      "cause": "valenza",
+      "lemma": "meritare"
+    },
+    {
+      "door": "R",
+      "id": "P013-R-S014",
+      "role": "subject",
+      "cause": "rettangolo",
+      "lemma": ""
+    },
+    {
+      "door": "W",
+      "id": "P013-W-I008",
+      "role": "command",
+      "cause": "rettangolo",
+      "lemma": ""
+    },
+    {
+      "door": "W",
+      "id": "P013-W-I010",
+      "role": "command",
+      "cause": "rettangolo",
+      "lemma": ""
+    },
+    {
+      "door": "W",
+      "id": "P013-W-I011",
+      "role": "command",
+      "cause": "rettangolo",
+      "lemma": ""
+    },
+    {
+      "door": "W",
+      "id": "P013-W-I014",
+      "role": "command",
+      "cause": "rettangolo",
+      "lemma": ""
+    },
+    {
+      "door": "W",
+      "id": "P013-W-I015",
+      "role": "command",
+      "cause": "rettangolo",
+      "lemma": ""
+    },
+    {
+      "door": "W",
+      "id": "P013-W-I023",
+      "role": "command",
+      "cause": "rettangolo",
+      "lemma": ""
+    },
+    {
+      "door": "W",
+      "id": "P013-W-I025",
+      "role": "command",
+      "cause": "rettangolo",
+      "lemma": ""
+    },
+    {
+      "door": "W",
+      "id": "P013-W-I026",
+      "role": "command",
+      "cause": "rettangolo",
+      "lemma": ""
+    },
+    {
+      "door": "W",
+      "id": "P013-W-I029",
+      "role": "command",
+      "cause": "rettangolo",
+      "lemma": ""
+    },
+    {
+      "door": "X",
+      "id": "P013-X-V011",
+      "role": "predicate",
+      "cause": "rettangolo",
+      "lemma": ""
+    },
+    {
+      "door": "X",
+      "id": "P013-X-V015",
+      "role": "predicate",
+      "cause": "rettangolo",
+      "lemma": ""
+    },
+    {
+      "door": "X",
+      "id": "P013-X-S017",
+      "role": "subject",
+      "cause": "rettangolo",
+      "lemma": ""
+    },
+    {
+      "door": "X",
+      "id": "P013-X-V005",
+      "role": "predicate",
+      "cause": "rettangolo",
+      "lemma": ""
+    },
+    {
+      "door": "Z",
+      "id": "P013-Z-S002",
+      "role": "subject",
+      "cause": "rettangolo",
+      "lemma": ""
+    },
+    {
+      "door": "Z",
+      "id": "P013-Z-S030",
+      "role": "subject",
+      "cause": "rettangolo",
+      "lemma": ""
+    },
+    {
+      "door": "Z",
+      "id": "P013-Z-S005",
+      "role": "subject",
+      "cause": "rettangolo",
+      "lemma": ""
+    },
+    {
+      "door": "Z",
+      "id": "P013-Z-S006",
+      "role": "subject",
+      "cause": "rettangolo",
+      "lemma": ""
+    },
+    {
+      "door": "Z",
+      "id": "P013-Z-S007",
+      "role": "subject",
+      "cause": "rettangolo",
+      "lemma": ""
+    },
+    {
+      "door": "Z",
+      "id": "P013-Z-S011",
+      "role": "subject",
+      "cause": "rettangolo",
+      "lemma": ""
+    },
+    {
+      "door": "Z",
+      "id": "P013-Z-S018",
+      "role": "subject",
+      "cause": "rettangolo",
+      "lemma": ""
+    },
+    {
+      "door": "Z",
+      "id": "P013-Z-S025",
+      "role": "subject",
+      "cause": "rettangolo",
+      "lemma": ""
+    },
+    {
+      "door": "T",
+      "id": "P013-T-S002",
+      "role": "subject",
+      "cause": "altro_senso",
+      "lemma": ""
+    },
+    {
+      "door": "T",
+      "id": "P013-T-S005",
+      "role": "subject",
+      "cause": "altro_senso",
+      "lemma": ""
+    },
+    {
+      "door": "T",
+      "id": "P013-T-S006",
+      "role": "subject",
+      "cause": "altro_senso",
+      "lemma": ""
+    },
+    {
+      "door": "T",
+      "id": "P013-T-S008",
+      "role": "subject",
+      "cause": "altro_senso",
+      "lemma": ""
+    },
+    {
+      "door": "T",
+      "id": "P013-T-S010",
+      "role": "subject",
+      "cause": "altro_senso",
+      "lemma": ""
+    },
+    {
+      "door": "T",
+      "id": "P013-T-S011",
+      "role": "subject",
+      "cause": "altro_senso",
+      "lemma": ""
+    },
+    {
+      "door": "T",
+      "id": "P013-T-S012",
+      "role": "subject",
+      "cause": "altro_senso",
+      "lemma": ""
+    },
+    {
+      "door": "T",
+      "id": "P013-T-S014",
+      "role": "subject",
+      "cause": "altro_senso",
+      "lemma": ""
+    },
+    {
+      "door": "T",
+      "id": "P013-T-S015",
+      "role": "subject",
+      "cause": "altro_senso",
+      "lemma": ""
+    },
+    {
+      "door": "T",
+      "id": "P013-T-S016",
+      "role": "subject",
+      "cause": "altro_senso",
+      "lemma": ""
+    },
+    {
+      "door": "T",
+      "id": "P013-T-S021",
+      "role": "subject",
+      "cause": "altro_senso",
+      "lemma": ""
+    },
+    {
+      "door": "T",
+      "id": "P013-T-S028",
+      "role": "subject",
+      "cause": "altro_senso",
+      "lemma": ""
+    },
+    {
+      "door": "T",
+      "id": "P013-T-S029",
+      "role": "subject",
+      "cause": "altro_senso",
+      "lemma": ""
+    }
+  ],
+  "doors": [
+    {
+      "door": "R",
+      "title": "Il dialogo che cambia lo sguardo",
+      "intent": "RIFLESSIONE",
+      "structure": "T",
+      "status": "RECTANGLE_PARTIAL",
+      "sizes_before": [
+        28,
+        30,
+        20
+      ],
+      "sizes_after_preflight": [
+        26,
+        26,
+        20
+      ],
+      "sizes": [
+        26,
+        25,
+        20
+      ],
+      "removed": [
+        "P013-R-S014"
+      ],
+      "sample_3x3": {
+        "ok": 27,
+        "total": 27
+      },
+      "fail_n": 0,
+      "fail_sample": []
+    },
+    {
+      "door": "S",
+      "title": "I luoghi e le tracce delle vite",
+      "intent": "RIFLESSIONE",
+      "structure": "NP_VP_ADJ",
+      "status": "RECTANGLE_PARTIAL",
+      "sizes_before": [
+        28,
+        30,
+        20
+      ],
+      "sizes_after_preflight": [
+        25,
+        22,
+        17
+      ],
+      "sizes": [
+        25,
+        22,
+        17
+      ],
+      "removed": [],
+      "sample_3x3": {
+        "ok": 27,
+        "total": 27
+      },
+      "fail_n": 0,
+      "fail_sample": []
+    },
+    {
+      "door": "T",
+      "title": "Il ritmo del lavoro manuale",
+      "intent": "RIFLESSIONE",
+      "structure": "T",
+      "status": "RECTANGLE_PARTIAL",
+      "sizes_before": [
+        28,
+        30,
+        20
+      ],
+      "sizes_after_preflight": [
+        26,
+        29,
+        19
+      ],
+      "sizes": [
+        26,
+        16,
+        19
+      ],
+      "removed": [
+        "P013-T-S002",
+        "P013-T-S005",
+        "P013-T-S006",
+        "P013-T-S008",
+        "P013-T-S010",
+        "P013-T-S011",
+        "P013-T-S012",
+        "P013-T-S014",
+        "P013-T-S015",
+        "P013-T-S016",
+        "P013-T-S021",
+        "P013-T-S028",
+        "P013-T-S029"
+      ],
+      "sample_3x3": {
+        "ok": 27,
+        "total": 27
+      },
+      "fail_n": 0,
+      "fail_sample": [
+        {
+          "ids": [
+            "P013-T-C001",
+            "P013-T-S008",
+            "P013-T-V020"
+          ],
+          "formal": "FORMAL_PASS",
+          "semantic": "SEMANTIC_TYPED_PASS",
+          "sense": "notare_presente",
+          "reasons": []
+        },
+        {
+          "ids": [
+            "P013-T-C001",
+            "P013-T-S012",
+            "P013-T-V001"
+          ],
+          "formal": "FORMAL_PASS",
+          "semantic": "SEMANTIC_TYPED_PASS",
+          "sense": "costo_possibile",
+          "reasons": []
+        },
+        {
+          "ids": [
+            "P013-T-C001",
+            "P013-T-S015",
+            "P013-T-V020"
+          ],
+          "formal": "FORMAL_PASS",
+          "semantic": "SEMANTIC_TYPED_PASS",
+          "sense": "notare_presente",
+          "reasons": []
+        },
+        {
+          "ids": [
+            "P013-T-C001",
+            "P013-T-S016",
+            "P013-T-V001"
+          ],
+          "formal": "FORMAL_PASS",
+          "semantic": "SEMANTIC_TYPED_PASS",
+          "sense": "costo_possibile",
+          "reasons": []
+        },
+        {
+          "ids": [
+            "P013-T-C002",
+            "P013-T-S008",
+            "P013-T-V020"
+          ],
+          "formal": "FORMAL_PASS",
+          "semantic": "SEMANTIC_TYPED_PASS",
+          "sense": "notare_presente",
+          "reasons": []
+        },
+        {
+          "ids": [
+            "P013-T-C002",
+            "P013-T-S012",
+            "P013-T-V001"
+          ],
+          "formal": "FORMAL_PASS",
+          "semantic": "SEMANTIC_TYPED_PASS",
+          "sense": "costo_possibile",
+          "reasons": []
+        },
+        {
+          "ids": [
+            "P013-T-C002",
+            "P013-T-S015",
+            "P013-T-V020"
+          ],
+          "formal": "FORMAL_PASS",
+          "semantic": "SEMANTIC_TYPED_PASS",
+          "sense": "notare_presente",
+          "reasons": []
+        },
+        {
+          "ids": [
+            "P013-T-C002",
+            "P013-T-S016",
+            "P013-T-V001"
+          ],
+          "formal": "FORMAL_PASS",
+          "semantic": "SEMANTIC_TYPED_PASS",
+          "sense": "costo_possibile",
+          "reasons": []
+        },
+        {
+          "ids": [
+            "P013-T-C003",
+            "P013-T-S008",
+            "P013-T-V020"
+          ],
+          "formal": "FORMAL_PASS",
+          "semantic": "SEMANTIC_TYPED_PASS",
+          "sense": "notare_presente",
+          "reasons": []
+        },
+        {
+          "ids": [
+            "P013-T-C003",
+            "P013-T-S012",
+            "P013-T-V001"
+          ],
+          "formal": "FORMAL_PASS",
+          "semantic": "SEMANTIC_TYPED_PASS",
+          "sense": "costo_possibile",
+          "reasons": []
+        },
+        {
+          "ids": [
+            "P013-T-C003",
+            "P013-T-S015",
+            "P013-T-V020"
+          ],
+          "formal": "FORMAL_PASS",
+          "semantic": "SEMANTIC_TYPED_PASS",
+          "sense": "notare_presente",
+          "reasons": []
+        },
+        {
+          "ids": [
+            "P013-T-C003",
+            "P013-T-S016",
+            "P013-T-V001"
+          ],
+          "formal": "FORMAL_PASS",
+          "semantic": "SEMANTIC_TYPED_PASS",
+          "sense": "costo_possibile",
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "door": "U",
+      "title": "La promessa alla prova del tempo",
+      "intent": "RIFLESSIONE",
+      "structure": "NP_VP_ADJ",
+      "status": "RECTANGLE_PARTIAL",
+      "sizes_before": [
+        28,
+        30,
+        20
+      ],
+      "sizes_after_preflight": [
+        23,
+        25,
+        19
+      ],
+      "sizes": [
+        23,
+        25,
+        19
+      ],
+      "removed": [],
+      "sample_3x3": {
+        "ok": 27,
+        "total": 27
+      },
+      "fail_n": 0,
+      "fail_sample": []
+    },
+    {
+      "door": "V",
+      "title": "Il corpo stanco e il riposo",
+      "intent": "CONSIGLIO",
+      "structure": "CIRC_IMP_ADJ",
+      "status": "RECTANGLE_PARTIAL",
+      "sizes_before": [
+        28,
+        30,
+        20
+      ],
+      "sizes_after_preflight": [
+        26,
+        24,
+        16
+      ],
+      "sizes": [
+        26,
+        24,
+        16
+      ],
+      "removed": [],
+      "sample_3x3": {
+        "ok": 27,
+        "total": 27
+      },
+      "fail_n": 0,
+      "fail_sample": []
+    },
+    {
+      "door": "W",
+      "title": "Il denaro e il necessario",
+      "intent": "CONSIGLIO",
+      "structure": "CIRC_IMP_ADJ",
+      "status": "RECTANGLE_PARTIAL",
+      "sizes_before": [
+        28,
+        30,
+        20
+      ],
+      "sizes_after_preflight": [
+        25,
+        24,
+        18
+      ],
+      "sizes": [
+        25,
+        15,
+        18
+      ],
+      "removed": [
+        "P013-W-I008",
+        "P013-W-I010",
+        "P013-W-I011",
+        "P013-W-I014",
+        "P013-W-I015",
+        "P013-W-I023",
+        "P013-W-I025",
+        "P013-W-I026",
+        "P013-W-I029"
+      ],
+      "sample_3x3": {
+        "ok": 27,
+        "total": 27
+      },
+      "fail_n": 0,
+      "fail_sample": []
+    },
+    {
+      "door": "X",
+      "title": "La lettera rimasta senza destinatario",
+      "intent": "RIFLESSIONE",
+      "structure": "T",
+      "status": "RECTANGLE_PARTIAL",
+      "sizes_before": [
+        28,
+        30,
+        20
+      ],
+      "sizes_after_preflight": [
+        24,
+        24,
+        17
+      ],
+      "sizes": [
+        24,
+        23,
+        14
+      ],
+      "removed": [
+        "P013-X-V011",
+        "P013-X-V015",
+        "P013-X-S017",
+        "P013-X-V005"
+      ],
+      "sample_3x3": {
+        "ok": 27,
+        "total": 27
+      },
+      "fail_n": 0,
+      "fail_sample": []
+    },
+    {
+      "door": "Y",
+      "title": "Il tempo atmosferico e gli imprevisti",
+      "intent": "RIFLESSIONE",
+      "structure": "NP_VP_ADJ",
+      "status": "RECTANGLE_PARTIAL",
+      "sizes_before": [
+        28,
+        30,
+        20
+      ],
+      "sizes_after_preflight": [
+        15,
+        27,
+        17
+      ],
+      "sizes": [
+        15,
+        27,
+        17
+      ],
+      "removed": [],
+      "sample_3x3": {
+        "ok": 27,
+        "total": 27
+      },
+      "fail_n": 0,
+      "fail_sample": []
+    },
+    {
+      "door": "Z",
+      "title": "Il mestiere che si impara facendo",
+      "intent": "RIFLESSIONE",
+      "structure": "T",
+      "status": "RECTANGLE_PARTIAL",
+      "sizes_before": [
+        28,
+        30,
+        20
+      ],
+      "sizes_after_preflight": [
+        28,
+        22,
+        19
+      ],
+      "sizes": [
+        28,
+        14,
+        19
+      ],
+      "removed": [
+        "P013-Z-S002",
+        "P013-Z-S030",
+        "P013-Z-S005",
+        "P013-Z-S006",
+        "P013-Z-S007",
+        "P013-Z-S011",
+        "P013-Z-S018",
+        "P013-Z-S025"
+      ],
+      "sample_3x3": {
+        "ok": 24,
+        "total": 27
+      },
+      "fail_n": 0,
+      "fail_sample": []
+    }
+  ],
+  "domanda_precedente": {
+    "densita_misurata": {
+      "parole": 3082,
+      "per_pagina": 42.81,
+      "obiettivo": 300,
+      "colonna_centrale_media_parole": 2.46,
+      "nota": "La colonna di mezzo resta di due o tre parole. Allungare quella colonna con un gruppo vero, non con sinonimi. Non unire strutture che reggono in modo diverso."
+    },
+    "pezzi_fuori_dal_rettangolo": [
+      {
+        "id": "P012R-H-O019",
+        "role": "object",
+        "cause": "relativa non chiusa",
+        "atteso": "oggetto nominale chiuso, testa vincolo"
+      },
+      {
+        "id": "P012R-L-V007",
+        "role": "predicate",
+        "cause": "predicazione non chiusa",
+        "atteso": "predicazione di mutamento, non di richiesta"
+      },
+      {
+        "id": "P012R-N-S013",
+        "role": "subject",
+        "cause": "coincide con il senso dei ricordi",
+        "atteso": "soggetto di costo, testa diversa da scelta se il verbo e' gia' dei ricordi"
+      },
+      {
+        "id": "P012R-P-O002",
+        "role": "object",
+        "cause": "relativa con ti",
+        "atteso": "oggetto chiuso senza clitico sciolto"
+      },
+      {
+        "id": "P012R-P-O019",
+        "role": "object",
+        "cause": "relativa con ti",
+        "atteso": "oggetto chiuso senza clitico sciolto"
+      },
+      {
+        "id": "P012R-Q-S009",
+        "role": "subject",
+        "cause": "soggetto non chiuso nel cubo",
+        "atteso": "soggetto nominale chiuso"
+      },
+      {
+        "id": "P012R-Q-S017",
+        "role": "subject",
+        "cause": "soggetto non chiuso nel cubo",
+        "atteso": "soggetto nominale chiuso"
+      }
+    ],
+    "buchi_di_grammatica": [
+      "coordinazione con e dentro la predicazione",
+      "relativa libera, per esempio a chi corre",
+      "subordinate prima che e senza che",
+      "fuori dalla come nesso unico"
+    ],
+    "limiti_non_approvati": [
+      "Una risposta ostile continua a passare: non e' un'approvazione e non va chiusa con una lista di aggettivi.",
+      "Il diritto di umiliare gli altri non e' tipato, ma il giudice si ferma su una forma sconosciuta: non ha dimostrato il cambio di senso."
+    ],
+    "prossime_nove_situazioni": [
+      "Un dialogo che fa cambiare idea, con la colonna centrale lunga.",
+      "Un luogo che tiene un ricordo, diverso dalla porta dei ricordi gia' stampata.",
+      "Il ritmo di un lavoro fatto con le mani, colonna centrale lunga.",
+      "Una promessa nel tempo, diversa dal mutare degli stati d'animo.",
+      "Il corpo stanco e il riposo, diversa dall'etichetta sulla persona.",
+      "Il denaro che basta o non basta, diversa dal costo di una scelta.",
+      "Una lettera non spedita.",
+      "Il tempo atmosferico che sposta un piano.",
+      "Un mestiere imparato con le mani, diverso dall'imparare da un evento."
+    ]
+  },
+  "proposta_d04": {
+    "aperta": false,
+    "fatto_osservabile": "Le ventiquattro situazioni esistono nell'anteprima. Le parole stampate sono 91,9 a pagina, non 300. Il consiglio e' il 13,5 per cento.",
+    "misura_per_il_supervisore": "D04 puo' essere discusso solo se il passo successivo alza le parole stampate per pagina senza abbassare le combinazioni gia' tipate e senza contare il prodotto delle colonne come parole stampate."
+  }
+}

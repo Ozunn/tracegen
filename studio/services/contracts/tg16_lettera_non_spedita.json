@@ -1,0 +1,61 @@
+{
+  "contracts": [
+    {
+      "id": "lettera_non_spedita",
+      "family": "circostanza",
+      "structure": "T",
+      "provenance": "misura TG-SCALE-16, non approvazione",
+      "senses": [
+        {
+          "id": "parole_non_consegnate",
+          "predicate": [
+            "acquistare",
+            "assumere",
+            "avere",
+            "conservare",
+            "contenere",
+            "diventare",
+            "meritare",
+            "mostrare",
+            "occupare",
+            "rendere",
+            "restare",
+            "richiedere",
+            "ricordare",
+            "rimanere",
+            "segnare",
+            "servire",
+            "valere"
+          ],
+          "subject": [
+            "addio",
+            "ammissione",
+            "augurio",
+            "confessione",
+            "descrizione",
+            "desiderio",
+            "espressione",
+            "frammento",
+            "frase",
+            "invito",
+            "messaggio",
+            "notizia",
+            "obiezione",
+            "paragrafo",
+            "parola",
+            "pensiero",
+            "proposta",
+            "racconto",
+            "richiesta",
+            "riconoscimento",
+            "ricordo",
+            "riflessione",
+            "ringraziamento",
+            "spiegazione"
+          ],
+          "form": "predicazione"
+        }
+      ]
+    }
+  ]
+}

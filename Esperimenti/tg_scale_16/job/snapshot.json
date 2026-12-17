@@ -1,0 +1,28 @@
+{
+  "schema": "tracegen_tg_scale_16_snapshot_v1",
+  "snapshot_id": "31266784714fc25741323c08c3d144cc",
+  "mode": "TG_SCALE_16",
+  "diagnostic": true,
+  "production_allowed": false,
+  "certified": false,
+  "current": false,
+  "author": "ASSENTE",
+  "gpt": "ASSENTE",
+  "admitted": 0,
+  "rules_version": "tg-scale-16-1",
+  "input_sha256": "f66392aae3b4ee2443b2fa9f66c910cadbe821f1d8bbfbf284a3a5c8e8055e48",
+  "pdf_sha256": "54e0d9f91d783f44c42e428a69ccd9542be290026d70938b48e6afa19de14eb3",
+  "footer": "Prova TG-SCALE-16. Nessuna approvazione umana. Non e' la versione ufficiale.",
+  "measures": "Percorsi tipati 161677 · Frammenti in anteprima 1315 · Porte popolate 24/24 · Parole per pagina di testo 91.9 · Approvazione definitiva: non avviata (0)",
+  "added_doors": [
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z"
+  ]
+}

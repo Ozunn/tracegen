@@ -1,0 +1,41 @@
+{
+  "contracts": [
+    {
+      "id": "corpo_riposo",
+      "family": "predicazione_espansione",
+      "structure": "CIRC_IMP_ADJ",
+      "provenance": "misura TG-SCALE-16, non approvazione",
+      "senses": [
+        {
+          "id": "ascoltare_fatica",
+          "predicate": [
+            "accettare",
+            "allentare",
+            "alternare",
+            "ascoltare",
+            "cercare",
+            "chiedere",
+            "concedere",
+            "dedicare",
+            "fermare",
+            "lasciare",
+            "liberare",
+            "organizzare",
+            "preparare",
+            "prevedere",
+            "proteggere",
+            "rallentare",
+            "riconoscere",
+            "rimandare",
+            "riservare",
+            "rispettare",
+            "ritagliare",
+            "scegliere",
+            "sedere",
+            "spegnere"
+          ]
+        }
+      ]
+    }
+  ]
+}

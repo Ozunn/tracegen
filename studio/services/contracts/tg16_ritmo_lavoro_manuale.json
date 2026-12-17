@@ -1,0 +1,68 @@
+{
+  "contracts": [
+    {
+      "id": "ritmo_lavoro_manuale",
+      "family": "circostanza",
+      "structure": "T",
+      "provenance": "misura TG-SCALE-16, non approvazione",
+      "senses": [
+        {
+          "id": "tempo_del_fare",
+          "predicate": [
+            "acquistare",
+            "aiutare",
+            "contribuire",
+            "dare",
+            "evitare",
+            "facilitare",
+            "favorire",
+            "limitare",
+            "meritare",
+            "migliorare",
+            "mostrare",
+            "permettere",
+            "proteggere",
+            "rendere",
+            "richiedere",
+            "ridurre",
+            "segnare",
+            "servire",
+            "sostenere"
+          ],
+          "subject": [
+            "ascolto",
+            "attesa",
+            "confronto",
+            "contatto",
+            "controllo",
+            "correzione",
+            "cura",
+            "gesto",
+            "lettura",
+            "manutenzione",
+            "misura",
+            "movimento",
+            "ordine",
+            "osservazione",
+            "passaggio",
+            "pausa",
+            "posizione",
+            "preparazione",
+            "prova",
+            "pulizia",
+            "regolazione",
+            "riordino",
+            "ripetizione",
+            "ritmo",
+            "scarto",
+            "scelta",
+            "segno",
+            "sequenza",
+            "verifica"
+          ],
+          "form": "predicazione"
+        }
+      ]
+    }
+  ]
+}

@@ -27,7 +27,19 @@ Non greenfield: ricollegare setaccio, schede LMP, cascata, Qualità su Tracegen 
 ## Must Review (ultimo ZIP 036)
 `Must review/MustReview_036_REVA_Pipeline_20261211_211320_PARTIAL.zip`  
 SHA256 `A05CBDDE0CE1ADA40FD5E26B3E065B5AAC394EC2343529BCD4A0530565FF81AB`  
-Storico. Il pacchetto ufficiale corrente è quello del 16/12/2026, sotto.
+Storico. Il pacchetto ufficiale corrente è quello di TG-SCALE-16, sotto.
+
+## 17/12/2026 — TG-SCALE-16 / le ventiquattro situazioni, anteprima parziale
+Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. D04 non è aperto. Nessun LOCK e nessuna promozione a CURRENT.
+Il lotto 013 è archiviato e non è stato riscritto. Il contratto ufficiale diventa `tg-scale-16-1`. I sensi nuovi stanno in file separati. Le 81703 combinazioni già stampate restano tipate e con lo stesso senso.
+Sono entrate le nove porte R–Z. Nessuna usa tutti i pezzi arrivati: ogni porta è un rettangolo, e il resto è tipato per intero. La porta T non è entrata col primo taglio automatico, che mangiava i predicati e lasciava 104 incroci già coperti da un senso più vecchio. Il rettangolo più grande che resta pieno toglie 13 soggetti e tiene i predicati: 26×16×19.
+Due strutture nuove: una con soggetto, predicazione già completa ed espansione; una con circostanza, comando già completo ed espansione. Il centro delle porte nuove sta fra 5,56 e 7,77 parole. Non è la colonna da due parole e mezzo di prima, e non è la pagina da 300.
+Anteprima: 24 porte su 24, 6617 parole, 91,9 per pagina di testo, media forme 57,12, mediana 65,5, minimo 3, massimo 119, 1315 frammenti. Ammesse 0. Combinazioni tipate 161677. Il consiglio è 21829, cioè il 13,5 per cento: non è venti e non è ottanta. Due spezzoni nuovi («a distanza di una stagione.», «anche senza una ricompensa.») compaiono dentro pensieri storici. Nessuna frase intera dei 6100 è stata ricopiata.
+Vivo invariato. I PDF di SCALE-14 e SCALE-15 restano sul disco.
+PDF: `Esperimenti/tg_scale_16/job/Oracolo_TG_SCALE_16.pdf`
+SHA256: `54e0d9f91d783f44c42e428a69ccd9542be290026d70938b48e6afa19de14eb3`
+ZIP: `Must review/MustReview_TG_SCALE_16_20261217_014516.zip`
+SHA256 ZIP: `69c700ab6ae509c50b3f344fcc7ab29cef1e385c4026c674dfaf1d8d87b0dba0`
 
 ## 17/12/2026 — TG-SCALE-15-R2 / otto situazioni, anteprima parziale
 Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. D04 non è aperto. Nessun LOCK e nessuna promozione a CURRENT.

@@ -1,5 +1,5 @@
 {
-  "version": "tg-scale-15-1",
+  "version": "tg-scale-16-1",
   "note": "Porte nuove solo se il rettangolo misurato e' pieno. Il senso non certifica il valore letterario.",
   "contracts": [
     {

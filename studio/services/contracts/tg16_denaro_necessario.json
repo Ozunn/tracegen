@@ -1,0 +1,40 @@
+{
+  "contracts": [
+    {
+      "id": "denaro_necessario",
+      "family": "predicazione_espansione",
+      "structure": "CIRC_IMP_ADJ",
+      "provenance": "misura TG-SCALE-16, non approvazione",
+      "senses": [
+        {
+          "id": "gestire_risorse_limitate",
+          "predicate": [
+            "annotare",
+            "calcolare",
+            "cercare",
+            "chiedere",
+            "confrontare",
+            "conservare",
+            "considerare",
+            "controllare",
+            "identificare",
+            "misurare",
+            "organizzare",
+            "prendere",
+            "prevedere",
+            "proteggere",
+            "raccogliere",
+            "rimandare",
+            "riservare",
+            "rivedere",
+            "scegliere",
+            "separare",
+            "stabilire",
+            "valutare",
+            "verificare"
+          ]
+        }
+      ]
+    }
+  ]
+}

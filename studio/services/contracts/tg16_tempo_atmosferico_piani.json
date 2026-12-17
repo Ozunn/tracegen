@@ -1,0 +1,56 @@
+{
+  "contracts": [
+    {
+      "id": "tempo_atmosferico_piani",
+      "family": "predicazione_espansione",
+      "structure": "NP_VP_ADJ",
+      "provenance": "misura TG-SCALE-16, non approvazione",
+      "senses": [
+        {
+          "id": "adattare_il_piano",
+          "predicate": [
+            "alterare",
+            "aprire",
+            "avere",
+            "cambiare",
+            "chiedere",
+            "condizionare",
+            "determinare",
+            "imporre",
+            "influire",
+            "interrompere",
+            "lasciare",
+            "mettere",
+            "modificare",
+            "mostrare",
+            "ostacolare",
+            "produrre",
+            "prolungare",
+            "rendere",
+            "richiamare",
+            "richiedere",
+            "ridurre",
+            "ritardare",
+            "segnare",
+            "servire",
+            "spostare",
+            "suggerire",
+            "trasformare"
+          ],
+          "subject": [
+            "caldo",
+            "freddo",
+            "grandine",
+            "nebbia",
+            "perturbazione",
+            "pioggia",
+            "raffica",
+            "rovescio",
+            "temporale",
+            "vento"
+          ]
+        }
+      ]
+    }
+  ]
+}

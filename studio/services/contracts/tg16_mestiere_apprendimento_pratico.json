@@ -1,0 +1,60 @@
+{
+  "contracts": [
+    {
+      "id": "mestiere_apprendimento_pratico",
+      "family": "circostanza",
+      "structure": "T",
+      "provenance": "misura TG-SCALE-16, non approvazione",
+      "senses": [
+        {
+          "id": "imparare_il_mestiere",
+          "predicate": [
+            "allenare",
+            "aprire",
+            "chiarire",
+            "consolidare",
+            "contribuire",
+            "dare",
+            "facilitare",
+            "mostrare",
+            "orientare",
+            "portare",
+            "preparare",
+            "rafforzare",
+            "rendere",
+            "richiedere",
+            "rivelare",
+            "servire",
+            "suggerire",
+            "sviluppare",
+            "trasmettere"
+          ],
+          "subject": [
+            "confronto",
+            "correzione",
+            "dimostrazione",
+            "domanda",
+            "esame",
+            "esercizio",
+            "insegnamento",
+            "lettura",
+            "misura",
+            "modello",
+            "osservazione",
+            "prova",
+            "revisione",
+            "ricerca",
+            "ricostruzione",
+            "ripetizione",
+            "risposta",
+            "spiegazione",
+            "tentativo",
+            "valutazione",
+            "verifica"
+          ],
+          "form": "predicazione"
+        }
+      ]
+    }
+  ]
+}

@@ -86,6 +86,20 @@
       ]
     },
     {
+      "id": "tg_scale_16",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-17",
+      "note": "Nove porte R-Z come rettangoli. Le 81703 precedenti restano. 24 porte, 6617 parole, 91,9 per pagina, media forme 57,12, 1315 frammenti. PDF 54e0d9f9. Vivo invariato. No CURRENT.",
+      "paths": [
+        "studio/services/porte_scale16.py",
+        "studio/services/semantic_contracts.json",
+        "studio/services/contracts",
+        "studio/tests/test_tg_scale_16.py",
+        "Esperimenti/tg_scale_16/run_scale16.py",
+        "Esperimenti/tg_scale_16/job/snapshot.json"
+      ]
+    },
+    {
       "id": "tg_scale_15",
       "status": "TESTED_IN_DOMAIN",
       "date": "2026-12-17",

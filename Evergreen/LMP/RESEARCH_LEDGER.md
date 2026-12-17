@@ -1045,6 +1045,15 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Test: `studio/tests/test_tg_scale_15.py` insieme alle prove `test_tg_scale*.py`, 50 prove. Comando `Esperimenti/tg_scale_15/run_scale15.py`, 265 secondi, picco 75 MB. Le porte A–G restano 11872. Stazione Libro fotografata: fascia «Prova TG-SCALE-15-R2», copertina «CASELLARIO · 15 porte», bifoglio 1/50.
 - Risultato: otto porte nell'anteprima. J 25641, K 2997 e M 1890 con tutte le tessere valide. H 2784, L 19140, N 14196, P 1311 e Q 1872 dopo sette esclusioni. Totale 81703. Libro: 15 porte, 3082 parole, 42,81 per pagina, media forme 26,89, 747 frammenti, ammesse 0. Nessun pensiero intero dei 6100 e' stato ricopiato. La colonna centrale media 2,46 parole. Non e' il libro.
 
+## 2026-12-17 — TG-SCALE-16 / nove situazioni, nucleo gia' completo
+
+- Problema: chiudere il perimetro delle ventiquattro situazioni senza renderle tutte uguali, e senza contare come frase stampata il prodotto delle colonne.
+- Data: 2026-12-17
+- Fonti: Francesco Sabatini, Accademia della Crusca, «Che complemento è?» (https://accademiadellacrusca.it/it/contenuti/titolo/87); Treccani, grammatica valenziale (https://www.treccani.it/magazine/atlante/lingua-italiana/scritto-e-parlato/valenziale.html); Treccani, argomenti (https://www.treccani.it/enciclopedia/argomenti_(Enciclopedia-dell%27Italiano)/). Distinguono il nucleo dall'aggiunta. Non certificano le combinazioni. Nessun testo di terzi e' stato copiato nel lotto.
+- Decisione: due strutture nuove. Nella prima il centro e' una predicazione gia' completa e l'ultimo pezzo e' un'espansione, non un oggetto. Nella seconda il centro e' un comando di seconda persona gia' completo. Un gruppo nominale nudo in fondo e' un argomento di troppo. Un imperativo senza argomento non chiude. I sensi nuovi stanno in file separati e non passano davanti a quelli vecchi. Se un incrocio cade in un senso gia' pubblicato, il pezzo esce: non si riordina il contratto per farlo diventare verde. D04 non si apre.
+- Test: `studio/tests/test_tg_scale_16.py` insieme alle prove `test_tg_scale*.py`, 54 prove. Le 81703 combinazioni precedenti restano, impronta `46939f09`. Comando `Esperimenti/tg_scale_16/run_scale16.py`, poi la riparazione della porta T. Stazione Libro fotografata: fascia «Prova TG-SCALE-16», copertina «CASELLARIO · 24 porte», bifoglio 1/50, riga delle misure vere.
+- Risultato: nove porte nell'anteprima, tutte rettangoli. Libro: 24 porte, 6617 parole, 91,9 per pagina, media forme 57,12, 1315 frammenti, 161677 combinazioni, ammesse 0. Consiglio 13,5 per cento. Due spezzoni nuovi compaiono dentro pensieri storici. Nessuna frase intera dei 6100 e' stata ricopiata. Non e' il libro.
+
 
 
 

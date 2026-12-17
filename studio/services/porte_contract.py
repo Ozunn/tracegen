@@ -95,9 +95,7 @@ def _preferred_finite(tokens, morph):
 
 def _verb_number(tokens, morph) -> str:
     row = _preferred_finite(tokens, morph)
-    if not row:
-        return ""
-    return {"Sing": "sg", "Plur": "pl"}.get(_feat(row.get("feats") or "", "Number"), "")
+    return "" if not row else {"Sing": "sg", "Plur": "pl"}.get(_feat(row.get("feats") or "", "Number"), "")
 
 
 def _head_number(tokens, morph) -> str:
@@ -290,7 +288,8 @@ def apply_sense(structure: str, sense: dict, square: str, triangle: str, circle:
         return "INCOMPATIBLE" if obj_l else "MISS"
     if structure == "NP_V_A_INF":
         return _match_infinitive(sense, square, triangle, circle)
-    return "MISS"
+    from studio.services.porte_scale16 import match_frame
+    return match_frame(structure, sense, square, triangle, circle) or "MISS"
 
 
 def match_contract(structure: str, square: str, triangle: str, circle: str) -> dict:
@@ -369,7 +368,7 @@ def finish_contract(result: dict, structure: str, square: str, triangle: str, ci
     done = dict(result)
     done["analysis"] = "CLOSED" if done.get("formal") == "FORMAL_PASS" else ""
     subject = _tokens(square if structure not in {"T", "L"} else triangle)
-    done["agreement"] = agreement_state(subject, _morph) if structure in {"N", "P", "I", "T", "L", "NP_V_A_INF"} else ""
+    done["agreement"] = agreement_state(subject, _morph) if structure in {"N", "P", "I", "T", "L", "NP_V_A_INF", "NP_VP_ADJ"} else ""
     hit = match_contract(structure, square, triangle, circle)
     done["contract_id"] = hit.get("contract_id", "")
     done["sense_id"] = hit.get("sense_id", "")

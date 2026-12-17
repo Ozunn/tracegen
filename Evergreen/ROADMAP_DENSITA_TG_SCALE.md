@@ -56,6 +56,8 @@ Misure TG-SCALE-14, 16/12/2026. Una sola chiusura sostituita: «empatia» divent
 
 Misure TG-SCALE-15-R2, 17/12/2026. Otto porte nuove misurate insieme. Contratto `tg-scale-15-1`. Porte A–G invariate, 11872 su 11872. Le otto entrano nell'anteprima: tre con tutte le tessere valide, cinque dopo aver tolto un pezzo incompatibile. Totale 81703 combinazioni tipate. Anteprima: 15 porte, 3082 parole, 42,81 per pagina, media forme 26,89, 747 frammenti, ammesse 0. Nove porte vuote. La colonna centrale resta di circa due parole e mezzo. Non è la densità di 300. D04 non è aperto.
 
+Misure TG-SCALE-16, 17/12/2026. Nove porte nuove, due strutture con il nucleo già completo. Contratto `tg-scale-16-1`. Le 81703 combinazioni precedenti restano. Le nove entrano come rettangoli, non come banche intere. Anteprima: 24 porte, 6617 parole, 91,9 per pagina, media forme 57,12, 1315 frammenti, ammesse 0. Combinazioni tipate 161677. Consiglio 13,5 per cento. La colonna centrale delle porte nuove sta fra circa sei e otto parole. Non è la densità di 300. D04 non è aperto.
+
 ### D04 — Allocazione globale e crescita reale [TODO]
 - [ ] Ottimizzare 24 porte, non campioni fissi; usare l'intero pool eleggibile, non soltanto l'ultimo pack.
 - [ ] Scelta congiunta di tagli, frammenti, porte; non scartare tutto un pensiero non protetto se un suo pezzo è già usato. Conservare T esattamente.

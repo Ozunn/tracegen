@@ -1,0 +1,66 @@
+{
+  "contracts": [
+    {
+      "id": "dialogo_prospettiva",
+      "family": "circostanza",
+      "structure": "T",
+      "provenance": "misura TG-SCALE-16, non approvazione",
+      "senses": [
+        {
+          "id": "aprire_prospettiva",
+          "predicate": [
+            "allargare",
+            "aprire",
+            "chiarire",
+            "correggere",
+            "dare",
+            "diminuire",
+            "favorire",
+            "indebolire",
+            "interrompere",
+            "lasciare",
+            "mettere",
+            "modificare",
+            "mostrare",
+            "rendere",
+            "riaprire",
+            "risvegliare",
+            "rivelare",
+            "segnalare",
+            "spostare",
+            "suggerire"
+          ],
+          "subject": [
+            "ammissione",
+            "argomento",
+            "commento",
+            "confessione",
+            "confronto",
+            "correzione",
+            "descrizione",
+            "domanda",
+            "esempio",
+            "frase",
+            "ipotesi",
+            "lettura",
+            "notizia",
+            "obiezione",
+            "osservazione",
+            "parere",
+            "parola",
+            "precisazione",
+            "proposta",
+            "punto",
+            "racconto",
+            "ragionamento",
+            "ricostruzione",
+            "riflessione",
+            "spiegazione",
+            "testimonianza"
+          ],
+          "form": "predicazione"
+        }
+      ]
+    }
+  ]
+}

@@ -57,9 +57,15 @@ def agreement_state(tokens, morph) -> str:
         article_g = _genders(rest[0], morph, {"DET"})
         rest = rest[1:]
     body = []
-    for token in rest:
+    for index, token in enumerate(rest):
+        nxt = rest[index + 1] if index + 1 < len(rest) else ""
         if token in _PREPS or token in _FUSED:
             break
+        tags = _tags(token, morph)
+        nxt_tags = _tags(nxt, morph) if nxt else set()
+        adverb = "ADV" in tags and "NOUN" not in tags and "PROPN" not in tags
+        if adverb and (nxt in _PREPS or nxt in _FUSED or nxt in ARTICLES or "ADJ" in nxt_tags or "ADV" in nxt_tags):
+            continue
         body.append(token)
     head = ""
     for token in body:
@@ -229,7 +235,7 @@ def _finite_token(tokens, morph):
 def judge_special(structure, square, triangle, circle, tokens_of, morph, flex):
     """Strutture che non sono nome-verbo-oggetto. None se non e' una di queste."""
     name = str(structure or "")
-    if name not in {"FLEX", "NP_V_A_INF", "IMP_BEFORE_INF"}:
+    if name not in {"FLEX", "NP_V_A_INF", "IMP_BEFORE_INF", "NP_VP_ADJ", "CIRC_IMP_ADJ"}:
         return None
     subject = tokens_of(square)
     middle = tokens_of(triangle)
@@ -247,6 +253,9 @@ def judge_special(structure, square, triangle, circle, tokens_of, morph, flex):
             reasons.append("predicativo")
         if not end or end[0] not in _PREPS and end[0] not in _FUSED:
             reasons.append("reggenza")
+    elif name in {"NP_VP_ADJ", "CIRC_IMP_ADJ"}:
+        from studio.services.porte_scale16 import judge_frame
+        return judge_frame(name, square, triangle, circle)
     elif name == "NP_V_A_INF":
         from studio.services.porte_constituent import closed_infinitive, closed_predicate
         from studio.services.porte_contract import _clashes

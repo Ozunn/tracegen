@@ -1,0 +1,65 @@
+{
+  "contracts": [
+    {
+      "id": "luoghi_tracce_vissute",
+      "family": "predicazione_espansione",
+      "structure": "NP_VP_ADJ",
+      "provenance": "misura TG-SCALE-16, non approvazione",
+      "senses": [
+        {
+          "id": "tracce_nello_spazio",
+          "predicate": [
+            "accogliere",
+            "acquistare",
+            "aprire",
+            "costituire",
+            "custodire",
+            "diventare",
+            "documentare",
+            "lasciare",
+            "legare",
+            "mantenere",
+            "mostrare",
+            "parlare",
+            "raccontare",
+            "rappresentare",
+            "rendere",
+            "restituire",
+            "richiamare",
+            "rimanere",
+            "rivelare",
+            "serbare",
+            "suggerire",
+            "testimoniare"
+          ],
+          "subject": [
+            "aula",
+            "bar",
+            "biblioteca",
+            "bottega",
+            "campo",
+            "cantiere",
+            "cascina",
+            "corridoio",
+            "cortile",
+            "cucina",
+            "giardino",
+            "mercato",
+            "molo",
+            "piazza",
+            "ponte",
+            "portico",
+            "sala",
+            "scala",
+            "sentiero",
+            "spiaggia",
+            "stanza",
+            "stazione",
+            "strada",
+            "teatro"
+          ]
+        }
+      ]
+    }
+  ]
+}
