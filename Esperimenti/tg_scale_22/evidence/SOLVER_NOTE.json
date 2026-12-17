@@ -1,0 +1,37 @@
+{
+  "method": "FEASIBLE",
+  "status": "FEASIBLE",
+  "same_set_before_witnesses": false,
+  "sizes_before_witnesses": [
+    1471,
+    2297,
+    1302
+  ],
+  "eligible_positions": 13967,
+  "eligible_surfaces": 4582,
+  "witness_pairs_dropped": 0,
+  "witness_judged": 1059759,
+  "selected": 1302,
+  "words": 6168,
+  "surfaces": 1302,
+  "objective": "Si alza prima il minimo delle sette colonne corte. Poi contano solo le parole che chiudono il buco verso 300. Una tessera in piu', a buco gia' chiuso, non entra. I conflitti fra tessere nuove si tolgono dopo, con un controesempio, non con tutte le coppie del pool.",
+  "frozen": [
+    "T",
+    "Z"
+  ],
+  "sources": {
+    "storico": 1246,
+    "lotto": 56
+  },
+  "poor_kept": {
+    "Q:predicate": 1,
+    "P:predicate": 0,
+    "M:predicate": 2,
+    "A:predicate": 17,
+    "C:predicate": 1,
+    "F:predicate": 0,
+    "G:subject": 58
+  },
+  "adjuncts_kept": 87,
+  "adjuncts_flagged": 87
+}

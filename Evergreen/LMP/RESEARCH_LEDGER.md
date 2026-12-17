@@ -1099,6 +1099,15 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Test: 60 prove `test_tg_scale*.py`. Impronta prima dell'aggiunta `48cbf802c68acd1f6204e4f129757608098bbc12e34594cfacc05fe6aadade79`, 684495 su 684495. Poi 809909 su 809909. T 24960 e Z 19600 invariati. Stazione Libro fotografata.
 - Risultato: 125 tessere del lotto 018, 679 parole. Libro: 12423 parole, 172,54 per pagina, minimo 70. Schermo storico: 1000 provati, 152 su una porta, 562 su piu' porte, 286 su nessuna, 5100 non assegnati. Nessun pezzo storico stampato. Verso 21600 ne mancano 9177. Non e' il libro.
 
+## 2026-12-17 — TG-SCALE-22 / recuperare i pezzi gia' scritti non riempie i centri corti
+
+- Problema: la densita' non saliva perche' i pensieri gia' scritti erano solo contati. Si chiedeva anche come controllare il senso filosofico senza un giudice neurale.
+- Data: 2026-12-17
+- Fonti: il contratto Mix (`Evergreen/CONTRATTO_MIX_24_PORTE.md`) separa gia' la verifica formale dal giudizio editoriale. La reggenza resta quella di `porte_open_center.py`. Nessuna grammatica nuova. OR-Tools CP-SAT 9.14.6206, gia' presente.
+- Decisione: giudicare ogni superficie unica su tutte le 66 posizioni, con l'indizio solo come ordine. Una superficie entra una volta sola. Si alza prima il minimo delle colonne corte; oltre il buco verso 300 una tessera non dà punteggio. I conflitti fra tessere nuove si cercano sull'insieme scelto, non su tutte le coppie del pool. Non si allarga la grammatica. Non si toccano T e Z. D04 resta IN_PROGRESS.
+- Test: 65 prove `test_tg_scale*.py`. Impronta prima dell'aggiunta `e808ef18ec21269b9ede74b6767223682dd7cc393f9f8bead6be120c32cba8d1`, 809909 su 809909. Poi 3190407 su 3190407. T 24960 e Z 19600 invariati. Stazione Libro fotografata.
+- Risultato: 1302 tessere, 6168 parole. Libro: 18591 parole, 258,21 per pagina, minimo 75, mediana 300, forme medie 125,04. Il centro P resta a 87. Il centro Q sale a 75. Il risolutore e' FEASIBLE, non OPTIMAL. Verso 21600 ne mancano 3009. Verso 300 forme no. Non e' il libro.
+
 
 
 

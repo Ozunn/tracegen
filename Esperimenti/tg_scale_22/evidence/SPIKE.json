@@ -1,0 +1,59 @@
+{
+  "incompatibile": {
+    "id": "H019-00001",
+    "door": "Q",
+    "role": "object",
+    "cause": "infinito",
+    "text": "a bisogni rimasti in secondo piano."
+  },
+  "compatibile": {
+    "id": "H019-00001|S|adjunct",
+    "structure": "NP_VP_ADJ",
+    "sense": "tracce_nello_spazio",
+    "parts": [
+      "Un cortile fra case antiche",
+      "può raccontare una storia attraverso le sue forme",
+      "a bisogni rimasti in secondo piano."
+    ]
+  },
+  "duplicato": {
+    "id": "H019-00035",
+    "text": "A distanza di molti anni,"
+  },
+  "hint_np": {
+    "id": "H019-00097",
+    "text": "abbandona",
+    "slots": 66
+  },
+  "pensiero": {
+    "id": "H019-03063",
+    "door": "B",
+    "role": "circumstance",
+    "text": "Durante una visita alla casa d'infanzia,",
+    "sample": "durante una visita alla casa d'infanzia, il ricordo di una voce può riemergere con nitidez"
+  },
+  "hint_vuoto": {
+    "id": "P015-A-V004",
+    "text": "proteggi senza decidere al posto degli altri",
+    "slots": 66
+  },
+  "multi": {
+    "doors": [
+      "A",
+      "B",
+      "H",
+      "J",
+      "L",
+      "N",
+      "P",
+      "R",
+      "S",
+      "U",
+      "V",
+      "W",
+      "X",
+      "Y"
+    ],
+    "role_hits": 16
+  }
+}

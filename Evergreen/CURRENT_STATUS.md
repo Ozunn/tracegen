@@ -27,7 +27,20 @@ Non greenfield: ricollegare setaccio, schede LMP, cascata, Qualità su Tracegen 
 ## Must Review (ultimo ZIP 036)
 `Must review/MustReview_036_REVA_Pipeline_20261211_211320_PARTIAL.zip`  
 SHA256 `A05CBDDE0CE1ADA40FD5E26B3E065B5AAC394EC2343529BCD4A0530565FF81AB`  
-Storico. Il pacchetto ufficiale corrente è quello di TG-SCALE-21, sotto.
+Storico. Il pacchetto ufficiale corrente è quello di TG-SCALE-22, sotto.
+
+## 17/12/2026 — TG-SCALE-22 / il patrimonio storico entra, le colonne corte quasi no
+D04 è **IN_PROGRESS**, non PASS. D05 non è aperta. Nessun LOCK e nessuna promozione a CURRENT.
+Le porte T e Z non ricevono tessere. Restano 24960 e 19600 percorsi, 1048 parole in sei pagine. Nota invariata: `Evergreen/NOTA_EDITORIALE_PORTE_T_Z.md`.
+Il pool dei 6100 è stato ricostruito e giudicato per intero, non solo contato. 15764 superfici uniche, più 290 scarti dei lotti diretti che non erano varianti. 142 superfici erano già stampate. Ne restano eleggibili 4582, in 13967 posizioni. Ne entrano 1302, di cui 1246 storiche e 56 dai lotti già scritti. 6168 parole.
+Il libro passa da 12423 a 18591 parole, da 172,54 a 258,21 per pagina. Il minimo passa da 70 a 75: l'unico centro nuovo della porta Q è «aiuta a ritrovare tempo per». La porta P non riceve nessun centro: nel pool non c'è un imperativo che chiuda. Mediana delle 72 pagine 300, massimo 302, media 258,21. Le pagine facili arrivano al buco delle 300 parole; le colonne centrali corte no. Forme: minimo 41, mediana 132, media 125,04, massimo 176. Non sono 300 forme.
+Combinazioni 3190407, tutte tipate. Nessuna frase nuova ricostruisce un pensiero dei 6100. Il risolutore si è fermato a FEASIBLE, non OPTIMAL: tre metodi, tre insiemi diversi (1471, 2297, 1302). Sull'insieme scelto, 1059759 controlli fra tessere nuove, zero conflitti. Non è l'ottimo dell'archivio.
+Il consiglio scende al 16,21 per cento dei percorsi e resta al 19,63 per cento dei pezzi. Non è stato forzato al 20. La porta G, di riflessione, è cresciuta e ha moltiplicato i percorsi. G di mescolamento sui soli pezzi nuovi: 0,663. Non è la G del contratto Mix.
+Verso le 21600 parole ne mancano 3009. Verso 300 forme a pagina manca molto di più. Ammesse 0. Due colonne su 72 arrivano a 80 frammenti. Nessuna arriva a 100.
+PDF: `Esperimenti/tg_scale_22/job/Oracolo_TG_SCALE_22.pdf`
+SHA256: `3aa5f5618f96e68e69bb808ed26f34a4b0a1dd26164d4978ff40af6e7ec8bedb`
+ZIP: `Must review/MustReview_TG_SCALE_22_20261217_144017.zip`
+SHA256 ZIP: `cf8131cf74c2cb68504a04fe3e35a0d64b35df4cd4b24a524ad3c0ad4cc735c7`
 
 ## 17/12/2026 — TG-SCALE-21 / le porte T e Z restano ferme, D04 resta aperto
 D04 è **IN_PROGRESS**, non PASS. D05 non è aperta. Nessun LOCK e nessuna promozione a CURRENT.
@@ -41,7 +54,7 @@ Tre modi di scegliere hanno tenuto le stesse 125 tessere. Il risolutore ha detto
 Vivo invariato. I PDF delle prove 14, 15, 16, 17, 18, 19 e 20 restano sul disco.
 PDF: `Esperimenti/tg_scale_21/job/Oracolo_TG_SCALE_21.pdf`
 SHA256: `215aa464acaf1a42cf4c056b4e2cf81b783fcdd29b37fdaa54b2317470ae4e79`
-ZIP: `Must review/MustReview_TG_SCALE_21_20261217_121339.zip`
+ZIP: `Evergreen/archive_must_review/MustReview_TG_SCALE_21_20261217_121339.zip`
 SHA256 ZIP: `f5ce745c8e1aa045201d29c138b2d5d3b3cdfa12c7eaf50f3aeaf177b85a2ab4`
 
 ## 17/12/2026 — TG-SCALE-20 / consentire regge «di», D04 resta aperto

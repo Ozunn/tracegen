@@ -1,0 +1,386 @@
+{
+  "baseline_fingerprint": "e808ef18ec21269b9ede74b6767223682dd7cc393f9f8bead6be120c32cba8d1",
+  "fingerprint_sha256": "4a76a0a83be9784cdb07f6d22ab48dc0144abb256f693f9b434ed9c3f24ea5a9",
+  "paths": 3190407,
+  "paths_added": 2380498,
+  "words_printed": 18591,
+  "words_added": 6168,
+  "words_per_text_page": 258.21,
+  "page_words_min": 75,
+  "page_words_median": 300.0,
+  "page_words_mean": 258.21,
+  "page_words_max": 302,
+  "open_pages": 66,
+  "open_words": 17543,
+  "open_words_min": 75,
+  "open_words_mean": 265.8,
+  "forms_mean": 125.04,
+  "forms_median": 132.0,
+  "forms_min": 41,
+  "forms_max": 176,
+  "sentence_words_min": 5,
+  "sentence_words_median": 15,
+  "sentence_words_mean": 14.91,
+  "sentence_words_max": 27,
+  "fragments": 3652,
+  "advice_paths": 517129,
+  "advice_path_pct": 16.21,
+  "advice_fragment_pct": 19.63,
+  "bands": {
+    "25": 67,
+    "50": 47,
+    "80": 2,
+    "100": 0
+  },
+  "band_columns": 72,
+  "poor": [
+    {
+      "door": "A",
+      "role": "predicate",
+      "words_before": 91,
+      "words": 178,
+      "fragments": 37
+    },
+    {
+      "door": "C",
+      "role": "predicate",
+      "words_before": 91,
+      "words": 97,
+      "fragments": 20
+    },
+    {
+      "door": "F",
+      "role": "predicate",
+      "words_before": 92,
+      "words": 92,
+      "fragments": 20
+    },
+    {
+      "door": "G",
+      "role": "subject",
+      "words_before": 93,
+      "words": 300,
+      "fragments": 89
+    },
+    {
+      "door": "M",
+      "role": "predicate",
+      "words_before": 89,
+      "words": 95,
+      "fragments": 19
+    },
+    {
+      "door": "P",
+      "role": "predicate",
+      "words_before": 87,
+      "words": 87,
+      "fragments": 20
+    },
+    {
+      "door": "Q",
+      "role": "predicate",
+      "words_before": 70,
+      "words": 75,
+      "fragments": 16
+    }
+  ],
+  "mixing": {
+    "scope": "solo_pezzi_nuovi",
+    "G": 0.663,
+    "doors": {
+      "U": {
+        "n": 69,
+        "G": 0.5852,
+        "packs": {
+          "P003": 42,
+          "P001": 11,
+          "P006": 4,
+          "P002": 8,
+          "P016": 3,
+          "P017": 1
+        }
+      },
+      "V": {
+        "n": 29,
+        "G": 0.0666,
+        "packs": {
+          "P003": 28,
+          "P018": 1
+        }
+      },
+      "S": {
+        "n": 65,
+        "G": 0.6746,
+        "packs": {
+          "P003": 35,
+          "P001": 8,
+          "P004": 3,
+          "P002": 4,
+          "P006": 4,
+          "mista": 2,
+          "P015": 2,
+          "P016": 1,
+          "P017": 6
+        }
+      },
+      "Q": {
+        "n": 26,
+        "G": 0.7308,
+        "packs": {
+          "P006": 6,
+          "P001": 9,
+          "P003": 7,
+          "P002": 4
+        }
+      },
+      "G": {
+        "n": 135,
+        "G": 0.8176,
+        "packs": {
+          "P004": 20,
+          "mista": 12,
+          "P001": 34,
+          "P003": 21,
+          "P005": 28,
+          "P002": 20
+        }
+      },
+      "B": {
+        "n": 67,
+        "G": 0.7405,
+        "packs": {
+          "P003": 29,
+          "P002": 12,
+          "P006": 10,
+          "P001": 8,
+          "P004": 1,
+          "P005": 1,
+          "P016": 2,
+          "P017": 3,
+          "P018": 1
+        }
+      },
+      "J": {
+        "n": 69,
+        "G": 0.6982,
+        "packs": {
+          "P003": 33,
+          "P006": 12,
+          "P004": 1,
+          "P002": 13,
+          "P005": 5,
+          "mista": 1,
+          "P001": 2,
+          "P015": 2
+        }
+      },
+      "P": {
+        "n": 34,
+        "G": 0.7561,
+        "packs": {
+          "P006": 8,
+          "P002": 9,
+          "P003": 10,
+          "P001": 6,
+          "P004": 1
+        }
+      },
+      "N": {
+        "n": 79,
+        "G": 0.7207,
+        "packs": {
+          "P002": 15,
+          "P003": 36,
+          "P004": 2,
+          "P001": 12,
+          "P006": 8,
+          "mista": 2,
+          "P005": 1,
+          "P016": 1,
+          "P017": 2
+        }
+      },
+      "L": {
+        "n": 69,
+        "G": 0.7402,
+        "packs": {
+          "P006": 9,
+          "P003": 29,
+          "P005": 3,
+          "P002": 14,
+          "P001": 10,
+          "mista": 1,
+          "P017": 3
+        }
+      },
+      "Y": {
+        "n": 52,
+        "G": 0.3084,
+        "packs": {
+          "P003": 43,
+          "P005": 1,
+          "P001": 3,
+          "P002": 1,
+          "P006": 3,
+          "P016": 1
+        }
+      },
+      "W": {
+        "n": 60,
+        "G": 0.2978,
+        "packs": {
+          "P006": 3,
+          "P003": 50,
+          "P005": 3,
+          "P002": 3,
+          "P016": 1
+        }
+      },
+      "K": {
+        "n": 41,
+        "G": 0.7281,
+        "packs": {
+          "mista": 3,
+          "P003": 15,
+          "P004": 1,
+          "P002": 4,
+          "P001": 14,
+          "P006": 1,
+          "P005": 3
+        }
+      },
+      "C": {
+        "n": 48,
+        "G": 0.7405,
+        "packs": {
+          "P002": 7,
+          "P006": 5,
+          "P003": 21,
+          "P001": 8,
+          "mista": 1,
+          "P004": 1,
+          "P016": 4,
+          "P017": 1
+        }
+      },
+      "H": {
+        "n": 29,
+        "G": 0.6992,
+        "packs": {
+          "P005": 1,
+          "P003": 12,
+          "P002": 5,
+          "P001": 9,
+          "P004": 1,
+          "P006": 1
+        }
+      },
+      "R": {
+        "n": 78,
+        "G": 0.7377,
+        "packs": {
+          "P003": 32,
+          "P002": 13,
+          "P006": 15,
+          "P005": 2,
+          "P001": 13,
+          "P016": 1,
+          "P017": 2
+        }
+      },
+      "E": {
+        "n": 62,
+        "G": 0.7981,
+        "packs": {
+          "P003": 19,
+          "P002": 10,
+          "P006": 4,
+          "P004": 2,
+          "P005": 2,
+          "P001": 16,
+          "mista": 5,
+          "P015": 3,
+          "P018": 1
+        }
+      },
+      "X": {
+        "n": 74,
+        "G": 0.5822,
+        "packs": {
+          "P003": 46,
+          "P002": 9,
+          "P005": 3,
+          "P006": 8,
+          "P004": 2,
+          "P001": 3,
+          "mista": 1,
+          "P017": 2
+        }
+      },
+      "D": {
+        "n": 60,
+        "G": 0.5317,
+        "packs": {
+          "P005": 4,
+          "P002": 40,
+          "P004": 2,
+          "P006": 3,
+          "P001": 7,
+          "P003": 2,
+          "mista": 2
+        }
+      },
+      "A": {
+        "n": 83,
+        "G": 0.7749,
+        "packs": {
+          "P006": 14,
+          "P002": 17,
+          "P003": 31,
+          "mista": 1,
+          "P005": 3,
+          "P001": 6,
+          "P015": 7,
+          "P017": 3,
+          "P018": 1
+        }
+      },
+      "M": {
+        "n": 48,
+        "G": 0.6484,
+        "packs": {
+          "P001": 23,
+          "P003": 14,
+          "P002": 9,
+          "P004": 2
+        }
+      },
+      "F": {
+        "n": 25,
+        "G": 0.7648,
+        "packs": {
+          "P003": 6,
+          "P002": 9,
+          "P004": 1,
+          "P005": 1,
+          "mista": 1,
+          "P001": 5,
+          "P006": 1,
+          "P016": 1
+        }
+      }
+    },
+    "nota": "Non e' la G del contratto Mix: i 6100 non sono ancore e i pezzi gia' stampati hanno origine sconosciuta."
+  },
+  "sources": {
+    "storico": 1246,
+    "lotto": 56
+  },
+  "pdf_sha256": "3aa5f5618f96e68e69bb808ed26f34a4b0a1dd26164d4978ff40af6e7ec8bedb",
+  "pdf_pages": 100,
+  "measures": "Percorsi tipati 3190407 · Frammenti in anteprima 3652 · Porte popolate 24/24 · Parole per pagina di testo 258.21 · Approvazione definitiva: non avviata (0)",
+  "history_hits": 0,
+  "duplicate_new_paths": 0,
+  "witnesses": [],
+  "added_pieces": 1302
+}

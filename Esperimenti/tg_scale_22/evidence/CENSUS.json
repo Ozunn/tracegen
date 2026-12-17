@@ -1,0 +1,99 @@
+{
+  "complete": true,
+  "groups": 16054,
+  "eligible_positions": 13967,
+  "eligible_surfaces": 4582,
+  "inventory": {
+    "storico": 15764,
+    "gia_stampati": 142,
+    "occorrenze_stampate": 545,
+    "lotti_riprovati": 290,
+    "lotti_bloccati": 15
+  },
+  "causes": {
+    "infinito": 46617,
+    "costituente": 130313,
+    "predicato": 129415,
+    "reggenza": 8560,
+    "circostanza": 172128,
+    "imperativo": 64791,
+    "negazione": 15490,
+    "sconosciuto": 152456,
+    "accordo": 40009,
+    "non_tipata": 164103,
+    "indicativo": 29444,
+    "espansione": 35565,
+    "oggetto": 1624,
+    "altro_senso": 4195,
+    "variante": 2905,
+    "pensiero_intero": 5,
+    "argomento": 38605
+  },
+  "prelim_fragments": 5542,
+  "prelim_many_doors": 3171,
+  "prelim_same_door_many_roles": 352,
+  "poor": {
+    "Q:predicate": {
+      "predicato": 15869,
+      "non_tipata": 35,
+      "variante": 5,
+      "accordo": 2
+    },
+    "P:predicate": {
+      "imperativo": 12043,
+      "predicato": 3375,
+      "non_tipata": 273,
+      "sconosciuto": 185,
+      "reggenza": 21,
+      "altro_senso": 15
+    },
+    "M:predicate": {
+      "negazione": 15490,
+      "predicato": 199,
+      "non_tipata": 88,
+      "sconosciuto": 61,
+      "accordo": 6,
+      "reggenza": 18,
+      "indicativo": 42,
+      "variante": 6
+    },
+    "A:predicate": {
+      "imperativo": 12043,
+      "predicato": 3375,
+      "non_tipata": 247,
+      "sconosciuto": 182,
+      "variante": 7,
+      "reggenza": 21,
+      "altro_senso": 20
+    },
+    "C:predicate": {
+      "predicato": 15869,
+      "variante": 9,
+      "non_tipata": 30,
+      "accordo": 2
+    },
+    "F:predicate": {
+      "predicato": 15869,
+      "variante": 10,
+      "non_tipata": 30,
+      "accordo": 2
+    },
+    "G:subject": {
+      "costituente": 8368,
+      "accordo": 1231,
+      "non_tipata": 5900,
+      "sconosciuto": 124,
+      "variante": 209
+    }
+  },
+  "poor_kept": {
+    "Q:predicate": 1,
+    "P:predicate": 0,
+    "M:predicate": 2,
+    "A:predicate": 17,
+    "C:predicate": 2,
+    "F:predicate": 1,
+    "G:subject": 80
+  },
+  "seconds": 4477
+}
