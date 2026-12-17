@@ -86,6 +86,17 @@
       ]
     },
     {
+      "id": "tg_scale_17",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-17",
+      "note": "D04 IN_PROGRESS. 355 pezzi aggiunti alle porte gia' stampate. 8758 parole, 121,64 per pagina, 255050 combinazioni. PDF 3531fde9. Vivo invariato. No CURRENT.",
+      "paths": [
+        "Esperimenti/tg_scale_17/scale17_solve.py",
+        "Esperimenti/tg_scale_17/job/snapshot.json",
+        "studio/services/scale_diagnostic.py"
+      ]
+    },
+    {
       "id": "tg_scale_16",
       "status": "TESTED_IN_DOMAIN",
       "date": "2026-12-17",

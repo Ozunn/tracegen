@@ -1,0 +1,656 @@
+{
+  "schema": "tracegen_pack_request_015_v1",
+  "d04": "IN_PROGRESS",
+  "parole_mancanti_verso_21600": 12842,
+  "porte": [
+    {
+      "door": "A",
+      "role": 0,
+      "role_name": "sinistra",
+      "fragments": 25,
+      "words": 129,
+      "forms": 77,
+      "gap_to_300": 171
+    },
+    {
+      "door": "A",
+      "role": 1,
+      "role_name": "centro",
+      "fragments": 10,
+      "words": 26,
+      "forms": 17,
+      "gap_to_300": 274
+    },
+    {
+      "door": "A",
+      "role": 2,
+      "role_name": "destra",
+      "fragments": 23,
+      "words": 119,
+      "forms": 56,
+      "gap_to_300": 181
+    },
+    {
+      "door": "B",
+      "role": 0,
+      "role_name": "sinistra",
+      "fragments": 18,
+      "words": 100,
+      "forms": 58,
+      "gap_to_300": 200
+    },
+    {
+      "door": "B",
+      "role": 1,
+      "role_name": "centro",
+      "fragments": 18,
+      "words": 102,
+      "forms": 45,
+      "gap_to_300": 198
+    },
+    {
+      "door": "B",
+      "role": 2,
+      "role_name": "destra",
+      "fragments": 14,
+      "words": 84,
+      "forms": 49,
+      "gap_to_300": 216
+    },
+    {
+      "door": "C",
+      "role": 0,
+      "role_name": "sinistra",
+      "fragments": 14,
+      "words": 71,
+      "forms": 40,
+      "gap_to_300": 229
+    },
+    {
+      "door": "C",
+      "role": 1,
+      "role_name": "centro",
+      "fragments": 5,
+      "words": 14,
+      "forms": 8,
+      "gap_to_300": 286
+    },
+    {
+      "door": "C",
+      "role": 2,
+      "role_name": "destra",
+      "fragments": 19,
+      "words": 96,
+      "forms": 58,
+      "gap_to_300": 204
+    },
+    {
+      "door": "D",
+      "role": 0,
+      "role_name": "sinistra",
+      "fragments": 19,
+      "words": 111,
+      "forms": 50,
+      "gap_to_300": 189
+    },
+    {
+      "door": "D",
+      "role": 1,
+      "role_name": "centro",
+      "fragments": 3,
+      "words": 4,
+      "forms": 4,
+      "gap_to_300": 296
+    },
+    {
+      "door": "D",
+      "role": 2,
+      "role_name": "destra",
+      "fragments": 17,
+      "words": 89,
+      "forms": 47,
+      "gap_to_300": 211
+    },
+    {
+      "door": "E",
+      "role": 0,
+      "role_name": "sinistra",
+      "fragments": 36,
+      "words": 169,
+      "forms": 79,
+      "gap_to_300": 131
+    },
+    {
+      "door": "E",
+      "role": 1,
+      "role_name": "centro",
+      "fragments": 10,
+      "words": 11,
+      "forms": 11,
+      "gap_to_300": 289
+    },
+    {
+      "door": "E",
+      "role": 2,
+      "role_name": "destra",
+      "fragments": 33,
+      "words": 154,
+      "forms": 62,
+      "gap_to_300": 146
+    },
+    {
+      "door": "F",
+      "role": 0,
+      "role_name": "sinistra",
+      "fragments": 29,
+      "words": 114,
+      "forms": 65,
+      "gap_to_300": 186
+    },
+    {
+      "door": "F",
+      "role": 1,
+      "role_name": "centro",
+      "fragments": 8,
+      "words": 24,
+      "forms": 10,
+      "gap_to_300": 276
+    },
+    {
+      "door": "F",
+      "role": 2,
+      "role_name": "destra",
+      "fragments": 32,
+      "words": 145,
+      "forms": 82,
+      "gap_to_300": 155
+    },
+    {
+      "door": "G",
+      "role": 0,
+      "role_name": "sinistra",
+      "fragments": 30,
+      "words": 90,
+      "forms": 60,
+      "gap_to_300": 210
+    },
+    {
+      "door": "G",
+      "role": 1,
+      "role_name": "centro",
+      "fragments": 4,
+      "words": 8,
+      "forms": 5,
+      "gap_to_300": 292
+    },
+    {
+      "door": "G",
+      "role": 2,
+      "role_name": "destra",
+      "fragments": 30,
+      "words": 90,
+      "forms": 53,
+      "gap_to_300": 210
+    },
+    {
+      "door": "H",
+      "role": 0,
+      "role_name": "sinistra",
+      "fragments": 46,
+      "words": 270,
+      "forms": 126,
+      "gap_to_300": 30
+    },
+    {
+      "door": "H",
+      "role": 1,
+      "role_name": "centro",
+      "fragments": 3,
+      "words": 3,
+      "forms": 3,
+      "gap_to_300": 297
+    },
+    {
+      "door": "H",
+      "role": 2,
+      "role_name": "destra",
+      "fragments": 38,
+      "words": 150,
+      "forms": 87,
+      "gap_to_300": 150
+    },
+    {
+      "door": "J",
+      "role": 0,
+      "role_name": "sinistra",
+      "fragments": 33,
+      "words": 165,
+      "forms": 100,
+      "gap_to_300": 135
+    },
+    {
+      "door": "J",
+      "role": 1,
+      "role_name": "centro",
+      "fragments": 37,
+      "words": 151,
+      "forms": 83,
+      "gap_to_300": 149
+    },
+    {
+      "door": "J",
+      "role": 2,
+      "role_name": "destra",
+      "fragments": 21,
+      "words": 117,
+      "forms": 82,
+      "gap_to_300": 183
+    },
+    {
+      "door": "K",
+      "role": 0,
+      "role_name": "sinistra",
+      "fragments": 44,
+      "words": 184,
+      "forms": 104,
+      "gap_to_300": 116
+    },
+    {
+      "door": "K",
+      "role": 1,
+      "role_name": "centro",
+      "fragments": 3,
+      "words": 5,
+      "forms": 4,
+      "gap_to_300": 295
+    },
+    {
+      "door": "K",
+      "role": 2,
+      "role_name": "destra",
+      "fragments": 35,
+      "words": 145,
+      "forms": 82,
+      "gap_to_300": 155
+    },
+    {
+      "door": "L",
+      "role": 0,
+      "role_name": "sinistra",
+      "fragments": 29,
+      "words": 148,
+      "forms": 80,
+      "gap_to_300": 152
+    },
+    {
+      "door": "L",
+      "role": 1,
+      "role_name": "centro",
+      "fragments": 33,
+      "words": 138,
+      "forms": 78,
+      "gap_to_300": 162
+    },
+    {
+      "door": "L",
+      "role": 2,
+      "role_name": "destra",
+      "fragments": 20,
+      "words": 109,
+      "forms": 75,
+      "gap_to_300": 191
+    },
+    {
+      "door": "M",
+      "role": 0,
+      "role_name": "sinistra",
+      "fragments": 36,
+      "words": 127,
+      "forms": 79,
+      "gap_to_300": 173
+    },
+    {
+      "door": "M",
+      "role": 1,
+      "role_name": "centro",
+      "fragments": 3,
+      "words": 6,
+      "forms": 4,
+      "gap_to_300": 294
+    },
+    {
+      "door": "M",
+      "role": 2,
+      "role_name": "destra",
+      "fragments": 26,
+      "words": 128,
+      "forms": 59,
+      "gap_to_300": 172
+    },
+    {
+      "door": "N",
+      "role": 0,
+      "role_name": "sinistra",
+      "fragments": 21,
+      "words": 119,
+      "forms": 70,
+      "gap_to_300": 181
+    },
+    {
+      "door": "N",
+      "role": 1,
+      "role_name": "centro",
+      "fragments": 26,
+      "words": 98,
+      "forms": 63,
+      "gap_to_300": 202
+    },
+    {
+      "door": "N",
+      "role": 2,
+      "role_name": "destra",
+      "fragments": 26,
+      "words": 149,
+      "forms": 92,
+      "gap_to_300": 151
+    },
+    {
+      "door": "P",
+      "role": 0,
+      "role_name": "sinistra",
+      "fragments": 35,
+      "words": 222,
+      "forms": 105,
+      "gap_to_300": 78
+    },
+    {
+      "door": "P",
+      "role": 1,
+      "role_name": "centro",
+      "fragments": 3,
+      "words": 3,
+      "forms": 3,
+      "gap_to_300": 297
+    },
+    {
+      "door": "P",
+      "role": 2,
+      "role_name": "destra",
+      "fragments": 30,
+      "words": 164,
+      "forms": 84,
+      "gap_to_300": 136
+    },
+    {
+      "door": "Q",
+      "role": 0,
+      "role_name": "sinistra",
+      "fragments": 33,
+      "words": 146,
+      "forms": 82,
+      "gap_to_300": 154
+    },
+    {
+      "door": "Q",
+      "role": 1,
+      "role_name": "centro",
+      "fragments": 3,
+      "words": 6,
+      "forms": 4,
+      "gap_to_300": 294
+    },
+    {
+      "door": "Q",
+      "role": 2,
+      "role_name": "destra",
+      "fragments": 30,
+      "words": 129,
+      "forms": 84,
+      "gap_to_300": 171
+    },
+    {
+      "door": "R",
+      "role": 0,
+      "role_name": "sinistra",
+      "fragments": 26,
+      "words": 139,
+      "forms": 79,
+      "gap_to_300": 161
+    },
+    {
+      "door": "R",
+      "role": 1,
+      "role_name": "centro",
+      "fragments": 25,
+      "words": 146,
+      "forms": 99,
+      "gap_to_300": 154
+    },
+    {
+      "door": "R",
+      "role": 2,
+      "role_name": "destra",
+      "fragments": 20,
+      "words": 117,
+      "forms": 79,
+      "gap_to_300": 183
+    },
+    {
+      "door": "S",
+      "role": 0,
+      "role_name": "sinistra",
+      "fragments": 25,
+      "words": 132,
+      "forms": 86,
+      "gap_to_300": 168
+    },
+    {
+      "door": "S",
+      "role": 1,
+      "role_name": "centro",
+      "fragments": 22,
+      "words": 171,
+      "forms": 93,
+      "gap_to_300": 129
+    },
+    {
+      "door": "S",
+      "role": 2,
+      "role_name": "destra",
+      "fragments": 17,
+      "words": 97,
+      "forms": 60,
+      "gap_to_300": 203
+    },
+    {
+      "door": "T",
+      "role": 0,
+      "role_name": "sinistra",
+      "fragments": 26,
+      "words": 152,
+      "forms": 77,
+      "gap_to_300": 148
+    },
+    {
+      "door": "T",
+      "role": 1,
+      "role_name": "centro",
+      "fragments": 22,
+      "words": 130,
+      "forms": 74,
+      "gap_to_300": 170
+    },
+    {
+      "door": "T",
+      "role": 2,
+      "role_name": "destra",
+      "fragments": 30,
+      "words": 199,
+      "forms": 100,
+      "gap_to_300": 101
+    },
+    {
+      "door": "U",
+      "role": 0,
+      "role_name": "sinistra",
+      "fragments": 23,
+      "words": 139,
+      "forms": 66,
+      "gap_to_300": 161
+    },
+    {
+      "door": "U",
+      "role": 1,
+      "role_name": "centro",
+      "fragments": 25,
+      "words": 184,
+      "forms": 119,
+      "gap_to_300": 116
+    },
+    {
+      "door": "U",
+      "role": 2,
+      "role_name": "destra",
+      "fragments": 19,
+      "words": 98,
+      "forms": 66,
+      "gap_to_300": 202
+    },
+    {
+      "door": "V",
+      "role": 0,
+      "role_name": "sinistra",
+      "fragments": 41,
+      "words": 246,
+      "forms": 116,
+      "gap_to_300": 54
+    },
+    {
+      "door": "V",
+      "role": 1,
+      "role_name": "centro",
+      "fragments": 36,
+      "words": 233,
+      "forms": 125,
+      "gap_to_300": 67
+    },
+    {
+      "door": "V",
+      "role": 2,
+      "role_name": "destra",
+      "fragments": 28,
+      "words": 167,
+      "forms": 105,
+      "gap_to_300": 133
+    },
+    {
+      "door": "W",
+      "role": 0,
+      "role_name": "sinistra",
+      "fragments": 38,
+      "words": 238,
+      "forms": 110,
+      "gap_to_300": 62
+    },
+    {
+      "door": "W",
+      "role": 1,
+      "role_name": "centro",
+      "fragments": 23,
+      "words": 157,
+      "forms": 100,
+      "gap_to_300": 143
+    },
+    {
+      "door": "W",
+      "role": 2,
+      "role_name": "destra",
+      "fragments": 32,
+      "words": 198,
+      "forms": 117,
+      "gap_to_300": 102
+    },
+    {
+      "door": "X",
+      "role": 0,
+      "role_name": "sinistra",
+      "fragments": 24,
+      "words": 151,
+      "forms": 84,
+      "gap_to_300": 149
+    },
+    {
+      "door": "X",
+      "role": 1,
+      "role_name": "centro",
+      "fragments": 23,
+      "words": 152,
+      "forms": 92,
+      "gap_to_300": 148
+    },
+    {
+      "door": "X",
+      "role": 2,
+      "role_name": "destra",
+      "fragments": 14,
+      "words": 108,
+      "forms": 71,
+      "gap_to_300": 192
+    },
+    {
+      "door": "Y",
+      "role": 0,
+      "role_name": "sinistra",
+      "fragments": 15,
+      "words": 93,
+      "forms": 56,
+      "gap_to_300": 207
+    },
+    {
+      "door": "Y",
+      "role": 1,
+      "role_name": "centro",
+      "fragments": 27,
+      "words": 186,
+      "forms": 116,
+      "gap_to_300": 114
+    },
+    {
+      "door": "Y",
+      "role": 2,
+      "role_name": "destra",
+      "fragments": 17,
+      "words": 91,
+      "forms": 52,
+      "gap_to_300": 209
+    },
+    {
+      "door": "Z",
+      "role": 0,
+      "role_name": "sinistra",
+      "fragments": 28,
+      "words": 177,
+      "forms": 94,
+      "gap_to_300": 123
+    },
+    {
+      "door": "Z",
+      "role": 1,
+      "role_name": "centro",
+      "fragments": 14,
+      "words": 96,
+      "forms": 64,
+      "gap_to_300": 204
+    },
+    {
+      "door": "Z",
+      "role": 2,
+      "role_name": "destra",
+      "fragments": 19,
+      "words": 129,
+      "forms": 79,
+      "gap_to_300": 171
+    }
+  ],
+  "nota": "Servono tessere di centro lunghe per le porte il cui predicato e rimasto di tre o quattro pezzi. Non servono altri verbi modali equivalenti. Ogni tessera deve chiudersi con il senso gia pubblicato di quella porta."
+}

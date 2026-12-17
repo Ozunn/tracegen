@@ -1,0 +1,362 @@
+[
+  {
+    "door": "A",
+    "role": 0,
+    "words": 42
+  },
+  {
+    "door": "A",
+    "role": 1,
+    "words": 26
+  },
+  {
+    "door": "A",
+    "role": 2,
+    "words": 44
+  },
+  {
+    "door": "B",
+    "role": 0,
+    "words": 10
+  },
+  {
+    "door": "B",
+    "role": 1,
+    "words": 10
+  },
+  {
+    "door": "B",
+    "role": 2,
+    "words": 12
+  },
+  {
+    "door": "C",
+    "role": 0,
+    "words": 9
+  },
+  {
+    "door": "C",
+    "role": 1,
+    "words": 8
+  },
+  {
+    "door": "C",
+    "role": 2,
+    "words": 10
+  },
+  {
+    "door": "D",
+    "role": 0,
+    "words": 10
+  },
+  {
+    "door": "D",
+    "role": 1,
+    "words": 4
+  },
+  {
+    "door": "D",
+    "role": 2,
+    "words": 7
+  },
+  {
+    "door": "E",
+    "role": 0,
+    "words": 70
+  },
+  {
+    "door": "E",
+    "role": 1,
+    "words": 11
+  },
+  {
+    "door": "E",
+    "role": 2,
+    "words": 77
+  },
+  {
+    "door": "F",
+    "role": 0,
+    "words": 61
+  },
+  {
+    "door": "F",
+    "role": 1,
+    "words": 24
+  },
+  {
+    "door": "F",
+    "role": 2,
+    "words": 82
+  },
+  {
+    "door": "G",
+    "role": 0,
+    "words": 90
+  },
+  {
+    "door": "G",
+    "role": 1,
+    "words": 8
+  },
+  {
+    "door": "G",
+    "role": 2,
+    "words": 90
+  },
+  {
+    "door": "H",
+    "role": 0,
+    "words": 178
+  },
+  {
+    "door": "H",
+    "role": 1,
+    "words": 3
+  },
+  {
+    "door": "H",
+    "role": 2,
+    "words": 101
+  },
+  {
+    "door": "J",
+    "role": 0,
+    "words": 165
+  },
+  {
+    "door": "J",
+    "role": 1,
+    "words": 151
+  },
+  {
+    "door": "J",
+    "role": 2,
+    "words": 117
+  },
+  {
+    "door": "K",
+    "role": 0,
+    "words": 138
+  },
+  {
+    "door": "K",
+    "role": 1,
+    "words": 5
+  },
+  {
+    "door": "K",
+    "role": 2,
+    "words": 96
+  },
+  {
+    "door": "L",
+    "role": 0,
+    "words": 148
+  },
+  {
+    "door": "L",
+    "role": 1,
+    "words": 138
+  },
+  {
+    "door": "L",
+    "role": 2,
+    "words": 109
+  },
+  {
+    "door": "M",
+    "role": 0,
+    "words": 93
+  },
+  {
+    "door": "M",
+    "role": 1,
+    "words": 6
+  },
+  {
+    "door": "M",
+    "role": 2,
+    "words": 99
+  },
+  {
+    "door": "N",
+    "role": 0,
+    "words": 119
+  },
+  {
+    "door": "N",
+    "role": 1,
+    "words": 98
+  },
+  {
+    "door": "N",
+    "role": 2,
+    "words": 149
+  },
+  {
+    "door": "P",
+    "role": 0,
+    "words": 148
+  },
+  {
+    "door": "P",
+    "role": 1,
+    "words": 3
+  },
+  {
+    "door": "P",
+    "role": 2,
+    "words": 98
+  },
+  {
+    "door": "Q",
+    "role": 0,
+    "words": 110
+  },
+  {
+    "door": "Q",
+    "role": 1,
+    "words": 6
+  },
+  {
+    "door": "Q",
+    "role": 2,
+    "words": 99
+  },
+  {
+    "door": "R",
+    "role": 0,
+    "words": 139
+  },
+  {
+    "door": "R",
+    "role": 1,
+    "words": 146
+  },
+  {
+    "door": "R",
+    "role": 2,
+    "words": 117
+  },
+  {
+    "door": "S",
+    "role": 0,
+    "words": 132
+  },
+  {
+    "door": "S",
+    "role": 1,
+    "words": 171
+  },
+  {
+    "door": "S",
+    "role": 2,
+    "words": 97
+  },
+  {
+    "door": "T",
+    "role": 0,
+    "words": 152
+  },
+  {
+    "door": "T",
+    "role": 1,
+    "words": 89
+  },
+  {
+    "door": "T",
+    "role": 2,
+    "words": 120
+  },
+  {
+    "door": "U",
+    "role": 0,
+    "words": 139
+  },
+  {
+    "door": "U",
+    "role": 1,
+    "words": 184
+  },
+  {
+    "door": "U",
+    "role": 2,
+    "words": 98
+  },
+  {
+    "door": "V",
+    "role": 0,
+    "words": 154
+  },
+  {
+    "door": "V",
+    "role": 1,
+    "words": 154
+  },
+  {
+    "door": "V",
+    "role": 2,
+    "words": 91
+  },
+  {
+    "door": "W",
+    "role": 0,
+    "words": 152
+  },
+  {
+    "door": "W",
+    "role": 1,
+    "words": 105
+  },
+  {
+    "door": "W",
+    "role": 2,
+    "words": 112
+  },
+  {
+    "door": "X",
+    "role": 0,
+    "words": 151
+  },
+  {
+    "door": "X",
+    "role": 1,
+    "words": 152
+  },
+  {
+    "door": "X",
+    "role": 2,
+    "words": 108
+  },
+  {
+    "door": "Y",
+    "role": 0,
+    "words": 93
+  },
+  {
+    "door": "Y",
+    "role": 1,
+    "words": 186
+  },
+  {
+    "door": "Y",
+    "role": 2,
+    "words": 91
+  },
+  {
+    "door": "Z",
+    "role": 0,
+    "words": 177
+  },
+  {
+    "door": "Z",
+    "role": 1,
+    "words": 96
+  },
+  {
+    "door": "Z",
+    "role": 2,
+    "words": 129
+  }
+]

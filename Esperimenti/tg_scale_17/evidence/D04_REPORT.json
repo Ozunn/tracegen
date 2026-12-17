@@ -1,0 +1,16 @@
+{
+  "schema": "tracegen_d04_report_v1",
+  "status": "IN_PROGRESS",
+  "pass": false,
+  "pieces_added": 355,
+  "pieces_excluded": 112,
+  "words_printed": 8758,
+  "words_per_text_page": 121.64,
+  "forms_min": 3,
+  "forms_median": 77,
+  "forms_mean": 68.72,
+  "forms_max": 126,
+  "words_still_missing_toward_21600": 12842,
+  "solver": "CP-SAT OPTIMAL, stesso insieme del taglio avido",
+  "blocker": "I centri da tre verbi non hanno ricevuto predicati nuovi. Senza quei pezzi la pagina piu' povera resta a 3 parole."
+}

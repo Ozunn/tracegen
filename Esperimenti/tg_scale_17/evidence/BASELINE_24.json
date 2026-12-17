@@ -1,0 +1,353 @@
+{
+  "schema": "tracegen_tg_scale_17_baseline_v1",
+  "contract": "tg-scale-16-1",
+  "families_sha256": "c0b9761a0461d36475aa491c664cb574ada3f284502d56c34a7e5971453ac682",
+  "paths": 161677,
+  "typed": 161677,
+  "fingerprint_sha256": "11cbca43ba9e26f872edaaea441ed7ee0694efc8d9af50a714d471ba7b7fca6d",
+  "member_mismatches": [],
+  "witnesses_missed": [],
+  "doors": [
+    {
+      "door": "A",
+      "structure": "D",
+      "sizes": [
+        10,
+        10,
+        10
+      ],
+      "typed": 1000,
+      "total": 1000,
+      "senses": {
+        "rispettare_distanza": 1000
+      }
+    },
+    {
+      "door": "B",
+      "structure": "T",
+      "sizes": [
+        3,
+        3,
+        3
+      ],
+      "typed": 27,
+      "total": 27,
+      "senses": {
+        "rievocare": 27
+      }
+    },
+    {
+      "door": "C",
+      "structure": "NP_V_A_INF",
+      "sizes": [
+        3,
+        3,
+        3
+      ],
+      "typed": 27,
+      "total": 27,
+      "senses": {
+        "invitare_a_riconoscere": 27
+      }
+    },
+    {
+      "door": "D",
+      "structure": "N",
+      "sizes": [
+        3,
+        3,
+        2
+      ],
+      "typed": 18,
+      "total": 18,
+      "senses": {
+        "custodire_ricordo": 18
+      }
+    },
+    {
+      "door": "E",
+      "structure": "N",
+      "sizes": [
+        20,
+        10,
+        20
+      ],
+      "typed": 4000,
+      "total": 4000,
+      "senses": {
+        "custodire_ricordo": 4000
+      }
+    },
+    {
+      "door": "F",
+      "structure": "NP_V_A_INF",
+      "sizes": [
+        20,
+        8,
+        20
+      ],
+      "typed": 3200,
+      "total": 3200,
+      "senses": {
+        "apprendere_dall_esperienza": 3200
+      }
+    },
+    {
+      "door": "G",
+      "structure": "N",
+      "sizes": [
+        30,
+        4,
+        30
+      ],
+      "typed": 3600,
+      "total": 3600,
+      "senses": {
+        "favorire_legame": 3600
+      }
+    },
+    {
+      "door": "H",
+      "structure": "D",
+      "sizes": [
+        32,
+        3,
+        29
+      ],
+      "typed": 2784,
+      "total": 2784,
+      "senses": {
+        "ponderare_scelta": 2784
+      }
+    },
+    {
+      "door": "J",
+      "structure": "T",
+      "sizes": [
+        33,
+        37,
+        21
+      ],
+      "typed": 25641,
+      "total": 25641,
+      "senses": {
+        "notare_presente": 25641
+      }
+    },
+    {
+      "door": "K",
+      "structure": "N",
+      "sizes": [
+        37,
+        3,
+        27
+      ],
+      "typed": 2997,
+      "total": 2997,
+      "senses": {
+        "dare_forma_idea": 2997
+      }
+    },
+    {
+      "door": "L",
+      "structure": "T",
+      "sizes": [
+        29,
+        33,
+        20
+      ],
+      "typed": 19140,
+      "total": 19140,
+      "senses": {
+        "mutare_nel_tempo": 19140
+      }
+    },
+    {
+      "door": "M",
+      "structure": "P",
+      "sizes": [
+        30,
+        3,
+        21
+      ],
+      "typed": 1890,
+      "total": 1890,
+      "senses": {
+        "oltre_il_giudizio": 1890
+      }
+    },
+    {
+      "door": "N",
+      "structure": "T",
+      "sizes": [
+        21,
+        26,
+        26
+      ],
+      "typed": 14196,
+      "total": 14196,
+      "senses": {
+        "costo_possibile": 14196
+      }
+    },
+    {
+      "door": "P",
+      "structure": "D",
+      "sizes": [
+        23,
+        3,
+        19
+      ],
+      "typed": 1311,
+      "total": 1311,
+      "senses": {
+        "custodire_confini": 1311
+      }
+    },
+    {
+      "door": "Q",
+      "structure": "NP_V_A_INF",
+      "sizes": [
+        26,
+        3,
+        24
+      ],
+      "typed": 1872,
+      "total": 1872,
+      "senses": {
+        "ritrovare_ascolto": 1872
+      }
+    },
+    {
+      "door": "R",
+      "structure": "T",
+      "sizes": [
+        26,
+        25,
+        20
+      ],
+      "typed": 13000,
+      "total": 13000,
+      "senses": {
+        "aprire_prospettiva": 13000
+      }
+    },
+    {
+      "door": "S",
+      "structure": "NP_VP_ADJ",
+      "sizes": [
+        25,
+        22,
+        17
+      ],
+      "typed": 9350,
+      "total": 9350,
+      "senses": {
+        "tracce_nello_spazio": 9350
+      }
+    },
+    {
+      "door": "T",
+      "structure": "T",
+      "sizes": [
+        26,
+        16,
+        19
+      ],
+      "typed": 7904,
+      "total": 7904,
+      "senses": {
+        "tempo_del_fare": 7904
+      }
+    },
+    {
+      "door": "U",
+      "structure": "NP_VP_ADJ",
+      "sizes": [
+        23,
+        25,
+        19
+      ],
+      "typed": 10925,
+      "total": 10925,
+      "senses": {
+        "impegno_e_coerenza": 10925
+      }
+    },
+    {
+      "door": "V",
+      "structure": "CIRC_IMP_ADJ",
+      "sizes": [
+        26,
+        24,
+        16
+      ],
+      "typed": 9984,
+      "total": 9984,
+      "senses": {
+        "ascoltare_fatica": 9984
+      }
+    },
+    {
+      "door": "W",
+      "structure": "CIRC_IMP_ADJ",
+      "sizes": [
+        25,
+        15,
+        18
+      ],
+      "typed": 6750,
+      "total": 6750,
+      "senses": {
+        "gestire_risorse_limitate": 6750
+      }
+    },
+    {
+      "door": "X",
+      "structure": "T",
+      "sizes": [
+        24,
+        23,
+        14
+      ],
+      "typed": 7728,
+      "total": 7728,
+      "senses": {
+        "parole_non_consegnate": 7728
+      }
+    },
+    {
+      "door": "Y",
+      "structure": "NP_VP_ADJ",
+      "sizes": [
+        15,
+        27,
+        17
+      ],
+      "typed": 6885,
+      "total": 6885,
+      "senses": {
+        "adattare_il_piano": 6885
+      }
+    },
+    {
+      "door": "Z",
+      "structure": "T",
+      "sizes": [
+        28,
+        14,
+        19
+      ],
+      "typed": 7448,
+      "total": 7448,
+      "senses": {
+        "imparare_il_mestiere": 7448
+      }
+    }
+  ],
+  "words_min": 3,
+  "words_median": 98.0,
+  "words_mean": 91.9,
+  "words_max": 186,
+  "words_printed": 6617
+}

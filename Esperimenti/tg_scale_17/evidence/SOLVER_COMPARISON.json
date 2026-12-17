@@ -1,0 +1,413 @@
+{
+  "judged_conflicts": 35632,
+  "doors": [
+    {
+      "door": "A",
+      "eligible": 28,
+      "pairs": 0,
+      "triples": 0,
+      "caps": {
+        "circumstance": 15,
+        "predicate": 0,
+        "object": 13
+      },
+      "status": "OPTIMAL",
+      "methods": {
+        "greedy": {
+          "credit": 41646,
+          "words": 162
+        },
+        "repair": {
+          "credit": 41646,
+          "words": 162
+        },
+        "cp_sat": {
+          "credit": 41646,
+          "words": 162
+        }
+      },
+      "chosen": 28,
+      "words": 162,
+      "history_hits": 0
+    },
+    {
+      "door": "B",
+      "eligible": 41,
+      "pairs": 0,
+      "triples": 0,
+      "caps": {
+        "circumstance": 15,
+        "subject": 15,
+        "predicate": 11
+      },
+      "status": "OPTIMAL",
+      "methods": {
+        "greedy": {
+          "credit": 73516,
+          "words": 254
+        },
+        "repair": {
+          "credit": 73516,
+          "words": 254
+        },
+        "cp_sat": {
+          "credit": 73516,
+          "words": 254
+        }
+      },
+      "chosen": 41,
+      "words": 254,
+      "history_hits": 0
+    },
+    {
+      "door": "C",
+      "eligible": 29,
+      "pairs": 0,
+      "triples": 0,
+      "caps": {
+        "subject": 11,
+        "predicate": 2,
+        "object": 16
+      },
+      "status": "OPTIMAL",
+      "methods": {
+        "greedy": {
+          "credit": 44734,
+          "words": 154
+        },
+        "repair": {
+          "credit": 44734,
+          "words": 154
+        },
+        "cp_sat": {
+          "credit": 44734,
+          "words": 154
+        }
+      },
+      "chosen": 29,
+      "words": 154,
+      "history_hits": 0
+    },
+    {
+      "door": "D",
+      "eligible": 31,
+      "pairs": 0,
+      "triples": 0,
+      "caps": {
+        "subject": 16,
+        "predicate": 0,
+        "object": 15
+      },
+      "status": "OPTIMAL",
+      "methods": {
+        "greedy": {
+          "credit": 53316,
+          "words": 183
+        },
+        "repair": {
+          "credit": 53316,
+          "words": 183
+        },
+        "cp_sat": {
+          "credit": 53316,
+          "words": 183
+        }
+      },
+      "chosen": 31,
+      "words": 183,
+      "history_hits": 0
+    },
+    {
+      "door": "E",
+      "eligible": 29,
+      "pairs": 0,
+      "triples": 0,
+      "caps": {
+        "subject": 16,
+        "predicate": 0,
+        "object": 13
+      },
+      "status": "OPTIMAL",
+      "methods": {
+        "greedy": {
+          "credit": 39941,
+          "words": 176
+        },
+        "repair": {
+          "credit": 39941,
+          "words": 176
+        },
+        "cp_sat": {
+          "credit": 39941,
+          "words": 176
+        }
+      },
+      "chosen": 29,
+      "words": 176,
+      "history_hits": 0
+    },
+    {
+      "door": "F",
+      "eligible": 21,
+      "pairs": 0,
+      "triples": 0,
+      "caps": {
+        "subject": 9,
+        "predicate": 0,
+        "object": 12
+      },
+      "status": "OPTIMAL",
+      "methods": {
+        "greedy": {
+          "credit": 26401,
+          "words": 116
+        },
+        "repair": {
+          "credit": 26401,
+          "words": 116
+        },
+        "cp_sat": {
+          "credit": 26401,
+          "words": 116
+        }
+      },
+      "chosen": 21,
+      "words": 116,
+      "history_hits": 0
+    },
+    {
+      "door": "H",
+      "eligible": 23,
+      "pairs": 0,
+      "triples": 0,
+      "caps": {
+        "circumstance": 14,
+        "predicate": 0,
+        "object": 9
+      },
+      "status": "OPTIMAL",
+      "methods": {
+        "greedy": {
+          "credit": 20975,
+          "words": 141
+        },
+        "repair": {
+          "credit": 20975,
+          "words": 141
+        },
+        "cp_sat": {
+          "credit": 20975,
+          "words": 141
+        }
+      },
+      "chosen": 23,
+      "words": 141,
+      "history_hits": 0
+    },
+    {
+      "door": "K",
+      "eligible": 15,
+      "pairs": 0,
+      "triples": 0,
+      "caps": {
+        "subject": 7,
+        "predicate": 0,
+        "object": 8
+      },
+      "status": "OPTIMAL",
+      "methods": {
+        "greedy": {
+          "credit": 17448,
+          "words": 95
+        },
+        "repair": {
+          "credit": 17448,
+          "words": 95
+        },
+        "cp_sat": {
+          "credit": 17448,
+          "words": 95
+        }
+      },
+      "chosen": 15,
+      "words": 95,
+      "history_hits": 0
+    },
+    {
+      "door": "M",
+      "eligible": 11,
+      "pairs": 0,
+      "triples": 0,
+      "caps": {
+        "subject": 6,
+        "predicate": 0,
+        "object": 5
+      },
+      "status": "OPTIMAL",
+      "methods": {
+        "greedy": {
+          "credit": 12867,
+          "words": 63
+        },
+        "repair": {
+          "credit": 12867,
+          "words": 63
+        },
+        "cp_sat": {
+          "credit": 12867,
+          "words": 63
+        }
+      },
+      "chosen": 11,
+      "words": 63,
+      "history_hits": 0
+    },
+    {
+      "door": "P",
+      "eligible": 23,
+      "pairs": 0,
+      "triples": 0,
+      "caps": {
+        "circumstance": 12,
+        "predicate": 0,
+        "object": 11
+      },
+      "status": "OPTIMAL",
+      "methods": {
+        "greedy": {
+          "credit": 24580,
+          "words": 140
+        },
+        "repair": {
+          "credit": 24580,
+          "words": 140
+        },
+        "cp_sat": {
+          "credit": 24580,
+          "words": 140
+        }
+      },
+      "chosen": 23,
+      "words": 140,
+      "history_hits": 0
+    },
+    {
+      "door": "Q",
+      "eligible": 13,
+      "pairs": 0,
+      "triples": 0,
+      "caps": {
+        "subject": 7,
+        "predicate": 0,
+        "object": 6
+      },
+      "status": "OPTIMAL",
+      "methods": {
+        "greedy": {
+          "credit": 12870,
+          "words": 66
+        },
+        "repair": {
+          "credit": 12870,
+          "words": 66
+        },
+        "cp_sat": {
+          "credit": 12870,
+          "words": 66
+        }
+      },
+      "chosen": 13,
+      "words": 66,
+      "history_hits": 0
+    },
+    {
+      "door": "T",
+      "eligible": 17,
+      "pairs": 0,
+      "triples": 0,
+      "caps": {
+        "circumstance": 0,
+        "subject": 6,
+        "predicate": 11
+      },
+      "status": "OPTIMAL",
+      "methods": {
+        "greedy": {
+          "credit": 22871,
+          "words": 120
+        },
+        "repair": {
+          "credit": 22871,
+          "words": 120
+        },
+        "cp_sat": {
+          "credit": 22871,
+          "words": 120
+        }
+      },
+      "chosen": 17,
+      "words": 120,
+      "history_hits": 0
+    },
+    {
+      "door": "V",
+      "eligible": 39,
+      "pairs": 0,
+      "triples": 0,
+      "caps": {
+        "circumstance": 15,
+        "command": 12,
+        "adjunct": 12
+      },
+      "status": "OPTIMAL",
+      "methods": {
+        "greedy": {
+          "credit": 40850,
+          "words": 247
+        },
+        "repair": {
+          "credit": 40850,
+          "words": 247
+        },
+        "cp_sat": {
+          "credit": 40850,
+          "words": 247
+        }
+      },
+      "chosen": 39,
+      "words": 247,
+      "history_hits": 0
+    },
+    {
+      "door": "W",
+      "eligible": 35,
+      "pairs": 0,
+      "triples": 0,
+      "caps": {
+        "circumstance": 13,
+        "command": 8,
+        "adjunct": 14
+      },
+      "status": "OPTIMAL",
+      "methods": {
+        "greedy": {
+          "credit": 39036,
+          "words": 224
+        },
+        "repair": {
+          "credit": 39036,
+          "words": 224
+        },
+        "cp_sat": {
+          "credit": 39036,
+          "words": 224
+        }
+      },
+      "chosen": 35,
+      "words": 224,
+      "history_hits": 0
+    }
+  ],
+  "selected_n": 355,
+  "selected_words": 2141
+}

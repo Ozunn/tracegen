@@ -1054,6 +1054,15 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Test: `studio/tests/test_tg_scale_16.py` insieme alle prove `test_tg_scale*.py`, 54 prove. Le 81703 combinazioni precedenti restano, impronta `46939f09`. Comando `Esperimenti/tg_scale_16/run_scale16.py`, poi la riparazione della porta T. Stazione Libro fotografata: fascia «Prova TG-SCALE-16», copertina «CASELLARIO · 24 porte», bifoglio 1/50, riga delle misure vere.
 - Risultato: nove porte nell'anteprima, tutte rettangoli. Libro: 24 porte, 6617 parole, 91,9 per pagina, media forme 57,12, 1315 frammenti, 161677 combinazioni, ammesse 0. Consiglio 13,5 per cento. Due spezzoni nuovi compaiono dentro pensieri storici. Nessuna frase intera dei 6100 e' stata ricopiata. Non e' il libro.
 
+## 2026-12-17 — TG-SCALE-17 / D04, scelta dei pezzi gia' eleggibili
+
+- Problema: riempire le pagine gia' aperte senza togliere le combinazioni stampate e senza chiamare parole il prodotto delle colonne.
+- Data: 2026-12-17
+- Fonti: OR-Tools CP-SAT (https://developers.google.com/optimization/cp/cp_solver) e i limiti del modello a interi (https://developers.google.com/optimization/cp/cp_tasks). Libreria gia' presente in locale, versione 9.14.6206. Nessuna installazione nuova.
+- Decisione: le tessere gia' stampate restano fisse. Un pezzo nuovo entra solo se ogni incrocio con il libro esistente ha il senso di quella porta e se la pagina lo contiene. Lo stesso vincolo e' dato a tre metodi: taglio avido, riparazione, CP-SAT. Lo stato OPTIMAL vale per questa scelta, non per il libro da 300 parole. D04 resta IN_PROGRESS.
+- Test: impronta delle 24 porte `11cbca43ba9e26f872edaaea441ed7ee0694efc8d9af50a714d471ba7b7fca6d`, 161677 su 161677. Poi il rettangolo allargato, 255050 su 255050, impronta `cc0676991729d98d4ab0edba84a5f904f72d052d8229dfdaaccff25bff2d3b4e`. 54 prove `test_tg_scale*.py`. Stazione Libro fotografata.
+- Risultato: i tre metodi tengono gli stessi 355 pezzi, 2141 parole. 0 coppie in conflitto. Libro: 8758 parole, 121,64 per pagina, minimo 3, mediana 77, media 68,72, massimo 126 forme, 1670 frammenti. Nessuna pagina diminuisce. Verso 21600 ne mancano 12842. Non e' il libro.
+
 
 
 

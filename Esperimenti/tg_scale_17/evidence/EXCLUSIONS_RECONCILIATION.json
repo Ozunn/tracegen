@@ -1,0 +1,25 @@
+{
+  "p013": {
+    "holes_n_nel_report": 130,
+    "holes_nel_file_richiesta": 134,
+    "testi_nel_file_esclusi": 99,
+    "eventi_dopo_il_preflight": 35,
+    "spiegazione": "99 esclusioni di preflight piu 22 rettangolo piu 13 altro_senso fanno 134. Il contatore 130 del report non e stato aggiornato dopo la riparazione della porta T, che toglie 9 e aggiunge 13, saldo +4."
+  },
+  "p014": {
+    "tessere_nel_lotto": 467,
+    "eleggibili": 355,
+    "escluse_dal_motore": 112,
+    "stampate": 355
+  },
+  "cause_p014": {
+    "altro_senso": 68,
+    "circostanza": 5,
+    "costituente": 25,
+    "accordo": 2,
+    "struttura": 4,
+    "infinito": 1,
+    "espansione": 4,
+    "predicato": 3
+  }
+}

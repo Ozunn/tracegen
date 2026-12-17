@@ -27,7 +27,19 @@ Non greenfield: ricollegare setaccio, schede LMP, cascata, Qualità su Tracegen 
 ## Must Review (ultimo ZIP 036)
 `Must review/MustReview_036_REVA_Pipeline_20261211_211320_PARTIAL.zip`  
 SHA256 `A05CBDDE0CE1ADA40FD5E26B3E065B5AAC394EC2343529BCD4A0530565FF81AB`  
-Storico. Il pacchetto ufficiale corrente è quello di TG-SCALE-16, sotto.
+Storico. Il pacchetto ufficiale corrente è quello di TG-SCALE-17, sotto.
+
+## 17/12/2026 — TG-SCALE-17 / D04 aperto, anteprima più piena
+D04 è **IN_PROGRESS**, non PASS. D05–D07 non sono aperte. Nessun LOCK e nessuna promozione a CURRENT.
+Il lotto 014 aggiunge pezzi a porte già esistenti. Non apre situazioni nuove e non riscrive i testi. Le 161677 combinazioni di prima restano, con lo stesso senso. Se ne aggiungono 93373, tutte tipate. In tutto 255050.
+Sono entrati 355 pezzi nuovi, 2141 parole. 112 pezzi del lotto restano fuori: 68 cadono in un senso già pubblicato, gli altri non si chiudono. Il libro di prova passa da 6617 a 8758 parole, da 91,9 a 121,64 per pagina. Minimo 3, mediana 77, media 68,72, massimo 126 forme. Nessuna delle 72 pagine di testo è diminuita. La più povera resta a 3 parole: è il centro di una porta che aveva tre verbi e il lotto non ne portava di nuovi.
+Il consiglio, contato sui pezzi e non sulle combinazioni, è il 24,61 per cento. Contato sulle combinazioni è il 32,72 per cento. Non è venti e non è ottanta.
+Tre modi di scegliere (il vecchio taglio, una riparazione, il risolutore esatto) hanno tenuto gli stessi 355 pezzi. Il risolutore ha detto OPTIMAL. Non è l’ottimo letterario: è l’insieme più grande che rispetta i vincoli.
+Vivo invariato. I PDF delle prove 14, 15 e 16 restano sul disco.
+PDF: `Esperimenti/tg_scale_17/job/Oracolo_TG_SCALE_17.pdf`
+SHA256: `3531fde9aa907320d96c0b7e925d91d5256b4e3032a0f50832a89f527eb4ba13`
+ZIP: `Must review/MustReview_TG_SCALE_17_20261217_021957.zip`
+SHA256 ZIP: `56546c458ef17f93df5f6fd75b7f2a16fb3f654f92c3fb7ce507b97aa3e9ee0a`
 
 ## 17/12/2026 — TG-SCALE-16 / le ventiquattro situazioni, anteprima parziale
 Sottopiano: `Evergreen/ROADMAP_DENSITA_TG_SCALE.md`. D04 non è aperto. Nessun LOCK e nessuna promozione a CURRENT.

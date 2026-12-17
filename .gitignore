@@ -65,6 +65,12 @@ Esperimenti/tg_scale_16/staging/
 Esperimenti/tg_scale_16/_incoming/
 Esperimenti/tg_scale_16/evidence/ESCLUSI.json
 Esperimenti/tg_scale_16/evidence/CELL_FAILS.jsonl
+Esperimenti/tg_scale_17/job/sheets/
+Esperimenti/tg_scale_17/staging/
+Esperimenti/tg_scale_17/_incoming/
+Esperimenti/tg_scale_17/evidence/BASELINE_24_LINES.txt
+Esperimenti/tg_scale_17/evidence/P014_ELIGIBLE.json
+Esperimenti/tg_scale_17/evidence/SELECTED.json
 Evergreen/archive_must_review/ingresso_smistato/
 *.sqlite-wal
 *.sqlite-shm
