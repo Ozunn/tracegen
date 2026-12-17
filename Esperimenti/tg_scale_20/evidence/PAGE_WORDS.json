@@ -1,0 +1,506 @@
+[
+  {
+    "door": "A",
+    "role": "circumstance",
+    "words_before": 129,
+    "words": 129,
+    "fragments": 25
+  },
+  {
+    "door": "A",
+    "role": "predicate",
+    "words_before": 91,
+    "words": 91,
+    "fragments": 20
+  },
+  {
+    "door": "A",
+    "role": "object",
+    "words_before": 119,
+    "words": 119,
+    "fragments": 23
+  },
+  {
+    "door": "B",
+    "role": "circumstance",
+    "words_before": 173,
+    "words": 173,
+    "fragments": 32
+  },
+  {
+    "door": "B",
+    "role": "subject",
+    "words_before": 150,
+    "words": 185,
+    "fragments": 32
+  },
+  {
+    "door": "B",
+    "role": "predicate",
+    "words_before": 120,
+    "words": 157,
+    "fragments": 26
+  },
+  {
+    "door": "C",
+    "role": "subject",
+    "words_before": 112,
+    "words": 117,
+    "fragments": 23
+  },
+  {
+    "door": "C",
+    "role": "predicate",
+    "words_before": 91,
+    "words": 91,
+    "fragments": 19
+  },
+  {
+    "door": "C",
+    "role": "object",
+    "words_before": 148,
+    "words": 201,
+    "fragments": 38
+  },
+  {
+    "door": "D",
+    "role": "subject",
+    "words_before": 169,
+    "words": 169,
+    "fragments": 29
+  },
+  {
+    "door": "D",
+    "role": "predicate",
+    "words_before": 118,
+    "words": 144,
+    "fragments": 29
+  },
+  {
+    "door": "D",
+    "role": "object",
+    "words_before": 144,
+    "words": 176,
+    "fragments": 33
+  },
+  {
+    "door": "E",
+    "role": "subject",
+    "words_before": 169,
+    "words": 169,
+    "fragments": 36
+  },
+  {
+    "door": "E",
+    "role": "predicate",
+    "words_before": 135,
+    "words": 156,
+    "fragments": 33
+  },
+  {
+    "door": "E",
+    "role": "object",
+    "words_before": 154,
+    "words": 191,
+    "fragments": 40
+  },
+  {
+    "door": "F",
+    "role": "subject",
+    "words_before": 149,
+    "words": 162,
+    "fragments": 40
+  },
+  {
+    "door": "F",
+    "role": "predicate",
+    "words_before": 92,
+    "words": 92,
+    "fragments": 20
+  },
+  {
+    "door": "F",
+    "role": "object",
+    "words_before": 150,
+    "words": 182,
+    "fragments": 39
+  },
+  {
+    "door": "G",
+    "role": "subject",
+    "words_before": 93,
+    "words": 93,
+    "fragments": 31
+  },
+  {
+    "door": "G",
+    "role": "predicate",
+    "words_before": 115,
+    "words": 120,
+    "fragments": 23
+  },
+  {
+    "door": "G",
+    "role": "object",
+    "words_before": 101,
+    "words": 101,
+    "fragments": 34
+  },
+  {
+    "door": "H",
+    "role": "circumstance",
+    "words_before": 270,
+    "words": 270,
+    "fragments": 46
+  },
+  {
+    "door": "H",
+    "role": "predicate",
+    "words_before": 85,
+    "words": 100,
+    "fragments": 22
+  },
+  {
+    "door": "H",
+    "role": "object",
+    "words_before": 150,
+    "words": 150,
+    "fragments": 38
+  },
+  {
+    "door": "J",
+    "role": "circumstance",
+    "words_before": 165,
+    "words": 165,
+    "fragments": 33
+  },
+  {
+    "door": "J",
+    "role": "subject",
+    "words_before": 187,
+    "words": 194,
+    "fragments": 46
+  },
+  {
+    "door": "J",
+    "role": "predicate",
+    "words_before": 138,
+    "words": 172,
+    "fragments": 31
+  },
+  {
+    "door": "K",
+    "role": "subject",
+    "words_before": 184,
+    "words": 184,
+    "fragments": 44
+  },
+  {
+    "door": "K",
+    "role": "predicate",
+    "words_before": 104,
+    "words": 125,
+    "fragments": 22
+  },
+  {
+    "door": "K",
+    "role": "object",
+    "words_before": 192,
+    "words": 216,
+    "fragments": 52
+  },
+  {
+    "door": "L",
+    "role": "circumstance",
+    "words_before": 148,
+    "words": 180,
+    "fragments": 35
+  },
+  {
+    "door": "L",
+    "role": "subject",
+    "words_before": 177,
+    "words": 177,
+    "fragments": 41
+  },
+  {
+    "door": "L",
+    "role": "predicate",
+    "words_before": 121,
+    "words": 153,
+    "fragments": 27
+  },
+  {
+    "door": "M",
+    "role": "subject",
+    "words_before": 127,
+    "words": 146,
+    "fragments": 41
+  },
+  {
+    "door": "M",
+    "role": "predicate",
+    "words_before": 68,
+    "words": 84,
+    "fragments": 16
+  },
+  {
+    "door": "M",
+    "role": "object",
+    "words_before": 143,
+    "words": 172,
+    "fragments": 34
+  },
+  {
+    "door": "N",
+    "role": "circumstance",
+    "words_before": 132,
+    "words": 150,
+    "fragments": 27
+  },
+  {
+    "door": "N",
+    "role": "subject",
+    "words_before": 132,
+    "words": 151,
+    "fragments": 37
+  },
+  {
+    "door": "N",
+    "role": "predicate",
+    "words_before": 180,
+    "words": 180,
+    "fragments": 31
+  },
+  {
+    "door": "P",
+    "role": "circumstance",
+    "words_before": 222,
+    "words": 222,
+    "fragments": 35
+  },
+  {
+    "door": "P",
+    "role": "predicate",
+    "words_before": 67,
+    "words": 72,
+    "fragments": 17
+  },
+  {
+    "door": "P",
+    "role": "object",
+    "words_before": 164,
+    "words": 164,
+    "fragments": 30
+  },
+  {
+    "door": "Q",
+    "role": "subject",
+    "words_before": 179,
+    "words": 194,
+    "fragments": 43
+  },
+  {
+    "door": "Q",
+    "role": "predicate",
+    "words_before": 62,
+    "words": 70,
+    "fragments": 15
+  },
+  {
+    "door": "Q",
+    "role": "object",
+    "words_before": 145,
+    "words": 168,
+    "fragments": 39
+  },
+  {
+    "door": "R",
+    "role": "circumstance",
+    "words_before": 173,
+    "words": 173,
+    "fragments": 32
+  },
+  {
+    "door": "R",
+    "role": "subject",
+    "words_before": 175,
+    "words": 175,
+    "fragments": 31
+  },
+  {
+    "door": "R",
+    "role": "predicate",
+    "words_before": 135,
+    "words": 167,
+    "fragments": 28
+  },
+  {
+    "door": "S",
+    "role": "subject",
+    "words_before": 178,
+    "words": 178,
+    "fragments": 34
+  },
+  {
+    "door": "S",
+    "role": "predication",
+    "words_before": 197,
+    "words": 197,
+    "fragments": 26
+  },
+  {
+    "door": "S",
+    "role": "adjunct",
+    "words_before": 129,
+    "words": 168,
+    "fragments": 30
+  },
+  {
+    "door": "T",
+    "role": "circumstance",
+    "words_before": 152,
+    "words": 152,
+    "fragments": 26
+  },
+  {
+    "door": "T",
+    "role": "subject",
+    "words_before": 170,
+    "words": 170,
+    "fragments": 30
+  },
+  {
+    "door": "T",
+    "role": "predicate",
+    "words_before": 212,
+    "words": 212,
+    "fragments": 32
+  },
+  {
+    "door": "U",
+    "role": "subject",
+    "words_before": 168,
+    "words": 168,
+    "fragments": 29
+  },
+  {
+    "door": "U",
+    "role": "predication",
+    "words_before": 184,
+    "words": 184,
+    "fragments": 25
+  },
+  {
+    "door": "U",
+    "role": "adjunct",
+    "words_before": 142,
+    "words": 162,
+    "fragments": 31
+  },
+  {
+    "door": "V",
+    "role": "circumstance",
+    "words_before": 246,
+    "words": 246,
+    "fragments": 41
+  },
+  {
+    "door": "V",
+    "role": "command",
+    "words_before": 233,
+    "words": 233,
+    "fragments": 36
+  },
+  {
+    "door": "V",
+    "role": "adjunct",
+    "words_before": 167,
+    "words": 167,
+    "fragments": 28
+  },
+  {
+    "door": "W",
+    "role": "circumstance",
+    "words_before": 238,
+    "words": 238,
+    "fragments": 38
+  },
+  {
+    "door": "W",
+    "role": "command",
+    "words_before": 157,
+    "words": 157,
+    "fragments": 23
+  },
+  {
+    "door": "W",
+    "role": "adjunct",
+    "words_before": 198,
+    "words": 198,
+    "fragments": 32
+  },
+  {
+    "door": "X",
+    "role": "circumstance",
+    "words_before": 191,
+    "words": 191,
+    "fragments": 32
+  },
+  {
+    "door": "X",
+    "role": "subject",
+    "words_before": 181,
+    "words": 212,
+    "fragments": 35
+  },
+  {
+    "door": "X",
+    "role": "predicate",
+    "words_before": 108,
+    "words": 108,
+    "fragments": 14
+  },
+  {
+    "door": "Y",
+    "role": "subject",
+    "words_before": 138,
+    "words": 152,
+    "fragments": 27
+  },
+  {
+    "door": "Y",
+    "role": "predication",
+    "words_before": 186,
+    "words": 186,
+    "fragments": 27
+  },
+  {
+    "door": "Y",
+    "role": "adjunct",
+    "words_before": 132,
+    "words": 159,
+    "fragments": 30
+  },
+  {
+    "door": "Z",
+    "role": "circumstance",
+    "words_before": 177,
+    "words": 177,
+    "fragments": 28
+  },
+  {
+    "door": "Z",
+    "role": "subject",
+    "words_before": 150,
+    "words": 170,
+    "fragments": 28
+  },
+  {
+    "door": "Z",
+    "role": "predicate",
+    "words_before": 137,
+    "words": 167,
+    "fragments": 25
+  }
+]

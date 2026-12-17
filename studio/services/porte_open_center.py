@@ -2,8 +2,8 @@
 
 Un nome nudo dentro il centro lo occupa gia'. Una preposizione a/di/per
 regge l'infinito solo se la testa nominale o aggettivale che la precede
-e' in una reggenza dimostrata. I centri gia' stampati che non obbediscono
-a questa regola restano, uno per uno, e non diventano un permesso nuovo.
+e' in una reggenza dimostrata. consentire regge di, non a e non per, e
+non lascia parole fra il verbo e di. I centri gia' stampati restano.
 """
 from __future__ import annotations
 
@@ -217,6 +217,18 @@ def _bridge_governor(tokens, morph) -> str:
     return noun or adjective
 
 
+def _bare_consentire(tokens, morph) -> bool:
+    """Il verbo occupa tutto il centro, fino alla preposizione finale."""
+    if len(tokens) < 2:
+        return False
+    head, index = _verb_group(tokens[:-1], morph, True)
+    return head == "consentire" and index == len(tokens) - 1
+
+
+def _consentire_di(tokens, morph) -> bool:
+    return bool(tokens) and tokens[-1] == "di" and _bare_consentire(tokens, morph)
+
+
 def open_bridge(tokens, morph, flex) -> bool:
     if len(tokens) < 3 or tokens[-1] not in _BRIDGE_PREP:
         return False
@@ -249,18 +261,25 @@ def imperative_center(tokens, morph, flex, lemmas) -> bool:
 
 def infinitive_bridge(tokens, morph, flex, lemmas) -> bool:
     from studio.services.porte_contract import _verbal
+    known = set(lemmas or [])
+    if _consentire_di(tokens, morph):
+        return "consentire" in known
     old = bool(tokens) and tokens[-1] == "a" and closed_predicate(tokens[:-1], morph) and _verbal(tokens, morph, lemmas)
-    if old:
+    if old and not _bare_consentire(tokens, morph):
         return True
     head, index = _verb_group(tokens[:-1], morph, True) if tokens else ("", 0)
-    if not head or head not in set(lemmas or []) or not open_bridge(tokens, morph, flex):
+    if not head or head not in known or not open_bridge(tokens, morph, flex):
         return False
     del index
     return True
 
 
 def bridge_formal(tokens, morph, flex) -> bool:
+    if _consentire_di(tokens, morph):
+        return True
     old = bool(tokens) and tokens[-1] == "a" and closed_predicate(tokens[:-1], morph)
+    if old and _bare_consentire(tokens, morph):
+        old = False
     return old or open_bridge(tokens, morph, flex)
 
 

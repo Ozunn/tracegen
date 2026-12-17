@@ -86,6 +86,17 @@
       ]
     },
     {
+      "id": "tg_scale_20",
+      "status": "TESTED_IN_DOMAIN",
+      "date": "2026-12-17",
+      "note": "D04 IN_PROGRESS. consentire regge di. 155 tessere del lotto 017. 11744 parole, 163,11 per pagina, minimo 70, 684495 combinazioni. PDF 42506ee4. Vivo invariato. No CURRENT.",
+      "paths": [
+        "studio/services/porte_open_center.py",
+        "Esperimenti/tg_scale_20/job/snapshot.json",
+        "studio/services/scale_diagnostic.py"
+      ]
+    },
+    {
       "id": "tg_scale_19",
       "status": "TESTED_IN_DOMAIN",
       "date": "2026-12-17",

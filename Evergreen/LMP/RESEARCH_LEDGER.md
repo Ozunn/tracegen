@@ -1081,6 +1081,15 @@ Protocollo obbligatorio in AGENTS.md § ricerca scientifica permanente.
 - Test: impronta del libro precedente `dc6600eb99058aef07127e016bf4529ae69ee0545b2ef5740656afae71d4af33`, 366856 su 366856, prima di aggiungere. Poi 546223 su 546223. 58 prove `test_tg_scale*.py`. Zero frasi nuove uguali ai 6100 pensieri. Stazione Libro fotografata.
 - Risultato: i tre metodi tengono le stesse 277 tessere, 1395 parole. 0 coppie in conflitto. Libro: 10918 parole, 151,64 per pagina, minimo 62, mediana 150, massimo 270, 2070 frammenti. La porta P sale a 67 parole nel centro. La porta Q resta a 62. Verso 21600 ne mancano 10682. Non e' il libro.
 
+## 2026-12-17 — TG-SCALE-20 / consentire regge di
+
+- Problema: il centro della porta Q non cresceva, perche' «consentire di» non era ammesso, mentre «consentire a» entrava senza una reggenza.
+- Data: 2026-12-17
+- Fonti: Treccani, consentire (https://www.treccani.it/vocabolario/consentire/); Treccani, permettere (https://www.treccani.it/vocabolario/permettere/); Treccani, concedere (https://www.treccani.it/vocabolario/concedere/). «Consentire di» e l'infinito e' la reggenza documentata. Non certificano le frasi del lotto.
+- Decisione: solo il verbo consentire, gia' nel senso della porta Q, regge «di» quando non ci sono parole in mezzo. «a» e «per» da soli non passano. Non si aggiungono ricordare, abitudine, calma, capace, paura: mancano prove indipendenti e non servono a tenere l'impronta. La stringa di contratto resta tg-scale-16-1.
+- Test: 60 prove `test_tg_scale*.py`. Impronta prima dell'aggiunta `abe45fd90e2bbb3d349360dbe3514f9fa948ea3a2501e4981ff6fa933687a020`, 546223 su 546223. Poi 684495 su 684495. Dodici prove Q, fra cui i casi che devono fallire. Stazione Libro fotografata.
+- Risultato: 155 tessere, 826 parole. Libro: 11744 parole, 163,11 per pagina, minimo 70, mediana 168, massimo 270, 2225 frammenti. La porta Q sale a 70 e resta la piu' corta. Verso 21600 ne mancano 9856. Non e' il libro.
+
 
 
 

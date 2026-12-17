@@ -1,0 +1,119 @@
+{
+  "schema": "tracegen_q_independent_probes_v1",
+  "status": "PROPOSED_NOT_EXECUTED",
+  "structure": "NP_V_A_INF",
+  "contract": "tempo_per_se",
+  "sense": "ritrovare_ascolto",
+  "note": "Prove da eseguire prima e dopo eventuale modifica; non sono tessere del pack, non autorizzano testo o regola.",
+  "direct_di": [
+    {
+      "id": "QDI01",
+      "parts": [
+        "Una pausa volontaria",
+        "ci consente di",
+        "riconoscere una necessità personale."
+      ],
+      "expected_after": "FORMAL_PASS + SEMANTIC_TYPED_PASS del senso Q se tutti i lemmi già noti; altrimenti distinguere blocker"
+    },
+    {
+      "id": "QDI02",
+      "parts": [
+        "Una passeggiata tranquilla",
+        "può consentirci di",
+        "comprendere una tensione interiore."
+      ],
+      "expected_after": "FORMAL_PASS + SEMANTIC_TYPED_PASS Q"
+    },
+    {
+      "id": "QDI03",
+      "parts": [
+        "Una pausa volontaria",
+        "ci consente a",
+        "riconoscere una necessità personale."
+      ],
+      "expected_after": "NO_TYPED"
+    },
+    {
+      "id": "QDI04",
+      "parts": [
+        "Una pausa volontaria",
+        "ci consente per",
+        "riconoscere una necessità personale."
+      ],
+      "expected_after": "NO_TYPED"
+    },
+    {
+      "id": "QDI05",
+      "parts": [
+        "Una pausa volontaria",
+        "ci consentono di",
+        "riconoscere una necessità personale."
+      ],
+      "expected_after": "NO_TYPED"
+    },
+    {
+      "id": "QDI06",
+      "parts": [
+        "Una pausa volontaria",
+        "ci consente di di",
+        "riconoscere una necessità personale."
+      ],
+      "expected_after": "NO_TYPED"
+    },
+    {
+      "id": "QDI07",
+      "parts": [
+        "Una pausa volontaria",
+        "ci consente di",
+        "riconoscere."
+      ],
+      "expected_after": "NO_TYPED"
+    },
+    {
+      "id": "QDI08",
+      "parts": [
+        "Una pausa volontaria",
+        "ci consente di",
+        "sollevare un muro."
+      ],
+      "expected_after": "NO_TYPED_Q"
+    },
+    {
+      "id": "QDI09",
+      "parts": [
+        "Una pausa volontaria",
+        "ci consente di",
+        "riconoscere un chilometro."
+      ],
+      "expected_after": "NO_TYPED_Q"
+    },
+    {
+      "id": "QDI10",
+      "parts": [
+        "Una pausa volontaria",
+        "ci consente di",
+        "riconoscere una necessità. Ritorna."
+      ],
+      "expected_after": "NO_TYPED"
+    },
+    {
+      "id": "QDI11",
+      "parts": [
+        "Una pausa volontaria",
+        "ci concede la libertà di",
+        "riconoscere una necessità personale."
+      ],
+      "expected_after": "PRESERVE_IF_BASELINE_PASS"
+    },
+    {
+      "id": "QDI12",
+      "parts": [
+        "Una pausa volontaria",
+        "invita a",
+        "riconoscere una necessità personale."
+      ],
+      "expected_after": "PRESERVE_IF_BASELINE_PASS"
+    }
+  ],
+  "other_q_proposals": "Vedere gate_hint, studiare reggenza e senso prima di estendere. Prove indipendenti positive e negative obbligatorie per ogni nuova famiglia; se non necessaria o ridondante, quarantena."
+}
